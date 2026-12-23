@@ -1,0 +1,30 @@
+{
+  "branches": [
+    {
+      "label": 0,
+      "theta": 0.25,
+      "memory_coherence": 0.9387912809451863,
+      "memory_excitation": 0.44066453458935195,
+      "output_entropy": 0.12368398692172497,
+      "global_decoding_error": 1.6513547445479122e-16,
+      "conditional_record_error": 0.0
+    },
+    {
+      "label": 1,
+      "theta": 0.55,
+      "memory_coherence": 0.7267980607127885,
+      "memory_excitation": 0.26411771052793515,
+      "output_entropy": 0.2451689262364732,
+      "global_decoding_error": 6.450194536372293e-17,
+      "conditional_record_error": 0.0
+    }
+  ],
+  "central_probabilities": [
+    0.5,
+    0.5
+  ],
+  "each_record_information": 0.6931471805599453,
+  "classical_record_error": 0.0,
+  "specified_clock": "Collision count times an externally calibrated step; not universal proper time",
+  "scope": "Classical control couples the record label to quantum transmission. Record interfaces and causal circuit order are supplied; no selected spacetime."
+}

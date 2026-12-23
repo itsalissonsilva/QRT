@@ -1,0 +1,128 @@
+{
+  "theta": 0.43,
+  "windows": [
+    {
+      "outputs": 1,
+      "algebra_dimension": 4,
+      "product_state_norm_error": 0.35130752800714676,
+      "mutual_information": 0.12376294714306368,
+      "ambient_GNS_dimension": 256,
+      "cyclic_rank": 4
+    },
+    {
+      "outputs": 2,
+      "algebra_dimension": 16,
+      "product_state_norm_error": 0.45278850809195614,
+      "mutual_information": 0.195554993664264,
+      "ambient_GNS_dimension": 256,
+      "cyclic_rank": 16
+    },
+    {
+      "outputs": 3,
+      "algebra_dimension": 64,
+      "product_state_norm_error": 0.505798968011881,
+      "mutual_information": 0.23479361091140083,
+      "ambient_GNS_dimension": 256,
+      "cyclic_rank": 64
+    }
+  ],
+  "output_commutator": 7.060401292425262e-16,
+  "excitation_probabilities": [
+    0.5640078056130255,
+    0.17378126591797408,
+    0.14358133753392047,
+    0.11862959093507981
+  ],
+  "analytic_probabilities": [
+    0.5640078056130254,
+    0.17378126591797408,
+    0.14358133753392044,
+    0.1186295909350798
+  ],
+  "amplitude_error": 1.1102230246251565e-16,
+  "continuous_collision_limit": [
+    {
+      "collisions": 20,
+      "dt": 0.05,
+      "population_retention": 0.4945426642814006,
+      "limit": 0.4965853037914095,
+      "error": 0.0020426395100089367
+    },
+    {
+      "collisions": 40,
+      "dt": 0.025,
+      "population_retention": 0.4955677295003781,
+      "limit": 0.4965853037914095,
+      "error": 0.0010175742910314423
+    },
+    {
+      "collisions": 80,
+      "dt": 0.0125,
+      "population_retention": 0.49607744684041205,
+      "limit": 0.4965853037914095,
+      "error": 0.0005078569509974762
+    },
+    {
+      "collisions": 160,
+      "dt": 0.00625,
+      "population_retention": 0.4963316070996549,
+      "limit": 0.4965853037914095,
+      "error": 0.0002536966917546235
+    }
+  ],
+  "closure_controls": {
+    "shift": [
+      {
+        "history_length": 1,
+        "dimension": 4,
+        "closure": 7.850462293418876e-17
+      },
+      {
+        "history_length": 2,
+        "dimension": 16,
+        "closure": 1.0007415106216802e-16
+      },
+      {
+        "history_length": 3,
+        "dimension": 64,
+        "closure": 8.993834424997155e-17
+      }
+    ],
+    "generic": [
+      {
+        "history_length": 1,
+        "dimension": 4,
+        "closure": 7.850462293418876e-17
+      },
+      {
+        "history_length": 2,
+        "dimension": 64,
+        "closure": 2.144511335134106e-16
+      },
+      {
+        "history_length": 3,
+        "dimension": 64,
+        "closure": 2.217141220155014e-16
+      }
+    ],
+    "onsite": [
+      {
+        "history_length": 1,
+        "dimension": 4,
+        "closure": 7.850462293418876e-17
+      },
+      {
+        "history_length": 2,
+        "dimension": 4,
+        "closure": 7.850462293418876e-17
+      },
+      {
+        "history_length": 3,
+        "dimension": 4,
+        "closure": 7.850462293418876e-17
+      }
+    ],
+    "conjugation_projector_error": 1.3893482077776103e-15
+  },
+  "scope": "Memory, fresh probes, output access and ordering supplied. No spatial metric or HSMI follows."
+}

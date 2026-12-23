@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-28",
+  "timezone": "America/Sao_Paulo",
+  "note": "Exact WP6 delivery snapshot; excludes caches and this manifest. Earlier manifests are read-only. No historical-priority claim.",
+  "prior_manifests": [
+    {
+      "path": "experiment4/ARTIFACT_MANIFEST.json",
+      "sha256": "367142bedb7f8e1a0b9691101bef81d4147c2a5a6ae050b0cba2269c1d37f72c",
+      "verified_files": 50
+    },
+    {
+      "path": "experiment5/ARTIFACT_MANIFEST.json",
+      "sha256": "093913559949ce0db5b2350e257c50ccc9f0609630198c6d21dc96a9c4fe5525",
+      "verified_files": 35
+    }
+  ],
+  "files": [
+    {
+      "path": "experiment6/INTERIM_RESULTS.md",
+      "bytes": 3162,
+      "sha256": "7c2923c1d197d3033b6e066a7730e6b2051830da62428a5ccc4328a352e915de"
+    },
+    {
+      "path": "experiment6/LITERATURE_VERIFICATION.md",
+      "bytes": 9276,
+      "sha256": "909011e692e8dd0d2dbc32b3c2124e960f39205330857beef29c6dfc067f8f57"
+    },
+    {
+      "path": "experiment6/README.md",
+      "bytes": 6560,
+      "sha256": "2f964d59c2354f45f02f91482db85736b3402ba9bf0519b355e4850572c73bfe"
+    },
+    {
+      "path": "experiment6/RESEARCH_LOG.md",
+      "bytes": 5685,
+      "sha256": "200b5dbdde17b71b72bdba40b7fcf5c5f925d9531a4b7b847f9d41b9bdefa4eb"
+    },
+    {
+      "path": "experiment6/SYMBOLIC_IDENTITIES.md",
+      "bytes": 3023,
+      "sha256": "e78938338736b94117b28c6738656d6986c99790f0f157e588a7b96a52e165df"
+    },
+    {
+      "path": "experiment6/VALIDATION.md",
+      "bytes": 4187,
+      "sha256": "39564d81953ccc43c849d5d63710478800318fd355efcbe1e0a190612b73a3e8"
+    },
+    {
+      "path": "experiment6/WP6_REQUEST.md",
+      "bytes": 37847,
+      "sha256": "c4dfaef7ca0d37d3be61d4eebc48bb63548750f884bc101f7113e8a0c4581abe"
+    },
+    {
+      "path": "experiment6/audit_artifacts.py",
+      "bytes": 3980,
+      "sha256": "d43c75fc3bf5b52dfa22ce641290c041a94707df99f367ae72a523fd424c2741"
+    },
+    {
+      "path": "experiment6/common6.py",
+      "bytes": 1373,
+      "sha256": "1ef2febc65581ca04dd84fd65e1d44458f57c095a5b6ed00599d7da9d1156184"
+    },
+    {
+      "path": "experiment6/dirac_continuum.py",
+      "bytes": 3901,
+      "sha256": "d608868b9e4c3f20a5a59dc353e6086ea2255b52dd11ca8cdf4c4960aff5e154"
+    },
+    {
+      "path": "experiment6/figures/wp6_controls.png",
+      "bytes": 266002,
+      "sha256": "1bd847a8e8088d5aaa583346846760a127388f5c080652e51e708117f608f6a7"
+    },
+    {
+      "path": "experiment6/figures/wp6_controls.svg",
+      "bytes": 140623,
+      "sha256": "73f29ba2a1e6d466ead45c6746cc65f68cdf67901d3c58dd1fe8869c03e06df8"
+    },
+    {
+      "path": "experiment6/hybrid_process.py",
+      "bytes": 1687,
+      "sha256": "1f42633043a4d78339c4d6c1d45cda761ef55a603171e8b5207982ca1b6185a3"
+    },
+    {
+      "path": "experiment6/information_flow.py",
+      "bytes": 3805,
+      "sha256": "90d4895b61667c5eb9140cb554dc2d9980aba0c8b65195dd5d57699346fe6c72"
+    },
+    {
+      "path": "experiment6/plot_results.py",
+      "bytes": 3140,
+      "sha256": "9ca94e2b126effffd320deb5c9b14b1eaba2016646c56813d69e6c0038959813"
+    },
+    {
+      "path": "experiment6/preparation_recovery.py",
+      "bytes": 3105,
+      "sha256": "ed7a858bfffc42ed99a70c84a9a3526d4d30a9bef0e4fa9845e314fbccf42fb8"
+    },
+    {
+      "path": "experiment6/quantitative_obstruction.py",
+      "bytes": 2216,
+      "sha256": "60a6dd9dea0fb73d1a8d557b4bcee49485209d4a49304a9ec078b4d0995b90d1"
+    },
+    {
+      "path": "experiment6/requirements.txt",
+      "bytes": 60,
+      "sha256": "15820a5f8df64e8b3adb16d7c738e78c36580b2169e393685907cd1e78fd37aa"
+    },
+    {
+      "path": "experiment6/results/dirac_continuum.json",
+      "bytes": 3109,
+      "sha256": "09e2f2cf3eb3e672e2dcfceca5719cd5aeb73646cb63bbb2b5c3f2f8c588b4cb"
+    },
+    {
+      "path": "experiment6/results/hybrid_process.json",
+      "bytes": 1017,
+      "sha256": "2b8ddc3cbb80da671caa1855d48d5bb4fe50e28af461a47e8b525bf7a20e68d9"
+    },
+    {
+      "path": "experiment6/results/information_flow.json",
+      "bytes": 3222,
+      "sha256": "bc1ffb52a7d73e2644ba54ea8ee600bc80f9abf904f2509ff0162da3d2359ba7"
+    },
+    {
+      "path": "experiment6/results/preparation_recovery.json",
+      "bytes": 2554,
+      "sha256": "0dffd4728710c51ca0789b0cbe87d9471db5e44cf1e428a5f351c204767bd900"
+    },
+    {
+      "path": "experiment6/results/quantitative_obstruction.json",
+      "bytes": 4536,
+      "sha256": "e0a841e96b7e0771f9b857a87c37f01d6880aaa92e6e5c9e67c42a9840c90949"
+    },
+    {
+      "path": "experiment6/tests/test_wp6.py",
+      "bytes": 11226,
+      "sha256": "83cebed09c3a8f70670d23ea78248912af26ca5fa80bb50a5a1a6c90a80932f8"
+    },
+    {
+      "path": "reports/WP6A_quantitative_equilibrium_obstruction.md",
+      "bytes": 12880,
+      "sha256": "f90886fadc4113f07b5cb90b544c711ac409a472da347caafc295cac013f61d0"
+    },
+    {
+      "path": "reports/WP6B_quantum_information_flow_dynamical_locality.md",
+      "bytes": 12685,
+      "sha256": "049f6e5c1c1cc9d4f3f87c1482b77d0497b6558e6af8093a0839979f5e528712"
+    },
+    {
+      "path": "reports/WP6C_vacuum_correlations_recoverability_locality.md",
+      "bytes": 12306,
+      "sha256": "42a5640a4332f5c51f19ea720f81bb65b6b399e3f553534d1e6a6ed691ec5bc6"
+    },
+    {
+      "path": "reports/WP6D_modular_and_alternative_spacetime_reconstruction.md",
+      "bytes": 15388,
+      "sha256": "f3f56bc462aa06f2aa1686569df38395ba80d4966d330be398fd30a1693b57c5"
+    },
+    {
+      "path": "reports/WP6E_classical_quantum_selection_relational_time.md",
+      "bytes": 9785,
+      "sha256": "9d54a2de0206ee41d8d9c289bccf117c57033488cb18f00956315e69a42f0828"
+    },
+    {
+      "path": "reports/WP6F_gravitational_transfer.md",
+      "bytes": 4989,
+      "sha256": "b752c47bf8b8de5d0d996c090ed3b778552820162285a512850e559fe1f46ad6"
+    },
+    {
+      "path": "reports/WP6G_foundational_synthesis.md",
+      "bytes": 16309,
+      "sha256": "9c76fb5c86b9ae5b275a38c971f4d35ebe50a7bc19df5dae6d7935fff18145b3"
+    }
+  ]
+}

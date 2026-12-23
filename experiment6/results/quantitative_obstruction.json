@@ -1,0 +1,155 @@
+{
+  "exact_expectations": [
+    {
+      "lambda_": 0.0,
+      "epsilon": 0.0,
+      "distance": 1.0,
+      "analytic_distance": 1.0,
+      "a": 1.0,
+      "y_norm": 2.3551386880256624e-16,
+      "cross": 0.0,
+      "cross_bound": 0.0,
+      "quadratic_bound": 1.0,
+      "cyclic_rank": 4,
+      "ambient_dimension": 16
+    },
+    {
+      "lambda_": 0.02,
+      "epsilon": 0.030000000000000006,
+      "distance": 0.9997999799959991,
+      "analytic_distance": 0.999799979995999,
+      "a": 1.0,
+      "y_norm": 0.020000000000000084,
+      "cross": 0.0003999999999999993,
+      "cross_bound": 0.0006000000000000027,
+      "quadratic_bound": 1.000399979995999,
+      "cyclic_rank": 4,
+      "ambient_dimension": 16
+    },
+    {
+      "lambda_": 0.1,
+      "epsilon": 0.14999999999999997,
+      "distance": 0.9949874371066201,
+      "analytic_distance": 0.99498743710662,
+      "a": 1.0000000000000002,
+      "y_norm": 0.10000000000000048,
+      "cross": 0.01000000000000005,
+      "cross_bound": 0.015000000000000069,
+      "quadratic_bound": 1.0099874371066204,
+      "cyclic_rank": 4,
+      "ambient_dimension": 16
+    },
+    {
+      "lambda_": 0.4,
+      "epsilon": 0.6,
+      "distance": 0.9165151389911681,
+      "analytic_distance": 0.916515138991168,
+      "a": 1.0,
+      "y_norm": 0.40000000000000013,
+      "cross": 0.16,
+      "cross_bound": 0.24000000000000007,
+      "quadratic_bound": 1.156515138991168,
+      "cyclic_rank": 4,
+      "ambient_dimension": 16
+    },
+    {
+      "lambda_": 0.8,
+      "epsilon": 1.2,
+      "distance": 0.5999999999999999,
+      "analytic_distance": 0.5999999999999999,
+      "a": 0.9999999999999998,
+      "y_norm": 0.8,
+      "cross": 0.6399999999999999,
+      "cross_bound": 0.96,
+      "quadratic_bound": 1.5599999999999996,
+      "cyclic_rank": 4,
+      "ambient_dimension": 16
+    },
+    {
+      "lambda_": 0.99,
+      "epsilon": 1.4849999999999999,
+      "distance": 0.1410673597966589,
+      "analytic_distance": 0.14106735979665894,
+      "a": 0.9999999999999998,
+      "y_norm": 0.9900000000000002,
+      "cross": 0.9800999999999997,
+      "cross_bound": 1.4701500000000003,
+      "quadratic_bound": 1.6112173597966593,
+      "cyclic_rank": 4,
+      "ambient_dimension": 16
+    }
+  ],
+  "approximate_maps": [
+    {
+      "q": 0.0,
+      "state_error": 0.0,
+      "inner": 1.0,
+      "bimodule_witness": 1.0,
+      "projection_witness": 0.0,
+      "fixing_witness": 1.0
+    },
+    {
+      "q": 0.3,
+      "state_error": 0.0,
+      "inner": 0.7,
+      "bimodule_witness": 0.7,
+      "projection_witness": 0.21,
+      "fixing_witness": 0.7
+    },
+    {
+      "q": 0.8,
+      "state_error": 0.0,
+      "inner": 0.19999999999999996,
+      "bimodule_witness": 0.19999999999999996,
+      "projection_witness": 0.15999999999999992,
+      "fixing_witness": 0.19999999999999996
+    },
+    {
+      "q": 1.0,
+      "state_error": 0.0,
+      "inner": 0.0,
+      "bimodule_witness": 0.0,
+      "projection_witness": 0.0,
+      "fixing_witness": 0.0
+    }
+  ],
+  "conditional_resource_bounds": [
+    {
+      "epsilon": 0.1,
+      "target_norm": 1.0,
+      "vector_error": 0.1,
+      "x_norm": 1.0,
+      "operator_norm_lower": 9.0,
+      "postselection_probability_upper": 0.014938271604938274,
+      "interpretation": "Conditional inequality only; no family saturating it is asserted"
+    },
+    {
+      "epsilon": 0.03,
+      "target_norm": 1.0,
+      "vector_error": 0.1,
+      "x_norm": 1.0,
+      "operator_norm_lower": 30.000000000000004,
+      "postselection_probability_upper": 0.0013444444444444445,
+      "interpretation": "Conditional inequality only; no family saturating it is asserted"
+    },
+    {
+      "epsilon": 0.01,
+      "target_norm": 1.0,
+      "vector_error": 0.1,
+      "x_norm": 1.0,
+      "operator_norm_lower": 90.0,
+      "postselection_probability_upper": 0.00014938271604938272,
+      "interpretation": "Conditional inequality only; no family saturating it is asserted"
+    },
+    {
+      "epsilon": 0.003,
+      "target_norm": 1.0,
+      "vector_error": 0.1,
+      "x_norm": 1.0,
+      "operator_norm_lower": 300.0,
+      "postselection_probability_upper": 1.3444444444444447e-05,
+      "interpretation": "Conditional inequality only; no family saturating it is asserted"
+    }
+  ],
+  "scope": "Finite controls are not common-standard proper inclusions. The fixed-inclusion gap is proved analytically in WP6A."
+}

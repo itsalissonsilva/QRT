@@ -1,0 +1,79 @@
+{
+  "schmidt_preparation": [
+    {
+      "target_B_energy": 0,
+      "operator_norm": 1.5763513110978784,
+      "success_probability": 0.40243336064128077,
+      "preparation_error": 0.0,
+      "no_signal_trace_distance": 5.0306980803327406e-17
+    },
+    {
+      "target_B_energy": 2,
+      "operator_norm": 2.6272521851631305,
+      "success_probability": 0.14487600983086105,
+      "preparation_error": 0.0,
+      "no_signal_trace_distance": 5.0306980803327406e-17
+    },
+    {
+      "target_B_energy": 5,
+      "operator_norm": 5.652946644124361,
+      "success_probability": 0.031293218123465985,
+      "preparation_error": 0.0,
+      "no_signal_trace_distance": 5.0306980803327406e-17
+    },
+    {
+      "target_B_energy": 9,
+      "operator_norm": 15.702629567012115,
+      "success_probability": 0.004055601068801191,
+      "preparation_error": 0.0,
+      "no_signal_trace_distance": 5.0306980803327406e-17
+    }
+  ],
+  "schmidt_weights": [
+    0.40243336064128077,
+    0.24146001638476844,
+    0.14487600983086105,
+    0.08692560589851663,
+    0.05215536353910998,
+    0.031293218123465985,
+    0.01877593087407959,
+    0.011265558524447754,
+    0.006759335114668651,
+    0.004055601068801191
+  ],
+  "recovery": {
+    "eta": 0.7,
+    "reference_state_error": 7.219451441763396e-16,
+    "idempotence_error": 0.24788933338277092,
+    "heisenberg_unital_error": 2.0502600551900073e-15,
+    "superoperator_rank": 4,
+    "quadrature_tail_mass": 2.4323099090395317e-11,
+    "examples": [
+      {
+        "epsilon": 0.04,
+        "entropy_loss": 0.0003543820544509302,
+        "recovered_distance": 0.00836348255578694,
+        "fidelity": 0.9999631708026855,
+        "fidelity_bound": 7.365975105210704e-05,
+        "petz0_distance": 0.00837817977435219
+      },
+      {
+        "epsilon": 0.08,
+        "entropy_loss": 0.0014178198519010365,
+        "recovered_distance": 0.016726965111574253,
+        "fidelity": 0.9998501800441393,
+        "fidelity_bound": 0.00029966235998277256,
+        "petz0_distance": 0.01675635954870432
+      },
+      {
+        "epsilon": 0.16,
+        "entropy_loss": 0.0056865240826172725,
+        "recovered_distance": 0.03345393022314861,
+        "fidelity": 0.9993749745366741,
+        "fidelity_bound": 0.0012504417463382188,
+        "petz0_distance": 0.03351271909740866
+      }
+    ]
+  },
+  "scope": "Type-I Schmidt preparation illustrates resources, not spacetime. Averaged recovery fixes a reference state but is not a projection."
+}
