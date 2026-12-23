@@ -1,0 +1,79 @@
+{
+  "frozen_model_sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5",
+  "comparison": "tau=.8 versus native tau=1 on same hardware; no model revision",
+  "controller_couplings": [
+    0.8353981633974483,
+    0.7353981633974482
+  ],
+  "native_success": [
+    0.5499167083234141,
+    0.4500832916765859
+  ],
+  "comparison_success": [
+    0.38398736158883007,
+    0.3079839711417153
+  ],
+  "native_attempt_prices": [
+    1.8184572042715337,
+    2.221810981418446
+  ],
+  "comparison_attempt_prices": [
+    2.6042523791988503,
+    3.2469222222602667
+  ],
+  "relative_arm_price_ratios": [
+    1.221810981418446,
+    1.2467770974098609
+  ],
+  "post_scalar_calibration_mismatch": 0.04539981348726707,
+  "interpretation": "Service convention is not uniquely selected by autonomous propagation; this does not prove that no other physical principle can select one.",
+  "check_count": 8,
+  "checks": [
+    {
+      "name": "unchanged frozen Hamiltonian parameters",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "both conventions have valid strictly interior success probabilities",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "timing convention changes relative arm price",
+      "passed": true,
+      "evidence": [
+        1.221810981418446,
+        1.2467770974098609
+      ]
+    },
+    {
+      "name": "one scalar calibration cannot preserve both arm prices",
+      "passed": true,
+      "evidence": 0.04539981348726707
+    },
+    {
+      "name": "charging physical attempt time retains the relative-price discrepancy",
+      "passed": true,
+      "evidence": [
+        1.221810981418446,
+        1.2467770974098609
+      ]
+    },
+    {
+      "name": "actual Gibbs reference remains normalized",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "frozen specification bytes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "actual reference cache bytes unchanged",
+      "passed": true,
+      "evidence": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "model": "v1",
+  "path": "FROZEN_MODEL_v1.md",
+  "sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5",
+  "size_bytes": 12938,
+  "frozen_utc": "2026-11-28T20:53:29.771919+00:00",
+  "residual_evaluation_started": false,
+  "substantive_revision_count": 0
+}

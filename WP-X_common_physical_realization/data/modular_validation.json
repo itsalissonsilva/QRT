@@ -1,0 +1,481 @@
+{
+  "checks": [
+    {
+      "name": "frozen specification unchanged",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "arm z=1 success_amplitude_error",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "arm z=1 failure_amplitude_error",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "arm z=1 trace_preservation_error",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "arm z=1 complete_logical_operator_basis_error",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "arm z=-1 success_amplitude_error",
+      "passed": true,
+      "value": 1.5700924586837752e-16
+    },
+    {
+      "name": "arm z=-1 failure_amplitude_error",
+      "passed": true,
+      "value": 1.5700924586837752e-16
+    },
+    {
+      "name": "arm z=-1 trace_preservation_error",
+      "passed": true,
+      "value": 3.1401849173675503e-16
+    },
+    {
+      "name": "arm z=-1 complete_logical_operator_basis_error",
+      "passed": true,
+      "value": 2.3551386880256624e-16
+    },
+    {
+      "name": "all 120 two-mode Wick witnesses are positive",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "parent standard form faithful",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0 geometry restriction consistent",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0 matter restriction consistent",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0 physical trace retained",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0 all accessible blocks faithful",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0 J_delta_J_inverse_error",
+      "passed": true,
+      "value": 2.220446049250313e-16
+    },
+    {
+      "name": "R0 Tomita_S_squared_error",
+      "passed": true,
+      "value": 2.220446049250313e-16
+    },
+    {
+      "name": "R0 complete_matrix_unit_KMS_error",
+      "passed": true,
+      "value": 6.938893903907228e-18
+    },
+    {
+      "name": "R0 Omega_square_error",
+      "passed": true,
+      "value": 1.0087605935044589e-15
+    },
+    {
+      "name": "R0 physical restriction adjoint",
+      "passed": true,
+      "value": 4.4095450055330677e-17
+    },
+    {
+      "name": "R0 accessible algebra embedding multiplicative",
+      "passed": true,
+      "value": 2.3785601175746965e-12
+    },
+    {
+      "name": "R0 joint t=0 exact port localization",
+      "passed": true,
+      "value": 4.6545502022395925e-15
+    },
+    {
+      "name": "R0 joint tested nonzero times fail exact any-port transport",
+      "passed": true,
+      "value": 0.08144134442061335
+    },
+    {
+      "name": "R0 matter t=0 exact port localization",
+      "passed": true,
+      "value": 7.793234915659035e-16
+    },
+    {
+      "name": "R0 matter tested nonzero times fail exact any-port transport",
+      "passed": true,
+      "value": 0.08057376747213452
+    },
+    {
+      "name": "R1 geometry restriction consistent",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1 matter restriction consistent",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1 physical trace retained",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1 all accessible blocks faithful",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1 J_delta_J_inverse_error",
+      "passed": true,
+      "value": 2.220446049250313e-16
+    },
+    {
+      "name": "R1 Tomita_S_squared_error",
+      "passed": true,
+      "value": 2.220446049250313e-16
+    },
+    {
+      "name": "R1 complete_matrix_unit_KMS_error",
+      "passed": true,
+      "value": 6.938893903907228e-18
+    },
+    {
+      "name": "R1 Omega_square_error",
+      "passed": true,
+      "value": 1.0322044867006716e-15
+    },
+    {
+      "name": "R1 physical restriction adjoint",
+      "passed": true,
+      "value": 2.8028670759448284e-17
+    },
+    {
+      "name": "R1 accessible algebra embedding multiplicative",
+      "passed": true,
+      "value": 2.2317870633653085e-12
+    },
+    {
+      "name": "R1 joint t=0 exact port localization",
+      "passed": true,
+      "value": 3.3910432542579854e-15
+    },
+    {
+      "name": "R1 joint tested nonzero times fail exact any-port transport",
+      "passed": true,
+      "value": 0.08144151649495376
+    },
+    {
+      "name": "R1 matter t=0 exact port localization",
+      "passed": true,
+      "value": 9.121777914736243e-16
+    },
+    {
+      "name": "R1 matter tested nonzero times fail exact any-port transport",
+      "passed": true,
+      "value": 0.08042093608942143
+    },
+    {
+      "name": "ports 0-1 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-1 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-2 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-2 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-3 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-3 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-4 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-4 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-5 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-5 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-6 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-6 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-7 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 0-7 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-2 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-2 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-3 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-3 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-4 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-4 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-5 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-5 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-6 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-6 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-7 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 1-7 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-3 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-3 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-4 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-4 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-5 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-5 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-6 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-6 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-7 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 2-7 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-4 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-4 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-5 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-5 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-6 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-6 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-7 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 3-7 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 4-5 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 4-5 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 4-6 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 4-6 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 4-7 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 4-7 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 5-6 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 5-6 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 5-7 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 5-7 finite short-time transfer",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 6-7 minimal path order",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "ports 6-7 finite short-time transfer",
+      "passed": true,
+      "value": null
+    }
+  ],
+  "passed": 95,
+  "total": 95
+}

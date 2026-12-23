@@ -1,0 +1,132 @@
+{
+  "audited_utc": "2026-11-28T21:17:02.613156+00:00",
+  "all_audit_checks_passed": true,
+  "scope": "Archival and stored-reproduction audit; not a rerun or positive realization claim",
+  "prior_baseline_sha256": "ca003c3c277e309913dfd3adb985cb4651ba987b3d0893aa360bda8cb826b8dc",
+  "prior_file_count": 1567,
+  "prior_total_bytes": 116455115,
+  "prior_unchanged": true,
+  "missing_prior_files": [],
+  "modified_prior_files": [],
+  "new_files_outside_WPX_under_same_exclusions": [],
+  "baseline_excluded_directory_names": [
+    ".agents",
+    ".aws",
+    ".codex",
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "WP-X_common_physical_realization",
+    "__pycache__",
+    "node_modules",
+    "venv"
+  ],
+  "current_file_symlinks": [],
+  "frozen_model_unchanged": true,
+  "reference_cache_unchanged": true,
+  "request_matches_attachment": true,
+  "data_use_frozen_model": true,
+  "substantive_model_revisions": 0,
+  "reproductions": {
+    "geometry_reproduction.json": {
+      "count": 553,
+      "distinct_names": 553,
+      "all_passed": true,
+      "expected_count_matches": true,
+      "data_sha256": "16d89fe30024c6d49e8ae3f3fb7f4e19d09e2848ec08a833178031c88668e936"
+    },
+    "modular_validation.json": {
+      "count": 95,
+      "distinct_names": 95,
+      "all_passed": true,
+      "expected_count_matches": true,
+      "data_sha256": "35cc34a7ba461cffd55e1104b1e35f64e2415101222ec79208b3293f7ab5ce79"
+    },
+    "statistics_diagnostics.json": {
+      "count": 95,
+      "distinct_names": 95,
+      "all_passed": true,
+      "expected_count_matches": true,
+      "data_sha256": "ad6c849c212a5c0d020ad017b0243af67013cd8b64155117738cb5a7141a270b"
+    },
+    "flat_ball_benchmark.json": {
+      "count": 33,
+      "distinct_names": 33,
+      "all_passed": true,
+      "expected_count_matches": true,
+      "data_sha256": "5ad3927d87a2acf5a6622b46671c91b0aee060b40ff692bd63d53f3632a088c4"
+    },
+    "protocol_control.json": {
+      "count": 8,
+      "distinct_names": 8,
+      "all_passed": true,
+      "expected_count_matches": true,
+      "data_sha256": "d994f21cc699f218a1ed3ec35a40d77a7559e24bf0f1845fd12bc0e488fc4d7a"
+    }
+  },
+  "total_recorded_assertions": 784,
+  "geometry_assertion_kinds": {
+    "provenance": 1,
+    "exact": 68,
+    "numerical": 484
+  },
+  "recorded_source_hashes_match": {
+    "reproduce_geometry.py": true,
+    "geometry.py": true,
+    "reproduce_statistics.py": true,
+    "reproduce_flat_ball.py": true
+  },
+  "python_files_parsed": [
+    "code/common_model.py",
+    "code/final_audit.py",
+    "code/geometry.py",
+    "code/prepare_model.py",
+    "code/reproduce_flat_ball.py",
+    "code/reproduce_geometry.py",
+    "code/reproduce_modular.py",
+    "code/reproduce_protocol_control.py",
+    "code/reproduce_statistics.py"
+  ],
+  "python_syntax_errors": [],
+  "local_markdown_links_checked": 127,
+  "broken_local_links": [],
+  "unexpected_control_characters": [],
+  "six_principal_reports_exist": true,
+  "final_question_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "mandatory_control_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ]
+}

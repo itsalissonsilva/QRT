@@ -1,0 +1,4697 @@
+{
+  "frozen_model_sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5",
+  "beta": 0.8,
+  "parent_dimension": 512,
+  "reference": "actual exp(-beta H_total) on N_M=1",
+  "parent_standard_form": {
+    "block_dimensions": [
+      512
+    ],
+    "standard_hilbert_dimension": 262144,
+    "matrix_units_exhaustively_covered": 262144,
+    "minimum_state_eigenvalue": 6.183717194498955e-05,
+    "trace": 1.0,
+    "delta_positive": true,
+    "delta_maximum": 228.33767440423065,
+    "J_delta_J_inverse_error": 2.220446049250313e-16,
+    "Tomita_S_squared_error": 2.220446049250313e-16,
+    "complete_matrix_unit_KMS_error": 1.734723475976807e-18,
+    "Omega_square_error": 3.960198860495298e-16,
+    "interpretation": "Separate regional HS standard representations; no common-standard inclusion inferred."
+  },
+  "full_CAR_nonGaussian_witnesses": [
+    {
+      "modes": [
+        0,
+        1
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004071300189798331
+    },
+    {
+      "modes": [
+        0,
+        2
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003263485867093898
+    },
+    {
+      "modes": [
+        0,
+        3
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004067604577961358
+    },
+    {
+      "modes": [
+        0,
+        4
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003002467305544063
+    },
+    {
+      "modes": [
+        0,
+        5
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033582717562696067
+    },
+    {
+      "modes": [
+        0,
+        6
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.00300088849329719
+    },
+    {
+      "modes": [
+        0,
+        7
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033559374864204307
+    },
+    {
+      "modes": [
+        0,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.00299775179708105
+    },
+    {
+      "modes": [
+        0,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033513032292941157
+    },
+    {
+      "modes": [
+        0,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003003089507701834
+    },
+    {
+      "modes": [
+        0,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0045685586162823874
+    },
+    {
+      "modes": [
+        0,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030007444371689734
+    },
+    {
+      "modes": [
+        0,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004564521197706116
+    },
+    {
+      "modes": [
+        0,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003001529873001095
+    },
+    {
+      "modes": [
+        0,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0045658734178899785
+    },
+    {
+      "modes": [
+        1,
+        2
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.00406760457796136
+    },
+    {
+      "modes": [
+        1,
+        3
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0032634858670938936
+    },
+    {
+      "modes": [
+        1,
+        4
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033582717562696054
+    },
+    {
+      "modes": [
+        1,
+        5
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030024673055440627
+    },
+    {
+      "modes": [
+        1,
+        6
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033559374864204285
+    },
+    {
+      "modes": [
+        1,
+        7
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003000888493297192
+    },
+    {
+      "modes": [
+        1,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033513032292941123
+    },
+    {
+      "modes": [
+        1,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002997751797081052
+    },
+    {
+      "modes": [
+        1,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004568558616282384
+    },
+    {
+      "modes": [
+        1,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030030895077018368
+    },
+    {
+      "modes": [
+        1,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004564521197706115
+    },
+    {
+      "modes": [
+        1,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003000744437168973
+    },
+    {
+      "modes": [
+        1,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004565873417889977
+    },
+    {
+      "modes": [
+        1,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003001529873001096
+    },
+    {
+      "modes": [
+        2,
+        3
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004063912320715357
+    },
+    {
+      "modes": [
+        2,
+        4
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030001410386598162
+    },
+    {
+      "modes": [
+        2,
+        5
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003355223376568859
+    },
+    {
+      "modes": [
+        2,
+        6
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002998562812096747
+    },
+    {
+      "modes": [
+        2,
+        7
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003352891225589548
+    },
+    {
+      "modes": [
+        2,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0029954272832313357
+    },
+    {
+      "modes": [
+        2,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033482611750838935
+    },
+    {
+      "modes": [
+        2,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003002122609808801
+    },
+    {
+      "modes": [
+        2,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004564411631655086
+    },
+    {
+      "modes": [
+        2,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0029997777687532567
+    },
+    {
+      "modes": [
+        2,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004560377877935539
+    },
+    {
+      "modes": [
+        2,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030005631276875454
+    },
+    {
+      "modes": [
+        2,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004561728870678367
+    },
+    {
+      "modes": [
+        3,
+        4
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033552233765688565
+    },
+    {
+      "modes": [
+        3,
+        5
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030001410386598145
+    },
+    {
+      "modes": [
+        3,
+        6
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003352891225589544
+    },
+    {
+      "modes": [
+        3,
+        7
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002998562812096746
+    },
+    {
+      "modes": [
+        3,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0033482611750838887
+    },
+    {
+      "modes": [
+        3,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0029954272832313357
+    },
+    {
+      "modes": [
+        3,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.00456441163165508
+    },
+    {
+      "modes": [
+        3,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030021226098088
+    },
+    {
+      "modes": [
+        3,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004560377877935537
+    },
+    {
+      "modes": [
+        3,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002999777768753256
+    },
+    {
+      "modes": [
+        3,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004561728870678363
+    },
+    {
+      "modes": [
+        3,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0030005631276875428
+    },
+    {
+      "modes": [
+        4,
+        5
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0027701197807073995
+    },
+    {
+      "modes": [
+        4,
+        6
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026649169809726545
+    },
+    {
+      "modes": [
+        4,
+        7
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0027681943239391557
+    },
+    {
+      "modes": [
+        4,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002661528981314135
+    },
+    {
+      "modes": [
+        4,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002764371688885717
+    },
+    {
+      "modes": [
+        4,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026048213505363476
+    },
+    {
+      "modes": [
+        4,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037684426725319103
+    },
+    {
+      "modes": [
+        4,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0036522445704909585
+    },
+    {
+      "modes": [
+        4,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037651123485221735
+    },
+    {
+      "modes": [
+        4,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002603115750994314
+    },
+    {
+      "modes": [
+        4,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037662277472007336
+    },
+    {
+      "modes": [
+        5,
+        6
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002768194323939155
+    },
+    {
+      "modes": [
+        5,
+        7
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026649169809726562
+    },
+    {
+      "modes": [
+        5,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0027643716888857152
+    },
+    {
+      "modes": [
+        5,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026615289813141374
+    },
+    {
+      "modes": [
+        5,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037684426725319085
+    },
+    {
+      "modes": [
+        5,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002604821350536349
+    },
+    {
+      "modes": [
+        5,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003765112348522174
+    },
+    {
+      "modes": [
+        5,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0036522445704909594
+    },
+    {
+      "modes": [
+        5,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003766227747200733
+    },
+    {
+      "modes": [
+        5,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026031157509943162
+    },
+    {
+      "modes": [
+        6,
+        7
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0027662702055187296
+    },
+    {
+      "modes": [
+        6,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026598253921889746
+    },
+    {
+      "modes": [
+        6,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002762450227505101
+    },
+    {
+      "modes": [
+        6,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026047780061808365
+    },
+    {
+      "modes": [
+        6,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037658233007992854
+    },
+    {
+      "modes": [
+        6,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026022141802270215
+    },
+    {
+      "modes": [
+        6,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003762495291633459
+    },
+    {
+      "modes": [
+        6,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0036508974727146636
+    },
+    {
+      "modes": [
+        6,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003763609915019936
+    },
+    {
+      "modes": [
+        7,
+        8
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0027624502275051003
+    },
+    {
+      "modes": [
+        7,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026598253921889786
+    },
+    {
+      "modes": [
+        7,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037658233007992854
+    },
+    {
+      "modes": [
+        7,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026047780061808396
+    },
+    {
+      "modes": [
+        7,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037624952916334607
+    },
+    {
+      "modes": [
+        7,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026022141802270224
+    },
+    {
+      "modes": [
+        7,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003763609915019937
+    },
+    {
+      "modes": [
+        7,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003650897472714667
+    },
+    {
+      "modes": [
+        8,
+        9
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002758635524548115
+    },
+    {
+      "modes": [
+        8,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003648219153763243
+    },
+    {
+      "modes": [
+        8,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037606230270937134
+    },
+    {
+      "modes": [
+        8,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002602122222925006
+    },
+    {
+      "modes": [
+        8,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003757299613618437
+    },
+    {
+      "modes": [
+        8,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.002602980447892542
+    },
+    {
+      "modes": [
+        8,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003758412697807181
+    },
+    {
+      "modes": [
+        9,
+        10
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0037606230270937143
+    },
+    {
+      "modes": [
+        9,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003648219153763249
+    },
+    {
+      "modes": [
+        9,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.00375729961361844
+    },
+    {
+      "modes": [
+        9,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026021222229250093
+    },
+    {
+      "modes": [
+        9,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.003758412697807183
+    },
+    {
+      "modes": [
+        9,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0026029804478925446
+    },
+    {
+      "modes": [
+        10,
+        11
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005126550943776489
+    },
+    {
+      "modes": [
+        10,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004270954120164214
+    },
+    {
+      "modes": [
+        10,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005122020404989301
+    },
+    {
+      "modes": [
+        10,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004271419586471104
+    },
+    {
+      "modes": [
+        10,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005123537781965721
+    },
+    {
+      "modes": [
+        11,
+        12
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005122020404989304
+    },
+    {
+      "modes": [
+        11,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0042709541201642175
+    },
+    {
+      "modes": [
+        11,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005123537781965723
+    },
+    {
+      "modes": [
+        11,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.00427141958647111
+    },
+    {
+      "modes": [
+        12,
+        13
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005117493870021045
+    },
+    {
+      "modes": [
+        12,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.004270029878362637
+    },
+    {
+      "modes": [
+        12,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005119009906030541
+    },
+    {
+      "modes": [
+        13,
+        14
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.00511900990603054
+    },
+    {
+      "modes": [
+        13,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.0042700298783626385
+    },
+    {
+      "modes": [
+        14,
+        15
+      ],
+      "actual_pair_occupation": 0.0,
+      "Gaussian_Wick_prediction": 0.005120526391159321
+    }
+  ],
+  "arm_channels": [
+    {
+      "z": 1,
+      "coupling": 0.8353981633974483,
+      "success_probability": 0.5499167083234141,
+      "expected_attempt_price": 1.8184572042715337,
+      "success_amplitude_error": 0.0,
+      "failure_amplitude_error": 0.0,
+      "trace_preservation_error": 0.0,
+      "complete_logical_operator_basis_error": 0.0
+    },
+    {
+      "z": -1,
+      "coupling": 0.7353981633974482,
+      "success_probability": 0.4500832916765859,
+      "expected_attempt_price": 2.221810981418446,
+      "success_amplitude_error": 1.5700924586837752e-16,
+      "failure_amplitude_error": 1.5700924586837752e-16,
+      "trace_preservation_error": 3.1401849173675503e-16,
+      "complete_logical_operator_basis_error": 2.3551386880256624e-16
+    }
+  ],
+  "regions": {
+    "R0": {
+      "controllers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ports": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "vacuum_probability": 0.39123445768817855,
+      "local_particle_probability": 0.6087655423118215,
+      "vacuum_modular_potential": 0.9384482626754723,
+      "joint_standard_form": {
+        "block_dimensions": [
+          16,
+          160
+        ],
+        "standard_hilbert_dimension": 25856,
+        "matrix_units_exhaustively_covered": 25856,
+        "minimum_state_eigenvalue": 0.0005386598319494279,
+        "trace": 1.0,
+        "delta_positive": true,
+        "delta_maximum": 30.040072940866285,
+        "J_delta_J_inverse_error": 2.220446049250313e-16,
+        "Tomita_S_squared_error": 2.220446049250313e-16,
+        "complete_matrix_unit_KMS_error": 6.938893903907228e-18,
+        "Omega_square_error": 1.0087605935044589e-15,
+        "interpretation": "Separate regional HS standard representations; no common-standard inclusion inferred."
+      },
+      "matter_standard_form": {
+        "block_dimensions": [
+          1,
+          10
+        ],
+        "standard_hilbert_dimension": 101,
+        "matrix_units_exhaustively_covered": 101,
+        "minimum_state_eigenvalue": 0.015717231155960843,
+        "trace": 0.9999999999999998,
+        "delta_positive": true,
+        "delta_maximum": 10.935183956923868,
+        "J_delta_J_inverse_error": 2.220446049250313e-16,
+        "Tomita_S_squared_error": 2.220446049250313e-16,
+        "complete_matrix_unit_KMS_error": 6.938893903907228e-18,
+        "Omega_square_error": 2.6824038604256407e-16,
+        "interpretation": "Separate regional HS standard representations; no common-standard inclusion inferred."
+      },
+      "joint_port_flow": {
+        "rows": [
+          {
+            "time": 0.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 4.528965083607484e-15,
+              "maximum_basis_residual": 7.367832441081866e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 4.528965083607484e-15,
+                "maximum_basis_residual": 7.367832441081866e-15
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 4.492999725207219e-15,
+              "maximum_basis_residual": 7.375958184467354e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 4.492999725207219e-15,
+                "maximum_basis_residual": 7.375958184467354e-15
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 4.579996076925112e-15,
+              "maximum_basis_residual": 7.356795303277137e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 4.579996076925112e-15,
+                "maximum_basis_residual": 7.356795303277137e-15
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 4.563782753813911e-15,
+              "maximum_basis_residual": 7.379366688106866e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 4.563782753813911e-15,
+                "maximum_basis_residual": 7.379366688106866e-15
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 4.6545502022395925e-15,
+              "maximum_basis_residual": 7.258753975228224e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888893,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 4.6545502022395925e-15,
+                "maximum_basis_residual": 7.258753975228224e-15
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.08734902305890115,
+              "maximum_basis_residual": 0.09506149663807027
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.08734902305890115,
+                "maximum_basis_residual": 0.09506149663807027
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889511754217697,
+                "maximum_basis_residual": 0.9999994595090347
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8889046464457776,
+                "maximum_basis_residual": 0.9999999657774236
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8889046464457615,
+                "maximum_basis_residual": 0.9999999657774236
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890666411617002,
+                "maximum_basis_residual": 0.9999954837849907
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.08734902303426645,
+              "maximum_basis_residual": 0.09506149661124744
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889511754217693,
+                "maximum_basis_residual": 0.9999994595090345
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.08734902303426645,
+                "maximum_basis_residual": 0.09506149661124744
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8889046464457593,
+                "maximum_basis_residual": 0.9999999657774233
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8889046464457435,
+                "maximum_basis_residual": 0.9999999657774237
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890666411615878,
+                "maximum_basis_residual": 0.9999954837849997
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 0.08144134444389778,
+              "maximum_basis_residual": 0.0886313445438864
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889046464457793,
+                "maximum_basis_residual": 0.9999999657774241
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889046464457614,
+                "maximum_basis_residual": 0.9999999657774243
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.08144134444389778,
+                "maximum_basis_residual": 0.0886313445438864
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888892286299527,
+                "maximum_basis_residual": 0.9999999999840639
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890914745572764,
+                "maximum_basis_residual": 0.9999940889800836
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.08144134442061335,
+              "maximum_basis_residual": 0.08863134451853961
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889046464457637,
+                "maximum_basis_residual": 0.9999999657774248
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.888904646445746,
+                "maximum_basis_residual": 0.999999965777425
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.888889228629953,
+                "maximum_basis_residual": 0.9999999999840644
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.08144134442061335,
+                "maximum_basis_residual": 0.08863134451853961
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890914745571801,
+                "maximum_basis_residual": 0.9999940889800931
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 0.14649150088142432,
+              "maximum_basis_residual": 0.15944727862103011
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8890666411617004,
+                "maximum_basis_residual": 0.9999954837849918
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8890666411615886,
+                "maximum_basis_residual": 0.9999954837850009
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8890914745572708,
+                "maximum_basis_residual": 0.9999940889800842
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.889091474557174,
+                "maximum_basis_residual": 0.9999940889800932
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.14649150088142432,
+                "maximum_basis_residual": 0.15944727862103011
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.41291713487056303,
+              "maximum_basis_residual": 0.4501738670627947
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.41291713487056303,
+                "maximum_basis_residual": 0.4501738670627947
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8900953966296419,
+                "maximum_basis_residual": 0.9996789833691976
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8893183271191307,
+                "maximum_basis_residual": 0.9999711299826622
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8893183271188115,
+                "maximum_basis_residual": 0.9999711299827455
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8906799401179426,
+                "maximum_basis_residual": 0.9977173472315625
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.41291713478819675,
+              "maximum_basis_residual": 0.4501738669717023
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.890095396629579,
+                "maximum_basis_residual": 0.9996789833691974
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.41291713478819675,
+                "maximum_basis_residual": 0.4501738669717023
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8893183271187765,
+                "maximum_basis_residual": 0.9999711299827905
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8893183271184578,
+                "maximum_basis_residual": 0.9999711299828742
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8906799401185529,
+                "maximum_basis_residual": 0.9977173472343193
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 0.3863253047610746,
+              "maximum_basis_residual": 0.4210755968232367
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8893183271197344,
+                "maximum_basis_residual": 0.9999711299826616
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893183271193993,
+                "maximum_basis_residual": 0.9999711299827895
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.3863253047610746,
+                "maximum_basis_residual": 0.4210755968232367
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8890309221827265,
+                "maximum_basis_residual": 0.9999971062991518
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8905763662683692,
+                "maximum_basis_residual": 0.9970937539977593
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.3863253046833806,
+              "maximum_basis_residual": 0.42107559673830225
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.889318327119414,
+                "maximum_basis_residual": 0.9999711299827454
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893183271190791,
+                "maximum_basis_residual": 0.9999711299828734
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8890309221827265,
+                "maximum_basis_residual": 0.9999971062991525
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.3863253046833806,
+                "maximum_basis_residual": 0.42107559673830225
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8905763662681672,
+                "maximum_basis_residual": 0.9970937539991278
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 0.6392721229359349,
+              "maximum_basis_residual": 0.69943062339848
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8906799401152987,
+                "maximum_basis_residual": 0.9977173472315634
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8906799401159968,
+                "maximum_basis_residual": 0.9977173472343198
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8905763662636301,
+                "maximum_basis_residual": 0.9970937539977613
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.89057636626344,
+                "maximum_basis_residual": 0.997093753999129
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.6392721229359349,
+                "maximum_basis_residual": 0.69943062339848
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.700425051396985,
+              "maximum_basis_residual": 0.7677299578894636
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.700425051396985,
+                "maximum_basis_residual": 0.7677299578894636
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8901683288251547,
+                "maximum_basis_residual": 0.9957310460803712
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8904927896494609,
+                "maximum_basis_residual": 0.9992038798127394
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8904927896454474,
+                "maximum_basis_residual": 0.9992038798087824
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8819974299892548,
+                "maximum_basis_residual": 0.9815564221665863
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.7004250511640717,
+              "maximum_basis_residual": 0.76772995765542
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.890168328823922,
+                "maximum_basis_residual": 0.9957310460803708
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.7004250511640717,
+                "maximum_basis_residual": 0.76772995765542
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8904927896483081,
+                "maximum_basis_residual": 0.9992038798123007
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8904927896442947,
+                "maximum_basis_residual": 0.9992038798083438
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.881997429896653,
+                "maximum_basis_residual": 0.9815564220692331
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 0.6636332890445187,
+              "maximum_basis_residual": 0.7265970273696212
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8904927897042978,
+                "maximum_basis_residual": 0.9992038798127393
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8904927897036335,
+                "maximum_basis_residual": 0.9992038798123005
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.6636332890445187,
+                "maximum_basis_residual": 0.7265970273696212
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.890288859531102,
+                "maximum_basis_residual": 0.9995013209055416
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8800539120265637,
+                "maximum_basis_residual": 0.9787675923547673
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.6636332887016704,
+              "maximum_basis_residual": 0.7265970270344362
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8904927897002307,
+                "maximum_basis_residual": 0.9992038798087832
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8904927896995667,
+                "maximum_basis_residual": 0.9992038798083445
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8902888595311039,
+                "maximum_basis_residual": 0.999501320905543
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.6636332887016704,
+                "maximum_basis_residual": 0.7265970270344362
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.880053911841117,
+                "maximum_basis_residual": 0.9787675921591226
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 0.8787643960868099,
+              "maximum_basis_residual": 0.9769316004648394
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8819974299730573,
+                "maximum_basis_residual": 0.9815564221665861
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8819974298794059,
+                "maximum_basis_residual": 0.981556422069233
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8800539119481285,
+                "maximum_basis_residual": 0.9787675923547677
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8800539117622842,
+                "maximum_basis_residual": 0.9787675921591215
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8787643960868099,
+                "maximum_basis_residual": 0.9769316004648394
+              }
+            ],
+            "complete_port_basis_size": 5
+          }
+        ],
+        "target_algebra": "all regional controller operators tensor one physical matter-port algebra",
+        "conclusion": "Finite exact single-port transport diagnostic only; not a general spacetime no-go."
+      },
+      "matter_port_flow": {
+        "rows": [
+          {
+            "time": 0.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 6.061085560969666e-16,
+              "maximum_basis_residual": 8.693897751616096e-16
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 6.061085560969666e-16,
+                "maximum_basis_residual": 8.693897751616096e-16
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999994
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999994
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999994
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999994
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 6.601654260041033e-16,
+              "maximum_basis_residual": 8.018152832773286e-16
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000004
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 6.601654260041033e-16,
+                "maximum_basis_residual": 8.018152832773286e-16
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000004
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000004
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000004
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 5.334791388592336e-16,
+              "maximum_basis_residual": 8.750943162648403e-16
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 5.334791388592336e-16,
+                "maximum_basis_residual": 8.750943162648403e-16
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 7.793234915659035e-16,
+              "maximum_basis_residual": 7.83735150996576e-16
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 7.793234915659035e-16,
+                "maximum_basis_residual": 7.83735150996576e-16
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 4.84358918347564e-16,
+              "maximum_basis_residual": 9.663365867704378e-16
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999999
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999999
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999999
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999999
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 4.84358918347564e-16,
+                "maximum_basis_residual": 9.663365867704378e-16
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.08672470620227236,
+              "maximum_basis_residual": 0.09438186289222417
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.08672470620227236,
+                "maximum_basis_residual": 0.09438186289222417
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.888949766820126,
+                "maximum_basis_residual": 0.99999949542254
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8889042040462041,
+                "maximum_basis_residual": 0.9999999684654598
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8889041765291689,
+                "maximum_basis_residual": 0.9999999685789119
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890651881628376,
+                "maximum_basis_residual": 0.9999956264528376
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.08665677215382817,
+              "maximum_basis_residual": 0.09430792008778367
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889497668201269,
+                "maximum_basis_residual": 0.999999495422541
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.08665677215382817,
+                "maximum_basis_residual": 0.09430792008778367
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8889041731543607,
+                "maximum_basis_residual": 0.9999999685928131
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.888904145692719,
+                "maximum_basis_residual": 0.9999999687058071
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890648398929127,
+                "maximum_basis_residual": 0.9999956441597003
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 0.08065051985786642,
+              "maximum_basis_residual": 0.0877705132014984
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889042040462044,
+                "maximum_basis_residual": 0.9999999684654601
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889041731543601,
+                "maximum_basis_residual": 0.9999999685928125
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.08065051985786642,
+                "maximum_basis_residual": 0.0877705132014984
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888892126042472,
+                "maximum_basis_residual": 0.9999999999859684
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890880432085901,
+                "maximum_basis_residual": 0.9999943813028648
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.08057376747213452,
+              "maximum_basis_residual": 0.08768697454151114
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889041765291695,
+                "maximum_basis_residual": 0.9999999685789127
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889041456927189,
+                "maximum_basis_residual": 0.9999999687058069
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8888892126042476,
+                "maximum_basis_residual": 0.999999999985969
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.08057376747213452,
+                "maximum_basis_residual": 0.08768697454151114
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8890876707530264,
+                "maximum_basis_residual": 0.9999944029163498
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 0.14542732837403896,
+              "maximum_basis_residual": 0.15828840840298106
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.889065188162838,
+                "maximum_basis_residual": 0.9999956264528379
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8890648398929121,
+                "maximum_basis_residual": 0.9999956441596995
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8890880432085901,
+                "maximum_basis_residual": 0.9999943813028648
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8890876707530261,
+                "maximum_basis_residual": 0.9999944029163493
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.14542732837403896,
+                "maximum_basis_residual": 0.15828840840298106
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.41055176609632865,
+              "maximum_basis_residual": 0.4475727380235904
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.41055176609632865,
+                "maximum_basis_residual": 0.4475727380235904
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8900835050719687,
+                "maximum_basis_residual": 0.9996987110825828
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8893085610418067,
+                "maximum_basis_residual": 0.9999732728942946
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8893078334888509,
+                "maximum_basis_residual": 0.9999733718602315
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8907146042291172,
+                "maximum_basis_residual": 0.9977798869288551
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.41025130977917323,
+              "maximum_basis_residual": 0.4472438646353459
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8900835050719698,
+                "maximum_basis_residual": 0.9996987110825841
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.41025130977917323,
+                "maximum_basis_residual": 0.4472438646353459
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8893077666507881,
+                "maximum_basis_residual": 0.9999733809414556
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8893070403675173,
+                "maximum_basis_residual": 0.9999734795072779
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8907154337459535,
+                "maximum_basis_residual": 0.9977888863505502
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 0.383147477046599,
+              "maximum_basis_residual": 0.41759002874681594
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8893085610418071,
+                "maximum_basis_residual": 0.9999732728942952
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893077666507875,
+                "maximum_basis_residual": 0.9999733809414549
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.383147477046599,
+                "maximum_basis_residual": 0.41759002874681594
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8890254491684079,
+                "maximum_basis_residual": 0.9999974060080881
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8906342895683866,
+                "maximum_basis_residual": 0.9972225712594434
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.382807715015944,
+              "maximum_basis_residual": 0.4172184630669717
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8893078334888517,
+                "maximum_basis_residual": 0.9999733718602324
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893070403675171,
+                "maximum_basis_residual": 0.9999734795072777
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8890254491684081,
+                "maximum_basis_residual": 0.9999974060080884
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.382807715015944,
+                "maximum_basis_residual": 0.4172184630669717
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8906363136864761,
+                "maximum_basis_residual": 0.997233286038324
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 0.6361182303072962,
+              "maximum_basis_residual": 0.6959149394081893
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8907146042291177,
+                "maximum_basis_residual": 0.9977798869288558
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.890715433745953,
+                "maximum_basis_residual": 0.9977888863505495
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8906342895683867,
+                "maximum_basis_residual": 0.9972225712594435
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8906363136864758,
+                "maximum_basis_residual": 0.9972332860383235
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.6361182303072962,
+                "maximum_basis_residual": 0.6959149394081893
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.6989756056321993,
+              "maximum_basis_residual": 0.7660107364065472
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.6989756056321993,
+                "maximum_basis_residual": 0.7660107364065472
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8902881640679016,
+                "maximum_basis_residual": 0.9959278110238636
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8904937816939058,
+                "maximum_basis_residual": 0.9992534983342432
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8904921236432746,
+                "maximum_basis_residual": 0.999256402895415
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8822470479311422,
+                "maximum_basis_residual": 0.9818172141236424
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.6985699197666505,
+              "maximum_basis_residual": 0.7655561288977312
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8902881640679028,
+                "maximum_basis_residual": 0.9959278110238651
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.6985699197666505,
+                "maximum_basis_residual": 0.7655561288977312
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8904920551894676,
+                "maximum_basis_residual": 0.99925652247605
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.890490394571291,
+                "maximum_basis_residual": 0.9992594152655631
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8822977031832168,
+                "maximum_basis_residual": 0.9818915508820387
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 2,
+            "best_target": {
+              "target_port": 2,
+              "rms_complete_basis_residual": 0.6606809323254984,
+              "maximum_basis_residual": 0.7232322085119308
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8904937816939064,
+                "maximum_basis_residual": 0.9992534983342437
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8904920551894668,
+                "maximum_basis_residual": 0.9992565224760492
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.6606809323254984,
+                "maximum_basis_residual": 0.7232322085119308
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8902682781771807,
+                "maximum_basis_residual": 0.9995478205174798
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.880545463325372,
+                "maximum_basis_residual": 0.9793566714401235
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.6602163447763592,
+              "maximum_basis_residual": 0.7227147247656716
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8904921236432757,
+                "maximum_basis_residual": 0.9992564028954162
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.890490394571291,
+                "maximum_basis_residual": 0.9992594152655628
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8902682781771811,
+                "maximum_basis_residual": 0.9995478205174805
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.6602163447763592,
+                "maximum_basis_residual": 0.7227147247656716
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.8806019742171747,
+                "maximum_basis_residual": 0.9794373491309422
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 5,
+            "best_target": {
+              "target_port": 5,
+              "rms_complete_basis_residual": 0.878306376436992,
+              "maximum_basis_residual": 0.9762073837635376
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8822470479311428,
+                "maximum_basis_residual": 0.9818172141236431
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8822977031832161,
+                "maximum_basis_residual": 0.9818915508820381
+              },
+              {
+                "target_port": 2,
+                "rms_complete_basis_residual": 0.8805454633253721,
+                "maximum_basis_residual": 0.9793566714401235
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8806019742171741,
+                "maximum_basis_residual": 0.9794373491309416
+              },
+              {
+                "target_port": 5,
+                "rms_complete_basis_residual": 0.878306376436992,
+                "maximum_basis_residual": 0.9762073837635376
+              }
+            ],
+            "complete_port_basis_size": 5
+          }
+        ],
+        "target_algebra": "all regional controller operators tensor one physical matter-port algebra",
+        "conclusion": "Finite exact single-port transport diagnostic only; not a general spacetime no-go."
+      }
+    },
+    "R1": {
+      "controllers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "ports": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "vacuum_probability": 0.3915794352058849,
+      "local_particle_probability": 0.6084205647941152,
+      "vacuum_modular_potential": 0.9375668845007358,
+      "joint_standard_form": {
+        "block_dimensions": [
+          16,
+          160
+        ],
+        "standard_hilbert_dimension": 25856,
+        "matrix_units_exhaustively_covered": 25856,
+        "minimum_state_eigenvalue": 0.0005107994112039006,
+        "trace": 1.0,
+        "delta_positive": true,
+        "delta_maximum": 32.867736187570955,
+        "J_delta_J_inverse_error": 2.220446049250313e-16,
+        "Tomita_S_squared_error": 2.220446049250313e-16,
+        "complete_matrix_unit_KMS_error": 6.938893903907228e-18,
+        "Omega_square_error": 1.0322044867006716e-15,
+        "interpretation": "Separate regional HS standard representations; no common-standard inclusion inferred."
+      },
+      "matter_standard_form": {
+        "block_dimensions": [
+          1,
+          10
+        ],
+        "standard_hilbert_dimension": 101,
+        "matrix_units_exhaustively_covered": 101,
+        "minimum_state_eigenvalue": 0.015729190083643523,
+        "trace": 1.0,
+        "delta_positive": true,
+        "delta_maximum": 10.916848596736854,
+        "J_delta_J_inverse_error": 2.220446049250313e-16,
+        "Tomita_S_squared_error": 2.220446049250313e-16,
+        "complete_matrix_unit_KMS_error": 6.938893903907228e-18,
+        "Omega_square_error": 2.77686819446521e-16,
+        "interpretation": "Separate regional HS standard representations; no common-standard inclusion inferred."
+      },
+      "joint_port_flow": {
+        "rows": [
+          {
+            "time": 0.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 3.364304596009768e-15,
+              "maximum_basis_residual": 5.907422963084528e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 3.364304596009768e-15,
+                "maximum_basis_residual": 5.907422963084528e-15
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 0.9999999999999999
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 0.9999999999999999
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 0.9999999999999999
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 0.9999999999999999
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 3.3590628285486743e-15,
+              "maximum_basis_residual": 5.893164490876221e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888892,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 3.3590628285486743e-15,
+                "maximum_basis_residual": 5.893164490876221e-15
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 3.3910432542579854e-15,
+              "maximum_basis_residual": 5.880572690496182e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 3.3910432542579854e-15,
+                "maximum_basis_residual": 5.880572690496182e-15
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8888888888888888,
+                "maximum_basis_residual": 1.0
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 3.3559847315588587e-15,
+              "maximum_basis_residual": 5.866993196950671e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888891,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0000000000000002
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 3.3559847315588587e-15,
+                "maximum_basis_residual": 5.866993196950671e-15
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0000000000000002
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 3.153433986534991e-15,
+              "maximum_basis_residual": 6.044626469158308e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888893,
+                "maximum_basis_residual": 1.0000000000000004
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888893,
+                "maximum_basis_residual": 1.0000000000000004
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888893,
+                "maximum_basis_residual": 1.0000000000000004
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888893,
+                "maximum_basis_residual": 1.0000000000000004
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 3.153433986534991e-15,
+                "maximum_basis_residual": 6.044626469158308e-15
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.08735274040564242,
+              "maximum_basis_residual": 0.09506554280134166
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.08735274040564242,
+                "maximum_basis_residual": 0.09506554280134166
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889512077394958,
+                "maximum_basis_residual": 0.9999994589448049
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8889046546843455,
+                "maximum_basis_residual": 0.9999999657416111
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8889046546843098,
+                "maximum_basis_residual": 0.999999965741611
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890666166348364,
+                "maximum_basis_residual": 0.9999954850656947
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.0873527403809894,
+              "maximum_basis_residual": 0.09506554277449886
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.888951207739496,
+                "maximum_basis_residual": 0.9999994589448054
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.0873527403809894,
+                "maximum_basis_residual": 0.09506554277449886
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8889046546843276,
+                "maximum_basis_residual": 0.9999999657416112
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8889046546842921,
+                "maximum_basis_residual": 0.9999999657416115
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890666166347245,
+                "maximum_basis_residual": 0.9999954850657042
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.08144151654486444,
+              "maximum_basis_residual": 0.08863153186110961
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889046546843473,
+                "maximum_basis_residual": 0.9999999657416119
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889046546843294,
+                "maximum_basis_residual": 0.999999965741612
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.08144151654486444,
+                "maximum_basis_residual": 0.08863153186110961
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888892282920342,
+                "maximum_basis_residual": 0.9999999999840955
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890914602387623,
+                "maximum_basis_residual": 0.999994089842135
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 0.08144151649495376,
+              "maximum_basis_residual": 0.08863153180677968
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889046546843119,
+                "maximum_basis_residual": 0.999999965741612
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889046546842938,
+                "maximum_basis_residual": 0.999999965741612
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888892282920342,
+                "maximum_basis_residual": 0.9999999999840955
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.08144151649495376,
+                "maximum_basis_residual": 0.08863153180677968
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890914602385557,
+                "maximum_basis_residual": 0.9999940898421528
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 0.14648386785374226,
+              "maximum_basis_residual": 0.15943896701653543
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8890666166348369,
+                "maximum_basis_residual": 0.999995485065696
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8890666166347251,
+                "maximum_basis_residual": 0.9999954850657053
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8890914602387565,
+                "maximum_basis_residual": 0.9999940898421357
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8890914602385498,
+                "maximum_basis_residual": 0.9999940898421533
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.14648386785374226,
+                "maximum_basis_residual": 0.15943896701653543
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.4129334475469193,
+              "maximum_basis_residual": 0.45019172481339564
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.4129334475469193,
+                "maximum_basis_residual": 0.45019172481339564
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8900958221758313,
+                "maximum_basis_residual": 0.9996786751163527
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8893184783580703,
+                "maximum_basis_residual": 0.9999711082214302
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8893184783573637,
+                "maximum_basis_residual": 0.9999711082216061
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8906800072277473,
+                "maximum_basis_residual": 0.9977179428918544
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.41293344746448224,
+              "maximum_basis_residual": 0.4501917247222244
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8900958221757688,
+                "maximum_basis_residual": 0.9996786751163532
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.41293344746448224,
+                "maximum_basis_residual": 0.4501917247222244
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.889318478357716,
+                "maximum_basis_residual": 0.9999711082215591
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8893184783570097,
+                "maximum_basis_residual": 0.9999711082217354
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8906800072283586,
+                "maximum_basis_residual": 0.9977179428946146
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.38632575393526214,
+              "maximum_basis_residual": 0.4210760879529091
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8893184783586721,
+                "maximum_basis_residual": 0.9999711082214292
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893184783583368,
+                "maximum_basis_residual": 0.9999711082215574
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.38632575393526214,
+                "maximum_basis_residual": 0.4210760879529091
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8890309123469421,
+                "maximum_basis_residual": 0.9999971067101903
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8905764531079412,
+                "maximum_basis_residual": 0.9970941601761726
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 0.3863257537715787,
+              "maximum_basis_residual": 0.421076087774322
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.889318478357963,
+                "maximum_basis_residual": 0.9999711082216065
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893184783576279,
+                "maximum_basis_residual": 0.999971108221735
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8890309123469422,
+                "maximum_basis_residual": 0.9999971067101912
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.3863257537715787,
+                "maximum_basis_residual": 0.421076087774322
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8905764531059642,
+                "maximum_basis_residual": 0.9970941601772976
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 0.6392463905960165,
+              "maximum_basis_residual": 0.6994020338880981
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8906800072251483,
+                "maximum_basis_residual": 0.9977179428918558
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8906800072258472,
+                "maximum_basis_residual": 0.9977179428946149
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8905764531032072,
+                "maximum_basis_residual": 0.9970941601761745
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8905764531012544,
+                "maximum_basis_residual": 0.9970941601772986
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.6392463905960165,
+                "maximum_basis_residual": 0.6994020338880981
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.7004459264732901,
+              "maximum_basis_residual": 0.7677533655510145
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.7004459264732901,
+                "maximum_basis_residual": 0.7677533655510145
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8901672316491556,
+                "maximum_basis_residual": 0.9957279141761737
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8904929085945513,
+                "maximum_basis_residual": 0.99920364715036
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8904929085847342,
+                "maximum_basis_residual": 0.9992036471403984
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8819997231507701,
+                "maximum_basis_residual": 0.9815597642371651
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.7004459262403414,
+              "maximum_basis_residual": 0.7677533653169212
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8901672316479214,
+                "maximum_basis_residual": 0.9957279141761738
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.7004459262403414,
+                "maximum_basis_residual": 0.7677533653169212
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8904929085934005,
+                "maximum_basis_residual": 0.9992036471499252
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8904929085835838,
+                "maximum_basis_residual": 0.9992036471399639
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8819997230582024,
+                "maximum_basis_residual": 0.9815597641398514
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.6636322717130538,
+              "maximum_basis_residual": 0.7265958927547903
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8904929086493001,
+                "maximum_basis_residual": 0.99920364715036
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8904929086486382,
+                "maximum_basis_residual": 0.9992036471499247
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.6636322717130538,
+                "maximum_basis_residual": 0.7265958927547903
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8902888354184044,
+                "maximum_basis_residual": 0.9995013482966754
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8800556867480993,
+                "maximum_basis_residual": 0.9787701061190139
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 0.6636322708850623,
+              "maximum_basis_residual": 0.7265958919464904
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8904929086393872,
+                "maximum_basis_residual": 0.9992036471403989
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8904929086387253,
+                "maximum_basis_residual": 0.9992036471399636
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.890288835418416,
+                "maximum_basis_residual": 0.9995013482966757
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.6636322708850623,
+                "maximum_basis_residual": 0.7265958919464904
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8800556862962106,
+                "maximum_basis_residual": 0.9787701056422923
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 0.8787553894142077,
+              "maximum_basis_residual": 0.9769189981400211
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8819997231347347,
+                "maximum_basis_residual": 0.9815597642371636
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.881999723041118,
+                "maximum_basis_residual": 0.9815597641398502
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8800556866684345,
+                "maximum_basis_residual": 0.9787701061190128
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8800556862157445,
+                "maximum_basis_residual": 0.9787701056422908
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8787553894142077,
+                "maximum_basis_residual": 0.9769189981400211
+              }
+            ],
+            "complete_port_basis_size": 5
+          }
+        ],
+        "target_algebra": "all regional controller operators tensor one physical matter-port algebra",
+        "conclusion": "Finite exact single-port transport diagnostic only; not a general spacetime no-go."
+      },
+      "matter_port_flow": {
+        "rows": [
+          {
+            "time": 0.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 9.121777914736243e-16,
+              "maximum_basis_residual": 1.1505340951156729e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 9.121777914736243e-16,
+                "maximum_basis_residual": 1.1505340951156729e-15
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888897,
+                "maximum_basis_residual": 1.000000000000001
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888897,
+                "maximum_basis_residual": 1.000000000000001
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888897,
+                "maximum_basis_residual": 1.000000000000001
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8888888888888897,
+                "maximum_basis_residual": 1.000000000000001
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 8.244072268729161e-16,
+              "maximum_basis_residual": 1.229742179234034e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 8.244072268729161e-16,
+                "maximum_basis_residual": 1.229742179234034e-15
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8888888888888885,
+                "maximum_basis_residual": 0.9999999999999996
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 8.922680249666022e-16,
+              "maximum_basis_residual": 1.1671675196079255e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 8.922680249666022e-16,
+                "maximum_basis_residual": 1.1671675196079255e-15
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 8.466847632689434e-16,
+              "maximum_basis_residual": 1.3329016400140876e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 8.466847632689434e-16,
+                "maximum_basis_residual": 1.3329016400140876e-15
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.888888888888889,
+                "maximum_basis_residual": 1.0
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.0,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 8.214487664218634e-16,
+              "maximum_basis_residual": 1.3044025975330475e-15
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888888888888887,
+                "maximum_basis_residual": 0.9999999999999998
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 8.214487664218634e-16,
+                "maximum_basis_residual": 1.3044025975330475e-15
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.08672398315443511,
+              "maximum_basis_residual": 0.09438107589078532
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.08672398315443511,
+                "maximum_basis_residual": 0.09438107589078532
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889498137558508,
+                "maximum_basis_residual": 0.9999994946375899
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8889041838186771,
+                "maximum_basis_residual": 0.999999968548879
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8889041292429706,
+                "maximum_basis_residual": 0.9999999687733939
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890652029049023,
+                "maximum_basis_residual": 0.9999956257024846
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.08665606530953972,
+              "maximum_basis_residual": 0.09430715072336086
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889498137558496,
+                "maximum_basis_residual": 0.9999994946375885
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.08665606530953972,
+                "maximum_basis_residual": 0.09430715072336086
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8889041529675522,
+                "maximum_basis_residual": 0.999999968675893
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8889040985017111,
+                "maximum_basis_residual": 0.9999999688995012
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890648546067077,
+                "maximum_basis_residual": 0.9999956434123796
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.08057337861087209,
+              "maximum_basis_residual": 0.08768655129808195
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889041838186762,
+                "maximum_basis_residual": 0.999999968548878
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889041529675525,
+                "maximum_basis_residual": 0.9999999686758934
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.08057337861087209,
+                "maximum_basis_residual": 0.08768655129808195
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8888892105002506,
+                "maximum_basis_residual": 0.9999999999861505
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890876567774857,
+                "maximum_basis_residual": 0.9999944037264874
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 0.08042093608942143,
+              "maximum_basis_residual": 0.08752063023887369
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8889041292429699,
+                "maximum_basis_residual": 0.9999999687733931
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8889040985017116,
+                "maximum_basis_residual": 0.9999999688995017
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8888892105002507,
+                "maximum_basis_residual": 0.9999999999861507
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.08042093608942143,
+                "maximum_basis_residual": 0.08752063023887369
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8890869179579278,
+                "maximum_basis_residual": 0.9999944464662083
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.1,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 0.14531711788333485,
+              "maximum_basis_residual": 0.15816840172675162
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8890652029049017,
+                "maximum_basis_residual": 0.9999956257024838
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8890648546067083,
+                "maximum_basis_residual": 0.9999956434123801
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8890876567774859,
+                "maximum_basis_residual": 0.9999944037264876
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8890869179579278,
+                "maximum_basis_residual": 0.9999944464662083
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.14531711788333485,
+                "maximum_basis_residual": 0.15816840172675162
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.41055759630035993,
+              "maximum_basis_residual": 0.4475791196803742
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.41055759630035993,
+                "maximum_basis_residual": 0.4475791196803742
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8900842652069055,
+                "maximum_basis_residual": 0.999698195769271
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8893080529658155,
+                "maximum_basis_residual": 0.9999733420277159
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.889306609315748,
+                "maximum_basis_residual": 0.9999735379081287
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.890714514232608,
+                "maximum_basis_residual": 0.9977789213016567
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.41025721114590374,
+              "maximum_basis_residual": 0.4472503241187859
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8900842652069045,
+                "maximum_basis_residual": 0.9996981957692697
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.41025721114590374,
+                "maximum_basis_residual": 0.4472503241187859
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8893072594616824,
+                "maximum_basis_residual": 0.9999734497953351
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8893058183320005,
+                "maximum_basis_residual": 0.9999736448838132
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8907153458980008,
+                "maximum_basis_residual": 0.9977879246401452
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.3828126834116524,
+              "maximum_basis_residual": 0.4172238965049165
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8893080529658149,
+                "maximum_basis_residual": 0.9999733420277152
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893072594616829,
+                "maximum_basis_residual": 0.9999734497953355
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.3828126834116524,
+                "maximum_basis_residual": 0.4172238965049165
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8890246891027495,
+                "maximum_basis_residual": 0.999997435364197
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8906362119339921,
+                "maximum_basis_residual": 0.9972327452622829
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 0.38213762933856454,
+              "maximum_basis_residual": 0.4164856648442479
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8893066093157476,
+                "maximum_basis_residual": 0.9999735379081282
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8893058183320012,
+                "maximum_basis_residual": 0.999973644883814
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8890246891027497,
+                "maximum_basis_residual": 0.9999974353641973
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.38213762933856454,
+                "maximum_basis_residual": 0.4164856648442479
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8906401675606783,
+                "maximum_basis_residual": 0.9972539401524739
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 0.5,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 0.6357602236931048,
+              "maximum_basis_residual": 0.6955173824325022
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8907145142326074,
+                "maximum_basis_residual": 0.997778921301656
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8907153458980014,
+                "maximum_basis_residual": 0.9977879246401458
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8906362119339922,
+                "maximum_basis_residual": 0.997232745262283
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8906401675606782,
+                "maximum_basis_residual": 0.9972539401524738
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.6357602236931048,
+                "maximum_basis_residual": 0.6955173824325022
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 0,
+            "best_target": {
+              "target_port": 0,
+              "rms_complete_basis_residual": 0.6990237266658779,
+              "maximum_basis_residual": 0.7660646625944412
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.6990237266658779,
+                "maximum_basis_residual": 0.7660646625944412
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8902851487981721,
+                "maximum_basis_residual": 0.9959187222062218
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8904928348726188,
+                "maximum_basis_residual": 0.9992551588880079
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8904895325529323,
+                "maximum_basis_residual": 0.9992609107867302
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8822307085380343,
+                "maximum_basis_residual": 0.9817932507357129
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 1,
+            "best_target": {
+              "target_port": 1,
+              "rms_complete_basis_residual": 0.6986181685259876,
+              "maximum_basis_residual": 0.7656101942057789
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8902851487981713,
+                "maximum_basis_residual": 0.9959187222062208
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.6986181685259876,
+                "maximum_basis_residual": 0.7656101942057789
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8904911068995902,
+                "maximum_basis_residual": 0.9992581762972624
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8904877995335785,
+                "maximum_basis_residual": 0.9992639048846769
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8822814463290094,
+                "maximum_basis_residual": 0.9818676863452456
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 3,
+            "best_target": {
+              "target_port": 3,
+              "rms_complete_basis_residual": 0.6602511141038122,
+              "maximum_basis_residual": 0.7227534516736536
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.890492834872618,
+                "maximum_basis_residual": 0.999255158888007
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8904911068995902,
+                "maximum_basis_residual": 0.9992581762972625
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.6602511141038122,
+                "maximum_basis_residual": 0.7227534516736536
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8902632872989833,
+                "maximum_basis_residual": 0.9995526911267895
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8805819956300144,
+                "maximum_basis_residual": 0.9794088192657636
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 4,
+            "best_target": {
+              "target_port": 4,
+              "rms_complete_basis_residual": 0.6593269843857316,
+              "maximum_basis_residual": 0.7217241955560033
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8904895325529318,
+                "maximum_basis_residual": 0.9992609107867296
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8904877995335789,
+                "maximum_basis_residual": 0.9992639048846773
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8902632872989837,
+                "maximum_basis_residual": 0.9995526911267899
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.6593269843857316,
+                "maximum_basis_residual": 0.7217241955560033
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8806938005242342,
+                "maximum_basis_residual": 0.9795685849173379
+              }
+            ],
+            "complete_port_basis_size": 5
+          },
+          {
+            "time": 1.0,
+            "source_port": 6,
+            "best_target": {
+              "target_port": 6,
+              "rms_complete_basis_residual": 0.8782031810648298,
+              "maximum_basis_residual": 0.9760642382343057
+            },
+            "all_targets": [
+              {
+                "target_port": 0,
+                "rms_complete_basis_residual": 0.8822307085380336,
+                "maximum_basis_residual": 0.981793250735712
+              },
+              {
+                "target_port": 1,
+                "rms_complete_basis_residual": 0.8822814463290096,
+                "maximum_basis_residual": 0.9818676863452457
+              },
+              {
+                "target_port": 3,
+                "rms_complete_basis_residual": 0.8805819956300144,
+                "maximum_basis_residual": 0.9794088192657637
+              },
+              {
+                "target_port": 4,
+                "rms_complete_basis_residual": 0.8806938005242341,
+                "maximum_basis_residual": 0.9795685849173377
+              },
+              {
+                "target_port": 6,
+                "rms_complete_basis_residual": 0.8782031810648298,
+                "maximum_basis_residual": 0.9760642382343057
+              }
+            ],
+            "complete_port_basis_size": 5
+          }
+        ],
+        "target_algebra": "all regional controller operators tensor one physical matter-port algebra",
+        "conclusion": "Finite exact single-port transport diagnostic only; not a general spacetime no-go."
+      }
+    }
+  },
+  "propagation": {
+    "all_unordered_port_pairs": [
+      {
+        "source": 0,
+        "target": 1,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 14.864406601634037,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 6.831044748440834e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0016805383139682857
+          },
+          {
+            "time": 1.0,
+            "probability": 0.3572115654456414
+          }
+        ]
+      },
+      {
+        "source": 0,
+        "target": 2,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 9.909604401089357,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 3.036218594405914e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0007476880012764454
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16280261373173477
+          }
+        ]
+      },
+      {
+        "source": 0,
+        "target": 3,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 9.909604401089357,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 3.036218594405758e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0007476880013318417
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16280261852828937
+          }
+        ]
+      },
+      {
+        "source": 0,
+        "target": 4,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 9.909604401089357,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 3.036218594413077e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0007476880014612234
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16280262970514983
+          }
+        ]
+      },
+      {
+        "source": 0,
+        "target": 5,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.001736193542472538
+          },
+          {
+            "time": 0.2,
+            "probability": 0.025795431482444408
+          },
+          {
+            "time": 1.0,
+            "probability": 0.055324101940964404
+          }
+        ]
+      },
+      {
+        "source": 0,
+        "target": 6,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017361935424725433
+          },
+          {
+            "time": 0.2,
+            "probability": 0.025795431482563122
+          },
+          {
+            "time": 1.0,
+            "probability": 0.05532410820130192
+          }
+        ]
+      },
+      {
+        "source": 0,
+        "target": 7,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017361935424725433
+          },
+          {
+            "time": 0.2,
+            "probability": 0.02579543148252742
+          },
+          {
+            "time": 1.0,
+            "probability": 0.05532410632135082
+          }
+        ]
+      },
+      {
+        "source": 1,
+        "target": 2,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 9.909604401089357,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 3.0362185944197185e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0007476880013130868
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16280261551186004
+          }
+        ]
+      },
+      {
+        "source": 1,
+        "target": 3,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 9.909604401089357,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 3.0362185944059424e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0007476880013682989
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16280262030841175
+          }
+        ]
+      },
+      {
+        "source": 1,
+        "target": 4,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 9.909604401089357,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 3.0362185944022133e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0007476880014975018
+          },
+          {
+            "time": 1.0,
+            "probability": 0.1628026314852698
+          }
+        ]
+      },
+      {
+        "source": 1,
+        "target": 5,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.001736193542473225
+          },
+          {
+            "time": 0.2,
+            "probability": 0.025795431484892852
+          },
+          {
+            "time": 1.0,
+            "probability": 0.05532402899236286
+          }
+        ]
+      },
+      {
+        "source": 1,
+        "target": 6,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017361935424732246
+          },
+          {
+            "time": 0.2,
+            "probability": 0.025795431485011563
+          },
+          {
+            "time": 1.0,
+            "probability": 0.055324035252686816
+          }
+        ]
+      },
+      {
+        "source": 1,
+        "target": 7,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017361935424732215
+          },
+          {
+            "time": 0.2,
+            "probability": 0.025795431484975893
+          },
+          {
+            "time": 1.0,
+            "probability": 0.05532403337273955
+          }
+        ]
+      },
+      {
+        "source": 2,
+        "target": 3,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 4.954802200544679,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 7.585908867260239e-07
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0001850762387774308
+          },
+          {
+            "time": 1.0,
+            "probability": 0.027706559308418723
+          }
+        ]
+      },
+      {
+        "source": 2,
+        "target": 4,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 4.954802200544679,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 7.585908867279124e-07
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0001850762388094915
+          },
+          {
+            "time": 1.0,
+            "probability": 0.027706560733627778
+          }
+        ]
+      },
+      {
+        "source": 2,
+        "target": 5,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017387730941355942
+          },
+          {
+            "time": 0.2,
+            "probability": 0.02642664532713956
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16153700557309508
+          }
+        ]
+      },
+      {
+        "source": 2,
+        "target": 6,
+        "graph_distance": 3,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 23.44841819490257,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 5.300872738207079e-09
+          },
+          {
+            "time": 0.2,
+            "probability": 2.1095462014535588e-05
+          },
+          {
+            "time": 1.0,
+            "probability": 0.154693334728119
+          }
+        ]
+      },
+      {
+        "source": 2,
+        "target": 7,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017387730941355792
+          },
+          {
+            "time": 0.2,
+            "probability": 0.026426645327181333
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16153700928284695
+          }
+        ]
+      },
+      {
+        "source": 3,
+        "target": 4,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 4.954802200544679,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 7.585908867267584e-07
+          },
+          {
+            "time": 0.2,
+            "probability": 0.00018507623882320365
+          },
+          {
+            "time": 1.0,
+            "probability": 0.027706561345196768
+          }
+        ]
+      },
+      {
+        "source": 3,
+        "target": 5,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017387730941366018
+          },
+          {
+            "time": 0.2,
+            "probability": 0.026426645330987757
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16153699469376895
+          }
+        ]
+      },
+      {
+        "source": 3,
+        "target": 6,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017387730941366
+          },
+          {
+            "time": 0.2,
+            "probability": 0.026426645331047695
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16153699999566473
+          }
+        ]
+      },
+      {
+        "source": 3,
+        "target": 7,
+        "graph_distance": 3,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 23.44841819490257,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 5.30087273821028e-09
+          },
+          {
+            "time": 0.2,
+            "probability": 2.1095462014782837e-05
+          },
+          {
+            "time": 1.0,
+            "probability": 0.15469333617705786
+          }
+        ]
+      },
+      {
+        "source": 4,
+        "target": 5,
+        "graph_distance": 3,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 23.44841819490257,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 5.300872738213783e-09
+          },
+          {
+            "time": 0.2,
+            "probability": 2.1095462015361696e-05
+          },
+          {
+            "time": 1.0,
+            "probability": 0.1546933395553156
+          }
+        ]
+      },
+      {
+        "source": 4,
+        "target": 6,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.0017387730941389812
+          },
+          {
+            "time": 0.2,
+            "probability": 0.026426645340026582
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16153697466291328
+          }
+        ]
+      },
+      {
+        "source": 4,
+        "target": 7,
+        "graph_distance": 1,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 6.295904828089242,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 0.001738773094138979
+          },
+          {
+            "time": 0.2,
+            "probability": 0.02642664534000856
+          },
+          {
+            "time": 1.0,
+            "probability": 0.16153697307077028
+          }
+        ]
+      },
+      {
+        "source": 5,
+        "target": 6,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 14.904191898483871,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 6.829022670462018e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0016725171005258514
+          },
+          {
+            "time": 1.0,
+            "probability": 0.30422133134013035
+          }
+        ]
+      },
+      {
+        "source": 5,
+        "target": 7,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 14.904191898483871,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 6.82902267045858e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.0016725171003602345
+          },
+          {
+            "time": 1.0,
+            "probability": 0.30422131738453456
+          }
+        ]
+      },
+      {
+        "source": 6,
+        "target": 7,
+        "graph_distance": 2,
+        "all_lower_power_block_norm": 0.0,
+        "first_nonzero_power_block_norm": 14.904191898483871,
+        "transition_probability_operator_max": [
+          {
+            "time": 0.05,
+            "probability": 6.82902267046814e-06
+          },
+          {
+            "time": 0.2,
+            "probability": 0.001672517100912232
+          },
+          {
+            "time": 1.0,
+            "probability": 0.3042213638435135
+          }
+        ]
+      }
+    ],
+    "number_of_pairs": 28,
+    "maximum_graph_distance": 3,
+    "interpretation": "Continuous-time finite Hamiltonian propagation; no exact relativistic cone or continuum velocity inferred."
+  },
+  "limits": [
+    "No covariance-logit replacement is used.",
+    "Exact single-port permutation transport fails at nonzero tested modular times; general emergent geometric localization is not disproved.",
+    "No common-standard inclusion, continuum limit, Lorentzian metric, modular lapse or stress-energy normalization is claimed.",
+    "The earlier full spectral V1 mismatch keeps the cumulative realization at X0."
+  ]
+}

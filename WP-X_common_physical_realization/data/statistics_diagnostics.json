@@ -1,0 +1,889 @@
+{
+  "model": "WP-X frozen v1; no revision",
+  "freeze_sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5",
+  "runtime": {
+    "executable": "C:\\Python314\\python.exe",
+    "python": "3.14.3",
+    "numpy": "2.4.2",
+    "scipy": "1.17.1"
+  },
+  "status": "same-model statistical diagnostics; not X1-X6 achievement",
+  "trace": "ordinary physical N_M=1 sector trace",
+  "entropy_scope": "geometric control factor; not identified with gravitational boundary entropy",
+  "constraints": [
+    "I",
+    "H_total",
+    "V_wire"
+  ],
+  "constraint_rank": 3,
+  "real_hermitian_tangent_dimension": 262141,
+  "reference": {
+    "beta": 0.8,
+    "minimum_eigenvalue": 6.183717194499038e-05,
+    "geometry_entropy": 3.419731820100406,
+    "matter_entropy": 2.239893430933117,
+    "joint_entropy": 5.657319474724739,
+    "mutual_information": 0.0023057763087841465,
+    "geometry_modular_offdiagonal_norm": 0.7081380224452842,
+    "geometry_transverse_expectations": [
+      -0.05583117063765099,
+      -0.05578557546461685,
+      -0.05563928164273295,
+      -0.0555611671102973,
+      -0.05537778424380989
+    ],
+    "mean_area": 43.381025311373634,
+    "mean_volume": 24.01112236593295,
+    "mean_recorded_curvature": 10.520101834308907
+  },
+  "quotient": {
+    "global_compensation_HS_norm": 1.5559996654400416,
+    "global_primary_energy_only_HS_norm": 1.6842293438598908,
+    "geometric_entropy_HS_norm": 4.095031835309714,
+    "all_eta_minimum_HS_residual": 2.9375891107259062,
+    "mathematical_minimizer_not_a_physical_coupling": -0.09961037118422816,
+    "eta_independent_witness_slope": 2.8140599472437007
+  },
+  "macro_response": {
+    "gram": [
+      [
+        820.3659047687778,
+        -623.2632976263303
+      ],
+      [
+        -623.2632976263303,
+        488.76155893751144
+      ]
+    ],
+    "eigenvalues": [
+      9.623813169556627,
+      1299.5036505367325
+    ],
+    "rank": 2,
+    "interpretation": "two independent recorded expectation responses"
+  },
+  "regional": {
+    "R0": {
+      "geometry_dimension": 16,
+      "matter_algebra": "C direct-sum M_10",
+      "matter_vacuum_probability": 0.39123445768817855,
+      "matter_particle_probability": 0.6087655423118215,
+      "geometry_entropy": 2.7428469564599833,
+      "matter_entropy": 1.8606177676142626,
+      "compensation_quotient_norm": 26.925072195825116,
+      "geometry_modular_offdiagonal_norm": 0.4478585485783833,
+      "matter_modular_offdiagonal_norm": 2.4221859186153973
+    },
+    "R1": {
+      "geometry_dimension": 16,
+      "matter_algebra": "C direct-sum M_10",
+      "matter_vacuum_probability": 0.3915794352058849,
+      "matter_particle_probability": 0.6084205647941152,
+      "geometry_entropy": 2.7358766499534015,
+      "matter_entropy": 1.8603151285201704,
+      "compensation_quotient_norm": 26.94685463104402,
+      "geometry_modular_offdiagonal_norm": 0.44785860372146863,
+      "matter_modular_offdiagonal_norm": 2.420464921696377
+    }
+  },
+  "witnesses": {
+    "eta_independent_fixed_area": {
+      "step": 1.5459292986247594e-05,
+      "positivity_lower_bound": 4.637787895874278e-05,
+      "actual_minimum_eigenvalues": [
+        6.145132816760644e-05,
+        6.218919977704195e-05
+      ],
+      "responses": {
+        "I": 0.0,
+        "H": -3.400058012914542e-16,
+        "V_wire": 0.0,
+        "A_wire": 0.0,
+        "Q_wire": 0.0,
+        "global_geometry": 2.8140599472437,
+        "global_matter": -2.778477714580815,
+        "global_sum": 0.03558223266288571,
+        "R0_sum": 1.4146713926896894,
+        "R1_sum": 1.4152932172457129
+      },
+      "entropy_first_law": {
+        "global_geometry": {
+          "analytic": 2.8140599472437,
+          "central_difference": 2.814060319563622,
+          "absolute_error": 3.723199220040385e-07
+        },
+        "global_matter": {
+          "analytic": -2.778477714580815,
+          "central_difference": -2.7784777972454195,
+          "absolute_error": 8.266460449490864e-08
+        },
+        "global_sum": {
+          "analytic": 0.03558223266288571,
+          "central_difference": 0.03558252230383921,
+          "absolute_error": 2.896409534991484e-07
+        },
+        "R0_sum": {
+          "analytic": 1.4146713926896894,
+          "central_difference": 1.4146716002686965,
+          "absolute_error": 2.075790070943384e-07
+        },
+        "R1_sum": {
+          "analytic": 1.4152932172457129,
+          "central_difference": 1.4152934314448251,
+          "absolute_error": 2.1419911222508858e-07
+        }
+      }
+    },
+    "recorded_area_direction": {
+      "step": 1.5459292986247594e-05,
+      "positivity_lower_bound": 4.637787895874278e-05,
+      "actual_minimum_eigenvalues": [
+        6.215651550685482e-05,
+        6.151438224411349e-05
+      ],
+      "responses": {
+        "I": -4.440892098500626e-16,
+        "H": 5.551115123125783e-16,
+        "V_wire": 1.4210854715202004e-14,
+        "A_wire": 28.64203038837813,
+        "Q_wire": -21.760443976039728,
+        "global_geometry": -2.8530432784562905,
+        "global_matter": 2.7725530607398925,
+        "global_sum": -0.0804902177163882,
+        "R0_sum": -0.3007330306139053,
+        "R1_sum": -0.7657107584023493
+      },
+      "entropy_first_law": {
+        "global_geometry": {
+          "analytic": -2.8530432784562905,
+          "central_difference": -2.8530435634183204,
+          "absolute_error": 2.849620299727462e-07
+        },
+        "global_matter": {
+          "analytic": 2.7725530607398925,
+          "central_difference": 2.7725531428785906,
+          "absolute_error": 8.213869806539265e-08
+        },
+        "global_sum": {
+          "analytic": -0.0804902177163882,
+          "central_difference": -0.08049042056845632,
+          "absolute_error": 2.0285206811521128e-07
+        },
+        "R0_sum": {
+          "analytic": -0.3007330306139053,
+          "central_difference": -0.3007331090544858,
+          "absolute_error": 7.844058047545843e-08
+        },
+        "R1_sum": {
+          "analytic": -0.7657107584023493,
+          "central_difference": -0.7657108785936257,
+          "absolute_error": 1.2019127648699168e-07
+        }
+      }
+    },
+    "independent_recorded_curvature_direction": {
+      "step": 1.5459292986247594e-05,
+      "positivity_lower_bound": 4.637787895874278e-05,
+      "actual_minimum_eigenvalues": [
+        6.340462765128978e-05,
+        6.0238379861324194e-05
+      ],
+      "responses": {
+        "I": 8.881784197001252e-15,
+        "H": -9.769962616701378e-15,
+        "V_wire": 2.984279490192421e-13,
+        "A_wire": 4.547473508864641e-13,
+        "Q_wire": 3.9044381033830007,
+        "global_geometry": -0.06880404306382637,
+        "global_matter": 0.1317639756330582,
+        "global_sum": 0.06295993256923538,
+        "R0_sum": -0.14206026537955552,
+        "R1_sum": -0.10995981885277573
+      },
+      "entropy_first_law": {
+        "global_geometry": {
+          "analytic": -0.06880404306382637,
+          "central_difference": -0.06880516718409153,
+          "absolute_error": 1.1241202651640636e-06
+        },
+        "global_matter": {
+          "analytic": 0.1317639756330582,
+          "central_difference": 0.13176397563353745,
+          "absolute_error": 4.792555241550644e-13
+        },
+        "global_sum": {
+          "analytic": 0.06295993256923538,
+          "central_difference": 0.06295880846380911,
+          "absolute_error": 1.1241054262700612e-06
+        },
+        "R0_sum": {
+          "analytic": -0.14206026537955552,
+          "central_difference": -0.14206083963197688,
+          "absolute_error": 5.742524213647737e-07
+        },
+        "R1_sum": {
+          "analytic": -0.10995981885277573,
+          "central_difference": -0.10996044238730174,
+          "absolute_error": 6.235345260119374e-07
+        }
+      }
+    },
+    "global_compensation_failure": {
+      "step": 1.5459292986247594e-05,
+      "positivity_lower_bound": 4.637787895874278e-05,
+      "actual_minimum_eigenvalues": [
+        6.298783082532125e-05,
+        6.0680596279739474e-05
+      ],
+      "responses": {
+        "I": 2.0469737016526324e-16,
+        "H": 8.881784197001252e-16,
+        "V_wire": 5.329070518200751e-15,
+        "A_wire": -1.4816219521153173,
+        "Q_wire": 1.2836288318747513,
+        "global_geometry": 0.21494918913769812,
+        "global_matter": 1.3410504763023443,
+        "global_sum": 1.5559996654400425,
+        "R0_sum": 0.5537109681989463,
+        "R1_sum": 0.5247051024658853
+      },
+      "entropy_first_law": {
+        "global_geometry": {
+          "analytic": 0.21494918913769812,
+          "central_difference": 0.2149491893258619,
+          "absolute_error": 1.8816379010466733e-10
+        },
+        "global_matter": {
+          "analytic": 1.3410504763023443,
+          "central_difference": 1.3410504790883337,
+          "absolute_error": 2.7859894391468742e-09
+        },
+        "global_sum": {
+          "analytic": 1.5559996654400425,
+          "central_difference": 1.5559996684141957,
+          "absolute_error": 2.9741531459848147e-09
+        },
+        "R0_sum": {
+          "analytic": 0.5537109681989463,
+          "central_difference": 0.5537109684502892,
+          "absolute_error": 2.5134294645567934e-10
+        },
+        "R1_sum": {
+          "analytic": 0.5247051024658853,
+          "central_difference": 0.5247051026976568,
+          "absolute_error": 2.3177149088837723e-10
+        }
+      }
+    },
+    "R0_compensation_failure": {
+      "step": 1.5459292986247594e-05,
+      "positivity_lower_bound": 4.637787895874278e-05,
+      "actual_minimum_eigenvalues": [
+        6.197723711791288e-05,
+        6.169053330930054e-05
+      ],
+      "responses": {
+        "I": 1.1102230246251565e-16,
+        "H": 1.6653345369377348e-16,
+        "V_wire": -1.7763568394002505e-15,
+        "A_wire": -0.31991017661849597,
+        "Q_wire": 0.22244763942443813,
+        "global_geometry": 0.11115296753659498,
+        "global_matter": -0.07915401596453742,
+        "global_sum": 0.03199895157202404,
+        "R0_sum": 26.925072195825123,
+        "R1_sum": -4.5849863907132775
+      },
+      "entropy_first_law": {
+        "global_geometry": {
+          "analytic": 0.11115296753659498,
+          "central_difference": 0.1111529678264647,
+          "absolute_error": 2.898697115671922e-10
+        },
+        "global_matter": {
+          "analytic": -0.07915401596453742,
+          "central_difference": -0.07915768446824821,
+          "absolute_error": 3.668503710793636e-06
+        },
+        "global_sum": {
+          "analytic": 0.03199895157202404,
+          "central_difference": 0.03199528335821648,
+          "absolute_error": 3.668213807560272e-06
+        },
+        "R0_sum": {
+          "analytic": 26.925072195825123,
+          "central_difference": 26.925073984631045,
+          "absolute_error": 1.7888059211657037e-06
+        },
+        "R1_sum": {
+          "analytic": -4.5849863907132775,
+          "central_difference": -4.584987815994857,
+          "absolute_error": 1.4252815798698748e-06
+        }
+      }
+    },
+    "R1_compensation_failure": {
+      "step": 1.5459292986247594e-05,
+      "positivity_lower_bound": 4.637787895874278e-05,
+      "actual_minimum_eigenvalues": [
+        6.197962501205246e-05,
+        6.16881379848379e-05
+      ],
+      "responses": {
+        "I": 1.6653345369377348e-15,
+        "H": -1.8110513089197866e-15,
+        "V_wire": 2.042810365310288e-14,
+        "A_wire": -0.8138801767832682,
+        "Q_wire": 0.6024033222339238,
+        "global_geometry": 0.2969118312225907,
+        "global_matter": -0.26661363964992124,
+        "global_sum": 0.03029819157263347,
+        "R0_sum": -4.581280126275266,
+        "R1_sum": 26.94685463104402
+      },
+      "entropy_first_law": {
+        "global_geometry": {
+          "analytic": 0.2969118312225907,
+          "central_difference": 0.2969118318033391,
+          "absolute_error": 5.807483938191638e-10
+        },
+        "global_matter": {
+          "analytic": -0.26661363964992124,
+          "central_difference": -0.2666175809362009,
+          "absolute_error": 3.941286279673939e-06
+        },
+        "global_sum": {
+          "analytic": 0.03029819157263347,
+          "central_difference": 0.030294250852774995,
+          "absolute_error": 3.9407198584758e-06
+        },
+        "R0_sum": {
+          "analytic": -4.581280126275266,
+          "central_difference": -4.58128157971317,
+          "absolute_error": 1.4534379033648293e-06
+        },
+        "R1_sum": {
+          "analytic": 26.94685463104402,
+          "central_difference": 26.94685637836468,
+          "absolute_error": 1.7473206597173885e-06
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "common_constraint_rank_is_3",
+      "passed": true,
+      "value": 3
+    },
+    {
+      "name": "full_sector_dimension_is_512",
+      "passed": true,
+      "value": 512
+    },
+    {
+      "name": "same_actual_reference_trace",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "reference_geometry_trace",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "reference_matter_trace",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "reference_energy_stationarity",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "interacting_reference_has_nonzero_mutual_information",
+      "passed": true,
+      "value": 0.0023057763087841465
+    },
+    {
+      "name": "correlation_operator_mean_is_mutual_information",
+      "passed": true,
+      "value": 1.5183167223487004e-15
+    },
+    {
+      "name": "controller_transverse_expectations_strictly_negative",
+      "passed": true,
+      "value": [
+        -0.05583117063765099,
+        -0.05578557546461685,
+        -0.05563928164273295,
+        -0.0555611671102973,
+        -0.05537778424380989
+      ]
+    },
+    {
+      "name": "two_independent_recorded_macro_differentials",
+      "passed": true,
+      "value": [
+        9.623813169556627,
+        1299.5036505367325
+      ]
+    },
+    {
+      "name": "full_domain_compensation_residual_nonzero",
+      "passed": true,
+      "value": 1.5559996654400416
+    },
+    {
+      "name": "all_eta_geometry_entropy_area_residual_nonzero",
+      "passed": true,
+      "value": 2.9375891107259062
+    },
+    {
+      "name": "eta_witness_nonzero_controller_coherence",
+      "passed": true,
+      "value": 0.7081380224452842
+    },
+    {
+      "name": "eta_witness_hopping_orthogonal_geometric_modular",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "eta_witness_exact_entropy_slope_formula",
+      "passed": true,
+      "value": {
+        "actual": 2.8140599472437,
+        "expected": 2.8140599472437007
+      }
+    },
+    {
+      "name": "R0_local_vacuum_probability_retained",
+      "passed": true,
+      "value": 0.39123445768817855
+    },
+    {
+      "name": "R0_local_matter_trace",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0_regional_compensation_residual_nonzero",
+      "passed": true,
+      "value": 26.925072195825116
+    },
+    {
+      "name": "R0_actual_matter_offdiagonal_nonzero",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0_regional_geometry_faithful",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0_regional_matter_faithful",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1_local_vacuum_probability_retained",
+      "passed": true,
+      "value": 0.3915794352058849
+    },
+    {
+      "name": "R1_local_matter_trace",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1_regional_compensation_residual_nonzero",
+      "passed": true,
+      "value": 26.94685463104402
+    },
+    {
+      "name": "R1_actual_matter_offdiagonal_nonzero",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1_regional_geometry_faithful",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1_regional_matter_faithful",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "eta_independent_fixed_area_fixes_I",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "eta_independent_fixed_area_fixes_H",
+      "passed": true,
+      "value": -3.400058012914542e-16
+    },
+    {
+      "name": "eta_independent_fixed_area_fixes_V_wire",
+      "passed": true,
+      "value": 0.0
+    },
+    {
+      "name": "eta_independent_fixed_area_unit_HS_norm",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "eta_independent_fixed_area_positive_two_sided_states",
+      "passed": true,
+      "value": {
+        "plus": 6.218919977704195e-05,
+        "minus": 6.145132816760644e-05,
+        "bound": 4.637787895874278e-05
+      }
+    },
+    {
+      "name": "eta_independent_fixed_area_global_geometry_first_law",
+      "passed": true,
+      "value": 3.723199220040385e-07
+    },
+    {
+      "name": "eta_independent_fixed_area_global_matter_first_law",
+      "passed": true,
+      "value": 8.266460449490864e-08
+    },
+    {
+      "name": "eta_independent_fixed_area_global_sum_first_law",
+      "passed": true,
+      "value": 2.896409534991484e-07
+    },
+    {
+      "name": "eta_independent_fixed_area_R0_sum_first_law",
+      "passed": true,
+      "value": 2.075790070943384e-07
+    },
+    {
+      "name": "eta_independent_fixed_area_R1_sum_first_law",
+      "passed": true,
+      "value": 2.1419911222508858e-07
+    },
+    {
+      "name": "recorded_area_direction_fixes_I",
+      "passed": true,
+      "value": -4.440892098500626e-16
+    },
+    {
+      "name": "recorded_area_direction_fixes_H",
+      "passed": true,
+      "value": 5.551115123125783e-16
+    },
+    {
+      "name": "recorded_area_direction_fixes_V_wire",
+      "passed": true,
+      "value": 1.4210854715202004e-14
+    },
+    {
+      "name": "recorded_area_direction_unit_HS_norm",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "recorded_area_direction_positive_two_sided_states",
+      "passed": true,
+      "value": {
+        "plus": 6.151438224411349e-05,
+        "minus": 6.215651550685482e-05,
+        "bound": 4.637787895874278e-05
+      }
+    },
+    {
+      "name": "recorded_area_direction_global_geometry_first_law",
+      "passed": true,
+      "value": 2.849620299727462e-07
+    },
+    {
+      "name": "recorded_area_direction_global_matter_first_law",
+      "passed": true,
+      "value": 8.213869806539265e-08
+    },
+    {
+      "name": "recorded_area_direction_global_sum_first_law",
+      "passed": true,
+      "value": 2.0285206811521128e-07
+    },
+    {
+      "name": "recorded_area_direction_R0_sum_first_law",
+      "passed": true,
+      "value": 7.844058047545843e-08
+    },
+    {
+      "name": "recorded_area_direction_R1_sum_first_law",
+      "passed": true,
+      "value": 1.2019127648699168e-07
+    },
+    {
+      "name": "independent_recorded_curvature_direction_fixes_I",
+      "passed": true,
+      "value": 8.881784197001252e-15
+    },
+    {
+      "name": "independent_recorded_curvature_direction_fixes_H",
+      "passed": true,
+      "value": -9.769962616701378e-15
+    },
+    {
+      "name": "independent_recorded_curvature_direction_fixes_V_wire",
+      "passed": true,
+      "value": 2.984279490192421e-13
+    },
+    {
+      "name": "independent_recorded_curvature_direction_unit_HS_norm",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "independent_recorded_curvature_direction_positive_two_sided_states",
+      "passed": true,
+      "value": {
+        "plus": 6.0238379861324194e-05,
+        "minus": 6.340462765128978e-05,
+        "bound": 4.637787895874278e-05
+      }
+    },
+    {
+      "name": "independent_recorded_curvature_direction_global_geometry_first_law",
+      "passed": true,
+      "value": 1.1241202651640636e-06
+    },
+    {
+      "name": "independent_recorded_curvature_direction_global_matter_first_law",
+      "passed": true,
+      "value": 4.792555241550644e-13
+    },
+    {
+      "name": "independent_recorded_curvature_direction_global_sum_first_law",
+      "passed": true,
+      "value": 1.1241054262700612e-06
+    },
+    {
+      "name": "independent_recorded_curvature_direction_R0_sum_first_law",
+      "passed": true,
+      "value": 5.742524213647737e-07
+    },
+    {
+      "name": "independent_recorded_curvature_direction_R1_sum_first_law",
+      "passed": true,
+      "value": 6.235345260119374e-07
+    },
+    {
+      "name": "global_compensation_failure_fixes_I",
+      "passed": true,
+      "value": 2.0469737016526324e-16
+    },
+    {
+      "name": "global_compensation_failure_fixes_H",
+      "passed": true,
+      "value": 8.881784197001252e-16
+    },
+    {
+      "name": "global_compensation_failure_fixes_V_wire",
+      "passed": true,
+      "value": 5.329070518200751e-15
+    },
+    {
+      "name": "global_compensation_failure_unit_HS_norm",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "global_compensation_failure_positive_two_sided_states",
+      "passed": true,
+      "value": {
+        "plus": 6.0680596279739474e-05,
+        "minus": 6.298783082532125e-05,
+        "bound": 4.637787895874278e-05
+      }
+    },
+    {
+      "name": "global_compensation_failure_global_geometry_first_law",
+      "passed": true,
+      "value": 1.8816379010466733e-10
+    },
+    {
+      "name": "global_compensation_failure_global_matter_first_law",
+      "passed": true,
+      "value": 2.7859894391468742e-09
+    },
+    {
+      "name": "global_compensation_failure_global_sum_first_law",
+      "passed": true,
+      "value": 2.9741531459848147e-09
+    },
+    {
+      "name": "global_compensation_failure_R0_sum_first_law",
+      "passed": true,
+      "value": 2.5134294645567934e-10
+    },
+    {
+      "name": "global_compensation_failure_R1_sum_first_law",
+      "passed": true,
+      "value": 2.3177149088837723e-10
+    },
+    {
+      "name": "R0_compensation_failure_fixes_I",
+      "passed": true,
+      "value": 1.1102230246251565e-16
+    },
+    {
+      "name": "R0_compensation_failure_fixes_H",
+      "passed": true,
+      "value": 1.6653345369377348e-16
+    },
+    {
+      "name": "R0_compensation_failure_fixes_V_wire",
+      "passed": true,
+      "value": -1.7763568394002505e-15
+    },
+    {
+      "name": "R0_compensation_failure_unit_HS_norm",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0_compensation_failure_positive_two_sided_states",
+      "passed": true,
+      "value": {
+        "plus": 6.169053330930054e-05,
+        "minus": 6.197723711791288e-05,
+        "bound": 4.637787895874278e-05
+      }
+    },
+    {
+      "name": "R0_compensation_failure_global_geometry_first_law",
+      "passed": true,
+      "value": 2.898697115671922e-10
+    },
+    {
+      "name": "R0_compensation_failure_global_matter_first_law",
+      "passed": true,
+      "value": 3.668503710793636e-06
+    },
+    {
+      "name": "R0_compensation_failure_global_sum_first_law",
+      "passed": true,
+      "value": 3.668213807560272e-06
+    },
+    {
+      "name": "R0_compensation_failure_R0_sum_first_law",
+      "passed": true,
+      "value": 1.7888059211657037e-06
+    },
+    {
+      "name": "R0_compensation_failure_R1_sum_first_law",
+      "passed": true,
+      "value": 1.4252815798698748e-06
+    },
+    {
+      "name": "R1_compensation_failure_fixes_I",
+      "passed": true,
+      "value": 1.6653345369377348e-15
+    },
+    {
+      "name": "R1_compensation_failure_fixes_H",
+      "passed": true,
+      "value": -1.8110513089197866e-15
+    },
+    {
+      "name": "R1_compensation_failure_fixes_V_wire",
+      "passed": true,
+      "value": 2.042810365310288e-14
+    },
+    {
+      "name": "R1_compensation_failure_unit_HS_norm",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R1_compensation_failure_positive_two_sided_states",
+      "passed": true,
+      "value": {
+        "plus": 6.16881379848379e-05,
+        "minus": 6.197962501205246e-05,
+        "bound": 4.637787895874278e-05
+      }
+    },
+    {
+      "name": "R1_compensation_failure_global_geometry_first_law",
+      "passed": true,
+      "value": 5.807483938191638e-10
+    },
+    {
+      "name": "R1_compensation_failure_global_matter_first_law",
+      "passed": true,
+      "value": 3.941286279673939e-06
+    },
+    {
+      "name": "R1_compensation_failure_global_sum_first_law",
+      "passed": true,
+      "value": 3.9407198584758e-06
+    },
+    {
+      "name": "R1_compensation_failure_R0_sum_first_law",
+      "passed": true,
+      "value": 1.4534379033648293e-06
+    },
+    {
+      "name": "R1_compensation_failure_R1_sum_first_law",
+      "passed": true,
+      "value": 1.7473206597173885e-06
+    },
+    {
+      "name": "eta_witness_fixes_recorded_area",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "eta_witness_fixes_recorded_curvature",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "eta_witness_changes_geometric_control_entropy",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "area_witness_has_nonzero_recorded_area_response",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "curvature_witness_fixes_recorded_area",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "curvature_witness_changes_recorded_curvature",
+      "passed": true,
+      "value": null
+    },
+    {
+      "name": "R0_physical_restriction_pullback_duality",
+      "passed": true,
+      "value": 4.9960036108132044e-15
+    },
+    {
+      "name": "R1_physical_restriction_pullback_duality",
+      "passed": true,
+      "value": 2.6645352591003757e-15
+    }
+  ],
+  "checks_count": 95,
+  "distinct_check_names": 95,
+  "source_sha256": "9046894b4176a831588bf965ba2fc3c78a360f49be42f58c680224aae3cd746c"
+}

@@ -1,0 +1,222 @@
+{
+  "generated_utc": "2026-11-28T21:17:02.613156+00:00",
+  "excluded_directory_names": [
+    ".pytest_cache",
+    "__pycache__",
+    "temp",
+    "tmp"
+  ],
+  "excluded_file": "data/artifact_manifest.json",
+  "files": {
+    "code/common_model.py": {
+      "size_bytes": 4960,
+      "sha256": "d1226583a42792be8b8460ec3a70f708d8b47a7b817682aa496567cbab265baf"
+    },
+    "code/final_audit.py": {
+      "size_bytes": 13247,
+      "sha256": "1939e920f2c9ba2519931ff00a23fa863fc392b043dc9aa31eeb761c25264171"
+    },
+    "code/geometry.py": {
+      "size_bytes": 8321,
+      "sha256": "785eea50b9244b6889ecec41df65626a41a8db6dde77bd29620d47ebe47deeeb"
+    },
+    "code/prepare_model.py": {
+      "size_bytes": 1012,
+      "sha256": "c86d1279ce8d4adec82aeb65e732d69e04de7e51ded9fe6c46ab4cf2a0ddf873"
+    },
+    "code/reproduce_flat_ball.py": {
+      "size_bytes": 5301,
+      "sha256": "84e4ecd186b8e61b3bbc53e86f2ad7bd63d293d8942677a72f908db347628f83"
+    },
+    "code/reproduce_geometry.py": {
+      "size_bytes": 10079,
+      "sha256": "90eeca8c080d266d4112e493f1ff481679217a4b3302f908167c6c2587168850"
+    },
+    "code/reproduce_modular.py": {
+      "size_bytes": 17757,
+      "sha256": "7957593442033e9e47a9e838986a0e17a700acea85a0309865ee9ef8e0dc9e41"
+    },
+    "code/reproduce_protocol_control.py": {
+      "size_bytes": 2862,
+      "sha256": "c69baa280264edde5cf73ed853476978e6a06b7cad595f311f5e745b1432a92e"
+    },
+    "code/reproduce_statistics.py": {
+      "size_bytes": 13810,
+      "sha256": "9046894b4176a831588bf965ba2fc3c78a360f49be42f58c680224aae3cd746c"
+    },
+    "common_physical_assumption_ledger.md": {
+      "size_bytes": 3350,
+      "sha256": "af6ddceab72aa10e1defcbe986c173cbe6ad5fecbbb9f00c1f76e1d0361e5dec"
+    },
+    "data/final_audit.json": {
+      "size_bytes": 3389,
+      "sha256": "5b7240d86467af258fb6affce6f597263300f5519149f4580ac7d102dd8ae6e1"
+    },
+    "data/flat_ball_benchmark.json": {
+      "size_bytes": 11888,
+      "sha256": "5ad3927d87a2acf5a6622b46671c91b0aee060b40ff692bd63d53f3632a088c4"
+    },
+    "data/geometry_reproduction.json": {
+      "size_bytes": 525991,
+      "sha256": "16d89fe30024c6d49e8ae3f3fb7f4e19d09e2848ec08a833178031c88668e936"
+    },
+    "data/model_freeze.json": {
+      "size_bytes": 289,
+      "sha256": "3208583f9451d8a5228627af0841d21eedd85bb72809a46b83e56f92e4237396"
+    },
+    "data/model_runtime.json": {
+      "size_bytes": 527,
+      "sha256": "af8adb84080c828e7df41b108209ce1ed462c51bf9e8921b0d6a1dd14a56102f"
+    },
+    "data/model_state.npz": {
+      "size_bytes": 1841707,
+      "sha256": "f588ba8c6c09c564a15efb456b4a977545ebf0fdfa32b2181385e9ab5258a0b9"
+    },
+    "data/modular_diagnostics.json": {
+      "size_bytes": 152435,
+      "sha256": "4bbe7bd64b8c561bdcaf82e1bb2110b1c31383c039a3cced57043257b49eb96c"
+    },
+    "data/modular_validation.json": {
+      "size_bytes": 11049,
+      "sha256": "35cc34a7ba461cffd55e1104b1e35f64e2415101222ec79208b3293f7ab5ce79"
+    },
+    "data/prior_research_manifest.json": {
+      "size_bytes": 344676,
+      "sha256": "ca003c3c277e309913dfd3adb985cb4651ba987b3d0893aa360bda8cb826b8dc"
+    },
+    "data/protocol_control.json": {
+      "size_bytes": 2126,
+      "sha256": "d994f21cc699f218a1ed3ec35a40d77a7559e24bf0f1845fd12bc0e488fc4d7a"
+    },
+    "data/request_provenance.json": {
+      "size_bytes": 219,
+      "sha256": "e479f94b07fac4af1e660136de9af186340bf0449c700f18d63f4d500a0b529e"
+    },
+    "data/statistics_diagnostics.json": {
+      "size_bytes": 26527,
+      "sha256": "ad6c849c212a5c0d020ad017b0243af67013cd8b64155117738cb5a7141a270b"
+    },
+    "FINAL_INTEGRITY_AUDIT.md": {
+      "size_bytes": 2690,
+      "sha256": "91c281f78864b7e7eec5e4d4348c50752cb25dae8b647aef33b51638c26bf197"
+    },
+    "FROZEN_MODEL_v1.md": {
+      "size_bytes": 12938,
+      "sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5"
+    },
+    "full_variation_certificate.md": {
+      "size_bytes": 8011,
+      "sha256": "7f0930a96bdcaa05b13a8eff9523147b27dffa6d7336a28d010454cbecf156a3"
+    },
+    "ledgers/modular_baseline_inventory.md": {
+      "size_bytes": 5733,
+      "sha256": "5ee34b03bb7ba7f3b48f207e254583975d68d4e3c8b79d468fd39de163be1a35"
+    },
+    "ledgers/modular_feasibility.md": {
+      "size_bytes": 7238,
+      "sha256": "b38bd2d3b1d60dd30187be8e821c48834e4005a8b7f88935f15f161b30f72557"
+    },
+    "ledgers/modular_sources.md": {
+      "size_bytes": 3769,
+      "sha256": "ee6a582bc8991b7dac97c2e7d12f51282821c317f62707ae761686287c9ba281"
+    },
+    "ledgers/spectral_baseline_inventory.md": {
+      "size_bytes": 5055,
+      "sha256": "269b2068424e15adf5067ef16b8326dd818a4e1bd98ed19e246a261c1b78f061"
+    },
+    "ledgers/spectral_sources.md": {
+      "size_bytes": 3315,
+      "sha256": "3ff69c57a620655775f2da891c5db8bda58985f72d88481fd45bc22d33dfc97f"
+    },
+    "ledgers/statistical_baseline_inventory.md": {
+      "size_bytes": 5420,
+      "sha256": "3fa52956698e2f5f3bc8480d72590184907c4b90a6a4e0ae4ce3a699561d57ee"
+    },
+    "ledgers/statistical_sources.md": {
+      "size_bytes": 3701,
+      "sha256": "c0062f537d9aa3443558c1ead80ee76e2dc2292a02b8f81cd533e98197f4076e"
+    },
+    "ledgers/statistical_stage1_assessment.md": {
+      "size_bytes": 10706,
+      "sha256": "3a395f99f79d81a4c39299d5d7916e5e8415671e720190ff0b15db7897f3465e"
+    },
+    "mandatory_control_ledger.md": {
+      "size_bytes": 11392,
+      "sha256": "b6213a3d14caba95de84158458b364fb8dae356fe0902f625f6e58e2a42cabd0"
+    },
+    "negative_result_ledger.md": {
+      "size_bytes": 2876,
+      "sha256": "2eb1566a83f729f629c03df193d07fbbd7c0de9f5e7cf7cc8f72473a792ff079"
+    },
+    "proofs/flat_ball_benchmark_plan.md": {
+      "size_bytes": 7004,
+      "sha256": "70450d1c4dc40a7536f864aa841c76bf5a26f0ccade615456b76f58754015904"
+    },
+    "proofs/modular_and_propagation.md": {
+      "size_bytes": 19180,
+      "sha256": "7f91292d4d701bd4ffad2aa6bd9d14b336f99bd424185d0bf8f31350ec28be23"
+    },
+    "proofs/resource_convention_control.md": {
+      "size_bytes": 1558,
+      "sha256": "9da0246d3ce9d326e0a2f543cd8c156da12b2264e916658a83ada171b19e3182"
+    },
+    "proofs/spectral_service_obstruction.md": {
+      "size_bytes": 23543,
+      "sha256": "4c556393aae272e096146251876ab97b151fbfc64bbc60803f5cbc81142458d3"
+    },
+    "proofs/statistical_diagnostics.md": {
+      "size_bytes": 13090,
+      "sha256": "62744fbf9a3ad040125842d86d2ea003e6f7bb8299c4b23ad7ab9876119af5e1"
+    },
+    "README.md": {
+      "size_bytes": 3016,
+      "sha256": "54f0d980a065c7ac3b1cc509224092af64d57df02f422c675879ce357a3546d7"
+    },
+    "REPRODUCIBILITY.md": {
+      "size_bytes": 5638,
+      "sha256": "3cc9ecd53967e1f576d657e341ad3fa68b83b28005af12ac356f6cf1648f18f5"
+    },
+    "RESEARCH_LOG.md": {
+      "size_bytes": 4670,
+      "sha256": "eaf1580f41c7c49a377e55147dde24c8bd2edc839869940030027624991ca8fc"
+    },
+    "same_model_dependency_graph.md": {
+      "size_bytes": 1175,
+      "sha256": "480e5073648c31171d077700be4217827913ac907cfc35a277048eb66dc5051d"
+    },
+    "source_verification_ledger.md": {
+      "size_bytes": 5957,
+      "sha256": "c872b0472c63cfd3617d55098d6e96f779da574b2c1bb28da08264ca3312a9b1"
+    },
+    "WPX_01_physical_mechanism_and_model_selection.md": {
+      "size_bytes": 5915,
+      "sha256": "5e705e497cc2b56f2f7461de5caf0a0b566bf9ae536f781c404364ad8b736a61"
+    },
+    "WPX_02_common_spectral_modular_geometry.md": {
+      "size_bytes": 7675,
+      "sha256": "571de07a99ef5807c7c12ba1d9a7e15e2a213bb64f7503be6230e4cfe364bb6c"
+    },
+    "WPX_03_dynamical_curvature_and_fixed_volume.md": {
+      "size_bytes": 15200,
+      "sha256": "b1992557a2e7f3d8424bc1666d2bfc1f0ff8df95ac78c8f0ede28647e9727439"
+    },
+    "WPX_04_physical_statistical_equilibrium.md": {
+      "size_bytes": 12894,
+      "sha256": "eeccf7239bac22b4c0526b05161baef8c4602b580b7410e68ae9e822b9cc59cd"
+    },
+    "WPX_05_common_realization_and_gravitational_test.md": {
+      "size_bytes": 11663,
+      "sha256": "3b486c1649252454e61d7e703ea6270acc1741df547ade173fa6b122785c9580"
+    },
+    "WPX_final_scientific_verdict.md": {
+      "size_bytes": 11804,
+      "sha256": "e2721c0d6b776d14dc9c4557080c44621ce7d53e2df6fcffb5e083feb1c3719c"
+    },
+    "WPX_REQUEST.md": {
+      "size_bytes": 45452,
+      "sha256": "9241188bdfbe98e9cb398423700a4fdf2f78f445e3a660dee3c3b4a0e4efba4c"
+    }
+  },
+  "file_count": 52,
+  "total_bytes": 3279800
+}
