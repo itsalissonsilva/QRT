@@ -1,0 +1,91 @@
+{
+  "weakly coupled chain, lambda=0.15": {
+    "nonlocal_weight_original_frame": 0.018749623390967658,
+    "nonlocal_weight_recovered": 0.002753484764962825,
+    "emergent_graph_is_path": false,
+    "edge_strength_gap(weakest kept / strongest dropped)": 1.0989238544505413,
+    "pair_strengths": [
+      [
+        0.0,
+        0.0389,
+        0.0659,
+        0.0223,
+        0.0144
+      ],
+      [
+        0.0389,
+        0.0,
+        0.034,
+        0.0735,
+        0.0354
+      ],
+      [
+        0.0659,
+        0.034,
+        0.0,
+        0.068,
+        0.0169
+      ],
+      [
+        0.0223,
+        0.0735,
+        0.068,
+        0.0,
+        0.027
+      ],
+      [
+        0.0144,
+        0.0354,
+        0.0169,
+        0.027,
+        0.0
+      ]
+    ]
+  },
+  "chain, lambda=0.4": {
+    "nonlocal_weight_original_frame": 0.1127833624321821,
+    "nonlocal_weight_recovered": 0.003298032176353774,
+    "emergent_graph_is_path": false,
+    "edge_strength_gap(weakest kept / strongest dropped)": 1.0162266789871655,
+    "pair_strengths": [
+      [
+        0.0,
+        0.0342,
+        0.0048,
+        0.0008,
+        0.1394
+      ],
+      [
+        0.0342,
+        0.0,
+        0.0063,
+        0.0348,
+        0.0342
+      ],
+      [
+        0.0048,
+        0.0063,
+        0.0,
+        0.0296,
+        0.0519
+      ],
+      [
+        0.0008,
+        0.0348,
+        0.0296,
+        0.0,
+        0.0616
+      ],
+      [
+        0.1394,
+        0.0342,
+        0.0519,
+        0.0616,
+        0.0
+      ]
+    ]
+  },
+  "random spectrum (control)": {
+    "nonlocal_weight_recovered": 0.004603761424129903
+  }
+}

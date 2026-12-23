@@ -1,0 +1,39 @@
+{
+  "mass": 1.0,
+  "domain": "[-10,10), periodic Fourier regulator",
+  "interpretation": "known massive representation; no finite-dimensional HSMI claim",
+  "rows": [
+    {
+      "grid": 32,
+      "BH_residual": 37.12641939946707,
+      "Bp_residual": 18.254471102682533,
+      "translated_wedge_cross_residual": 37.12641939946706,
+      "null_boost_covariance_residual": 2.454061849228442,
+      "translation_commutator_norm": 0.0
+    },
+    {
+      "grid": 64,
+      "BH_residual": 7.653370525629475e-07,
+      "Bp_residual": 3.763786079648001e-07,
+      "translated_wedge_cross_residual": 7.65337054055771e-07,
+      "null_boost_covariance_residual": 4.601275391164695e-08,
+      "translation_commutator_norm": 0.0
+    },
+    {
+      "grid": 128,
+      "BH_residual": 9.072881397916145e-12,
+      "Bp_residual": 4.461896060590088e-12,
+      "translated_wedge_cross_residual": 9.073316142832723e-12,
+      "null_boost_covariance_residual": 1.3151486585990032e-12,
+      "translation_commutator_norm": 0.0
+    },
+    {
+      "grid": 256,
+      "BH_residual": 2.2311029511971173e-11,
+      "Bp_residual": 1.0972552633222912e-11,
+      "translated_wedge_cross_residual": 2.2312413462128213e-11,
+      "null_boost_covariance_residual": 9.16192818181169e-13,
+      "translation_commutator_norm": 0.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "exact_reduced_channel_errors": {
+    "ladder": 9.319649577597401e-16,
+    "anharmonic": 1.2676630622225168e-15,
+    "shifted_spin": 2.947766075001195e-16,
+    "irregular": 2.5301623770833043e-16
+  },
+  "uniform_vs_shifted_spin_gap_difference": 0.0,
+  "inherited_E2_eigenstate_rates": [
+    1.099020308623807,
+    1.099020308623807,
+    1.099020308623807
+  ],
+  "predicted_eigenstate_rate": 1.1,
+  "inherited_E2_all_species_rate_spread": 0.02200100912416425,
+  "corrected_E2_normalized_peak_overlaps": {
+    "E=2.0 | uniform ladder | qubit eigenstate": 0.9999284135270955,
+    "E=2.0 | uniform ladder | qubit superposition": 0.5000345829828945,
+    "E=2.0 | uniform ladder | oscillator coherent state": 0.9225863890143918,
+    "E=2.0 | anharmonic | qubit eigenstate": 0.9998463194645059,
+    "E=2.0 | anharmonic | qubit superposition": 0.5054625935624785,
+    "E=2.0 | anharmonic | oscillator coherent state": 0.8478912052118289,
+    "E=2.0 | spin precession (j=23/2, shifted) | qubit eigenstate": 0.9999284135270955,
+    "E=2.0 | spin precession (j=23/2, shifted) | qubit superposition": 0.5000345829828945,
+    "E=2.0 | spin precession (j=23/2, shifted) | oscillator coherent state": 0.9225863890143918
+  },
+  "truncated_oscillator": {
+    "1.0": {
+      "actual_mean_energy": 0.9980737000208693,
+      "retained_untruncated_probability": 0.9990847708527297,
+      "predicted_rate_using_actual_mean": 1.0499036850010435
+    },
+    "2.0": {
+      "actual_mean_energy": 1.8374233590239382,
+      "retained_untruncated_probability": 0.8880759989814814,
+      "predicted_rate_using_actual_mean": 1.091871167951197
+    }
+  },
+  "measurement_caveat": "Equal-weight time-state overlaps on a finite arbitrary window are not automatically a normalized covariant time POVM for anharmonic spectra."
+}

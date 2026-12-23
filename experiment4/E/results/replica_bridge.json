@@ -1,0 +1,109 @@
+{
+  "G": 0.7,
+  "units": "hbar=c=k_B=1",
+  "cover": "fixed local sectors; cone angle 2*pi*n",
+  "3": {
+    "hinge_measure": 0.9999999999999999,
+    "entropy": 0.3571428571406837,
+    "expected": 0.35714285714285715,
+    "derivative_error": 2.1734281041574377e-12,
+    "integer_covers": [
+      {
+        "n": 1,
+        "simplices": 8,
+        "action": -1.1205775507032316,
+        "identity_error": 2.842170943040401e-14,
+        "replica_excess": 0.0,
+        "predicted_excess": 0.0,
+        "error": 0.0
+      },
+      {
+        "n": 2,
+        "simplices": 16,
+        "action": -1.8840122442636063,
+        "identity_error": 5.684341886080802e-14,
+        "replica_excess": 0.357142857142857,
+        "predicted_excess": 0.35714285714285715,
+        "error": 1.6653345369377348e-16
+      },
+      {
+        "n": 3,
+        "simplices": 24,
+        "action": -2.647446937823977,
+        "identity_error": 2.842170943040401e-14,
+        "replica_excess": 0.714285714285718,
+        "predicted_excess": 0.7142857142857143,
+        "error": 3.6637359812630166e-15
+      },
+      {
+        "n": 4,
+        "simplices": 32,
+        "action": -3.4108816313843553,
+        "identity_error": 1.2789769243681803e-13,
+        "replica_excess": 1.0714285714285712,
+        "predicted_excess": 1.0714285714285714,
+        "error": 2.220446049250313e-16
+      }
+    ]
+  },
+  "4": {
+    "hinge_measure": 0.4330127018922192,
+    "entropy": 0.1546473935403878,
+    "expected": 0.15464739353293544,
+    "derivative_error": 7.452372052796363e-12,
+    "integer_covers": [
+      {
+        "n": 1,
+        "simplices": 8,
+        "action": -1.269257570107276,
+        "identity_error": 0.0,
+        "replica_excess": 0.0,
+        "predicted_excess": 0.0,
+        "error": 0.0
+      },
+      {
+        "n": 2,
+        "simplices": 16,
+        "action": -2.383867746681617,
+        "identity_error": 2.1316282072803006e-14,
+        "replica_excess": 0.15464739353293488,
+        "predicted_excess": 0.15464739353293544,
+        "error": 5.551115123125783e-16
+      },
+      {
+        "n": 3,
+        "simplices": 24,
+        "action": -3.498477923255956,
+        "identity_error": 7.105427357601002e-15,
+        "replica_excess": 0.309294787065872,
+        "predicted_excess": 0.3092947870658709,
+        "error": 1.1102230246251565e-15
+      },
+      {
+        "n": 4,
+        "simplices": 32,
+        "action": -4.613088099830297,
+        "identity_error": 1.4210854715202004e-14,
+        "replica_excess": 0.46394218059880643,
+        "predicted_excess": 0.4639421805988063,
+        "error": 1.1102230246251565e-16
+      }
+    ]
+  },
+  "microscopic_example": {
+    "probabilities": [
+      0.57,
+      0.28,
+      0.15
+    ],
+    "entropy": 0.9614061703080092,
+    "replica_entropy": 0.9614061703087783,
+    "error": 7.690514891578459e-13,
+    "modular_variance": 0.24938873909835269,
+    "log_Z_second_derivative": 0.24938709951294322,
+    "same_rank_different_entropy": [
+      0.9614061703080092,
+      1.0986122886681096
+    ]
+  }
+}

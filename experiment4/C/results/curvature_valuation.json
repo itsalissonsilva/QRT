@@ -1,0 +1,111 @@
+{
+  "regular_4_simplex": {
+    "dimension": 4,
+    "simplices": 1,
+    "facets": 5,
+    "hinges": 10,
+    "alternating": 1.2566691621835218,
+    "regge": 7.895885215817184,
+    "euler_regge": 7.895885215817184,
+    "identity_error": 0.0,
+    "euler_identity_error": 0.0,
+    "interior_max_defect": 0,
+    "scaling_errors": {
+      "0.3": 4.163336342344337e-17,
+      "2.0": 1.7763568394002505e-15,
+      "7.0": 0.0
+    },
+    "closed_form_V2": 1.2566691621835215
+  },
+  "flat_4_cube": {
+    "dimension": 4,
+    "simplices": 24,
+    "facets": 84,
+    "hinges": 110,
+    "alternating": 6.000000000000014,
+    "regge": 37.69911184307752,
+    "euler_regge": 37.69911184307752,
+    "identity_error": 9.237055564881302e-14,
+    "euler_identity_error": 9.237055564881302e-14,
+    "interior_max_defect": 5.329070518200751e-15,
+    "scaling_errors": {
+      "0.3": 1.2212453270876722e-15,
+      "2.0": 5.684341886080802e-14,
+      "7.0": 6.821210263296962e-13
+    }
+  },
+  "curved_ball_with_boundary": {
+    "dimension": 4,
+    "simplices": 24,
+    "facets": 84,
+    "hinges": 110,
+    "alternating": 5.995687711961992,
+    "regge": 37.67201693823676,
+    "euler_regge": 37.67201693823676,
+    "identity_error": 2.1316282072803006e-14,
+    "euler_identity_error": 2.1316282072803006e-14,
+    "interior_max_defect": 0.17976082005804095,
+    "scaling_errors": {
+      "0.3": 1.3322676295501878e-15,
+      "2.0": 0.0,
+      "7.0": 1.1368683772161603e-13
+    }
+  },
+  "closed_curved_S4": {
+    "dimension": 4,
+    "simplices": 6,
+    "facets": 15,
+    "hinges": 20,
+    "alternating": 3.209887954178938,
+    "regge": 20.168320831389835,
+    "euler_regge": 20.168320831389835,
+    "identity_error": 7.105427357601002e-15,
+    "euler_identity_error": 7.105427357601002e-15,
+    "interior_max_defect": 2.328837092221133,
+    "scaling_errors": {
+      "0.3": 1.6653345369377348e-16,
+      "2.0": 3.552713678800501e-15,
+      "7.0": 1.1368683772161603e-13
+    }
+  },
+  "nonmanifold_disconnected_link": {
+    "dimension": 4,
+    "simplices": 2,
+    "facets": 10,
+    "hinges": 19,
+    "alternating": 2.0803256224748248,
+    "regge": 14.431420908458705,
+    "euler_regge": 13.071071385283041,
+    "identity_error": 1.3603495231756586,
+    "euler_identity_error": 5.329070518200751e-15,
+    "interior_max_defect": 0,
+    "scaling_errors": {
+      "0.3": 8.326672684688674e-17,
+      "2.0": 1.0658141036401503e-14,
+      "7.0": 2.842170943040401e-14
+    }
+  },
+  "variation": [
+    {
+      "step": 0.001,
+      "max_simplex_schlaefli_residual": 0.0001448068586039214,
+      "variation_lhs": 1.79612127588058,
+      "variation_rhs": 1.7960762052974146,
+      "absolute_error": 4.507058316538526e-05
+    },
+    {
+      "step": 0.0001,
+      "max_simplex_schlaefli_residual": 1.447938765962442e-06,
+      "variation_lhs": 1.7960423015850324,
+      "variation_rhs": 1.796041850902699,
+      "absolute_error": 4.5068233345268993e-07
+    },
+    {
+      "step": 1e-05,
+      "max_simplex_schlaefli_residual": 1.4463897496375111e-08,
+      "variation_lhs": 1.7960415117812543,
+      "variation_rhs": 1.7960415073533842,
+      "absolute_error": 4.427870070600193e-09
+    }
+  ]
+}

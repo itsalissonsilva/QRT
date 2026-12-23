@@ -1,0 +1,74 @@
+{
+  "passivity": {
+    "one_copy_ergotropy": 0.0,
+    "two_copy_work_by_explicit_swap": 0.010000000000000009,
+    "probabilities": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "energies": [
+      0.0,
+      1.0,
+      3.0
+    ]
+  },
+  "thermal_GNS_generator": {
+    "beta": 1.0,
+    "eigenvalues": [
+      0.0,
+      -1.0,
+      -3.0,
+      1.0,
+      0.0,
+      -2.0,
+      3.0,
+      2.0,
+      0.0
+    ]
+  },
+  "reparametrization_counterexample": {
+    "matter_energy": 2.0,
+    "kappas": [
+      0.05,
+      0.1
+    ],
+    "relational_rates": [
+      1.1,
+      1.2
+    ]
+  },
+  "CNOT_signalling_counterexample": {
+    "control_to_target_mixed_background_score": 0.0,
+    "full_Heisenberg_commutator_norm": 4.0
+  },
+  "relative_entropy": {
+    "BKM_hessian": 0.0704526068671974,
+    "rows": [
+      {
+        "epsilon": 0.01,
+        "delta_S": -0.0013558419941113176,
+        "delta_K": -0.001352314553760832,
+        "relative_entropy": 3.5274403500056136e-06,
+        "identity_error": 4.799763017593328e-16,
+        "2D_over_epsilon2": 0.07054880700011228
+      },
+      {
+        "epsilon": 0.005,
+        "delta_S": -0.0006770385345999941,
+        "delta_K": -0.0006761572768803948,
+        "relative_entropy": 8.81257719736767e-07,
+        "identity_error": 1.3753104557978624e-16,
+        "2D_over_epsilon2": 0.07050061757894135
+      },
+      {
+        "epsilon": 0.0025,
+        "delta_S": -0.0003382988777835827,
+        "delta_K": -0.0003380786384401974,
+        "relative_entropy": 2.202393435882645e-07,
+        "identity_error": 2.0298975174359857e-16,
+        "2D_over_epsilon2": 0.07047658994824464
+      }
+    ]
+  }
+}

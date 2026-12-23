@@ -1,0 +1,21 @@
+WP4 continuation validation — 2026-11-27 (America/Sao_Paulo)
+
+Executed command:
+    python -m pytest experiment4/tests -q
+Observed result:
+    24 passed in 4.20s
+
+Environment:
+    Python 3.14.3, NumPy 2.4.2, SciPy 1.17.1, pytest 9.1.1
+
+Additional completed checks:
+    All experiment4 JSON files parse.
+    All five report display/inline math delimiters are balanced.
+    Local package navigation links resolve.
+    Numerical report tables compared to corresponding saved JSON outputs.
+    Primary theorem/source verification status recorded separately.
+
+Tests validate implementations against analytic controls and counterexamples.
+They do not verify external proofs, a Lorentzian continuum limit, a quantum
+spectral V2 construction, a gravitational path integral or microscopic entropy
+equality. Inherited modular Lie-fit generating code was not recovered.

@@ -1,0 +1,104 @@
+{
+  "brickwork depth 2": {
+    "gates": 4,
+    "decomposition_light_cone_pairs": 11,
+    "signalling_pairs": 11,
+    "signalling_subset_of_light_cone": true,
+    "signalling_pairs_list": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ]
+    ]
+  },
+  "SWAP network (depth n)": {
+    "gates": 10,
+    "decomposition_light_cone_pairs": 20,
+    "signalling_pairs": 4,
+    "signalling_subset_of_light_cone": true,
+    "signalling_pairs_list": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ]
+  },
+  "3-layer circuit followed by its inverse": {
+    "gates": 12,
+    "decomposition_light_cone_pairs": 20,
+    "signalling_pairs": 0,
+    "signalling_subset_of_light_cone": true,
+    "signalling_pairs_list": []
+  },
+  "single long-range gate (0,4)": {
+    "gates": 1,
+    "decomposition_light_cone_pairs": 2,
+    "signalling_pairs": 2,
+    "signalling_subset_of_light_cone": true,
+    "signalling_pairs_list": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        0
+      ]
+    ]
+  },
+  "Haar global unitary (no decomposition)": {
+    "signalling_pairs": 20
+  }
+}

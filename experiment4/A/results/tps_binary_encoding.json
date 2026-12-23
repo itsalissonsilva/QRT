@@ -1,0 +1,27 @@
+{
+  "chain lambda=0.15": {
+    "binary_residual": 0.024421591826120245,
+    "field_ratio": 11.315437063030155,
+    "equal_field_residual": 0.05634020885779999
+  },
+  "chain lambda=0.4": {
+    "binary_residual": 0.013447614377617613,
+    "field_ratio": 10.963934924530507,
+    "equal_field_residual": 0.06394790625826456
+  },
+  "random spectrum 0": {
+    "binary_residual": 0.0028980117129565838,
+    "field_ratio": 14.51254945131821,
+    "equal_field_residual": 0.07512185112590214
+  },
+  "random spectrum 1": {
+    "binary_residual": 0.0030360936055544136,
+    "field_ratio": 13.057841179092048,
+    "equal_field_residual": 0.08112746628061017
+  },
+  "random spectrum 2": {
+    "binary_residual": 0.00420074637365958,
+    "field_ratio": 16.940169476009352,
+    "equal_field_residual": 0.08262836143173274
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "date": "2026-11-27",
+  "timezone": "America/Sao_Paulo",
+  "note": "Final-state provenance record; not a pre-continuation baseline.",
+  "files": [
+    {
+      "path": "experiment4/A/foundational_checks.py",
+      "category": "continuation",
+      "bytes": 2683,
+      "sha256": "26b7a08966e726a0d25bf0c275d6b428592c0d2823a1b718669236a947a0f277"
+    },
+    {
+      "path": "experiment4/A/results/foundational_checks.json",
+      "category": "continuation",
+      "bytes": 1712,
+      "sha256": "023a4ba4b56c13148fbb1703157623ab8fdc01e407f7c336a914669a2276fb27"
+    },
+    {
+      "path": "experiment4/A/results/signalling_vs_decomposition.json",
+      "category": "inherited",
+      "bytes": 1649,
+      "sha256": "127f43c3c5095013c39e3289a85b6ba472930467cd2d82edb65bc8339690f2ad"
+    },
+    {
+      "path": "experiment4/A/results/tps_binary_encoding.json",
+      "category": "inherited",
+      "bytes": 837,
+      "sha256": "6b81f714a62e1aa677556af3dfde6a22748760c0277b8fcbd06e2a269bfc4005"
+    },
+    {
+      "path": "experiment4/A/results/tps_from_spectrum.json",
+      "category": "inherited",
+      "bytes": 1702,
+      "sha256": "70fd7e81d59ef1f073ede7f31375c0c239babd650c42685c6db48f2970d05073"
+    },
+    {
+      "path": "experiment4/A/signalling_vs_decomposition.py",
+      "category": "inherited",
+      "bytes": 3788,
+      "sha256": "acea703741fa6dd4e455abe0f805b72bcfae8085a9546651f7f63b8075cb864b"
+    },
+    {
+      "path": "experiment4/A/tps_binary_encoding.py",
+      "category": "inherited",
+      "bytes": 2016,
+      "sha256": "e8ed343f10ff93bf39361684e5c2694c5eb73a9aac09598140af297881c073d1"
+    },
+    {
+      "path": "experiment4/A/tps_from_spectrum.py",
+      "category": "inherited",
+      "bytes": 5205,
+      "sha256": "73b46e59869a8ed57c8ddff45171ef953f2e93cfb10562c6b6706ffcbe4152e5"
+    },
+    {
+      "path": "experiment4/B/coarse_order.py",
+      "category": "inherited",
+      "bytes": 2727,
+      "sha256": "82657a27437cf0ea8b25b9e20b93d3cc6feaaa3040f144db5ecb8235eb44aa06"
+    },
+    {
+      "path": "experiment4/B/coarse_order_continuation.py",
+      "category": "continuation",
+      "bytes": 4473,
+      "sha256": "683485c4bb35ef661748c63a7b8c7a197d763ca3b6e9edd0f60b8f4189be91a5"
+    },
+    {
+      "path": "experiment4/B/modular_inclusion.py",
+      "category": "inherited",
+      "bytes": 4900,
+      "sha256": "79baf55315617f98d77df6bc6da83c07fb2bd1b3734b9ffa25f567e5aadfce35"
+    },
+    {
+      "path": "experiment4/B/multiple_modular.py",
+      "category": "continuation",
+      "bytes": 2250,
+      "sha256": "b5b3c03245c304b28d6e636ec3b97fb2d9b4747dc96bd6ef71b436c928f4e404"
+    },
+    {
+      "path": "experiment4/B/results/coarse_order.json",
+      "category": "inherited",
+      "bytes": 2589,
+      "sha256": "8ddddb12b0992b1e8496152c9cba77dda80782146a48168508b80a7aa2321622"
+    },
+    {
+      "path": "experiment4/B/results/coarse_order_continuation.json",
+      "category": "continuation",
+      "bytes": 5751,
+      "sha256": "acc62bf8487cc8c2cc20e718a4970509797b41210684031143828a9aa92bdf12"
+    },
+    {
+      "path": "experiment4/B/results/modular_inclusion.json",
+      "category": "inherited",
+      "bytes": 11901,
+      "sha256": "b659170967eb5803bea301c9cddf83fdb14e6c448c66f0c3d0899ed7cc76ab21"
+    },
+    {
+      "path": "experiment4/B/results/modular_lie_algebra.json",
+      "category": "inherited",
+      "bytes": 3014,
+      "sha256": "9f9e9da6e5dfa66f97c71f552ccdbe249971e3e130304c90405f5ad2aad2d2c2"
+    },
+    {
+      "path": "experiment4/B/results/modular_lie_algebra_scaled.json",
+      "category": "inherited",
+      "bytes": 1214,
+      "sha256": "b7da4af01c8478a27704242044160a79ef541cdc5eabbea035848197166a6fff"
+    },
+    {
+      "path": "experiment4/B/results/multiple_modular.json",
+      "category": "continuation",
+      "bytes": 1346,
+      "sha256": "26038232441452ca09293e5d754fbcc3202adb503620f4f98700c7292d3ec201"
+    },
+    {
+      "path": "experiment4/C/curvature_valuation.py",
+      "category": "continuation",
+      "bytes": 2614,
+      "sha256": "9f3b897c3137c31e4718f47f4968433c19d687e656c61f4c22201e66e55f8bd2"
+    },
+    {
+      "path": "experiment4/C/results/curvature_valuation.json",
+      "category": "continuation",
+      "bytes": 3257,
+      "sha256": "5061a485955abf55b4b5a8fdfedbefc7d91b5248b2e98d151a88ad98668d6678"
+    },
+    {
+      "path": "experiment4/C/results/valuation_hierarchy.json",
+      "category": "continuation",
+      "bytes": 1066,
+      "sha256": "8c87a12b6bff8e2ab6bd8674cdc24b463dcc54bc151135c46e5a33f18a673723"
+    },
+    {
+      "path": "experiment4/C/valuation_hierarchy.py",
+      "category": "continuation",
+      "bytes": 1915,
+      "sha256": "e1ed43d85f0413a16cdeab82001c0102127ae38dcbef5cbf1ccd6302ce6d19c6"
+    },
+    {
+      "path": "experiment4/D/clock_audit.py",
+      "category": "continuation",
+      "bytes": 2618,
+      "sha256": "1b1ea72f784fdd55fab98831d3a8603342b323e398f05cd3012b91721333ec28"
+    },
+    {
+      "path": "experiment4/D/relational_clocks.py",
+      "category": "inherited",
+      "bytes": 5305,
+      "sha256": "d62a712a866f70ebd932e9d8d81986564b15e6d73ed572f46adbb55b4b90f59d"
+    },
+    {
+      "path": "experiment4/D/results/clock_audit.json",
+      "category": "continuation",
+      "bytes": 1834,
+      "sha256": "8263decbc82e0987ad164a5ca76e7d2e1cdc139546b67339e2e1592fe525cbc9"
+    },
+    {
+      "path": "experiment4/D/results/relational_clocks.json",
+      "category": "inherited",
+      "bytes": 9070,
+      "sha256": "fcc5933368c0c17445ac5cb426676f8464f7a554ad91c96a44d91fc7c8d88e04"
+    },
+    {
+      "path": "experiment4/E/replica_bridge.py",
+      "category": "continuation",
+      "bytes": 2296,
+      "sha256": "ff7f38497db999ec44031c5553b8022bdc44bac021bef2b8a4075fb5b0410fbc"
+    },
+    {
+      "path": "experiment4/E/results/replica_bridge.json",
+      "category": "continuation",
+      "bytes": 3130,
+      "sha256": "593d5cd7a0cb10d77679bcd8be06bd251d09c9e61f2a2e8d8124ecb63b30bac4"
+    },
+    {
+      "path": "experiment4/geometry.py",
+      "category": "continuation",
+      "bytes": 5321,
+      "sha256": "ee5c32cf17aa2c498184fd5d44227e21b3e6bf1d0b949486cc0d475541a327cd"
+    },
+    {
+      "path": "experiment4/LITERATURE_VERIFICATION.md",
+      "category": "continuation",
+      "bytes": 8375,
+      "sha256": "14023fc651431d55e7957ae501d607316f23435946c77a8675fd2f8ecc58e4f1"
+    },
+    {
+      "path": "experiment4/ORIGINAL_WP4_BRIEF_RECOVERED_PARTIAL.md",
+      "category": "continuation",
+      "bytes": 20312,
+      "sha256": "7f6728c3ed9ad72ac6893e1adca9bec41e17218d8e4e6ae56ed699052e673fde"
+    },
+    {
+      "path": "experiment4/README.md",
+      "category": "continuation",
+      "bytes": 5076,
+      "sha256": "2036a7e05a4abe4b89ec6c2a5dbbd615e6d76241c4f9c79bd45ec02e2aaf00cf"
+    },
+    {
+      "path": "experiment4/RESEARCH_LOG.md",
+      "category": "continuation",
+      "bytes": 6662,
+      "sha256": "0f5718efd6c220bf8329eac318e6a1dddbe08c2372f84013ca8d9066816bf02e"
+    },
+    {
+      "path": "experiment4/tests/test_wp4.py",
+      "category": "continuation",
+      "bytes": 6433,
+      "sha256": "c539dc4216f29fabcac366632f00fdfaa9a5c747833d63410a82957b0ee8f330"
+    },
+    {
+      "path": "experiment4/VALIDATION.txt",
+      "category": "continuation",
+      "bytes": 861,
+      "sha256": "db2dbfdf46c2875370fa2615984d6ecd81e1d0b18f0ac9bbc472229fe3ae6e4f"
+    },
+    {
+      "path": "reports/WP1_Experiment1_report.md",
+      "category": "inherited_context",
+      "bytes": 42564,
+      "sha256": "df45ae9357cb31adf1e13dfae1a419c6dd580fe877cd34b9437b613a570d63d7"
+    },
+    {
+      "path": "reports/WP2_comparative_report.md",
+      "category": "inherited_context",
+      "bytes": 45702,
+      "sha256": "ba46d00f7a8e983a5208c504984540696416d72f01dccbef2c927249d93fd7b6"
+    },
+    {
+      "path": "reports/WP3A_quantum_relational_dynamics.md",
+      "category": "inherited_context",
+      "bytes": 15858,
+      "sha256": "ed174deef3dd20ca18e2ebbfdab3589bea982769ff6a4bd4ed0ad94679b29c3f"
+    },
+    {
+      "path": "reports/WP3B_spectral_actions_discrete_gravity.md",
+      "category": "inherited_context",
+      "bytes": 21532,
+      "sha256": "964a01bac1f6aa63641219fc6a6fb968e69bb0f3da63df1f09b3b8f75fcb358c"
+    },
+    {
+      "path": "reports/WP3C_quantum_thermodynamic_consistency.md",
+      "category": "inherited_context",
+      "bytes": 12110,
+      "sha256": "4c4c542e8d4a7db8cabf70a00770312dc3883aac25ceed9d95d3c4d7ed4ca511"
+    },
+    {
+      "path": "reports/WP3D_synthesis.md",
+      "category": "inherited_context",
+      "bytes": 16024,
+      "sha256": "34ec9cf77fdeee64e5ce0df60766b484ef4883a892d41eeb940bf668ff36f263"
+    },
+    {
+      "path": "reports/WP4_interim_results.md",
+      "category": "inherited_context",
+      "bytes": 6406,
+      "sha256": "9b595bc0f20e1905a52fe4fb57c387dfc8be2b3f293adb9d169d57808d5c7bc1"
+    },
+    {
+      "path": "reports/WP4A_quantum_relational_foundations.md",
+      "category": "continuation_report",
+      "bytes": 18399,
+      "sha256": "9e45d1e599faa50576ba68df104d9c048c1408b4225b1f4b30e844996d5992eb"
+    },
+    {
+      "path": "reports/WP4B_emergent_locality_time_spacetime.md",
+      "category": "continuation_report",
+      "bytes": 21418,
+      "sha256": "800a1d34574ddf40114698dcafba384e308edf4022fae1b0346368d867bbb8a2"
+    },
+    {
+      "path": "reports/WP4C_spectral_invariants_geometric_gravity.md",
+      "category": "continuation_report",
+      "bytes": 19293,
+      "sha256": "da66f864bd93ecc1b4b77b17d4daf2490ea178bf70a3628a14f3ca6f0f59b0a6"
+    },
+    {
+      "path": "reports/WP4D_modular_thermodynamic_gravity.md",
+      "category": "continuation_report",
+      "bytes": 16432,
+      "sha256": "d2fabcf6eafdb052c1aafd3164570703d4d1bdd5dc9a7e69b095852dd2ffb711"
+    },
+    {
+      "path": "reports/WP4E_unification_and_synthesis.md",
+      "category": "continuation_report",
+      "bytes": 26832,
+      "sha256": "62bf20574470396c5906f6abf63c51739ed04f7bc662686a6dc7185dd46abf8d"
+    },
+    {
+      "path": "emergent_spacetime_research_proposal.md",
+      "category": "inherited_context_or_dependency",
+      "bytes": 31671,
+      "sha256": "4084b16241704c683ed1f7ea462ad22852c765fc1c36c675207e04bba6d22143"
+    },
+    {
+      "path": "experiment3/common/causal.py",
+      "category": "inherited_context_or_dependency",
+      "bytes": 8180,
+      "sha256": "dc9d1c7f32356c8c8a5e70c71655aa331ed346c3c78ae12e22f37eeb1a48eb3c"
+    },
+    {
+      "path": "experiment3/common/rewriting.py",
+      "category": "inherited_context_or_dependency",
+      "bytes": 7429,
+      "sha256": "23efc84382ea1ea0702155eedab3cf7aaceaeec1db881a45c95c87f5eebe1e36"
+    }
+  ]
+}

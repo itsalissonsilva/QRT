@@ -1,0 +1,249 @@
+{
+  "page_wootters_conditional_vs_schroedinger_max_infidelity": 2.220446049250313e-16,
+  "universal": {
+    "table": {
+      "E=0.0 | uniform ladder | qubit eigenstate": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=0.0 | uniform ladder | qubit superposition": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=0.0 | uniform ladder | oscillator coherent state": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=0.0 | anharmonic | qubit eigenstate": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.996354676775198
+      },
+      "E=0.0 | anharmonic | qubit superposition": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.996354676775198
+      },
+      "E=0.0 | anharmonic | oscillator coherent state": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.996354676775198
+      },
+      "E=0.0 | spin precession (j=23/2, shifted) | qubit eigenstate": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=0.0 | spin precession (j=23/2, shifted) | qubit superposition": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.99830195977661
+      },
+      "E=0.0 | spin precession (j=23/2, shifted) | oscillator coherent state": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=1.0 | uniform ladder | qubit eigenstate": {
+        "rate": 1.0489845688096542,
+        "min_visibility": 23.998221114304968
+      },
+      "E=1.0 | uniform ladder | qubit superposition": {
+        "rate": 1.0489845688096542,
+        "min_visibility": 18.18877044033217
+      },
+      "E=1.0 | uniform ladder | oscillator coherent state": {
+        "rate": 1.0484327040322923,
+        "min_visibility": 22.528161472806833
+      },
+      "E=1.0 | anharmonic | qubit eigenstate": {
+        "rate": 1.0489845688096542,
+        "min_visibility": 23.99618112511216
+      },
+      "E=1.0 | anharmonic | qubit superposition": {
+        "rate": 1.0423621914813104,
+        "min_visibility": 13.00272350980093
+      },
+      "E=1.0 | anharmonic | oscillator coherent state": {
+        "rate": 1.0483959130471348,
+        "min_visibility": 21.099143949596822
+      },
+      "E=1.0 | spin precession (j=23/2, shifted) | qubit eigenstate": {
+        "rate": 1.0489845688096542,
+        "min_visibility": 23.99822111430496
+      },
+      "E=1.0 | spin precession (j=23/2, shifted) | qubit superposition": {
+        "rate": 1.0489845688096542,
+        "min_visibility": 18.18877044033217
+      },
+      "E=1.0 | spin precession (j=23/2, shifted) | oscillator coherent state": {
+        "rate": 1.0484327040322923,
+        "min_visibility": 22.528161472806833
+      },
+      "E=2.0 | uniform ladder | qubit eigenstate": {
+        "rate": 1.099020308623807,
+        "min_visibility": 23.998281924650293
+      },
+      "E=2.0 | uniform ladder | qubit superposition": {
+        "rate": 1.1093953664382123,
+        "min_visibility": 12.000829991589468
+      },
+      "E=2.0 | uniform ladder | oscillator coherent state": {
+        "rate": 1.0920300214438887,
+        "min_visibility": 22.142073336345405
+      },
+      "E=2.0 | anharmonic | qubit eigenstate": {
+        "rate": 1.099020308623807,
+        "min_visibility": 23.99631166714814
+      },
+      "E=2.0 | anharmonic | qubit superposition": {
+        "rate": 1.114031030568053,
+        "min_visibility": 12.131102245499484
+      },
+      "E=2.0 | anharmonic | oscillator coherent state": {
+        "rate": 1.0924347222806208,
+        "min_visibility": 20.349388925083893
+      },
+      "E=2.0 | spin precession (j=23/2, shifted) | qubit eigenstate": {
+        "rate": 1.099020308623807,
+        "min_visibility": 23.998281924650293
+      },
+      "E=2.0 | spin precession (j=23/2, shifted) | qubit superposition": {
+        "rate": 1.1093953664382123,
+        "min_visibility": 12.000829991589468
+      },
+      "E=2.0 | spin precession (j=23/2, shifted) | oscillator coherent state": {
+        "rate": 1.0920300214438887,
+        "min_visibility": 22.142073336345405
+      }
+    },
+    "rate_spread_across_clocks_and_species_at_E=2": 0.02200100912416425,
+    "mean_rate_vs_E": [
+      0.9993,
+      1.0481,
+      1.1007
+    ],
+    "prediction_1+kappa*E (universal)": [
+      1.0,
+      1.05,
+      1.1
+    ]
+  },
+  "mechanism-specific": {
+    "table": {
+      "E=0.0 | uniform ladder | qubit eigenstate": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=0.0 | uniform ladder | qubit superposition": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=0.0 | uniform ladder | oscillator coherent state": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.99830195977665
+      },
+      "E=0.0 | anharmonic | qubit eigenstate": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.996354676775198
+      },
+      "E=0.0 | anharmonic | qubit superposition": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.996354676775198
+      },
+      "E=0.0 | anharmonic | oscillator coherent state": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.996354676775162
+      },
+      "E=0.0 | spin precession (j=23/2, shifted) | qubit eigenstate": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776608
+      },
+      "E=0.0 | spin precession (j=23/2, shifted) | qubit superposition": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.99830195977661
+      },
+      "E=0.0 | spin precession (j=23/2, shifted) | oscillator coherent state": {
+        "rate": 0.9992799478619183,
+        "min_visibility": 23.998301959776633
+      },
+      "E=1.0 | uniform ladder | qubit eigenstate": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.9191129925139
+      },
+      "E=1.0 | uniform ladder | qubit superposition": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.84419191552024
+      },
+      "E=1.0 | uniform ladder | oscillator coherent state": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.901063941712067
+      },
+      "E=1.0 | anharmonic | qubit eigenstate": {
+        "rate": 0.9948650296430224,
+        "min_visibility": 23.935622714420532
+      },
+      "E=1.0 | anharmonic | qubit superposition": {
+        "rate": 0.9948650296430224,
+        "min_visibility": 23.76393967115434
+      },
+      "E=1.0 | anharmonic | oscillator coherent state": {
+        "rate": 0.9948650296430224,
+        "min_visibility": 23.893894664620465
+      },
+      "E=1.0 | spin precession (j=23/2, shifted) | qubit eigenstate": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.919112992513906
+      },
+      "E=1.0 | spin precession (j=23/2, shifted) | qubit superposition": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.844191915520224
+      },
+      "E=1.0 | spin precession (j=23/2, shifted) | oscillator coherent state": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.90106394171205
+      },
+      "E=2.0 | uniform ladder | qubit eigenstate": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.6907340341985
+      },
+      "E=2.0 | uniform ladder | qubit superposition": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.438279474034545
+      },
+      "E=2.0 | uniform ladder | oscillator coherent state": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.716409267603137
+      },
+      "E=2.0 | anharmonic | qubit eigenstate": {
+        "rate": 0.9903765294538117,
+        "min_visibility": 23.741695285382487
+      },
+      "E=2.0 | anharmonic | qubit superposition": {
+        "rate": 0.9907812302905438,
+        "min_visibility": 23.099726997169324
+      },
+      "E=2.0 | anharmonic | oscillator coherent state": {
+        "rate": 0.9915170499936931,
+        "min_visibility": 23.72920314140596
+      },
+      "E=2.0 | spin precession (j=23/2, shifted) | qubit eigenstate": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.690734034198467
+      },
+      "E=2.0 | spin precession (j=23/2, shifted) | qubit superposition": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.438279474034488
+      },
+      "E=2.0 | spin precession (j=23/2, shifted) | oscillator coherent state": {
+        "rate": 1.0007147962830594,
+        "min_visibility": 23.716409267603137
+      }
+    },
+    "rate_spread_across_clocks_and_species_at_E=2": 0.010338266829247655,
+    "mean_rate_vs_E": [
+      0.9993,
+      0.9988,
+      0.9974
+    ],
+    "prediction_1+kappa*E (universal)": [
+      1.0,
+      1.15,
+      1.3
+    ]
+  }
+}
