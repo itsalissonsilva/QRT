@@ -1,0 +1,31 @@
+{
+  "records": 5,
+  "numeric_entries": 4036,
+  "results": [
+    {
+      "path": "scalar_pairs.json",
+      "numeric_entries": 1367,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "dirac/spectral_transfer.json",
+      "numeric_entries": 745,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "collective/angular_pole.json",
+      "numeric_entries": 127,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "collective/phase_price.json",
+      "numeric_entries": 170,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "alternative/goldstino.json",
+      "numeric_entries": 1627,
+      "max_abs_difference": 0.0
+    }
+  ]
+}
