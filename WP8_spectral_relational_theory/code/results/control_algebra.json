@@ -1,0 +1,50 @@
+{
+  "hidden_local_qubits": {
+    "lie_dim": 9,
+    "centre_dim": 0,
+    "adjoint_commutant_dim": 3,
+    "factor_dims": [
+      2,
+      2,
+      2
+    ],
+    "irreducible": true,
+    "max_projector_distance_to_truth": 1.8578741796633974e-15
+  },
+  "hidden_qutrit_qubit": {
+    "lie_dim": 11,
+    "factor_dims": [
+      2,
+      3
+    ],
+    "irreducible": true,
+    "max_projector_distance_to_truth": 1.2022646320165887e-14
+  },
+  "with_entangling_generator": {
+    "lie_dim": 18,
+    "factor_dims": [
+      2,
+      4
+    ],
+    "irreducible": true
+  },
+  "collective_controls": {
+    "lie_dim": 3,
+    "irreducible": false,
+    "generated_assoc_dim": 20,
+    "commutant_dim": 5,
+    "expected": "spin 3/2 (+) 2 x spin 1/2: assoc dim 16+4=20, commutant 1+4=5"
+  },
+  "random_controls": {
+    "lie_dim": 64,
+    "factor_dims": [
+      8
+    ]
+  },
+  "leakage": {
+    "true_interface": 5.394182357336825e-29,
+    "coarse_grained_true": 3.9504040712705705e-29,
+    "random_interface": 28.52749324720971,
+    "permuted_true": 5.415038451608354e-29
+  }
+}

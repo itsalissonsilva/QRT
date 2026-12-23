@@ -1,0 +1,36 @@
+{
+  "rows": {
+    "collinear_3": {
+      "mean_width_price": 2.499999994859581,
+      "steiner": 2.5,
+      "mst": 2.5
+    },
+    "equilateral_triangle": {
+      "mean_width_price": 1.4999999996573052,
+      "steiner": 1.7320508075688772,
+      "mst": 1.9999999999999998
+    },
+    "obtuse_triangle": {
+      "mean_width_price": 1.0319705133138732,
+      "steiner": 1.0639410298049854,
+      "mst": 1.0639410298049854
+    },
+    "unit_square": {
+      "mean_width_price": 1.9999999958876646,
+      "steiner": 2.7320508075688767,
+      "mst": 3.0
+    },
+    "regular_tetrahedron": {
+      "mean_width_price": 1.8272438327395832,
+      "steiner": 2.439157588755424,
+      "mst": 3.0,
+      "mean_width_exact": 1.8245203439081783
+    },
+    "triangle_with_interior_site": {
+      "mean_width_price": 1.4999999996573052,
+      "steiner": 1.732050807568877,
+      "mst": 1.7320508075688772
+    }
+  },
+  "statement": "W(S) <= Steiner(S) <= MST(S); equality W = Steiner iff S collinear; interior sites leave W unchanged (shared-label freeness) but not wiring costs"
+}

@@ -1,0 +1,50 @@
+\section{Proofs for Section~\ref{sec:geometry}}\label{app:proofs}
+
+\begin{lemma}[Single dynamics does not select interfaces]\label{lem:gauge}
+Let $U$ have nondegenerate spectrum on $\mathbb C^d$, $d\ge4$, and let $\omega$ commute with $U$. No tensor-product structure into nontrivial factors is invariant under conjugation by all unitaries commuting with $U$ and $\omega$. Hence no rule covariant under isomorphisms of $(\omega,U)$ outputs a nontrivial interface.
+\end{lemma}
+\begin{proof}
+In an eigenbasis of $U$ the diagonal unitaries $D_\varphi$ commute with $U$ and $\omega$. They act on the matrix unit $e_{ab}$ with character $e^{i(\varphi_a-\varphi_b)}$, so every invariant subspace is spanned by its diagonal part and by individual off-diagonal matrix units. A factor $M_2\otimes\mathbb 1_{d/2}$ contains off-diagonal elements but no rank-one element, so it cannot be invariant. A covariant rule must output an invariant structure.
+\end{proof}
+
+\begin{lemma}[Commuting factors]\label{lem:factors}
+Let $\mathcal A_1,\dots,\mathcal A_n\subseteq\B(\HH)$ be mutually commuting unital $*$-subalgebras that together generate $\B(\HH)$. Then each $\mathcal A_l$ is a factor, and there is a unitary $\HH\cong\bigotimes_l\HH_l$ with $\mathcal A_l=\B(\HH_l)\otimes\mathbb 1$.
+\end{lemma}
+\begin{proof}
+The centre of $\mathcal A_l$ commutes with all generators of $\B(\HH)$, so it is trivial. For two commuting factors $\mathcal A,\mathcal C$ generating $\B(\HH)$, write $\HH=\mathbb C^{a}\otimes\mathbb C^{m}$ with $\mathcal A=M_a\otimes\mathbb 1$. Then $\mathcal C\subseteq\mathcal A'=\mathbb 1\otimes M_m$, and $\mathcal A\vee\mathcal C=M_a\otimes\mathcal C_2=\B(\HH)$ forces $\mathcal C_2=M_m$. Induct on $n$.
+\end{proof}
+
+\begin{lemma}[Non-isotypic tensor products]\label{lem:noniso}
+Let $V,V'$ be nontrivial finite-dimensional irreducible representations of a complex simple Lie algebra. Then $V\otimes V'$ contains at least two non-isomorphic irreducible components.
+\end{lemma}
+\begin{proof}
+Let $\lambda,\mu\ne0$ be the highest weights. The weight $\lambda+\mu$ occurs in $V\otimes V'$ with multiplicity one, so if $V\otimes V'$ were isotypic it would equal $V(\lambda+\mu)$. By Weyl's dimension formula, $\dim V(\lambda+\mu)=\prod_{\beta>0}\frac{\langle\lambda+\mu+\rho,\beta\rangle}{\langle\rho,\beta\rangle}$. Each factor is at most the product of the corresponding factors for $\lambda$ and $\mu$, because $(x+y+c)c\le(x+c)(y+c)$ for $x,y\ge0$, $c>0$. The inequality is strict for the highest root $\theta$, since $\langle\lambda,\theta\rangle,\langle\mu,\theta\rangle>0$ for nonzero dominant weights. Hence $\dim V(\lambda+\mu)<\dim V\dim V'$.
+\end{proof}
+
+\begin{lemma}[Unitaries without cross-influence]\label{lem:product}
+If a unitary $W$ on $\bigotimes_k\Pi_k$ has no influence from $k$ to $k'$ for all $k\ne k'$, then $W=e^{i\phi}\bigotimes_kw_k$.
+\end{lemma}
+\begin{proof}
+By \cref{prop:erasure}, $W^*(\B(\Pi_{k'})\otimes\mathbb 1)W$ commutes with every $\B(\Pi_k)$, $k\ne k'$, so it lies in $\B(\Pi_{k'})\otimes\mathbb 1$, with equality by dimension. Each restriction is an automorphism of a full matrix algebra, hence implemented by some $w_{k'}$. Then $(\bigotimes w_k)W^*$ commutes with every factor and is a scalar.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:control}]
+(a) A compact Lie algebra is reductive, and its decomposition into centre and simple ideals is unique. By Schur's lemma, irreducibility makes $\mathfrak z$ act by scalars. The generated $*$-algebra of an irreducible set is $\B(\HH)$. Distinct ideals commute, so the $\mathcal A_l$ commute and generate $\B(\HH)$; apply \cref{lem:factors}. Each $\mathfrak g_l$ acts irreducibly on $\HH_l$, since otherwise $\mathfrak g$ would not act irreducibly.
+
+(b) Suppose all $e^{-itK}$ have zero cross-leakage. By \cref{lem:product} they are local, so $\mathfrak g\subseteq\bigoplus_k\mathfrak u(\Pi_k)$ (differentiate at $t=0$). The representation of a simple ideal $\mathfrak g_l$ on $\HH$ is then the tensor product of its representations $\rho_k$ on the $\Pi_k$. By (a), it is also isotypic: $m$ copies of the nontrivial irreducible $\HH_l$. Consequently no $\rho_k$ contains a trivial summand together with a nontrivial one. By \cref{lem:noniso} (applied to the complexification, which is simple), at most one $\rho_k$ is nontrivial. Each ideal therefore acts on a single $\Pi_{k(l)}$, and $\mathcal A_l\subseteq\B(\Pi_{k(l)})\otimes\mathbb 1$. The algebras $\mathcal C_k=\bigvee_{k(l)=k}\mathcal A_l\subseteq\B(\Pi_k)\otimes\mathbb 1$ generate $\B(\HH)$, which forces $\mathcal C_k=\B(\Pi_k)\otimes\mathbb 1$ and $\Pi_k=\bigotimes_{k(l)=k}\HH_l$. The converse is immediate from (a).
+
+(c) Covariance is clear. The commutant of an irreducible algebra is $\mathbb C\mathbb 1$.
+\end{proof}
+
+\paragraph{Clifford formula.} If $U$ is Clifford, $UQ_iU^\dagger$ is a Pauli string for each $Q\in\{X,Y,Z\}$. $[U^\dagger P_jU,Q_i]\neq0$ exactly when $P_j$ anticommutes with the $j$-component of $UQ_iU^\dagger$, which happens for two of the three Paulis $P$ whenever that component is not the identity. Each nonzero commutator has squared norm $4d$, so~\eqref{eq:threechi} gives $\chi_{j\leftarrow i}=\frac13\#\{Q:j\in\operatorname{supp}(UQ_iU^\dagger)\}$.
+
+\section{Numerical methods and reproducibility}\label{app:numerics}
+
+All numbers in this paper are produced by a self-contained Python package (NumPy, SciPy, Matplotlib) with fixed seeds. Each script writes JSON, and figures and tables are generated from the JSON files only.
+\begin{itemize}[leftmargin=*]
+\item \texttt{spectral\_influence.py} (seed 8101) verifies \cref{thm:bridge} for random unitaries and random channels with mixed interface dimensions to $10^{-15}$, together with the support inequality $J'\ge J/d_i^2$. It checks the exact identity and both bounds of \cref{thm:noisy} for $\epsilon\in[0.01,1]$, the second-order coefficients for $\alpha\in\{0.5,1,2,5\}$, parallel additivity, data processing, the certificate of \cref{prop:certificate} (300 random entanglement-breaking qubit channels and the amplitude-damping family), \cref{thm:prep} on three- and four-qubit unitaries, \cref{cor:jv}, the bipartite reduction and the bottleneck inequality.
+\item \texttt{control\_algebra.py} (seed 8201) computes Lie closures, the commutant of the adjoint action, ideals and generated algebras for \cref{tab:control}.
+\item \texttt{propagation\_geometry.py} (seed 8301) uses binary symplectic simulation of random two-qubit Clifford brickwork circuits and exact dense simulation of the ten-qubit Dirac automaton.
+\item \texttt{crofton.py} (seed 8401) computes mean widths (exact quadrature in the plane, Monte Carlo in three dimensions, compared with the exact tetrahedral value) and Steiner trees by exhaustive topology enumeration with local optimisation.
+\end{itemize}
+A regression suite of 13 tests recomputes the finite identities and checks the saved data.

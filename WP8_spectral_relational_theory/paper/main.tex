@@ -1,0 +1,421 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{booktabs,array,graphicx,enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\usepackage[capitalise,nameinlink]{cleveref}
+\setlength{\emergencystretch}{2.5em}
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\B}{\mathcal B}
+\newcommand{\D}{\mathcal D}
+\newcommand{\E}{\mathcal E}
+\newcommand{\I}{\mathcal I}
+\newcommand{\Dt}{\widetilde D}
+\newcommand{\Qt}{\widetilde Q}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle #1|}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\cg}{\chi_{\rm gen}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\bi}{{\bar\imath}}
+\newcommand{\bj}{{\bar\jmath}}
+\newcommand{\KK}{\mathcal K}
+
+\title{Operational Locality and the Asymptotic Spectrum of Quantum Processes}
+\author{[Authors withheld in this draft]}
+\date{Draft, 28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Which parts of a quantum process can influence which others is the operational content of locality. Asymptotic spectra of tensors and of hypothesis-testing pairs, on the other hand, are algebraic invariants with a rigorous conversion theory and, in recent work, a Euclidean geometry. We connect the two.
+
+To every input and output interface of a process we associate an erasure dichotomy: the process's Choi state paired with the Choi state of the same process after its input is replaced by noise. Its sandwiched R\'enyi spectral points form a family of influence witnesses with the following properties. They are faithful and bounded by $2\log d_i$. They are additive under parallel composition and monotone under common output processing. They carry Stein and strong-converse operational meanings. Their quadratic response at the maximally noisy point equals the averaged-commutator measure of operator spreading. Their order-$\infty$ member certifies quantum, not merely classical, transmission.
+
+For unitary processes the response is an exact function of the second Schmidt moment of the pure Choi tensor across a directed cut. Consequently the Jensen--Vrana spectral points of that tensor, including Strassen's flattening ranks, bound influence. Two spectra of one process are thereby related. Building on this, irreducible control Lie algebras select operational interfaces uniquely, influence arrival times recover dimension and light cones of calibrated circuits, and the Euclidean mean-width price is the Crofton lower bound of physical wiring cost.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Locality in quantum theory has two faces. Operationally, it is a statement about information flow: interventions at one interface of a process should affect only certain outputs, and only after composition through intermediate interfaces. Algebraically, a process carries invariants that are blind to how it is used: tensor ranks, entanglement spectra, divergences between states. Asymptotic spectral theory turns such invariants into a conversion theory. Strassen's asymptotic spectrum of tensors characterises asymptotic restriction of tensors by monotone semiring homomorphisms~\cite{strassen1988,cvz2023}. Jensen and Vrana extended this to pure-state LOCC transformations with success probabilities~\cite{jensenvrana2020}. Perry, Vrana and Werner did the same for pairs of states (dichotomies) under relative submajorization~\cite{pvw2020}, where sandwiched R\'enyi divergences appear as spectral points. A recent preprint shows that compatible spectral prices of tensors placed in a real Hilbert space realise Euclidean geometry: a binary wire costs its length, and a shared label costs the mean width of its sites~\cite{eg2026}.
+
+These two descriptions of a process have so far been developed separately. Operational influence is usually characterised qualitatively, by commutation or semicausality~\cite{beckman2001,eggeling2002,schumacher2005,lorenz2021}, or by entropic criteria on Choi states~\cite{allen2017}. Quantitative measures of operator spreading (averaged commutators, out-of-time-order correlators and quantum Boolean influences~\cite{montanaro2010,hosur2016,styliaris2021}) are not usually connected to asymptotic resource theory. Conversely, the spectral literature treats states, tensors and dichotomies, not the influence structure of a process with interfaces. This paper constructs the missing link and shows that it has consequences.
+
+\paragraph{Main results.}
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item \emph{Erasure dichotomies.} Influence from an input interface $i$ to an output interface $j$ is witnessed by a dichotomy. It pairs the Choi state $J(\Phi_j)$ with the Choi state $J(\Phi_j\circ\D_i)$ of the process after erasure of input $i$ (\cref{sec:spectral}). The sandwiched R\'enyi spectral points of this dichotomy define a family $\I_\alpha(i\to j)$ of influence witnesses. They are faithful, bounded by $2\log d_i$, additive under parallel composition and monotone under common output processing. They also satisfy a bottleneck inequality under sequential composition.
+\item \emph{Spectral response equals information propagation.} The tangent metric of the order-two spectral point at the maximally noisy reference is exactly the averaged commutator between Heisenberg-evolved output observables and input operators (\cref{thm:bridge}). The identity holds for every channel and every interface dimension. It is realised by a family of physically implementable noisy processes, with exact finite-noise bounds (\cref{thm:noisy}).
+\item \emph{Beyond the quadratic measure.} The order-$\infty$ member detects quantum transmission: any value above $\log d_i$ certifies that the Choi state is entangled across the interface (\cref{prop:certificate}). Amplitude damping shows that this certificate succeeds where the quadratic response cannot.
+\item \emph{Two spectra of one process.} For unitary processes the quadratic response is an exact function of the second Schmidt moment of the pure Choi tensor across a directed cut (\cref{thm:prep}). Hence every Jensen--Vrana spectral point of the Choi preparation, including the tensor-rank face of Strassen's spectrum, bounds influence (\cref{cor:jv}).
+\item \emph{Interfaces, propagation and Euclidean prices.} An irreducible control Lie algebra determines a unique finest operational interface, characterised as the zero set of spectral leakage (\cref{thm:control}). Arrival times of spectral influence reconstruct dimension and light cones in calibration models, and fail to assign a dimension to all-to-all controls (\cref{sec:geometry}). The Euclidean mean-width price is the Crofton lower bound of the length of any wiring network, strict for non-collinear sites (\cref{prop:crofton}).
+\end{enumerate}
+
+Several ingredients are known, and we use them rather than rediscover them:
+\begin{itemize}[leftmargin=*]
+\item the equivalence between no-signalling and factorisation through a partial trace~\cite{beckman2001,eggeling2002};
+\item conditional mutual information of the Choi state as a causal criterion~\cite{allen2017};
+\item the relation between averaged out-of-time-order correlators and R\'enyi-2 entropies of Choi states~\cite{hosur2016};
+\item operator entanglement as the bipartite average of such correlators~\cite{zanardi2001op,styliaris2021};
+\item the identification of the zero-exponent face of the LOCC spectrum with the tensor spectrum~\cite{jensenvrana2020}.
+\end{itemize}
+What is new is the erasure dichotomy as the object that places influence inside the dichotomy spectrum, the exact identities and bounds connecting it to commutators and to preparation spectra, and the uses we make of them.
+
+\section{Quantum relational processes and operational influence}\label{sec:processes}
+
+\paragraph{Processes with interfaces.} A \emph{quantum relational process} is a channel $\Phi:\B(\HH_{\rm in})\to\B(\HH_{\rm out})$ together with tensor decompositions $\HH_{\rm in}=\bigotimes_k\HH_k$ and $\HH_{\rm out}=\bigotimes_l\KK_l$ into \emph{interfaces}: registers that can be prepared, intervened on and read out independently. We write $d=\dim\HH_{\rm in}$, $d_i=\dim\HH_i$ and $e_j=\dim\KK_j$. For an output interface $j$, $\Phi_j=\Tr_{\bj}\circ\Phi$ is the channel to that interface. Interfaces are data. \Cref{sec:control} shows how they can be derived from independently specified control capabilities, and why a single global dynamics cannot determine them.
+
+\paragraph{Erasure.} Let $\D_i(\rho)=\tfrac{1}{d_i}\mathbb 1_i\otimes\Tr_i\rho$ replace input $i$ by maximal noise while keeping the marginal of the other inputs. Its Heisenberg dual $\E_i=\D_i^*$, $\E_i(M)=\tfrac{1}{d_i}\mathbb 1_i\otimes\Tr_iM$, is the trace-preserving conditional expectation onto the commutant of $\B(\HH_i)$, and it is the Hilbert--Schmidt-orthogonal projection onto that commutant. For any orthonormal unitary basis $\{V_b\}_{b=1}^{d_i^2}$ of $\B(\HH_i)$ (Weyl operators, for instance), $\D_i=d_i^{-2}\sum_b\Ad V_b$. The comparison $(\Phi_j,\Phi_j\circ\D_i)$ asks a concrete operational question: does destroying the information at one interface change what is observable at another?
+
+\begin{definition}[Influence]\label{def:influence}
+Input $i$ \emph{influences} output $j$ if there exist a finite ancilla, a state $\rho$ of all inputs and the ancilla, and a channel $\mathcal C$ on $\B(\HH_i\otimes\HH_{\rm anc})$, such that the marginal of $(\Phi\otimes\id)(\rho)$ on $\KK_j$ differs from that of $(\Phi\otimes\id)((\mathcal C\otimes\id)\rho)$.
+\end{definition}
+
+\begin{proposition}[Erasure criterion]\label{prop:erasure}
+The following are equivalent:
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item $i$ does not influence $j$;
+\item $\Phi_j=\Phi_j\circ\D_i$;
+\item $\Phi_j^*(O)=\E_i(\Phi_j^*(O))$ for every $O\in\B(\KK_j)$;
+\item $[\B(\HH_i)\otimes\mathbb 1,\Phi_j^*(O)]=0$ for every $O\in\B(\KK_j)$.
+\end{enumerate}
+If influence exists, it can be detected with a product pure background and a unitary intervention without ancilla.
+\end{proposition}
+\begin{proof}
+(b)$\Leftrightarrow$(c) is duality. (c)$\Leftrightarrow$(d) holds because the range of $\E_i$ is $\mathbb 1_i\otimes\B(\HH_{\bi})=(\B(\HH_i)\otimes\mathbb 1)'$.
+
+(c)$\Rightarrow$(a): $\mathcal C^*$ is unital and acts only on $\HH_i\otimes\HH_{\rm anc}$, so it fixes $\mathbb 1_{i,\rm anc}\otimes m$.
+
+(a)$\Rightarrow$(d): suppose $M=\Phi_j^*(O)$, with $O$ Hermitian, is not in the commutant. Since unitaries span $\B(\HH_i)$, some unitary $u$ on $\HH_i$ gives $\Delta=u^*Mu-M\neq0$. Product states span the state space, so a product pure state $\rho$ has $\Tr\rho\Delta\neq0$.
+\end{proof}
+
+Condition (b) is the semicausality condition of~\cite{beckman2001,eggeling2002}: $\Phi_j$ factors through $\Tr_i$. The point of writing it as a comparison of two processes is that the pair $(\Phi_j,\Phi_j\circ\D_i)$ is an object of asymptotic spectral theory.
+
+\begin{remark}[Restricted interventions and memory]\label{rem:restricted}
+Suppose the admissible interventions at $i$ are generated by a unitary group $\mathcal G\subseteq U(\HH_i)$, closed under the operations it generates. Replacing $\D_i$ by the twirl $\D_{\mathcal G}=\int_{\mathcal G}\Ad g\,dg$, whose dual is the trace-preserving expectation onto $\mathcal G'$, gives the same equivalences with $\B(\HH_i)$ replaced by the algebra generated by $\mathcal G$. For a causally ordered comb, apply the criterion to the channel obtained after the interventions at the intervening teeth are fixed. Influence for all such choices is then a family of channel statements; we do not develop a full comb theory here.
+\end{remark}
+
+\section{Spectral characterisation of information flow}\label{sec:spectral}
+
+\subsection{The erasure dichotomy}
+Let $J(\Psi)=(\id_R\otimes\Psi)(\ket\Omega\bra\Omega)$ be the normalised Choi state of a channel $\Psi$ with input dimension $d$, where $\ket\Omega=d^{-1/2}\sum_k\ket{k}_R\ket{k}$ and the reference $R=\bigotimes_kR_k$ copies the input interfaces. Writing $J_{ij}=J(\Phi_j)$ and $J'_{ij}=J(\Phi_j\circ\D_i)$, one has
+\begin{equation}\label{eq:Jprime}
+J'_{ij}=\tfrac{1}{d_i}\mathbb 1_{R_i}\otimes\Tr_{R_i}J_{ij}.
+\end{equation}
+The pair $(J_{ij},J'_{ij})$ is the \emph{erasure dichotomy} of $i\to j$. For $\alpha\in[\tfrac12,1)\cup(1,\infty)$, the sandwiched R\'enyi quantities~\cite{mullerlennert2013,wilde2014} are
+\[
+\Qt_\alpha(\rho\Vert\sigma)=\Tr\big(\sigma^{\frac{1-\alpha}{2\alpha}}\rho\,\sigma^{\frac{1-\alpha}{2\alpha}}\big)^\alpha,\qquad
+\Dt_\alpha=\tfrac{1}{\alpha-1}\log\Qt_\alpha,
+\]
+with $\Dt_1$ the Umegaki relative entropy and $\Dt_\infty=D_{\max}$. We define the \emph{spectral influence family}
+\begin{equation}
+\I_\alpha(i\to j)=\Dt_\alpha\big(J(\Phi_j)\,\big\Vert\,J(\Phi_j\circ\D_i)\big).
+\end{equation}
+
+\begin{proposition}[Range and faithfulness]\label{prop:range}
+$J'_{ij}\ge d_i^{-2}J_{ij}$. Hence $0\le\I_\alpha(i\to j)\le\I_\infty(i\to j)\le2\log d_i$ for all $\alpha\ge\tfrac12$. Moreover $\I_\alpha(i\to j)=0$ if and only if $i$ does not influence $j$, and $\alpha\mapsto\I_\alpha$ is nondecreasing. The upper bound is attained by the identity channel from $i$ to $j$ for every $\alpha$.
+\end{proposition}
+\begin{proof}
+$\Phi_j\circ\D_i-d_i^{-2}\Phi_j=d_i^{-2}\sum_{b\ne1}\Phi_j\circ\Ad V_b$ (with $V_1=\mathbb 1$) is completely positive, so its Choi operator is positive. This gives $D_{\max}\le\log d_i^2$. Faithfulness and monotonicity in $\alpha$ are properties of sandwiched R\'enyi divergences of normalised states~\cite{mullerlennert2013,beigi2013}; combine them with \cref{prop:erasure}. For the identity channel, $J_{ij}$ is maximally entangled between $R_i$ and $\KK_j$ (tensored with the other reference marginals). $J'_{ij}$ is maximally mixed on that $d_i^2$-dimensional pair, and $\Dt_\alpha$ of a pure state against a maximally mixed state on its support is $\log d_i^2$.
+\end{proof}
+
+The support statement matters. Erasure is a finite average over unitaries that includes the identity, so the comparator always dominates a fixed fraction of the original process. All members of the family are therefore finite and uniformly bounded, unlike generic channel divergences.
+
+\begin{proposition}[Structural properties]\label{prop:structure}
+For $\alpha\ge\tfrac12$:
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item \emph{Covariance.} $\I_\alpha$ is invariant under local unitaries on any interface.
+\item \emph{Common output processing.} $\I_\alpha(i\to j;\mathcal N\circ\Phi)\le\I_\alpha(i\to j;\Phi)$ for every channel $\mathcal N$ on $\KK_j$.
+\item \emph{Unital input preprocessing.} $\I_\alpha(i\to j;\Phi\circ\mathcal K)\le\I_\alpha(i\to j;\Phi)$ for every unital channel $\mathcal K$ acting on a single input interface (including $i$).
+\item \emph{Parallel additivity.} For $\Phi=\Phi^{(1)}\otimes\Phi^{(2)}$ with $i=(i_1,i_2)$ and $j=(j_1,j_2)$, $\I_\alpha(i\to j)=\I_\alpha(i_1\to j_1;\Phi^{(1)})+\I_\alpha(i_2\to j_2;\Phi^{(2)})$.
+\item \emph{Bottleneck.} If $\Phi=\Psi\circ\Lambda$ with $\Lambda$ mapping all inputs to an intermediate interface $M$, then $\I_\alpha(i\to j;\Psi\circ\Lambda)\le\Dt_\alpha(J(\Lambda)\Vert J(\Lambda\circ\D_i))$. In particular, mediated influence vanishes unless a chain of direct influences connects $i$ to $j$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) Local unitaries act on $J$ and $J'$ by the same unitary conjugation, since erasure commutes with them.
+
+(b) $J(\mathcal N\circ\Psi)=(\id\otimes\mathcal N)J(\Psi)$ for both members; apply data processing~\cite{frank2013,beigi2013,wilde2014}.
+
+(c) The transpose trick gives $J(\Psi\circ\mathcal K)=(\mathcal K^{\mathsf T}\otimes\id)J(\Psi)$, where $\mathcal K^{\mathsf T}$ is completely positive and trace-preserving because $\mathcal K$ is unital. Moreover $\D_i\circ\mathcal K=\mathcal K\circ\D_i$ when $\mathcal K$ acts on another interface, and $\mathcal K\circ\D_i=\D_i=\D_i\circ\mathcal K$ when it acts on $i$. Both members are therefore processed by the same channel.
+
+(d) Choi states and erasures factorise, and $\Qt_\alpha$ is multiplicative under tensor products.
+
+(e) $\Psi_j$ is a common post-processing of $J(\Lambda)$ and $J(\Lambda\circ\D_i)$. The support statement follows from \cref{prop:erasure} by composing commutation relations.
+\end{proof}
+
+General input-changing preprocessing is \emph{not} free. Allowing all superchannels~\cite{cdp2008} would trivialise channel conversion: a superchannel may route its input to a bypass memory, discard the output of the given channel and apply any other channel to the memory. The free operations above are exactly those that act identically on both members of the dichotomy.
+
+\paragraph{Asymptotic meaning.} Erasure dichotomies are elements of the semiring of dichotomies, with tensor product for independent uses and block sums for classically flagged alternatives. Perry, Vrana and Werner characterise asymptotic relative submajorization in that semiring by monotone homomorphisms, including $\Qt_\alpha$ for $\alpha\ge1$~\cite{pvw2020}. Each member of the influence family therefore inherits an operational task.
+\begin{itemize}[leftmargin=*]
+\item $\I_1(i\to j)$ is the Stein exponent for testing ``input $i$ intact'' against ``input $i$ erased'' on copies of the Choi state~\cite{hiaipetz1991,ogawanagaoka2000}. By~\eqref{eq:Jprime} it equals the conditional mutual information $I(R_i:\KK_j\mid R_\bi)$ of the Choi state, the causal criterion of~\cite{allen2017}.
+\item For $\alpha>1$, $\I_\alpha$ governs strong-converse exponents~\cite{mosonyi2015}.
+\item $\I_\infty$ is the one-shot max-divergence.
+\end{itemize}
+The spectral parameter thus indexes distinct asymptotic tasks; it is not a fitting parameter.
+
+\subsection{Spectral response equals information propagation}
+
+Let $\sigma_0=\mathbb 1/(de_j)$ be the maximally mixed state on $R\otimes\KK_j$, and let
+\[g_\sigma(X,Y)=\operatorname{Re}\Tr(X\sigma^{-1/2}Y\sigma^{-1/2})\]
+be the quadratic form of $\Qt_2$ at $\sigma$. That is, for traceless Hermitian $X$,
+\[\Qt_2(\sigma+X\Vert\sigma)=\Tr\big((\sigma+X)\sigma^{-1/2}(\sigma+X)\sigma^{-1/2}\big)=1+g_\sigma(X,X)\]
+exactly; $g_\sigma$ is the $\chi^2$ information metric~\cite{temme2010,petz1996}. Define the \emph{influence response}
+\begin{equation}
+\cg(i\to j)=g_{\sigma_0}(\Delta J_{ij},\Delta J_{ij}),\qquad \Delta J_{ij}=J_{ij}-J'_{ij}.
+\end{equation}
+
+\begin{theorem}[Spectral response equals averaged commutators]\label{thm:bridge}
+For every channel $\Phi$ and interfaces $i,j$, every Hilbert--Schmidt-orthonormal basis $\{G_a\}$ of $\B(\KK_j)$, and every orthonormal unitary basis $\{V_b\}$ of $\B(\HH_i)$,
+\begin{equation}\label{eq:bridge}
+\cg(i\to j)=\frac{e_j}{d}\sum_a\norm{(\id-\E_i)\Phi_j^*(G_a)}_2^2
+=\frac{e_j}{2dd_i^2}\sum_{a,b}\norm{[\Phi_j^*(G_a),V_b]}_2^2 .
+\end{equation}
+For qubit interfaces with Pauli bases this reads
+\begin{equation}\label{eq:threechi}
+g_{\sigma_0}(\Delta J_{ij},\Delta J_{ij})=3\chi_{j\leftarrow i},\qquad
+\chi_{j\leftarrow i}=\frac{1}{24d}\sum_{P,Q\in\{X,Y,Z\}}\norm{[\Phi_j^*(P_j),Q_i]}_2^2 .
+\end{equation}
+\end{theorem}
+\begin{proof}
+Expanding a channel $\Psi$ in an orthonormal basis gives $J(\Psi)=\frac1d\sum_a\Psi^*(G_a^\dagger)^{\mathsf T}\otimes G_a$, hence $\norm{J(\Psi)}_2^2=d^{-2}\sum_a\norm{\Psi^*(G_a)}_2^2$. Apply this to $\Psi=\Phi_j-\Phi_j\circ\D_i$, whose dual is $(\id-\E_i)\circ\Phi_j^*$, and use $g_{\sigma_0}(X,X)=de_j\norm X_2^2$; this is the first equality.
+
+For the second, $\E_i(M)=d_i^{-2}\sum_bV_bMV_b^\dagger$, and $\E_i$ is an orthogonal projection, so
+\[
+\sum_b\norm{[M,V_b]}_2^2=2d_i^2\norm M_2^2-2\sum_b\operatorname{Re}\Tr(M^\dagger V_bMV_b^\dagger)=2d_i^2\norm{M-\E_iM}_2^2.
+\]
+For qubits, take $G_a\in\{\mathbb 1,X,Y,Z\}/\sqrt2$ and $V_b\in\{\mathbb 1,X,Y,Z\}$. Identity terms vanish, giving $\cg=(8d)^{-1}\sum_{P,Q}\norm{[\Phi_j^*(P),Q]}_2^2=3\chi$.
+\end{proof}
+
+The right-hand side of~\eqref{eq:bridge} is the averaged squared commutator between Heisenberg-evolved output observables and input operators. For qubits it is the quantum Boolean influence~\cite{montanaro2010} of input $i$ on the evolved Pauli observables of output $j$, averaged over those observables; it is also an averaged out-of-time-order correlator~\cite{hosur2016}. \Cref{thm:bridge} identifies this information-propagation measure with the tangent metric that a spectral point of the dichotomy semiring induces on erasure dichotomies. The identity needs no unitarity and no qubit structure.
+
+The maximally mixed reference is not a formal device. It is the Choi state of the completely depolarising channel $\mathcal R(\rho)=\Tr(\rho)\mathbb 1/e_j$, and the comparison can be run as a physical experiment in which the process is applied only with probability $\epsilon$.
+
+\begin{theorem}[Noisy realisation]\label{thm:noisy}
+Let $\Phi_\epsilon=(1-\epsilon)\mathcal R+\epsilon\Phi_j$ for $\epsilon\in(0,1]$. Then $\Phi_\epsilon\circ\D_i=(1-\epsilon)\mathcal R+\epsilon\Phi_j\circ\D_i$, both are channels, and with $\rho_\epsilon=J(\Phi_\epsilon)$, $\sigma_\epsilon=J(\Phi_\epsilon\circ\D_i)$:
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item $\Qt_2(\rho_\epsilon\Vert\sigma_\epsilon)=1+\epsilon^2g_{\sigma_\epsilon}(\Delta J_{ij},\Delta J_{ij})$ exactly;
+\item with $\lambda=\lambda_{\max}(J'_{ij})$ and $D=de_j$,
+\[
+\frac{\cg(i\to j)}{1+\epsilon(D\lambda-1)}\;\le\;\frac{\Qt_2(\rho_\epsilon\Vert\sigma_\epsilon)-1}{\epsilon^2}\;\le\;\frac{\cg(i\to j)}{1-\epsilon};
+\]
+\item for every $\alpha\ge\tfrac12$, $\Dt_\alpha(\rho_\epsilon\Vert\sigma_\epsilon)=\tfrac{\alpha}{2}\epsilon^2\cg(i\to j)+O(\epsilon^3)$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+$\mathcal R\circ\D_i=\mathcal R$ gives the first statement.
+
+(a) $\Qt_2(\rho\Vert\sigma)=\Tr(\rho\sigma^{-1/2}\rho\sigma^{-1/2})$. Write $\rho=\sigma+\Delta$ with $\Tr\Delta=0$.
+
+(b) The map $A\mapsto\Tr(XAXA)$ is monotone on positive operators for Hermitian $X$: if $A\le B$, then $\Tr(XBXB)-\Tr(XAXA)=\Tr\big((B-A)^{1/2}X(A+B)X(B-A)^{1/2}\big)\ge0$. Now $(1-\epsilon)\sigma_0\le\sigma_\epsilon\le((1-\epsilon)/D+\epsilon\lambda)\mathbb 1$, and $x\mapsto x^{-1/2}$ is operator monotone decreasing.
+
+(c) $\Dt_\alpha$ is smooth near the faithful pair $(\sigma_0,\sigma_0)$, nonnegative, and zero on the diagonal. Its Hessian therefore depends only on $\rho-\sigma$. At $\sigma_0\propto\mathbb 1$, $\Qt_\alpha(\sigma_0+X\Vert\sigma_0)=1+\tfrac{\alpha(\alpha-1)}2D\norm X_2^2+O(X^3)$.
+\end{proof}
+
+Every member of the spectral family thus sees the same quadratic response, scaled by $\alpha/2$, in the weak-signal limit. The family carries more information away from that limit. Its order-$\infty$ member separates quantum from classical transmission, which no quadratic measure can do.
+
+\begin{proposition}[Quantum-transmission certificate]\label{prop:certificate}
+If $J_{ij}$ is separable across $R_i\,|\,R_\bi\KK_j$, then $\I_\infty(i\to j)\le\log d_i$. Consequently $\I_\infty(i\to j)>\log d_i$ certifies that the process transmits entanglement from interface $i$ to $(j,\text{references of the other inputs})$. For a single-qubit channel, $\chi>1/3$ certifies that the channel is not entanglement-breaking.
+\end{proposition}
+\begin{proof}
+If $J=\sum_xp_x\alpha_x\otimes\beta_x$, then $J\le\sum_xp_x\mathbb 1\otimes\beta_x=\mathbb 1_{R_i}\otimes\Tr_{R_i}J=d_iJ'$ by~\eqref{eq:Jprime}.
+
+For a qubit channel with $\Phi^*(P)=t_P\mathbb 1+\sum_QT_{PQ}Q$, \cref{thm:bridge} gives $\chi=\norm T_F^2/3$. The Choi correlation matrix is $T$ up to signs, and separable two-qubit states have correlation matrices of trace norm at most one~\cite{devicente2007}, so $\norm T_F\le\norm T_1\le1$ for entanglement-breaking channels~\cite{horodecki2003}.
+\end{proof}
+
+For amplitude damping with transmissivity $\eta$, the channel is entanglement-breaking only at $\eta=0$. Yet $\chi=(2\eta+\eta^2)/3<1/3$ for $\eta<\sqrt2-1$; for instance $\chi=0.034$ at $\eta=0.05$. In contrast, $\I_\infty$ exceeds $\log 2$ for every $\eta>0$ tested: it equals $1.597$ bits at $\eta=0.05$ (\cref{fig:summary}b). Influence witnessed through the spectral family therefore resolves the difference between classical and quantum information flow that the commutator measure blurs.
+
+\begin{proposition}[Universality of the erasure comparator]\label{prop:universal}
+For every channel $\mathcal C$ acting on input $i$,
+\[
+\tfrac12\norm{\Phi_j\circ\mathcal C-\Phi_j}_\diamond\le\norm{\Phi_j-\Phi_j\circ\D_i}_\diamond\le\sup_{\mathcal C}\norm{\Phi_j\circ\mathcal C-\Phi_j}_\diamond .
+\]
+\end{proposition}
+\begin{proof}
+$\D_i\circ\mathcal C=\D_i$, so $\Phi_j\circ\mathcal C-\Phi_j=(\Phi_j-\Phi_j\D_i)\circ\mathcal C-(\Phi_j-\Phi_j\D_i)$; the diamond norm is submultiplicative. The second inequality holds because $\D_i$ is itself an intervention.
+\end{proof}
+
+Erasure is thus a universal intervention: up to a factor two, it detects every way of signalling through interface $i$. This is why a single dichotomy per interface pair suffices.
+
+\section{Relation to the asymptotic spectrum of tensors}\label{sec:tensor}
+
+A unitary process $W$ also defines a \emph{preparation}: its pure Choi tensor $\ket W=(\mathbb 1\otimes W)\ket\Omega$, with parties $R_1,\dots,R_n,\KK_1,\dots,\KK_n$. Grouped into two laboratories, it is a resource of the pure-state LOCC semiring. For bipartite pure states, the asymptotic spectrum of that semiring consists of the functionals $f_\alpha(\psi)=\sum_k\lambda_k^\alpha$, $\alpha\in[0,1]$, of the unnormalised Schmidt weights~\cite{jensenvrana2020}. The face $\alpha=0$ (rank) is the tensor-spectrum point given by flattening rank, and more generally the zero-exponent face is identified with Strassen's spectrum. Which cut is relevant to influence? For $i\to j$ it is the \emph{directed cut}
+\begin{equation}
+C_{ij}=\big(R_\bi\cup\KK_j\;\big|\;R_i\cup\KK_\bj\big),
+\end{equation}
+which separates the receiver together with the references of all senders except $i$ from the sender $i$ together with all other receivers.
+
+\begin{theorem}[Influence response from the preparation spectrum]\label{thm:prep}
+Let $W$ be unitary, and let $\lambda_k$ be the normalised Schmidt weights of $\ket W$ across $C_{ij}$. Then
+\begin{equation}\label{eq:prep}
+\cg(i\to j)=e_j^2-\frac{de_j}{d_i}\sum_k\lambda_k^2
+=e_j^2-2^{I_2(R_\bi:\KK_j)},
+\end{equation}
+where $I_2$ is the R\'enyi-2 mutual information (base 2) of the Choi state. In particular, $0\le\cg\le e_j^2-1$. Equality $\cg=0$ holds if and only if $\sum_k\lambda_k^2$ attains its maximum $d_ie_j/d$.
+\end{theorem}
+\begin{proof}
+With $M_a=\Phi_j^*(G_a)$, $\norm{(\id-\E_i)M}_2^2=\norm M_2^2-d_i^{-1}\norm{\Tr_iM}_2^2$ and $\sum_a\norm{M_a}_2^2=de_j$ by unitarity. The reduced Choi state on $R_\bi\KK_j$ is $d^{-1}\sum_a(\Tr_iM_a)^{\mathsf T}\otimes G_a$, whose purity is $d^{-2}\sum_a\norm{\Tr_iM_a}_2^2=\sum_k\lambda_k^2$. Insert both into \cref{thm:bridge}. For the second form, the marginals on $R_\bi$ and $\KK_j$ are maximally mixed.
+\end{proof}
+
+The second expression is the R\'enyi-2 form of the out-of-time-order-correlator identity of Hosur, Qi, Roberts and Yoshida~\cite{hosur2016}, specialised to the cut that resolves direction. For two interfaces the cut $C_{AB}$ is the laboratory cut, and \eqref{eq:prep} reduces to the operator entanglement of $W$~\cite{zanardi2001op,styliaris2021}: $\cg(A\to B)/e_B^2=\cg(B\to A)/e_A^2=1-\sum_k\lambda_k^2$. Bipartite influence is therefore direction-blind; directed influence requires the multipartite family of cuts $\{C_{ij}\}$. A controlled-NOT gate has $\chi=2/3$ in both directions, and a cyclic shift has $\chi=1$ only along its arrows (\cref{tab:checks}).
+
+\begin{table}[t]\centering\small
+\caption{Exact checks of \cref{thm:bridge,thm:prep} (independent numerical evaluation of both sides).}\label{tab:checks}
+\begin{tabular}{@{}lcc@{}}\toprule
+Process & $\chi_{B\leftarrow A}=\chi_{A\leftarrow B}$ & operator Schmidt rank \\ \midrule
+product $u\otimes v$ & $0$ & 1 \\
+controlled-NOT & $2/3$ & 2 \\
+SWAP & $1$ & 4 \\
+Haar-random two-qubit unitary & $0.7794$ (= $\tfrac43(1-\sum\lambda_k^2)$) & 4 \\ \midrule
+cyclic shift $0\to1\to2\to0$ & \multicolumn{2}{c}{$\chi_{j\leftarrow i}=1$ along arrows, $0$ otherwise} \\
+random channels, mixed dimensions & \multicolumn{2}{c}{\cref{eq:bridge,eq:prep} hold to $2\times10^{-15}$} \\ \bottomrule
+\end{tabular}
+\end{table}
+
+Because \eqref{eq:prep} involves the second moment of the same Schmidt weights whose $\alpha$-moments are the Jensen--Vrana spectral points, the monotonicity of R\'enyi entropies in the order gives a bound for every spectral point.
+
+\begin{corollary}[Jensen--Vrana bounds on influence]\label{cor:jv}
+For every $\alpha\in[0,1)$,
+\begin{equation}\label{eq:jvbound}
+\cg(i\to j)\le e_j^2-\frac{de_j}{d_i}\,f_\alpha\big(\ket W;C_{ij}\big)^{-\frac{1}{1-\alpha}} .
+\end{equation}
+At $\alpha=0$ the bound is controlled by the flattening rank $r_{ij}$ of the Choi tensor across $C_{ij}$, a point of Strassen's asymptotic spectrum. If $r_{ij}$ takes its minimal value $d/(d_ie_j)$, then $i$ does not influence $j$.
+\end{corollary}
+\begin{proof}
+$S_2\le S_\alpha$ for R\'enyi entropies with $\alpha<2$, so $\sum\lambda_k^2\ge f_\alpha^{-1/(1-\alpha)}$. The minimal rank follows from the maximally mixed marginal on $R_\bi$.
+\end{proof}
+
+The tightest bound is obtained as $\alpha\to1$, i.e. from the entanglement entropy across $C_{ij}$. Read in the other direction, \cref{cor:jv} says that \emph{influence costs preparation resources}. A process can carry influence $\cg$ from $i$ to $j$ only if its Choi preparation, grouped along $C_{ij}$, has R\'enyi entanglement at least $\log\big[de_j/(d_i(e_j^2-\cg))\big]$ at every order in $[0,1)$. Under deterministic LOCC across $C_{ij}$ the second moment can only increase (majorisation), so $\cg$ does not increase when the Choi preparation is degraded within the class of unitary Choi states.
+
+\paragraph{What is and is not unified.} Two established spectral structures act on the same process:
+\begin{itemize}[leftmargin=*]
+\item the \emph{preparation} representation $W\mapsto\ket W$, with LOCC across cuts and Jensen--Vrana points;
+\item the \emph{intervention} representation $W\mapsto(J_{ij},J'_{ij})$, with common output processing and Perry--Vrana--Werner points.
+\end{itemize}
+\Cref{thm:noisy,thm:prep} provide an exact dictionary at second order:
+\[
+\lim_{\epsilon\to0}\frac{\Qt_2(\rho_\epsilon\Vert\sigma_\epsilon)-1}{\epsilon^2}=e_j^2-\frac{de_j}{d_i}\sum_k\lambda_k(W;C_{ij})^2.
+\]
+\Cref{cor:jv} extends it as inequalities to all preparation spectral points. We do not obtain a single ordered semiring containing both, and there is a reason. Coherent block sums of Choi vectors describe coherently controlled alternatives of processes, whereas block sums of dichotomies describe classically flagged alternatives. The two additive structures differ precisely by coherence, so the natural common object is a resource category with two rigorously related spectral representations, not one spectrum.
+
+\section{Spectral locality: interfaces and propagation geometry}\label{sec:geometry}
+
+\subsection{Interfaces from control algebras}\label{sec:control}
+
+A single dynamics cannot determine interfaces. For a unitary $U$ with nondegenerate spectrum and an invariant reference state, every function $f(U)$ commutes with the data. No tensor-product structure into nontrivial factors is invariant under that torus, so no isomorphism-covariant rule can single one out (\cref{lem:gauge}). Interfaces must come from additional operational data. The most economical choice is the set of transformations an experimenter can apply \emph{independently}.
+
+\begin{theorem}[Interfaces from control algebras]\label{thm:control}
+Let $\{K_r\}$ be Hermitian control generators on a finite-dimensional $\HH$, and let $\mathfrak g$ be the real Lie algebra generated by $\{iK_r\}$. It is reductive, with $\mathfrak g=\mathfrak z\oplus\mathfrak g_1\oplus\dots\oplus\mathfrak g_n$ (centre plus simple ideals, uniquely). Suppose $\mathfrak g$ acts irreducibly. Then:
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item $\mathfrak z$ acts by scalars. The $*$-algebras $\mathcal A_l$ generated by the $\mathfrak g_l$ are mutually commuting factors, and $\HH\cong\bigotimes_l\HH_l$ with $\mathcal A_l=\B(\HH_l)\otimes\mathbb 1$. This decomposition is uniquely determined by $\mathfrak g$.
+\item (\emph{Spectral leakage.}) A tensor-product interface $\{\Pi_k\}$ satisfies $\I_\alpha(k\to k';e^{-itK})=0$ for all $K\in\mathfrak g$, $t\in\mathbb R$ and $k\neq k'$ if and only if each $\Pi_k$ is a tensor product of some of the $\HH_l$. The control interface is therefore the unique finest interface of zero spectral leakage.
+\item The construction is covariant under unitary relabelling, and the commutant of $\mathfrak g$ is trivial. The gauge ambiguity of single dynamics does not arise.
+\end{enumerate}
+\end{theorem}
+The proof is in \cref{app:proofs}. Its key step is a representation-theoretic fact: the tensor product of two nontrivial irreducible representations of a simple Lie algebra is not isotypic (\cref{lem:noniso}). A simple ideal acting on two interfaces at once would therefore produce inequivalent irreducible components, whereas irreducibility of $\mathfrak g$ forces an isotypic action.
+
+\Cref{thm:control} turns a declared tensor factorisation into a derived one. The primitive data become the independent control capabilities, which are operationally meaningful in the sense of observable-induced subsystems~\cite{zanardi2001,zanardi2004,barnum2004}. The theorem also shows what unrestricted dynamical closure loses. Adding an interaction generator merges the factors it couples, and a generic finite set of generators produces $\mathfrak{su}(d)$~\cite{lloyd1995}, which is simple and yields only the trivial interface. When $\mathfrak g$ acts reducibly, its isotypic decomposition $\HH=\bigoplus_\lambda V_\lambda\otimes\mathbb C^{m_\lambda}$ yields superselection sectors and multiplicity spaces, and interfaces exist only sectorwise.
+
+\Cref{tab:control} reports a blind numerical implementation. The Lie closure is computed from hidden-conjugated generators. The ideals are found as eigenspaces of the commutant of the adjoint action, and the factors as the generated associative algebras; no optimisation and no reference factorisation are used.
+
+\begin{table}[t]\centering\small
+\caption{Interface selection from control algebras. All generators are conjugated by a hidden Haar unitary. ``Distance'' is the operator-norm distance between the projectors onto the reconstructed and true local algebras. Leakage is $\sum_{K}\sum_{k\ne k'}\cg(k\to k';e^{-0.7iK})$.}\label{tab:control}
+\begin{tabular}{@{}lccl@{}}\toprule
+Controls & $\dim\mathfrak g$ & factors & outcome \\ \midrule
+local $X,Z$-type on 3 qubits & 9 & $2,2,2$ & distance $1.9\times10^{-15}$ \\
+$\mathfrak{su}(3)\oplus\mathfrak{su}(2)$ on $3\otimes2$ & 11 & $3,2$ & distance $1.2\times10^{-14}$ \\
+local controls $+\,Z_1Z_2$ & 18 & $4,2$ & coupled qubits merged ($\mathfrak{su}(4)\oplus\mathfrak{su}(2)$) \\
+collective $\sum_kX_k,\sum_kZ_k$ & 3 & --- & reducible: sectors $\tfrac32\oplus2\times\tfrac12$ (commutant dim.\ 5) \\
+two random Hermitian & 64 & $8$ & $\mathfrak u(8)$: trivial interface \\ \midrule
+\multicolumn{4}{@{}l}{Leakage: true interface $5\times10^{-29}$; coarse-grained $4\times10^{-29}$; random interface $28.5$.}\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Propagation geometry from spectral influence}
+
+For a repeated process $U$, define arrival times
+\begin{equation}
+t_\eta(i,j)=\min\{t\in\mathbb N:\ \I(i\to j;U^t)\ge\eta\},
+\end{equation}
+for any member of the spectral family; the qualitative support is the same for all members by \cref{prop:range}. The bottleneck property (\cref{prop:structure}(e)) gives the first rigorous link to causal structure. If $U$ is a circuit or quantum cellular automaton whose gates couple only sites at distance at most $r$ on a graph $\Gamma$, then $\I(i\to j;U^t)=0$ whenever $d_\Gamma(i,j)>rt$, so $t_\eta(i,j)\ge d_\Gamma(i,j)/r$ for every $\eta>0$~\cite{liebrobinson1972,schumacherwerner2004,arrighi2011}. Arrival times are not a metric by fiat: they need not satisfy a triangle inequality, and replacing them by shortest-path closures would be a definition rather than a result. The question is whether they recover independently known geometry, and whether they refuse to invent geometry where there is none.
+
+For Clifford circuits, \cref{thm:bridge} becomes combinatorial: $\chi_{j\leftarrow i}=\frac13\#\{Q\in\{X,Y,Z\}: j\in\operatorname{supp}(UQ_iU^\dagger)\}$. This allows exact computation on large systems. We calibrate with random two-qubit Clifford circuits in brickwork arrangements, whose operator fronts are well understood~\cite{nahum2018,vonkeyserlingk2018}, and with all-to-all controls (\cref{tab:geometry}). Influence balls $N(t)=\#\{j:t(o,j)\le t\}$ grow as $t^{1.08}$ on a chain and $t^{1.79}$ on a $41\times41$ grid (finite-size approach to $2$). Under random all-to-all pairings they grow exponentially, so the reconstruction assigns no dimension. By contrast, a statistical distinguishability metric assigns every such control a Euclidean tangent geometry. On the chain, arrival times correlate with graph distance at $0.985$, with a constant front speed of $1.23$ sites per step and no light-cone violations. On the grid the reconstructed geometry is close to isotropic. At equal Euclidean radius the diagonal-to-axis arrival ratio is $0.90$--$0.96$, compared with $\sqrt2$ for the lattice's $\ell_1$ metric. A square of four sites yields a Euclidean-embeddable four-point configuration with diagonal-to-side ratio $1.30$ (Euclidean value $1.41$).
+
+\begin{table}[t]\centering\small
+\caption{Spectral-influence geometry of calibration circuits (seed 8301). Growth exponent from $\log N(t)$ against $\log t$; for all-to-all, the per-step exponential rate. Dirac automaton on a five-cell ring: $t=1,2$ for shift $1$ and $t=1$ for shift $2$, before wrap-around.}\label{tab:geometry}
+\begin{tabular}{@{}lccc@{}}\toprule
+Model & sites & growth & front / isotropy \\ \midrule
+1D brickwork chain & 241 & $N\sim t^{1.08}$ & speed $1.23$ sites/step; $\mathrm{corr}(t,d_\Gamma)=0.985$ \\
+2D brickwork grid & 1681 & $N\sim t^{1.79}$ & diagonal/axis $0.90$--$0.96$; four-point Euclidean \\
+all-to-all pairings & 1024 & $N\sim e^{0.95t}$ & no finite dimension \\
+qubit Dirac automaton, shift 1 & 5 cells & --- & support radius $=t$ exactly \\
+qubit Dirac automaton, shift 2 & 5 cells & --- & support radius $=2t$: distinct characteristic cone \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{A continuum calibration.} Place two qubits per cell, shift right and left movers by one cell per step, and apply the coin $e^{-ima(XX+YY)/2}$ in each cell. This qubit automaton acts on its one-excitation sector exactly as the Dirac quantum walk $U_a(k)=e^{-imaX}e^{-ikaZ}$, whose continuum limit is the massive Dirac equation~\cite{bialynicki1994,arrighi2014}. The spectral influence between cells, computed exactly, has support radius equal to $t$, the Dirac light cone. The one-particle transition front sits at $|x|=t$ for $a=0.2,0.1,0.05$. A species shifted by two cells per step has influence radius $2t$. Spectral influence thus tracks the characteristic cone of each species. It distinguishes a common invariant cone from mere containment in a larger cone, and it shows that finite propagation alone does not enforce a common cone.
+
+\subsection{Euclidean spectral prices and physical wiring}
+
+The Euclidean price theorem~\cite{eg2026} assigns a binary wire between $u$ and $v$ the price $\norm{u-v}$, and a shared label $\Delta_S(q)$ on a site set $S$ the price $W(S)\log_2q$, where $W(S)=\sqrt{2\pi}\,\mathbb E\max_{s\in S}\langle g,s\rangle$ is the mean width, normalised so that a segment has width equal to its length. With distances supplied by influence arrival times, one may ask which law multipartite resources obey. A shared label can be distributed physically by wiring: a tree of wires connecting $S$ is converted into $\Delta_S(q)$ by local restrictions. Its cost is the length of the tree.
+
+\begin{proposition}[Mean width as a Crofton bound]\label{prop:crofton}
+For finite $S\subset\mathbb R^D$ and every compact connected set $T\supseteq S$ of finite length, $W(S)\le\operatorname{length}(T)$. Equality requires $S$ to be collinear. Hence the spectral price of a shared label is strictly below the cost of every wiring network unless the sites are collinear.
+\end{proposition}
+\begin{proof}
+By Crofton's formula, length is proportional to the measure of hyperplanes counted with intersection number, and the measure of hyperplanes meeting a convex body is proportional to its mean width. The normalisations agree on segments~\cite{santalo1976,schneider2014}. Almost every hyperplane meeting $\operatorname{conv}S$ has points of $S$ strictly on both sides, so it meets the connected set $T$. Equality forces almost every such hyperplane to meet $T$ exactly once, which makes $T$ a segment.
+\end{proof}
+
+For unit-edge configurations the spectral price, the Steiner wiring and the spanning-tree wiring are:
+\begin{itemize}[leftmargin=*]
+\item equilateral triangle: $1.5$, $1.732$ and $2$;
+\item unit square: $2$, $2.732$ and $3$;
+\item regular tetrahedron: $3\arccos(-\tfrac13)/\pi=1.8245$, $2.4392$ and $3$.
+\end{itemize}
+Adding the centroid of the triangle leaves the price unchanged, reflecting interior-site freeness, but changes the spanning tree (\cref{fig:summary}d). The physically realisable multipartite law in a wired geometry is the Steiner law. The mean-width law is the asymptotic spectral price, its Crofton lower bound, and coincides with it only for collinear sites. The gap measures asymptotic irreversibility. This answers the question whether a richer framework predicts a different geometric law: for distribution by wiring it does, and the mean-width law characterises the asymptotic spectral sector rather than physical transport.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{figures/wp8_summary.pdf}
+\caption{(a) Noisy realisation of the spectral influence of a random three-qubit unitary ($i=0\to j=2$). The exact ratio $(\Qt_2-1)/\epsilon^2$ lies within the two-sided bound of \cref{thm:noisy}. The rescaled relative entropy and order-5 divergence approach the same response $\cg$. (b) Amplitude damping: $\I_\infty$ certifies non-entanglement-breaking transmission for every $\eta>0$, while the quadratic response $3\chi$ stays below its threshold $1$ for $\eta<\sqrt2-1$. (c) Influence-ball growth reconstructs dimension for calibrated circuits and fails for all-to-all controls. (d) Mean-width spectral price against Steiner and spanning-tree wiring costs.}\label{fig:summary}
+\end{figure}
+
+\section{Physical implications}\label{sec:physics}
+
+The spectral description adds three things to the operational one. First, influence acquires asymptotic operational meanings: Stein and strong-converse exponents, and one-shot max-divergence. Second, influence acquires a certificate of quantum transmission that commutator measures lack. Third, influence acquires a price in preparation resources (\cref{cor:jv}).
+
+The reconstructed geometry is that of operational propagation: adjacency, dimension and the characteristic cone of each species, up to a calibration of the step length. It is not proper time. Clock calibration and a common cone across interacting species require further physics. In models where interactions couple species through marginal couplings, velocities flow towards each other only logarithmically~\cite{chadha1983,anber2011}. The present construction detects whether cones coincide; it does not enforce it.
+
+The erasure expectation $\E_i$ is a conditional expectation that preserves only the maximally mixed reference. This explains why the influence geometry is naturally evaluated at the maximally noisy point. It also explains why it does not conflict with the known obstruction that a state-preserving conditional expectation cannot relate a proper inclusion of algebras sharing a cyclic and separating vector~\cite{takesaki1972}. Influence is characterised by a projection that preserves noise, not the physical state.
+
+We have not obtained a map from relational processes to simplicial complexes with edge lengths and simplex prices. Curvature identities of Regge type therefore play no role here, and no gravitational claim is made.
+
+\section{Conclusion}\label{sec:conclusion}
+
+The influence structure of a quantum process has an intrinsic spectral characterisation. Erasure dichotomies place influence inside the asymptotic spectrum of dichotomies, whose quadratic response is exactly the averaged commutator of operator spreading and whose extremal member certifies quantum transmission. For unitary processes, the same response is the second Schmidt moment of the Choi tensor across a directed cut, so the Jensen--Vrana and Strassen spectra of the process's preparation bound its influence.
+
+On this basis, control algebras select interfaces uniquely, arrival times of spectral influence recover propagation geometry, and the Euclidean spectral price is identified as the Crofton bound of wiring cost.
+
+Three problems remain open:
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item a single resource category whose coherent and classical alternatives make the two spectral representations parts of one ordered structure;
+\item interface selection when controls are only approximately independent, and in quasifree field theory;
+\item compatible multipartite prices for wired, rather than spectral, distribution of shared labels.
+\end{enumerate}
+
+\appendix
+\input{appendix}
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}
