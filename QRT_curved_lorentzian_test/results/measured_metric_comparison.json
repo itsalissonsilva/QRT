@@ -1,0 +1,858 @@
+{
+  "runs": {
+    "massless_1024": {
+      "n": 1024,
+      "spacing": 0.19634954084936207,
+      "time_samples": 257,
+      "measured_displacement": [
+        43.60321796676734,
+        31.937521602377036,
+        -12.142409160525629
+      ],
+      "rod_predicted_displacement": [
+        46.30228593029356,
+        34.815157645462676,
+        -13.489990700083272
+      ],
+      "flat_predicted_displacement": [
+        52.07630431082197,
+        27.774028965771713,
+        -10.801011264466778
+      ],
+      "endpoint_error": 4.1691405677856075,
+      "relative_endpoint_error": 0.07009209677002323,
+      "flat_endpoint_error": 9.535576093997829,
+      "speed_in_measured_rods_first_last": [
+        0.9291520890498748,
+        0.9539482437393156
+      ],
+      "polar_angle_first_last_deg": [
+        27.94464743483686,
+        47.69458903995262
+      ]
+    },
+    "massive_1024": {
+      "n": 1024,
+      "spacing": 0.19634954084936207,
+      "time_samples": 257,
+      "measured_displacement": [
+        32.95087794107573,
+        21.4459505716205,
+        -8.1851648060995
+      ],
+      "rod_predicted_displacement": [
+        31.42237097633331,
+        20.943217815375945,
+        -8.111856144235343
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 1.6107290043243323,
+      "relative_endpoint_error": 0.041703184399351806,
+      "flat_endpoint_error": 7.008929301147087,
+      "speed_in_measured_rods_first_last": [
+        0.7171396527496597,
+        0.7155375846910251
+      ],
+      "polar_angle_first_last_deg": [
+        28.15214941248439,
+        41.619826227753904
+      ],
+      "rod_proper_time_fraction": 0.6988896390176066,
+      "measured_rate": 0.7473811890209449,
+      "clock_relative_difference": 0.0693837013687888,
+      "alternate_flat_proper_time": 0.7368368283246617
+    },
+    "massless_2048": {
+      "n": 2048,
+      "spacing": 0.09817477042468103,
+      "time_samples": 33,
+      "measured_displacement": [
+        45.41881841886902,
+        34.07944137205741,
+        -13.191538344758055
+      ],
+      "rod_predicted_displacement": [
+        46.29572446794894,
+        34.82214111692337,
+        -13.517326694006625
+      ],
+      "flat_predicted_displacement": [
+        52.07630431082197,
+        27.774028965771713,
+        -10.801011264466778
+      ],
+      "endpoint_error": 1.194447645752222,
+      "relative_endpoint_error": 0.02007944786145797,
+      "flat_endpoint_error": 9.476020458847692,
+      "speed_in_measured_rods_first_last": [
+        0.9830672110776696,
+        0.9841248761266842
+      ],
+      "polar_angle_first_last_deg": [
+        29.341360517796264,
+        47.91116088555958
+      ]
+    },
+    "massive_2048": {
+      "n": 2048,
+      "spacing": 0.09817477042468103,
+      "time_samples": 33,
+      "measured_displacement": [
+        32.663685018574455,
+        21.87597558699695,
+        -8.509150401983277
+      ],
+      "rod_predicted_displacement": [
+        31.419491891301483,
+        20.949485728648835,
+        -8.130658687626184
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 1.596764219730697,
+      "relative_endpoint_error": 0.0413362617674343,
+      "flat_endpoint_error": 7.319290287245517,
+      "speed_in_measured_rods_first_last": [
+        0.7205290408912496,
+        0.713965190545572
+      ],
+      "polar_angle_first_last_deg": [
+        29.367118116271833,
+        41.97153676525708
+      ],
+      "rod_proper_time_fraction": 0.6961245746980287,
+      "measured_rate": 0.7321889131494174,
+      "clock_relative_difference": 0.051807305419483196,
+      "alternate_flat_proper_time": 0.7361147809419797
+    },
+    "massless_4096": {
+      "n": 4096,
+      "spacing": 0.04908738521234052,
+      "time_samples": 33,
+      "measured_displacement": [
+        45.88051464889291,
+        34.62204424611751,
+        -13.45961743588423
+      ],
+      "rod_predicted_displacement": [
+        46.29245106396556,
+        34.82563066456115,
+        -13.530992674325383
+      ],
+      "flat_predicted_displacement": [
+        52.07630431082197,
+        27.774028965771713,
+        -10.801011264466778
+      ],
+      "endpoint_error": 0.46500910152398517,
+      "relative_endpoint_error": 0.007816765851678108,
+      "flat_endpoint_error": 9.609958875531959,
+      "speed_in_measured_rods_first_last": [
+        0.9968638464806671,
+        0.9916680618333433
+      ],
+      "polar_angle_first_last_deg": [
+        29.671587008707483,
+        47.95959997777976
+      ]
+    },
+    "massive_4096": {
+      "n": 4096,
+      "spacing": 0.04908738521234052,
+      "time_samples": 33,
+      "measured_displacement": [
+        32.117268302189075,
+        21.623980554346087,
+        -8.449089119780727
+      ],
+      "rod_predicted_displacement": [
+        31.418060306732663,
+        20.952624730885965,
+        -8.140061368347308
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 1.0174028768192012,
+      "relative_endpoint_error": 0.026336317914712748,
+      "flat_endpoint_error": 7.848403228218689,
+      "speed_in_measured_rods_first_last": [
+        0.7112481978975721,
+        0.7051819777613326
+      ],
+      "polar_angle_first_last_deg": [
+        29.674986006628053,
+        41.99106422922112
+      ],
+      "rod_proper_time_fraction": 0.7047966322146173,
+      "measured_rate": 0.725995202341351,
+      "clock_relative_difference": 0.030077570121360253,
+      "alternate_flat_proper_time": 0.7452233155805698
+    },
+    "massless_8192": {
+      "n": 8192,
+      "spacing": 0.02454369260617026,
+      "time_samples": 257,
+      "measured_displacement": [
+        45.9964221787498,
+        34.75418586915747,
+        -13.525186881176566
+      ],
+      "rod_predicted_displacement": [
+        46.29081616736218,
+        34.82737491695967,
+        -13.537825164631762
+      ],
+      "flat_predicted_displacement": [
+        52.07630431082197,
+        27.774028965771713,
+        -10.801011264466778
+      ],
+      "endpoint_error": 0.30361848339320746,
+      "relative_endpoint_error": 0.005103690631397238,
+      "flat_endpoint_error": 9.649284425616768,
+      "speed_in_measured_rods_first_last": [
+        1.0003246490733857,
+        0.9935479783325466
+      ],
+      "polar_angle_first_last_deg": [
+        29.75301214945822,
+        47.9716483895209
+      ]
+    },
+    "massive_8192": {
+      "n": 8192,
+      "spacing": 0.02454369260617026,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.73948582879462,
+        21.305515068126226,
+        -8.306787993854558
+      ],
+      "rod_predicted_displacement": [
+        31.41734665627755,
+        20.954195475972163,
+        -8.144763052122157
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.5034393548826581,
+      "relative_endpoint_error": 0.013031519662458189,
+      "flat_endpoint_error": 8.218294816079341,
+      "speed_in_measured_rods_first_last": [
+        0.7037139485302323,
+        0.698702643645631
+      ],
+      "polar_angle_first_last_deg": [
+        29.75347815826424,
+        41.9608942131053
+      ],
+      "rod_proper_time_fraction": 0.7137953990436251,
+      "measured_rate": 0.7232728894252305,
+      "clock_relative_difference": 0.013277600828337954,
+      "alternate_flat_proper_time": 0.7533417853486106
+    },
+    "rest": {
+      "n": 16384,
+      "spacing": 0.01227184630308513,
+      "time_samples": 257,
+      "measured_displacement": [
+        0.08009076329584275,
+        0.10835492860291136,
+        -0.07144281006785365
+      ],
+      "rod_predicted_displacement": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "flat_predicted_displacement": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "endpoint_error": 0.15251031449788616,
+      "relative_endpoint_error": null,
+      "flat_endpoint_error": 0.15251031449788616,
+      "speed_in_measured_rods_first_last": [
+        6.962086055264167e-18,
+        0.0024609110307651956
+      ],
+      "rod_proper_time_fraction": 0.9999917240921633,
+      "measured_rate": 0.9931500880256033,
+      "clock_relative_difference": -0.0068416926877781226,
+      "alternate_flat_proper_time": 0.9999946681641473
+    },
+    "narrower_x": {
+      "n": 4096,
+      "spacing": 0.04908738521234052,
+      "time_samples": 33,
+      "measured_displacement": [
+        31.93782823887577,
+        21.493436874523184,
+        -8.390072154310543
+      ],
+      "rod_predicted_displacement": [
+        31.418060306732663,
+        20.952624730885965,
+        -8.140061368347308
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.7906591371050866,
+      "relative_endpoint_error": 0.020466868014048678,
+      "flat_endpoint_error": 8.022662680139877,
+      "speed_in_measured_rods_first_last": [
+        0.7104344657500108,
+        0.7030928069370486
+      ],
+      "polar_angle_first_last_deg": [
+        29.674990035749968,
+        42.0293316268631
+      ],
+      "rod_proper_time_fraction": 0.7062992041554471,
+      "measured_rate": 0.7260276473905165,
+      "clock_relative_difference": 0.027932132896368644,
+      "alternate_flat_proper_time": 0.7472641012011247
+    },
+    "smaller_split": {
+      "n": 4096,
+      "spacing": 0.04908738521234052,
+      "time_samples": 33,
+      "measured_displacement": [
+        32.117235486743866,
+        21.624103236140368,
+        -8.449173337367244
+      ],
+      "rod_predicted_displacement": [
+        31.418060304756146,
+        20.952624731164008,
+        -8.140061368455259
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 1.0174868682580094,
+      "relative_endpoint_error": 0.02633849210379715,
+      "flat_endpoint_error": 7.848442640923762,
+      "speed_in_measured_rods_first_last": [
+        0.711247540468646,
+        0.7051810856852386
+      ],
+      "polar_angle_first_last_deg": [
+        29.6749860188828,
+        41.99101897359193
+      ],
+      "rod_proper_time_fraction": 0.7047967726291318,
+      "measured_rate": 0.7259958023202661,
+      "clock_relative_difference": 0.030078216181459894,
+      "alternate_flat_proper_time": 0.7452238336599689
+    },
+    "massless_16384": {
+      "n": 16384,
+      "spacing": 0.01227184630308513,
+      "time_samples": 257,
+      "measured_displacement": [
+        46.02542616605572,
+        34.78869579811103,
+        -13.542294144715916
+      ],
+      "rod_predicted_displacement": [
+        46.28999957296106,
+        34.82824657292115,
+        -13.541241151976514
+      ],
+      "flat_predicted_displacement": [
+        52.07630431082197,
+        27.774028965771713,
+        -10.801011264466778
+      ],
+      "endpoint_error": 0.2675153457715766,
+      "relative_endpoint_error": 0.004496763758633964,
+      "flat_endpoint_error": 9.660916567338633,
+      "speed_in_measured_rods_first_last": [
+        1.0011866070444917,
+        0.9940145521963247
+      ],
+      "polar_angle_first_last_deg": [
+        29.77329851845806,
+        47.97480222064501
+      ]
+    },
+    "massive_16384": {
+      "n": 16384,
+      "spacing": 0.01227184630308513,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.524193750597306,
+        21.15662427887868,
+        -8.251174239759006
+      ],
+      "rod_predicted_displacement": [
+        31.416990620482785,
+        20.954981127405485,
+        -8.147113967119747
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.25096018007674004,
+      "relative_endpoint_error": 0.006495993932409788,
+      "flat_endpoint_error": 8.435050212438862,
+      "speed_in_measured_rods_first_last": [
+        0.6992127615035095,
+        0.6949304585908836
+      ],
+      "polar_angle_first_last_deg": [
+        29.77336623318818,
+        41.93546913725678
+      ],
+      "rod_proper_time_fraction": 0.7178114848886755,
+      "measured_rate": 0.7220081854953194,
+      "clock_relative_difference": 0.005846521955962691,
+      "alternate_flat_proper_time": 0.7573127651008706
+    },
+    "massless_32768": {
+      "n": 32768,
+      "spacing": 0.006135923151542565,
+      "time_samples": 257,
+      "measured_displacement": [
+        46.03267727968036,
+        34.797496216188854,
+        -13.546664423338626
+      ],
+      "rod_predicted_displacement": [
+        46.289591326599194,
+        34.82868242281945,
+        -13.542949135318628
+      ],
+      "flat_predicted_displacement": [
+        52.07630431082197,
+        27.774028965771713,
+        -10.801011264466778
+      ],
+      "endpoint_error": 0.25882660287012993,
+      "relative_endpoint_error": 0.004350687622824668,
+      "flat_endpoint_error": 9.664012167730887,
+      "speed_in_measured_rods_first_last": [
+        1.0013999220786236,
+        0.9941294630081645
+      ],
+      "polar_angle_first_last_deg": [
+        29.778365753364913,
+        47.97567250375833
+      ]
+    },
+    "massive_32768": {
+      "n": 32768,
+      "spacing": 0.006135923151542565,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.409930050689546,
+        21.07512707799721,
+        -8.220081270833958
+      ],
+      "rod_predicted_displacement": [
+        31.416812638796944,
+        20.955374047336658,
+        -8.148289452381025
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.13979350331192728,
+      "relative_endpoint_error": 0.00361846375110136,
+      "flat_endpoint_error": 8.551340738677567,
+      "speed_in_measured_rods_first_last": [
+        0.6967778604767475,
+        0.6929099334850747
+      ],
+      "polar_angle_first_last_deg": [
+        29.778376512653434,
+        41.92010959260161
+      ],
+      "rod_proper_time_fraction": 0.7199558015219737,
+      "measured_rate": 0.7214002887715228,
+      "clock_relative_difference": 0.002006355454731379,
+      "alternate_flat_proper_time": 0.7594223886991889
+    },
+    "massless_131072": {
+      "n": 131072,
+      "spacing": 0.0015339807878856412,
+      "time_samples": 257,
+      "measured_displacement": [
+        46.03494183184692,
+        34.80039652542934,
+        -13.548110941753315
+      ],
+      "rod_predicted_displacement": [
+        46.28928496606066,
+        34.829009480613216,
+        -13.544230180807482
+      ],
+      "flat_predicted_displacement": [
+        52.07630431082197,
+        27.774028965771713,
+        -10.801011264466778
+      ],
+      "endpoint_error": 0.25597693535071114,
+      "relative_endpoint_error": 0.004302769075933117,
+      "flat_endpoint_error": 9.665115535922187,
+      "speed_in_measured_rods_first_last": [
+        1.0014646190604937,
+        0.9941638536536301
+      ],
+      "polar_angle_first_last_deg": [
+        29.779948907092162,
+        47.97601736408342
+      ]
+    },
+    "massive_131072": {
+      "n": 131072,
+      "spacing": 0.0015339807878856412,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.321334772012733,
+        21.01092121055163,
+        -8.195325189063823
+      ],
+      "rod_predicted_displacement": [
+        31.416679187833047,
+        20.955668769488167,
+        -8.149171074961334
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.11947213951450736,
+      "relative_endpoint_error": 0.003092439495018745,
+      "flat_endpoint_error": 8.642118391477748,
+      "speed_in_measured_rods_first_last": [
+        0.694870929347576,
+        0.6913354222916548
+      ],
+      "polar_angle_first_last_deg": [
+        29.779949288114896,
+        41.90741507094379
+      ],
+      "rod_proper_time_fraction": 0.721622421807018,
+      "measured_rate": 0.7209551444037162,
+      "clock_relative_difference": -0.0009246905073027056,
+      "alternate_flat_proper_time": 0.7610574438175601
+    },
+    "larger_cutoff": {
+      "n": 16384,
+      "spacing": 0.01227184630308513,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.5241937505973,
+        21.156624278878677,
+        -8.251174239759004
+      ],
+      "rod_predicted_displacement": [
+        31.416990620482785,
+        20.954981127405485,
+        -8.147113967119747
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.25096018007673343,
+      "relative_endpoint_error": 0.006495993932409617,
+      "flat_endpoint_error": 8.435050212438869,
+      "speed_in_measured_rods_first_last": [
+        0.6992127615035096,
+        0.6949304585908835
+      ],
+      "polar_angle_first_last_deg": [
+        29.77336623318818,
+        41.93546913725677
+      ],
+      "rod_proper_time_fraction": 0.7178114848886755,
+      "measured_rate": 0.7220081854953175,
+      "clock_relative_difference": 0.005846521955960249,
+      "alternate_flat_proper_time": 0.7573127651008706
+    },
+    "more_times": {
+      "n": 131072,
+      "spacing": 0.0015339807878856412,
+      "time_samples": 513,
+      "measured_displacement": [
+        31.321334772012733,
+        21.010924064564566,
+        -8.195326926184647
+      ],
+      "rod_predicted_displacement": [
+        31.416679187833047,
+        20.955668769488167,
+        -8.149171074961334
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.11947413052307825,
+      "relative_endpoint_error": 0.003092491030661821,
+      "flat_endpoint_error": 8.642118273909226,
+      "speed_in_measured_rods_first_last": [
+        0.694870929347576,
+        0.6913354222916546
+      ],
+      "polar_angle_first_last_deg": [
+        29.779949288114896,
+        41.907415070943756
+      ],
+      "rod_proper_time_fraction": 0.721622420875312,
+      "measured_rate": 0.7209551444037199,
+      "clock_relative_difference": -0.0009246892173648824,
+      "alternate_flat_proper_time": 0.7610574432774323
+    },
+    "more_readout_sites": {
+      "n": 131072,
+      "spacing": 0.0015339807878856412,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.321334772012744,
+        21.01092121055163,
+        -8.195325189063825
+      ],
+      "rod_predicted_displacement": [
+        31.416679187652775,
+        20.955668769512332,
+        -8.149171074970727
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.11947213935582941,
+      "relative_endpoint_error": 0.0030924394909220216,
+      "flat_endpoint_error": 8.642118391477737,
+      "speed_in_measured_rods_first_last": [
+        0.694870929347576,
+        0.6913354222916549
+      ],
+      "polar_angle_first_last_deg": [
+        29.779949288114892,
+        41.90741507094379
+      ],
+      "rod_proper_time_fraction": 0.7216224218070179,
+      "measured_rate": 0.7209551444037163,
+      "clock_relative_difference": -0.0009246905073023726,
+      "alternate_flat_proper_time": 0.7610574438175601
+    },
+    "match_direct_readouts": {
+      "n": 1024,
+      "spacing": 0.19634954084936207,
+      "time_samples": 33,
+      "measured_displacement": [
+        32.95087794107576,
+        21.502812528698907,
+        -8.226144913128481
+      ],
+      "rod_predicted_displacement": [
+        31.42237097633331,
+        20.943217815375945,
+        -8.111856144235343
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 1.6317296672979562,
+      "relative_endpoint_error": 0.04224690995352413,
+      "flat_endpoint_error": 7.009777586284252,
+      "speed_in_measured_rods_first_last": [
+        0.7171396527496597,
+        0.7155375846910247
+      ],
+      "polar_angle_first_last_deg": [
+        28.15214941248439,
+        41.61982622775384
+      ],
+      "rod_proper_time_fraction": 0.6978170665747963,
+      "measured_rate": 0.7473811890209464,
+      "clock_relative_difference": 0.07102738643156647,
+      "alternate_flat_proper_time": 0.736249066847564
+    },
+    "x_width_5": {
+      "n": 16384,
+      "spacing": 0.01227184630308513,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.669727312795413,
+        21.213981269595674,
+        -8.273157100100052
+      ],
+      "rod_predicted_displacement": [
+        31.41699062055136,
+        20.954981127396394,
+        -8.14711396711621
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.3832020102218866,
+      "relative_endpoint_error": 0.009919015568622064,
+      "flat_endpoint_error": 8.288607074459161,
+      "speed_in_measured_rods_first_last": [
+        0.7009052252251893,
+        0.6960431427368807
+      ],
+      "polar_angle_first_last_deg": [
+        29.773365974720665,
+        41.85210494377888
+      ],
+      "rod_proper_time_fraction": 0.7156086036364305,
+      "measured_rate": 0.7215762439492519,
+      "clock_relative_difference": 0.008339251767651046,
+      "alternate_flat_proper_time": 0.7551218265203239
+    },
+    "x_width_2p5": {
+      "n": 16384,
+      "spacing": 0.01227184630308513,
+      "time_samples": 257,
+      "measured_displacement": [
+        31.348511566923776,
+        21.085715378266116,
+        -8.223851695807586
+      ],
+      "rod_predicted_displacement": [
+        31.416990620482785,
+        20.954981127405485,
+        -8.147113967119747
+      ],
+      "flat_predicted_displacement": [
+        39.957756390569976,
+        21.310803408303986,
+        -8.287534658784885
+      ],
+      "endpoint_error": 0.16634152857478576,
+      "relative_endpoint_error": 0.004305677338927474,
+      "flat_endpoint_error": 8.612422224584604,
+      "speed_in_measured_rods_first_last": [
+        0.6984107514698081,
+        0.6928707034224569
+      ],
+      "polar_angle_first_last_deg": [
+        29.77336635606674,
+        41.971089120389685
+      ],
+      "rod_proper_time_fraction": 0.7204713189467692,
+      "measured_rate": 0.7220235723461169,
+      "clock_relative_difference": 0.0021544971444760197,
+      "alternate_flat_proper_time": 0.760006161123681
+    }
+  },
+  "endpoint_distance": [
+    {
+      "rod_spacing": 0.5,
+      "distance_over_L": 1.245575011421256
+    },
+    {
+      "rod_spacing": 0.25,
+      "distance_over_L": 1.245569678608637
+    },
+    {
+      "rod_spacing": 0.125,
+      "distance_over_L": 1.2455683454023188
+    },
+    {
+      "rod_spacing": 0.0625,
+      "distance_over_L": 1.2455680121005415
+    }
+  ],
+  "curvature": [
+    {
+      "x_over_L": -1.5707963267948966,
+      "measured_R_times_L2": 0.8404120252840994
+    },
+    {
+      "x_over_L": 0.0,
+      "measured_R_times_L2": -0.5407723309137481
+    },
+    {
+      "x_over_L": 1.5707963267948966,
+      "measured_R_times_L2": -1.559830696279294
+    }
+  ],
+  "transverse_geodesic": {
+    "distance_over_L": 1.9712875636098826,
+    "max_x_over_L": 0.14565297643577854,
+    "relative_affine_speed_variation": 1.7134927452464464e-11
+  },
+  "localized_clocks": {
+    "localized_1024_2_0.3_direct.json": {
+      "rod_lattice_sites": 1024,
+      "measured_rate": 0.745665903237008,
+      "rod_proper_time_fraction": 0.6984689233637605,
+      "clock_relative_difference": 0.06757205409505018
+    },
+    "localized_1024_2_0.3_fourier.json": {
+      "rod_lattice_sites": 1024,
+      "measured_rate": 0.7456659032370085,
+      "rod_proper_time_fraction": 0.6984689233637612,
+      "clock_relative_difference": 0.06757205409504996
+    },
+    "localized_16384_2_0.3_fourier.json": {
+      "rod_lattice_sites": 16384,
+      "measured_rate": 0.7196906113744619,
+      "rod_proper_time_fraction": 0.7164516619124419,
+      "clock_relative_difference": 0.004520820641791934
+    },
+    "localized_2048_2_0.3_continuum.json": {
+      "rod_lattice_sites": 131072,
+      "measured_rate": 0.7184636732298025,
+      "rod_proper_time_fraction": 0.7208404974410046,
+      "clock_relative_difference": -0.003297295614827278
+    },
+    "localized_32768_2_0.3_fourier.json": {
+      "rod_lattice_sites": 32768,
+      "measured_rate": 0.7190687116449613,
+      "rod_proper_time_fraction": 0.7186004781646808,
+      "clock_relative_difference": 0.0006515908275992466
+    },
+    "localized_4096_2_0.3_continuum.json": {
+      "rod_lattice_sites": 131072,
+      "measured_rate": 0.7184636709679451,
+      "rod_proper_time_fraction": 0.7208399809942279,
+      "clock_relative_difference": -0.0032965846636381357
+    },
+    "localized_4096_2_0.3_fourier.json": {
+      "rod_lattice_sites": 4096,
+      "measured_rate": 0.7237703697801021,
+      "rod_proper_time_fraction": 0.7055541821864618,
+      "clock_relative_difference": 0.025818268892106477
+    }
+  }
+}
