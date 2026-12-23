@@ -1,0 +1,180 @@
+{
+  "small": {
+    "period": 8,
+    "step": 0.0003,
+    "modular_direct": -0.15737126446424554,
+    "energy_quadratic_direct": 0.20078248199853183,
+    "analytic": {
+      "period": 8,
+      "radius": 2.5,
+      "quadrature": 32,
+      "source_orbital_width": 1.3475,
+      "physical_total_energy_linear": 0.0,
+      "reference_energy_quadratic_coefficient": 0.20078291143585997,
+      "probes": [
+        {
+          "relative_source": [
+            0,
+            0,
+            0
+          ],
+          "modular_slope": -0.15737125863821455,
+          "energy_density_lapse_slope": -0.008789325449231817
+        },
+        {
+          "relative_source": [
+            2,
+            0,
+            0
+          ],
+          "modular_slope": -0.12342677926431964,
+          "energy_density_lapse_slope": -0.0018789823382131768
+        },
+        {
+          "relative_source": [
+            4,
+            0,
+            0
+          ],
+          "modular_slope": -0.16045887129323513,
+          "energy_density_lapse_slope": 0.0026372784620817915
+        }
+      ]
+    }
+  },
+  "overlap": {
+    "period": 32,
+    "radii": [
+      3.5,
+      4.5
+    ],
+    "centers": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "shared_stations": 51,
+    "covariance_overlap_maximum_difference": 1.3322676295501878e-15,
+    "expectation_i_commutator_in_packet": 4.223497701955866
+  },
+  "static": [
+    {
+      "period": 32,
+      "radius": 5.5,
+      "quadrature": 16,
+      "source_orbital_width": 1.3475,
+      "physical_total_energy_linear": 0.0,
+      "reference_energy_quadratic_coefficient": 0.23202048057485433,
+      "probes": [
+        {
+          "relative_source": [
+            0,
+            0,
+            0
+          ],
+          "modular_slope": -0.03543734136023232,
+          "energy_density_lapse_slope": -0.04620264892167776
+        },
+        {
+          "relative_source": [
+            2,
+            0,
+            0
+          ],
+          "modular_slope": -0.05440600445662299,
+          "energy_density_lapse_slope": -0.03856296458623762
+        },
+        {
+          "relative_source": [
+            4,
+            0,
+            0
+          ],
+          "modular_slope": -0.10557037433208356,
+          "energy_density_lapse_slope": -0.011250589243438176
+        }
+      ]
+    },
+    {
+      "period": 32,
+      "radius": 5.5,
+      "quadrature": 32,
+      "source_orbital_width": 1.3475,
+      "physical_total_energy_linear": 0.0,
+      "reference_energy_quadratic_coefficient": 0.23202046541362045,
+      "probes": [
+        {
+          "relative_source": [
+            0,
+            0,
+            0
+          ],
+          "modular_slope": -0.03543711562338441,
+          "energy_density_lapse_slope": -0.04620261061168675
+        },
+        {
+          "relative_source": [
+            2,
+            0,
+            0
+          ],
+          "modular_slope": -0.054405814900468974,
+          "energy_density_lapse_slope": -0.038562950749207986
+        },
+        {
+          "relative_source": [
+            4,
+            0,
+            0
+          ],
+          "modular_slope": -0.10557023215243105,
+          "energy_density_lapse_slope": -0.011250609903838674
+        }
+      ]
+    }
+  ],
+  "strictly_onsite": {
+    "period": 32,
+    "radius": 5.5,
+    "quadrature": 32,
+    "source_orbital_width": 0.0,
+    "physical_total_energy_linear": 0.0,
+    "reference_energy_quadratic_coefficient": 0.09461579427705845,
+    "probes": [
+      {
+        "relative_source": [
+          0,
+          0,
+          0
+        ],
+        "modular_slope": 8.803797233849761e-05,
+        "energy_density_lapse_slope": 0.01697259765236063
+      },
+      {
+        "relative_source": [
+          2,
+          0,
+          0
+        ],
+        "modular_slope": -0.0024740378851816564,
+        "energy_density_lapse_slope": 0.016638670758081016
+      },
+      {
+        "relative_source": [
+          4,
+          0,
+          0
+        ],
+        "modular_slope": 0.0018615881341871984,
+        "energy_density_lapse_slope": 0.007474188234103182
+      }
+    ]
+  }
+}

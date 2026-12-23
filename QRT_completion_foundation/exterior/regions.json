@@ -1,0 +1,96 @@
+{
+  "overlaps": [
+    {
+      "period": 16,
+      "sites_in_A_B_meet_union": [
+        15,
+        15,
+        6,
+        24
+      ],
+      "matter_entropies": [
+        15.725043511190936,
+        15.725043511190936,
+        8.287222306883416,
+        22.653439221052587
+      ],
+      "conditional_mutual_information": 0.5094254944458712,
+      "modular_flow_of_a_local_number": [
+        1.9483839691132796,
+        1.9483839691132796,
+        1.4391096596319528,
+        2.1440786402619825
+      ],
+      "cross_covariance_to_rest_of_union": [
+        0.9397579188641418,
+        0.9397579188641415,
+        1.309039716666769,
+        0.0
+      ],
+      "regional_commutator_norm": 8.827672616749886,
+      "modular_inclusion_exclusion_one_body_norm": 1.3472174085476871
+    },
+    {
+      "period": 32,
+      "sites_in_A_B_meet_union": [
+        15,
+        15,
+        6,
+        24
+      ],
+      "matter_entropies": [
+        15.724997228075406,
+        15.724997228075406,
+        8.287338567697006,
+        22.65240291899532
+      ],
+      "conditional_mutual_information": 0.5102529694584845,
+      "modular_flow_of_a_local_number": [
+        1.948139171700806,
+        1.948139171700806,
+        1.4389942272243124,
+        2.144114235975291
+      ],
+      "cross_covariance_to_rest_of_union": [
+        0.9398261543843056,
+        0.9398261543843048,
+        1.3090751528360607,
+        0.0
+      ],
+      "regional_commutator_norm": 8.827363514221217,
+      "modular_inclusion_exclusion_one_body_norm": 1.3494378613824989
+    }
+  ],
+  "flat_dressed_meter": [
+    {
+      "proper_gap": 2,
+      "proper_width": 2,
+      "half_information_per_proper_area": 0.0004902708442895263,
+      "lower_quadrature": 0.0004902656581852119
+    },
+    {
+      "proper_gap": 4,
+      "proper_width": 4,
+      "half_information_per_proper_area": 0.00013718254984059088,
+      "lower_quadrature": 0.00013718244747058496
+    },
+    {
+      "proper_gap": 8,
+      "proper_width": 8,
+      "half_information_per_proper_area": 3.52284531646044e-05,
+      "lower_quadrature": 3.523604191210641e-05
+    },
+    {
+      "proper_gap": 4,
+      "proper_width": 2,
+      "half_information_per_proper_area": 0.00011335222113946006,
+      "lower_quadrature": 0.00011334830186014348
+    },
+    {
+      "proper_gap": 4,
+      "proper_width": 8,
+      "half_information_per_proper_area": 0.00015411952754768778,
+      "lower_quadrature": 0.0001541257361927825
+    }
+  ]
+}

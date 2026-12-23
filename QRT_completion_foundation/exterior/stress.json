@@ -1,0 +1,334 @@
+[
+  {
+    "period": 64,
+    "order": 56,
+    "rows": [
+      {
+        "separation": 4,
+        "cell_energy_susceptibility": -9.977176953540919e-06,
+        "scaled_kernel": -0.010216629200425901,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -1.267118526913743
+      },
+      {
+        "separation": 6,
+        "cell_energy_susceptibility": 1.8379312811066578e-06,
+        "scaled_kernel": 0.032156445694242086,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 3.988206609002823
+      },
+      {
+        "separation": 8,
+        "cell_energy_susceptibility": -5.6606214714970166e-09,
+        "scaled_kernel": -0.000741948977512057,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -0.09202030111761753
+      },
+      {
+        "separation": 10,
+        "cell_energy_susceptibility": 2.155831406516252e-08,
+        "scaled_kernel": 0.013473946290726575,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.6711076266630704
+      },
+      {
+        "separation": 12,
+        "cell_energy_susceptibility": 1.8213709367755666e-09,
+        "scaled_kernel": 0.00407893835645764,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.5058907649688519
+      },
+      {
+        "separation": 16,
+        "cell_energy_susceptibility": 4.115819082056081e-10,
+        "scaled_kernel": 0.006905198575657659,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.8564179902770143
+      },
+      {
+        "separation": 20,
+        "cell_energy_susceptibility": 1.1612875609094827e-10,
+        "scaled_kernel": 0.009290300487275862,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.1522305094063983
+      },
+      {
+        "separation": 24,
+        "cell_energy_susceptibility": 5.0216028363004344e-11,
+        "scaled_kernel": 0.014394648694605808,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.785297840562657
+      },
+      {
+        "separation": 28,
+        "cell_energy_susceptibility": 3.262039039478868e-11,
+        "scaled_kernel": 0.027509037226900943,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 3.4118112778638325
+      },
+      {
+        "separation": 30,
+        "cell_energy_susceptibility": 2.964207348753817e-11,
+        "scaled_kernel": 0.04051700919827873,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 5.025126389840332
+      },
+      {
+        "separation": 32,
+        "cell_energy_susceptibility": 2.8742803764691426e-11,
+        "scaled_kernel": 0.06172470108234768,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 7.655412639072294
+      }
+    ]
+  },
+  {
+    "period": 96,
+    "order": 56,
+    "rows": [
+      {
+        "separation": 4,
+        "cell_energy_susceptibility": -9.977176109856805e-06,
+        "scaled_kernel": -0.010216628336493368,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -1.2671184197644183
+      },
+      {
+        "separation": 6,
+        "cell_energy_susceptibility": 1.8378549397970778e-06,
+        "scaled_kernel": 0.03215511002668967,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 3.988040952692091
+      },
+      {
+        "separation": 8,
+        "cell_energy_susceptibility": -5.6981480530305085e-09,
+        "scaled_kernel": -0.0007468676616068148,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -0.09263034143739773
+      },
+      {
+        "separation": 10,
+        "cell_energy_susceptibility": 2.1517177914935668e-08,
+        "scaled_kernel": 0.013448236196834792,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.66791892952433
+      },
+      {
+        "separation": 12,
+        "cell_energy_susceptibility": 1.7883092346715363e-09,
+        "scaled_kernel": 0.004004897071336089,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.4967077866798768
+      },
+      {
+        "separation": 16,
+        "cell_energy_susceptibility": 3.8396969919526656e-10,
+        "scaled_kernel": 0.006441942580854013,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.7989626160822567
+      },
+      {
+        "separation": 20,
+        "cell_energy_susceptibility": 9.201624332003661e-11,
+        "scaled_kernel": 0.007361299465602929,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9129859518281103
+      },
+      {
+        "separation": 24,
+        "cell_energy_susceptibility": 2.795911344974406e-11,
+        "scaled_kernel": 0.008014604679851574,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9940122007468145
+      },
+      {
+        "separation": 28,
+        "cell_energy_susceptibility": 1.0702495717304107e-11,
+        "scaled_kernel": 0.009025500600848155,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.1193886752324405
+      },
+      {
+        "separation": 30,
+        "cell_energy_susceptibility": 7.202156166679389e-12,
+        "scaled_kernel": 0.00984444721032989,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.2209586158723769
+      },
+      {
+        "separation": 32,
+        "cell_energy_susceptibility": 5.118165958898117e-12,
+        "scaled_kernel": 0.010991177704483946,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.3631819877902873
+      }
+    ]
+  },
+  {
+    "period": 128,
+    "order": 56,
+    "rows": [
+      {
+        "separation": 4,
+        "cell_energy_susceptibility": -9.977175572497687e-06,
+        "scaled_kernel": -0.010216627786237631,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -1.267118351518892
+      },
+      {
+        "separation": 6,
+        "cell_energy_susceptibility": 1.8378489007513935e-06,
+        "scaled_kernel": 0.03215500436754638,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 3.9880278483055682
+      },
+      {
+        "separation": 8,
+        "cell_energy_susceptibility": -5.700911335849675e-09,
+        "scaled_kernel": -0.0007472298506124886,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -0.09267526196747967
+      },
+      {
+        "separation": 10,
+        "cell_energy_susceptibility": 2.1514035558247077e-08,
+        "scaled_kernel": 0.013446272223904423,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.6676753475720434
+      },
+      {
+        "separation": 12,
+        "cell_energy_susceptibility": 1.7858423992663142e-09,
+        "scaled_kernel": 0.003999372623048119,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.4960226163913856
+      },
+      {
+        "separation": 16,
+        "cell_energy_susceptibility": 3.8193686280718645e-10,
+        "scaled_kernel": 0.0064078372456785335,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.7947326982473556
+      },
+      {
+        "separation": 20,
+        "cell_energy_susceptibility": 9.029295335544026e-11,
+        "scaled_kernel": 0.007223436268435221,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.8958874540864595
+      },
+      {
+        "separation": 24,
+        "cell_energy_susceptibility": 2.6447881565771707e-11,
+        "scaled_kernel": 0.00758140331417177,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9402843551366075
+      },
+      {
+        "separation": 28,
+        "cell_energy_susceptibility": 9.336751081517346e-12,
+        "scaled_kernel": 0.007873757179828264,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9765435745250093
+      },
+      {
+        "separation": 30,
+        "cell_energy_susceptibility": 5.890179408365505e-12,
+        "scaled_kernel": 0.008051138978809599,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9985433710740677
+      },
+      {
+        "separation": 32,
+        "cell_energy_susceptibility": 3.849282862504912e-12,
+        "scaled_kernel": 0.008266272003755931,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.025225267452291
+      }
+    ]
+  },
+  {
+    "period": 192,
+    "order": 56,
+    "rows": [
+      {
+        "separation": 4,
+        "cell_energy_susceptibility": -9.977175419400212e-06,
+        "scaled_kernel": -0.010216627629465817,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -1.2671183320752508
+      },
+      {
+        "separation": 6,
+        "cell_energy_susceptibility": 1.8378477164079123e-06,
+        "scaled_kernel": 0.03215498364627283,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 3.9880252783474046
+      },
+      {
+        "separation": 8,
+        "cell_energy_susceptibility": -5.701432072486833e-09,
+        "scaled_kernel": -0.0007472981046049941,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": -0.09268372717618432
+      },
+      {
+        "separation": 10,
+        "cell_energy_susceptibility": 2.151343185474806e-08,
+        "scaled_kernel": 0.013445894909217538,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 1.6676285510777349
+      },
+      {
+        "separation": 12,
+        "cell_energy_susceptibility": 1.7853745240446277e-09,
+        "scaled_kernel": 0.003998324822103655,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.4958926627674259
+      },
+      {
+        "separation": 16,
+        "cell_energy_susceptibility": 3.8155314861401454e-10,
+        "scaled_kernel": 0.0064013995897774225,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.793934267287186
+      },
+      {
+        "separation": 20,
+        "cell_energy_susceptibility": 8.997034600568077e-11,
+        "scaled_kernel": 0.007197627680454462,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.8926865412078224
+      },
+      {
+        "separation": 24,
+        "cell_energy_susceptibility": 2.6168340452537663e-11,
+        "scaled_kernel": 0.007501271606191701,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9303460115026275
+      },
+      {
+        "separation": 28,
+        "cell_energy_susceptibility": 9.08845012156084e-12,
+        "scaled_kernel": 0.007664362985943633,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9505734372816685
+      },
+      {
+        "separation": 30,
+        "cell_energy_susceptibility": 5.654324290419592e-12,
+        "scaled_kernel": 0.00772875451446728,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.958559603478755
+      },
+      {
+        "separation": 32,
+        "cell_energy_susceptibility": 3.6242146169816668e-12,
+        "scaled_kernel": 0.0077829416268107125,
+        "continuum_prediction": 0.008062883608299874,
+        "ratio": 0.9652801658700628
+      }
+    ]
+  }
+]

@@ -1,0 +1,285 @@
+{
+  "continuum": {
+    "time_kernel_at_unit_separation": 0.39269908169872414,
+    "balls": [
+      {
+        "scale": 1.0,
+        "radius": 1.0,
+        "center": 0.0,
+        "modular_rate_per_CT": 0.0003651576679087349,
+        "proper_area_rate": 0.0
+      },
+      {
+        "scale": 1.0,
+        "radius": 0.875,
+        "center": 0.5,
+        "modular_rate_per_CT": 0.0012284149909726925,
+        "proper_area_rate": 0.0
+      },
+      {
+        "scale": 3.0,
+        "radius": 3.0,
+        "center": 0.0,
+        "modular_rate_per_CT": 0.0003651576679087349,
+        "proper_area_rate": 0.0
+      },
+      {
+        "scale": 3.0,
+        "radius": 2.625,
+        "center": 1.5,
+        "modular_rate_per_CT": 0.0012284149909726925,
+        "proper_area_rate": 0.0
+      },
+      {
+        "scale": 8.0,
+        "radius": 8.0,
+        "center": 0.0,
+        "modular_rate_per_CT": 0.0003651576679087349,
+        "proper_area_rate": 0.0
+      },
+      {
+        "scale": 8.0,
+        "radius": 7.0,
+        "center": 4.0,
+        "modular_rate_per_CT": 0.0012284149909726925,
+        "proper_area_rate": 0.0
+      }
+    ]
+  },
+  "direct": {
+    "period": 8,
+    "source": [
+      -4,
+      0,
+      0
+    ],
+    "modular_derivative": -8.313304001387142e-06,
+    "differences": [
+      {
+        "source_step": 0.004,
+        "minus": 13.329778741620581,
+        "plus": 13.329778675241874,
+        "entropy_derivative": -8.297338371932028e-06
+      },
+      {
+        "source_step": 0.001,
+        "minus": 13.32977869307743,
+        "plus": 13.329778676452815,
+        "entropy_derivative": -8.312307286928444e-06
+      },
+      {
+        "source_step": 0.0005,
+        "minus": 13.329778687738337,
+        "plus": 13.32977867942528,
+        "entropy_derivative": -8.313056909514671e-06
+      }
+    ]
+  },
+  "scans": [
+    {
+      "period": 16,
+      "source": [
+        6,
+        0,
+        0
+      ],
+      "quadrature_order": 28,
+      "balls": [
+        {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 2.3,
+          "stations": 15,
+          "separation": 4.0,
+          "slopes": [
+            0.0004858016065775612,
+            0.0004858016065775612
+          ],
+          "continuum_infinite_space_point_cell": 2.733817376405708e-05
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "radius": 2.7,
+          "stations": 15,
+          "separation": 4.47213595499958,
+          "slopes": [
+            3.7094886266588305e-06,
+            3.7094886266588305e-06
+          ],
+          "continuum_infinite_space_point_cell": 4.075982247718727e-05
+        }
+      ]
+    },
+    {
+      "period": 24,
+      "source": [
+        6,
+        0,
+        0
+      ],
+      "quadrature_order": 28,
+      "balls": [
+        {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 2.3,
+          "stations": 15,
+          "separation": 4.0,
+          "slopes": [
+            0.00047520629755608393,
+            0.00047520629755608393
+          ],
+          "continuum_infinite_space_point_cell": 2.733817376405708e-05
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "radius": 2.7,
+          "stations": 15,
+          "separation": 4.47213595499958,
+          "slopes": [
+            -3.811992996193423e-06,
+            -3.811992996193423e-06
+          ],
+          "continuum_infinite_space_point_cell": 4.075982247718727e-05
+        }
+      ]
+    },
+    {
+      "period": 32,
+      "source": [
+        6,
+        0,
+        0
+      ],
+      "quadrature_order": 28,
+      "balls": [
+        {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 2.3,
+          "stations": 15,
+          "separation": 4.0,
+          "slopes": [
+            0.00047440371913412224,
+            0.00047440371913412224
+          ],
+          "continuum_infinite_space_point_cell": 2.733817376405708e-05
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "radius": 2.7,
+          "stations": 15,
+          "separation": 4.47213595499958,
+          "slopes": [
+            -4.386490034106912e-06,
+            -4.386490034106912e-06
+          ],
+          "continuum_infinite_space_point_cell": 4.075982247718727e-05
+        }
+      ]
+    },
+    {
+      "period": 40,
+      "source": [
+        6,
+        0,
+        0
+      ],
+      "quadrature_order": 28,
+      "balls": [
+        {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 2.3,
+          "stations": 15,
+          "separation": 4.0,
+          "slopes": [
+            0.0004742501675979212,
+            0.0004742501675979212
+          ],
+          "continuum_infinite_space_point_cell": 2.733817376405708e-05
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "radius": 2.7,
+          "stations": 15,
+          "separation": 4.47213595499958,
+          "slopes": [
+            -4.47045816541853e-06,
+            -4.47045816541853e-06
+          ],
+          "continuum_infinite_space_point_cell": 4.075982247718727e-05
+        }
+      ]
+    },
+    {
+      "period": 24,
+      "source": [
+        6,
+        0,
+        0
+      ],
+      "quadrature_order": 44,
+      "balls": [
+        {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 2.3,
+          "stations": 15,
+          "separation": 4.0,
+          "slopes": [
+            0.0004752062955758332,
+            0.0004752062955758332
+          ],
+          "continuum_infinite_space_point_cell": 2.733817376405708e-05
+        },
+        {
+          "center": [
+            0,
+            2,
+            0
+          ],
+          "radius": 2.7,
+          "stations": 15,
+          "separation": 4.47213595499958,
+          "slopes": [
+            -3.8119937819183543e-06,
+            -3.8119937819183543e-06
+          ],
+          "continuum_infinite_space_point_cell": 4.075982247718727e-05
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "ring_length": 6,
+  "gap": 0.3478657293446652,
+  "ground_energy": 2.1502259208477598e-16,
+  "overlapping_constraint_commutator": 0.4330127018922195,
+  "intervals": [
+    {
+      "length": 1,
+      "composition_vs_physical_projector": 2.6630567120246736e-15,
+      "singlet_weight": 0.0,
+      "triplet_weight_per_state": 0.3333333333333333,
+      "modulus_eigenvalues": [
+        0.3333333333333348,
+        0.3333333333333348,
+        0.33333333333333504
+      ],
+      "modular_splitting": null
+    },
+    {
+      "length": 2,
+      "composition_vs_physical_projector": 2.2590844429962677e-15,
+      "singlet_weight": 0.34426229508196715,
+      "triplet_weight_per_state": 0.21857923497267756,
+      "modulus_eigenvalues": [
+        0.21857923497267823,
+        0.21857923497267848,
+        0.2185792349726786,
+        0.3442622950819689
+      ],
+      "modular_splitting": 0.4542552722775964
+    },
+    {
+      "length": 3,
+      "composition_vs_physical_projector": 2.3004252952064294e-15,
+      "singlet_weight": 0.19672131147540983,
+      "triplet_weight_per_state": 0.26775956284152996,
+      "modulus_eigenvalues": [
+        0.1967213114754105,
+        0.26775956284153124,
+        0.26775956284153135,
+        0.2677595628415314
+      ],
+      "modular_splitting": -0.30830135965451627
+    },
+    {
+      "length": 4,
+      "composition_vs_physical_projector": 2.2404729889238207e-15,
+      "singlet_weight": 0.34426229508196715,
+      "triplet_weight_per_state": 0.21857923497267756,
+      "modulus_eigenvalues": [
+        0.2185792349726784,
+        0.21857923497267842,
+        0.21857923497267853,
+        0.34426229508196887
+      ],
+      "modular_splitting": 0.4542552722775964
+    }
+  ]
+}

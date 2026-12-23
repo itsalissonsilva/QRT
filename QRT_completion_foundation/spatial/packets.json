@@ -1,0 +1,638 @@
+[
+  {
+    "period": 48,
+    "reference_scale": 5.5,
+    "radius": 3.5,
+    "sites": 59,
+    "packet_width": 1.3475,
+    "carrier": 0.3181818181818182,
+    "central_min_occupation": 4.614015638282343e-06,
+    "preparations": [
+      {
+        "relative_source": [
+          0,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.84358982773643,
+        "contained_excitation_energy": 1.0258679356843214,
+        "measured_modular_cost": 8.031493511885001,
+        "energy_weight_prediction": 6.374541508130138,
+        "normalized_cost": 0.3214853885887581,
+        "normalized_prediction": 0.25516075569055735,
+        "centered_log_weight_of_completions": -8.031493511885001,
+        "reference_excited_swap_over_reference_purity": 0.04303779237622417,
+        "purity_effective_count_log_rate": 1.9139244152475516,
+        "occupation_log_floor_check": 8.031493511885001,
+        "intrinsic_rms_radius": 3.109540133891028
+      },
+      {
+        "relative_source": [
+          2,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.7003472634799879,
+        "contained_excitation_energy": 0.8573172458270051,
+        "measured_modular_cost": 5.497919603916533,
+        "energy_weight_prediction": 4.140645491538982,
+        "normalized_cost": 0.2200712504690828,
+        "normalized_prediction": 0.16574215279958243,
+        "centered_log_weight_of_completions": -5.497919603916533,
+        "reference_excited_swap_over_reference_purity": 0.13152707137295575,
+        "purity_effective_count_log_rate": 1.7369458572540886,
+        "occupation_log_floor_check": 5.497919603916533,
+        "intrinsic_rms_radius": 3.109540133891028
+      },
+      {
+        "relative_source": [
+          4,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.2863432155959291,
+        "contained_excitation_energy": 0.3392272106566819,
+        "measured_modular_cost": 1.5068815320097149,
+        "energy_weight_prediction": 0.9749917217470088,
+        "normalized_cost": 0.06031759773677107,
+        "normalized_prediction": 0.03902706166329123,
+        "centered_log_weight_of_completions": -1.5068815320097149,
+        "reference_excited_swap_over_reference_purity": 0.6243675356332042,
+        "purity_effective_count_log_rate": 0.7512649287335915,
+        "occupation_log_floor_check": 1.5068815320097149,
+        "intrinsic_rms_radius": 3.109540133891028
+      },
+      {
+        "relative_source": [
+          6,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.038373356455894195,
+        "contained_excitation_energy": 0.03744474509260015,
+        "measured_modular_cost": 0.08492565794189741,
+        "energy_weight_prediction": 0.07297545716493013,
+        "normalized_cost": 0.003399412338963459,
+        "normalized_prediction": 0.002921068562079136,
+        "centered_log_weight_of_completions": -0.08492565794189741,
+        "reference_excited_swap_over_reference_purity": 0.9879195892299332,
+        "purity_effective_count_log_rate": 0.02416082154013366,
+        "occupation_log_floor_check": 0.08492565794189741,
+        "intrinsic_rms_radius": 3.109540133891028
+      }
+    ],
+    "rotated_second_flavor": {
+      "relative_source": [
+        0,
+        2,
+        0
+      ],
+      "excitation_energy": 1.1360230961823832,
+      "particle_probability_in_ball": 0.700347263479992,
+      "contained_excitation_energy": 0.8573172458270101,
+      "measured_modular_cost": 5.497919603916403,
+      "energy_weight_prediction": 4.140645491539006,
+      "normalized_cost": 0.22007125046907633,
+      "normalized_prediction": 0.16574215279958246,
+      "centered_log_weight_of_completions": -5.497919603916403,
+      "reference_excited_swap_over_reference_purity": 0.131527071372953,
+      "purity_effective_count_log_rate": 1.736945857254094,
+      "occupation_log_floor_check": 5.497919603916403,
+      "intrinsic_rms_radius": 3.1095401338910373
+    }
+  },
+  {
+    "period": 48,
+    "reference_scale": 5.5,
+    "radius": 5.5,
+    "sites": 169,
+    "packet_width": 1.3475,
+    "carrier": 0.3181818181818182,
+    "central_min_occupation": 8.054973799076492e-09,
+    "preparations": [
+      {
+        "relative_source": [
+          0,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.9587546539913776,
+        "contained_excitation_energy": 1.1239241403813955,
+        "measured_modular_cost": 15.4326351182691,
+        "energy_weight_prediction": 15.15389153538614,
+        "normalized_cost": 0.3931066306118305,
+        "normalized_prediction": 0.3860063557830636,
+        "centered_log_weight_of_completions": -15.4326351182691,
+        "reference_excited_swap_over_reference_purity": 0.003348473820054828,
+        "purity_effective_count_log_rate": 1.9933030523598902,
+        "occupation_log_floor_check": 15.4326351182691,
+        "intrinsic_rms_radius": 3.109540133891028
+      },
+      {
+        "relative_source": [
+          2,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.9240186378858707,
+        "contained_excitation_energy": 1.0922013950320382,
+        "measured_modular_cost": 12.747105319047131,
+        "energy_weight_prediction": 12.731579419722046,
+        "normalized_cost": 0.3246996759544188,
+        "normalized_prediction": 0.324304193658354,
+        "centered_log_weight_of_completions": -12.747105319047131,
+        "reference_excited_swap_over_reference_purity": 0.01026817910550009,
+        "purity_effective_count_log_rate": 1.979463641789,
+        "occupation_log_floor_check": 12.747105319047131,
+        "intrinsic_rms_radius": 3.109540133891028
+      },
+      {
+        "relative_source": [
+          4,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.7286755188926748,
+        "contained_excitation_energy": 0.8773092388939971,
+        "measured_modular_cost": 6.670823441821918,
+        "energy_weight_prediction": 6.642511374989496,
+        "normalized_cost": 0.1699220454915509,
+        "normalized_prediction": 0.16920086851089547,
+        "centered_log_weight_of_completions": -6.670823441821918,
+        "reference_excited_swap_over_reference_purity": 0.10501777368578306,
+        "purity_effective_count_log_rate": 1.789964452628434,
+        "occupation_log_floor_check": 6.670823441821918,
+        "intrinsic_rms_radius": 3.109540133891028
+      },
+      {
+        "relative_source": [
+          6,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360230961823767,
+        "particle_probability_in_ball": 0.29324026140782156,
+        "contained_excitation_energy": 0.34251745264351874,
+        "measured_modular_cost": 1.6363291878448738,
+        "energy_weight_prediction": 1.5260729598005465,
+        "normalized_cost": 0.04168127145337688,
+        "normalized_prediction": 0.038872778025111576,
+        "centered_log_weight_of_completions": -1.6363291878448738,
+        "reference_excited_swap_over_reference_purity": 0.6128234729004362,
+        "purity_effective_count_log_rate": 0.7743530541991277,
+        "occupation_log_floor_check": 1.6363291878448738,
+        "intrinsic_rms_radius": 3.109540133891028
+      }
+    ],
+    "rotated_second_flavor": {
+      "relative_source": [
+        0,
+        2,
+        0
+      ],
+      "excitation_energy": 1.1360230961823832,
+      "particle_probability_in_ball": 0.9240186378858761,
+      "contained_excitation_energy": 1.0922013950320448,
+      "measured_modular_cost": 12.747105319049304,
+      "energy_weight_prediction": 12.731579419722122,
+      "normalized_cost": 0.3246996759544723,
+      "normalized_prediction": 0.3243041936583541,
+      "centered_log_weight_of_completions": -12.747105319049304,
+      "reference_excited_swap_over_reference_purity": 0.010268179105498959,
+      "purity_effective_count_log_rate": 1.9794636417890021,
+      "occupation_log_floor_check": 12.747105319049304,
+      "intrinsic_rms_radius": 3.1095401338910373
+    }
+  },
+  {
+    "period": 64,
+    "reference_scale": 5.5,
+    "radius": 5.5,
+    "sites": 169,
+    "packet_width": 1.3475,
+    "carrier": 0.3181818181818182,
+    "central_min_occupation": 8.161615883128803e-09,
+    "preparations": [
+      {
+        "relative_source": [
+          0,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360074754085832,
+        "particle_probability_in_ball": 0.9587384990801864,
+        "contained_excitation_energy": 1.1239084745973456,
+        "measured_modular_cost": 15.420962602952333,
+        "energy_weight_prediction": 15.153719250956794,
+        "normalized_cost": 0.3928147047083614,
+        "normalized_prediction": 0.3860072750360203,
+        "centered_log_weight_of_completions": -15.420962602952333,
+        "reference_excited_swap_over_reference_purity": 0.00335107853074167,
+        "purity_effective_count_log_rate": 1.9932978429385166,
+        "occupation_log_floor_check": 15.420962602952333,
+        "intrinsic_rms_radius": 3.1243654601645177
+      },
+      {
+        "relative_source": [
+          2,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360074754085832,
+        "particle_probability_in_ball": 0.9240041847860481,
+        "contained_excitation_energy": 1.092187028533704,
+        "measured_modular_cost": 12.7410611259428,
+        "energy_weight_prediction": 12.731438941660134,
+        "normalized_cost": 0.3245501783980867,
+        "normalized_prediction": 0.3243050746665647,
+        "centered_log_weight_of_completions": -12.7410611259428,
+        "reference_excited_swap_over_reference_purity": 0.010272309141247932,
+        "purity_effective_count_log_rate": 1.9794553817175042,
+        "occupation_log_floor_check": 12.7410611259428,
+        "intrinsic_rms_radius": 3.1243654601645177
+      },
+      {
+        "relative_source": [
+          4,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360074754085832,
+        "particle_probability_in_ball": 0.7286652327500382,
+        "contained_excitation_energy": 0.8772995991223458,
+        "measured_modular_cost": 6.669742192357511,
+        "energy_weight_prediction": 6.642441209664895,
+        "normalized_cost": 0.16989683959613663,
+        "normalized_prediction": 0.16920140781728032,
+        "centered_log_weight_of_completions": -6.669742192357511,
+        "reference_excited_swap_over_reference_purity": 0.10502611307082432,
+        "purity_effective_count_log_rate": 1.7899477738583514,
+        "occupation_log_floor_check": 6.669742192357511,
+        "intrinsic_rms_radius": 3.1243654601645177
+      },
+      {
+        "relative_source": [
+          6,
+          0,
+          0
+        ],
+        "excitation_energy": 1.1360074754085832,
+        "particle_probability_in_ball": 0.2932337871532181,
+        "contained_excitation_energy": 0.3425139559879975,
+        "measured_modular_cost": 1.6362292882243528,
+        "energy_weight_prediction": 1.5260567304766077,
+        "normalized_cost": 0.04167929987496178,
+        "normalized_prediction": 0.03887289914285962,
+        "centered_log_weight_of_completions": -1.6362292882243528,
+        "reference_excited_swap_over_reference_purity": 0.6128276979961178,
+        "purity_effective_count_log_rate": 0.7743446040077644,
+        "occupation_log_floor_check": 1.6362292882243528,
+        "intrinsic_rms_radius": 3.1243654601645177
+      }
+    ],
+    "rotated_second_flavor": {
+      "relative_source": [
+        0,
+        2,
+        0
+      ],
+      "excitation_energy": 1.1360074754085683,
+      "particle_probability_in_ball": 0.9240041847860359,
+      "contained_excitation_energy": 1.0921870285336899,
+      "measured_modular_cost": 12.741061125900268,
+      "energy_weight_prediction": 12.731438941659965,
+      "normalized_cost": 0.32455017839700756,
+      "normalized_prediction": 0.3243050746665646,
+      "centered_log_weight_of_completions": -12.741061125900268,
+      "reference_excited_swap_over_reference_purity": 0.010272309141250149,
+      "purity_effective_count_log_rate": 1.9794553817174998,
+      "occupation_log_floor_check": 12.741061125900268,
+      "intrinsic_rms_radius": 3.1243654601644972
+    }
+  },
+  {
+    "period": 64,
+    "reference_scale": 7.5,
+    "radius": 5.5,
+    "sites": 169,
+    "packet_width": 1.8375,
+    "carrier": 0.23333333333333334,
+    "central_min_occupation": 8.161615883128803e-09,
+    "preparations": [
+      {
+        "relative_source": [
+          0,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.8523528749297309,
+        "contained_excitation_energy": 0.8286547478699136,
+        "measured_modular_cost": 9.176206304521251,
+        "energy_weight_prediction": 9.472479706973196,
+        "normalized_cost": 0.2956229607248241,
+        "normalized_prediction": 0.30516777886755775,
+        "centered_log_weight_of_completions": -9.176206304521251,
+        "reference_excited_swap_over_reference_purity": 0.0381075144164656,
+        "purity_effective_count_log_rate": 1.9237849711670687,
+        "occupation_log_floor_check": 9.176206304521251,
+        "intrinsic_rms_radius": 4.299198743326426
+      },
+      {
+        "relative_source": [
+          2,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.7852247785982733,
+        "contained_excitation_energy": 0.7692059117635963,
+        "measured_modular_cost": 7.629878967687518,
+        "energy_weight_prediction": 7.948367953552055,
+        "normalized_cost": 0.245806091923685,
+        "normalized_prediction": 0.25606661286610655,
+        "centered_log_weight_of_completions": -7.629878967687518,
+        "reference_excited_swap_over_reference_purity": 0.07208472582171323,
+        "purity_effective_count_log_rate": 1.8558305483565736,
+        "occupation_log_floor_check": 7.629878967687518,
+        "intrinsic_rms_radius": 4.299198743326426
+      },
+      {
+        "relative_source": [
+          4,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.5651780880179671,
+        "contained_excitation_energy": 0.5572882191584525,
+        "measured_modular_cost": 4.266390833886841,
+        "energy_weight_prediction": 4.435475957561409,
+        "normalized_cost": 0.13744711573250548,
+        "normalized_prediction": 0.14289440442855086,
+        "centered_log_weight_of_completions": -4.266390833886841,
+        "reference_excited_swap_over_reference_purity": 0.25171756502467924,
+        "purity_effective_count_log_rate": 1.4965648699506415,
+        "occupation_log_floor_check": 4.266390833886841,
+        "intrinsic_rms_radius": 4.299198743326426
+      },
+      {
+        "relative_source": [
+          6,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.263092143785542,
+        "contained_excitation_energy": 0.24978126276546675,
+        "measured_modular_cost": 1.4501416217181222,
+        "energy_weight_prediction": 1.4498258428061126,
+        "normalized_cost": 0.04671812571077273,
+        "normalized_prediction": 0.04670795249824843,
+        "centered_log_weight_of_completions": -1.4501416217181222,
+        "reference_excited_swap_over_reference_purity": 0.648272467534431,
+        "purity_effective_count_log_rate": 0.703455064931138,
+        "occupation_log_floor_check": 1.4501416217181222,
+        "intrinsic_rms_radius": 4.299198743326426
+      }
+    ],
+    "rotated_second_flavor": {
+      "relative_source": [
+        0,
+        2,
+        0
+      ],
+      "excitation_energy": 0.8982194374856192,
+      "particle_probability_in_ball": 0.785224778598217,
+      "contained_excitation_energy": 0.7692059117635411,
+      "measured_modular_cost": 7.629878967678056,
+      "energy_weight_prediction": 7.948367953551484,
+      "normalized_cost": 0.2458060919233978,
+      "normalized_prediction": 0.25606661286610655,
+      "centered_log_weight_of_completions": -7.629878967678056,
+      "reference_excited_swap_over_reference_purity": 0.0720847258217414,
+      "purity_effective_count_log_rate": 1.8558305483565172,
+      "occupation_log_floor_check": 7.629878967678056,
+      "intrinsic_rms_radius": 4.299198743326271
+    }
+  },
+  {
+    "period": 64,
+    "reference_scale": 7.5,
+    "radius": 7.5,
+    "sites": 459,
+    "packet_width": 1.8375,
+    "carrier": 0.23333333333333334,
+    "central_min_occupation": 1.6098899990879545e-11,
+    "preparations": [
+      {
+        "relative_source": [
+          0,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.9599236938316121,
+        "contained_excitation_energy": 0.8914204980706122,
+        "measured_modular_cost": 17.15772712172863,
+        "energy_weight_prediction": 16.42264201043523,
+        "normalized_cost": 0.4053555986703251,
+        "normalized_prediction": 0.38798902888821063,
+        "centered_log_weight_of_completions": -17.15772712172863,
+        "reference_excited_swap_over_reference_purity": 0.0033970937733095122,
+        "purity_effective_count_log_rate": 1.993205812453381,
+        "occupation_log_floor_check": 17.15772712172863,
+        "intrinsic_rms_radius": 4.299198743326426
+      },
+      {
+        "relative_source": [
+          2,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.9431597653440946,
+        "contained_excitation_energy": 0.8812015105911213,
+        "measured_modular_cost": 15.604695682616736,
+        "energy_weight_prediction": 14.98238869793561,
+        "normalized_cost": 0.3686648421214697,
+        "normalized_prediction": 0.35396268381445917,
+        "centered_log_weight_of_completions": -15.604695682616736,
+        "reference_excited_swap_over_reference_purity": 0.00649482747028127,
+        "purity_effective_count_log_rate": 1.9870103450594374,
+        "occupation_log_floor_check": 15.604695682616736,
+        "intrinsic_rms_radius": 4.299198743326426
+      },
+      {
+        "relative_source": [
+          4,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.8597305396205,
+        "contained_excitation_energy": 0.8167832724689614,
+        "measured_modular_cost": 11.265086444864089,
+        "energy_weight_prediction": 10.956224107467026,
+        "normalized_cost": 0.2661404874628166,
+        "normalized_prediction": 0.25884353741843985,
+        "centered_log_weight_of_completions": -11.265086444864089,
+        "reference_excited_swap_over_reference_purity": 0.033761130963549435,
+        "purity_effective_count_log_rate": 1.932477738072901,
+        "occupation_log_floor_check": 11.265086444864089,
+        "intrinsic_rms_radius": 4.299198743326426
+      },
+      {
+        "relative_source": [
+          6,
+          0,
+          0
+        ],
+        "excitation_energy": 0.8982194374856837,
+        "particle_probability_in_ball": 0.6303752459705397,
+        "contained_excitation_energy": 0.60456166245753,
+        "measured_modular_cost": 5.835664129007071,
+        "energy_weight_prediction": 5.7250053889605494,
+        "normalized_cost": 0.1378690260003551,
+        "normalized_prediction": 0.13525468556345333,
+        "centered_log_weight_of_completions": -5.835664129007071,
+        "reference_excited_swap_over_reference_purity": 0.19778082326814458,
+        "purity_effective_count_log_rate": 1.6044383534637108,
+        "occupation_log_floor_check": 5.835664129007071,
+        "intrinsic_rms_radius": 4.299198743326426
+      }
+    ],
+    "rotated_second_flavor": {
+      "relative_source": [
+        0,
+        2,
+        0
+      ],
+      "excitation_energy": 0.8982194374856192,
+      "particle_probability_in_ball": 0.9431597653440269,
+      "contained_excitation_energy": 0.881201510591058,
+      "measured_modular_cost": 15.604695680056714,
+      "energy_weight_prediction": 14.982388697934528,
+      "normalized_cost": 0.368664842061015,
+      "normalized_prediction": 0.353962683814459,
+      "centered_log_weight_of_completions": -15.604695680056714,
+      "reference_excited_swap_over_reference_purity": 0.006494827470291873,
+      "purity_effective_count_log_rate": 1.9870103450594163,
+      "occupation_log_floor_check": 15.604695680056714,
+      "intrinsic_rms_radius": 4.299198743326271
+    }
+  },
+  {
+    "period": 64,
+    "reference_scale": 8.5,
+    "radius": 8.5,
+    "sites": 645,
+    "packet_width": 2.0825,
+    "carrier": 0.20588235294117646,
+    "central_min_occupation": 2.1987967002701225e-13,
+    "preparations": [
+      {
+        "relative_source": [
+          0,
+          0,
+          0
+        ],
+        "excitation_energy": 0.807965519446775,
+        "particle_probability_in_ball": 0.9575351996615495,
+        "contained_excitation_energy": 0.8016910396277579,
+        "measured_modular_cost": 16.960531617149805,
+        "energy_weight_prediction": 16.762577004162853,
+        "normalized_cost": 0.3930500351322581,
+        "normalized_prediction": 0.38846255701863347,
+        "centered_log_weight_of_completions": -16.960531617149805,
+        "reference_excited_swap_over_reference_purity": 0.0037224359026203145,
+        "purity_effective_count_log_rate": 1.9925551281947593,
+        "occupation_log_floor_check": 16.95902652054294,
+        "intrinsic_rms_radius": 4.88149064886252
+      },
+      {
+        "relative_source": [
+          2,
+          0,
+          0
+        ],
+        "excitation_energy": 0.807965519446775,
+        "particle_probability_in_ball": 0.944250764115801,
+        "contained_excitation_energy": 0.7947734515310806,
+        "measured_modular_cost": 15.766387893485764,
+        "energy_weight_prediction": 15.614878608561684,
+        "normalized_cost": 0.3653764784812083,
+        "normalized_prediction": 0.3618653426803672,
+        "centered_log_weight_of_completions": -15.766387893485764,
+        "reference_excited_swap_over_reference_purity": 0.006135667243047768,
+        "purity_effective_count_log_rate": 1.9877286655139044,
+        "occupation_log_floor_check": 15.765584441506004,
+        "intrinsic_rms_radius": 4.88149064886252
+      },
+      {
+        "relative_source": [
+          4,
+          0,
+          0
+        ],
+        "excitation_energy": 0.807965519446775,
+        "particle_probability_in_ball": 0.8871060769455927,
+        "contained_excitation_energy": 0.75833766367648,
+        "measured_modular_cost": 12.451427729199944,
+        "energy_weight_prediction": 12.338462507731737,
+        "normalized_cost": 0.2885542869104505,
+        "normalized_prediction": 0.2859363864065591,
+        "centered_log_weight_of_completions": -12.451427729199944,
+        "reference_excited_swap_over_reference_purity": 0.022161614050597616,
+        "purity_effective_count_log_rate": 1.9556767718988048,
+        "occupation_log_floor_check": 12.451181312185758,
+        "intrinsic_rms_radius": 4.88149064886252
+      },
+      {
+        "relative_source": [
+          6,
+          0,
+          0
+        ],
+        "excitation_energy": 0.807965519446775,
+        "particle_probability_in_ball": 0.7368772100155819,
+        "contained_excitation_energy": 0.6411367932728944,
+        "measured_modular_cost": 7.926335747750978,
+        "energy_weight_prediction": 7.705999993253143,
+        "normalized_cost": 0.18368802431719664,
+        "normalized_prediction": 0.1785818768212834,
+        "centered_log_weight_of_completions": -7.926335747750978,
+        "reference_excited_swap_over_reference_purity": 0.10365070706813997,
+        "purity_effective_count_log_rate": 1.79269858586372,
+        "occupation_log_floor_check": 7.92628278930791,
+        "intrinsic_rms_radius": 4.88149064886252
+      }
+    ],
+    "rotated_second_flavor": {
+      "relative_source": [
+        0,
+        2,
+        0
+      ],
+      "excitation_energy": 0.8079655194467419,
+      "particle_probability_in_ball": 0.944250764115762,
+      "contained_excitation_energy": 0.7947734515310477,
+      "measured_modular_cost": 15.766387949906576,
+      "energy_weight_prediction": 15.614878608561039,
+      "normalized_cost": 0.3653764797887413,
+      "normalized_prediction": 0.361865342680367,
+      "centered_log_weight_of_completions": -15.766387949906576,
+      "reference_excited_swap_over_reference_purity": 0.006135667243053757,
+      "purity_effective_count_log_rate": 1.9877286655138924,
+      "occupation_log_floor_check": 15.765584466653975,
+      "intrinsic_rms_radius": 4.881490648862419
+    }
+  }
+]

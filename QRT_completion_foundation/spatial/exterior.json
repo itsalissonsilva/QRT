@@ -1,0 +1,12 @@
+{
+  "period": 8,
+  "stations": 15,
+  "exterior_stations": 113,
+  "frequency_order": 40,
+  "max_occupation_difference": 2.1371793224034263e-15,
+  "cost_from_exterior_contraction": 2.3720342665512364,
+  "cost_from_filled_band": 2.37203426655132,
+  "normalized_swap_full_determinant": 0.2814972608232447,
+  "normalized_swap_rank_two": 0.2814972608232412,
+  "noncommuting_covariances": 0.11928874789388084
+}
