@@ -1,0 +1,170 @@
+{
+  "a_local_3body_resources": [
+    {
+      "side": 0.6,
+      "rot": 0.0,
+      "hyperLP_ABC": 14.0,
+      "hyperLP_ABCD": 14.0,
+      "ratio_hyper": 1.0,
+      "wire(hop)_TSP/2_ABC": 14.5,
+      "wire(hop)_TSP/2_ABCD": 14.5,
+      "ratio_wire_hop": 1.0,
+      "euclid_prediction_ratio": 1.0515668461264172
+    },
+    {
+      "side": 0.6,
+      "rot": 0.7,
+      "hyperLP_ABC": 14.0,
+      "hyperLP_ABCD": 14.0,
+      "ratio_hyper": 1.0,
+      "wire(hop)_TSP/2_ABC": 14.0,
+      "wire(hop)_TSP/2_ABCD": 14.0,
+      "ratio_wire_hop": 1.0,
+      "euclid_prediction_ratio": 1.0515668461264172
+    },
+    {
+      "side": 0.9,
+      "rot": 0.0,
+      "hyperLP_ABC": 18.5,
+      "hyperLP_ABCD": 18.5,
+      "ratio_hyper": 1.0,
+      "wire(hop)_TSP/2_ABC": 18.5,
+      "wire(hop)_TSP/2_ABCD": 18.5,
+      "ratio_wire_hop": 1.0,
+      "euclid_prediction_ratio": 1.0515668461264172
+    },
+    {
+      "side": 0.9,
+      "rot": 0.7,
+      "hyperLP_ABC": 18.5,
+      "hyperLP_ABCD": 18.5,
+      "ratio_hyper": 1.0,
+      "wire(hop)_TSP/2_ABC": 18.5,
+      "wire(hop)_TSP/2_ABCD": 18.5,
+      "ratio_wire_hop": 1.0,
+      "euclid_prediction_ratio": 1.0515668461264172
+    }
+  ],
+  "b_interface_2D": {
+    "single_site_price": 7.1,
+    "wire_fit_slope": -1.6190476190476304,
+    "wire_fit_intercept": 13.066666666666668,
+    "wire_fit_max_rel_resid": 0.15844155844155836,
+    "shared_label_rel_dev_from_W_median": 11.067859086815883,
+    "shared_label_rel_dev_from_W_max": 21.287901504540315,
+    "shared_label_rel_dev_from_TSP2_median": 11.067859086815883,
+    "interior_site_equilateral_plus_centre": [
+      {
+        "side": 0.3,
+        "rot": 0.0,
+        "price_ABC": 16,
+        "price_ABCD": 22,
+        "norm_ratio": 3.0454545454545463
+      },
+      {
+        "side": 0.3,
+        "rot": 0.5,
+        "price_ABC": 21,
+        "price_ABCD": 27,
+        "norm_ratio": 1.7563025210084036
+      },
+      {
+        "side": 0.3,
+        "rot": 1.0,
+        "price_ABC": 24,
+        "price_ABCD": 30,
+        "norm_ratio": 1.548780487804878
+      },
+      {
+        "side": 0.5,
+        "rot": 0.0,
+        "price_ABC": 23,
+        "price_ABCD": 29,
+        "norm_ratio": 1.604026845637584
+      },
+      {
+        "side": 0.5,
+        "rot": 0.5,
+        "price_ABC": 21,
+        "price_ABCD": 27,
+        "norm_ratio": 1.7563025210084036
+      },
+      {
+        "side": 0.5,
+        "rot": 1.0,
+        "price_ABC": 21,
+        "price_ABCD": 27,
+        "norm_ratio": 1.7563025210084036
+      },
+      {
+        "side": 0.7,
+        "rot": 0.0,
+        "price_ABC": 15,
+        "price_ABCD": 21,
+        "norm_ratio": 4.103448275862072
+      },
+      {
+        "side": 0.7,
+        "rot": 0.5,
+        "price_ABC": 17,
+        "price_ABCD": 23,
+        "norm_ratio": 2.5254237288135597
+      },
+      {
+        "side": 0.7,
+        "rot": 1.0,
+        "price_ABC": 20,
+        "price_ABCD": 26,
+        "norm_ratio": 1.8653846153846156
+      }
+    ],
+    "wire_metric_cat0(12 sites)": {
+      "quad_fraction": 0.2787878787878788,
+      "test_fraction": 0.09292929292929293,
+      "worst_rel": 111.99999999999366,
+      "n_quads": 495
+    }
+  },
+  "b_interface_3D_cubic": {
+    "single_site_price": 6.0,
+    "wire_prices(len->price)": {
+      "2": 12.0,
+      "4": 12.0,
+      "8": 12.0,
+      "12": 12.0,
+      "16": 12.0
+    },
+    "equilateral_plus_centre": [
+      {
+        "side": 4,
+        "price_ABC": 18.0,
+        "price_ABCD": 24.0,
+        "ratio": 1.3333333333333333
+      },
+      {
+        "side": 8,
+        "price_ABC": 18.0,
+        "price_ABCD": 24.0,
+        "ratio": 1.3333333333333333
+      },
+      {
+        "side": 12,
+        "price_ABC": 18.0,
+        "price_ABCD": 24.0,
+        "ratio": 1.3333333333333333
+      },
+      {
+        "side": 16,
+        "price_ABC": 18.0,
+        "price_ABCD": 24.0,
+        "ratio": 1.3333333333333333
+      },
+      {
+        "side": 20,
+        "price_ABC": 18.0,
+        "price_ABCD": 24.0,
+        "ratio": 1.3333333333333333
+      }
+    ]
+  }
+}

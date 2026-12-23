@@ -1,0 +1,42 @@
+{
+  "random geometric 2D (hidden)": {
+    "gap": 0.30078972775589197,
+    "cut_fit_rel_residual": 0.0052224402513855045,
+    "network_density": 0.48484848484848486,
+    "spearman(d_w (regional-entropy network), hidden)": 0.5158803576934936,
+    "spearman(d_CMI (screening network), hidden)": 0.5299446821834882,
+    "spearman(d_MI = -log2(I/2), hidden)": 0.5547855129944682,
+    "spearman(d_J (couplings), hidden)": 0.9238910343387957,
+    "spearman(d_w (regional-entropy network), d_J)": 0.4349676225716928,
+    "spearman(d_CMI (screening network), d_J)": 0.5976202901576037,
+    "cat0_viol(d_CMI (screening network))": 0.00404040404040404,
+    "spearman(d_MI = -log2(I/2), d_J)": 0.610186828097276,
+    "cat0_viol(d_MI = -log2(I/2))": 0.012121212121212121
+  },
+  "grid 4x3": {
+    "gap": 1.1465483175731066,
+    "cut_fit_rel_residual": 0.01347517295288375,
+    "network_density": 1.0,
+    "spearman(d_w (regional-entropy network), hidden)": 0.8682275353641207,
+    "spearman(d_CMI (screening network), hidden)": 0.8632938202196213,
+    "spearman(d_MI = -log2(I/2), hidden)": 0.9418292082740874,
+    "spearman(d_J (couplings), hidden)": 0.9743340269287751,
+    "spearman(d_w (regional-entropy network), d_J)": 0.8730480865693916,
+    "cat0_viol(d_w (regional-entropy network))": 0.3393939393939394,
+    "spearman(d_CMI (screening network), d_J)": 0.8662843052074117,
+    "cat0_viol(d_CMI (screening network))": 0.3393939393939394,
+    "spearman(d_MI = -log2(I/2), d_J)": 0.9193322955688367,
+    "cat0_viol(d_MI = -log2(I/2))": 0.0
+  },
+  "random weighted (lognormal)": {
+    "gap": 5.713453942538422,
+    "cut_fit_rel_residual": 0.005891755131724121,
+    "network_density": 0.9393939393939394,
+    "spearman(d_w (regional-entropy network), d_J)": 0.3874960860035488,
+    "cat0_viol(d_w (regional-entropy network))": 0.014141414141414142,
+    "spearman(d_CMI (screening network), d_J)": 0.36586995094457786,
+    "cat0_viol(d_CMI (screening network))": 0.006060606060606061,
+    "spearman(d_MI = -log2(I/2), d_J)": 0.41250391399645137,
+    "cat0_viol(d_MI = -log2(I/2))": 0.13131313131313133
+  }
+}
