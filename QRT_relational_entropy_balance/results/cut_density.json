@@ -1,0 +1,112 @@
+{
+  "spacing": 0.2,
+  "volume_radius": 1.0,
+  "flat_calibration_radii": [
+    0.75,
+    0.95
+  ],
+  "eta_in_crossing_bonds_per_area": 21.650635094610962,
+  "flat_calibration_checks": [
+    {
+      "offsets": 4096,
+      "mean": 150.32568359375,
+      "analytic": 150.31862231091074,
+      "spread": 3.779103797100853,
+      "min": 140,
+      "max": 166
+    },
+    {
+      "offsets": 4096,
+      "mean": 242.798828125,
+      "analytic": 242.82238988685583,
+      "spread": 7.802778864078424,
+      "min": 228,
+      "max": 272
+    }
+  ],
+  "gradient_derivative": {
+    "reference": 0.12,
+    "step": 0.0001,
+    "area": 0.6017022384252613,
+    "curvature_side_per_eta": 0.6017022394239451,
+    "cut_count": 13.027235599736287
+  },
+  "cases": [
+    {
+      "b": 0.0,
+      "proper_radius": 1.0,
+      "fixed_volume": 4.188790204786391,
+      "areal_radius": 1.0,
+      "area": 12.566370614359172,
+      "lapse_volume": 0.837758040957278,
+      "unit_center_gain_count": 269.3492055887813,
+      "fixed_coordinate_radius_gain": 1.0,
+      "fixed_coordinate_radius_count": 269.3492055887813,
+      "finite_counter_check": {
+        "offsets": 2048,
+        "mean": 269.38671875,
+        "analytic": 269.3492055887813,
+        "spread": 5.775999251938875,
+        "min": 248,
+        "max": 296
+      }
+    },
+    {
+      "b": 0.06,
+      "proper_radius": 0.9997601479959014,
+      "fixed_volume": 4.1887902047863905,
+      "areal_radius": 1.0003598242456222,
+      "area": 12.575415611024045,
+      "lapse_volume": 0.8372414997335529,
+      "unit_center_gain_count": 269.54503551100447,
+      "fixed_coordinate_radius_gain": 0.9996403051812945,
+      "fixed_coordinate_radius_count": 269.3492055887813,
+      "finite_counter_check": {
+        "offsets": 2048,
+        "mean": 269.56640625,
+        "analytic": 269.54503551100447,
+        "spread": 5.732606537166225,
+        "min": 248,
+        "max": 296
+      }
+    },
+    {
+      "b": 0.12,
+      "proper_radius": 0.999042362272456,
+      "fixed_volume": 4.188790204786392,
+      "areal_radius": 1.0014371942120706,
+      "area": 12.602517200766904,
+      "lapse_volume": 0.8356975547554792,
+      "unit_center_gain_count": 270.1318021410109,
+      "fixed_coordinate_radius_gain": 0.9985648683508291,
+      "fixed_coordinate_radius_count": 269.3492055887813,
+      "finite_counter_check": {
+        "offsets": 2048,
+        "mean": 270.1591796875,
+        "analytic": 270.1318021410109,
+        "spread": 5.607964978678754,
+        "min": 254,
+        "max": 296
+      }
+    },
+    {
+      "b": 0.18,
+      "proper_radius": 0.9978519115741086,
+      "fixed_volume": 4.18879020478639,
+      "areal_radius": 1.0032258483355017,
+      "area": 12.647575792696056,
+      "lapse_volume": 0.8331430689342697,
+      "unit_center_gain_count": 271.107349272746,
+      "fixed_coordinate_radius_gain": 0.9967845243014284,
+      "fixed_coordinate_radius_count": 269.3492055887813,
+      "finite_counter_check": {
+        "offsets": 2048,
+        "mean": 271.0712890625,
+        "analytic": 271.107349272746,
+        "spread": 5.466767131456019,
+        "min": 256,
+        "max": 296
+      }
+    }
+  ]
+}

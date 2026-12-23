@@ -1,0 +1,531 @@
+{
+  "time": 1.5707963267948966,
+  "phase": 1.5707963267948966,
+  "mass": 0.95,
+  "coupling": 0.25,
+  "sharp_label_examples": [
+    {
+      "probability": 0.125,
+      "entropy": 0.3767701612564725,
+      "derivative": 1.9459101490553128,
+      "single_end_error": 2.7761940335386805e-17,
+      "wrong_offset_probability": 0.0
+    },
+    {
+      "probability": 0.25,
+      "entropy": 0.5623351446188459,
+      "derivative": 1.0986122886681098,
+      "single_end_error": 8.326914773749893e-17,
+      "wrong_offset_probability": 0.0
+    },
+    {
+      "probability": 0.375,
+      "entropy": 0.6615632381580149,
+      "derivative": 0.5108256237659907,
+      "single_end_error": 2.776018620264816e-17,
+      "wrong_offset_probability": 0.0
+    }
+  ],
+  "rotor": [
+    {
+      "inertia": 4,
+      "cutoff_widths": 8,
+      "radius": 22,
+      "branches": [
+        {
+          "initial": {
+            "mean_right_momentum": 3.9999999999999996,
+            "mean_cos": 5.99309492669252e-17,
+            "mean_sin": 0.9692332344763439,
+            "mean_gain": 1.0,
+            "mean_edge_energy": -0.136150893592609,
+            "edge_probability": 2.118819253509353e-27,
+            "entropy": {
+              "total": 2.805232894324564,
+              "controller": 2.112085713764618,
+              "matter": 0.6931471805599474,
+              "mutual_information": 1.7763568394002505e-15
+            }
+          },
+          "final": {
+            "mean_right_momentum": 3.998782665236575,
+            "mean_cos": -0.7127735455910289,
+            "mean_sin": 0.001887445953469763,
+            "mean_gain": 0.8218066136022428,
+            "mean_edge_energy": 0.2661636099506485,
+            "edge_probability": 1.923387086076877e-27,
+            "entropy": {
+              "total": 2.7965073267704037,
+              "controller": 2.103360146210455,
+              "matter": 0.6944872380847689,
+              "mutual_information": 0.0013400575248203594
+            }
+          },
+          "energy_initial": 2.562499999999999,
+          "energy_final": 2.562499999999999,
+          "initial_momentum_slope": -0.03299049274340224
+        },
+        {
+          "initial": {
+            "mean_right_momentum": 3.999999999999999,
+            "mean_cos": 5.4429090416670384e-17,
+            "mean_sin": 0.9692332344763439,
+            "mean_gain": 1.0,
+            "mean_edge_energy": 0.26115089359260885,
+            "edge_probability": 2.118819253509353e-27,
+            "entropy": {
+              "total": 2.8052328943245652,
+              "controller": 2.112085713764618,
+              "matter": 0.6931471805599463,
+              "mutual_information": -8.881784197001252e-16
+            }
+          },
+          "final": {
+            "mean_right_momentum": 4.029745880451178,
+            "mean_cos": -0.7121403673770806,
+            "mean_sin": -0.007257722069063138,
+            "mean_gain": 0.8219649081557299,
+            "mean_edge_energy": -0.14122020762049375,
+            "edge_probability": 2.2675235513840687e-27,
+            "entropy": {
+              "total": 2.807995998139521,
+              "controller": 2.1148488175795728,
+              "matter": 0.6943642807982382,
+              "mutual_information": 0.0012171002382901364
+            }
+          },
+          "energy_initial": 2.5624999999999996,
+          "energy_final": 2.562499999999999,
+          "initial_momentum_slope": 0.06327903132078795
+        }
+      ],
+      "equal_energy_difference": 4.440892098500626e-16,
+      "final_gain_difference": 0.00015829455348703725,
+      "final_momentum_difference": 0.03096321521460288,
+      "final_regional_response": {
+        "weight_plus": 0.35,
+        "entropy": {
+          "total": 3.1241632915219624,
+          "controller": 2.1074412388514885,
+          "matter": 1.0169009750876814,
+          "mutual_information": 0.00017892241720751656
+        },
+        "signed_derivatives": {
+          "total": 0.3209426583161701,
+          "controller": 0.01156672413404891,
+          "matter": 0.309130800413282,
+          "mutual_information": -0.00024513375773693724
+        },
+        "reference_modular_pairings": {
+          "total": 0.32094265824217183,
+          "controller": 0.011566724135184829,
+          "matter": 0.30913080031438944
+        },
+        "finite_weight_change": 0.1,
+        "finite_region_entropy_change": 0.021490677664159463,
+        "finite_relative_entropy": 0.010603588160057242
+      },
+      "direct_schmidt_entropy_minus": 2.796507326770402
+    },
+    {
+      "inertia": 16,
+      "cutoff_widths": 8,
+      "radius": 38,
+      "branches": [
+        {
+          "initial": {
+            "mean_right_momentum": 16.0,
+            "mean_cos": 6.548280043157377e-17,
+            "mean_sin": 0.9922179382602428,
+            "mean_gain": 1.0,
+            "mean_edge_energy": -0.13615089359260912,
+            "edge_probability": 5.038967697150008e-21,
+            "entropy": {
+              "total": 3.498380074884511,
+              "controller": 2.805232894324564,
+              "matter": 0.6931471805599472,
+              "mutual_information": 0.0
+            }
+          },
+          "final": {
+            "mean_right_momentum": 16.000113069598257,
+            "mean_cos": -0.9186571606322262,
+            "mean_sin": 0.0006239152650216739,
+            "mean_gain": 0.7703357098419434,
+            "mean_edge_energy": 0.26691117994234737,
+            "edge_probability": 4.980663163828833e-21,
+            "entropy": {
+              "total": 3.4957487200856363,
+              "controller": 2.802601539525687,
+              "matter": 0.6935460004699677,
+              "mutual_information": 0.00039881991001822215
+            }
+          },
+          "energy_initial": 8.5625,
+          "energy_final": 8.5625,
+          "initial_momentum_slope": -0.033772839733187086
+        },
+        {
+          "initial": {
+            "mean_right_momentum": 16.0,
+            "mean_cos": 6.57251815164275e-17,
+            "mean_sin": 0.9922179382602432,
+            "mean_gain": 1.0,
+            "mean_edge_energy": 0.26115089359260923,
+            "edge_probability": 5.0389676971500064e-21,
+            "entropy": {
+              "total": 3.4983800748845115,
+              "controller": 2.8052328943245635,
+              "matter": 0.6931471805599501,
+              "mutual_information": 2.220446049250313e-15
+            }
+          },
+          "final": {
+            "mean_right_momentum": 16.030418891025665,
+            "mean_cos": -0.9185962072747103,
+            "mean_sin": -0.0023910002710572087,
+            "mean_gain": 0.7703509481813224,
+            "mean_edge_energy": -0.14192617786640133,
+            "edge_probability": 4.926984244998016e-21,
+            "entropy": {
+              "total": 3.499266169829711,
+              "controller": 2.806118989269762,
+              "matter": 0.6935002339911671,
+              "mutual_information": 0.00035305343121816435
+            }
+          },
+          "energy_initial": 8.5625,
+          "energy_final": 8.562499999999996,
+          "initial_momentum_slope": 0.06477965030381973
+        }
+      ],
+      "equal_energy_difference": 0.0,
+      "final_gain_difference": 1.5238339378997878e-05,
+      "final_momentum_difference": 0.03030582142740812,
+      "final_regional_response": {
+        "weight_plus": 0.35,
+        "entropy": {
+          "total": 3.82068042571777,
+          "controller": 2.80384203906354,
+          "matter": 1.0168786016001188,
+          "mutual_information": 4.021494588890562e-05
+        },
+        "signed_derivatives": {
+          "total": 0.3130189691891161,
+          "controller": 0.0035297718525839623,
+          "matter": 0.30941794144645485,
+          "mutual_information": -7.125589007728195e-05
+        },
+        "reference_modular_pairings": {
+          "total": 0.31301896915097094,
+          "controller": 0.003529771859324794,
+          "matter": 0.30941794145763934
+        },
+        "finite_weight_change": 0.1,
+        "finite_region_entropy_change": 0.02069665278830568,
+        "finite_relative_entropy": 0.010605244126791202
+      },
+      "direct_schmidt_entropy_minus": null
+    },
+    {
+      "inertia": 64,
+      "cutoff_widths": 8,
+      "radius": 70,
+      "branches": [
+        {
+          "initial": {
+            "mean_right_momentum": 63.99999999999999,
+            "mean_cos": 6.976101977522983e-17,
+            "mean_sin": 0.9980487811074765,
+            "mean_gain": 1.0,
+            "mean_edge_energy": -0.13615089359260912,
+            "edge_probability": 2.363275970475714e-18,
+            "entropy": {
+              "total": 4.191527255444456,
+              "controller": 3.4983800748845084,
+              "matter": 0.693147180559949,
+              "mutual_information": 1.7763568394002505e-15
+            }
+          },
+          "final": {
+            "mean_right_momentum": 64.00049151500862,
+            "mean_cos": -0.9789989361847148,
+            "mean_sin": 0.00016569544229205757,
+            "mean_gain": 0.7552502659538213,
+            "mean_edge_energy": 0.26711195132675036,
+            "edge_probability": 2.23201084066806e-18,
+            "entropy": {
+              "total": 4.190837457387513,
+              "controller": 3.497690276827564,
+              "matter": 0.6932603798945012,
+              "mutual_information": 0.00011319933455222753
+            }
+          },
+          "energy_initial": 32.5625,
+          "energy_final": 32.56249999999999,
+          "initial_momentum_slope": -0.03397130834919932
+        },
+        {
+          "initial": {
+            "mean_right_momentum": 63.999999999999986,
+            "mean_cos": 6.7935635270985e-17,
+            "mean_sin": 0.9980487811074764,
+            "mean_gain": 1.0,
+            "mean_edge_energy": 0.26115089359260885,
+            "edge_probability": 2.3632759704757133e-18,
+            "entropy": {
+              "total": 4.191527255444456,
+              "controller": 3.498380074884508,
+              "matter": 0.6931471805599521,
+              "mutual_information": 4.440892098500626e-15
+            }
+          },
+          "final": {
+            "mean_right_momentum": 64.03057640703352,
+            "mean_cos": -0.9789946394286796,
+            "mean_sin": -0.0006417027442562895,
+            "mean_gain": 0.7552513401428301,
+            "mean_edge_energy": -0.1421157483782502,
+            "edge_probability": 2.4074200019602418e-18,
+            "entropy": {
+              "total": 4.191762825522397,
+              "controller": 3.4986156449624484,
+              "matter": 0.6932464199638854,
+              "mutual_information": 9.923940393719022e-05
+            }
+          },
+          "energy_initial": 32.5625,
+          "energy_final": 32.56249999999999,
+          "initial_momentum_slope": 0.06516033275880788
+        }
+      ],
+      "equal_energy_difference": 0.0,
+      "final_gain_difference": 1.0741890088539208e-06,
+      "final_momentum_difference": 0.030084892024902388,
+      "final_regional_response": {
+        "weight_plus": 0.35,
+        "entropy": {
+          "total": 4.51487892831706,
+          "controller": 3.4980159607222627,
+          "matter": 1.016872548025604,
+          "mutual_information": 9.580430806899187e-06
+        },
+        "signed_derivatives": {
+          "total": 0.3104402961806585,
+          "controller": 0.0009277451029632288,
+          "matter": 0.3094940422498915,
+          "mutual_information": -1.8508794497051895e-05
+        },
+        "reference_modular_pairings": {
+          "total": 0.31044029609832446,
+          "controller": 0.0009277451071217817,
+          "matter": 0.3094940421762551
+        },
+        "finite_weight_change": 0.1,
+        "finite_region_entropy_change": 0.020438318910442455,
+        "finite_relative_entropy": 0.010605710699389093
+      },
+      "direct_schmidt_entropy_minus": null
+    },
+    {
+      "inertia": 256,
+      "cutoff_widths": 8,
+      "radius": 134,
+      "branches": [
+        {
+          "initial": {
+            "mean_right_momentum": 256.0,
+            "mean_cos": 7.164871286297162e-17,
+            "mean_sin": 0.9995118379398897,
+            "mean_gain": 1.0,
+            "mean_edge_energy": -0.1361508935926094,
+            "edge_probability": 2.9307372308803894e-17,
+            "entropy": {
+              "total": 4.884674436004399,
+              "controller": 4.191527255444452,
+              "matter": 0.6931471805599466,
+              "mutual_information": -8.881784197001252e-16
+            }
+          },
+          "final": {
+            "mean_right_momentum": 256.00058931180513,
+            "mean_cos": -0.994706947865315,
+            "mean_sin": 4.202479194001518e-05,
+            "mean_gain": 0.7513232630336713,
+            "mean_edge_energy": 0.26716302992322716,
+            "edge_probability": 2.849874039130073e-17,
+            "entropy": {
+              "total": 4.884499922499195,
+              "controller": 4.191352741939247,
+              "matter": 0.6931787936877329,
+              "mutual_information": 3.161312778487968e-05
+            }
+          },
+          "energy_initial": 128.5625,
+          "energy_final": 128.56249999999997,
+          "initial_momentum_slope": -0.03402110747297685
+        },
+        {
+          "initial": {
+            "mean_right_momentum": 255.99999999999994,
+            "mean_cos": 6.745081880322292e-17,
+            "mean_sin": 0.99951183793989,
+            "mean_gain": 1.0,
+            "mean_edge_energy": 0.2611508935926087,
+            "edge_probability": 2.930737230880389e-17,
+            "entropy": {
+              "total": 4.884674436004399,
+              "controller": 4.191527255444452,
+              "matter": 0.6931471805599497,
+              "mutual_information": 2.6645352591003757e-15
+            }
+          },
+          "final": {
+            "mean_right_momentum": 256.03061500438605,
+            "mean_cos": -0.9947066709099848,
+            "mean_sin": -0.0001633172833999108,
+            "mean_gain": 0.7513233322725038,
+            "mean_edge_energy": -0.14216398202944813,
+            "edge_probability": 2.9598934378503335e-17,
+            "entropy": {
+              "total": 4.884734238462022,
+              "controller": 4.191587057902073,
+              "matter": 0.6931747976994069,
+              "mutual_information": 2.76171394579805e-05
+            }
+          },
+          "energy_initial": 128.5625,
+          "energy_final": 128.56249999999997,
+          "initial_momentum_slope": 0.06525585240859823
+        }
+      ],
+      "equal_energy_difference": 0.0,
+      "final_gain_difference": 6.923883255627317e-08,
+      "final_momentum_difference": 0.030025692580920804,
+      "final_regional_response": {
+        "weight_plus": 0.35,
+        "entropy": {
+          "total": 5.208303817441565,
+          "controller": 4.191435165684169,
+          "matter": 1.016871013309106,
+          "mutual_information": 2.3615517097397287e-06
+        },
+        "signed_derivatives": {
+          "total": 0.30975274016853405,
+          "controller": 0.00023486061984101522,
+          "matter": 0.3095132074415474,
+          "mutual_information": -4.672084941148569e-06
+        },
+        "reference_modular_pairings": {
+          "total": 0.30975274013087434,
+          "controller": 0.00023486059310240306,
+          "matter": 0.30951320734853216
+        },
+        "finite_weight_change": 0.1,
+        "finite_region_entropy_change": 0.020369441887579498,
+        "finite_relative_entropy": 0.010605832125507142
+      },
+      "direct_schmidt_entropy_minus": null
+    }
+  ],
+  "enlarged_cutoff": {
+    "inertia": 16,
+    "cutoff_widths": 10,
+    "radius": 46,
+    "branches": [
+      {
+        "initial": {
+          "mean_right_momentum": 16.0,
+          "mean_cos": 6.548280043157377e-17,
+          "mean_sin": 0.9922179382602428,
+          "mean_gain": 1.0,
+          "mean_edge_energy": -0.13615089359260912,
+          "edge_probability": 3.820827705793603e-30,
+          "entropy": {
+            "total": 3.498380074884512,
+            "controller": 2.805232894324564,
+            "matter": 0.6931471805599472,
+            "mutual_information": -8.881784197001252e-16
+          }
+        },
+        "final": {
+          "mean_right_momentum": 16.00011306959827,
+          "mean_cos": -0.9186571606322276,
+          "mean_sin": 0.0006239152650221458,
+          "mean_gain": 0.7703357098419431,
+          "mean_edge_energy": 0.2669111799423477,
+          "edge_probability": 4.06405976658701e-30,
+          "entropy": {
+            "total": 3.49574872008564,
+            "controller": 2.802601539525689,
+            "matter": 0.6935460004699664,
+            "mutual_information": 0.0003988199100155576
+          }
+        },
+        "energy_initial": 8.5625,
+        "energy_final": 8.562499999999996,
+        "initial_momentum_slope": -0.033772839733187086
+      },
+      {
+        "initial": {
+          "mean_right_momentum": 16.0,
+          "mean_cos": 6.57251815164275e-17,
+          "mean_sin": 0.9922179382602432,
+          "mean_gain": 1.0,
+          "mean_edge_energy": 0.26115089359260923,
+          "edge_probability": 3.820827705793602e-30,
+          "entropy": {
+            "total": 3.498380074884511,
+            "controller": 2.8052328943245635,
+            "matter": 0.6931471805599501,
+            "mutual_information": 2.6645352591003757e-15
+          }
+        },
+        "final": {
+          "mean_right_momentum": 16.030418891025704,
+          "mean_cos": -0.9185962072747123,
+          "mean_sin": -0.0023910002710569866,
+          "mean_gain": 0.770350948181322,
+          "mean_edge_energy": -0.14192617786640163,
+          "edge_probability": 3.575196821167077e-30,
+          "entropy": {
+            "total": 3.4992661698297165,
+            "controller": 2.8061189892697667,
+            "matter": 0.6935002339911662,
+            "mutual_information": 0.000353053431216388
+          }
+        },
+        "energy_initial": 8.5625,
+        "energy_final": 8.562499999999998,
+        "initial_momentum_slope": 0.06477965030381973
+      }
+    ],
+    "equal_energy_difference": 0.0,
+    "final_gain_difference": 1.5238339378886856e-05,
+    "final_momentum_difference": 0.03030582142743299,
+    "final_regional_response": {
+      "weight_plus": 0.35,
+      "entropy": {
+        "total": 3.820680425717775,
+        "controller": 2.803842039063543,
+        "matter": 1.0168786016001177,
+        "mutual_information": 4.0214945885352904e-05
+      },
+      "signed_derivatives": {
+        "total": 0.31301896916691163,
+        "controller": 0.0035297718525839623,
+        "matter": 0.30941794152417046,
+        "mutual_information": -7.125580125943998e-05
+      },
+      "reference_modular_pairings": {
+        "total": 0.3130189691509749,
+        "controller": 0.003529771859327742,
+        "matter": 0.3094179414576403
+      },
+      "finite_weight_change": 0.1,
+      "finite_region_entropy_change": 0.02069665278830435,
+      "finite_relative_entropy": 0.010605244126791646
+    },
+    "direct_schmidt_entropy_minus": null
+  }
+}

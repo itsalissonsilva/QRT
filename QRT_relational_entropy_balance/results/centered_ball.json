@@ -1,0 +1,282 @@
+{
+  "radius": 1.0,
+  "proper_volume": 4.1887902047863905,
+  "continuum": [
+    {
+      "c": -0.02,
+      "offset": 1.0120546933041892,
+      "volume": 4.188790204786389,
+      "area": 12.768463281720177,
+      "curvature": -0.48578625278601084,
+      "lapse_integral": 0.8263654538510216,
+      "adjoint_lambda": 2.0641093866083784
+    },
+    {
+      "c": -0.01,
+      "offset": 1.006013693886577,
+      "volume": 4.1887902047863905,
+      "area": 12.667159677252418,
+      "curvature": -0.24144328653277847,
+      "lapse_integral": 0.8320376253389252,
+      "adjoint_lambda": 2.032027387773154
+    },
+    {
+      "c": 0.0,
+      "offset": 1.0,
+      "volume": 4.188790204786391,
+      "area": 12.566370614359172,
+      "curvature": 0.0,
+      "lapse_integral": 0.837758040957278,
+      "adjoint_lambda": 2.0
+    },
+    {
+      "c": 0.01,
+      "offset": 0.9940137345205182,
+      "volume": 4.188790204786392,
+      "area": 12.466098564415129,
+      "curvature": 0.2385632962849244,
+      "lapse_integral": 0.8435269664491057,
+      "adjoint_lambda": 1.9680274690410364
+    },
+    {
+      "c": 0.02,
+      "offset": 0.9880550183522184,
+      "volume": 4.1887902047863905,
+      "area": 12.366345957494094,
+      "curvature": 0.47426640880906484,
+      "lapse_integral": 0.8493446638803842,
+      "adjoint_lambda": 1.9361100367044368
+    }
+  ],
+  "finite_rod_controls": [
+    {
+      "spacing": 0.25,
+      "records": [
+        {
+          "c": -0.0001,
+          "offset": 1.0000646889964153,
+          "volume": 4.188790204786391,
+          "area": 12.567375956367304
+        },
+        {
+          "c": 0.0001,
+          "offset": 0.9999353139964418,
+          "volume": 4.18879020478639,
+          "area": 12.565365337067847
+        }
+      ],
+      "area_derivative": -10.053096497282255,
+      "scalar_derivative": [
+        24.000000381540577,
+        24.000000079169013,
+        23.99999995039562
+      ],
+      "native_stations": {
+        "native_stars": 559,
+        "holdout_error": 5.245675291476459e-06,
+        "volume_slope": 5.199849152004707e-06,
+        "area_slope": -10.053090204080398,
+        "scalar_slope": 24.000009817372465
+      }
+    },
+    {
+      "spacing": 0.125,
+      "records": [
+        {
+          "c": -0.0001,
+          "offset": 1.00006117327766,
+          "volume": 4.18879020478639,
+          "area": 12.567375951485872
+        },
+        {
+          "c": 0.0001,
+          "offset": 0.9999388295276971,
+          "volume": 4.18879020478639,
+          "area": 12.565365332187898
+        }
+      ],
+      "area_derivative": -10.053096489865965,
+      "scalar_derivative": [
+        24.000000404787635,
+        24.000000075947593,
+        23.99999994146617
+      ],
+      "native_stations": {
+        "native_stars": 3925,
+        "holdout_error": 5.737653090420736e-06,
+        "volume_slope": 4.047129574241807e-06,
+        "area_slope": -10.053091864486031,
+        "scalar_slope": 24.00000827746837
+      }
+    }
+  ],
+  "area_derivative": -10.053096491487338,
+  "scalar_derivative": 24.0,
+  "reference_lapse_integral": 0.8377580409572781,
+  "rotor_calibration": [
+    {
+      "momentum_width": 4,
+      "rows": [
+        {
+          "target": 0.9,
+          "measured": 0.9,
+          "mean": 0.8995526468326255,
+          "phase": 1.9877102859545563,
+          "link_entropy": 2.8052328943245635
+        },
+        {
+          "target": 1.0,
+          "measured": 1.0,
+          "mean": 0.9995191554752652,
+          "phase": 1.5727347913492409,
+          "link_entropy": 2.8052328943245635
+        },
+        {
+          "target": 1.1,
+          "measured": 1.0999999999999985,
+          "mean": 1.0996328650586455,
+          "phase": 1.1574706328027649,
+          "link_entropy": 2.8052328943245635
+        }
+      ]
+    },
+    {
+      "momentum_width": 8,
+      "rows": [
+        {
+          "target": 0.9,
+          "measured": 0.9,
+          "mean": 0.899886595827643,
+          "phase": 1.9836627213211924,
+          "link_entropy": 3.4983800748845084
+        },
+        {
+          "target": 1.0,
+          "measured": 1.0,
+          "mean": 0.9998783979206082,
+          "phase": 1.5712836860763566,
+          "link_entropy": 3.4983800748845084
+        },
+        {
+          "target": 1.1,
+          "measured": 1.099999999999998,
+          "mean": 1.0999071435839347,
+          "phase": 1.158832241371151,
+          "link_entropy": 3.4983800748845084
+        }
+      ]
+    },
+    {
+      "momentum_width": 16,
+      "rows": [
+        {
+          "target": 0.9,
+          "measured": 0.9000000000000001,
+          "mean": 0.8999715500072799,
+          "phase": 1.9826505797460365,
+          "link_entropy": 4.191527255444454
+        },
+        {
+          "target": 1.0,
+          "measured": 1.0,
+          "mean": 0.9999695117404911,
+          "phase": 1.5709183393951571,
+          "link_entropy": 4.191527255444454
+        },
+        {
+          "target": 1.1,
+          "measured": 1.0999999999999979,
+          "mean": 1.0999767182642182,
+          "phase": 1.159167982021754,
+          "link_entropy": 4.191527255444454
+        }
+      ]
+    }
+  ],
+  "specimens": [
+    {
+      "period": 24,
+      "spacing": 0.3333333333333333,
+      "sites": 27,
+      "crossing_edges": 104,
+      "entropy_per_rotor_bond": 2.8052328943245635,
+      "field_entropy": 27.344390561832235,
+      "total_initial_entropy": 319.08861157158685,
+      "fixed_cut_state_comparison": [
+        {
+          "c": -0.02,
+          "offset": 1.0137303506784672,
+          "proper_volume": 4.188790204786391,
+          "area": 12.76894026595356,
+          "rotor_entropy": 291.7442210097546,
+          "complete_entropy": 319.08861157158685
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "proper_volume": 4.188790204786391,
+          "area": 12.566370614359169,
+          "rotor_entropy": 291.7442210097546,
+          "complete_entropy": 319.08861157158685
+        },
+        {
+          "c": 0.02,
+          "offset": 0.9863971392252981,
+          "proper_volume": 4.18879020478639,
+          "area": 12.366794854844995,
+          "rotor_entropy": 291.7442210097546,
+          "complete_entropy": 319.08861157158685
+        }
+      ],
+      "occupation_range": [
+        0.00028964558306388883,
+        0.9997103544169365
+      ],
+      "packet_entropy_slope": 9.209207440752527,
+      "packet_extrapolated_slope": 9.209207627591809,
+      "packet_step": 2e-07
+    },
+    {
+      "period": 32,
+      "spacing": 0.25,
+      "sites": 59,
+      "crossing_edges": 152,
+      "entropy_per_rotor_bond": 2.8052328943245635,
+      "field_entropy": 42.81729458629661,
+      "total_initial_entropy": 469.21269452363026,
+      "fixed_cut_state_comparison": [
+        {
+          "c": -0.02,
+          "offset": 1.0129972505659357,
+          "proper_volume": 4.1887902047863905,
+          "area": 12.768731583896722,
+          "rotor_entropy": 426.39539993733365,
+          "complete_entropy": 469.21269452363026
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "proper_volume": 4.188790204786391,
+          "area": 12.566370614359169,
+          "rotor_entropy": 426.39539993733365,
+          "complete_entropy": 469.21269452363026
+        },
+        {
+          "c": 0.02,
+          "offset": 0.9871224613323866,
+          "proper_volume": 4.188790204786391,
+          "area": 12.366598460907245,
+          "rotor_entropy": 426.39539993733365,
+          "complete_entropy": 469.21269452363026
+        }
+      ],
+      "occupation_range": [
+        4.630557263167299e-06,
+        0.9999953694427369
+      ],
+      "packet_entropy_slope": 13.957312009341003,
+      "packet_extrapolated_slope": 13.957311111312265,
+      "packet_step": 2e-07
+    }
+  ]
+}

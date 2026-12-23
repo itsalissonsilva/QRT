@@ -1,0 +1,297 @@
+{
+  "radius": 1.0,
+  "target_volume": 4.1887902047863905,
+  "geometry": [
+    {
+      "b": -0.16,
+      "intercept": 1.0102064904402401,
+      "proper_volume": 4.188790204786391,
+      "area": 12.63056986436494,
+      "scalar": -0.1536,
+      "d_intercept_db": -0.12716467784230345,
+      "d_volume_db": 2.7972416050126014e-17,
+      "d_area_db": -0.800741144227928,
+      "d_scalar_db": 1.92,
+      "integral_w": 0.8341053585707539,
+      "minus_half_weighted_dR_db": -0.8007411442279236,
+      "proper_center_x": 0.07969469641383382,
+      "proper_radius": 0.9983007808253347
+    },
+    {
+      "b": 0.0,
+      "intercept": 0.9999999999999992,
+      "proper_volume": 4.188790204786391,
+      "area": 12.566370614359192,
+      "scalar": -0.0,
+      "d_intercept_db": 8.412111584274433e-19,
+      "d_volume_db": 1.0570971181733668e-17,
+      "d_area_db": -2.114194236346737e-17,
+      "d_scalar_db": -0.0,
+      "integral_w": 0.8377580409572789,
+      "minus_half_weighted_dR_db": 0.0,
+      "proper_center_x": -0.0,
+      "proper_radius": 1.0000000000000009
+    },
+    {
+      "b": 0.08,
+      "intercept": 1.0025578965429907,
+      "proper_volume": 4.18879020478639,
+      "area": 12.582446754607163,
+      "scalar": -0.0384,
+      "d_intercept_db": 0.06389490345096581,
+      "d_volume_db": -2.6508743117270583e-16,
+      "d_area_db": 0.40168339261104946,
+      "d_scalar_db": -0.96,
+      "integral_w": 0.8368404012730153,
+      "minus_half_weighted_dR_db": 0.4016833926110473,
+      "proper_center_x": -0.03996165957856274,
+      "proper_radius": 0.999573800782926
+    },
+    {
+      "b": 0.12,
+      "intercept": 1.0057493705215568,
+      "proper_volume": 4.1887902047863905,
+      "area": 12.602517200766918,
+      "scalar": -0.08639999999999999,
+      "d_intercept_db": 0.09564626100083622,
+      "d_volume_db": -7.155734338404329e-17,
+      "d_area_db": 0.6017022394239485,
+      "d_scalar_db": -1.44,
+      "integral_w": 0.8356975547554797,
+      "minus_half_weighted_dR_db": 0.6017022394239454,
+      "proper_center_x": -0.059870851422734614,
+      "proper_radius": 0.9990423622724566
+    },
+    {
+      "b": 0.16,
+      "intercept": 1.0102064904402401,
+      "proper_volume": 4.188790204786391,
+      "area": 12.63056986436494,
+      "scalar": -0.1536,
+      "d_intercept_db": 0.12716467784230345,
+      "d_volume_db": -1.1058862159352145e-17,
+      "d_area_db": 0.800741144227928,
+      "d_scalar_db": -1.92,
+      "integral_w": 0.8341053585707539,
+      "minus_half_weighted_dR_db": 0.8007411442279236,
+      "proper_center_x": -0.07969469641383382,
+      "proper_radius": 0.9983007808253347
+    }
+  ],
+  "independent_area_difference_slope": 0.6017022393223215,
+  "measured_entropy_difference_for_fixed_cut": 0.0,
+  "native": [
+    {
+      "period": 24,
+      "spacing": 0.3333333333333333,
+      "sites": 27,
+      "cross_bonds": 104,
+      "full_cell_volume_flat": 3.999999999999999,
+      "fixed_fermion_entropy": 27.344390561832185,
+      "sharp_entropy_in_nats_per_cut": 9.014811987694946,
+      "illustrative_sharp_D": 8224,
+      "fixed_total_entropy": 964.8848372821066,
+      "rows": [
+        {
+          "b": 0.0,
+          "intercept_for_finite_volume": 1.0,
+          "occupied_cell_volume": 3.999999999999999
+        },
+        {
+          "b": 0.08,
+          "intercept_for_finite_volume": 1.0025844319829336,
+          "occupied_cell_volume": 3.999999999999998
+        },
+        {
+          "b": 0.12,
+          "intercept_for_finite_volume": 1.005805904072866,
+          "occupied_cell_volume": 3.9999999999999987
+        },
+        {
+          "b": 0.16,
+          "intercept_for_finite_volume": 1.0102990277855821,
+          "occupied_cell_volume": 3.9999999999999973
+        }
+      ]
+    },
+    {
+      "period": 32,
+      "spacing": 0.25,
+      "sites": 59,
+      "cross_bonds": 152,
+      "full_cell_volume_flat": 3.6875,
+      "fixed_fermion_entropy": 42.81729458629686,
+      "sharp_entropy_in_nats_per_cut": 9.014811987694946,
+      "illustrative_sharp_D": 8224,
+      "fixed_total_entropy": 1413.0687167159288,
+      "rows": [
+        {
+          "b": 0.0,
+          "intercept_for_finite_volume": 1.0,
+          "occupied_cell_volume": 3.6875
+        },
+        {
+          "b": 0.08,
+          "intercept_for_finite_volume": 1.002308869804505,
+          "occupied_cell_volume": 3.687500000000001
+        },
+        {
+          "b": 0.12,
+          "intercept_for_finite_volume": 1.0051881669833642,
+          "occupied_cell_volume": 3.687500000000001
+        },
+        {
+          "b": 0.16,
+          "intercept_for_finite_volume": 1.0092066490497562,
+          "occupied_cell_volume": 3.6874999999999987
+        }
+      ]
+    },
+    {
+      "period": 48,
+      "spacing": 0.16666666666666666,
+      "sites": 229,
+      "cross_bonds": 440,
+      "full_cell_volume_flat": 4.24074074074074,
+      "fixed_fermion_entropy": 120.37213805109776,
+      "sharp_entropy_in_nats_per_cut": 9.014811987694946,
+      "illustrative_sharp_D": 8224,
+      "fixed_total_entropy": 4086.889412636874,
+      "rows": [
+        {
+          "b": 0.0,
+          "intercept_for_finite_volume": 1.0,
+          "occupied_cell_volume": 4.24074074074074
+        },
+        {
+          "b": 0.08,
+          "intercept_for_finite_volume": 1.002621039036773,
+          "occupied_cell_volume": 4.240740740740738
+        },
+        {
+          "b": 0.12,
+          "intercept_for_finite_volume": 1.0058911039863991,
+          "occupied_cell_volume": 4.240740740740738
+        },
+        {
+          "b": 0.16,
+          "intercept_for_finite_volume": 1.0104575758727605,
+          "occupied_cell_volume": 4.240740740740738
+        }
+      ]
+    }
+  ],
+  "common_phase_tangent": {
+    "phase": 0.7853981633974483,
+    "bias": 0.0794811360732581,
+    "slope": 0.1,
+    "drive_slope": 0.1414213562373095,
+    "volume": 4.139307622166308,
+    "volume_derivative": 2.5858221813779284e-17,
+    "scalar_derivative": 0.12000000000000002,
+    "geometric_response_per_eta": -0.04939139119927935,
+    "max_abs_amplitude_in_ball": 0.6106467451842873
+  },
+  "phase_only_rotors": [
+    {
+      "inertia": 4,
+      "mean_relative_momentum": -3.158732565651199e-17,
+      "pair_kinetic_energy": 0.49999999999999994,
+      "finite_rotor_single_end_entropy_nats": [
+        2.1120857137646176,
+        2.1120857137646176,
+        2.112085713764618,
+        2.112085713764618
+      ],
+      "max_gain_onset_error": 0.0,
+      "max_translated_pair_mean_gain_sum_error": 2.949029909160572e-17,
+      "max_rms_gain_fluctuation": 0.06058910393347999,
+      "phases": [
+        2.0693718444392695,
+        1.5546068034104166,
+        1.302889061567071,
+        1.0310093083739322
+      ]
+    },
+    {
+      "inertia": 16,
+      "mean_relative_momentum": 7.694598626706419e-22,
+      "pair_kinetic_energy": 0.5,
+      "finite_rotor_single_end_entropy_nats": [
+        2.8052328943245635,
+        2.8052328943245635,
+        2.8052328943245635,
+        2.8052328943245635
+      ],
+      "max_gain_onset_error": 1.1102230246251565e-16,
+      "max_translated_pair_mean_gain_sum_error": 2.862293735361732e-17,
+      "max_rms_gain_fluctuation": 0.031000493551456117,
+      "phases": [
+        2.051396276218642,
+        1.5495433934711675,
+        1.304286008815693,
+        1.0406523370957805
+      ]
+    },
+    {
+      "inertia": 64,
+      "mean_relative_momentum": -4.857148786748793e-17,
+      "pair_kinetic_energy": 0.49999999999999994,
+      "finite_rotor_single_end_entropy_nats": [
+        3.4983800748845084,
+        3.4983800748845084,
+        3.4983800748845084,
+        3.4983800748845084
+      ],
+      "max_gain_onset_error": 0.0,
+      "max_translated_pair_mean_gain_sum_error": 6.938893903907228e-17,
+      "max_rms_gain_fluctuation": 0.015590571497071087,
+      "phases": [
+        2.0469125802110226,
+        1.548236297166961,
+        1.3045768797377169,
+        1.0429689997693323
+      ]
+    },
+    {
+      "inertia": 256,
+      "mean_relative_momentum": -7.314155785695063e-17,
+      "pair_kinetic_energy": 0.5,
+      "finite_rotor_single_end_entropy_nats": [
+        4.191527255444454,
+        4.191527255444454,
+        4.191527255444454,
+        4.191527255444454
+      ],
+      "max_gain_onset_error": 0.0,
+      "max_translated_pair_mean_gain_sum_error": 1.1102230246251565e-16,
+      "max_rms_gain_fluctuation": 0.007806642350077127,
+      "phases": [
+        2.0457920813158443,
+        1.5479068656196666,
+        1.304645901578415,
+        1.0435423040529839
+      ]
+    },
+    {
+      "inertia": 1024,
+      "mean_relative_momentum": -3.3799795809255395e-16,
+      "pair_kinetic_energy": 0.5,
+      "finite_rotor_single_end_entropy_nats": [
+        4.884674436004398,
+        4.884674436004399,
+        4.884674436004398,
+        4.884674436004398
+      ],
+      "max_gain_onset_error": 0.0,
+      "max_translated_pair_mean_gain_sum_error": 5.551115123125783e-17,
+      "max_rms_gain_fluctuation": 0.003904742820470394,
+      "phases": [
+        2.0455119798332273,
+        1.5478243403773921,
+        1.304662925280907,
+        1.0436852640571996
+      ]
+    }
+  ]
+}
