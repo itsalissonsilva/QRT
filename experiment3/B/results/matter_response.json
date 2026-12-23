@@ -1,0 +1,162 @@
+{
+  "A (always hops), K=0": {
+    "geo_events_mean": 3192.4,
+    "geo_events_sd": 214.51302990727626
+  },
+  "A (always hops), K=10": {
+    "geo_events_mean": 3097.0,
+    "geo_events_sd": 223.4144131429304,
+    "lapse_mean": 0.9653486091368993,
+    "lapse_sem": 0.0027644519445985502,
+    "matter_activity": 0.5549999999999999,
+    "ball_volume_ratio_r3,r5": [
+      1.2945572218504706,
+      1.3100525217868557
+    ],
+    "ball_volume_ratio_r3,r5_degree_matched": [
+      1.101686068063901,
+      1.1753712343893845
+    ],
+    "ball_volume_ratio_degree_matched_sem": [
+      0.01670137558596708,
+      0.022908993143649085
+    ]
+  },
+  "A (always hops), K=20": {
+    "geo_events_mean": 3020.6,
+    "geo_events_sd": 234.59462909452978,
+    "lapse_mean": 0.9589979207841017,
+    "lapse_sem": 0.0023462569026288364,
+    "matter_activity": 0.5974999999999999,
+    "ball_volume_ratio_r3,r5": [
+      1.2571332204775558,
+      1.226199472181368
+    ],
+    "ball_volume_ratio_r3,r5_degree_matched": [
+      1.0800118446174642,
+      1.1178062632822339
+    ],
+    "ball_volume_ratio_degree_matched_sem": [
+      0.019222743946325817,
+      0.010038794042225426
+    ]
+  },
+  "A (always hops), K=40": {
+    "geo_events_mean": 2863.0,
+    "geo_events_sd": 200.723690679501,
+    "lapse_mean": 0.965527027180506,
+    "lapse_sem": 0.0020706955807280403,
+    "matter_activity": 0.505,
+    "ball_volume_ratio_r3,r5": [
+      1.1869296706630599,
+      1.1759071680441493
+    ],
+    "ball_volume_ratio_r3,r5_degree_matched": [
+      1.0695692919707773,
+      1.1082327048395189
+    ],
+    "ball_volume_ratio_degree_matched_sem": [
+      0.014899721815517434,
+      0.016374187007623973
+    ]
+  },
+  "B (hops w.p. 1/2), K=0": {
+    "geo_events_mean": 3192.4,
+    "geo_events_sd": 214.51302990727626
+  },
+  "B (hops w.p. 1/2), K=10": {
+    "geo_events_mean": 3096.8,
+    "geo_events_sd": 222.83392919391787,
+    "lapse_mean": 0.9697464534571102,
+    "lapse_sem": 0.002342434965328541,
+    "matter_activity": 0.26499999999999996,
+    "ball_volume_ratio_r3,r5": [
+      1.3057271560252608,
+      1.3251604003389115
+    ],
+    "ball_volume_ratio_r3,r5_degree_matched": [
+      1.1021560265640187,
+      1.187093237988301
+    ],
+    "ball_volume_ratio_degree_matched_sem": [
+      0.024238930886016648,
+      0.025573947486616334
+    ]
+  },
+  "B (hops w.p. 1/2), K=20": {
+    "geo_events_mean": 3028.6,
+    "geo_events_sd": 240.9735255168086,
+    "lapse_mean": 0.9678243321602263,
+    "lapse_sem": 0.0037087319592499614,
+    "matter_activity": 0.33,
+    "ball_volume_ratio_r3,r5": [
+      1.283033240855857,
+      1.2847396704056069
+    ],
+    "ball_volume_ratio_r3,r5_degree_matched": [
+      1.1728221196460011,
+      1.2185803813423877
+    ],
+    "ball_volume_ratio_degree_matched_sem": [
+      0.018154993493974585,
+      0.018918205914158694
+    ]
+  },
+  "B (hops w.p. 1/2), K=40": {
+    "geo_events_mean": 2851.8,
+    "geo_events_sd": 207.4486924518928,
+    "lapse_mean": 0.9638275352576468,
+    "lapse_sem": 0.0024152357054864813,
+    "matter_activity": 0.27125,
+    "ball_volume_ratio_r3,r5": [
+      1.3118972735672219,
+      1.2553791233078206
+    ],
+    "ball_volume_ratio_r3,r5_degree_matched": [
+      1.1268084166935186,
+      1.1771069202670241
+    ],
+    "ball_volume_ratio_degree_matched_sem": [
+      0.010632810861382111,
+      0.028920993093810105
+    ]
+  },
+  "linear_response_and_universality": {
+    "A (always hops)": {
+      "K=10": {
+        "activity_total_per_gen": 5.549999999999999,
+        "expansion_deficit": 95.40000000000009,
+        "deficit_per_token": 9.54000000000001
+      },
+      "K=20": {
+        "activity_total_per_gen": 11.95,
+        "expansion_deficit": 171.80000000000018,
+        "deficit_per_token": 8.590000000000009
+      },
+      "K=40": {
+        "activity_total_per_gen": 20.2,
+        "expansion_deficit": 329.4000000000001,
+        "deficit_per_token": 8.235000000000003
+      },
+      "deficit_vs_activity_slope": 16.12031701401226
+    },
+    "B (hops w.p. 1/2)": {
+      "K=10": {
+        "activity_total_per_gen": 2.6499999999999995,
+        "expansion_deficit": 95.59999999999991,
+        "deficit_per_token": 9.559999999999992
+      },
+      "K=20": {
+        "activity_total_per_gen": 6.6000000000000005,
+        "expansion_deficit": 163.80000000000018,
+        "deficit_per_token": 8.190000000000008
+      },
+      "K=40": {
+        "activity_total_per_gen": 10.85,
+        "expansion_deficit": 340.5999999999999,
+        "deficit_per_token": 8.514999999999997
+      },
+      "deficit_vs_activity_slope": 30.026163222833375
+    }
+  }
+}

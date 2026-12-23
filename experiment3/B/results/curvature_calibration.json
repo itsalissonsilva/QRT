@@ -1,0 +1,128 @@
+{
+  "bd_curvature_calibration": {
+    "Minkowski (R=0)": {
+      "exact_R": 0.0,
+      "estimates": {
+        "xi=0.15": {
+          "eps": 0.037037037037037035,
+          "mean": 0.6844207483839375,
+          "sem": 1.8838410663321234,
+          "sd_single_point": 63.07351964133977,
+          "n_points": 1121
+        },
+        "xi=0.25": {
+          "eps": 0.013333333333333334,
+          "mean": 1.0526263817484185,
+          "sem": 0.33827767973605005,
+          "sd_single_point": 11.209197290223374,
+          "n_points": 1098
+        }
+      },
+      "N_typical": 3551
+    },
+    "de Sitter, H=1 (R=+2)": {
+      "exact_R": 2.0,
+      "estimates": {
+        "xi=0.15": {
+          "eps": 0.037037037037037035,
+          "mean": -1.9497618378737138,
+          "sem": 1.5711936719786146,
+          "sd_single_point": 59.74669243008954,
+          "n_points": 1446
+        },
+        "xi=0.25": {
+          "eps": 0.013333333333333334,
+          "mean": 2.070184909131448,
+          "sem": 0.30578220480594154,
+          "sd_single_point": 11.603618821618332,
+          "n_points": 1440
+        }
+      },
+      "N_typical": 3703
+    },
+    "AdS, l=1 (R=-2)": {
+      "exact_R": -2.0,
+      "estimates": {
+        "xi=0.15": {
+          "eps": 0.037037037037037035,
+          "mean": -4.0230242581065205,
+          "sem": 2.434497453668224,
+          "sd_single_point": 62.685354875130244,
+          "n_points": 663
+        },
+        "xi=0.25": {
+          "eps": 0.013333333333333334,
+          "mean": 0.5075853465947422,
+          "sem": 0.41435585297040556,
+          "sd_single_point": 11.001908692951273,
+          "n_points": 705
+        }
+      },
+      "N_typical": 3558
+    }
+  },
+  "bd_estimator_on_wolfram2d_history(assumed density)": {
+    "rho=1.0,xi/l=2.0": {
+      "mean": 1.4962230554757021,
+      "sem": 0.024075500418758392
+    },
+    "rho=1.0,xi/l=4.0": {
+      "mean": 0.05392284173043912,
+      "sem": 0.002613484709607699
+    },
+    "rho=10.0,xi/l=2.0": {
+      "mean": 14.962230554757024,
+      "sem": 0.24075500418758394
+    },
+    "rho=10.0,xi/l=4.0": {
+      "mean": 0.5392284173043912,
+      "sem": 0.02613484709607699
+    }
+  },
+  "ollivier_ricci": {
+    "square torus 20x20 (flat)": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "frac_negative": 0.0
+    },
+    "triangular torus (flat)": {
+      "mean": -3.3306690738754695e-18,
+      "sd": 7.187354404809338e-17,
+      "frac_negative": 0.0
+    },
+    "random sphere triangulation (positive)": {
+      "mean": -0.01884145021645018,
+      "sd": 0.13204833565444687,
+      "frac_negative": 0.55
+    },
+    "binary tree depth 8 (negative)": {
+      "mean": -0.010000000000000007,
+      "sd": 0.3331832995681373,
+      "frac_negative": 0.515
+    },
+    "random 3-regular (expander)": {
+      "mean": -0.3233333333333333,
+      "sd": 0.05686240703077327,
+      "frac_negative": 0.98
+    },
+    "wolfram-2d spatial slice (G=12)": {
+      "mean": -0.1251259851259851,
+      "sd": 0.18087343663598263,
+      "frac_negative": 0.65
+    }
+  },
+  "simplicial_reconstruction(wolfram-2d slice)": {
+    "vertices": 1660,
+    "edges": 3320,
+    "triangles": 886,
+    "edge_triangle_count_hist(0..4+)": [
+      906,
+      2173,
+      238,
+      3,
+      0
+    ],
+    "fraction_edges_in_exactly_2_triangles": 0.07168674698795181,
+    "fraction_vertices_with_cycle_link(2-manifold interior)": 0.0
+  }
+}

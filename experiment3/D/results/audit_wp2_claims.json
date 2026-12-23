@@ -1,0 +1,36 @@
+{
+  "holonomy": {
+    "n_triangles": 200,
+    "max|Phi| - Omega/2": 1.1449174941446927e-16,
+    "general_formula/excess (median, min, max)": [
+      1.0000334361872047,
+      1.0000001368836704,
+      1.0010188272178013
+    ],
+    "Omega^2/(16 per)/excess (median, min, max)": [
+      1.0051245319479736,
+      1.0001190733287848,
+      1.0620712965991936
+    ],
+    "worst_relative_error_general_for_eps<0.1": 8.290239062258564e-05,
+    "worst_relative_error_simple_for_eps<0.1": 0.00245467405040678
+  },
+  "generic_rank_examples": {
+    "square: A0,A1 | B0,B1 via 4 edges, D=2": {
+      "generic_rank": 4,
+      "D^(mincut in open-leg units)": 4
+    },
+    "bottleneck through inner vertex x, D=2": {
+      "generic_rank": 4,
+      "D^(mincut in open-leg units)": 4
+    },
+    "square: A0,A1 | B0,B1 via 4 edges, D=3": {
+      "generic_rank": 9,
+      "D^(mincut in open-leg units)": 9
+    },
+    "bottleneck through inner vertex x, D=3": {
+      "generic_rank": 9,
+      "D^(mincut in open-leg units)": 9
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "square lattice 31x31": {
+    "N": 961,
+    "BW[graph distance]": {
+      "region_size": 61,
+      "v_mod": 1.1063223403872295,
+      "mismatch": 0.1106158000126869
+    },
+    "BW[euclidean distance]": {
+      "region_size": 81,
+      "v_mod": 1.0737399698217243,
+      "mismatch": 0.1003078946124001
+    },
+    "c_IR": 1.4483509645301802,
+    "c_front": 1.5898224043715843
+  },
+  "triangular lattice": {
+    "N": 496,
+    "BW[graph distance]": {
+      "region_size": 91,
+      "v_mod": 1.2546617560340758,
+      "mismatch": 0.08903302012701299
+    },
+    "BW[euclidean distance]": {
+      "region_size": 91,
+      "v_mod": 1.7021487291539714,
+      "mismatch": 0.1055539743627974
+    },
+    "c_IR": 1.2040869115364716,
+    "c_front": 1.583333333333333
+  },
+  "wolfram-2d slice": {
+    "N": 1660,
+    "BW[graph distance]": {
+      "region_size": 123,
+      "v_mod": 0.8721297523058378,
+      "mismatch": 0.12638368951008028
+    },
+    "c_IR": 0.7602896341463414,
+    "c_front": 1.332538167938931
+  },
+  "random 3-regular (no geometry)": {
+    "N": 1000,
+    "BW[graph distance]": {
+      "region_size": 46,
+      "v_mod": 0.7113487435191432,
+      "mismatch": 0.22060649152737782
+    },
+    "c_IR": 0.6398918621700879,
+    "c_front": 1.3854166666666667
+  }
+}

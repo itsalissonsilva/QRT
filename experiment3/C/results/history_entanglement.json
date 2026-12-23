@@ -1,0 +1,140 @@
+{
+  "brickwork": {
+    "Haar q=2": {
+      "mean_S/(log q * mincut)": 0.8666259308117009,
+      "median": 0.9449648120947354,
+      "late_time_saturation(S/(a log q)) for a<=L/2": 0.9683951203407943,
+      "early_time(t<=3)_mean_ratio": 0.5795555128051306
+    },
+    "Haar q=3": {
+      "mean_S/(log q * mincut)": 0.8807548522823441,
+      "median": 0.9615534636721693,
+      "late_time_saturation(S/(a log q)) for a<=L/2": 0.9660718489326368,
+      "early_time(t<=3)_mean_ratio": 0.6183693783026888
+    },
+    "Haar q=4": {
+      "mean_S/(log q * mincut)": 0.8925760307597047,
+      "median": 0.9435639441666113,
+      "late_time_saturation(S/(a log q)) for a<=L/2": 0.9552530496342362,
+      "early_time(t<=3)_mean_ratio": 0.7232798955413913
+    },
+    "Bell-braid (confluent) q=2": {
+      "mean_S/(log q * mincut)": 0.7465962441314543,
+      "median": 0.9999999999999913,
+      "late_time_saturation(S/(a log q)) for a<=L/2": 1.2295818730476127e-14,
+      "early_time(t<=3)_mean_ratio": 0.8104166666666666
+    }
+  },
+  "rewriting": {
+    "pairwise_MI": {
+      "mean_MI_by_spatial_distance": {
+        "0": [
+          0.02129791744269154,
+          39
+        ],
+        "1": [
+          0.017894249148319247,
+          56
+        ],
+        "2": [
+          0.012455398952424144,
+          95
+        ]
+      },
+      "mean_MI_by_history_distance": {
+        "0": [
+          0.10217922814622005,
+          24
+        ],
+        "1": [
+          0.010756023957160594,
+          40
+        ],
+        "2": [
+          0.0017380888491229192,
+          58
+        ],
+        "3": [
+          0.0004795300883280533,
+          68
+        ]
+      }
+    },
+    "Haar isometries": [
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.8195158682375112,
+        "test_rel_err": 0.09359771248019286,
+        "corr(S, mincut)": 0.9831634356426608,
+        "corr(S, |A|)": 0.962838708008835,
+        "frac_S>=0.9*mincut": 0.45
+      },
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.8492906812985683,
+        "test_rel_err": 0.07154765431894346,
+        "corr(S, mincut)": 0.9874273589557029,
+        "corr(S, |A|)": 0.9753635633938477,
+        "frac_S>=0.9*mincut": 0.5333333333333333
+      },
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.837104000239626,
+        "test_rel_err": 0.09120531808729024,
+        "corr(S, mincut)": 0.9855717131847069,
+        "corr(S, |A|)": 0.9702443987430075,
+        "frac_S>=0.9*mincut": 0.55
+      },
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.8356988190677266,
+        "test_rel_err": 0.09798979360026079,
+        "corr(S, mincut)": 0.9783038589518595,
+        "corr(S, |A|)": 0.9714647403106093,
+        "frac_S>=0.9*mincut": 0.5333333333333333
+      }
+    ],
+    "structured(copy-isometry)": [
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.0,
+        "test_rel_err": NaN,
+        "corr(S, mincut)": NaN,
+        "corr(S, |A|)": NaN,
+        "frac_S>=0.9*mincut": 0.0
+      },
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.0,
+        "test_rel_err": NaN,
+        "corr(S, mincut)": NaN,
+        "corr(S, |A|)": NaN,
+        "frac_S>=0.9*mincut": 0.0
+      },
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.0,
+        "test_rel_err": NaN,
+        "corr(S, mincut)": NaN,
+        "corr(S, |A|)": NaN,
+        "frac_S>=0.9*mincut": 0.0
+      },
+      {
+        "n_qubits": 20,
+        "events": 9,
+        "a_fit(train)": 0.0,
+        "test_rel_err": NaN,
+        "corr(S, mincut)": NaN,
+        "corr(S, |A|)": NaN,
+        "frac_S>=0.9*mincut": 0.0
+      }
+    ]
+  }
+}

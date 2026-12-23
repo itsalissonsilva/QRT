@@ -1,0 +1,492 @@
+{
+  "rewriting:wolfram-2d": {
+    "N": 1659,
+    "relations_fraction": 0.03683530488740365,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        48.0
+      ],
+      "mm_dim_median": 1.8973512677987063,
+      "mm_dim_iqr": [
+        1.765672419089801,
+        2.0181431486851826
+      ],
+      "chain_dim": 2.1832801899953895
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      1.1604,
+      1.3442,
+      1.2513,
+      1.3745,
+      1.0596,
+      0.9513
+    ],
+    "link_graph_spectral_dim": 2.6323680790630632,
+    "link_graph_gromov": {
+      "delta_max": 3.5,
+      "delta_mean": 0.6415625,
+      "diam": 16.0,
+      "delta_max/diam": 0.21875
+    },
+    "spatial_ball_dim(final)": 2.1584229200928897,
+    "foliation_cut_dims(random extensions, 60% events)": [
+      2.118,
+      2.138,
+      2.188,
+      2.118
+    ],
+    "generation_cut_dim(60% events)": 2.1517403378137967,
+    "seconds": 1.6
+  },
+  "rewriting:alt-path-rule": {
+    "N": 702,
+    "relations_fraction": 0.058109904044283504,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        43.0
+      ],
+      "mm_dim_median": 2.0696097943822767,
+      "mm_dim_iqr": [
+        1.8445007897999601,
+        2.2283266374044013
+      ],
+      "chain_dim": 5.064919078168525
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      1.2443,
+      1.4483,
+      1.4373,
+      1.3541,
+      1.0467,
+      0.8509
+    ],
+    "link_graph_spectral_dim": 2.2402139635286638,
+    "link_graph_gromov": {
+      "delta_max": 3.0,
+      "delta_mean": 0.6196875,
+      "diam": 13.0,
+      "delta_max/diam": 0.23076923076923078
+    },
+    "spatial_ball_dim(final)": NaN,
+    "foliation_cut_dims(random extensions, 60% events)": [
+      NaN,
+      NaN,
+      NaN,
+      NaN
+    ],
+    "generation_cut_dim(60% events)": NaN,
+    "seconds": 0.5
+  },
+  "rewriting:alt-star-rule": {
+    "N": 1075,
+    "relations_fraction": 0.05106058637564419,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        52.0
+      ],
+      "mm_dim_median": 1.917041740128034,
+      "mm_dim_iqr": [
+        1.7496614312550067,
+        2.0733782686078066
+      ],
+      "chain_dim": 2.4078186675465236
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      1.1388,
+      1.3226,
+      1.2309,
+      1.3123,
+      1.0159,
+      0.8546
+    ],
+    "link_graph_spectral_dim": 2.56861864728808,
+    "link_graph_gromov": {
+      "delta_max": 3.5,
+      "delta_mean": 0.6670625,
+      "diam": 14.0,
+      "delta_max/diam": 0.25
+    },
+    "spatial_ball_dim(final)": 2.4701436829293137,
+    "foliation_cut_dims(random extensions, 60% events)": [
+      2.353,
+      2.334,
+      2.249,
+      2.258
+    ],
+    "generation_cut_dim(60% events)": 2.349385000544175,
+    "seconds": 0.8
+  },
+  "rewriting:tree": {
+    "N": 1023,
+    "relations_fraction": 0.01567470679269177,
+    "intervals": null,
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      0.998,
+      0.9941,
+      0.9863,
+      0.9706,
+      0.9393,
+      0.8767
+    ],
+    "link_graph_spectral_dim": 1.2328433772430216,
+    "link_graph_gromov": {
+      "delta_max": 0.0,
+      "delta_mean": 0.0,
+      "diam": 18.0,
+      "delta_max/diam": 0.0
+    },
+    "spatial_ball_dim(final)": 3.323872651766538,
+    "foliation_cut_dims(random extensions, 60% events)": [
+      2.996,
+      2.993,
+      3.013,
+      2.79
+    ],
+    "generation_cut_dim(60% events)": 3.0428306907310394,
+    "seconds": 0.6
+  },
+  "rewriting:subdivision-1d": {
+    "N": 1533,
+    "relations_fraction": 0.009161374052822245,
+    "intervals": null,
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      0.9961,
+      0.9882,
+      0.9725,
+      0.9412,
+      0.8784,
+      0.7529
+    ],
+    "link_graph_spectral_dim": 1.232240557482303,
+    "spatial_ball_dim(final)": 0.9836650140952985,
+    "foliation_cut_dims(random extensions, 60% events)": [
+      0.978,
+      0.978,
+      0.978,
+      0.978
+    ],
+    "generation_cut_dim(60% events)": 0.9759159973982835,
+    "seconds": 0.9
+  },
+  "transitive_percolation(p=0.005,N=1500)": {
+    "N": 1500,
+    "relations_fraction": 0.1276308650211252,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        158.0
+      ],
+      "mm_dim_median": 2.6238227430559906,
+      "mm_dim_iqr": [
+        2.428915612665963,
+        2.9045691718650515
+      ],
+      "chain_dim": 3.4921269590451716
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      2.0608,
+      3.0356,
+      3.4477,
+      3.2005,
+      2.5665,
+      1.9828
+    ],
+    "link_graph_spectral_dim": 4.842019374621131,
+    "link_graph_gromov": {
+      "delta_max": 2.0,
+      "delta_mean": 0.35625,
+      "diam": 6.0,
+      "delta_max/diam": 0.3333333333333333
+    },
+    "seconds": 1.5
+  },
+  "brickwork_circuit_history(L=40,T=60)": {
+    "N": 1170,
+    "relations_fraction": 0.6624333750082253,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        300.0
+      ],
+      "mm_dim_median": 1.7097826130999956,
+      "mm_dim_iqr": [
+        1.6294939659180383,
+        1.7787198155093793
+      ],
+      "chain_dim": 2.1524654092985624
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      0.9831,
+      1.3938,
+      0.9251,
+      1.7743,
+      0.8448,
+      1.6557
+    ],
+    "link_graph_spectral_dim": 2.117091120670203,
+    "link_graph_gromov": {
+      "delta_max": 15.0,
+      "delta_mean": 1.81375,
+      "diam": 59.0,
+      "delta_max/diam": 0.2542372881355932
+    },
+    "seconds": 1.1
+  },
+  "nonlocal_branching(growth-matched)": {
+    "N": 1659,
+    "relations_fraction": 0.0771330993498925,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        88.0
+      ],
+      "mm_dim_median": 2.665371686298955,
+      "mm_dim_iqr": [
+        2.531471521289902,
+        2.8423439425014365
+      ],
+      "chain_dim": 2.88950450079302
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      1.9228,
+      3.4049,
+      4.6925,
+      3.854,
+      1.3144,
+      0.9221
+    ],
+    "link_graph_spectral_dim": 3.801743058737628,
+    "link_graph_gromov": {
+      "delta_max": 3.0,
+      "delta_mean": 0.516875,
+      "diam": 9.0,
+      "delta_max/diam": 0.3333333333333333
+    },
+    "seconds": 1.8
+  },
+  "sprinkle:Minkowski2D(N=1500)": {
+    "N": 1500,
+    "relations_fraction": 0.49347120302423836,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        23.0,
+        295.0
+      ],
+      "mm_dim_median": 2.0022993144674457,
+      "mm_dim_iqr": [
+        1.9607343919078524,
+        2.063879625266108
+      ],
+      "chain_dim": 1.8285076036491734
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      0.8413,
+      0.739,
+      0.6797,
+      0.6428,
+      0.6034,
+      0.5898
+    ],
+    "link_graph_spectral_dim": 4.933970581487721,
+    "link_graph_gromov": {
+      "delta_max": 2.0,
+      "delta_mean": 0.3461875,
+      "diam": 6.0,
+      "delta_max/diam": 0.3333333333333333
+    },
+    "seconds": 1.9
+  },
+  "sprinkle:Minkowski3D(N=1500)": {
+    "N": 1500,
+    "relations_fraction": 0.220027573938181,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        300.0
+      ],
+      "mm_dim_median": 3.0533287909539526,
+      "mm_dim_iqr": [
+        2.860447233969147,
+        3.172325828459683
+      ],
+      "chain_dim": 2.3521673468278173
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      0.5666,
+      0.4236,
+      0.3406,
+      0.2915,
+      0.2543,
+      0.2342
+    ],
+    "link_graph_spectral_dim": 5.129794171218247,
+    "link_graph_gromov": {
+      "delta_max": 1.0,
+      "delta_mean": 0.2525625,
+      "diam": 4.0,
+      "delta_max/diam": 0.25
+    },
+    "seconds": 1.8
+  },
+  "sprinkle:deSitter2D": {
+    "N": 763,
+    "relations_fraction": 0.3374268583399552,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        20.0,
+        210.0
+      ],
+      "mm_dim_median": 1.9363021105842564,
+      "mm_dim_iqr": [
+        1.8442613876635854,
+        2.033128639965146
+      ],
+      "chain_dim": 1.5683162050431305
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      0.8266,
+      0.711,
+      0.6406,
+      0.6295,
+      0.5597,
+      0.532
+    ],
+    "link_graph_spectral_dim": 4.11176426087917,
+    "link_graph_gromov": {
+      "delta_max": 2.0,
+      "delta_mean": 0.368125,
+      "diam": 9.0,
+      "delta_max/diam": 0.2222222222222222
+    },
+    "seconds": 0.9
+  },
+  "sprinkle:AdS2D": {
+    "N": 754,
+    "relations_fraction": 0.6767377880168098,
+    "intervals": {
+      "n_intervals": 200,
+      "n_range": [
+        21.0,
+        297.0
+      ],
+      "mm_dim_median": 1.8462009011020921,
+      "mm_dim_iqr": [
+        1.6518913089748501,
+        1.9982307802740573
+      ],
+      "chain_dim": 1.4476831111378996
+    },
+    "interval_abundance_k0..6(normalised to links)": [
+      1.0,
+      0.8099,
+      0.7305,
+      0.6622,
+      0.5733,
+      0.561,
+      0.5262
+    ],
+    "link_graph_spectral_dim": 4.156559152105878,
+    "link_graph_gromov": {
+      "delta_max": 2.0,
+      "delta_mean": 0.3555,
+      "diam": 7.0,
+      "delta_max/diam": 0.2857142857142857
+    },
+    "seconds": 0.8
+  },
+  "gromov_hyperbolicity_controls": {
+    "binary tree": {
+      "7": {
+        "delta_max": 0.0,
+        "delta_mean": 0.0,
+        "diam": 14.0,
+        "delta_max/diam": 0.0
+      },
+      "9": {
+        "delta_max": 0.0,
+        "delta_mean": 0.0,
+        "diam": 18.0,
+        "delta_max/diam": 0.0
+      }
+    },
+    "2D grid": {
+      "7": {
+        "delta_max": 21.0,
+        "delta_mean": 2.44,
+        "diam": 61.0,
+        "delta_max/diam": 0.3442622950819672
+      },
+      "9": {
+        "delta_max": 42.0,
+        "delta_mean": 4.87775,
+        "diam": 124.0,
+        "delta_max/diam": 0.3387096774193548
+      }
+    },
+    "random 3-regular": {
+      "7": {
+        "delta_max": 3.5,
+        "delta_mean": 0.779125,
+        "diam": 10.0,
+        "delta_max/diam": 0.35
+      },
+      "9": {
+        "delta_max": 4.0,
+        "delta_mean": 0.8570625,
+        "diam": 12.0,
+        "delta_max/diam": 0.3333333333333333
+      }
+    },
+    "wolfram-2d history (undirected dependency graph)": {
+      "9": {
+        "delta_max": 3.0,
+        "delta_mean": 0.4803125,
+        "diam": 12.0,
+        "delta_max/diam": 0.25
+      },
+      "12": {
+        "delta_max": 3.5,
+        "delta_mean": 0.6051875,
+        "diam": 15.0,
+        "delta_max/diam": 0.23333333333333334
+      }
+    },
+    "wolfram-2d spatial slice": {
+      "9": {
+        "delta_max": 4.5,
+        "delta_mean": 0.756,
+        "diam": 14.0,
+        "delta_max/diam": 0.32142857142857145
+      },
+      "12": {
+        "delta_max": 6.5,
+        "delta_mean": 1.268875,
+        "diam": 26.0,
+        "delta_max/diam": 0.25
+      }
+    }
+  }
+}
