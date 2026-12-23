@@ -1,0 +1,113 @@
+\section{Statistical structure of quantum relationships}\label{sec:statistics}
+
+The geometry of a region changes when its relationships change, and so does its entropy. To compare the two we need the statistical structure of the relational system. Three things must be kept apart, namely the geometry that resource evaluations reconstruct, the counting that a physical trace assigns to an ensemble, and the entropy of a state relative to that trace. None of them determines the others: the states $\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle$ with different $p$ have the same tensor class, hence the same spectral data and the same reconstructed lengths, but different entanglement entropies, and a count of microstates does not fix the populations of an ensemble.
+
+\subsection{Entropy and constrained response}
+
+The physical trace, charges $Q_a$ and constraints of the relational system define its ensembles. Entropies are von Neumann entropies with natural logarithms and Boltzmann's constant set to one. On a finite-dimensional support a faithful reference state $\sigma$ has modular Hamiltonian $K_\sigma=-\log\sigma$, and for every traceless Hermitian perturbation $X$ supported there
+\begin{equation}\label{eq:first-law}
+\dd S_\sigma(X)=\Tr\big(K_\sigma X\big).
+\end{equation}
+This entanglement first law holds for every variation, so it is a response identity, not an equilibrium condition. Equilibrium is a statement about a particular entropy on a particular set of variations, and that set is physical: the variations that preserve the prepared or conserved charges, together with the comparison maps that identify states when the region changes. When the comparison moves, the first variation includes the change of the comparison and not only the change of the state.
+
+A region's statistical response is usually described through two physical reductions of the same state. One captures the degrees of freedom whose configuration determines the reconstructed geometry, and the other the remaining matter. We write $\Phi_\rG$ and $\Phi_\rM$ for the reductions, with faithful reduced references and modular Hamiltonians $K_\rG,K_\rM$, and $S_\rG,S_\rM$ for the reduced entropies, with upright labels that distinguish them from Newton's constant $G$. The two reductions are descriptions of one region specified by the physical system, and nothing requires them to be independent tensor factors. Let $\cC$ be the real span of the identity and the constrained charges, and $\cT=\cC^\perp$ the tangent space of variations that keep them fixed.
+
+\begin{theorem}[Complete tangent criterion]\label{thm:tangent}
+The sum $S_\rG+S_\rM$ is stationary on the full constraint tangent $\cT$ if and only if
+\begin{equation}\label{eq:tangent}
+\Phi_\rG^*(K_\rG)+\Phi_\rM^*(K_\rM)\in\cC .
+\end{equation}
+\end{theorem}
+
+By~\eqref{eq:first-law} the derivative of $S_\rG+S_\rM$ along $X$ is $\Tr\big((\Phi_\rG^*K_\rG+\Phi_\rM^*K_\rM)X\big)$, and a linear functional vanishes on $\cC^\perp$ exactly when its representative lies in $\cC$. If the criterion fails, the component of the left side orthogonal to $\cC$ is itself an admissible perturbation along which the entropy sum changes.
+
+\subsection{Common potentials}
+
+The simplest physical mechanism that satisfies the criterion is a set of potentials shared by the two descriptions, as the following proposition shows.
+
+\begin{proposition}[Common potentials]\label{prop:common}
+If the two descriptions are prepared in Gibbs states $\sigma_\rG\propto e^{-\sum_a\lambda_aQ_{\rG,a}}$ and $\sigma_\rM\propto e^{-\sum_a\lambda_aQ_{\rM,a}}$ with the same potentials $\lambda_a$, selected by the preparation independently of any area, then
+\begin{equation}\label{eq:common}
+K_\rG+K_\rM=\sum_a\lambda_a\big(Q_{\rG,a}+Q_{\rM,a}\big)+c\,I ,
+\end{equation}
+and every variation that fixes the total charges satisfies
+\begin{equation}\label{eq:compensation}
+\delta S_\rG+\delta S_\rM=0,\qquad \delta S_\rG=\sum_a\lambda_a\,\delta\langle Q_{\rG,a}\rangle .
+\end{equation}
+\end{proposition}
+
+This is equilibrium with respect to exchange of conserved charges, written in modular language. The geometric and matter descriptions compensate each other's entropy because they exchange the same charges at the same potentials.
+
+\subsection{Charge and area}
+
+Compensation alone does not involve area, so an area response requires a second, independent relation between a geometric charge and the reconstructed area. Suppose a physical charge $Q_\rG$ satisfies, on the relevant tangent,
+\begin{equation}\label{eq:charge-area}
+\delta\langle Q_\rG\rangle=\kappa\,\delta A,\qquad \delta S_\rG=\lambda\,\delta\langle Q_\rG\rangle .
+\end{equation}
+Then
+\begin{equation}\label{eq:eta}
+\delta S_\rG=\lambda\,\delta Q_\rG=\eta\,\delta A,\qquad \eta=\lambda\kappa .
+\end{equation}
+The first relation must come from an independent definition of the charge and an independent reconstruction of the area, never from a charge defined to be proportional to the desired area. When observables or comparison maps change with the geometry, both differentials include those changes. On a full tangent the operator form of~\eqref{eq:charge-area} is $Q_\rG-\kappa\widehat A\in\cC$, where $\widehat A$ represents the area differential at the reference (Appendix~\ref{app:statistics}).
+
+\subsection{An example: connected assembly}\label{sec:strip}
+
+A finite model realizes these relations together with genuine resource geometry. Identical triangular cells are assembled into a connected strip by sharing quantum communication buses along their edges. Each cell carries a genuine three-party spectral point, neighbouring cells agree on the full resources of their shared edges, and every cell has the same reconstructed area $a=\sqrt3\,\xi^2$, so a strip of $N$ cells has area $A=Na$. The number $N_\rG$ of assembled cells is exchanged with the number $N_\rM$ of matter quanta, so $N_\rG$ alone is not conserved and the conserved charge is the total $N_\rG+N_\rM$. The admissible microstates are counted by the physical trace, which gives Fibonacci multiplicities for the legal interlocking of cells. At a common-charge reference with potential $\lambda$, the actual populations give $K_\rG=\lambda N_\rG+c$, so that
+\begin{equation}\label{eq:strip}
+\dd S_\rG=\lambda\,\dd N_\rG=\frac{\lambda}{\sqrt3\,\xi^2}\,\dd A,
+\qquad \dd S_\rG+\dd S_\rM=0 ,
+\end{equation}
+on the complete tangent of the declared preparation domain, and in each of two overlapping regions once their seam constraints are imposed. The charge is physical, the area is reconstructed from genuine resource data, the entropy comes from the physical trace, and none of them was defined from the desired slope. The geometry changes only by assembling or removing rigid cells: the size of the strip varies, but not its intrinsic shape or curvature, and there is no enclosed three-volume. The model describes rigid constituent assembly, not a boundary with variable intrinsic curvature.
+
+\subsection{Correlations and nonfactorizing descriptions}\label{sec:prescription}
+
+The physical entropy of a region must be prescribed by its physics, not chosen to produce an area law. The simplest choices show why the prescription must take correlations seriously, since if the two descriptions are taken to be tensor factors, then for any state
+\begin{equation}\label{eq:marginal}
+S_\rG+S_\rM=S_{\rG\rM}+I(\rG:\rM),
+\end{equation}
+and at an interacting joint Gibbs equilibrium, where the joint entropy is stationary at fixed energy,
+\begin{equation}\label{eq:correlation}
+\delta(S_\rG+S_\rM)=\delta I(\rG:\rM),
+\end{equation}
+which is generally nonzero. The conditional entropy $S(\rG|\rM)=S_{\rG\rM}-S_\rM$, which has an operational meaning in quantum state merging \citep{HorodeckiOppenheimWinter2007}, removes this correlation term algebraically, so that $\delta S(\rG|\rM)+\delta S_\rM=0$ at fixed energy, which makes compensation automatic but does not by itself produce an area response.
+
+\begin{theorem}[Interacting factors]\label{thm:factor}
+Let $\cH=\cH_\rG\otimes\cH_\rM$ be finite dimensional with the ordinary trace, and let $\sigma=e^{-\beta H}/\Tr e^{-\beta H}$ be a faithful Gibbs state whose Hamiltonian has a nonzero genuine interaction, meaning a nonzero component with both partial traces vanishing. Let the area $A=A_\rG\otimes I$ and volume $V=V_\rG\otimes I$ be observables of the first factor alone, and let $\cT$ be the full tangent orthogonal to $I,H,V$. Then for a real constant $\eta$,
+\begin{equation}\label{eq:factor}
+\dd S(\rG|\rM)=\eta\,\dd A\ \text{on }\cT
+\quad\Longleftrightarrow\quad
+\sigma_\rM=\frac{I_\rM}{d_\rM}\ \ \text{and}\ \ \eta A_\rG\in\operatorname{span}_{\mathbb R}\{I_\rG,V_\rG\}.
+\end{equation}
+In particular, if $\eta\ne0$, the area cannot change on any fixed-volume variation.
+\end{theorem}
+
+\begin{proof}[Idea of proof]
+The first law gives $\dd S(\rG|\rM)(X)=\Tr\big(X(K_\sigma-I\otimes K_\rM)\big)$ with $K_\rM=-\log\sigma_\rM$. Since $K_\sigma=\beta H+\log Z$ lies in $\operatorname{span}\{I,H,V\}$, the area law holds on $\cT$ if and only if $I\otimes K_\rM+\eta A=aI+bH+cV$. The left side has no interaction component, so $b=0$. The pure-matter component forces $K_\rM$ to be scalar, and the pure-geometry component gives $\eta A_\rG\in\operatorname{span}\{I_\rG,V_\rG\}$. Appendix~\ref{app:statistics} gives the details and a quantitative bound on the defect.
+\end{proof}
+
+The theorem concerns a definite class: full interacting tensor factors, area and volume carried by one factor, a fixed faithful Gibbs reference, and the full constrained tangent. Within that class no entropy built from conditional entropy gives a nontrivial area response at fixed volume. The lesson is not that gravitational entropy is impossible, but that it is unlikely to come from a description in which geometry and matter are independent factors with geometry carried by one of them. More general relational descriptions remain open: nonfactorizing physical algebras, boundary and matching constraints that change the tangent, additional conserved deformation charges, and area and volume observables with interaction components. In what follows we write $S_\geom$ for the geometric contribution to the generalized entropy. It is physically defined by the system and may include boundary and correlation terms, and mechanisms such as~\eqref{eq:eta} show how it can respond to area.
+
+\subsection{A finite-trace construction and its entropy Hessian}\label{sec:cutoff-hessian}
+An explicit change of algebra illustrates a way around the hypotheses of Theorem~\ref{thm:factor}. Let $\sigma=\operatorname{diag}(p_j)>0$ be a density matrix, let $K=-\log\sigma$ have eigenvalues $k_j$, and introduce a real coordinate $u$ with weighted trace $\tau(Y)=\int e^u\Tr Y(u)\,\dd u$. Impose the cutoff $\Pi(u)={\bf1}_{u+K\leq T}$ for a fixed $T$. The surviving matrix fibres have finite integrated trace $\tau(\Pi)=\sum_j e^{T-k_j}=e^T$. This is a finite-trace type~I algebra with a diffuse centre. Continuum gravitational crossed products require separate hypotheses on the local algebra and its modular action \citep{JensenSorceSperanza2023}.
+
+For a matter density matrix $\rho$ define the normalized lift
+\begin{equation}
+D_\rho(u)=e^{-T}\Pi(u)\sigma^{-1/2}\rho\,\sigma^{-1/2}\Pi(u).
+\end{equation}
+At $\rho=\sigma$ this is the tracial maximum $D_\sigma=e^{-T}\Pi$. Direct integration of diagonal entries gives $\langle u\rangle_{D_\rho}=T-1-\Tr(\rho K)$. Hence $\delta\langle u\rangle=-\delta\langle K\rangle$ on the lifted family. A physical use as an area balance requires an independent identification $u=\eta A$ and a physical rule fixing $T$ at fixed volume. The flat isoperimetric inequality supplies a lower bound on area and does not supply this cutoff.
+
+\begin{proposition}[Entropy response of the sharp cutoff]\label{prop:cutoff-hessian}
+For a Hermitian traceless $X$, set $\rho=\sigma+\epsilon X$ and $S(D)=-\tau(D\log D)$. The first variation at zero vanishes and
+\begin{equation}\label{eq:cutoff-hessian}
+-\left.\frac{\dd^2 S(D_{\sigma+\epsilon X})}{\dd\epsilon^2}\right|_0
+=\sum_{j,l}\frac{|X_{jl}|^2}{\max(p_j,p_l)} .
+\end{equation}
+\end{proposition}
+\begin{proof}
+On each occupied fibre the reference is scalar. Its negative second variation is $e^T\Tr[(\partial_\epsilon D)^2]$. The entry $(j,l)$ survives up to $u_*=T-\max(k_j,k_l)$ and has integrated coefficient
+\[
+ e^{k_j+k_l-T}\int_{-\infty}^{u_*} e^u\,\dd u=e^{\min(k_j,k_l)} .
+\]
+The first derivative vanishes by normalization.
+\end{proof}
+For $p=(0.8,0.2)$ and $X_{12}=X_{21}=1/\sqrt2$ with zero diagonal, the coefficient is $1.25$. A finite-difference calculation gives $1.250000007$, while the negative entropy Hessian of the original matter state is $\log(4)/0.6=2.31049$. Integrating the lift attenuates off-diagonal matter entries by $\sqrt{\min(p_j,p_l)/\max(p_j,p_l)}$. The measured difference concerns the chosen entropy and lift. A gravitational canonical-energy interpretation requires a second observable.

@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=0.9in,vmargin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[authoryear,round]{natbib}
+\setcitestyle{citesep={,},aysep={}}
+\usepackage{booktabs,array}
+\usepackage{placeins}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing,shapes.geometric}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2.2ex plus .5ex minus .2ex}{1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .4ex minus .2ex}{.7ex plus .2ex}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\emergencystretch=1.5em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{postulate}{Postulate}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\spec}{\mathrm{spec}}
+\newcommand{\curv}{\mathrm{curv}}
+\newcommand{\geom}{\mathrm{geom}}
+\newcommand{\gen}{\mathrm{gen}}
+\newcommand{\Cspec}{\mathcal C_{\spec}}
+\newcommand{\Qcurv}{Q_{\curv}}
+\newcommand{\Qrel}{\mathfrak Q}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\rG}{\mathrm G}
+\newcommand{\rM}{\mathrm M}
+
+\ifdefined\QRTomitSubtitle
+  \title{Quantum Relational Theory}
+\else
+  \title{\texorpdfstring{Quantum Relational Theory:\\ The Geometry of Quantum Relationships}{Quantum Relational Theory: The Geometry of Quantum Relationships}}
+\fi
+\author{A.~M.~Silva\\[4pt]
+\small Instituto de F\'isica, Universidade de S\~ao Paulo, Rua do Mat\~ao, 1371, Cidade Universit\'aria,\\
+\small 05508-090, S\~ao Paulo, SP, Brazil}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Quantum Relational Theory asks when the cost of preparing shared quantum states, the propagation of matter, and the entropy of a region describe a common geometry. Spectral prices reproduce the geodesic edge lengths of sufficiently small, well-shaped simplices and these simplices fit together along shared faces, with curvature encoded in the angle deficits of the resulting geometry. In a conformal diamond, the lapse that generates vacuum modular flow also weights the curvature response of the central ball at fixed volume. Under explicit assumptions about compatibility, equilibrium, and the local stress response, this relation yields the linearized Einstein equation. As an application, we derive the entropy Hessian exactly in a finite-trace cutoff model and examine whether a curvature coefficient inferred from entropy can also determine gravitational dynamics. On a body-centred cubic lattice with dynamical links, we isolate the Dirac contribution to fermion entropy using a subtraction scale fixed by the fermion band. We then compare the Starobinsky scalar mass inferred from the remaining coefficient with the gap measured independently from the propagation of a link excitation.
+\end{abstract}
+
+\noindent\textit{Keywords:} Emergent spacetime, Quantum relationships, Asymptotic spectra of tensors, Modular theory, Regge calculus, Entanglement equilibrium
+
+\input{sections/s1_qrt}
+\input{sections/s2_structure}
+\input{sections/s3_geometry}
+\input{sections/s4_localization}
+\input{sections/s5_curvature}
+\input{sections/s6_statistics}
+\input{sections/s7_gravity}
+\input{sections/s8_realizations}
+\input{sections/s9_discussion}
+
+\appendix
+\input{appendices/a_spectral}
+\input{appendices/b_curvature}
+\input{appendices/c_modular}
+\input{appendices/d_statistics}
+\input{appendices/e_gravity}
+\input{appendices/f_numerical}
+\FloatBarrier
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

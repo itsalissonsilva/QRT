@@ -1,0 +1,35 @@
+\begin{tikzpicture}[font=\small]
+% left: causal diamond with modular flow lines
+\begin{scope}[scale=1.35]
+\coordinate (T) at (0,1.5);
+\coordinate (Bt) at (0,-1.5);
+\coordinate (L) at (-1.5,0);
+\coordinate (R) at (1.5,0);
+\fill[blue!6] (T)--(R)--(Bt)--(L)--cycle;
+\draw[thick] (T)--(R)--(Bt)--(L)--cycle;
+\draw[very thick,blue!60!black] (L)--(R);
+\node[below] at (0.75,0) {$B$};
+\fill (T) circle (1.2pt) node[above] {$q$};
+\fill (Bt) circle (1.2pt) node[below] {$p$};
+% flow lines: zeta orbits are hyperbola-like curves through tips? draw curves from p to q
+\foreach \x in {-1.0,-0.55,0,0.55,1.0}{
+  \draw[gray,-{Stealth[length=1.6mm]}] (Bt) .. controls (\x*1.05,-0.55) and (\x*1.05,0.55) .. (T);
+}
+\draw[|-|] (0,-1.85) -- (1.5,-1.85) node[midway,below] {$\ell$};
+\node at (-1.6,1.25) {$D$};
+\draw[->] (-2.1,-1.5) -- (-2.1,-0.9) node[above] {$t$};
+\draw[->] (-2.1,-1.5) -- (-1.5,-1.5) node[right] {$r$};
+\end{scope}
+% right: lapse profile
+\begin{scope}[shift={(4.6,-1.6)},xscale=1.5,yscale=2.1]
+\draw[->] (-1.25,0) -- (1.35,0) node[right] {$r$};
+\draw[->] (0,0) -- (0,0.72) node[above] {$w_B$};
+\draw[thick,blue!60!black,domain=-1:1,samples=60] plot (\x,{(1-\x*\x)/2});
+\node[below] at (1,0) {$\ell$};
+\node[below] at (-1,0) {$-\ell$};
+\draw[dashed] (0,0.5) -- (-0.1,0.5) node[left] {$\ell/2$};
+\draw[red!60!black,thick] (0.72,0.28) -- (1.28,-0.28);
+\node[red!60!black,right] at (1.0,0.32) {slope $-1$};
+\node at (0.05,-0.28) {$w_B(r)=\dfrac{\ell^2-r^2}{2\ell}$};
+\end{scope}
+\end{tikzpicture}

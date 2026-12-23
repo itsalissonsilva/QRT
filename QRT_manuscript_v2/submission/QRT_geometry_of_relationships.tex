@@ -1,0 +1,1487 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=0.9in,vmargin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[authoryear,round]{natbib}
+\setcitestyle{citesep={,},aysep={}}
+\usepackage{booktabs,array}
+\usepackage{placeins}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing,shapes.geometric}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2.2ex plus .5ex minus .2ex}{1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .4ex minus .2ex}{.7ex plus .2ex}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\emergencystretch=1.5em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{postulate}{Postulate}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\spec}{\mathrm{spec}}
+\newcommand{\curv}{\mathrm{curv}}
+\newcommand{\geom}{\mathrm{geom}}
+\newcommand{\gen}{\mathrm{gen}}
+\newcommand{\Cspec}{\mathcal C_{\spec}}
+\newcommand{\Qcurv}{Q_{\curv}}
+\newcommand{\Qrel}{\mathfrak Q}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\rG}{\mathrm G}
+\newcommand{\rM}{\mathrm M}
+
+\ifdefined\QRTomitSubtitle
+  \title{Quantum Relational Theory}
+\else
+  \title{\texorpdfstring{Quantum Relational Theory:\\ The Geometry of Quantum Relationships}{Quantum Relational Theory: The Geometry of Quantum Relationships}}
+\fi
+\author{A.~M.~Silva}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Quantum Relational Theory asks when the cost of preparing shared quantum states, the propagation of matter, and the entropy of a region describe a common geometry. Spectral prices reproduce the geodesic edge lengths of sufficiently small, well-shaped simplices and these simplices fit together along shared faces, with curvature encoded in the angle deficits of the resulting geometry. In a conformal diamond, the lapse that generates vacuum modular flow also weights the curvature response of the central ball at fixed volume. Under explicit assumptions about compatibility, equilibrium, and the local stress response, this relation yields the linearized Einstein equation. As an application, we derive the entropy Hessian exactly in a finite-trace cutoff model and examine whether a curvature coefficient inferred from entropy can also determine gravitational dynamics. On a body-centred cubic lattice with dynamical links, we isolate the Dirac contribution to fermion entropy using a subtraction scale fixed by the fermion band. We then compare the Starobinsky scalar mass inferred from the remaining coefficient with the gap measured independently from the propagation of a link excitation.
+\end{abstract}
+
+\noindent\textit{Keywords:} Emergent spacetime, Quantum relationships, Asymptotic spectra of tensors, Modular theory, Regge calculus, Entanglement equilibrium
+
+\section{Quantum Relational Theory}\label{sec:intro}
+
+General relativity describes gravitation through the geometry of spacetime, while quantum theory describes physical systems through observables, states and the operations that can be performed on them. A long line of work suggests that the first description may be derived from the second. The area dependence of black-hole entropy, the thermodynamic derivation of the Einstein equation \citep{Jacobson1995}, and its later formulation as an equilibrium condition for entanglement in small causal diamonds \citep{Jacobson2016,JacobsonVisser2019} all point to a picture in which geometry records how quantum degrees of freedom are related. This paper develops that picture into a theory, Quantum Relational Theory (QRT). Its organizing hypothesis is that spacetime is the geometric representation of physical quantum relationships, and that gravitation describes the equilibrium response of those relationships.
+
+\subsection{Quantum relationships}
+
+A quantum relationship is more than entanglement, because two subsystems are related not only by the correlations of a state but also by which observables can be accessed in each, by which interventions in one can affect the other, by which transformations can be composed, by the resources needed to convert one configuration into another, and by the constraints that a physical ensemble obeys. These properties are physical, since they depend on what can actually be prepared, measured and transformed, and they are distinct from one another: a correlation does not by itself allow signalling, a conversion rate does not by itself fix a state, and none of them fixes an arrow of time. QRT therefore takes as its basic object a quantum relational system: a physical system together with its accessible observables, admissible processes, states and constraints (Section~\ref{sec:foundations}). Networks, lattices and field theories may represent such a system, but none is taken as fundamental.
+
+\subsection{From relationships to geometry}
+
+The simplest geometric property of a relationship is its cost, and a distance between two laboratories can be defined as the physical cost of establishing a relationship between them, for instance the number of quantum channel uses needed to prepare a coherently shared bit, a Bell pair or, for several laboratories, a GHZ state. For such costs to be geometric they must behave consistently when resources are combined in parallel and as alternatives. Strassen's theory of asymptotic spectra \citep{Strassen1988,WigdersonZuiddam2025} characterizes asymptotic convertibility of quantum resources by the monotone homomorphisms of the resource structure, and these supply exactly such consistent costs. Euclidean configurations can be represented inside this spectrum \citep{EG2026}, so resource costs can carry metric geometry. Once pairs of laboratories have lengths, the relationships among larger groups determine shapes, and the way shapes fit together across a region determines its curvature, as in Regge's description of piecewise flat geometry \citep{Regge1961}, so that curvature describes how relationships are organized over a region.
+
+Relationships also determine which interventions can change which accessible observables, and this defines a causal order and, in favourable cases, light cones. Finer information comes from the observables themselves, because the algebra of observables accessible in a region, together with a reference state, has a canonical state-dependent dynamics, its modular flow \citep{BratteliRobinson1987}. For the vacuum of a relativistic field the modular flow of a wedge is the group of Lorentz boosts \citep{BisognanoWichmann1975,BisognanoWichmann1976}, and for a causal diamond in a conformal theory it is a conformal Killing flow \citep{HislopLongo1982,BrunettiGuidoLongo1993}. Conversely, the relative position of accessible algebras can reconstruct spacetime translations \citep{Borchers1992,Wiesbrock1993,ArakiZsido2005,GuidoLongoWiesbrock1998}. The organization of observables in a region can therefore carry relativistic localization.
+
+Finally, relationships can be varied, and a perturbation of the state or of the geometry of a region changes its entropy, and stationarity of a suitably defined generalized entropy at fixed volume leads to the Einstein equation \citep{Jacobson2016}.
+
+These are different properties of the same relationships, and QRT is concerned with how they connect. The costs of relationships fix a metric, the metric fixes a curvature, and that curvature turns out to be weighted by the same function that weights the modular flow of a region. The modular flow in turn reconstructs translations and light cones from the relative position of accessible algebras, and a common symmetry ties the resource metric to the modular one up to a single constant. The entropy of a region responds to both, to its matter through the modular Hamiltonian and to its geometry through its area, and gravitational equilibrium is the condition that the two responses balance. The sections below establish each of these connections together with the physical conditions under which it holds.
+
+\subsection{A common lapse}
+
+One mathematical fact connects the modular and geometric descriptions directly, and it organizes much of this paper. Consider a small causal diamond whose central ball $B$ has radius $\ell$. In a conformal vacuum the modular flow of the diamond crosses the ball with the quadratic lapse
+\begin{equation}\label{eq:lapse-intro}
+w_B(r)=\frac{\ell^2-r^2}{2\ell}
+\end{equation}
+\citep{HislopLongo1982,CasiniHuertaMyers2011}, and the same function is singled out by geometry alone: on a flat ball it is the unique solution of the boundary problem for the adjoint of the scalar-curvature operator that controls how area and volume respond to deformations (Theorem~\ref{thm:response}), an equation studied in a related variational setting by \citet{MiaoTam2008}. As a result, the modular lapse is exactly the weight with which curvature must be integrated to describe the first-order deformation of the ball. Both facts are established separately, and QRT builds on their coincidence: the state-dependent dynamics of the observables of a region and the geometric response of its intrinsic space are weighted in the same way.
+
+Two further physical inputs are needed before the two responses can be compared. The geometric part of the generalized entropy $S_\gen$ of the region must respond to area, $\delta S_\geom=\eta\,\delta A$, with $\eta$ the entropy per unit area. The modular and resource descriptions must also refer to one physical geometry, with the same ball, units and lapse. Under these conditions the statistical response of the region at fixed volume $V$ can be written as one relational quantity,
+\begin{equation}\label{eq:response-intro}
+\delta S_\gen\big|_V=\delta\langle K_B\rangle-2\pi\eta\,\delta\Cspec[w_B],
+\end{equation}
+which compares the modular response $\delta\langle K_B\rangle$ of the matter in the ball with the curvature $\Cspec[w_B]$ reconstructed from resource evaluations and weighted by $w_B$. Gravitational equilibrium is the vanishing of this response, and in this form it is a conditional representation of the entanglement-equilibrium principle \citep{Jacobson2016} in terms of relational data, not a new and independent gravitational law.
+
+\subsection{Results and scope}
+
+The equilibrium argument has three steps, each with the hypotheses stated where it is proved.
+\begin{enumerate}
+\item Genuine quantum resource evaluations determine an intrinsic geometry and its curvature, along the chain $F_U(D_{ij}(2))\to h_\spec\to R^{(3)}$ from prices to metric to curvature. Calibrated pair evaluations of coherent shared labels reconstruct simplicial metrics, a regional normalization law glues them into an intrinsic geometry, and its curvature follows from an exact intrinsic-volume identity. In compatible multipartite resource systems, whose prices are intrinsic volumes, the identity expresses Regge curvature directly as a sum of prices (Sections~\ref{sec:geometry} and~\ref{sec:curvature}).
+\item The weight of modular localization is singled out by geometry: on a flat ball the lapse $w_B$ is the unique solution of $DR_h^*w=\frac2\ell\,h$ with $w=0$ and $\partial_\nu w=-1$ on the boundary, and it governs the first-order deformation of the ball at fixed volume (Section~\ref{sec:curvature}).
+\item Under explicit physical assumptions, gravitational equilibrium is the vanishing of the relational response~\eqref{eq:response-intro}, a balance between the modular response of matter and resource-reconstructed curvature. With further local hypotheses it implies the linearized Einstein equation (Section~\ref{sec:equilibrium}).
+\end{enumerate}
+In support of these results, Section~\ref{sec:modular} shows that operational influence defines causal order through a commutant condition, that operational and modular localization agree exactly on a light ray under an interval-completeness condition, and that a common symmetry forces resource and modular metrics to agree up to one constant. Section~\ref{sec:statistics} shows that common charge potentials and charge--area relations produce entropy compensation and area first laws, while an exact obstruction shows that a statistical foundation needs more than an ordinary decomposition of geometry and matter into tensor factors.
+The established ingredients retain their attribution: asymptotic spectra and their Euclidean representation, modular theory and its reconstruction theorems, Regge calculus, the conformal modular Hamiltonian and the entanglement-equilibrium derivation of the Einstein equation. The contribution of QRT is a common physical formulation, the representation of geometry through genuine resource evaluations, the explicit conditions under which the descriptions combine, and the exact results that show where they fail to combine.
+
+The common origin of these properties is a physical hypothesis. Two additional results give it sharper tests. A small geodesic quadrilateral in positive sectional curvature violates the four-point inequality for genuine prices (Proposition~\ref{prop:geodesic-defect}). A finite-trace model that changes the regional algebra gives a different entropy Hessian from the bare matter state (Proposition~\ref{prop:cutoff-hessian}). Section~\ref{sec:realizations} then compares holographic, matrix and lattice candidates. In the lattice example an independently normalized matter logarithm predicts the long-wavelength growth of the entropy response. The remaining finite coefficient can be tested against the measured frequency of a curvature-carrying mode. No model considered here establishes all the hypotheses of the gravitational theorem in one microscopic region.
+\section{Physical structure of quantum relationships}\label{sec:foundations}
+
+The relationships that QRT studies are fixed by what can physically be done, not by a state and a Hamiltonian alone. If $V$ is a unitary commuting with a density matrix $\rho$ and a Hamiltonian $H$, then a subsystem decomposition $\cH_1\otimes\cH_2$ and its image under $V$ carry identical state and dynamical data, yet in general they define different subsystems and different relationships. What distinguishes them is which operations an observer can actually perform, so the basic object of the theory must include that operational information.
+
+\subsection{Quantum relational systems}
+
+\begin{definition}\label{def:system}
+A \emph{quantum relational system} $\Qrel$ consists of the following data.
+\begin{enumerate}
+\item A family $\cR$ of regions, which label physical access and are ordered by inclusion.
+\item For each region $R$, the algebra $\cA_R$ of observables accessible in $R$, and embeddings $\iota_{RS}:\cA_R\to\cA_S$ for $R\subseteq S$.
+\item A set $\cP$ of admissible processes (preparations, interventions, readouts and transformations), with rules for sequential and parallel composition.
+\item The physical states of the system, including reference states $\omega$.
+\item The physical constraints and measures: conserved or prepared charges $Q_a$, a physical trace or counting measure, and comparison maps that identify observables and states when a region or configuration changes.
+\end{enumerate}
+\end{definition}
+
+Regions are not subsets of a given manifold but the places where the system can be accessed, and any geometry they acquire is part of what the theory must derive.
+
+It helps to separate four notions that are easily run together, beginning with a quantum system, which is a physically accessible collection of observables and states. A quantum relationship is the set of physical possibilities that connect configurations of the system: which can be converted into which, how they compose, which can influence which, and what can be accessed jointly. A relational geometry is a geometric representation of some of those possibilities, such as the metric reconstructed from conversion costs in Section~\ref{sec:geometry} or the causal order of Section~\ref{sec:modular}. The gravitational response is the constrained statistical and geometric variation of that representation (Section~\ref{sec:equilibrium}). Relationships in this sense are not correlations between objects already situated in space. Their physical properties are what may give rise to a spatial description, and this is the distinctive claim of QRT.
+
+Several further structures are determined by $\Qrel$ once the relevant physical choices are declared. The resource preorder is determined by the admissible preparation and conversion processes. A resource $T$ precedes $T'$ if a free process converts $T'$ into $T$, and which processes are free, and how resources are combined, is physical information contained in $\cP$. The causal order is determined by which interventions in $\cP$ can change which accessible observables. The modular objects of a region are determined by its accessible algebra $\cA_R$ and the reference state $\omega$. Statistical quantities such as entropies and their responses are determined by the states, the physical measure, the constraints and the comparison maps.
+
+These structures belong to one system and refer to the same relationships, but none of them determines the others. Two states with the same tensor class have identical resource data and different entanglement entropies, one algebra in two reference states has different modular flows, and one process can be priced by different conventions. In particular, the resource convention, the physical measure and the reference state cannot be derived from a bare state or Hamiltonian and are part of the physical specification of $\Qrel$. A physical length calibration $c_U>0$ for each region $U$, which converts dimensionless resource prices into lengths through an independently measured cost, is part of the same specification.
+
+\subsection{Postulates}
+
+The theorems below use four physical postulates about quantum relational systems, organized by the physical properties of the relationships rather than by the mathematics later used to study them. They are sufficient for the conditional results of this paper, although we do not claim that they form a minimal axiom system, and each result uses only the part it needs.
+
+\begin{postulate}[Physical accessibility and composition]\label{post:access}
+The quantum relational system is specified by a quantum theory, whose regions, accessible observables, admissible processes and their composition, states, charges, physical measure and comparison maps are physical data, given independently of any geometry.
+\end{postulate}
+
+\begin{postulate}[Intrinsic geometric representation]\label{post:geometry}
+The admissible preparation and conversion processes of each region admit genuine asymptotic spectral points. The prices relevant to geometry are selected and calibrated by independent physical procedures. Their calibrated pair evaluations reconstruct nondegenerate local Euclidean simplices whose shared faces agree. Where curvature or volume is used, the resulting piecewise flat geometry admits the stated continuum limit, including convergence of first variations.
+\end{postulate}
+
+\begin{postulate}[Relativistic localization and physical covariance]\label{post:modular}
+Where relativistic structure is used, the accessible algebras of the relevant regions and the reference state satisfy, in one representation, the standardness, inclusion and duality conditions required by the modular theorems invoked. The resulting modular geometry is the geometry of physical propagation, and the symmetries it reconstructs act covariantly on the regional resource evaluations, so that the intrinsic and modular descriptions refer to the same space.
+\end{postulate}
+
+\begin{postulate}[Statistical and geometric response]\label{post:equilibrium}
+For a region and its physically admissible variations, a physically defined generalized entropy has a geometric contribution that responds to area with a coefficient $\eta$ common to all regions in one phase, and it is stationary at fixed, independently reconstructed volume.
+\end{postulate}
+
+Three independent physical assumptions are contained in these postulates and are not derived anywhere in this paper. They are the physical selection of resource prices (Postulate~\ref{post:geometry}), the compatibility of resource geometry with modular geometry (Postulate~\ref{post:modular}), and generalized-entropy equilibrium (Postulate~\ref{post:equilibrium}). The final step to the Einstein equation also requires identifying $\eta$ with $1/(4\hbar G)$, which needs an independent determination of the gravitational coupling (Section~\ref{sec:einstein}).
+\section{Intrinsic geometry of quantum relationships}\label{sec:geometry}
+
+The first geometric property of a relationship is its cost, because to prepare a coherently shared bit between two laboratories, the Bell state $(|00\rangle+|11\rangle)/\sqrt2$, quantum resources such as channel uses must be spent, and the amount needed is a property of the relationship between the laboratories, not of either one alone. A classically correlated random bit would not serve, since classical communication is often free and such a bit would then cost nothing. If such costs behave consistently under every admissible way of combining resources, they can serve as distances. This section makes ``consistently'' precise and shows how costs determine a metric.
+
+\subsection{Resources and their asymptotic comparison}
+
+The admissible preparation and conversion processes of a relational system define its resources. Fix a finite set $V$ of parties (laboratories). A resource is a tensor $T\in\bigotimes_{i\in V}\mathbb C^{n_i}$, which can be read as an unnormalized multipartite pure state with one factor per party. We write $T\preceq T'$ if $T$ can be obtained from $T'$ by local linear maps, one per party, and this restriction is the free operation. Resources combine in two ways: the tensor product $T\otimes T'$ means having both at once, and the direct sum $T\oplus T'$ means a coherent alternative between them, with each party holding a flag that records which one is present. Modulo mutual restriction these operations make the resources a commutative semiring $\cS$ with zero $0$ and unit $1$, the product tensor. A positive integer $q$ is identified with the diagonal tensor $\sum_{k=1}^qe_k\otimes\cdots\otimes e_k$, an unnormalized GHZ-type state in which all parties hold a coherent $q$-valued label. It is a coherent quantum resource, not a classically correlated random variable.
+
+Exact convertibility is too rigid to define geometry, so the relevant notion is asymptotic. We write $T\lesssim T'$, and say that $T'$ is asymptotically convertible into $T$, if $T^{\otimes n}\preceq T'^{\otimes(n+o(n))}$, that is, if $n$ copies of $T$ can be obtained from $n+o(n)$ copies of $T'$. This relation is characterized completely by the family of functions defined next.
+
+\begin{definition}
+A \emph{genuine spectral point} of $\cS$ is a map $F:\cS\to\mathbb R_{\ge0}$ with
+\[
+\begin{gathered}
+F(0)=0,\qquad F(1)=1,\qquad F(T\oplus T')=F(T)+F(T'),\\
+F(T\otimes T')=F(T)\,F(T'),\qquad T\preceq T'\ \Rightarrow\ F(T)\le F(T').
+\end{gathered}
+\]
+The set $\Sp(\cS)$ of such points is the asymptotic spectrum.
+\end{definition}
+
+Strassen's spectral theorem states that $T\lesssim T'$ if and only if $F(T)\le F(T')$ for every $F\in\Sp(\cS)$ \citep{Strassen1988,WigdersonZuiddam2025}. Spectral points are thus a complete set of asymptotic resource monotones that respect both ways of combining resources. Examples include flattening ranks across bipartitions and the quantum functionals of \citet{ChristandlVranaZuiddam2023}. The word \emph{genuine} stresses that additivity under $\oplus$ and multiplicativity under $\otimes$ are both required. Natural candidates such as geometric averages of ranks over several cuts are multiplicative but not additive (Appendix~\ref{app:spectral}).
+
+\subsection{Shared labels and their prices}
+
+The geometric probes are coherent shared labels, and for nonempty $S\subseteq V$ we let
+\[
+D_S(q)=\sum_{k=1}^q\bigotimes_{i\in S}|k\rangle_i
+\]
+be the coherent $q$-valued label of the parties in $S$, with trivial factors elsewhere. For two parties and $q=2$ it is an unnormalized Bell pair, and for more parties a GHZ state. Every genuine point satisfies
+\begin{equation}\label{eq:binary-label}
+F\big(D_S(q)\big)=q^{p(S)}\qquad\text{for all }q\ge1 ,
+\end{equation}
+because $q\mapsto F(D_S(q))$ is multiplicative and monotone, and comparing $q^n$ with adjacent powers of two forces a power law. Since $1\preceq D_S(q)\preceq q$, the exponent lies in $[0,1]$, and a singleton label is free. The exponent $p(S)=\log_2F(D_S(2))$ is the dimensionless \emph{price} of a coherently shared bit among $S$. Because prices are measured in bits, logarithms of spectral values are taken to base two, while an unadorned $\log$ is natural. On a region $U$ with genuine point $F_U$ and physical calibration $c_U$, the pair lengths are
+\begin{equation}\label{eq:pair-length}
+\boxed{\;l_{ij}=c_U\log_2F_U\big(D_{ij}(2)\big).\;}
+\end{equation}
+The calibration converts a dimensionless price into a physical unit, for example an expected number of channel uses times a fixed length per use. It is not determined by the spectrum and must come from an independent operational procedure.
+
+\subsection{A three-party example}
+
+Consider three terminal laboratories connected to a hub by arms, where arm $i$ transmits a qubit with probability $\eta_i$ and otherwise erases it with a heralding flag. Every attempt is charged, so the expected cost per transmitted qubit is $r_i=1/\eta_i$, and local operations with classical communication are free. A classically correlated label would therefore cost nothing, and the price measures the quantum resource needed for coherence. The asymptotic cost of the coherent label $D_S(q)$ among the terminals in $S$, $|S|\ge2$, is
+\begin{equation}\label{eq:star-price}
+\Big(\sum_{i\in S}r_i\Big)\log_2q .
+\end{equation}
+The label carries $\log_2q$ ebits across each terminal cut, while a heralded erasure use carries at most one ebit with probability $\eta_i$ \citep{BennettDiVincenzoSmolin1997}, which gives the lower bound. Distributing heralded Bell pairs from the hub and teleporting a locally prepared label attains it.
+
+This service has a genuine spectral completion: with weights $\theta_i=r_i/\sum_jr_j$ on the singleton cuts, the weighted quantum functional of \citet{ChristandlVranaZuiddam2023} and \citet{VranaZuiddam2026} is a genuine point with $F(D_S(q))=q^{\sum_{i\in S}\theta_i}$ for $|S|\ge2$ and singleton labels free. With calibration $c=\xi\sum_jr_j$ for a fixed unit $\xi$,
+\begin{equation}\label{eq:triangle}
+l_{ij}=\xi(r_i+r_j),\qquad
+A=\xi^2\sqrt{s\,r_1r_2r_3},\qquad s=r_1+r_2+r_3 ,
+\end{equation}
+where $A$ is the area of the triangle with these sides. Changing the success probabilities changes a physical capability of the channels, and with it the shape and area of the triangle, while the unit is held fixed. The example shows lengths derived from a genuine resource monotone, a geometry that varies with the physical service, and an area that is a nonlinear function of the prices. Nothing in it yet identifies these lengths with distances travelled by signals.
+
+\subsection{Metric reconstruction}
+
+Two questions arise for a general system: whether a proposed table of prices comes from a genuine point at all, and what geometry the pair lengths determine. The first has an exact answer in terms of the resource order. Let $A_V\subseteq\cS$ be the subsemiring generated by the binary labels.
+
+\begin{theorem}[Genuine fiber criterion]\label{thm:fiber}
+Let $p(S)$ be given for every nonempty $S\subseteq V$. There is a genuine point $F$ with $F(D_S(q))=q^{p(S)}$ for all $S$ and $q$ if and only if, for all polynomials $P,P'$ with nonnegative integer coefficients,
+\begin{equation}\label{eq:fiber}
+P\big(D(2)\big)\preceq P'\big(D(2)\big)\quad\Longrightarrow\quad P\big(2^{p}\big)\le P'\big(2^{p}\big).
+\end{equation}
+All such points agree on $A_V$.
+\end{theorem}
+
+The criterion applies Strassen's extension theorem in the form of \citet[Thm.~4.16]{WigdersonZuiddam2025} (Appendix~\ref{app:spectral}). It is not a finite algorithm, and its role is to make precise that prices are geometric only if they are consistent with all of the resource structure, not just with pairwise comparisons. The second question, which geometry the pair lengths determine, is answered by Euclidean geometry.
+
+\begin{proposition}[Metric reconstruction]\label{prop:reconstruction}
+Let $l_{ij}$, $0\le i<j\le m$, be the calibrated pair lengths~\eqref{eq:pair-length} of $m+1$ parties, and define
+\begin{equation}\label{eq:gram}
+G_{ij}=\tfrac12\big(l_{0i}^2+l_{0j}^2-l_{ij}^2\big),\qquad 1\le i,j\le m .
+\end{equation}
+If $G$ is positive definite, the lengths are the edges of a nondegenerate Euclidean $m$-simplex, unique up to isometry, with volume $\sqrt{\det G}/m!$, and its face areas, dihedral angles and intrinsic volumes are determined by $G$.
+\end{proposition}
+
+A Cholesky factorization of $G$ gives vertex vectors with the prescribed distances, and any two realizations differ by an isometry. Volumes and angles are nonlinear functions of the lengths: scaling all lengths by $t$ multiplies an $m$-volume by $t^m$, while a calibrated price scales linearly, so areas and volumes are reconstructed geometric observables, not spectral points. Figure~\ref{fig:simplex} summarizes the construction, whose output is the intrinsic spatial metric $h_{\spec}$ of each simplex.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=1.0,
+  lab/.style={circle,draw,fill=white,inner sep=1.6pt,font=\small},
+  box/.style={draw,rounded corners=2pt,align=center,font=\small,inner sep=5pt},
+  arr/.style={-{Stealth[length=2.2mm]},thick}]
+\begin{scope}
+\node[lab] (a) at (0,0) {$0$};
+\node[lab] (b) at (2.4,-0.2) {$1$};
+\node[lab] (c) at (1.3,1.9) {$2$};
+\node[lab] (d) at (1.05,0.75) {$3$};
+\foreach \u/\v in {a/b,a/c,b/c,a/d,b/d,c/d}{\draw[densely dashed,gray] (\u)--(\v);}
+\node[font=\small,align=center] at (1.2,-1.0) {laboratories and\\ shared-bit resources $D_{ij}(2)$};
+\end{scope}
+\node[box] (p) at (5.4,0.6) {$l_{ij}=c_U\log_2F_U\big(D_{ij}(2)\big)$\\[3pt] $G_{ij}=\tfrac12\big(l_{0i}^2+l_{0j}^2-l_{ij}^2\big)$};
+\draw[arr] (2.9,0.6) -- (p.west);
+\begin{scope}[shift={(8.2,-0.2)}]
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.5,-0.25);
+\coordinate (C) at (1.35,2.0);
+\coordinate (D) at (1.6,0.75);
+\fill[blue!8] (A)--(B)--(C)--cycle;
+\draw[thick] (A)--(B)--(C)--cycle;
+\draw[thick] (A)--(D) (C)--(D);
+\draw[thick,dashed] (B)--(D);
+\node[font=\scriptsize] at (0.55,0.95) {$l_{02}$};
+\node[font=\scriptsize] at (1.25,-0.38) {$l_{01}$};
+\draw[gray] ($(C)!0.22!(A)$) arc[start angle=233,end angle=290,radius=0.42];
+\node[font=\scriptsize] at (1.35,1.45) {$\theta_e$};
+\node[font=\small,align=center] at (1.25,-1.0) {Euclidean simplex: volume,\\ areas $a_f$, angles $\theta_e$};
+\end{scope}
+\draw[arr] (p.east) -- (8.1,0.6);
+\end{tikzpicture}
+\caption{Reconstruction of intrinsic simplex geometry. Each pair of laboratories $i,j$ is assigned the calibrated length $l_{ij}=c_U\log_2F_U(D_{ij}(2))$ of a coherently shared bit under a genuine regional spectral point $F_U$. The Gram matrix $G_{ij}=\frac12(l_{0i}^2+l_{0j}^2-l_{ij}^2)$ determines the simplex up to isometry, and with it volumes, face areas $a_f$ and dihedral angles $\theta_e$, which are nonlinear functions of the prices.}
+\label{fig:simplex}
+\end{figure}
+
+Reconstruction gives an intrinsic geometry of relationships, but whether this geometry is the one that governs the propagation of matter, and how it behaves in a continuum, are further physical questions. Since every Euclidean configuration admits a spectral representation (Section~\ref{sec:curvature}), writing an already given metric in spectral form is not a derivation of physical geometry, because the prices must come from the physical processes of the system.
+
+\subsection{Regional geometry}\label{sec:atlas}
+
+A curved space is not one Euclidean configuration, and one spectral point need not price every resource of a large system. Each region $U$ therefore carries its own genuine point $F_U$ and calibration $c_U$, and overlapping regions must agree. Comparing $U$ with a larger region $V$ needs care, because padding a tensor on $U$ with trivial factors on $V\setminus U$ gives a map $\iota$ that preserves products and restrictions but not direct sums, since $\iota(1\oplus_U1)=D_U(2)$ while $\iota(1)\oplus_V\iota(1)=D_V(2)$. A point on $V$ restricts to a genuine point on $U$ only after a power normalization,
+\begin{equation}\label{eq:normalization}
+e_{UV}=\log_2F_V\big(D_U(2)\big),\qquad
+F_U(T)=F_V(\iota T)^{1/e_{UV}},\qquad
+c_U=c_V\,e_{UV}.
+\end{equation}
+
+\begin{theorem}[Regional normalization]\label{thm:normalization}
+If $e_{UV}>0$, then $F_U$ is a genuine point on $U$, and $c_U\log_2F_U(T)=c_V\log_2F_V(\iota T)$ for every nonzero $T$ on $U$. For $W\subset U\subset V$ the exponents compose, $e_{WV}=e_{WU}\,e_{UV}$.
+\end{theorem}
+
+The proof (Appendix~\ref{app:spectral}) restores additivity with a type decomposition of $(A\oplus B)^{\otimes n}$, following the normalization argument of \citet{EG2026}. The rescaled point prices resources on $U$ in the currency of $U$, and the calibration changes inversely, so that every resource supported on $U$ has the same physical length whether computed in $U$ or in $V$. On a connected family of overlapping regions, calibrations with $c_U=c_Ve_{UV}$ exist exactly when the product of factors around every closed cycle of regions is one, leaving a single global unit.
+
+Regions can agree at three levels of increasing strength, the weakest being agreement of the pair lengths on shared faces, which is enough to glue the local simplices into a piecewise flat length space with additive volume. Agreement of the normalized points on every resource in an overlap is stronger. A single spectral point for resources spread over many regions is stronger still, and it generally fails: a connected strip of cells built from shared communication buses has genuine local charts that agree on their shared edges, yet its global network prices violate a necessary four-point inequality of every genuine point (Appendix~\ref{app:spectral}). The intrinsic geometry of a system of relationships is therefore a local, glued structure, not a single global table of prices.
+
+\subsection{Selection by exchange and an obstruction from curvature}\label{sec:selection}
+A physical conversion rule can select the prices entering a chart. Suppose the physical preorder extends local restriction, satisfies the hypotheses of asymptotic spectral duality and excludes asymptotic arbitrage, $2\not\lesssim 1$. An empty spectrum would make the inequality $F(2)\leq F(1)$ vacuously true for every spectral point. Duality would then imply $2\lesssim 1$. Thus a normalized point exists, and each such point has $F(2)=2>1=F(1)$. Adding admissible conversions restricts the spectrum to points monotone under those conversions. Take the coherent shared bit on all terminals as unit currency. If preparing $n$ copies of a probe costs $nr+o(n)$ currency bits, and distillation returns $nr+o(n)$ bits, monotonicity in the two directions forces $\log_2 F(\text{probe})=r$ for every surviving point $F$. The calibrated prices therefore agree on the shared-label probes and the semiring they generate. Extending this agreement to other resources requires conversion data for those resources.
+
+There is an exact transport example. Give each edge $e$ an independently achievable ideal Bell-pair rate $1/\tau_e$, free local operations and classical communication, and charge the sum of active edge times. Every cut separating two terminals must carry one ebit per delivered pair. The cut bounds and max-flow/min-cut duality bound the cost below by the shortest path with weights $\tau_e$. Generating elementary pairs along such a path and swapping at the intermediate sites attains the bound. The cost measures total edge use. Identifying it with a signal arrival time in a Hamiltonian system is an additional experiment (Section~\ref{sec:bcc-dynamics}).
+
+\begin{proposition}[Positive curvature obstructs a global price assignment]\label{prop:geodesic-defect}
+At a point of a smooth Riemannian manifold, let $u,v$ be orthonormal and set $K=\sec(u,v)$, with positive curvature on a sphere. Place $A,B,C,D$ at the exponential images of $ru,rv,-ru,-rv$, respectively. For sufficiently small $r$, the sum of squared geodesic diagonals minus the sum of squared sides is
+\begin{equation}\label{eq:curvature-price-defect}
+\Delta_4(r)=\tfrac43 K r^4+O(r^6).
+\end{equation}
+If $K>0$, one genuine spectral point cannot assign all six geodesic distances.
+\end{proposition}
+\begin{proof}
+Each diagonal has length $2r$ inside a convex normal neighbourhood. For perpendicular unit vectors $u,v$, the normal-coordinate expansion gives
+$d(\exp_p ru,\exp_p rv)^2=2r^2-\tfrac13K r^4+O(r^5)$. The sum over the four sides is smooth and even in $r$, since changing its sign permutes the points. Its fifth-order term cancels. Subtracting from $8r^2$ gives~\eqref{eq:curvature-price-defect}, whereas every genuine point satisfies $\Delta_4\leq0$ by~\eqref{eq:four-point}.
+\end{proof}
+A sufficiently small geodesic simplex of bounded shape still has a positive Euclidean edge Gram matrix: the leading eigenvalues are of order $r^2$ and their perturbations of order $r^4$. Its edge data thus admit a Euclidean spectral realization \citep{EG2026}. Positive curvature gives a quantitative reason to glue local charts. Realizing their prices by a prescribed set of physical operations remains a separate condition.
+\section{Relational localization and spacetime structure}\label{sec:modular}
+
+Intrinsic geometry describes how relationships are arranged, but the same relationships have a second kind of structure, which concerns change and localization: which interventions can affect which observables, and how the observables accessible in a region are organized by a reference state. This section develops both and shows how far they lead toward relativistic spacetime structure.
+
+\subsection{Influence and causal order}
+
+If two laboratories share an entangled state, no operation in one changes the statistics of the other, so correlations alone transmit no signals and causal structure is a property of interventions. Describe a physical process from a family of inputs to an output $j$ in the Heisenberg picture by a normal unital completely positive map $T:\mathfrak B_j\to\mathfrak A$, which pulls back output observables to the input algebra. Let $\mathfrak A_i\subseteq\mathfrak A$ be the algebra accessible at an input site $i$, with admissible interventions the unitary conjugations $\operatorname{Ad}u$, $u\in\mathfrak A_i$.
+
+\begin{theorem}[No-influence criterion]\label{thm:influence}
+No intervention at $i$ changes any output expectation at $j$, for any normal input state, if and only if
+\begin{equation}\label{eq:noinfluence}
+T(\mathfrak B_j)\subseteq\mathfrak A_i'\cap\mathfrak A .
+\end{equation}
+Equivalently, every faithful divergence between the intervened and unintervened outputs vanishes on a separating family of input states.
+\end{theorem}
+
+Absence of influence means $u^*T(b)u=T(b)$ for every unitary $u\in\mathfrak A_i$, and unitaries span $\mathfrak A_i$. When $\mathfrak A_i$ is a tensor factor, condition~\eqref{eq:noinfluence} says that the process is unchanged when input $i$ is replaced by a maximally mixed state, which is the familiar Choi-state form of the criterion. The commutant form also applies to the type III local algebras of quantum field theory, for which no erasure channel onto the commutant need exist. The criterion depends on the declared interventions: if only gauge-invariant operations are admissible, it becomes $T(\mathfrak B_j)\subseteq(\mathfrak A_i^G)'\cap\mathfrak A$, and a local charge cannot be changed by neutral operations at the same site alone.
+
+Influence between events defines a causal order once two further physical inputs are given. The first is a grading of events, which provides the arrow of time and excludes cycles. The second is a relay condition, which states when a chain of influences $p\to x_1\to\cdots\to x_k\to q$ is realized as one influence from $p$ to $q$. Direct influence is not transitive, since two consecutive controlled-NOT gates transmit nothing from the first input to the final output, so relayed reachability is the appropriate order. The relay condition must be global, because pairwise relays need not compose. Suppose a control prepared before the protocol disables exactly one of three successive binary channels. Every pair of consecutive links can then be enabled by a suitable setting, yet no setting transmits through the whole chain. All links of a chain must therefore be realized within one compatible protocol, and every witnessed prefix of the chain must extend across its next link with its background and earlier controls unchanged and a nonzero contrast on its carrier. With a strict grading, relayed reachability is a partial order whether or not such schedules exist, and prefix extension is what identifies it with implemented signalling. Regions then carry the algebras generated by the pulled-back observables of retained processes, and for retained unitary processes two such algebras commute exactly when neither region influences the other. Locality is a consequence of the causal order rather than a separate axiom. The order does not by itself give a manifold: a locally finite order is never a manifold of positive dimension in its own interval topology, since in a Hausdorff topology every point of a finite open interval is isolated. Even a continuum order determines at most a conformal class, because $\Omega^2g$ has the causal relations of $g$ \citep{Minguzzi2019}.
+
+\subsection{Modular organization of accessible observables}
+
+Let $\cM$ be the von Neumann algebra of observables accessible in a region and $\Omega$ a reference vector that is cyclic and separating for it. The Tomita operator is the closure of $x\Omega\mapsto x^*\Omega$, and its polar decomposition
+\begin{equation}\label{eq:tomita}
+S=J\Delta^{1/2}
+\end{equation}
+defines the modular operator $\Delta\ge0$ and the antiunitary modular conjugation $J$. Then $\Delta^{it}\cM\Delta^{-it}=\cM$, $J\cM J=\cM'$, and the reference state satisfies the KMS condition with respect to the modular flow $\sigma_t(x)=\Delta^{it}x\Delta^{-it}$ \citep{BratteliRobinson1987}. For a finite system in a faithful state $\rho$ the modular flow is $x\mapsto\rho^{it}x\rho^{-it}$, generated by $K=-\log\rho$, and the state is thermal at unit temperature for this dynamics. The modular flow is the state's own description of how the observables of the region are organized.
+
+In relativistic quantum field theory this organization is geometric: for the vacuum and the algebra of a Rindler wedge, the modular flow is the group of Lorentz boosts preserving the wedge, with rapidity $-2\pi t$ \citep{BisognanoWichmann1975,BisognanoWichmann1976}, and restricted to a wedge the vacuum is thermal with respect to boosts. For a causal diamond $D$ with tips separated by proper time $2\ell$ in the vacuum of a conformal field theory, the modular flow acts geometrically through the future-directed conformal Killing field
+\begin{equation}\label{eq:zeta}
+\zeta_D=\frac{\ell^2-t^2-r^2}{2\ell}\,\partial_t-\frac{t\,x^i}{\ell}\,\partial_i ,
+\end{equation}
+which fixes the tips and the edge of the diamond \citep{HislopLongo1982,BrunettiGuidoLongo1993,CasiniHuertaMyers2011}. The field and the modular flow must be kept apart, because the normalized field $\zeta_D$ corresponds to the modular Hamiltonian $K=-\log\Delta$ divided by $2\pi$, while the modular flow $\sigma_t=\operatorname{Ad}\Delta^{it}$ moves points of the diamond with velocity $-2\pi\zeta_D$, toward the past for $t>0$, just as the wedge boosts above have rapidity $-2\pi t$. On the central ball $B$ of radius $\ell$ the field $\zeta_D$ is normal to the ball, with lapse
+\begin{equation}\label{eq:lapse}
+w_B(r)=\frac{\ell^2-r^2}{2\ell}
+\end{equation}
+(Figure~\ref{fig:diamond}). The lapse vanishes on the edge and has outward normal derivative $-1$ there, which fixes the factor $2\pi$ relating $\zeta_D$ to the modular flow, the KMS temperature $1/(2\pi)$ of the edge, and the same function reappears in Section~\ref{sec:curvature} as a purely geometric object.
+
+\begin{figure}[!h]
+\centering
+\begin{tikzpicture}[font=\small]
+\begin{scope}[scale=1.35]
+\coordinate (T) at (0,1.5);
+\coordinate (Bt) at (0,-1.5);
+\coordinate (L) at (-1.5,0);
+\coordinate (R) at (1.5,0);
+\fill[blue!6] (T)--(R)--(Bt)--(L)--cycle;
+\draw[thick] (T)--(R)--(Bt)--(L)--cycle;
+\draw[very thick,blue!60!black] (L)--(R);
+\node[below] at (0.75,0) {$B$};
+\fill (T) circle (1.2pt) node[above] {$q$};
+\fill (Bt) circle (1.2pt) node[below] {$p$};
+\foreach \x in {-1.0,-0.55,0,0.55,1.0}{
+  \draw[gray,-{Stealth[length=1.6mm]}] (Bt) .. controls (\x*1.05,-0.55) and (\x*1.05,0.55) .. (T);
+}
+\draw[|-|] (0,-1.85) -- (1.5,-1.85) node[midway,below] {$\ell$};
+\node at (-1.6,1.25) {$D$};
+\draw[->] (-2.1,-1.5) -- (-2.1,-0.9) node[above] {$t$};
+\draw[->] (-2.1,-1.5) -- (-1.5,-1.5) node[right] {$r$};
+\end{scope}
+\begin{scope}[shift={(4.6,-1.6)},xscale=1.5,yscale=2.1]
+\draw[->] (-1.25,0) -- (1.35,0) node[right] {$r$};
+\draw[->] (0,0) -- (0,0.72) node[above] {$w_B$};
+\draw[thick,blue!60!black,domain=-1:1,samples=60] plot (\x,{(1-\x*\x)/2});
+\node[below] at (1,0) {$\ell$};
+\node[below] at (-1,0) {$-\ell$};
+\draw[dashed] (0,0.5) -- (-0.1,0.5) node[left] {$\ell/2$};
+\draw[red!60!black,thick] (0.72,0.28) -- (1.28,-0.28);
+\node[red!60!black,right] at (1.0,0.32) {slope $-1$};
+\node at (0.05,-0.28) {$w_B(r)=\dfrac{\ell^2-r^2}{2\ell}$};
+\end{scope}
+\end{tikzpicture}
+\caption{A causal diamond $D$ with central ball $B$ of radius $\ell$. Left: integral curves of the future-directed field $\zeta_D$, along which the modular flow of a conformal vacuum moves points with velocity $-2\pi\zeta_D$. They fix the tips and the edge $r=\ell$. Right: on the central ball $\zeta_D$ has the quadratic lapse $w_B(r)=(\ell^2-r^2)/(2\ell)$, which vanishes on the edge with slope $-1$. The same function governs the first-order deformation of the ball (Theorem~\ref{thm:response}).}
+\label{fig:diamond}
+\end{figure}
+
+\subsection{Translations from the positions of algebras}
+
+The converse question is whether the relative position of accessible algebras, with no geometry given, produces spacetime symmetry. The basic result, due to \citet{Wiesbrock1993} and \citet{ArakiZsido2005}, concerns one algebra inside another.
+
+\begin{theorem}[Half-sided modular inclusions]\label{thm:hsm}
+Let $\cN\subset\cM$ be von Neumann algebras with a common cyclic and separating vector $\Omega$, and suppose
+\begin{equation}\label{eq:hsm}
+\Delta_\cM^{it}\,\cN\,\Delta_\cM^{-it}\subseteq\cN\qquad\text{for all }t\le0 .
+\end{equation}
+Then $\frac1{2\pi}(\log\Delta_\cN-\log\Delta_\cM)$, defined on the intersection of the domains, is essentially self-adjoint with nonnegative closure $P$. The unitary group $U(a)=e^{iaP}$ fixes $\Omega$ and satisfies
+\begin{equation}\label{eq:affine}
+\Delta_\cM^{it}U(a)\Delta_\cM^{-it}=U(e^{-2\pi t}a),\qquad J_\cM U(a)J_\cM=U(-a),\qquad \cN=U(1)\,\cM\,U(-1).
+\end{equation}
+\end{theorem}
+
+The modular groups of two nested algebras thus generate the affine group $x\mapsto e^{-2\pi t}x+a$ of a line, with positive translation generator. Positivity of energy along a light ray, which Borchers' theorem derives from a positive translation group \citep{Borchers1992,Borchers1995}, here follows from the relative position of two algebras. Conversely, if an operational translation $T(a)$ with positive generator compresses $\cM$ into itself and $\cN=T(1)\cM T(-1)$, then the inclusion is half-sided and its modular translations coincide with $T$, since both satisfy $\Delta_\cM^{-it}\Delta_\cN^{it}=U(e^{2\pi t}-1)$.
+
+\subsection{Operational and modular localization}
+
+A light ray needs more than translations to have bounded regions, and for chiral theories the following result identifies exactly when the algebras generated by operations agree with those reconstructed from modular data.
+
+\begin{theorem}[Operational--modular equivalence on a light ray]\label{thm:chiral}
+Let an operational null ray carry an isotone, local net $I\mapsto\cA_{\mathrm{op}}(I)$ on intervals and half-lines. Suppose the operational translations are implemented by unitaries $T(a)$ that fix $\Omega$ and have positive generator, and that $\Omega$ is cyclic for each bounded-interval algebra. Put $\cM=\cA_{\mathrm{op}}((0,\infty))$ and $\cN=\cA_{\mathrm{op}}((1,\infty))$. Then $(\cN\subset\cM,\Omega)$ is a half-sided modular inclusion with cyclic relative commutant, and the following are equivalent:
+\begin{enumerate}
+\item For all $a<b$, $\cA_{\mathrm{op}}((a,b))=\cA_{\mathrm{op}}((a,\infty))\cap\cA_{\mathrm{op}}((b,\infty))'$ (interval completeness).
+\item $\cA_{\mathrm{op}}$ coincides on all intervals with the net reconstructed from $(\cN\subset\cM,\Omega)$ alone.
+\end{enumerate}
+In that case $\cA_{\mathrm{op}}$ extends uniquely to a strongly additive M\"obius-covariant net, its M\"obius symmetry is generated by modular groups, and the modular flow $\operatorname{Ad}\Delta^{it}$ of each interval $(a,b)$ acts geometrically, moving points with velocity $-2\pi\,\frac{(x-a)(b-x)}{b-a}$.
+\end{theorem}
+
+The sign follows the convention of~\eqref{eq:affine}, since as $b\to\infty$ the velocity tends to $-2\pi(x-a)$, the dilation $x\mapsto a+e^{-2\pi t}(x-a)$ of the half-line, and the future-directed field $\frac{(x-a)(b-x)}{b-a}\,\partial_x$ is the interval analogue of $\zeta_D$.
+
+The reconstruction from a standard half-sided inclusion is due to \citet{GuidoLongoWiesbrock1998}, and the geometric modular action of M\"obius-covariant nets to \citet{BrunettiGuidoLongo1993}. The theorem reduces the agreement between inner operational generation and outer modular construction to one testable condition, every other hypothesis being an operational or state property. The condition can fail: there are M\"obius-covariant nets that are not strongly additive, for which the modular reconstruction yields a strictly larger dual net (Appendix~\ref{app:modular}). Two null directions of a $1{+}1$ dimensional theory combine the chiral flows into the diamond field~\eqref{eq:zeta}, so in one spatial dimension operational intervals become causal diamonds with geometric modular action.
+
+When the accessible observables are the gauge-invariant part of a charged field algebra, two modular constructions are available: twisted commutants of the field algebras followed by fixed points, and ordinary commutants of the separately neutral algebras. They agree exactly when charge transport between the two components of the causal complement of a region is generated by neutral operators (Theorem~\ref{thm:transporter}). This holds in conformal $1{+}1$ dimensional models whose neutral chiral subnets are strongly additive, because the two components meet at the conformal point at infinity, and fails in massive models with split wedges \citep{Muger1998}.
+
+\subsection{Beyond one dimension}
+
+Two independent light rays require two half-sided structures with commuting translations and a joint spectrum condition. In $1{+}1$ dimensions this is enough, since the positive quadrant of two null translations is linearly equivalent to the forward light cone. In three or more dimensions independent structures produce the wrong cone, because the joint spectrum of $d\ge3$ independent positive translations is the orthant $\mathbb R_+^d$, whose flat boundary faces make it inequivalent to a Lorentz cone, so additional relations between modular data are needed (Appendix~\ref{app:modular}). Higher-dimensional modular reconstruction theorems either assume a net already indexed by the wedges of Minkowski space \citep{BuchholzDreyerFlorigSummers2000} or impose algebraic axioms that encode wedge or absolute geometry on the modular group \citep{SummersWhite2003}. Even Poincar\'e covariance with positive energy does not by itself make wedge modular groups act as boosts, because a net may carry a second covariant representation that violates the Bisognano--Wichmann property \citep{BrunettiGuidoLongo1993,Morinelli2018}. How the accessible algebras of a physical relational system acquire relativistic modular localization in more than one spatial dimension has not been derived and is assumed in Postulate~\ref{post:modular}.
+
+\subsection{Physical covariance of intrinsic geometry}
+
+When a region has both an intrinsic geometry and a modular description, the two should describe the same space. The following result shows that a common symmetry is enough to force this.
+
+\begin{theorem}[Spectral--modular metric compatibility]\label{thm:compat}
+Let $d$ be a metric on $\mathbb R^n$ that induces the usual topology, is invariant under translations and rotations (or under translations and reflection for $n=1$), and is a length metric. Then $d(x,y)=c_*|x-y|$ for a constant $c_*>0$. Consequently, if a calibrated regional resource geometry defines such a metric on a section carrying the modularly reconstructed Euclidean group, and the physical price selection is covariant under that group, then
+\begin{equation}\label{eq:compat}
+h_{\spec}=c_*^2\,g_{\mathrm{mod}}\big|_\Sigma
+\end{equation}
+with a single calibration constant.
+\end{theorem}
+
+\begin{proof}
+Invariance gives $d(x,y)=f(|x-y|)$ with $f$ subadditive, continuous and positive away from zero. For a subadditive function $\lim_{h\downarrow0}f(h)/h=\sup_{r>0}f(r)/r=:c_*$. Fine partitions of any curve show that its $d$-length is at least $c_*$ times its Euclidean length. If $c_*=\infty$, every nonconstant curve has infinite length, contradicting the length property. If $c_*<\infty$, straight segments have $d$-length $c_*|x-y|$, and the length property gives $d=c_*|x-y|$.
+\end{proof}
+
+Both hypotheses are needed, since the snowflake metric $\sqrt{|x-y|}$ is invariant and even isometrically embeddable in Hilbert space but not a length metric. A tariff $|\varphi(x)-\varphi(y)|$ with nonlinear $\varphi$ is a length metric on a line but not invariant, which is how an inhomogeneous price convention selects a different geometry for the same process. Because the constant $c_*$ is fixed once for the whole section, no position- or direction-dependent fitting enters~\eqref{eq:compat}.
+
+The covariance required here is regional: the symmetry acts on regions and their resource evaluations together. It cannot be strengthened to invariance of every resource under the modular flow at fixed parties. If the modular unitaries $e^{itH}$, $H=\log\rho$, of a finite bipartite system mapped every product vector to a product vector, then $H$ would be a sum of local terms and $\rho=\rho_A\otimes\rho_B$ (Appendix~\ref{app:modular}). For a correlated thermal state such as $\rho\propto e^{\beta Z\otimes Z}$ the modular flow maps $|{+}{+}\rangle$ to an entangled vector for generic $t$, so a genuine spectral point, the flattening rank, changes along the flow. Physical covariance must therefore relate regional charts that move with the symmetry, which is the form stated in Postulate~\ref{post:modular}.
+
+\subsection{What the spectral condition fixes about the cone}\label{sec:cone-selection}
+Suppose calibrated pair prices on a translation space have the form $d(x,y)=N(x-y)$ for a norm $N$ and satisfy the genuine four-point inequality~\eqref{eq:four-point}. Applying the inequality to $0,x,x+y,y$ gives $N(x+y)^2+N(x-y)^2\leq2N(x)^2+2N(y)^2$. Applying it to $x,y,-x,-y$ gives the reverse inequality. Polarization therefore makes $N^2$ a positive quadratic form. This argument requires no prior rotational symmetry. Given a clock and the independent physical assumption that reachability is $t\geq N(x)/c$, this form gives a Lorentz cone after a linear change of spatial coordinates.
+
+One can see precisely how the conclusion fails for irreversible prices. If the operational norm is the maximum of two inner-product norms, its square is quadratic exactly when one form dominates the other in every direction. If the forms cross, each wins on an open set. A single quadratic polynomial agreeing with one of them on such a set agrees everywhere, which contradicts agreement with the other on its open set. This proves the criterion for a two-form envelope. Additional spectral points can change the envelope.
+
+Cone shape alone leaves the modular operators unspecified. For cuts of a null plane sampled on finitely many rays, an operator valuation $K(s\vee t)+K(s\wedge t)=K(s)+K(t)$, with componentwise maximum and minimum, entails $K(s)-K(0)=\sum_j[K(s_j e_j)-K(0)]$ for nonnegative cut heights by repeated gluing. This identifies an algebraic role for Markov gluing. In a relativistic vacuum the null-plane modular Hamiltonians have a local stress-tensor representation \citep{CasiniTesteTorroba2017}. Deriving the corresponding mixed commutators, positive generators, domain control and modular intersections from microscopic region algebras remains necessary for higher-dimensional modular localization.
+\section{Curvature and geometric deformation}\label{sec:curvature}
+
+The intrinsic geometry of Section~\ref{sec:geometry} assigns shapes to groups of laboratories. How these shapes fit together across a region is its curvature, and how the geometry of a region responds when the relationships change is its deformation. This section derives both from the reconstructed metric, without any equilibrium hypothesis, and shows that the deformation of a ball is governed by the same lapse $w_B$ that appeared in its modular flow.
+
+\subsection{Regge curvature}
+
+Glue nondegenerate Euclidean tetrahedra along matching faces into a three-dimensional simplicial complex $K$. Each tetrahedron is flat, so curvature is concentrated on the edges, the codimension-two \emph{hinges}. Around an interior edge $e$ the tetrahedra meet with interior dihedral angles $\theta_{e\sigma}$, which add up to $2\pi$ in flat space. The \emph{deficit angle}
+\begin{equation}\label{eq:deficit}
+\epsilon_e=2\pi-\sum_{\sigma\supset e}\theta_{e\sigma}
+\end{equation}
+is the rotation acquired by a vector carried around the edge (Figure~\ref{fig:hinge}). At a boundary edge the corresponding bending is $\psi_e=\pi-\sum_{\sigma\supset e}\theta_{e\sigma}$. The total curvature is Regge's sum $\sum_{e\,\mathrm{int}}l_e\epsilon_e$ \citep{Regge1961}, which approximates half the integral of the scalar curvature, $\frac12\int R\,\dd V$, under controlled refinement \citep{CheegerMullerSchrader1984} (see~\eqref{eq:qcurv-limit} below).
+
+\begin{figure}[!h]
+\centering
+\begin{tikzpicture}[scale=1.0,font=\small]
+\begin{scope}
+\coordinate (O) at (0,0);
+\foreach \a in {0,72,144,216,288}{
+  \draw[thick] (O) -- (\a:1.6);
+}
+\foreach \a/\b in {0/72,72/144,144/216,216/288,288/360}{
+  \draw[thin] (\a:1.6) -- (\b:1.6);
+}
+\fill (O) circle (1.6pt);
+\node[below left] at (O) {$e$};
+\draw[gray] (0:0.55) arc[start angle=0,end angle=72,radius=0.55];
+\node at (36:0.82) {$\theta_{e\sigma}$};
+\node[align=center] at (0,-2.2) {flat: $\sum_\sigma\theta_{e\sigma}=2\pi$};
+\end{scope}
+\begin{scope}[shift={(5.2,0)}]
+\coordinate (O) at (0,0);
+\def\t{64}
+\pgfmathsetmacro{\start}{90+0.5*(360-5*\t)}
+\foreach \k in {0,...,5}{
+  \draw[thick] (O) -- ({\start+\k*\t}:1.6);
+}
+\foreach \k in {0,...,4}{
+  \draw[thin] ({\start+\k*\t}:1.6) -- ({\start+(\k+1)*\t}:1.6);
+}
+\fill[red!12] (O) -- ({\start-(360-5*\t)}:1.6) arc[start angle={\start-(360-5*\t)},end angle=\start,radius=1.6] -- cycle;
+\draw[red!70!black,thick,-{Stealth[length=2mm]}] ({\start-(360-5*\t)}:1.05) arc[start angle={\start-(360-5*\t)},end angle=\start,radius=1.05];
+\node[red!60!black] at (90:1.95) {$\epsilon_e$};
+\fill (O) circle (1.6pt);
+\node[below left] at (O) {$e$};
+\node[align=center] at (0,-2.2) {curved: $\epsilon_e=2\pi-\sum_\sigma\theta_{e\sigma}>0$};
+\end{scope}
+\end{tikzpicture}
+\caption{Regge curvature around an interior hinge. Left: tetrahedra, shown in a cross-section transverse to the edge $e$, meet around $e$ with interior dihedral angles $\theta_{e\sigma}$. Right: if the angles do not add up to $2\pi$, the missing wedge is the deficit angle $\epsilon_e=2\pi-\sum_\sigma\theta_{e\sigma}$. The edge contributes $l_e\epsilon_e$ to the curvature, and the curvature measure $\Qcurv$ places weight $\epsilon_e$ per unit length along $e$.}
+\label{fig:hinge}
+\end{figure}
+
+\subsection{The intrinsic-volume identity}
+
+Curvature can also be expressed through intrinsic volumes $V_j$, which for a convex body $P\subset\mathbb R^d$ are defined by the Steiner formula
+\begin{equation}\label{eq:steiner}
+\mathrm{Vol}_d(P+tB)=\sum_{j=0}^d\kappa_{d-j}V_j(P)\,t^{d-j}
+\end{equation}
+where $B$ is the unit ball and $\kappa_k$ the volume of the unit $k$-ball. Near a codimension-two face $h$ of a simplex the outward normals fill a planar wedge of opening $\pi-\theta_h$, so $V_{d-2}(\sigma)=\frac1{2\pi}\sum_hv_h(\pi-\theta_{h\sigma})$, where $v_h$ is the $(d-2)$-volume of $h$. For a finite pure simplicial $d$-complex with matching Euclidean simplices define
+\begin{equation}\label{eq:alternating}
+\mathcal V_{d-2}(K)=\sum_{k=d-2}^d(-1)^{d-k}\sum_{\sigma^k\in K}V_{d-2}(\sigma^k).
+\end{equation}
+
+\begin{theorem}[Intrinsic-volume curvature identity]\label{thm:euler-link}
+For every such complex,
+\begin{equation}\label{eq:euler-link}
+2\pi\,\mathcal V_{d-2}(K)=\sum_h v_h\Big[2\pi-\pi\,\chi(\mathrm{lk}\,h)-\sum_{\sigma\supset h}\theta_{h\sigma}\Big],
+\end{equation}
+where $\chi(\mathrm{lk}\,h)$ is the Euler characteristic of the link graph of the hinge $h$.
+\end{theorem}
+
+\begin{proof}
+Let $h$ lie in $t_h$ top simplices and $f_h$ facets. The top simplices contribute $v_h(t_h\pi-\sum_\sigma\theta_{h\sigma})/(2\pi)$ to $\mathcal V_{d-2}$. In a facet, $h$ has codimension one and $V_{d-2}$ is half the boundary volume, so each facet contributes $-v_h/2$. The hinge contributes $+v_h$. The link graph has $f_h$ vertices and $t_h$ edges, so $\chi(\mathrm{lk}\,h)=f_h-t_h$. Multiplying by $2\pi$ and summing over hinges proves the identity.
+\end{proof}
+
+The identity uses only the intrinsic metrics of the simplices, with no orientation or ambient embedding. For a manifold with boundary, interior hinges have circle links ($\chi=0$) and boundary hinges interval links ($\chi=1$), and in three dimensions
+\begin{equation}\label{eq:regge-3d}
+2\pi\Big(\sum_TV_1(T)-\sum_fV_1(f)+\sum_el_e\Big)
+=\sum_{e\in\mathrm{int}}l_e\epsilon_e+\sum_{e\subset\partial K}l_e\psi_e .
+\end{equation}
+Subtracting the independently measured boundary bending leaves the interior Regge curvature,
+\begin{equation}\label{eq:regge-interior}
+\boxed{\;2\pi\Big(\sum_TV_1(T)-\sum_fV_1(f)+\sum_el_e\Big)-\sum_{e\subset\partial K}l_e\psi_e=\sum_{e\in\mathrm{int}}l_e\epsilon_e .\;}
+\end{equation}
+The Euler characteristic matters: two tetrahedra that share only an edge have a link of two disjoint intervals, $\chi=2$, and treating that edge as an ordinary boundary edge would add a spurious $\pi v_h$. When all intrinsic volumes are computed from the metric reconstructed from pair evaluations, \eqref{eq:regge-interior} expresses the curvature of the relational geometry as a nonlinear function of genuine resource data.
+
+\subsection{Multipartite prices as intrinsic volumes}\label{sec:strong}
+
+A genuine point also prices labels shared by three or more parties, and in some resource systems these prices are themselves geometric. For a configuration $x_i\in\mathbb R^3$ the strongest such property is
+\begin{equation}\label{eq:V1-prices}
+c\,\log_2F\big(D_S(2)\big)=V_1(\conv S)\qquad\text{for every }S\subseteq V .
+\end{equation}
+Every finite Euclidean configuration admits genuine points with exactly these prices \citep[Thm.~1.1]{EG2026}, and if a whole Euclidean flat is embedded in a compatible spectral space, the prices are forced to have this form \citep[Thm.~5.3]{EG2026}. Kubota's projection formula explains why $V_1$ is the natural multipartite price: in three dimensions
+\begin{equation}\label{eq:mean-width}
+V_1(\conv S)=2\int_{S^2}W_{\mathbf n}(S)\,\frac{\dd\Omega}{4\pi},
+\end{equation}
+where $W_{\mathbf n}(S)$ is the length of the projection of $S$ onto the direction $\mathbf n$ \citep{LotzTropp2020}. For laboratories on a line with quantum links between neighbours, the cost of a coherent shared label among a subset is the accumulated link cost between its two extreme members, a one-dimensional width, and averaging such directional services isotropically would give~\eqref{eq:mean-width}. The one-dimensional statement is a theorem about ordered channels, while a physical three-dimensional mechanism implementing the projections and a compulsory isotropic average is not known.
+
+When~\eqref{eq:V1-prices} holds, the left side of~\eqref{eq:regge-3d} is literally an alternating sum of measured resource prices, so curvature is measured directly by resource costs. This direct spectral representation of the Regge functional is special to three dimensions, because for $d\ge4$ the intrinsic volume $V_{d-2}$ has degree $d-2$ in the lengths while prices are linear, and even in three dimensions it is not automatic. The star service of Section~\ref{sec:geometry} satisfies~\eqref{eq:V1-prices} on triangles, whose half perimeter $\xi(r_1+r_2+r_3)$ equals the three-party price, but not on tetrahedra.
+
+\begin{theorem}[Tetrahedral defect]\label{thm:tetra}
+Let $r_0,\dots,r_3>0$ and $\xi>0$, and suppose the lengths $l_{ij}=\xi(r_i+r_j)$ are the edges of a nondegenerate Euclidean tetrahedron $T$ with interior solid angles $\Omega_i$. Then
+\begin{equation}\label{eq:tetra}
+\boxed{\;\xi\sum_{i=0}^3r_i-V_1(T)=\frac{\xi}{2\pi}\sum_{i=0}^3r_i\,\Omega_i>0.\;}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The normal-cone formula gives $V_1(T)=\frac1{2\pi}\sum_{i<j}l_{ij}(\pi-\theta_{ij})$. Substituting $l_{ij}=\xi(r_i+r_j)$ and collecting terms by vertex gives $V_1(T)=\frac{\xi}{2\pi}\sum_ir_i\sum_{j\ne i}(\pi-\theta_{ij})$. The solid angle at a trihedral vertex is the spherical excess $\Omega_i=\sum_{j\ne i}\theta_{ij}-\pi$, so $\sum_{j\ne i}(\pi-\theta_{ij})=2\pi-\Omega_i$, which proves~\eqref{eq:tetra}.
+\end{proof}
+
+The measured four-party price of such a service exceeds the intrinsic volume of its own pair-reconstructed tetrahedron, while the pair-reconstructed metric, its volume and its curvature remain well defined. This is why the geometry of relationships is based on pair evaluations and metric reconstruction, with~\eqref{eq:V1-prices} as an additional property that particular compatible resource systems may possess.
+
+\subsection{Weighted curvature}
+
+To describe how curvature responds to changes of the relationships we need it as a measure. On a piecewise flat three-manifold define
+\begin{equation}\label{eq:qcurv}
+\Qcurv=\sum_{e\in\mathrm{int}}\epsilon_e\,\mathcal H^1|_e ,
+\end{equation}
+which spreads each interior deficit uniformly along its edge. Its limit is not controlled by bounded simplex shapes alone, because the convergence theorem of \citet{CheegerMullerSchrader1984} applies to piecewise flat approximations of a fixed smooth Riemannian metric, such as geodesic or secant triangulations whose edge lengths are the distances of that metric, with mesh tending to zero and fatness of the simplices bounded below uniformly. For such a refinement the curvature measures converge weakly,
+\begin{equation}\label{eq:qcurv-limit}
+\dd\Qcurv\;\longrightarrow\;\tfrac12R^{(3)}\,\dd V ,
+\end{equation}
+with the scalar curvature of a round sphere positive. For a continuous weight $w$ define
+\begin{equation}\label{eq:sspec}
+\boxed{\;\Cspec[w]=\frac1{2\pi}\int_Bw\,\dd\Qcurv\;\longrightarrow\;\frac1{4\pi}\int_Bw\,R^{(3)}\,\dd V ,\;}
+\end{equation}
+which on the complex is $\frac1{2\pi}\sum_e\epsilon_e\int_ew\,\dd s$, with the measure restricted when a region cuts an edge. The convergence in~\eqref{eq:sspec} concerns values, whereas the gravitational argument also differentiates $\Cspec$, and value convergence does not justify exchanging a derivative with a refinement limit, as the example $a\sin(t/a^2)\to0$ with derivative $1/a$ at zero shows. Convergence of first variations is a separate hypothesis contained in Postulate~\ref{post:geometry}. The weighted curvature $\Cspec[w]$ is a geometric functional with dimensions of area, neither an entropy nor an action.
+
+\subsection{Deformation of a ball and the modular lapse}
+
+How does the geometry of a ball respond to a change of the relationships it contains? Let $U$ be a smooth bounded domain in a Riemannian $n$-manifold, $n\ge2$, with outward normal $\nu$ and mean curvature $H$. A deformation consists of a metric variation $\gamma$ and an independent normal displacement $f$ of the boundary, under which
+\begin{equation}\label{eq:AV}
+\delta A=\frac12\int_{\partial U}\operatorname{tr}_{\partial U}\gamma+\int_{\partial U}Hf,\qquad
+\delta V=\frac12\int_U\operatorname{tr}\gamma+\int_{\partial U}f .
+\end{equation}
+The scalar curvature changes by $DR_h[\gamma]=\nabla^i\nabla^j\gamma_{ij}-\Delta\operatorname{tr}\gamma-\Ric^{ij}\gamma_{ij}$, whose formal adjoint is
+\begin{equation}\label{eq:DR}
+DR_h^*w=\Hess w-h\,\Delta w-w\Ric .
+\end{equation}
+
+\begin{theorem}[Weighted geometric response]\label{thm:response}
+For a fixed function $w$ and a constant $\chi$, the identity
+\begin{equation}\label{eq:response}
+\delta A-\chi\,\delta V=-\frac12\int_U w\,DR_h[\gamma]\,\dd V
+\end{equation}
+holds for every metric variation $\gamma$ and boundary displacement $f$ if and only if
+\begin{equation}\label{eq:bvp}
+DR_h^*w=\chi h,\qquad w|_{\partial U}=0,\qquad \partial_\nu w=-1,\qquad H=\chi .
+\end{equation}
+If $U\subset\mathbb R^n$ is bounded and connected, these conditions hold if and only if $U$ is a ball of some radius $\ell$, $w=w_B$ and $\chi=(n-1)/\ell$.
+\end{theorem}
+
+\begin{proof}
+Integrating $w\,DR_h[\gamma]$ by parts twice gives
+\[
+\int_U w\,DR_h[\gamma]=\int_U\gamma:DR_h^*w+\int_{\partial U}\Big\{w\big[(\operatorname{div}\gamma)(\nu)-\partial_\nu\operatorname{tr}\gamma\big]-\gamma(\nu,\nabla w)+(\partial_\nu w)\operatorname{tr}\gamma\Big\}.
+\]
+If $w=0$ on the boundary then $\nabla w=(\partial_\nu w)\nu$ there and the boundary integrand reduces to $(\partial_\nu w)\operatorname{tr}_{\partial U}\gamma$. With $\partial_\nu w=-1$ and $DR_h^*w=\chi h$, comparison with~\eqref{eq:AV} leaves only $\int_{\partial U}(H-\chi)f$, which vanishes when $H=\chi$. Conversely, compactly supported $\gamma$ force the interior equation, and independent boundary data of $\gamma$ and $f$ force the boundary conditions. In flat space the trace of $DR^*w=\chi I$ gives $\Delta w=-n\chi/(n-1)$, hence $\Hess w=-\chi I/(n-1)$ and $w=C-\chi|x-x_0|^2/(2(n-1))$. Its zero set is one sphere, each compact component of $\partial U$ is open and closed in it, and connectedness makes $U$ the enclosed ball. The condition $\partial_\nu w=-1$ fixes $\chi=(n-1)/\ell$ and $w=w_B$.
+\end{proof}
+
+The weight singled out by this purely geometric problem is the modular lapse~\eqref{eq:lapse} of Section~\ref{sec:modular}. On a flat ball in three dimensions it satisfies
+\begin{equation}\label{eq:adjoint-lapse}
+\boxed{\;DR_h^*\,w_B=\frac2\ell\,h,\qquad w_B\big|_{\partial B}=0,\qquad \partial_\nu w_B=-1 .\;}
+\end{equation}
+Its two defining boundary properties have the same content in both settings: $w_B$ vanishes on the edge of the ball, and its normal derivative there is $-1$, which for the modular flow is the KMS normalization and for the geometry is the condition that makes boundary terms reproduce the area variation. The state-dependent dynamics of the observables of a diamond and the first-order deformation of its central ball are therefore weighted in the same way. The modular lapse is established in the causal-diamond literature \citep{HislopLongo1982,CasiniHuertaMyers2011,JacobsonVisser2019}, while the adjoint equation appears in the variational geometry of \citet{MiaoTam2008} and the flat rigidity statement is an elementary case of overdetermined boundary problems. QRT does not derive the physical applicability of the lapse but uses the coincidence to connect the modular and geometric descriptions of the same region.
+
+At a flat reference ball in three dimensions, the terms in which $\delta w$ or $\delta(\dd V)$ multiply $R=0$ vanish, so $\delta\Cspec[w_B]=\frac1{4\pi}\int_Bw_B\,\delta R^{(3)}\,\dd V$ and Theorem~\ref{thm:response} gives
+\begin{equation}\label{eq:weighted-variation}
+\boxed{\;\delta A-\frac2\ell\,\delta V=-\frac12\int_Bw_B\,\delta R^{(3)}\,\dd V=-2\pi\,\delta\Cspec[w_B].\;}
+\end{equation}
+The first equality is pure geometry, while the second uses the continuum and first-variation hypotheses for the curvature measure. At fixed volume,
+\begin{equation}\label{eq:fixed-volume}
+\delta A\big|_V=-2\pi\,\delta\Cspec[w_B],
+\end{equation}
+so positive curvature inside the ball reduces its area at fixed volume. Flatness is essential: a curved cylinder $[0,\pi/k]\times S^{n-1}(r_0)$ with $k^2=(n-2)/r_0^2$ and $w=\sin(kt)/k$ satisfies~\eqref{eq:bvp} with $\chi=0$ but is not a ball, and in one dimension $DR^*\equiv0$ (Appendix~\ref{app:gravity}). At a curved reference the omitted weight and volume terms must be restored by subtracting the reference curvature.
+
+\subsection{A hyperbolic reference ball}\label{sec:hyperbolic}
+The geometric calculation also gives a benchmark at nonzero background curvature. On a ball of radius $\ell$ in hyperbolic three-space of sectional curvature $-1/L_H^2$, define
+\begin{equation}
+ w(r)=L_H\,\frac{\cosh(\ell/L_H)-\cosh(r/L_H)}{\sinh(\ell/L_H)},\qquad
+ DR_h^*w=\frac{2}{L_H}\coth(\ell/L_H)\,h .
+\end{equation}
+Indeed $\Hess\cosh(r/L_H)=L_H^{-2}\cosh(r/L_H)h$ and $\Ric=-2h/L_H^2$. The boundary values are $w(\ell)=0$ and $w'(\ell)=-1$, and the flat limit recovers~\eqref{eq:lapse-intro}. At fixed volume, integration of the linearized scalar curvature against this weight gives $-2\,\delta A=\int_B w\,\delta R^{(3)}\,\dd V$ about the constant-curvature reference. Equivalently the varied integrand may use $R^{(3)}-R^{(3)}_0$, so variations of the measure or the weight multiply zero at the reference. A discrete check for one specified deformation gives ratios of the two sides of $0.9013$, $0.9711$ and $0.9925$ on three refined meshes. This tests that deformation family. Identifying the weight as the modular lapse of a particular microscopic interior region requires its state and algebra.
+\section{Statistical structure of quantum relationships}\label{sec:statistics}
+
+The geometry of a region changes when its relationships change, and so does its entropy. To compare the two we need the statistical structure of the relational system. Three things must be kept apart, namely the geometry that resource evaluations reconstruct, the counting that a physical trace assigns to an ensemble, and the entropy of a state relative to that trace. None of them determines the others: the states $\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle$ with different $p$ have the same tensor class, hence the same spectral data and the same reconstructed lengths, but different entanglement entropies, and a count of microstates does not fix the populations of an ensemble.
+
+\subsection{Entropy and constrained response}
+
+The physical trace, charges $Q_a$ and constraints of the relational system define its ensembles. Entropies are von Neumann entropies with natural logarithms and Boltzmann's constant set to one. On a finite-dimensional support a faithful reference state $\sigma$ has modular Hamiltonian $K_\sigma=-\log\sigma$, and for every traceless Hermitian perturbation $X$ supported there
+\begin{equation}\label{eq:first-law}
+\dd S_\sigma(X)=\Tr\big(K_\sigma X\big).
+\end{equation}
+This entanglement first law holds for every variation, so it is a response identity, not an equilibrium condition. Equilibrium is a statement about a particular entropy on a particular set of variations, and that set is physical: the variations that preserve the prepared or conserved charges, together with the comparison maps that identify states when the region changes. When the comparison moves, the first variation includes the change of the comparison and not only the change of the state.
+
+A region's statistical response is usually described through two physical reductions of the same state. One captures the degrees of freedom whose configuration determines the reconstructed geometry, and the other the remaining matter. We write $\Phi_\rG$ and $\Phi_\rM$ for the reductions, with faithful reduced references and modular Hamiltonians $K_\rG,K_\rM$, and $S_\rG,S_\rM$ for the reduced entropies, with upright labels that distinguish them from Newton's constant $G$. The two reductions are descriptions of one region specified by the physical system, and nothing requires them to be independent tensor factors. Let $\cC$ be the real span of the identity and the constrained charges, and $\cT=\cC^\perp$ the tangent space of variations that keep them fixed.
+
+\begin{theorem}[Complete tangent criterion]\label{thm:tangent}
+The sum $S_\rG+S_\rM$ is stationary on the full constraint tangent $\cT$ if and only if
+\begin{equation}\label{eq:tangent}
+\Phi_\rG^*(K_\rG)+\Phi_\rM^*(K_\rM)\in\cC .
+\end{equation}
+\end{theorem}
+
+By~\eqref{eq:first-law} the derivative of $S_\rG+S_\rM$ along $X$ is $\Tr\big((\Phi_\rG^*K_\rG+\Phi_\rM^*K_\rM)X\big)$, and a linear functional vanishes on $\cC^\perp$ exactly when its representative lies in $\cC$. If the criterion fails, the component of the left side orthogonal to $\cC$ is itself an admissible perturbation along which the entropy sum changes.
+
+\subsection{Common potentials}
+
+The simplest physical mechanism that satisfies the criterion is a set of potentials shared by the two descriptions, as the following proposition shows.
+
+\begin{proposition}[Common potentials]\label{prop:common}
+If the two descriptions are prepared in Gibbs states $\sigma_\rG\propto e^{-\sum_a\lambda_aQ_{\rG,a}}$ and $\sigma_\rM\propto e^{-\sum_a\lambda_aQ_{\rM,a}}$ with the same potentials $\lambda_a$, selected by the preparation independently of any area, then
+\begin{equation}\label{eq:common}
+K_\rG+K_\rM=\sum_a\lambda_a\big(Q_{\rG,a}+Q_{\rM,a}\big)+c\,I ,
+\end{equation}
+and every variation that fixes the total charges satisfies
+\begin{equation}\label{eq:compensation}
+\delta S_\rG+\delta S_\rM=0,\qquad \delta S_\rG=\sum_a\lambda_a\,\delta\langle Q_{\rG,a}\rangle .
+\end{equation}
+\end{proposition}
+
+This is equilibrium with respect to exchange of conserved charges, written in modular language. The geometric and matter descriptions compensate each other's entropy because they exchange the same charges at the same potentials.
+
+\subsection{Charge and area}
+
+Compensation alone does not involve area, so an area response requires a second, independent relation between a geometric charge and the reconstructed area. Suppose a physical charge $Q_\rG$ satisfies, on the relevant tangent,
+\begin{equation}\label{eq:charge-area}
+\delta\langle Q_\rG\rangle=\kappa\,\delta A,\qquad \delta S_\rG=\lambda\,\delta\langle Q_\rG\rangle .
+\end{equation}
+Then
+\begin{equation}\label{eq:eta}
+\delta S_\rG=\lambda\,\delta Q_\rG=\eta\,\delta A,\qquad \eta=\lambda\kappa .
+\end{equation}
+The first relation must come from an independent definition of the charge and an independent reconstruction of the area, never from a charge defined to be proportional to the desired area. When observables or comparison maps change with the geometry, both differentials include those changes. On a full tangent the operator form of~\eqref{eq:charge-area} is $Q_\rG-\kappa\widehat A\in\cC$, where $\widehat A$ represents the area differential at the reference (Appendix~\ref{app:statistics}).
+
+\subsection{An example: connected assembly}\label{sec:strip}
+
+A finite model realizes these relations together with genuine resource geometry. Identical triangular cells are assembled into a connected strip by sharing quantum communication buses along their edges. Each cell carries a genuine three-party spectral point, neighbouring cells agree on the full resources of their shared edges, and every cell has the same reconstructed area $a=\sqrt3\,\xi^2$, so a strip of $N$ cells has area $A=Na$. The number $N_\rG$ of assembled cells is exchanged with the number $N_\rM$ of matter quanta, so $N_\rG$ alone is not conserved and the conserved charge is the total $N_\rG+N_\rM$. The admissible microstates are counted by the physical trace, which gives Fibonacci multiplicities for the legal interlocking of cells. At a common-charge reference with potential $\lambda$, the actual populations give $K_\rG=\lambda N_\rG+c$, so that
+\begin{equation}\label{eq:strip}
+\dd S_\rG=\lambda\,\dd N_\rG=\frac{\lambda}{\sqrt3\,\xi^2}\,\dd A,
+\qquad \dd S_\rG+\dd S_\rM=0 ,
+\end{equation}
+on the complete tangent of the declared preparation domain, and in each of two overlapping regions once their seam constraints are imposed. The charge is physical, the area is reconstructed from genuine resource data, the entropy comes from the physical trace, and none of them was defined from the desired slope. The geometry changes only by assembling or removing rigid cells: the size of the strip varies, but not its intrinsic shape or curvature, and there is no enclosed three-volume. The model describes rigid constituent assembly, not a boundary with variable intrinsic curvature.
+
+\subsection{Correlations and nonfactorizing descriptions}\label{sec:prescription}
+
+The physical entropy of a region must be prescribed by its physics, not chosen to produce an area law. The simplest choices show why the prescription must take correlations seriously, since if the two descriptions are taken to be tensor factors, then for any state
+\begin{equation}\label{eq:marginal}
+S_\rG+S_\rM=S_{\rG\rM}+I(\rG:\rM),
+\end{equation}
+and at an interacting joint Gibbs equilibrium, where the joint entropy is stationary at fixed energy,
+\begin{equation}\label{eq:correlation}
+\delta(S_\rG+S_\rM)=\delta I(\rG:\rM),
+\end{equation}
+which is generally nonzero. The conditional entropy $S(\rG|\rM)=S_{\rG\rM}-S_\rM$, which has an operational meaning in quantum state merging \citep{HorodeckiOppenheimWinter2007}, removes this correlation term algebraically, so that $\delta S(\rG|\rM)+\delta S_\rM=0$ at fixed energy, which makes compensation automatic but does not by itself produce an area response.
+
+\begin{theorem}[Interacting factors]\label{thm:factor}
+Let $\cH=\cH_\rG\otimes\cH_\rM$ be finite dimensional with the ordinary trace, and let $\sigma=e^{-\beta H}/\Tr e^{-\beta H}$ be a faithful Gibbs state whose Hamiltonian has a nonzero genuine interaction, meaning a nonzero component with both partial traces vanishing. Let the area $A=A_\rG\otimes I$ and volume $V=V_\rG\otimes I$ be observables of the first factor alone, and let $\cT$ be the full tangent orthogonal to $I,H,V$. Then for a real constant $\eta$,
+\begin{equation}\label{eq:factor}
+\dd S(\rG|\rM)=\eta\,\dd A\ \text{on }\cT
+\quad\Longleftrightarrow\quad
+\sigma_\rM=\frac{I_\rM}{d_\rM}\ \ \text{and}\ \ \eta A_\rG\in\operatorname{span}_{\mathbb R}\{I_\rG,V_\rG\}.
+\end{equation}
+In particular, if $\eta\ne0$, the area cannot change on any fixed-volume variation.
+\end{theorem}
+
+\begin{proof}[Idea of proof]
+The first law gives $\dd S(\rG|\rM)(X)=\Tr\big(X(K_\sigma-I\otimes K_\rM)\big)$ with $K_\rM=-\log\sigma_\rM$. Since $K_\sigma=\beta H+\log Z$ lies in $\operatorname{span}\{I,H,V\}$, the area law holds on $\cT$ if and only if $I\otimes K_\rM+\eta A=aI+bH+cV$. The left side has no interaction component, so $b=0$. The pure-matter component forces $K_\rM$ to be scalar, and the pure-geometry component gives $\eta A_\rG\in\operatorname{span}\{I_\rG,V_\rG\}$. Appendix~\ref{app:statistics} gives the details and a quantitative bound on the defect.
+\end{proof}
+
+The theorem concerns a definite class: full interacting tensor factors, area and volume carried by one factor, a fixed faithful Gibbs reference, and the full constrained tangent. Within that class no entropy built from conditional entropy gives a nontrivial area response at fixed volume. The lesson is not that gravitational entropy is impossible, but that it is unlikely to come from a description in which geometry and matter are independent factors with geometry carried by one of them. More general relational descriptions remain open: nonfactorizing physical algebras, boundary and matching constraints that change the tangent, additional conserved deformation charges, and area and volume observables with interaction components. In what follows we write $S_\geom$ for the geometric contribution to the generalized entropy. It is physically defined by the system and may include boundary and correlation terms, and mechanisms such as~\eqref{eq:eta} show how it can respond to area.
+
+\subsection{A finite-trace construction and its entropy Hessian}\label{sec:cutoff-hessian}
+An explicit change of algebra illustrates a way around the hypotheses of Theorem~\ref{thm:factor}. Let $\sigma=\operatorname{diag}(p_j)>0$ be a density matrix, let $K=-\log\sigma$ have eigenvalues $k_j$, and introduce a real coordinate $u$ with weighted trace $\tau(Y)=\int e^u\Tr Y(u)\,\dd u$. Impose the cutoff $\Pi(u)={\bf1}_{u+K\leq T}$ for a fixed $T$. The surviving matrix fibres have finite integrated trace $\tau(\Pi)=\sum_j e^{T-k_j}=e^T$. This is a finite-trace type~I algebra with a diffuse centre. Continuum gravitational crossed products require separate hypotheses on the local algebra and its modular action \citep{JensenSorceSperanza2023}.
+
+For a matter density matrix $\rho$ define the normalized lift
+\begin{equation}
+D_\rho(u)=e^{-T}\Pi(u)\sigma^{-1/2}\rho\,\sigma^{-1/2}\Pi(u).
+\end{equation}
+At $\rho=\sigma$ this is the tracial maximum $D_\sigma=e^{-T}\Pi$. Direct integration of diagonal entries gives $\langle u\rangle_{D_\rho}=T-1-\Tr(\rho K)$. Hence $\delta\langle u\rangle=-\delta\langle K\rangle$ on the lifted family. A physical use as an area balance requires an independent identification $u=\eta A$ and a physical rule fixing $T$ at fixed volume. The flat isoperimetric inequality supplies a lower bound on area and does not supply this cutoff.
+
+\begin{proposition}[Entropy response of the sharp cutoff]\label{prop:cutoff-hessian}
+For a Hermitian traceless $X$, set $\rho=\sigma+\epsilon X$ and $S(D)=-\tau(D\log D)$. The first variation at zero vanishes and
+\begin{equation}\label{eq:cutoff-hessian}
+-\left.\frac{\dd^2 S(D_{\sigma+\epsilon X})}{\dd\epsilon^2}\right|_0
+=\sum_{j,l}\frac{|X_{jl}|^2}{\max(p_j,p_l)} .
+\end{equation}
+\end{proposition}
+\begin{proof}
+On each occupied fibre the reference is scalar. Its negative second variation is $e^T\Tr[(\partial_\epsilon D)^2]$. The entry $(j,l)$ survives up to $u_*=T-\max(k_j,k_l)$ and has integrated coefficient
+\[
+ e^{k_j+k_l-T}\int_{-\infty}^{u_*} e^u\,\dd u=e^{\min(k_j,k_l)} .
+\]
+The first derivative vanishes by normalization.
+\end{proof}
+For $p=(0.8,0.2)$ and $X_{12}=X_{21}=1/\sqrt2$ with zero diagonal, the coefficient is $1.25$. A finite-difference calculation gives $1.250000007$, while the negative entropy Hessian of the original matter state is $\log(4)/0.6=2.31049$. Integrating the lift attenuates off-diagonal matter entries by $\sqrt{\min(p_j,p_l)/\max(p_j,p_l)}$. The measured difference concerns the chosen entropy and lift. A gravitational canonical-energy interpretation requires a second observable.
+\section{Gravitational equilibrium}\label{sec:equilibrium}
+
+How does the geometry of physical quantum relationships change when those relationships are perturbed? Consider a small region whose observables have the modular description of Section~\ref{sec:modular}, whose intrinsic geometry is reconstructed as in Section~\ref{sec:geometry}, and whose entropy is defined as in Section~\ref{sec:statistics}. An admissible perturbation of the region's relationships changes its state, its matter entropy and its reconstructed geometry at once. Gravitation, in QRT, is the statement that these changes are balanced, and this section makes the balance precise.
+
+\subsection{One region, one comparison}
+
+Take a small causal diamond in a locally flat region, with central ball $B$ of radius $\ell$ and lapse $w_B$ (Section~\ref{sec:modular}). All variations below act on one physical system and are compared with one reference state through one set of comparison maps. The geometric and matter contributions to the entropy are two parts of the response of this single comparison, not entropies of independently existing subsystems.
+
+The matter response is measured by the \emph{regional first-law generator} $K_B$, the operator whose expectation gives the first-order change of the matter entropy of $B$. In a conformal vacuum it is
+\begin{equation}\label{eq:KB}
+K_B=\frac{2\pi}{\hbar}\int_B w_B\,T_{00}\,\dd V+\mathrm{const}
+\end{equation}
+\citep[Eq.~(2.20)]{CasiniHuertaMyers2011}, with the same lapse as the modular flow and with $\hbar$ kept explicit. It should be distinguished from the full modular generator $-\log\Delta$ of the diamond's algebra, which involves the region and its complement together, schematically $K_B-K_{B'}$, and annihilates the vacuum. For a continuum field the regional density matrix does not exist, and $K_B$ enters only through regulated or relative-entropy first variations: the vanishing at first order of the relative entropy of a perturbed state to the vacuum gives $\delta S_\rM=\delta\langle K_B\rangle$, with $\delta\langle K_B\rangle$ the pairing with the fixed reference generator.
+
+The geometric response is measured by the area and volume of the reconstructed ball, which by~\eqref{eq:weighted-variation} are tied to the weighted curvature $\Cspec[w_B]$.
+
+\subsection{The relational response}
+
+The generalized entropy of the region is
+\begin{equation}\label{eq:sgen}
+S_\gen=S_\geom+S_\rM ,
+\end{equation}
+where $S_\geom$ is the physically defined geometric contribution of Section~\ref{sec:prescription}.
+
+\begin{theorem}[Relational response]\label{thm:central}
+Let $X$ be one space of physical variations at one common reference state and region. Assume that on $X$:
+\begin{enumerate}
+\item The same geometry, units, lapse $w_B$ and comparison maps enter~\eqref{eq:weighted-variation}.
+\item The geometric entropy responds to area, $\delta S_\geom=\eta\,\delta A$, with constant $\eta$.
+\item The matter entropy obeys the first law $\delta S_\rM=\delta\langle K_B\rangle$.
+\end{enumerate}
+Then at fixed volume the generalized entropy responds as
+\begin{equation}\label{eq:relational-response}
+\boxed{\;\delta S_\gen\big|_V=\delta\langle K_B\rangle-2\pi\eta\,\delta\Cspec[w_B].\;}
+\end{equation}
+Consequently, generalized-entropy stationarity at fixed volume on $X$ is equivalent to
+\begin{equation}\label{eq:central}
+\boxed{\;\delta\langle K_B\rangle=2\pi\eta\,\delta\Cspec[w_B].\;}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+By assumptions 2 and 3, $\delta S_\gen=\eta\,\delta A+\delta\langle K_B\rangle$. By assumption 1 and~\eqref{eq:fixed-volume}, $\delta A=-2\pi\,\delta\Cspec[w_B]$ at fixed volume. Substituting gives~\eqref{eq:relational-response}, whose vanishing is~\eqref{eq:central}.
+\end{proof}
+
+Equation~\eqref{eq:relational-response} is the organizing expression of gravitation in QRT. Its first term is the modular response of matter in the region, and its second term is the curvature reconstructed from resource evaluations, weighted by the same lapse that defines the modular flow, which is why the two can be compared at all. Postulate~\ref{post:equilibrium} states that this common relational response vanishes, and~\eqref{eq:central} is that statement. The equation needs only the curvature functional $\Cspec$, so it holds whether that functional is computed from the reconstructed metric or, when multipartite prices are intrinsic volumes, directly as an alternating sum of prices.
+
+Equation~\eqref{eq:central} is a conditional representation of the entanglement-equilibrium principle \citep{Jacobson2016}, in which the curvature is supplied by resource evaluations and the matter response by modular data, not a new and independent gravitational law. The theorem itself is an identity on a common domain, not a derivation of equilibrium. Its assumptions are the compatibility conditions of the theory: assumption 1 relates intrinsic and modular geometry, assumption 2 relates entropy and geometry, and assumption 3 relates entropy and modular structure. When they hold only approximately, the defect of~\eqref{eq:central} is bounded by the sum of the individual defects measured in one norm on the same domain (Appendix~\ref{app:gravity}), whereas defects computed in different models cannot be added. The physical origin of equilibrium is not addressed by the theorem and remains open.
+
+\subsection{From equilibrium to the Einstein equation}\label{sec:einstein}
+
+Equation~\eqref{eq:central} relates two numbers for one ball, and a tensor field equation follows from it only under further local hypotheses, by the entanglement-equilibrium argument \citep{Jacobson2016} with the curvature supplied by $\Cspec$.
+
+Work in a smooth four-dimensional Lorentzian geometry with signature $(-+++)$ and a locally flat reference. For every point in a neighbourhood, every unit timelike $u$ in an open set, and all sufficiently small $\ell$, consider the ball $B_\ell$ orthogonal to $u$ with lapse $w_B$, and assume:
+\begin{enumerate}
+\item[(E1)] Equation~\eqref{eq:central} holds for each of these balls, for one common metric perturbation $\delta g_{ab}$ and one common stress perturbation $\delta\langle T_{ab}\rangle$.
+\item[(E2)] The matter response is local in the stress tensor,
+\begin{equation}\label{eq:stress}
+\delta\langle K_B\rangle=\frac{2\pi}{\hbar}\int_{B_\ell}w_B\,\delta\langle T_{uu}\rangle\,\dd V+o(\ell^4),\qquad T_{uu}=T_{ab}u^au^b ,
+\end{equation}
+as for a conformal vacuum \citep{CasiniHuertaMyers2011}. Relevant operators of low dimension can change this scaling and must be controlled separately.
+\item[(E3)] The ball has vanishing extrinsic curvature at the reference and the background stress is subtracted, so that
+\begin{equation}\label{eq:gauss}
+\delta R^{(3)}=2\,\delta G_{uu},
+\end{equation}
+from $R^{(3)}+K^2-K_{ij}K^{ij}=2G_{ab}u^au^b$, whose extrinsic terms have zero first variation at $K_{ij}=0$.
+\item[(E4)] The defects of all identities used are $o(\ell^4)$, uniformly in the normals used, and the continuum limit exists with the microscopic cutoff small compared with $\ell$.
+\item[(E5)] The perturbations $\delta G_{ab}$ and $\delta\langle T_{ab}\rangle$ are continuous at the centre.
+\end{enumerate}
+
+By~\eqref{eq:sspec}, $2\pi\eta\,\delta\Cspec[w_B]=\frac\eta2\int_Bw_B\,\delta R^{(3)}\,\dd V$. Equating with~\eqref{eq:stress} and using~\eqref{eq:gauss},
+\begin{equation}\label{eq:weighted-einstein}
+\boxed{\;\int_{B_\ell}w_B\Big(\delta G_{uu}-\frac{2\pi}{\hbar\eta}\,\delta\langle T_{uu}\rangle\Big)\dd V=o(\ell^4).\;}
+\end{equation}
+The weight is positive with mass $4\pi\ell^4/15$ and normalized second moment $\ell^2\delta_{ij}/7$, so after division by the mass it is an approximate identity as $\ell\to0$, and continuity gives $E_{ab}u^au^b=0$ at the centre, with $E_{ab}=\delta G_{ab}-\frac{2\pi}{\hbar\eta}\delta\langle T_{ab}\rangle$. This holds on an open cone of timelike vectors, and a quadratic form that vanishes on an open set vanishes identically, so $E_{ab}=0$. With the normalization
+\begin{equation}\label{eq:eta-G}
+\eta=\frac1{4\hbar G},
+\end{equation}
+the coefficient is $2\pi/(\hbar\eta)=8\pi G$.
+
+\begin{theorem}[Conditional Einstein implication]\label{thm:einstein}
+Under Theorem~\ref{thm:central}, hypotheses (E1)--(E5) and $\eta=1/(4\hbar G)$,
+\begin{equation}\label{eq:einstein}
+\boxed{\;\delta G_{\mu\nu}=8\pi G\,\delta\langle T_{\mu\nu}\rangle\;}
+\end{equation}
+at the centre, for the stated class of first-order variations.
+\end{theorem}
+
+Each hypothesis is needed: a single radius does not suffice, because a fixed kernel has Fourier blind spots, and a single timelike normal determines only one contraction of $E_{ab}$. Identities verified for different perturbations at different normals cannot be combined into a tensor equation. The Gauss relation in the form~\eqref{eq:gauss} requires a time-symmetric reference and subtracted background stress. The result is first order and implies no nonlinear equation, and a cosmological term can enter only as an integration constant of trace-free formulations.
+
+The normalization~\eqref{eq:eta-G} defines $G$ through the entropy density, and it does not predict that this $G$ equals the coupling measured by the motion of bodies. Couplings defined by an action, an entropy density, an equilibrium condition and a measured response are distinct quantities until one model shows that they agree. Induced gravity illustrates this, since for a scalar field with curvature coupling $\xi_R$ and a common proper-time regulator the heat-kernel coefficients \citep{Vassilevich2003} give $G_{\mathrm{ind}}^{-1}\propto1-6\xi_R$. The generalized area density including the curvature contact term matches it, $\eta=1/(4\hbar G_{\mathrm{ind}})$, while the ordinary entanglement term alone does not: at $\xi_R=1/6$ the first two vanish and the third does not.
+
+The equilibrium derivation of the linearized Einstein equation is due to \citet{Jacobson2016}, its relation to the first law of causal diamonds is developed by \citet{JacobsonVisser2019}, and the modular Hamiltonian~\eqref{eq:stress} is that of \citet{CasiniHuertaMyers2011}. Within QRT the curvature side is the reconstructed curvature of quantum relationships, and the shared lapse explains why it is weighted as the modular response requires.
+
+\subsection{An independent mass test for a higher-curvature extension}\label{sec:wald-test}
+For the Starobinsky metric action \citep{Starobinsky1980} $f(R)=R+\beta R^2$ in four dimensions, the Wald density on a surface is $\eta(1+2\beta R^{(4)})$. About a flat reference the corresponding generalized volume to first order is $W=\int_B(1+3\beta R^{(4)})\,\dd V$ \citep{BuenoEtAl2017}. Since $\dd A/\dd V=2/\ell$ for the reference sphere, fixing $W$ supplies the bulk curvature term with coefficient $6\beta/\ell$. The flat-space trace equation and pole mass are
+\begin{equation}\label{eq:scalaron-test}
+(6\beta\Box-1)\delta R^{(4)}=8\pi G\,\delta T,\qquad m_s^2=1/(6\beta).
+\end{equation}
+Here $R^{(4)}$ is the spacetime scalar. A static lapse modulation with flat spatial rods already distinguishes it from the intrinsic curvature of the spatial slice. A prescribed source constructed from this field equation checks a Green identity. A test of the physical identification requires measuring $\beta$ from entropy and comparing~\eqref{eq:scalaron-test} with a pole selected independently of entropy. Section~\ref{sec:bcc-dynamics} carries out that comparison. It tests an extension of the theory under a stated matching prescription, while Theorem~\ref{thm:einstein} concerns equilibrium in small balls.
+\section{Physical realizations and limitations}\label{sec:realizations}
+
+The models below test different physical identifications. Table~\ref{tab:models} records the scope of each comparison. An independently measured susceptibility or pole can test whether the entropy coefficient obtained in the same system predicts its dynamics.
+
+\subsection{Localization on a line}
+
+Right- and left-moving fermionic modes on a chain are shifted by one site per time step, and local charge-preserving operations may exchange the two chiralities, and interventions and readouts define an operational order. Only light-ray links exist directly, so the relayed order is $\Delta t\ge|\Delta x|$ on a checkerboard of events, and operational intervals have the shape of causal diamonds. This is the lattice form of a general fact: in any tensor product of two chiral nets, algebras of small diamonds at timelike separation commute, so direct influence is lightlike and timelike reachability needs relays.
+
+With a supplied reference state, a product of chiral half-filled Fermi seas, the model has a controlled continuum limit. Regional covariances converge strongly to the Hardy projection, and the actual finite-region modular automorphisms converge on fixed smeared fields, uniformly for bounded modular time. The proof combines a spectral argument that needs no uniform gap with Araki's identification of the modular automorphisms of quasifree states \citep{Araki1971}. In the limit the operational interval algebras coincide with the algebras reconstructed by twisted Haag duality \citep{BaumgaertelJurkeLledo2002}, and the modular flow of each diamond acts through the conformal field~\eqref{eq:zeta}, with lapse $w_B$. For the gauge-invariant observables the identification also holds with ordinary commutants of the separately neutral wedge algebras, because charge transport across the conformal point at infinity is generated by neutral current operators, a step that uses standard properties of the U(1)-current net. The same process supports a one-dimensional resource geometry: Bell-pair sources and channel uses on the line have homogeneous costs that agree with measured arrival times after one calibration, as Theorem~\ref{thm:compat} leads one to expect for a translation-covariant price selection, whereas inhomogeneous tariffs on the same process fail.
+
+The inputs of the model are explicit, and the reference state was chosen rather than selected by the dynamics, since the half-filled state of the original chain restricts to a maximally mixed state on the reachable sublattice and has trivial modular flow. The wiring, the clock and the chiral factorization are supplied, and with one spatial dimension $DR^*\equiv0$, so there is no curvature response. The model shows that operational intervals and modular diamonds can coincide in a microscopic system, not that they do so in general.
+
+\subsection{Connected assembly}
+
+The connected strip of Section~\ref{sec:strip} realizes the statistical structure together with genuine local resource geometry: a physical assembly charge, a reconstructed area proportional to it, a modular Hamiltonian linear in the charge, and therefore an exact area first law with matter compensation, globally and in overlapping regions. Its geometry varies only by assembly of rigid cells, it has no enclosed volume, and its entropy belongs to a material interface. It realizes~\eqref{eq:eta} and Proposition~\ref{prop:common}, but neither the weighted curvature response nor a relativistic modular stress. Its global network prices also admit no single genuine point, although each local chart is genuine (Section~\ref{sec:atlas}).
+
+\subsection{Variable three-dimensional geometry}
+
+Controller qubits modulate the success probabilities of the hopping arms through which fermionic matter moves, and the same arms implement a heralded communication service among laboratories shared by tetrahedral cells. The service prices are genuine: a quantum functional completes them on each cell, and neighbouring cells agree on every resource supported on their shared faces. In every recorded controller configuration the pair prices give positive-definite three-dimensional Gram matrices, so reconstructed volumes, boundary areas and Regge curvatures vary with the controller state at fixed cell and particle number. Regional states are restrictions of the actual interacting Gibbs state, so their first laws hold exactly. The model has two limitations, and the first is that its four-party prices obey Theorem~\ref{thm:tetra}, exceeding the intrinsic volumes of their own pair-reconstructed tetrahedra, so curvature is available only through metric reconstruction. The second is that, with the marginal controller entropy as the geometric entropy, the full preparation domain contains a direction that fixes energy, area, volume and curvature while changing that entropy, so no constant $\eta$ gives an area law. This failure of the marginal entropy is established directly in the model and is a different result from Theorem~\ref{thm:factor}, which concerns conditional entropy in an interacting tensor product, although both show that a geometric entropy carried by one factor does not produce an area response.
+
+\subsection{Holographic and matrix benchmarks}\label{sec:micro-benchmarks}
+
+\paragraph{A hyperbolic ball in the ABJM comparison.}
+The ABJM theory supplies a microscopic boundary theory with an AdS gravity dual in the appropriate large-$N$ regime \citep{AharonyEtAl2008}. Section~\ref{sec:hyperbolic} tests the geometric side of the proposed comparison. A Crofton integral reproduces the lengths of prescribed hyperbolic geodesic segments. Interpreting these lengths as prices requires a boundary conversion protocol attaining them. Boundary-anchored modular flow and the modular operator of a compact interior diamond are different observables. In the numerical normalization check the four assigned values of $G$ reduce to $\pi L_H^2/(2F_{S^3})$ in the adopted units, using one leading sphere free energy $F_{S^3}$. Their agreement tests the holographic dictionary. An independent coupling measurement for the same interior region, including control of compactification modes, remains open.
+
+\paragraph{A scalar sector in matrix quantum mechanics.}
+The coordinate construction of a fuzzy three-sphere \citep{Ramgoolam2001} provides a finite test of which spatial modes a matrix algebra can carry. In the example with $24\times24$ coordinates, the equal-Casimir sector has dimension 182. The completely symmetrized traceless coordinate polynomials have ranks $1,4,9,16,25,36$ at degrees zero through five, giving one copy of the 91 scalar harmonics. Under the six rotation generators the largest norm outside the corresponding degree subspace is $2.82\times10^{-14}$. An oscillator-swap projector also has rank 91, but a rotation of a retained coordinate leaves its image. Multiplicities alone would miss this distinction. Dynamical selection of the covariant copy remains open. The cap entropy and modular-lapse measurements use a separate truncated Gaussian scalar field with input frequencies proportional to $\ell+1$.
+
+\paragraph{Lorentzian matrix dynamics.}
+The tested IKKT matrix background satisfies $\Box_X X^\mu=3r^2X^\mu$ and requires a mass deformation \citep{SperlingSteinacker2019}. Its Lorentz commutators provide a symmetry check. The one-loop comparison inserts the spin coefficients of the assumed low-energy fields into the action and conical entropy with a common regulator. Equality of those coefficients tests contact-term accounting. A determination of $G$ for this background requires its fluctuation determinant, including the higher-spin sector, and an independent subregion response. Existing one-loop matrix gravity constructions specify additional background structure \citep{Steinacker2023}.
+
+\subsection{A connected lattice with dynamical links}\label{sec:bcc-dynamics}
+
+The bottom-up construction places four-component Wilson fermions on a body-centred cubic (BCC) lattice. A Hamiltonian containing only commuting link amplitudes $J_e$ multiplying matter bond operators $O_e$ conserves every $J_e$. To measure backreaction we give the links conjugate momenta and use the semiclassical evolution generated by
+\begin{equation}\label{eq:bcc-hamiltonian}
+ H=\sum_e J_e O_e+\sum_e\left[\frac{\Pi_e^2}{2M}+\frac K2(J_e-1)^2\right]
+       +\frac{\kappa}{2}\sum_{e\sim e'}(J_e-J_{e'})^2 .
+\end{equation}
+The last sum counts unordered pairs sharing a vertex. Each link has fourteen neighbours. The lattice, spatial rods, Hamiltonian clock and link action are specified. The fermion state, link forces and probe response can be computed on one connected graph.
+
+\paragraph{Transport and relaxation.}
+The single infrared Wilson--Dirac cone has an isotropic leading speed. The axial and diagonal group speeds differ by $0.17\%$ at matched $|k|a=0.05$. The additive shortest-hop cost per Euclidean length retains an axial-to-diagonal ratio of $\sqrt{3}$. This rules out that candidate price as the propagation metric. In the original four-link linearization, a trace-free hopping shear also gives a response ratio of $2/3$ between the two proposed geometric calibrations. In a separate damped quench, a passive fermion packet crosses a detector line while its source and the links continue to evolve. The centroid arrival changes from $7.490463$ to $7.494914$ in Hamiltonian time units. Freezing the final quench field gives a larger delay, $0.020841$. Removing the initial zero-energy components of both packets gives a live delay of $0.004478$ against its own flat reference. This is a matter-induced propagation delay. A gravitational time-delay interpretation would require an independently determined metric and source equation.
+
+A periodically driven link profile also displays hysteresis. For the prescribed overdamped scalar equation $\tau_{\rm rel}\dot y+y=s$, integration around a closed cycle gives $\oint y\,\dd s=-\tau_{\rm rel}\int\dot y^2\,\dd t$. This is an exact identity for that equation. The lattice control uses a specified oscillator and bath. A collective relaxation rate of the undriven system remains unmeasured.
+
+\paragraph{Entropy and curvature propagation.}
+For the mass test we use the half-filled sea, antiperiodic axial fermions and a half-torus slab. The links are clamped for the static entropy measurement. An axial link modulation acts as a lapse $N=1+\epsilon\cos(qx)$ at long wavelengths. Both slab faces sit at equal maxima and see linear curvature $2\epsilon\hat q^2$, where $q=2\pi n/(La)$ and $\hat q=2\sin(\pi n/L)/a$. With $S_0$ the flat entropy, define
+\begin{equation}\label{eq:bcc-beta}
+ \eta_L=\frac{S_0}{2(La)^2},\qquad
+ \beta_{\rm ent}=\frac{\partial_\epsilon S|_0}{4\hat q^2 S_0}.
+\end{equation}
+This is the coefficient obtained by assigning the entire response of the occupied-fermion entropy to a Wald curvature term. The regulated null-cut conditional mutual information at $L=24$ is $9.75\times10^{-5}$ nats under symmetric orthogonalization and $8.93\times10^{-5}$ when the common region is orthogonalized first. The cutoff dependence leaves its continuum value and any causal connection to $\beta$ open.
+
+Independently we linearize the undamped matter--link equations at the flat equilibrium and select the pole carrying the largest link spectral weight at axial modes 1, 2 and 3. At $L=24$ uncoupled links give slope $0.00795$ for $(\omega/c)^2$ against $\hat q^2$. Coupling neighbouring links transmits a plane curvature impulse to separated planes. We keep $K=10$, $M=0.2$ and fix two calibrations before testing the pole. The matter-speed choice $\kappa=Mc_{24}^2/4=1.0722196212$ uses the flat fermion speed in lattice units. The static choice $\kappa=K/14=0.7142857143$ uses the energy of a single displaced link. At $L=1024$ the measured slopes are $1.00000$ and $0.66615$, respectively. Both intercepts give $m_{\rm link}a=1.52696$, consistent with $\sqrt{K/M}\,a/c$. A uniform displacement stretches no neighbour spring. The matter sector has its own gapless excitations.
+
+\paragraph{A predicted logarithm and an absolute mass test.}
+On a smooth planar cut, the four-dimensional Dirac trace anomaly contributes a surface term \citep{Solodukhin2008,Huerta2012},
+\[
+ S_{\log}=\frac{c_D}{2\pi}\int_\Sigma C_{abab}\ln(\ell/a)\,\dd A,\qquad c_D=\frac1{20}.
+\]
+The index pair in $C_{abab}$ is summed over the two unit normals. Both faces have vanishing intrinsic and extrinsic curvature. In the Euclidean metric $N(x)^2\dd\tau^2+\dd x^2+\dd y^2+\dd z^2$, curvature lies in the normal plane, giving $C_{abab}=R^{(4)}/3$. On this probe the anomaly thus has the same linear curvature dependence as the proposed Wald term. At fixed $n$ the infrared length $\ell$ scales with $L$. Matching the entropy density to $2\eta\beta R^{(4)}$ predicts
+\begin{equation}\label{eq:bcc-log}
+ A_D=\frac{1}{240\pi\eta_{256}},\qquad
+ \beta_{\rm ent}(2L)-\beta_{\rm ent}(L)\simeq A_D\ln2=0.00357055\,a^2 .
+\end{equation}
+The amplitude uses the flat entropy density $\eta_{256}a^2=0.25747121$. The prediction was fixed after the smaller runs and before the $L=768,1024$ entropy measurements. The four increments agree with it to within $0.081\%$ (Figure~\ref{fig:bcc-test}). The raw coefficients pass through $1/(6m_{\rm link}^2)=0.07148133\,a^2$ at different box sizes and continue to rise.
+
+For an absolute comparison, choose the positive axial zone-edge Wilson energy divided by the flat Dirac velocity as the subtraction momentum. With $r_W=1/2$, these are $8Jr_W$ and $4Ja$, giving $\mu_W=1/a$ for either spring. Use $\beta_{\rm sub}=\beta_{\rm ent}-A_D\ln(\mu_W/\hat q)$ with zero finite counterterm. On the last doubling the two- and four-period remainders change by $-1.02$ and $-2.12$ in units of $10^{-6}a^2$. On the largest box they give $0.05503736$ and $0.05456664$ in units of $a^2$. At fixed wavelength $48a$, increasing the number of periods from 8 to 16 changes the remainder by only $2.27\times10^{-6}a^2$. With eight periods at wavelength $96a$, $\beta_{\rm sub}/a^2=0.05453360$ predicts $m_sa=1.74820$, about $14.5\%$ above the gap for both springs. Doubling $\mu_W$ would shift the finite remainder by $-A_D\ln2$. The mismatch tests this independently specified prescription. The logarithmic agreement identifies the scale-dependent matter contribution.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small]
+\definecolor{bccblue}{RGB}{38,86,131}
+\definecolor{bccrust}{RGB}{165,79,35}
+\begin{scope}[x=0.97cm,y=1cm]
+\node[anchor=west,font=\small\bfseries] at (-0.8,3.82) {(a) Entropy increment per doubling};
+\foreach \y/\v in {0.25/3.567,1/3.568,1.75/3.569,2.5/3.570}{
+  \draw[black!15] (0,\y)--(5.1,\y);
+  \node[anchor=east,font=\scriptsize] at (-.10,\y) {\v};
+}
+\draw[->] (0,0)--(0,3.10);
+\draw (0,0)--(5.1,0);
+\draw[densely dashed,thick] (0,2.916)--(5.1,2.916);
+\node[anchor=north east,font=\scriptsize] at (5.1,2.89) {Dirac prediction};
+\foreach \x/\yA/\yB in {1.35/1.729/0.772,3.85/2.080/1.037}{
+ \fill[bccblue] (\x,\yA) circle (2.3pt);
+ \fill[bccrust] (\x,\yB) ++(-2.0pt,-2.0pt) rectangle ++(4pt,4pt);
+}
+\node[below,font=\scriptsize] at (1.35,0) {$384\to768$};
+\node[below,font=\scriptsize] at (3.85,0) {$512\to1024$};
+\node[below,font=\scriptsize] at (2.55,-.38) {Lattice doubling};
+\node[rotate=90,font=\scriptsize] at (-1.48,1.5) {$10^3\,\Delta\beta/a^2$};
+\end{scope}
+\begin{scope}[shift={(7.75cm,0)},x=1cm,y=1cm]
+\node[anchor=west,font=\small\bfseries] at (-.55,3.82) {(b) Measured and inferred mass};
+\foreach \x/\v in {0/1.50,1.6/1.60,3.2/1.70,4.8/1.80}{
+ \draw[black!15] (\x,0)--(\x,2.92);
+ \node[below,font=\scriptsize] at (\x,0) {\v};
+}
+\draw (0,0)--(4.8,0);
+\foreach \y/\k in {2.58/speed spring,1.9/elastic spring,1.22/two periods,.54/four periods}{
+ \node[anchor=east,font=\scriptsize] at (-.08,\y) {\k};
+}
+\fill (.431,2.58) circle (2.3pt);
+\fill (.431,1.9) circle (2.3pt);
+\fill[bccblue] (3.843,1.22) circle (2.3pt);
+\fill[bccrust] (3.963,.54) ++(-2pt,-2pt) rectangle ++(4pt,4pt);
+\node[below,font=\scriptsize] at (2.4,-.38) {$ma$ at $L=1024$};
+\end{scope}
+\end{tikzpicture}
+\caption{Two independent tests on the BCC lattice. Circles and squares represent entropy modes with two and four periods, respectively. In (a) the dashed level was set before the larger boxes were evaluated. In (b) the black points are dynamical poles for the two archived spring calibrations. The coloured points use only the entropy, the flat-matter subtraction scale and~\eqref{eq:scalaron-test}.}\label{fig:bcc-test}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.2cm}>{\centering\arraybackslash}p{2.3cm}>{\centering\arraybackslash}p{2.3cm}>{\centering\arraybackslash}p{2.1cm}>{\centering\arraybackslash}p{2.3cm}}
+\toprule
+Model & Resource metric & Modular localization & Area first law & Weighted curvature\\
+\midrule
+Fermionic shift on a line & line only & yes ($1{+}1$) & no & no ($n=1$)\\
+Connected assembly strip & yes (local) & no & yes & no (rigid)\\
+Variable tetrahedral cells & yes & finite data only & no & geometry only\\
+Conformal ball benchmark & supplied & yes & supplied & yes (identity)\\
+Hyperbolic ball (ABJM comparison) & length supplied & anchored wedge & dictionary input & radial test\\
+Fuzzy sphere / IKKT & sector dependent & open & open & prescribed background\\
+Connected BCC links & hop cost fails & cut dependent & slab response only & lapse probe only\\
+\bottomrule
+\end{tabular}
+\caption{Microscopic tests and inputs. The weighted-curvature column concerns the fixed-volume spatial ball of Section~\ref{sec:curvature}. The BCC experiment measures spacetime curvature on a prescribed lapse background.}\label{tab:models}
+\end{table}
+\section{Discussion}\label{sec:discussion}
+
+Quantum Relational Theory shifts the starting point of the description of spacetime and matter from a background manifold populated by independently localized systems to the physical relationships through which quantum systems are organized. Its guiding question is what geometric and dynamical information these relationships contain, and the results of this paper give a partial and precise answer.
+
+The costs of establishing relationships, measured by genuine asymptotic spectral points and a physical calibration, determine an intrinsic metric, and regional evaluations glue into a local geometry whose curvature follows from an exact identity. In resource systems whose multipartite prices are intrinsic volumes, the curvature is a direct sum of prices. The accessible observables of a region and its reference state have a modular organization, which on a light ray reproduces relativistic localization exactly when the operationally generated algebras are interval complete, and a common symmetry forces the modular and intrinsic metrics to agree. The same quadratic lapse that weights the modular flow of a causal diamond weights the first-order deformation of its central ball. As a result, the statistical response of the region can be written as one relational quantity, $\delta\langle K_B\rangle-2\pi\eta\,\delta\Cspec[w_B]$, whose vanishing is the condition of gravitational equilibrium and which, under explicit local hypotheses, implies the linearized Einstein equation. These are exact mathematical relationships, and several of them are realized in concrete physical models.
+
+On this view geometry is not an independent entity assigned to quantum systems but a representation of their relationships, and gravitational dynamics is the condition that those relationships respond to perturbations in equilibrium. The weighted lapse is the clearest sign that the descriptions belong together: the state-dependent dynamics of a region's observables and the deformation of its intrinsic space are measured with the same weight.
+
+Three questions now have partial answers with different logical status. First, reversible exchange fixes the shared-label prices on its domain. Positive sectional curvature gives an explicit local obstruction to a global assignment, and the BCC cone gives an independent propagation test that a natural hop cost fails. Second, the four-point inequality can select an inner-product norm without a rotation postulate. Deriving microscopic null-ray algebras, their mixed modular commutators and an operational clock in more than one spatial dimension remains a physical problem. Third, imposing a sharp cutoff on a common statistical algebra yields a computable entropy Hessian. Identifying its coordinate with a physical area, or its Hessian with an independent curvature energy, requires additional evidence.
+
+These results give a precise interpretation to a proposed principle of relational composition. Reversible resource exchange would have to agree across regional charts, modular generators would have to satisfy compatible valuations on overlapping null cuts, and the constrained statistical algebra would have to supply a common geometric response. Each statement has a separate test. The finite models establish instances of these conditions on specified domains. A microscopic derivation that enforces all three across overlapping regions is open. Likewise the driven relaxation model, the two-form norm, the cutoff Hessian and the Wald response each specify an observable outside the equilibrium assumptions. A common nonequilibrium phase diagram would require joint variation of their controls in a single system.
+
+The lattice mass test makes the distinction between an entropy coefficient and a dynamical coupling concrete. The normal Weyl curvature and the Ricci scalar have proportional responses on the planar lapse probe. Gapless matter therefore contributes to the very signal used to infer a gravitational coefficient. Its predicted change with wavelength is observed on the larger lattices. Once this contribution is subtracted at a microscopic scale fixed by the flat band, the finite remainder predicts a heavier scalar than the curvature-carrying link excitation. The subtraction convention specifies the scope of this conclusion. For the conditional Einstein result of Section~\ref{sec:equilibrium}, the corresponding physical task is to identify an entropy, a reconstructed spatial geometry and a stress response independently in the same small diamond.
+
+\appendix
+\section{Genuine spectral points and regional normalization}\label{app:spectral}
+
+\paragraph{Resource semiring.} Fix a party set $V$, $|V|\ge2$. The preorder of local restriction is compatible with $\oplus$ and $\otimes$, integers are ordered as usual, $a\preceq a\oplus b$, and every nonzero $a$ satisfies $1\preceq a\preceq r$ for some integer $r$ (tensor rank gives the upper bound, a nonzero coefficient and local functionals the lower bound). These are the hypotheses of Strassen's spectral and extension theorems \citep{Strassen1988,WigdersonZuiddam2025}. Ordinary restriction forgets success probabilities: $\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle$ and $|00\rangle+|11\rangle$ are mutually restrictable, while their entanglement entropies differ, so spectral data cannot recover state entropies.
+
+\paragraph{Binary labels.} Let $a(q)=F(D_S(q))$. Then $a(qq')=a(q)a(q')$ because shared labels multiply, and $a$ is nondecreasing because a larger label restricts to a smaller one. Put $e=\log_2a(2)$ and $k_n=\lfloor n\log_2q\rfloor$. From $2^{k_n}\le q^n<2^{k_n+1}$ and monotonicity, $2^{ek_n}\le a(q)^n\le2^{e(k_n+1)}$, and taking $n$th roots gives $a(q)=q^e$. Since $1\preceq D_S(q)\preceq D_V(q)=q$, $0\le e\le1$, and a singleton label is a product tensor, so $e=0$ there. This proves~\eqref{eq:binary-label}.
+
+\paragraph{Proof of Theorem~\ref{thm:fiber}.} If a genuine point exists, \eqref{eq:fiber} follows from its axioms. Conversely, if two polynomials represent the same element of $A_V$, both inequalities $P\preceq P'$ and $P'\preceq P$ hold, so~\eqref{eq:fiber} makes evaluation at $2^p$ independent of the representation. Evaluation preserves sums, products and the unit, and~\eqref{eq:fiber} makes it monotone for the order inherited from $\cS$. The subsemiring $A_V$ contains the integers and inherits $1\preceq a\preceq r$, so its inclusion into $\cS$ is an order embedding of semirings with a Strassen preorder. The extension theorem \citep[Thm.~4.16]{WigdersonZuiddam2025} extends the evaluation to a genuine point on $\cS$, and the binary-label argument gives all $q$. Any extension evaluates a polynomial in the labels by the same polynomial in $2^p$, so all extensions agree on $A_V$.
+
+\paragraph{Cut averages are not genuine.} The geometric mean of flattening ranks over several cuts is multiplicative but not additive. For two cuts with equal weights and ranks $(a_1,a_2)=(2,1)$ and $(b_1,b_2)=(1,2)$ for two tensors, the geometric mean gives $\sqrt{3\cdot3}=3$ on their direct sum but $\sqrt2+\sqrt2=2\sqrt2$ on the sum of the separate values. In general the defect is a weighted sum of Kullback--Leibler divergences between Bernoulli distributions, and it vanishes only when the rank ratios agree on all cuts. Failure of such a formula does not mean that the corresponding price fiber is empty. Over $\mathbb C$, for weights $\mu$ on pairwise noncrossing cuts, the upper quantum functional of \citet[Thm.~1.9]{VranaZuiddam2026} is a genuine point with $F(D_S(q))=q^{p_\mu(S)}$, $p_\mu(S)=\sum_b\mu_b1\{b\text{ splits }S\}$. The star service of Section~\ref{sec:geometry} uses singleton cuts, which are noncrossing.
+
+\paragraph{A necessary four-point condition.} \citet[Cor.~3.4, Thm.~4.3]{EG2026} show that the wire distances $d(i,j)=c\log_2F(D_{ij}(2))$ of any genuine point extend, without changing prices, to a complete geodesic CAT(0) space. In such a space every four points obey
+\begin{equation}\label{eq:four-point}
+d(A,C)^2+d(B,D)^2\le d(A,B)^2+d(B,C)^2+d(C,D)^2+d(D,A)^2 .
+\end{equation}
+This follows from the CAT(0) inequality for the midpoint $m$ of $AC$: applied with $B$ and with $D$, it bounds the four side squares below by $d(A,C)^2+2d(B,m)^2+2d(D,m)^2$, and $(x+y)^2\le2x^2+2y^2$ bounds $d(B,D)^2$ by the last two terms. A crossing square with sides $1/2$ and diagonals $1$ violates~\eqref{eq:four-point}, so no genuine point has those prices. In the connected strip of Section~\ref{sec:strip}, the cost of distributing Bell pairs between buses is their graph distance, by a routing upper bound and a nested-cut lower bound. For four buses with costs $2$ for all pairs except one pair at cost $4$, the cyclic order that places the long pair as a diagonal requires $4^2+2^2\le4\cdot2^2$, that is $20\le16$. No global genuine point realizes these network prices, even though every local chart is genuine.
+
+\paragraph{Proof of Theorem~\ref{thm:normalization}.} Write $G(T)=F_V(\iota T)$ and $e=e_{UV}>0$. The binary-label argument gives $G(D_U(q))=q^e$. For nonzero $A,B$ on $U$, expand $(A\oplus_UB)^{\otimes n}$ by the number $j$ of $A$ factors. Each type block is locally equivalent to $D_U\big(\binom nj\big)\otimes A^{\otimes j}\otimes B^{\otimes(n-j)}$, whose $G$-value is $\binom nj^eG(A)^jG(B)^{n-j}$. Every block is a restriction of the whole, and conversely the ordinary sum of the blocks is a restriction of their direct sum on $V$. If $M_n$ is the largest block value, then $M_n\le G(A\oplus_UB)^n\le(n+1)M_n$. Taking $1/(ne)$-th powers and comparing with the binomial expansion of $\big(G(A)^{1/e}+G(B)^{1/e}\big)^n$ gives $G(A\oplus_UB)^{1/e}=G(A)^{1/e}+G(B)^{1/e}$, since the polynomial factors disappear in the limit. Multiplicativity, normalization and monotonicity of $G^{1/e}$ are immediate. The calibration identity $c_U\log_2F_U=c_V\log_2F_V\circ\iota$ follows from $c_U=c_Ve$. For $W\subset U\subset V$ the second exponent is $e_{WV}/e_{UV}$, which proves composition. If $e=0$ then $G(T)=1$ for every nonzero $T$, since $1\preceq T\preceq D_U(\mathrm{rank}\,T)$, and no normalization is possible. This is the normalization argument of \citet{EG2026} in physical units.
+
+\paragraph{Scale cocycle and metric gluing.} On a connected graph of charts, calibrations with $c_U=c_Ve_{UV}$ exist if and only if the product of the factors around every oriented cycle is one: necessity telescopes, and for sufficiency one fixes a calibration on one chart and transports it along paths. When shared faces carry equal pair lengths, face identifications are isometries, and the infimum of chartwise path lengths defines a length metric on the glued complex. Lower-dimensional seams have zero volume, so volume is additive. A single normalized point gives lengths at most $c_V$, because $\log_2F(D_{ij}(2))\le1$, so an unbounded geometry needs calibrations that grow along a cofinal family of regions.
+\section{Intrinsic volumes and curvature}\label{app:curvature}
+
+\paragraph{Normal cones.} For a convex polytope $P\subset\mathbb R^d$, the parallel body $P+tB$ decomposes into pieces associated with the faces of $P$, each piece being the product of a face with the part of its normal cone of radius $t$. At a codimension-two face $h$ the normal cone is a planar wedge of opening $\pi-\theta_h$, where $\theta_h$ is the interior dihedral angle, and its radius-$t$ sector has area $\frac12(\pi-\theta_h)t^2$. Comparing with the coefficient $\kappa_2V_{d-2}t^2=\pi V_{d-2}t^2$ in~\eqref{eq:steiner} gives
+\[
+V_{d-2}(P)=\frac1{2\pi}\sum_h v_h(\pi-\theta_h).
+\]
+In a $(d-1)$-simplex, a $(d-2)$-face is a facet, whose normal cone within the simplex's hyperplane is a half-line, but in $\mathbb R^d$ it is a half-plane, of opening $\pi$. Hence $V_{d-2}$ of a $(d-1)$-simplex is half of its boundary $(d-2)$-volume. On $h$ itself $V_{d-2}(h)=v_h$. In three dimensions these give $V_1(e)=l_e$, $V_1(f)=\frac12\mathrm{perimeter}(f)$ and $V_1(T)=\frac1{2\pi}\sum_el_e(\pi-\theta_e)$, the formulas used in Theorems~\ref{thm:tetra} and~\ref{thm:euler-link}. The ball fixes the normalization of Kubota's formula~\eqref{eq:mean-width}: $V_1(B_R)$ is the coefficient of $\kappa_2t^2$ in $\kappa_3(R+t)^3$, namely $4R$, while every width of $B_R$ equals $2R$, so $V_1=2\,\mathbb E_{\mathbf n}W_{\mathbf n}$. For a segment of length $r$, the projection onto a uniformly random direction has mean length $r/2$, consistent with $V_1=r$.
+
+\paragraph{Euler characteristic of links.} The proof of Theorem~\ref{thm:euler-link} counts, at a hinge $h$, the $t_h$ incident top simplices and $f_h$ incident facets. The link of $h$ is a graph whose vertices correspond to facets and whose edges correspond to top simplices, so $\chi(\mathrm{lk}\,h)=f_h-t_h$. Interior hinges of a manifold have circle links ($\chi=0$) and boundary hinges interval links ($\chi=1$), which gives~\eqref{eq:regge-3d}. Degenerate simplices and non-pure complexes are excluded and need separate treatment.
+
+\paragraph{Variations.} For a differentiable family of nondegenerate Euclidean simplices, the Schl\"afli identity $\sum_hv_h\,\dd\theta_{h\sigma}=0$ in each simplex \citep{RivinSchlenker2000} removes the angle variations, so
+\[
+\dd\big(2\pi\mathcal V_{d-2}\big)=\sum_{h\,\mathrm{int}}\epsilon_h\,\dd v_h+\sum_{h\subset\partial K}\psi_h\,\dd v_h .
+\]
+In three dimensions with fixed boundary metric, stationarity under independent interior edge lengths gives $\epsilon_e=0$, the vacuum Regge equations. Fixing the boundary and choosing an action are additional premises, not consequences of the resource structure.
+
+\paragraph{Continuum.} \citet{CheegerMullerSchrader1984} prove that, for piecewise flat approximations of a smooth Riemannian manifold with uniformly bounded fatness and vanishing mesh, the Lipschitz--Killing curvature measures converge weakly to their smooth counterparts. In three dimensions this gives $\Qcurv\to\frac12R\,\dd V$. The theorem concerns controlled geodesic triangulations, not arbitrary edge data. It also concerns values, and convergence of first variations along a physical family is an independent hypothesis (Section~\ref{sec:curvature}).
+
+\paragraph{Layer cake.} For $w_\ell=(\ell^2-r^2)_+/(2\ell)$ one has pointwise $w_\ell(x)=\ell^{-1}\int_0^\ell s\,1\{r(x)<s\}\,\dd s$. For a signed measure of finite total variation on $\{r<\ell\}$, Fubini's theorem applied to its positive and negative parts gives $\int w_\ell\,\dd\Qcurv=\ell^{-1}\int_0^\ell s\,\Qcurv(B_s)\,\dd s$. Another absolutely continuous radial weight replaces $s/\ell$ by $-w'(s)$. A nested family of regions without a calibrated radius does not determine the weight, because relabelling the radius by any increasing function preserves the nesting.
+\section{Operational and modular proofs}\label{app:modular}
+
+\paragraph{No influence.} In Theorem~\ref{thm:influence}, absence of influence for all normal states means $\alpha\circ T=T$ for every admissible $\alpha$, since normal states separate $\mathfrak A$. For $\alpha=\operatorname{Ad}u$, $u$ unitary in $\mathfrak A_i$, this says $T(b)$ commutes with every unitary of $\mathfrak A_i$. Unitaries span a von Neumann algebra, so $T(b)\in\mathfrak A_i'$. For a general set $\mathfrak G$ of admissible normal unital completely positive interventions, the same argument gives $T(\mathfrak B_j)\subseteq\operatorname{Fix}\mathfrak G$, and a smaller set of interventions has a larger fixed-point algebra. If a normal conditional expectation onto $\mathfrak A_i'\cap\mathfrak A$ exists, the condition is equivalent to invariance of $T$ under that expectation, which is the erasure form. For tensor factors the expectation is $\Tr_i/d_i\otimes\mathrm{id}$.
+
+\paragraph{Orientation of half-sided inclusions.} The sign in Theorem~\ref{thm:hsm} can be checked in the affine representation of the line. If $\cM$ corresponds to the half-line $(0,\infty)$ and $\cN$ to $(1,\infty)$, the modular flow of $\cM$ acts as $x\mapsto e^{-2\pi t}x$ and that of $\cN$ as $x\mapsto1+e^{-2\pi t}(x-1)$. For $t\le0$ the first maps $(1,\infty)$ into itself, which is~\eqref{eq:hsm}. The product $\Delta_\cM^{-it}\Delta_\cN^{it}$ is the translation by $e^{2\pi t}-1$, whose derivative at $t=0$ is $2\pi$ times the positive translation generator. This calculation checks orientation only, and the domain statements are those of \citet[Thm.~2.1]{ArakiZsido2005}, which completes the original argument of \citet{Wiesbrock1993}.
+
+\paragraph{Operational translations.} Let $T(a)=e^{iaH}$, $H\ge0$, fix $\Omega$ and satisfy $T(a)\cM T(-a)\subseteq\cM$ for $a\ge0$. Borchers' theorem gives $\Delta_\cM^{it}T(a)\Delta_\cM^{-it}=T(e^{-2\pi t}a)$ \citep{Borchers1992,Borchers1995}. For $\cN=T(1)\cM T(-1)$ and $t\le0$, $\Delta_\cM^{it}\cN\Delta_\cM^{-it}=T(e^{-2\pi t})\cM T(-e^{-2\pi t})\subseteq\cN$. Moreover $\Delta_\cN^{it}=T(1)\Delta_\cM^{it}T(-1)$, so $\Delta_\cM^{-it}\Delta_\cN^{it}=T(e^{2\pi t})T(-1)=T(e^{2\pi t}-1)$, which equals the translation of Theorem~\ref{thm:hsm} at $e^{2\pi t}-1$. The two groups agree on $(-1,\infty)$ and hence everywhere. Without positivity the implementation is not unique: $T(a)V(a)$ with $V$ a group of internal symmetries also implements the translations, but fails Borchers' relation.
+
+\paragraph{Proof of Theorem~\ref{thm:chiral}.} Isotony and covariance give $T(a)\cM T(-a)\subseteq\cM$ for $a\ge0$, so the inclusion is half-sided. A bounded interval inside each half-line makes $\Omega$ cyclic, and one in its commutant makes $\Omega$ separating. The interval $(0,1)$ lies in $\cN'\cap\cM$, so the relative commutant is cyclic and the inclusion is standard. By \citet[Cor.~1.7 and 1.9]{GuidoLongoWiesbrock1998}, standard half-sided inclusions correspond to strongly additive M\"obius-covariant nets $\widehat\cA$ with $\widehat\cA((0,\infty))=\cM$ and $\widehat\cA((1,\infty))=\cN$, whose positive-energy M\"obius representation is fixed by the modular groups. By \citet[Lemma~1.3]{GuidoLongoWiesbrock1998}, strong additivity is equivalent to $\widehat\cA((a,b))=\widehat\cA((a,\infty))\cap\widehat\cA((b,\infty))'$, so with the translations identified with $T$ above,
+\[
+\widehat\cA((a,b))=T(a)\cM T(-a)\cap\big(T(b)\cM T(-b)\big)' .
+\]
+Interval completeness says exactly that $\cA_{\mathrm{op}}((a,b))$ equals the right side, which gives the equivalence of 1 and 2. Locality and isotony always give $\cA_{\mathrm{op}}((a,b))\subseteq\widehat\cA((a,b))$. The geometric modular action of intervals in M\"obius-covariant nets is \citet[Thm.~2.3]{BrunettiGuidoLongo1993}. M\"obius-covariant nets that are not strongly additive exist \citep{BuchholzSchulzMirbach1990}. For them the reconstruction yields a strictly larger dual net, and interval completeness fails.
+
+\paragraph{Gauge reduction.} Let a compact group $G$ act by unitaries $U(g)$ fixing $\Omega$ and normalizing a von Neumann algebra $\cM$ for which $\Omega$ is cyclic and separating. Put $P_0=\int U(g)\,\dd g$, $\cH_0=P_0\cH$, and let $\cM^G$ be the fixed points. Then:
+\begin{enumerate}
+\item $\cM^G\Omega$ is dense in $\cH_0$, since averaging gives $E(x)\Omega=P_0x\Omega$.
+\item Restriction $x\mapsto x|_{\cH_0}$ is injective on $\cM^G$, since $x|_{\cH_0}=0$ gives $x\Omega=0$.
+\item $U(g)$ commutes with the Tomita operator, so $J$ and $\Delta$ restrict to $\cH_0$ and are the modular objects of $\cM^G|_{\cH_0}$.
+\item By Tomita's theorem on $\cH_0$, $(\cM^G|_{\cH_0})'=(\cM')^G|_{\cH_0}$.
+\end{enumerate}
+On $\cH$ itself the commutant of $\cM^G$ is larger, since it contains $U(G)$. Now let $R\mapsto\cF(R)$ be a $G$-covariant field net with fermion parity $\Gamma=U(\gamma)$, $\gamma$ central in $G$, $Z=(1+i\Gamma)/(1+i)$, and twisted duality $\cF(R)'=Z\cF(R')Z^*$. Fixed points are even, so $\operatorname{Ad}Z$ leaves them invariant, and $(\cF(R)')^G=\cF(R')^G$. Writing $\cA(X)=\cF(X)^G|_{\cH_0}$, the commutant identity gives ordinary duality $\cA(R)'=\cA(R')$, where $\cA(R')$ is the neutral part of the field algebra of the whole complement.
+
+\begin{theorem}[Transporter criterion]\label{thm:transporter}
+Let $D=W_1\cap W_2'$ with causal complement $D'=W_1'\cup W_2$, assume twisted duality for $W_1'$, $W_2$ and $D$, and Reeh--Schlieder for these regions. Then
+\[
+\cF(D)^G|_{\cH_0}\subseteq\cA(W_1)\cap\cA(W_2)',
+\]
+with equality if and only if $\cF(W_1')^G\vee\cF(W_2)^G=\big(\cF(W_1')\vee\cF(W_2)\big)^G$. For abelian $G$, and assuming each occurring charge sector of each wedge algebra contains an isometry, equality holds if and only if for every charge $\chi$ there are isometries $V_l\in\cF(W_1')$ and $V_r\in\cF(W_2)$ of charge $\chi$ with $V_lV_r^*\in\cF(W_1')^G\vee\cF(W_2)^G$.
+\end{theorem}
+
+\begin{proof}
+Put $\cM=\cF(W_1')\vee\cF(W_2)$. Twisted locality gives $Z^*\cF(D)Z\subseteq\cM'$, so $\Omega$ is separating for $\cM$, and twisted duality for $D$ gives $\cM'=Z^*\cF(D)Z$. By the commutant identity, $\cF(D)^G|=((\cM')^G)|=(\cM^G|)'$. Duality for the wedges gives $\cA(W_1)\cap\cA(W_2)'=(\cA(W_1')\vee\cA(W_2))'$. Since restriction is injective and normal on $\cM^G$, the two commutants agree if and only if the generated algebras agree. For the transporter form, graded locality makes every element of a dense subalgebra of $\cM$ a sum of products $xy$ with $x\in\cF(W_1')$, $y\in\cF(W_2)$ of definite charges. Averaging gives $\sum_\chi x^{(\chi)}y^{(\bar\chi)}$, and
+\[
+x^{(\chi)}y^{(\bar\chi)}=\big(x^{(\chi)}V_l^*\big)\big(V_lV_r^*\big)\big(V_ry^{(\bar\chi)}\big),
+\]
+whose outer factors are neutral elements of the two wedge algebras.
+\end{proof}
+
+If the two wedge algebras are split, so that $\cM$ is their spatial tensor product, the automorphism $\alpha_g\otimes\mathrm{id}$ fixes the separately neutral algebras but multiplies a transporter $xy$ of charge $\chi\ne1$ by $\chi(g)$. Equality then fails, in agreement with the analysis of fixed-point nets in massive $1{+}1$ dimensional theories by \citet{Muger1998}. In a $1{+}1$ dimensional product of conformal chiral nets the two components of $D'$ touch at the conformal point at infinity in each chirality. Transporters across that point are generated by neutral operators whenever the neutral subnet of one chirality is strongly additive. For the U(1)-current net this follows from second quantization, because a point has zero $H^{1/2}$-capacity on a line.
+
+\paragraph{Insufficient relative commutants.} A proper half-sided inclusion need not localize bounded regions, because a spectator factor can destroy the cyclicity of the relative commutant. If $(\cN_0\subset\cM_0,\Omega_0)$ is standard and $R$ is a factor on a space of dimension greater than one with cyclic separating $\xi$, then $\cN_0\bar\otimes R\subset\cM_0\bar\otimes R$ is half-sided for $\Omega_0\otimes\xi$, but its relative commutant is $(\cN_0'\cap\cM_0)\otimes\mathbb C$, which is not cyclic. A spectator factor present in every region preserves every translation property while destroying bounded localization.
+
+\paragraph{The orthant.} If $d\ge3$ nontrivial half-sided pairs are tensored, each translation generator has spectrum $[0,\infty)$, because dilation covariance moves any nonzero spectral value through all positive values and the spectrum is closed. The joint spectrum of the commuting generators is the orthant $\mathbb R_+^d$, a cone with flat boundary faces. Conversely, if a translation space carries a clock $\tau$, a rest vector $e$ in the interior of a closed reachability cone $C$, and a positive quadratic form $h$ on $\ker\tau$, and a common symmetry fixes $e$ and $\tau$, preserves $C$ and $h$, and acts transitively on the $h$-unit sphere, then $C=\{te+x:t\ge0,\ h(x,x)\le c^2t^2\}$ is a Lorentz cone, under premises that go beyond spectral compatibility.
+
+\paragraph{Fixed-party modular preservation.} Let $\cH_A\otimes\cH_B$ be finite dimensional with $\dim\cH_A,\dim\cH_B\ge2$, and let $H=H^*$. If $e^{itH}$ maps every product vector to a product vector for every $t$, differentiating at $a\otimes b$ gives $[(1-aa^*)\otimes(1-bb^*)]H(a\otimes b)=0$. Testing this on suitable basis vectors shows that the off-diagonal blocks of $H$ are scalar in each factor and that the diagonal remainder is a sum of a row and a column, so $H=H_A\otimes1+1\otimes H_B$. For $H=\log\rho$ with faithful $\rho$ this gives $\rho=\rho_A\otimes\rho_B$. For $\rho\propto e^{\beta Z\otimes Z}$ the flow maps $|{+}{+}\rangle$ to a vector with coefficient matrix $\frac12\begin{psmallmatrix}e^{i\beta t}&e^{-i\beta t}\\ e^{-i\beta t}&e^{i\beta t}\end{psmallmatrix}$ up to a phase, whose determinant $\frac i2\sin(2\beta t)$ is nonzero for generic $t$. The flattening rank, a genuine spectral point, jumps from one to two.
+\section{Statistical proofs}\label{app:statistics}
+
+\paragraph{First law and stability.} Let $\sigma>0$ on a finite-dimensional support and $X$ traceless Hermitian on it. Differentiating $\Tr f(\sigma+tX)$ with $f(s)=-s\log s$ gives $\dd S_\sigma(X)=-\Tr\big((\log\sigma+I)X\big)=\Tr(K_\sigma X)$. Every such $X$ is a two-sided tangent, since $\sigma+tX>0$ for $|t|\,\|X\|<\lambda_{\min}(\sigma)$. The second derivative,
+\[
+\dd^2S_\sigma(X,X)=-\int_0^\infty\Tr\big[X(\sigma+s)^{-1}X(\sigma+s)^{-1}\big]\,\dd s<0 ,
+\]
+shows that a stationary faithful state is a strict local maximum of the joint entropy on an affine constraint set. This concerns the joint entropy only, since a sum of reduced entropies has its own gradient and Hessian.
+
+\paragraph{Complete tangent criterion.} With $B=\Phi_\rG^*(K_\rG)+\Phi_\rM^*(K_\rM)$, the derivative of $S_\rG+S_\rM$ along $X$ is $\Tr(BX)$. In the real Hilbert space of supported Hermitian matrices, a functional vanishes on $\cC^\perp$ if and only if its representative lies in $(\cC^\perp)^\perp=\cC$, which is Theorem~\ref{thm:tangent}. If $B\notin\cC$, the projection $R$ of $B$ onto $\cC^\perp$ is an admissible direction along which the entropy sum increases at rate $\|R\|$. For arbitrary supported states the marginal sum differs from the joint modular Hamiltonian by the correlation operator $\mathcal L_\sigma=\log\sigma-(\log\sigma_\rG\otimes I+I\otimes\log\sigma_\rM)$, whose mean is the mutual information. At a joint constrained equilibrium, marginal compensation is equivalent to $\mathcal L_\sigma\in\cC$.
+
+\paragraph{Charge sectors.} If $\cH_Q=\bigoplus_q\cH_{\rG,q}\otimes\cH_{\rM,Q-q}$ with sector dimensions $g_q$ and $m_q$, and $\sigma$ is the uniform state on $\cH_Q$, the reduced states are block scalar and $B$ restricted to sector $q$ equals $\log\big(D^2/(g_qm_q)\big)$, with $D=\sum_qg_qm_q$. Normalization-only compensation therefore holds if and only if $g_qm_q$ is independent of $q$. With general budgets, the criterion is $\log(g_qm_q)=c+\sum_a\mu_ac_a(q)$.
+
+\paragraph{Common potentials and the charge--area criterion.} For $\sigma_\rG\propto e^{-\sum_a\lambda_aQ_{\rG,a}}$ and $\sigma_\rM\propto e^{-\sum_a\lambda_aQ_{\rM,a}}$, taking logarithms gives~\eqref{eq:common}, and every tangent that fixes the total charges annihilates its right side, giving~\eqref{eq:compensation}. The charges need not commute, since the statement concerns expectation constraints. If an independently defined area observable $\widehat A$ is the differential representative of the area at the reference, then $\dd\langle Q_\rG\rangle=\kappa\,\dd A$ on the full tangent if and only if $Q_\rG-\kappa\widehat A\in\cC$. When comparison maps move, $\dd S_R=\Tr\big(K_R[\Phi_0(\dot\rho)+\dot\Phi_0(\sigma)]\big)$, and both differentials include the second term.
+
+\paragraph{Proof of Theorem~\ref{thm:factor}.} Decompose the Hermitian operators orthogonally as
+\[
+\mathbb RI\oplus(\mathrm{Herm}_0(\cH_\rG)\otimes I)\oplus(I\otimes\mathrm{Herm}_0(\cH_\rM))\oplus(\mathrm{Herm}_0(\cH_\rG)\otimes\mathrm{Herm}_0(\cH_\rM)),
+\]
+where $\mathrm{Herm}_0$ denotes traceless Hermitian operators. The last component of $H$ is its genuine interaction
+\[
+H_{\mathrm{int}}=H-\frac{\Tr_\rM H}{d_\rM}\otimes I-I\otimes\frac{\Tr_\rG H}{d_\rG}+\frac{\Tr H}{d_\rG d_\rM}I ,
+\]
+assumed nonzero. Since $S(\rG|\rM)=S_{\rG\rM}-S_\rM$, the first law gives $\dd S(\rG|\rM)(X)=\Tr\big(X(K_\sigma-I\otimes K_\rM)\big)$ with no product assumption. Because $K_\sigma=\beta H+\log Z$ lies in $\cC=\operatorname{span}\{I,H,V\}$, the identity $\dd S(\rG|\rM)=\eta\,\dd A$ on $\cT=\cC^\perp$ holds if and only if $I\otimes K_\rM+\eta A=aI+bH+cV$ for some real $a,b,c$. The left side and $I,V$ have no interaction component, so $bH_{\mathrm{int}}=0$ and $b=0$. The pure-matter component then gives $K_\rM\propto I$, that is $\sigma_\rM=I/d_\rM$, and the pure-geometry component gives $\eta A_\rG\in\operatorname{span}\{I_\rG,V_\rG\}$. The converse follows by reversing these steps. If $\eta\ne0$ then $A_\rG=a'I+c'V_\rG$, so $\dd A=0$ whenever $\dd V=0$.
+
+The size of the defect can be estimated as follows. With $\mathcal D_0=\operatorname{span}\{I,V\}$, $h=\Pi_{\mathcal D_0^\perp}H=h_{\mathrm{loc}}+H_{\mathrm{int}}$ and $b=\Pi_{\mathcal D_0^\perp}(I\otimes K_\rM+\eta A)$, the residual $r_\eta$ of $I\otimes K_\rM+\eta A$ orthogonal to $\cC$ obeys
+\[
+\|r_\eta\|_2^2\ \ge\ \frac{\|H_{\mathrm{int}}\|_2^2}{\|h_{\mathrm{loc}}\|_2^2+\|H_{\mathrm{int}}\|_2^2}\Big[d_\rG\,\|K_\rM^0\|_2^2+\eta^2d_\rM\,\|A_\rG^\perp\|_2^2\Big],
+\]
+where $K_\rM^0$ is the traceless part of $K_\rM$ and $A_\rG^\perp$ the component of $A_\rG$ orthogonal to $I_\rG$ and $V_\rG$. The bound depends on dimension and norm and does not survive as the interaction vanishes. At zero interaction a product Gibbs reference can support a nontrivial energy-exchange area law, so the hypothesis $H_{\mathrm{int}}\ne0$ is essential. Nonfaithful references, moving comparisons, nonfactor algebras and type III algebras lie outside the theorem.
+
+\paragraph{Same partition function, different entropy.} A scalar weight $dw$ on a one-dimensional space and the operator $wI_d$ have the same partition function $Z_1=dw$, but replica moments $(dw)^n$ and $dw^n$, and entropies $0$ and $\log d$. The ordinary partition function alone does not identify a physical replica trace, and an action saddle need not be an entropy extremum.
+\section{Weighted response and Einstein normalization}\label{app:gravity}
+
+\paragraph{Green identity.} For smooth $w$ and $\gamma$ on a smooth bounded domain $U$ with outward normal $\nu$,
+\[
+\int_Uw\,DR_h[\gamma]\,\dd V=\int_U\langle DR_h^*w,\gamma\rangle\,\dd V+\int_{\partial U}\Big\{w\big[(\operatorname{div}\gamma)(\nu)-\partial_\nu\operatorname{tr}\gamma\big]-\gamma(\nu,\nabla w)+(\partial_\nu w)\operatorname{tr}\gamma\Big\}\dd A .
+\]
+It follows from integrating $\nabla^i\nabla^j\gamma_{ij}$ once to produce $w(\operatorname{div}\gamma)(\nu)$ and $-\nabla w\cdot\operatorname{div}\gamma$, integrating the latter again to produce $\Hess w:\gamma$ and $-\gamma(\nu,\nabla w)$, and integrating $-w\Delta\operatorname{tr}\gamma$ twice. With $w=0$ on $\partial U$ and a constant $\chi$,
+\[
+\delta A-\chi\delta V+\frac12\int_Uw\,DR_h[\gamma]=\frac12\int_U\gamma:(DR_h^*w-\chi h)+\frac12\int_{\partial U}(\partial_\nu w+1)(\operatorname{tr}\gamma-\gamma_{\nu\nu})+\int_{\partial U}(H-\chi)f .
+\]
+For necessity in Theorem~\ref{thm:response}: compactly supported $\gamma$ give the interior equation. Variations vanishing on the boundary, with prescribed normal derivative of their tangential trace, force $w=0$. Arbitrary boundary values of the tangential trace then force $\partial_\nu w=-1$, and arbitrary $f$ force $H=\chi$. If only a restricted class of variations is physical, only the annihilation of that class by the defect follows, not the pointwise equations. When the other boundary conditions hold smoothly, $\Hess w|_{T\partial U}=(\partial_\nu w)\,\mathrm{II}=-\mathrm{II}$ together with $\Hess w=-\chi h/(n-1)$ gives $\mathrm{II}=\chi h_T/(n-1)$, so $H=\chi$ is then automatic.
+
+\paragraph{Flat ball.} For $w_B=(\ell^2-r^2)/(2\ell)$ in $\mathbb R^3$: $\Hess w_B=-I/\ell$, $\Delta w_B=-3/\ell$, $DR^*w_B=2I/\ell$, $w_B|_{r=\ell}=0$, $\partial_rw_B|_{r=\ell}=-1$ and $H=2/\ell$. Every defect term vanishes, giving~\eqref{eq:weighted-variation}. In $n$ dimensions the coefficient is $(n-1)/\ell$. Around a reference of constant scalar curvature $R_0$, the weighted functional must be taken as $\frac1{4\pi}\int w(R-R_0)\,\dd V$ together with the appropriate curved lapse.
+
+\paragraph{Curved cylinder.} On $U=[0,\pi/k]\times S^{n-1}(r_0)$ with metric $\dd t^2+r_0^2\dd\Omega_{n-1}^2$, $k^2=(n-2)/r_0^2$ and $w=\sin(kt)/k$, one has $\Ric_{tt}=0$ and $\Ric$ on the sphere equal to $(n-2)r_0^{-2}h_T=k^2h_T$. Since $w''=-k^2w$, the adjoint gives $DR^*w=0$. At both ends $w=0$ and the outward derivative is $-1$, and both boundary spheres are totally geodesic, so $H=0=\chi$. All conditions of~\eqref{eq:bvp} hold on a region with two boundary components.
+
+\paragraph{Combining approximate identities.} On one common space $X$ of variations, abbreviate $K'=\delta\langle K_B\rangle$ and $S'=\delta\Cspec[w_B]$, and define the defects
+\[
+\begin{gathered}
+e_{\mathrm{stat}}=\delta S_\geom+\delta S_\rM,\qquad e_{\mathrm{pot}}=\delta S_\geom-\lambda\delta Q_\rG,\qquad e_Q=\delta Q_\rG-\kappa\delta A,\\
+e_{\mathrm{mod}}=\delta S_\rM-K',\qquad e_{\mathrm{curv}}=\delta A-\tfrac2\ell\delta V+2\pi S',
+\end{gathered}
+\]
+with $\eta=\lambda\kappa$. Direct expansion gives the exact identity
+\[
+e_{\mathrm{stat}}-e_{\mathrm{pot}}-\lambda e_Q-e_{\mathrm{mod}}-\eta\,e_{\mathrm{curv}}=K'-2\pi\eta S'+\frac{2\eta}{\ell}\,\delta V .
+\]
+On the fixed-volume part of $X$ the last term vanishes, so in any dual norm $\|K'-2\pi\eta S'\|\le\|e_{\mathrm{stat}}\|+\|e_{\mathrm{pot}}\|+|\lambda|\,\|e_Q\|+\|e_{\mathrm{mod}}\|+|\eta|\,\|e_{\mathrm{curv}}\|$. The estimate requires all defects to be defined on the same $X$.
+
+\paragraph{Kernel moments.} For $w_B$ on a three-ball,
+\[
+\int_{B_\ell}w_B\,\dd^3x=\frac{4\pi\ell^4}{15},\qquad
+\frac{\int_{B_\ell}w_B\,x_ix_j\,\dd^3x}{\int_{B_\ell}w_B\,\dd^3x}=\frac{\ell^2}{7}\,\delta_{ij},
+\]
+so for a $C^4$ function $F$, $\big(\int w_BF\big)/\big(\int w_B\big)=F(0)+\frac{\ell^2}{14}\Delta F(0)+O(\ell^4)$. Errors $o(\ell^4)$ in~\eqref{eq:weighted-einstein} therefore vanish after division by the mass, and the integrand vanishes at the centre.
+
+\paragraph{Normalization chain.} From $\delta\Cspec[w_B]=\frac1{4\pi}\int w_B\,\delta R^{(3)}$, the central equation reads $\frac\eta2\int w_B\,\delta R^{(3)}=\delta\langle K_B\rangle$. With~\eqref{eq:stress} and $\delta R^{(3)}=2\delta G_{uu}$ this is $\eta\int w_B\,\delta G_{uu}=\frac{2\pi}\hbar\int w_B\,\delta T_{uu}$, so the coefficient is $2\pi/(\hbar\eta)$, which equals $8\pi G$ for $\eta=1/(4\hbar G)$. The kernel moments, the adjoint identity, this chain, the tetrahedral identity~\eqref{eq:tetra}, the mean-width normalization and the curvature identity~\eqref{eq:regge-3d} on a complex with a nonzero interior deficit were checked independently by a short symbolic and numerical computation.
+\section{Numerical measurements and controls}\label{app:numerical}
+The BCC torus has $L^3/4$ sites, reaching 268,435,456 at $L=1024$. The lattice spacing is held fixed. The entropy calculations use transverse translations, reflections and exchange of axes to sum all transverse modes with their multiplicities. For the occupied-band projector $P$ and a slab $B$, the cross-boundary block obeys $P_{B\bar B}P_{\bar B B}=P_B(1-P_B)$. Its singular values determine the free-fermion entropy and the derivative in~\eqref{eq:bcc-beta}. Gapped transverse sectors admit boundary-layer truncation. The threshold $2\times10^{-12}$ is applied to both projector and curvature-normalized derivative kernels. Long-ranged sectors retain the full slab. At $L=24$ a direct four-spinor derivative agrees with the reduced calculation to $4\times10^{-14}$ in $\beta/a^2$. The original midpoint hopping perturbation includes both the symmetrized lapse vertex and a Wilson-mass variation. The latter changes by only $2.82\times10^{-6}a^2$ for the primary mode on the last doubling.
+
+The retarded calculation uses the microscopic particle--hole transition weights and the dynamical links of~\eqref{eq:bcc-hamiltonian}. Positivity and the unit sum of link spectral weights bound the weight of every unexamined pole. The independently measured intercept and slope come from a line through the three measured values in a least-squares fit to $(\omega/c)^2=m^2+b\hat q^2$. Neither parameter is used to adjust the entropy prediction. Frequencies agree with direct diagonalization within $7.2\times10^{-13}$ in Hamiltonian units on the $L=24,48$ controls. The uniform curvature matrix element vanishes, so the finite-momentum extrapolation makes a stronger test than inserting the known uniform oscillator frequency.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{r r r r r}
+\toprule
+& \multicolumn{2}{c}{Raw $\beta_{\rm ent}/a^2$} & \multicolumn{2}{c}{Subtracted $\beta_{\rm sub}/a^2$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+$L$ & $n=2$ & $n=4$ & $n=2$ & $n=4$\\
+\midrule
+128 & 0.06699748 & 0.06293146 & 0.05503940 & 0.05453772\\
+256 & 0.07056738 & 0.06652677 & 0.05504029 & 0.05456868\\
+384 & 0.07265453 & 0.06861515 & 0.05503909 & 0.05456957\\
+512 & 0.07413563 & 0.07009584 & 0.05503838 & 0.05456875\\
+768 & 0.07622350 & 0.07218284 & 0.05503768 & 0.05456740\\
+1024 & 0.07770508 & 0.07366389 & 0.05503736 & 0.05456664\\
+\bottomrule
+\end{tabular}
+\caption{Static slab response at two axial mode numbers. Both springs require $\beta/a^2=0.07148133$ from their measured gap. Additional 8- and 16-period measurements check the box dependence at fixed wavelength.}\label{tab:bcc-sizes}
+\end{table}
+
+Table~\ref{tab:bcc-sizes} gives the two principal size sequences. The parameter-free predictions for the two reserved sizes concern the \emph{increments}. In units of $a^2$ these were $0.00356897$ and $0.00356770$ for $384\to768$, and $0.00356944$ and $0.00356805$ for $512\to1024$. The finite-mode offsets matter: increasing the box at fixed mode also increases the wavelength. At $\lambda=48a$ the remainders for 2, 4, 8 and 16 periods are $0.05503333$, $0.05456348$, $0.05452773$ and $0.05452546$. At eight periods increasing the wavelength from $64a$ to $96a$ changes the coefficient by $7.91\times10^{-7}a^2$. Using $q$ in the logarithm or each slab's flat entropy density shifts the two $L=1024$ remainders by less than $1.3\times10^{-7}a^2$. The observed plateau is a finite-range result. Freezing the anomaly amplitude at its $L=256$ value can leave residual asymptotic drift.
+
+\paragraph{Reproduction.}
+The accompanying research workspace contains the model definitions, numerical drivers and machine-readable results. The postulate, holographic, fuzzy-sphere, IKKT and bottom-up suites each have a verification driver under their respective model directory. The connected-lattice source and probe preparations are implemented in \texttt{run\_coupled\_bcc\_experiment.py}. Under \texttt{QRT\_nonequilibrium\_beyond\_einstein/code}, the drivers \texttt{test\_bcc\_starobinsky.py} and \texttt{test\_bcc\_neighbor\_starobinsky.py} generate the uncoupled and neighbour-coupled pole tests. The drivers \texttt{test\_bcc\_long\_wavelength.py} and \texttt{test\_bcc\_dirac\_subtraction.py} produce the size sequence and the fixed-scale comparison, respectively. The associated JSON records the spring constants, entropy modes, gap measurements and convergence controls. The broader model checks include independent tests of the matrix rotation sector, the propagation delay and the two-level entropy Hessian.
+\FloatBarrier
+
+\begin{thebibliography}{45}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aharony et~al.(2008)Aharony, Bergman, Jafferis, and
+  Maldacena]{AharonyEtAl2008}
+Ofer Aharony, Oren Bergman, Daniel~Louis Jafferis, and Juan Maldacena.
+\newblock {N=6} superconformal {Chern--Simons}-matter theories, {M2}-branes and
+  their gravity duals, 2008.
+\newblock \href{https://arxiv.org/abs/0806.1218}{arXiv:0806.1218}.
+
+\bibitem[Araki(1971)]{Araki1971}
+Huzihiro Araki.
+\newblock On quasifree states of {CAR} and {B}ogoliubov automorphisms.
+\newblock \emph{Publications of the Research Institute for Mathematical
+  Sciences}, 6:\penalty0 385--442, 1971.
+\newblock \doi{10.2977/prims/1195193913}.
+
+\bibitem[Araki and Zsid{\'o}(2005)]{ArakiZsido2005}
+Huzihiro Araki and L{\'a}szl{\'o} Zsid{\'o}.
+\newblock Extension of the structure theorem of {B}orchers and its application
+  to half-sided modular inclusions.
+\newblock \emph{Reviews in Mathematical Physics}, 17:\penalty0 491--543, 2005.
+\newblock \doi{10.1142/S0129055X05002388}.
+
+\bibitem[Baumg{\"a}rtel et~al.(2002)Baumg{\"a}rtel, Jurke, and
+  Lled{\'o}]{BaumgaertelJurkeLledo2002}
+Hellmut Baumg{\"a}rtel, Matthias Jurke, and Fernando Lled{\'o}.
+\newblock Twisted duality of the {CAR}-algebra.
+\newblock \emph{Journal of Mathematical Physics}, 43\penalty0 (8):\penalty0
+  4158--4179, 2002.
+\newblock \doi{10.1063/1.1483376}.
+
+\bibitem[Bennett et~al.(1997)Bennett, DiVincenzo, and
+  Smolin]{BennettDiVincenzoSmolin1997}
+Charles~H. Bennett, David~P. DiVincenzo, and John~A. Smolin.
+\newblock Capacities of quantum erasure channels.
+\newblock \emph{Physical Review Letters}, 78\penalty0 (16):\penalty0
+  3217--3220, 1997.
+\newblock \doi{10.1103/PhysRevLett.78.3217}.
+
+\bibitem[Bisognano and Wichmann(1975)]{BisognanoWichmann1975}
+Joseph~J. Bisognano and Eyvind~H. Wichmann.
+\newblock On the duality condition for a {H}ermitian scalar field.
+\newblock \emph{Journal of Mathematical Physics}, 16:\penalty0 985--1007, 1975.
+\newblock \doi{10.1063/1.522605}.
+
+\bibitem[Bisognano and Wichmann(1976)]{BisognanoWichmann1976}
+Joseph~J. Bisognano and Eyvind~H. Wichmann.
+\newblock On the duality condition for quantum fields.
+\newblock \emph{Journal of Mathematical Physics}, 17:\penalty0 303--321, 1976.
+\newblock \doi{10.1063/1.522898}.
+
+\bibitem[Borchers(1992)]{Borchers1992}
+Hans-J{\"u}rgen Borchers.
+\newblock The {CPT}-theorem in two-dimensional theories of local observables.
+\newblock \emph{Communications in Mathematical Physics}, 143:\penalty0
+  315--332, 1992.
+\newblock \doi{10.1007/BF02099011}.
+
+\bibitem[Borchers(1995)]{Borchers1995}
+Hans-J{\"u}rgen Borchers.
+\newblock On the use of modular groups in quantum field theory.
+\newblock \emph{Annales de l'Institut Henri Poincar{\'e}, Physique
+  Th{\'e}orique}, 63\penalty0 (4):\penalty0 331--382, 1995.
+
+\bibitem[Bratteli and Robinson(1987)]{BratteliRobinson1987}
+Ola Bratteli and Derek~W. Robinson.
+\newblock \emph{Operator Algebras and Quantum Statistical Mechanics 1}.
+\newblock Springer, Berlin, second edition, 1987.
+\newblock \doi{10.1007/978-3-662-02520-8}.
+
+\bibitem[Brunetti et~al.(1993)Brunetti, Guido, and
+  Longo]{BrunettiGuidoLongo1993}
+Romeo Brunetti, Daniele Guido, and Roberto Longo.
+\newblock Modular structure and duality in conformal quantum field theory.
+\newblock \emph{Communications in Mathematical Physics}, 156:\penalty0
+  201--219, 1993.
+\newblock \doi{10.1007/BF02096738}.
+
+\bibitem[Buchholz and Schulz-Mirbach(1990)]{BuchholzSchulzMirbach1990}
+Detlev Buchholz and Hanns Schulz-Mirbach.
+\newblock Haag duality in conformal quantum field theory.
+\newblock \emph{Reviews in Mathematical Physics}, 2\penalty0 (1):\penalty0
+  105--125, 1990.
+\newblock \doi{10.1142/S0129055X90000053}.
+
+\bibitem[Buchholz et~al.(2000)Buchholz, Dreyer, Florig, and
+  Summers]{BuchholzDreyerFlorigSummers2000}
+Detlev Buchholz, Olaf Dreyer, Martin Florig, and Stephen~J. Summers.
+\newblock Geometric modular action and spacetime symmetry groups.
+\newblock \emph{Reviews in Mathematical Physics}, 12\penalty0 (4):\penalty0
+  475--560, 2000.
+\newblock \doi{10.1142/S0129055X00000174}.
+
+\bibitem[Bueno et~al.(2017)Bueno, Min, Speranza, and Visser]{BuenoEtAl2017}
+Pablo Bueno, Vincent~S. Min, Antony~J. Speranza, and Manus~R. Visser.
+\newblock Entanglement equilibrium for higher order gravity, 2017.
+\newblock \href{https://arxiv.org/abs/1612.04374}{arXiv:1612.04374}.
+
+\bibitem[Casini et~al.(2011)Casini, Huerta, and Myers]{CasiniHuertaMyers2011}
+Horacio Casini, Marina Huerta, and Robert~C. Myers.
+\newblock Towards a derivation of holographic entanglement entropy.
+\newblock \emph{Journal of High Energy Physics}, 2011\penalty0 (5):\penalty0
+  036, 2011.
+\newblock \doi{10.1007/JHEP05(2011)036}.
+
+\bibitem[Casini et~al.(2017)Casini, Teste, and Torroba]{CasiniTesteTorroba2017}
+Horacio Casini, Eduardo Teste, and Gonzalo Torroba.
+\newblock Modular {Hamiltonians} on the null plane and the {Markov} property of
+  the vacuum state, 2017.
+\newblock \href{https://arxiv.org/abs/1703.10656}{arXiv:1703.10656}.
+
+\bibitem[Cheeger et~al.(1984)Cheeger, M{\"u}ller, and
+  Schrader]{CheegerMullerSchrader1984}
+Jeff Cheeger, Werner M{\"u}ller, and Robert Schrader.
+\newblock On the curvature of piecewise flat spaces.
+\newblock \emph{Communications in Mathematical Physics}, 92\penalty0
+  (3):\penalty0 405--454, 1984.
+\newblock \doi{10.1007/BF01210729}.
+
+\bibitem[Christandl et~al.(2023)Christandl, Vrana, and
+  Zuiddam]{ChristandlVranaZuiddam2023}
+Matthias Christandl, P{\'e}ter Vrana, and Jeroen Zuiddam.
+\newblock Universal points in the asymptotic spectrum of tensors.
+\newblock \emph{Journal of the American Mathematical Society}, 36\penalty0
+  (1):\penalty0 31--79, 2023.
+\newblock \doi{10.1090/jams/996}.
+
+\bibitem[Guido et~al.(1998)Guido, Longo, and
+  Wiesbrock]{GuidoLongoWiesbrock1998}
+Daniele Guido, Roberto Longo, and Hans-Werner Wiesbrock.
+\newblock Extensions of conformal nets and superselection structures.
+\newblock \emph{Communications in Mathematical Physics}, 192\penalty0
+  (1):\penalty0 217--244, 1998.
+\newblock \doi{10.1007/s002200050297}.
+
+\bibitem[Hislop and Longo(1982)]{HislopLongo1982}
+Peter~D. Hislop and Roberto Longo.
+\newblock Modular structure of the local algebras associated with the free
+  massless scalar field theory.
+\newblock \emph{Communications in Mathematical Physics}, 84:\penalty0 71--85,
+  1982.
+\newblock \doi{10.1007/BF01208372}.
+
+\bibitem[Horodecki et~al.(2007)Horodecki, Oppenheim, and
+  Winter]{HorodeckiOppenheimWinter2007}
+Micha{\l} Horodecki, Jonathan Oppenheim, and Andreas Winter.
+\newblock Quantum state merging and negative information.
+\newblock \emph{Communications in Mathematical Physics}, 269\penalty0
+  (1):\penalty0 107--136, 2007.
+\newblock \doi{10.1007/s00220-006-0118-x}.
+
+\bibitem[Huerta(2012)]{Huerta2012}
+Marina Huerta.
+\newblock Numerical determination of the entanglement entropy for free fields
+  in the cylinder, 2012.
+\newblock \href{https://arxiv.org/abs/1112.1277}{arXiv:1112.1277}.
+
+\bibitem[Jacobson(1995)]{Jacobson1995}
+Ted Jacobson.
+\newblock Thermodynamics of spacetime: The {E}instein equation of state.
+\newblock \emph{Physical Review Letters}, 75:\penalty0 1260--1263, 1995.
+\newblock \doi{10.1103/PhysRevLett.75.1260}.
+
+\bibitem[Jacobson(2016)]{Jacobson2016}
+Ted Jacobson.
+\newblock Entanglement equilibrium and the {E}instein equation.
+\newblock \emph{Physical Review Letters}, 116:\penalty0 201101, 2016.
+\newblock \doi{10.1103/PhysRevLett.116.201101}.
+
+\bibitem[Jacobson and Visser(2019)]{JacobsonVisser2019}
+Ted Jacobson and Manus~R. Visser.
+\newblock Gravitational thermodynamics of causal diamonds in {(A)dS}.
+\newblock \emph{SciPost Physics}, 7:\penalty0 079, 2019.
+\newblock \doi{10.21468/SciPostPhys.7.6.079}.
+
+\bibitem[Jensen et~al.(2023)Jensen, Sorce, and
+  Speranza]{JensenSorceSperanza2023}
+Kristan Jensen, Jonathan Sorce, and Antony Speranza.
+\newblock Generalized entropy for general subregions in quantum gravity, 2023.
+\newblock \href{https://arxiv.org/abs/2306.01837}{arXiv:2306.01837}.
+
+\bibitem[Lotz and Tropp(2020)]{LotzTropp2020}
+Martin Lotz and Joel~A. Tropp.
+\newblock Sharp phase transitions in {E}uclidean integral geometry.
+\newblock ACM Technical Report 2020-01, California Institute of Technology,
+  2020.
+
+\bibitem[Miao and Tam(2009)]{MiaoTam2008}
+Pengzi Miao and Luen-Fai Tam.
+\newblock On the volume functional of compact manifolds with boundary with
+  constant scalar curvature.
+\newblock \emph{Calculus of Variations and Partial Differential Equations},
+  36\penalty0 (2):\penalty0 141--171, 2009.
+\newblock \doi{10.1007/s00526-008-0221-2}.
+
+\bibitem[Minguzzi(2019)]{Minguzzi2019}
+Ettore Minguzzi.
+\newblock Lorentzian causality theory.
+\newblock \emph{Living Reviews in Relativity}, 22:\penalty0 3, 2019.
+\newblock \doi{10.1007/s41114-019-0019-x}.
+
+\bibitem[Morinelli(2018)]{Morinelli2018}
+Vincenzo Morinelli.
+\newblock The {B}isognano--{W}ichmann property on nets of standard subspaces,
+  some sufficient conditions.
+\newblock \emph{Annales Henri Poincar{\'e}}, 19\penalty0 (3):\penalty0
+  937--958, 2018.
+\newblock \doi{10.1007/s00023-017-0636-4}.
+
+\bibitem[M{\"u}ger(1998)]{Muger1998}
+Michael M{\"u}ger.
+\newblock Superselection structure of massive quantum field theories in 1+1
+  dimensions.
+\newblock \emph{Reviews in Mathematical Physics}, 10\penalty0 (8):\penalty0
+  1147--1170, 1998.
+\newblock \doi{10.1142/S0129055X98000380}.
+
+\bibitem[{OpenAI}(2026)]{EG2026}
+{OpenAI}.
+\newblock Euclidean geometry in the asymptotic spectrum of tensors.
+\newblock Preprint, November 2026.
+\newblock URL
+  \url{https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}.
+
+\bibitem[Ramgoolam(2001)]{Ramgoolam2001}
+Sanjaye Ramgoolam.
+\newblock On spherical harmonics for fuzzy spheres in diverse dimensions, 2001.
+\newblock \href{https://arxiv.org/abs/hep-th/0105006}{arXiv:hep-th/0105006}.
+
+\bibitem[Regge(1961)]{Regge1961}
+Tullio Regge.
+\newblock General relativity without coordinates.
+\newblock \emph{Il Nuovo Cimento}, 19:\penalty0 558--571, 1961.
+\newblock \doi{10.1007/BF02733251}.
+
+\bibitem[Rivin and Schlenker(2000)]{RivinSchlenker2000}
+Igor Rivin and Jean-Marc Schlenker.
+\newblock On the {S}chl{\"a}fli differential formula.
+\newblock arXiv:math/0001176, 2000.
+
+\bibitem[Solodukhin(2008)]{Solodukhin2008}
+Sergey~N. Solodukhin.
+\newblock Entanglement entropy, conformal invariance and extrinsic geometry,
+  2008.
+\newblock \href{https://arxiv.org/abs/0802.3117}{arXiv:0802.3117}.
+
+\bibitem[Sperling and Steinacker(2019)]{SperlingSteinacker2019}
+Marcus Sperling and Harold~C. Steinacker.
+\newblock Covariant cosmological quantum space-time, higher-spin and gravity in
+  the {IKKT} matrix model, 2019.
+\newblock \href{https://arxiv.org/abs/1901.03522}{arXiv:1901.03522}.
+
+\bibitem[Starobinsky(1980)]{Starobinsky1980}
+A.~A. Starobinsky.
+\newblock A new type of isotropic cosmological models without singularity.
+\newblock \emph{Physics Letters B}, 91:\penalty0 99--102, 1980.
+\newblock \doi{10.1016/0370-2693(80)90670-X}.
+
+\bibitem[Steinacker(2023)]{Steinacker2023}
+Harold~C. Steinacker.
+\newblock One-loop effective action and emergent gravity on quantum spaces in
+  the {IKKT} matrix model, 2023.
+\newblock \href{https://arxiv.org/abs/2303.08012}{arXiv:2303.08012}.
+
+\bibitem[Strassen(1988)]{Strassen1988}
+Volker Strassen.
+\newblock The asymptotic spectrum of tensors.
+\newblock \emph{Journal f{\"u}r die reine und angewandte Mathematik},
+  384:\penalty0 102--152, 1988.
+\newblock \doi{10.1515/crll.1988.384.102}.
+
+\bibitem[Summers and White(2003)]{SummersWhite2003}
+Stephen~J. Summers and Richard~K. White.
+\newblock On deriving space-time from quantum observables and states.
+\newblock \emph{Communications in Mathematical Physics}, 237\penalty0
+  (1):\penalty0 203--220, 2003.
+\newblock \doi{10.1007/s00220-003-0865-x}.
+
+\bibitem[Vassilevich(2003)]{Vassilevich2003}
+Dmitri~V. Vassilevich.
+\newblock Heat kernel expansion: user's manual.
+\newblock \emph{Physics Reports}, 388:\penalty0 279--360, 2003.
+\newblock \doi{10.1016/j.physrep.2003.09.002}.
+
+\bibitem[Vrana and Zuiddam(2026)]{VranaZuiddam2026}
+P{\'e}ter Vrana and Jeroen Zuiddam.
+\newblock The asymptotic spectrum of tensors is connected.
+\newblock arXiv:2611.34664, 2026.
+
+\bibitem[Wiesbrock(1993)]{Wiesbrock1993}
+Hans-Werner Wiesbrock.
+\newblock Half-sided modular inclusions of von {N}eumann algebras.
+\newblock \emph{Communications in Mathematical Physics}, 157:\penalty0 83--92,
+  1993.
+\newblock \doi{10.1007/BF02098019}.
+
+\bibitem[Wigderson and Zuiddam(2026)]{WigdersonZuiddam2025}
+Avi Wigderson and Jeroen Zuiddam.
+\newblock Asymptotic spectra: Theory, applications, and extensions.
+\newblock \emph{Bulletin of the American Mathematical Society}, 63\penalty0
+  (2):\penalty0 199--331, 2026.
+\newblock \doi{10.1090/bull/1880}.
+
+\end{thebibliography}
+\end{document}

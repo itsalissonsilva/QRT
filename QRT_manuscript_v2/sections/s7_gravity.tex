@@ -1,0 +1,100 @@
+\section{Gravitational equilibrium}\label{sec:equilibrium}
+
+How does the geometry of physical quantum relationships change when those relationships are perturbed? Consider a small region whose observables have the modular description of Section~\ref{sec:modular}, whose intrinsic geometry is reconstructed as in Section~\ref{sec:geometry}, and whose entropy is defined as in Section~\ref{sec:statistics}. An admissible perturbation of the region's relationships changes its state, its matter entropy and its reconstructed geometry at once. Gravitation, in QRT, is the statement that these changes are balanced, and this section makes the balance precise.
+
+\subsection{One region, one comparison}
+
+Take a small causal diamond in a locally flat region, with central ball $B$ of radius $\ell$ and lapse $w_B$ (Section~\ref{sec:modular}). All variations below act on one physical system and are compared with one reference state through one set of comparison maps. The geometric and matter contributions to the entropy are two parts of the response of this single comparison, not entropies of independently existing subsystems.
+
+The matter response is measured by the \emph{regional first-law generator} $K_B$, the operator whose expectation gives the first-order change of the matter entropy of $B$. In a conformal vacuum it is
+\begin{equation}\label{eq:KB}
+K_B=\frac{2\pi}{\hbar}\int_B w_B\,T_{00}\,\dd V+\mathrm{const}
+\end{equation}
+\citep[Eq.~(2.20)]{CasiniHuertaMyers2011}, with the same lapse as the modular flow and with $\hbar$ kept explicit. It should be distinguished from the full modular generator $-\log\Delta$ of the diamond's algebra, which involves the region and its complement together, schematically $K_B-K_{B'}$, and annihilates the vacuum. For a continuum field the regional density matrix does not exist, and $K_B$ enters only through regulated or relative-entropy first variations: the vanishing at first order of the relative entropy of a perturbed state to the vacuum gives $\delta S_\rM=\delta\langle K_B\rangle$, with $\delta\langle K_B\rangle$ the pairing with the fixed reference generator.
+
+The geometric response is measured by the area and volume of the reconstructed ball, which by~\eqref{eq:weighted-variation} are tied to the weighted curvature $\Cspec[w_B]$.
+
+\subsection{The relational response}
+
+The generalized entropy of the region is
+\begin{equation}\label{eq:sgen}
+S_\gen=S_\geom+S_\rM ,
+\end{equation}
+where $S_\geom$ is the physically defined geometric contribution of Section~\ref{sec:prescription}.
+
+\begin{theorem}[Relational response]\label{thm:central}
+Let $X$ be one space of physical variations at one common reference state and region. Assume that on $X$:
+\begin{enumerate}
+\item The same geometry, units, lapse $w_B$ and comparison maps enter~\eqref{eq:weighted-variation}.
+\item The geometric entropy responds to area, $\delta S_\geom=\eta\,\delta A$, with constant $\eta$.
+\item The matter entropy obeys the first law $\delta S_\rM=\delta\langle K_B\rangle$.
+\end{enumerate}
+Then at fixed volume the generalized entropy responds as
+\begin{equation}\label{eq:relational-response}
+\boxed{\;\delta S_\gen\big|_V=\delta\langle K_B\rangle-2\pi\eta\,\delta\Cspec[w_B].\;}
+\end{equation}
+Consequently, generalized-entropy stationarity at fixed volume on $X$ is equivalent to
+\begin{equation}\label{eq:central}
+\boxed{\;\delta\langle K_B\rangle=2\pi\eta\,\delta\Cspec[w_B].\;}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+By assumptions 2 and 3, $\delta S_\gen=\eta\,\delta A+\delta\langle K_B\rangle$. By assumption 1 and~\eqref{eq:fixed-volume}, $\delta A=-2\pi\,\delta\Cspec[w_B]$ at fixed volume. Substituting gives~\eqref{eq:relational-response}, whose vanishing is~\eqref{eq:central}.
+\end{proof}
+
+Equation~\eqref{eq:relational-response} is the organizing expression of gravitation in QRT. Its first term is the modular response of matter in the region, and its second term is the curvature reconstructed from resource evaluations, weighted by the same lapse that defines the modular flow, which is why the two can be compared at all. Postulate~\ref{post:equilibrium} states that this common relational response vanishes, and~\eqref{eq:central} is that statement. The equation needs only the curvature functional $\Cspec$, so it holds whether that functional is computed from the reconstructed metric or, when multipartite prices are intrinsic volumes, directly as an alternating sum of prices.
+
+Equation~\eqref{eq:central} is a conditional representation of the entanglement-equilibrium principle \citep{Jacobson2016}, in which the curvature is supplied by resource evaluations and the matter response by modular data, not a new and independent gravitational law. The theorem itself is an identity on a common domain, not a derivation of equilibrium. Its assumptions are the compatibility conditions of the theory: assumption 1 relates intrinsic and modular geometry, assumption 2 relates entropy and geometry, and assumption 3 relates entropy and modular structure. When they hold only approximately, the defect of~\eqref{eq:central} is bounded by the sum of the individual defects measured in one norm on the same domain (Appendix~\ref{app:gravity}), whereas defects computed in different models cannot be added. The physical origin of equilibrium is not addressed by the theorem and remains open.
+
+\subsection{From equilibrium to the Einstein equation}\label{sec:einstein}
+
+Equation~\eqref{eq:central} relates two numbers for one ball, and a tensor field equation follows from it only under further local hypotheses, by the entanglement-equilibrium argument \citep{Jacobson2016} with the curvature supplied by $\Cspec$.
+
+Work in a smooth four-dimensional Lorentzian geometry with signature $(-+++)$ and a locally flat reference. For every point in a neighbourhood, every unit timelike $u$ in an open set, and all sufficiently small $\ell$, consider the ball $B_\ell$ orthogonal to $u$ with lapse $w_B$, and assume:
+\begin{enumerate}
+\item[(E1)] Equation~\eqref{eq:central} holds for each of these balls, for one common metric perturbation $\delta g_{ab}$ and one common stress perturbation $\delta\langle T_{ab}\rangle$.
+\item[(E2)] The matter response is local in the stress tensor,
+\begin{equation}\label{eq:stress}
+\delta\langle K_B\rangle=\frac{2\pi}{\hbar}\int_{B_\ell}w_B\,\delta\langle T_{uu}\rangle\,\dd V+o(\ell^4),\qquad T_{uu}=T_{ab}u^au^b ,
+\end{equation}
+as for a conformal vacuum \citep{CasiniHuertaMyers2011}. Relevant operators of low dimension can change this scaling and must be controlled separately.
+\item[(E3)] The ball has vanishing extrinsic curvature at the reference and the background stress is subtracted, so that
+\begin{equation}\label{eq:gauss}
+\delta R^{(3)}=2\,\delta G_{uu},
+\end{equation}
+from $R^{(3)}+K^2-K_{ij}K^{ij}=2G_{ab}u^au^b$, whose extrinsic terms have zero first variation at $K_{ij}=0$.
+\item[(E4)] The defects of all identities used are $o(\ell^4)$, uniformly in the normals used, and the continuum limit exists with the microscopic cutoff small compared with $\ell$.
+\item[(E5)] The perturbations $\delta G_{ab}$ and $\delta\langle T_{ab}\rangle$ are continuous at the centre.
+\end{enumerate}
+
+By~\eqref{eq:sspec}, $2\pi\eta\,\delta\Cspec[w_B]=\frac\eta2\int_Bw_B\,\delta R^{(3)}\,\dd V$. Equating with~\eqref{eq:stress} and using~\eqref{eq:gauss},
+\begin{equation}\label{eq:weighted-einstein}
+\boxed{\;\int_{B_\ell}w_B\Big(\delta G_{uu}-\frac{2\pi}{\hbar\eta}\,\delta\langle T_{uu}\rangle\Big)\dd V=o(\ell^4).\;}
+\end{equation}
+The weight is positive with mass $4\pi\ell^4/15$ and normalized second moment $\ell^2\delta_{ij}/7$, so after division by the mass it is an approximate identity as $\ell\to0$, and continuity gives $E_{ab}u^au^b=0$ at the centre, with $E_{ab}=\delta G_{ab}-\frac{2\pi}{\hbar\eta}\delta\langle T_{ab}\rangle$. This holds on an open cone of timelike vectors, and a quadratic form that vanishes on an open set vanishes identically, so $E_{ab}=0$. With the normalization
+\begin{equation}\label{eq:eta-G}
+\eta=\frac1{4\hbar G},
+\end{equation}
+the coefficient is $2\pi/(\hbar\eta)=8\pi G$.
+
+\begin{theorem}[Conditional Einstein implication]\label{thm:einstein}
+Under Theorem~\ref{thm:central}, hypotheses (E1)--(E5) and $\eta=1/(4\hbar G)$,
+\begin{equation}\label{eq:einstein}
+\boxed{\;\delta G_{\mu\nu}=8\pi G\,\delta\langle T_{\mu\nu}\rangle\;}
+\end{equation}
+at the centre, for the stated class of first-order variations.
+\end{theorem}
+
+Each hypothesis is needed: a single radius does not suffice, because a fixed kernel has Fourier blind spots, and a single timelike normal determines only one contraction of $E_{ab}$. Identities verified for different perturbations at different normals cannot be combined into a tensor equation. The Gauss relation in the form~\eqref{eq:gauss} requires a time-symmetric reference and subtracted background stress. The result is first order and implies no nonlinear equation, and a cosmological term can enter only as an integration constant of trace-free formulations.
+
+The normalization~\eqref{eq:eta-G} defines $G$ through the entropy density, and it does not predict that this $G$ equals the coupling measured by the motion of bodies. Couplings defined by an action, an entropy density, an equilibrium condition and a measured response are distinct quantities until one model shows that they agree. Induced gravity illustrates this, since for a scalar field with curvature coupling $\xi_R$ and a common proper-time regulator the heat-kernel coefficients \citep{Vassilevich2003} give $G_{\mathrm{ind}}^{-1}\propto1-6\xi_R$. The generalized area density including the curvature contact term matches it, $\eta=1/(4\hbar G_{\mathrm{ind}})$, while the ordinary entanglement term alone does not: at $\xi_R=1/6$ the first two vanish and the third does not.
+
+The equilibrium derivation of the linearized Einstein equation is due to \citet{Jacobson2016}, its relation to the first law of causal diamonds is developed by \citet{JacobsonVisser2019}, and the modular Hamiltonian~\eqref{eq:stress} is that of \citet{CasiniHuertaMyers2011}. Within QRT the curvature side is the reconstructed curvature of quantum relationships, and the shared lapse explains why it is weighted as the modular response requires.
+
+\subsection{An independent mass test for a higher-curvature extension}\label{sec:wald-test}
+For the Starobinsky metric action \citep{Starobinsky1980} $f(R)=R+\beta R^2$ in four dimensions, the Wald density on a surface is $\eta(1+2\beta R^{(4)})$. About a flat reference the corresponding generalized volume to first order is $W=\int_B(1+3\beta R^{(4)})\,\dd V$ \citep{BuenoEtAl2017}. Since $\dd A/\dd V=2/\ell$ for the reference sphere, fixing $W$ supplies the bulk curvature term with coefficient $6\beta/\ell$. The flat-space trace equation and pole mass are
+\begin{equation}\label{eq:scalaron-test}
+(6\beta\Box-1)\delta R^{(4)}=8\pi G\,\delta T,\qquad m_s^2=1/(6\beta).
+\end{equation}
+Here $R^{(4)}$ is the spacetime scalar. A static lapse modulation with flat spatial rods already distinguishes it from the intrinsic curvature of the spatial slice. A prescribed source constructed from this field equation checks a Green identity. A test of the physical identification requires measuring $\beta$ from entropy and comparing~\eqref{eq:scalaron-test} with a pole selected independently of entropy. Section~\ref{sec:bcc-dynamics} carries out that comparison. It tests an extension of the theory under a stated matching prescription, while Theorem~\ref{thm:einstein} concerns equilibrium in small balls.

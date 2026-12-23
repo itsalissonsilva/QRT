@@ -1,0 +1,139 @@
+\section{Curvature and geometric deformation}\label{sec:curvature}
+
+The intrinsic geometry of Section~\ref{sec:geometry} assigns shapes to groups of laboratories. How these shapes fit together across a region is its curvature, and how the geometry of a region responds when the relationships change is its deformation. This section derives both from the reconstructed metric and shows that the deformation of a ball is governed by the same lapse $w_B$ that appeared in its modular flow. Everything here is geometric and uses no equilibrium hypothesis.
+
+\subsection{Regge curvature}
+
+Glue nondegenerate Euclidean tetrahedra along matching faces into a three-dimensional simplicial complex $K$. Each tetrahedron is flat, so curvature is concentrated on the edges, the codimension-two \emph{hinges}. Around an interior edge $e$ the tetrahedra meet with interior dihedral angles $\theta_{e\sigma}$, which add up to $2\pi$ in flat space. The \emph{deficit angle}
+\begin{equation}\label{eq:deficit}
+\epsilon_e=2\pi-\sum_{\sigma\supset e}\theta_{e\sigma}
+\end{equation}
+is the rotation acquired by a vector carried around the edge (Figure~\ref{fig:hinge}). At a boundary edge the corresponding bending is $\psi_e=\pi-\sum_{\sigma\supset e}\theta_{e\sigma}$. The total curvature is Regge's sum $\sum_{e\,\mathrm{int}}l_e\epsilon_e$ \citep{Regge1961}, which approximates the integral of the scalar curvature under controlled refinement \citep{CheegerMullerSchrader1984}.
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_hinge}
+\caption{Regge curvature around an interior hinge. Left: tetrahedra, shown in a cross-section transverse to the edge $e$, meet around $e$ with interior dihedral angles $\theta_{e\sigma}$. Right: if the angles do not add up to $2\pi$, the missing wedge is the deficit angle $\epsilon_e=2\pi-\sum_\sigma\theta_{e\sigma}$. The edge contributes $l_e\epsilon_e$ to the curvature, and the curvature measure $\Qcurv$ places weight $\epsilon_e$ per unit length along $e$.}
+\label{fig:hinge}
+\end{figure}
+
+\subsection{The intrinsic-volume identity}
+
+Curvature can also be expressed through intrinsic volumes. For a convex body $P\subset\mathbb R^d$ the Steiner formula
+\begin{equation}\label{eq:steiner}
+\mathrm{Vol}_d(P+tB)=\sum_{j=0}^d\kappa_{d-j}V_j(P)\,t^{d-j}
+\end{equation}
+defines the intrinsic volumes $V_j$, with $B$ the unit ball and $\kappa_k$ the volume of the unit $k$-ball. Near a codimension-two face $h$ of a simplex the outward normals fill a planar wedge of opening $\pi-\theta_h$, so $V_{d-2}(\sigma)=\frac1{2\pi}\sum_hv_h(\pi-\theta_{h\sigma})$, where $v_h$ is the $(d-2)$-volume of $h$. For a finite pure simplicial $d$-complex with matching Euclidean simplices define
+\begin{equation}\label{eq:alternating}
+\mathcal V_{d-2}(K)=\sum_{k=d-2}^d(-1)^{d-k}\sum_{\sigma^k\in K}V_{d-2}(\sigma^k).
+\end{equation}
+
+\begin{theorem}[Intrinsic-volume curvature identity]\label{thm:euler-link}
+For every such complex,
+\begin{equation}\label{eq:euler-link}
+2\pi\,\mathcal V_{d-2}(K)=\sum_h v_h\Big[2\pi-\pi\,\chi(\mathrm{lk}\,h)-\sum_{\sigma\supset h}\theta_{h\sigma}\Big],
+\end{equation}
+where $\chi(\mathrm{lk}\,h)$ is the Euler characteristic of the link graph of the hinge $h$.
+\end{theorem}
+
+\begin{proof}
+Let $h$ lie in $t_h$ top simplices and $f_h$ facets. The top simplices contribute $v_h(t_h\pi-\sum_\sigma\theta_{h\sigma})/(2\pi)$ to $\mathcal V_{d-2}$. In a facet, $h$ has codimension one and $V_{d-2}$ is half the boundary volume, so each facet contributes $-v_h/2$. The hinge contributes $+v_h$. The link graph has $f_h$ vertices and $t_h$ edges, so $\chi(\mathrm{lk}\,h)=f_h-t_h$. Multiplying by $2\pi$ and summing over hinges proves the identity.
+\end{proof}
+
+The identity uses only the intrinsic metrics of the simplices, with no orientation or ambient embedding. For a manifold with boundary, interior hinges have circle links ($\chi=0$) and boundary hinges interval links ($\chi=1$), and in three dimensions
+\begin{equation}\label{eq:regge-3d}
+2\pi\Big(\sum_TV_1(T)-\sum_fV_1(f)+\sum_el_e\Big)
+=\sum_{e\in\mathrm{int}}l_e\epsilon_e+\sum_{e\subset\partial K}l_e\psi_e .
+\end{equation}
+Subtracting the independently measured boundary bending leaves the interior Regge curvature,
+\begin{equation}\label{eq:regge-interior}
+\boxed{\;2\pi\Big(\sum_TV_1(T)-\sum_fV_1(f)+\sum_el_e\Big)-\sum_{e\subset\partial K}l_e\psi_e=\sum_{e\in\mathrm{int}}l_e\epsilon_e .\;}
+\end{equation}
+The Euler characteristic matters: two tetrahedra that share only an edge have a link of two disjoint intervals, $\chi=2$, and treating that edge as an ordinary boundary edge would add a spurious $\pi v_h$. When all intrinsic volumes are computed from the metric reconstructed from pair evaluations, \eqref{eq:regge-interior} expresses the curvature of the relational geometry as a nonlinear function of genuine resource data.
+
+\subsection{Multipartite prices as intrinsic volumes}\label{sec:strong}
+
+A genuine point also prices labels shared by three or more parties, and in some resource systems these prices are themselves geometric. For a configuration $x_i\in\mathbb R^3$ the strongest such property is
+\begin{equation}\label{eq:V1-prices}
+c\,\log_2F\big(D_S(2)\big)=V_1(\conv S)\qquad\text{for every }S\subseteq V .
+\end{equation}
+Every finite Euclidean configuration admits genuine points with exactly these prices \citep[Thm.~1.1]{EG2026}, and if a whole Euclidean flat is embedded in a compatible spectral space, the prices are forced to have this form \citep[Thm.~5.3]{EG2026}. Kubota's projection formula explains why $V_1$ is the natural multipartite price: in three dimensions
+\begin{equation}\label{eq:mean-width}
+V_1(\conv S)=2\int_{S^2}W_{\mathbf n}(S)\,\frac{\dd\Omega}{4\pi},
+\end{equation}
+where $W_{\mathbf n}(S)$ is the length of the projection of $S$ onto the direction $\mathbf n$ \citep{LotzTropp2020}. For laboratories on a line with quantum links between neighbours, the cost of a shared label among a subset is the accumulated link cost between its two extreme members, a one-dimensional width, and averaging such directional services isotropically would give~\eqref{eq:mean-width}. The one-dimensional statement is a theorem about ordered channels, while a physical three-dimensional mechanism implementing the projections and a compulsory isotropic average is not known.
+
+When~\eqref{eq:V1-prices} holds, the left side of~\eqref{eq:regge-3d} is literally an alternating sum of measured resource prices, so curvature is measured directly by resource costs. This is a direct spectral representation of the Regge functional. It is special to three dimensions, because for $d\ge4$ the intrinsic volume $V_{d-2}$ has degree $d-2$ in the lengths while prices are linear. It is also not automatic. The star service of Section~\ref{sec:geometry} satisfies~\eqref{eq:V1-prices} on triangles, whose half perimeter $\xi(r_1+r_2+r_3)$ equals the three-party price, but not on tetrahedra.
+
+\begin{theorem}[Tetrahedral defect]\label{thm:tetra}
+Let $r_0,\dots,r_3>0$ and $\xi>0$, and suppose the lengths $l_{ij}=\xi(r_i+r_j)$ are the edges of a nondegenerate Euclidean tetrahedron $T$ with interior solid angles $\Omega_i$. Then
+\begin{equation}\label{eq:tetra}
+\boxed{\;\xi\sum_{i=0}^3r_i-V_1(T)=\frac{\xi}{2\pi}\sum_{i=0}^3r_i\,\Omega_i>0.\;}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The normal-cone formula gives $V_1(T)=\frac1{2\pi}\sum_{i<j}l_{ij}(\pi-\theta_{ij})$. Substituting $l_{ij}=\xi(r_i+r_j)$ and collecting terms by vertex gives $V_1(T)=\frac{\xi}{2\pi}\sum_ir_i\sum_{j\ne i}(\pi-\theta_{ij})$. The solid angle at a trihedral vertex is the spherical excess $\Omega_i=\sum_{j\ne i}\theta_{ij}-\pi$, so $\sum_{j\ne i}(\pi-\theta_{ij})=2\pi-\Omega_i$, which proves~\eqref{eq:tetra}.
+\end{proof}
+
+The measured four-party price of such a service exceeds the intrinsic volume of its own pair-reconstructed tetrahedron, while the pair-reconstructed metric, its volume and its curvature remain well defined. This is why the geometry of relationships is based on pair evaluations and metric reconstruction, with~\eqref{eq:V1-prices} as an additional property that particular compatible resource systems may possess.
+
+\subsection{Weighted curvature}
+
+To describe how curvature responds to changes of the relationships we need it as a measure. On a piecewise flat three-manifold define
+\begin{equation}\label{eq:qcurv}
+\Qcurv=\sum_{e\in\mathrm{int}}\epsilon_e\,\mathcal H^1|_e ,
+\end{equation}
+which spreads each interior deficit uniformly along its edge. Under refinement with uniformly bounded simplex shapes, the convergence theorem of \citet{CheegerMullerSchrader1984} gives
+\begin{equation}\label{eq:qcurv-limit}
+\dd\Qcurv\;\longrightarrow\;\tfrac12R^{(3)}\,\dd V ,
+\end{equation}
+with the scalar curvature of a round sphere positive. For a continuous weight $w$ define
+\begin{equation}\label{eq:sspec}
+\boxed{\;\Sspec[w]=\frac1{2\pi}\int_Bw\,\dd\Qcurv\;\longrightarrow\;\frac1{4\pi}\int_Bw\,R^{(3)}\,\dd V ,\;}
+\end{equation}
+which on the complex is $\frac1{2\pi}\sum_e\epsilon_e\int_ew\,\dd s$, with the measure restricted when a region cuts an edge. The convergence in~\eqref{eq:sspec} concerns values. The gravitational argument also differentiates $\Sspec$, and value convergence does not justify exchanging a derivative with a refinement limit, as the example $a\sin(t/a^2)\to0$ with derivative $1/a$ at zero shows. Convergence of first variations is a separate hypothesis contained in Postulate~\ref{post:geometry}. Despite its notation, $\Sspec[w]$ is a geometric functional with dimensions of area, not an entropy or an action.
+
+\subsection{Deformation of a ball and the modular lapse}
+
+How does the geometry of a ball respond to a change of the relationships it contains? Let $U$ be a smooth bounded domain in a Riemannian $n$-manifold, $n\ge2$, with outward normal $\nu$ and mean curvature $H$. A deformation consists of a metric variation $\gamma$ and an independent normal displacement $f$ of the boundary, under which
+\begin{equation}\label{eq:AV}
+\delta A=\frac12\int_{\partial U}\operatorname{tr}_{\partial U}\gamma+\int_{\partial U}Hf,\qquad
+\delta V=\frac12\int_U\operatorname{tr}\gamma+\int_{\partial U}f .
+\end{equation}
+The scalar curvature changes by $DR_h[\gamma]=\nabla^i\nabla^j\gamma_{ij}-\Delta\operatorname{tr}\gamma-\Ric^{ij}\gamma_{ij}$, whose formal adjoint is
+\begin{equation}\label{eq:DR}
+DR_h^*w=\Hess w-h\,\Delta w-w\Ric .
+\end{equation}
+
+\begin{theorem}[Weighted geometric response]\label{thm:response}
+For a fixed function $w$ and a constant $\chi$, the identity
+\begin{equation}\label{eq:response}
+\delta A-\chi\,\delta V=-\frac12\int_U w\,DR_h[\gamma]\,\dd V
+\end{equation}
+holds for every metric variation $\gamma$ and boundary displacement $f$ if and only if
+\begin{equation}\label{eq:bvp}
+DR_h^*w=\chi h,\qquad w|_{\partial U}=0,\qquad \partial_\nu w=-1,\qquad H=\chi .
+\end{equation}
+If $U\subset\mathbb R^n$ is bounded and connected, these conditions hold if and only if $U$ is a ball of some radius $\ell$, $w=w_B$ and $\chi=(n-1)/\ell$.
+\end{theorem}
+
+\begin{proof}
+Integrating $w\,DR_h[\gamma]$ by parts twice gives
+\[
+\int_U w\,DR_h[\gamma]=\int_U\gamma:DR_h^*w+\int_{\partial U}\Big\{w\big[(\operatorname{div}\gamma)(\nu)-\partial_\nu\operatorname{tr}\gamma\big]-\gamma(\nu,\nabla w)+(\partial_\nu w)\operatorname{tr}\gamma\Big\}.
+\]
+If $w=0$ on the boundary then $\nabla w=(\partial_\nu w)\nu$ there and the boundary integrand reduces to $(\partial_\nu w)\operatorname{tr}_{\partial U}\gamma$. With $\partial_\nu w=-1$ and $DR_h^*w=\chi h$, comparison with~\eqref{eq:AV} leaves only $\int_{\partial U}(H-\chi)f$, which vanishes when $H=\chi$. Conversely, compactly supported $\gamma$ force the interior equation, and independent boundary data of $\gamma$ and $f$ force the boundary conditions. In flat space the trace of $DR^*w=\chi I$ gives $\Delta w=-n\chi/(n-1)$, hence $\Hess w=-\chi I/(n-1)$ and $w=C-\chi|x-x_0|^2/(2(n-1))$. Its zero set is one sphere, each compact component of $\partial U$ is open and closed in it, and connectedness makes $U$ the enclosed ball. The condition $\partial_\nu w=-1$ fixes $\chi=(n-1)/\ell$ and $w=w_B$.
+\end{proof}
+
+The weight singled out by this purely geometric problem is the modular lapse~\eqref{eq:lapse} of Section~\ref{sec:modular}. Its two defining properties have the same content in both settings: $w_B$ vanishes on the edge of the ball, and its normal derivative there is $-1$, which for the modular flow is the KMS normalization and for the geometry is the condition that makes boundary terms reproduce the area variation. The state-dependent dynamics of the observables of a diamond and the first-order deformation of its central ball are therefore weighted in the same way. The modular lapse is established in the causal-diamond literature \citep{HislopLongo1982,CasiniHuertaMyers2011,JacobsonVisser2019}, and the adjoint equation appears in the variational geometry of \citet{MiaoTam2008}, and the flat rigidity statement is an elementary case of overdetermined boundary problems. QRT does not derive the physical applicability of the lapse. It uses the coincidence to connect the modular and geometric descriptions of the same region.
+
+At a flat reference ball in three dimensions, the terms in which $\delta w$ or $\delta(\dd V)$ multiply $R=0$ vanish, so $\delta\Sspec[w_B]=\frac1{4\pi}\int_Bw_B\,\delta R^{(3)}\,\dd V$ and Theorem~\ref{thm:response} gives
+\begin{equation}\label{eq:weighted-variation}
+\boxed{\;\delta A-\frac2\ell\,\delta V=-\frac12\int_Bw_B\,\delta R^{(3)}\,\dd V=-2\pi\,\delta\Sspec[w_B].\;}
+\end{equation}
+The first equality is geometry. The second uses the continuum and first-variation hypotheses for the curvature measure. At fixed volume,
+\begin{equation}\label{eq:fixed-volume}
+\delta A\big|_V=-2\pi\,\delta\Sspec[w_B],
+\end{equation}
+so positive curvature inside the ball reduces its area at fixed volume. Flatness is essential: a curved cylinder $[0,\pi/k]\times S^{n-1}(r_0)$ with $k^2=(n-2)/r_0^2$ and $w=\sin(kt)/k$ satisfies~\eqref{eq:bvp} with $\chi=0$ but is not a ball, and in one dimension $DR^*\equiv0$ (Appendix~\ref{app:gravity}). At a curved reference the omitted weight and volume terms must be restored by subtracting the reference curvature.

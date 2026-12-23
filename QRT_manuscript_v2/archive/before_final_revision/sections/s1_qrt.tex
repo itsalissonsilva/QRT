@@ -1,0 +1,43 @@
+\section{Quantum Relational Theory}\label{sec:intro}
+
+General relativity describes gravitation through the geometry of spacetime, while quantum theory describes physical systems through observables, states and the operations that can be performed on them. A long line of work suggests that the first description may be derived from the second. The area dependence of black-hole entropy, the thermodynamic derivation of the Einstein equation \citep{Jacobson1995}, and its later formulation as an equilibrium condition for entanglement in small causal diamonds \citep{Jacobson2016,JacobsonVisser2019} all point to a picture in which geometry records how quantum degrees of freedom are related. This paper develops one version of that picture, which we call Quantum Relational Theory (QRT). Its organizing hypothesis is that spacetime is the geometric representation of physical quantum relationships, and that gravitation describes the equilibrium response of those relationships.
+
+\subsection{Quantum relationships}
+
+A quantum relationship is more than entanglement. Two subsystems are related by the correlations of a state, but also by which observables can be accessed in each, by which interventions in one can affect the other, by which transformations can be composed, by the resources needed to convert one configuration into another, and by the constraints that a physical ensemble obeys. These properties are physical: they depend on what can actually be prepared, measured and transformed. They are also distinct. A correlation does not by itself allow signalling, a conversion rate does not by itself fix a state, and none of them fixes an arrow of time. QRT therefore takes as its basic object a quantum relational system: a physical system together with its accessible observables, admissible processes, states and constraints (Section~\ref{sec:foundations}). Networks, lattices and field theories may represent such a system, but none is taken as fundamental.
+
+\subsection{From relationships to geometry}
+
+The simplest geometric property of a relationship is its cost. A distance between two laboratories can be defined as the physical cost of establishing a relationship between them, for instance the number of channel uses needed to share a random bit. For such costs to be geometric they must behave consistently when resources are combined in parallel and as alternatives. Strassen's theory of asymptotic spectra \citep{Strassen1988,WigdersonZuiddam2025} characterizes asymptotic convertibility of quantum resources by the monotone homomorphisms of the resource structure, and these supply exactly such consistent costs. Euclidean configurations can be represented inside this spectrum \citep{EG2026}, so resource costs can carry metric geometry. Once pairs of laboratories have lengths, the relationships among larger groups determine shapes, and the way shapes fit together across a region determines its curvature, as in Regge's description of piecewise flat geometry \citep{Regge1961}. Curvature then describes how relationships are organized over a region.
+
+Relationships also determine which interventions can change which accessible observables. This defines a causal order and, in favourable cases, light cones. Finer information comes from the observables themselves. The algebra of observables accessible in a region, together with a reference state, has a canonical state-dependent dynamics, its modular flow \citep{BratteliRobinson1987}. For the vacuum of a relativistic field the modular flow of a wedge is the group of Lorentz boosts \citep{BisognanoWichmann1975,BisognanoWichmann1976}, and for a causal diamond in a conformal theory it is a conformal Killing flow \citep{HislopLongo1982,BrunettiGuidoLongo1993}. Conversely, the relative position of accessible algebras can reconstruct spacetime translations \citep{Borchers1992,Wiesbrock1993,ArakiZsido2005,GuidoLongoWiesbrock1998}. The organization of observables in a region can therefore carry relativistic localization.
+
+Finally, relationships can be varied. A perturbation of the state or of the geometry of a region changes its entropy, and Jacobson's argument shows that stationarity of a suitable entropy at fixed volume leads to the Einstein equation \citep{Jacobson2016}.
+
+These are different properties of the same relationships, studied with different mathematical tools. They do not determine one another. A resource geometry does not by itself fix a causal order, and a modular flow does not by itself fix a resource price. Whether they are compatible in a given physical system is the central physical question of QRT.
+
+\subsection{A common lapse}
+
+One mathematical fact connects the modular and geometric descriptions directly, and it organizes much of this paper. Consider a small causal diamond whose central ball $B$ has radius $\ell$. In a conformal vacuum the modular flow of the diamond crosses the ball with the quadratic lapse
+\begin{equation}\label{eq:lapse-intro}
+w_B(r)=\frac{\ell^2-r^2}{2\ell}
+\end{equation}
+\citep{HislopLongo1982,CasiniHuertaMyers2011}. The same function is singled out by geometry alone. On a flat ball it is the unique solution of the boundary problem for the adjoint of the scalar-curvature operator that controls how area and volume respond to deformations (Theorem~\ref{thm:response}), an equation studied in a related variational setting by \citet{MiaoTam2008}. As a result, the modular lapse is exactly the weight with which curvature must be integrated to describe the first-order deformation of the ball. Neither fact is new. What QRT uses is their coincidence: the state-dependent dynamics of the observables of a region and the geometric response of its intrinsic space are weighted in the same way. This allows the statistical response of a region to be written as one relational quantity,
+\begin{equation}\label{eq:response-intro}
+\delta S_\gen\big|_V=\delta\langle K_B\rangle-2\pi\eta\,\delta\Sspec[w_B],
+\end{equation}
+which compares the modular response $\delta\langle K_B\rangle$ of the matter in the ball with the curvature $\Sspec[w_B]$ reconstructed from resource evaluations and weighted by $w_B$. Here $S_\gen$ is the generalized entropy of the region, $V$ its volume and $\eta$ the entropy per unit area. Gravitational equilibrium is the vanishing of this response.
+
+\subsection{Results and scope}
+
+The main results are the following.
+\begin{itemize}
+\item Calibrated pair evaluations under genuine asymptotic spectral points reconstruct simplicial metrics, and a regional normalization law glues local evaluations into an intrinsic geometry (Section~\ref{sec:geometry}).
+\item Operational influence defines causal order through a commutant condition. On a light ray, operational and modular localization agree exactly under an interval-completeness condition, and a common symmetry forces resource and modular metrics to agree up to one constant (Section~\ref{sec:modular}).
+\item The curvature of the reconstructed geometry is given by an exact intrinsic-volume identity, which becomes a direct sum of resource prices when multipartite prices are intrinsic volumes. The lapse $w_B$ governs the deformation of a ball (Section~\ref{sec:curvature}).
+\item Common charge potentials and charge--area relations produce entropy compensation and area first laws, while correlations between the factors of a full tensor product prevent natural entropy prescriptions from producing an area response (Section~\ref{sec:statistics}).
+\item The relational response~\eqref{eq:response-intro} and, under explicit local hypotheses, the linearized Einstein equation follow (Section~\ref{sec:equilibrium}).
+\end{itemize}
+The established ingredients retain their attribution: asymptotic spectra and their Euclidean representation, modular theory and its reconstruction theorems, Regge calculus, the conformal modular Hamiltonian and the entanglement-equilibrium derivation of the Einstein equation. The contribution of QRT is a common physical formulation, the representation of geometry through genuine resource evaluations, the explicit conditions under which the descriptions combine, and the exact results that show where they fail to combine.
+
+The intended unity of the theory is its physical hypothesis. What is established consists of exact mathematical relationships, restricted physical realizations and a conditional gravitational consequence. No single microscopic system has yet been shown to realize all the required properties, and the gravitational result is conditional on them. Section~\ref{sec:realizations} describes the realizations, and Section~\ref{sec:discussion} the open problem.

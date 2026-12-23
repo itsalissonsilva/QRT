@@ -1,0 +1,37 @@
+\section{Weighted response and Einstein normalization}\label{app:gravity}
+
+\paragraph{Green identity.} For smooth $w$ and $\gamma$ on a smooth bounded domain $U$ with outward normal $\nu$,
+\[
+\int_Uw\,DR_h[\gamma]\,\dd V=\int_U\langle DR_h^*w,\gamma\rangle\,\dd V+\int_{\partial U}\Big\{w\big[(\operatorname{div}\gamma)(\nu)-\partial_\nu\operatorname{tr}\gamma\big]-\gamma(\nu,\nabla w)+(\partial_\nu w)\operatorname{tr}\gamma\Big\}\dd A .
+\]
+It follows from integrating $\nabla^i\nabla^j\gamma_{ij}$ once to produce $w(\operatorname{div}\gamma)(\nu)$ and $-\nabla w\cdot\operatorname{div}\gamma$, integrating the latter again to produce $\Hess w:\gamma$ and $-\gamma(\nu,\nabla w)$, and integrating $-w\Delta\operatorname{tr}\gamma$ twice. With $w=0$ on $\partial U$ and a constant $\chi$,
+\[
+\delta A-\chi\delta V+\frac12\int_Uw\,DR_h[\gamma]=\frac12\int_U\gamma:(DR_h^*w-\chi h)+\frac12\int_{\partial U}(\partial_\nu w+1)(\operatorname{tr}\gamma-\gamma_{\nu\nu})+\int_{\partial U}(H-\chi)f .
+\]
+For necessity in Theorem~\ref{thm:response}: compactly supported $\gamma$ give the interior equation. Variations vanishing on the boundary, with prescribed normal derivative of their tangential trace, force $w=0$. Arbitrary boundary values of the tangential trace then force $\partial_\nu w=-1$, and arbitrary $f$ force $H=\chi$. If only a restricted class of variations is physical, only the annihilation of that class by the defect follows, not the pointwise equations. When the other boundary conditions hold smoothly, $\Hess w|_{T\partial U}=(\partial_\nu w)\,\mathrm{II}=-\mathrm{II}$ together with $\Hess w=-\chi h/(n-1)$ gives $\mathrm{II}=\chi h_T/(n-1)$, so $H=\chi$ is then automatic.
+
+\paragraph{Flat ball.} For $w_B=(\ell^2-r^2)/(2\ell)$ in $\mathbb R^3$: $\Hess w_B=-I/\ell$, $\Delta w_B=-3/\ell$, $DR^*w_B=2I/\ell$, $w_B|_{r=\ell}=0$, $\partial_rw_B|_{r=\ell}=-1$ and $H=2/\ell$. Every defect term vanishes, giving~\eqref{eq:weighted-variation}. In $n$ dimensions the coefficient is $(n-1)/\ell$. Around a reference of constant scalar curvature $R_0$, the weighted functional must be taken as $\frac1{4\pi}\int w(R-R_0)\,\dd V$ together with the appropriate curved lapse.
+
+\paragraph{Curved cylinder.} On $U=[0,\pi/k]\times S^{n-1}(r_0)$ with metric $\dd t^2+r_0^2\dd\Omega_{n-1}^2$, $k^2=(n-2)/r_0^2$ and $w=\sin(kt)/k$, one has $\Ric_{tt}=0$ and $\Ric$ on the sphere equal to $(n-2)r_0^{-2}h_T=k^2h_T$. Since $w''=-k^2w$, the adjoint gives $DR^*w=0$. At both ends $w=0$ and the outward derivative is $-1$, and both boundary spheres are totally geodesic, so $H=0=\chi$. All conditions of~\eqref{eq:bvp} hold on a region with two boundary components.
+
+\paragraph{Combining approximate identities.} On one common space $X$ of variations, abbreviate $K'=\delta\langle K_B\rangle$ and $S'=\delta\Cspec[w_B]$, and define the defects
+\[
+\begin{gathered}
+e_{\mathrm{stat}}=\delta S_\geom+\delta S_\rM,\qquad e_{\mathrm{pot}}=\delta S_\geom-\lambda\delta Q_\rG,\qquad e_Q=\delta Q_\rG-\kappa\delta A,\\
+e_{\mathrm{mod}}=\delta S_\rM-K',\qquad e_{\mathrm{curv}}=\delta A-\tfrac2\ell\delta V+2\pi S',
+\end{gathered}
+\]
+with $\eta=\lambda\kappa$. Direct expansion gives the exact identity
+\[
+e_{\mathrm{stat}}-e_{\mathrm{pot}}-\lambda e_Q-e_{\mathrm{mod}}-\eta\,e_{\mathrm{curv}}=K'-2\pi\eta S'+\frac{2\eta}{\ell}\,\delta V .
+\]
+On the fixed-volume part of $X$ the last term vanishes, so in any dual norm $\|K'-2\pi\eta S'\|\le\|e_{\mathrm{stat}}\|+\|e_{\mathrm{pot}}\|+|\lambda|\,\|e_Q\|+\|e_{\mathrm{mod}}\|+|\eta|\,\|e_{\mathrm{curv}}\|$. The estimate requires all defects to be defined on the same $X$.
+
+\paragraph{Kernel moments.} For $w_B$ on a three-ball,
+\[
+\int_{B_\ell}w_B\,\dd^3x=\frac{4\pi\ell^4}{15},\qquad
+\frac{\int_{B_\ell}w_B\,x_ix_j\,\dd^3x}{\int_{B_\ell}w_B\,\dd^3x}=\frac{\ell^2}{7}\,\delta_{ij},
+\]
+so for a $C^4$ function $F$, $\big(\int w_BF\big)/\big(\int w_B\big)=F(0)+\frac{\ell^2}{14}\Delta F(0)+O(\ell^4)$. Errors $o(\ell^4)$ in~\eqref{eq:weighted-einstein} therefore vanish after division by the mass, and the integrand vanishes at the centre.
+
+\paragraph{Normalization chain.} From $\delta\Cspec[w_B]=\frac1{4\pi}\int w_B\,\delta R^{(3)}$, the central equation reads $\frac\eta2\int w_B\,\delta R^{(3)}=\delta\langle K_B\rangle$. With~\eqref{eq:stress} and $\delta R^{(3)}=2\delta G_{uu}$ this is $\eta\int w_B\,\delta G_{uu}=\frac{2\pi}\hbar\int w_B\,\delta T_{uu}$, so the coefficient is $2\pi/(\hbar\eta)$, which equals $8\pi G$ for $\eta=1/(4\hbar G)$. The kernel moments, the adjoint identity, this chain, the tetrahedral identity~\eqref{eq:tetra}, the mean-width normalization and the curvature identity~\eqref{eq:regge-3d} on a complex with a nonzero interior deficit were checked independently by a short symbolic and numerical computation.

@@ -1,0 +1,121 @@
+\section{Intrinsic geometry of quantum relationships}\label{sec:geometry}
+
+The first geometric property of a relationship is its cost, because to prepare a coherently shared bit between two laboratories, the Bell state $(|00\rangle+|11\rangle)/\sqrt2$, quantum resources such as channel uses must be spent, and the amount needed is a property of the relationship between the laboratories, not of either one alone. A classically correlated random bit would not serve, since classical communication is often free and such a bit would then cost nothing. If such costs behave consistently under every admissible way of combining resources, they can serve as distances. This section makes ``consistently'' precise and shows how costs determine a metric.
+
+\subsection{Resources and their asymptotic comparison}
+
+The admissible preparation and conversion processes of a relational system define its resources. Fix a finite set $V$ of parties (laboratories). A resource is a tensor $T\in\bigotimes_{i\in V}\mathbb C^{n_i}$, which can be read as an unnormalized multipartite pure state with one factor per party. We write $T\preceq T'$ if $T$ can be obtained from $T'$ by local linear maps, one per party, and this restriction is the free operation. Resources combine in two ways: the tensor product $T\otimes T'$ means having both at once, and the direct sum $T\oplus T'$ means a coherent alternative between them, with each party holding a flag that records which one is present. Modulo mutual restriction these operations make the resources a commutative semiring $\cS$ with zero $0$ and unit $1$, the product tensor. A positive integer $q$ is identified with the diagonal tensor $\sum_{k=1}^qe_k\otimes\cdots\otimes e_k$, an unnormalized GHZ-type state in which all parties hold a coherent $q$-valued label. It is a coherent quantum resource, not a classically correlated random variable.
+
+Exact convertibility is too rigid to define geometry, so the relevant notion is asymptotic. We write $T\lesssim T'$, and say that $T'$ is asymptotically convertible into $T$, if $T^{\otimes n}\preceq T'^{\otimes(n+o(n))}$, that is, if $n$ copies of $T$ can be obtained from $n+o(n)$ copies of $T'$. This relation is characterized completely by the family of functions defined next.
+
+\begin{definition}
+A \emph{genuine spectral point} of $\cS$ is a map $F:\cS\to\mathbb R_{\ge0}$ with
+\[
+\begin{gathered}
+F(0)=0,\qquad F(1)=1,\qquad F(T\oplus T')=F(T)+F(T'),\\
+F(T\otimes T')=F(T)\,F(T'),\qquad T\preceq T'\ \Rightarrow\ F(T)\le F(T').
+\end{gathered}
+\]
+The set $\Sp(\cS)$ of such points is the asymptotic spectrum.
+\end{definition}
+
+Strassen's spectral theorem states that $T\lesssim T'$ if and only if $F(T)\le F(T')$ for every $F\in\Sp(\cS)$ \citep{Strassen1988,WigdersonZuiddam2025}. Spectral points are thus a complete set of asymptotic resource monotones that respect both ways of combining resources. Examples include flattening ranks across bipartitions and the quantum functionals of \citet{ChristandlVranaZuiddam2023}. The word \emph{genuine} stresses that additivity under $\oplus$ and multiplicativity under $\otimes$ are both required. Natural candidates such as geometric averages of ranks over several cuts are multiplicative but not additive (Appendix~\ref{app:spectral}).
+
+\subsection{Shared labels and their prices}
+
+The geometric probes are coherent shared labels, and for nonempty $S\subseteq V$ we let
+\[
+D_S(q)=\sum_{k=1}^q\bigotimes_{i\in S}|k\rangle_i
+\]
+be the coherent $q$-valued label of the parties in $S$, with trivial factors elsewhere. For two parties and $q=2$ it is an unnormalized Bell pair, and for more parties a GHZ state. Every genuine point satisfies
+\begin{equation}\label{eq:binary-label}
+F\big(D_S(q)\big)=q^{p(S)}\qquad\text{for all }q\ge1 ,
+\end{equation}
+because $q\mapsto F(D_S(q))$ is multiplicative and monotone, and comparing $q^n$ with adjacent powers of two forces a power law. Since $1\preceq D_S(q)\preceq q$, the exponent lies in $[0,1]$, and a singleton label is free. The exponent $p(S)=\log_2F(D_S(2))$ is the dimensionless \emph{price} of a coherently shared bit among $S$. Because prices are measured in bits, logarithms of spectral values are taken to base two, while an unadorned $\log$ is natural. On a region $U$ with genuine point $F_U$ and physical calibration $c_U$, the pair lengths are
+\begin{equation}\label{eq:pair-length}
+\boxed{\;l_{ij}=c_U\log_2F_U\big(D_{ij}(2)\big).\;}
+\end{equation}
+The calibration converts a dimensionless price into a physical unit, for example an expected number of channel uses times a fixed length per use. It is not determined by the spectrum and must come from an independent operational procedure.
+
+\subsection{A three-party example}
+
+Consider three terminal laboratories connected to a hub by arms, where arm $i$ transmits a qubit with probability $\eta_i$ and otherwise erases it with a heralding flag. Every attempt is charged, so the expected cost per transmitted qubit is $r_i=1/\eta_i$, and local operations with classical communication are free. A classically correlated label would therefore cost nothing, and the price measures the quantum resource needed for coherence. The asymptotic cost of the coherent label $D_S(q)$ among the terminals in $S$, $|S|\ge2$, is
+\begin{equation}\label{eq:star-price}
+\Big(\sum_{i\in S}r_i\Big)\log_2q .
+\end{equation}
+The label carries $\log_2q$ ebits across each terminal cut, while a heralded erasure use carries at most one ebit with probability $\eta_i$ \citep{BennettDiVincenzoSmolin1997}, which gives the lower bound. Distributing heralded Bell pairs from the hub and teleporting a locally prepared label attains it.
+
+This service has a genuine spectral completion: with weights $\theta_i=r_i/\sum_jr_j$ on the singleton cuts, the weighted quantum functional of \citet{ChristandlVranaZuiddam2023} and \citet{VranaZuiddam2026} is a genuine point with $F(D_S(q))=q^{\sum_{i\in S}\theta_i}$ for $|S|\ge2$ and singleton labels free. With calibration $c=\xi\sum_jr_j$ for a fixed unit $\xi$,
+\begin{equation}\label{eq:triangle}
+l_{ij}=\xi(r_i+r_j),\qquad
+A=\xi^2\sqrt{s\,r_1r_2r_3},\qquad s=r_1+r_2+r_3 ,
+\end{equation}
+where $A$ is the area of the triangle with these sides. Changing the success probabilities changes a physical capability of the channels, and with it the shape and area of the triangle, while the unit is held fixed. The example shows lengths derived from a genuine resource monotone, a geometry that varies with the physical service, and an area that is a nonlinear function of the prices. Nothing in it yet identifies these lengths with distances travelled by signals.
+
+\subsection{Metric reconstruction}
+
+Two questions arise for a general system: whether a proposed table of prices comes from a genuine point at all, and what geometry the pair lengths determine. The first has an exact answer in terms of the resource order. Let $A_V\subseteq\cS$ be the subsemiring generated by the binary labels.
+
+\begin{theorem}[Genuine fiber criterion]\label{thm:fiber}
+Let $p(S)$ be given for every nonempty $S\subseteq V$. There is a genuine point $F$ with $F(D_S(q))=q^{p(S)}$ for all $S$ and $q$ if and only if, for all polynomials $P,P'$ with nonnegative integer coefficients,
+\begin{equation}\label{eq:fiber}
+P\big(D(2)\big)\preceq P'\big(D(2)\big)\quad\Longrightarrow\quad P\big(2^{p}\big)\le P'\big(2^{p}\big).
+\end{equation}
+All such points agree on $A_V$.
+\end{theorem}
+
+The criterion applies Strassen's extension theorem in the form of \citet[Thm.~4.16]{WigdersonZuiddam2025} (Appendix~\ref{app:spectral}). It is not a finite algorithm, and its role is to make precise that prices are geometric only if they are consistent with all of the resource structure, not just with pairwise comparisons. The second question, which geometry the pair lengths determine, is answered by Euclidean geometry.
+
+\begin{proposition}[Metric reconstruction]\label{prop:reconstruction}
+Let $l_{ij}$, $0\le i<j\le m$, be the calibrated pair lengths~\eqref{eq:pair-length} of $m+1$ parties, and define
+\begin{equation}\label{eq:gram}
+G_{ij}=\tfrac12\big(l_{0i}^2+l_{0j}^2-l_{ij}^2\big),\qquad 1\le i,j\le m .
+\end{equation}
+If $G$ is positive definite, the lengths are the edges of a nondegenerate Euclidean $m$-simplex, unique up to isometry, with volume $\sqrt{\det G}/m!$, and its face areas, dihedral angles and intrinsic volumes are determined by $G$.
+\end{proposition}
+
+A Cholesky factorization of $G$ gives vertex vectors with the prescribed distances, and any two realizations differ by an isometry. Volumes and angles are nonlinear functions of the lengths: scaling all lengths by $t$ multiplies an $m$-volume by $t^m$, while a calibrated price scales linearly, so areas and volumes are reconstructed geometric observables, not spectral points. Figure~\ref{fig:simplex} summarizes the construction, whose output is the intrinsic spatial metric $h_{\spec}$ of each simplex.
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_simplex}
+\caption{Reconstruction of intrinsic simplex geometry. Each pair of laboratories $i,j$ is assigned the calibrated length $l_{ij}=c_U\log_2F_U(D_{ij}(2))$ of a coherently shared bit under a genuine regional spectral point $F_U$. The Gram matrix $G_{ij}=\frac12(l_{0i}^2+l_{0j}^2-l_{ij}^2)$ determines the simplex up to isometry, and with it volumes, face areas $a_f$ and dihedral angles $\theta_e$, which are nonlinear functions of the prices.}
+\label{fig:simplex}
+\end{figure}
+
+Reconstruction gives an intrinsic geometry of relationships, but whether this geometry is the one that governs the propagation of matter, and how it behaves in a continuum, are further physical questions. Since every Euclidean configuration admits a spectral representation (Section~\ref{sec:curvature}), writing an already given metric in spectral form is not a derivation of physical geometry, because the prices must come from the physical processes of the system.
+
+\subsection{Regional geometry}\label{sec:atlas}
+
+A curved space is not one Euclidean configuration, and one spectral point need not price every resource of a large system. Each region $U$ therefore carries its own genuine point $F_U$ and calibration $c_U$, and overlapping regions must agree. Comparing $U$ with a larger region $V$ needs care, because padding a tensor on $U$ with trivial factors on $V\setminus U$ gives a map $\iota$ that preserves products and restrictions but not direct sums, since $\iota(1\oplus_U1)=D_U(2)$ while $\iota(1)\oplus_V\iota(1)=D_V(2)$. A point on $V$ restricts to a genuine point on $U$ only after a power normalization,
+\begin{equation}\label{eq:normalization}
+e_{UV}=\log_2F_V\big(D_U(2)\big),\qquad
+F_U(T)=F_V(\iota T)^{1/e_{UV}},\qquad
+c_U=c_V\,e_{UV}.
+\end{equation}
+
+\begin{theorem}[Regional normalization]\label{thm:normalization}
+If $e_{UV}>0$, then $F_U$ is a genuine point on $U$, and $c_U\log_2F_U(T)=c_V\log_2F_V(\iota T)$ for every nonzero $T$ on $U$. For $W\subset U\subset V$ the exponents compose, $e_{WV}=e_{WU}\,e_{UV}$.
+\end{theorem}
+
+The proof (Appendix~\ref{app:spectral}) restores additivity with a type decomposition of $(A\oplus B)^{\otimes n}$, following the normalization argument of \citet{EG2026}. The rescaled point prices resources on $U$ in the currency of $U$, and the calibration changes inversely, so that every resource supported on $U$ has the same physical length whether computed in $U$ or in $V$. On a connected family of overlapping regions, calibrations with $c_U=c_Ve_{UV}$ exist exactly when the product of factors around every closed cycle of regions is one, leaving a single global unit.
+
+Regions can agree at three levels of increasing strength, the weakest being agreement of the pair lengths on shared faces, which is enough to glue the local simplices into a piecewise flat length space with additive volume. Agreement of the normalized points on every resource in an overlap is stronger. A single spectral point for resources spread over many regions is stronger still, and it generally fails: a connected strip of cells built from shared communication buses has genuine local charts that agree on their shared edges, yet its global network prices violate a necessary four-point inequality of every genuine point (Appendix~\ref{app:spectral}). The intrinsic geometry of a system of relationships is therefore a local, glued structure, not a single global table of prices.
+
+\subsection{Selection by exchange and an obstruction from curvature}\label{sec:selection}
+A physical conversion rule can select the prices entering a chart. Suppose the physical preorder extends local restriction, satisfies the hypotheses of asymptotic spectral duality and excludes asymptotic arbitrage, $2\not\lesssim 1$. An empty spectrum would make the inequality $F(2)\leq F(1)$ vacuously true for every spectral point. Duality would then imply $2\lesssim 1$. Thus a normalized point exists, and each such point has $F(2)=2>1=F(1)$. Adding admissible conversions restricts the spectrum to points monotone under those conversions. Take the coherent shared bit on all terminals as unit currency. If preparing $n$ copies of a probe costs $nr+o(n)$ currency bits, and distillation returns $nr+o(n)$ bits, monotonicity in the two directions forces $\log_2 F(\text{probe})=r$ for every surviving point $F$. The calibrated prices therefore agree on the shared-label probes and the semiring they generate. Extending this agreement to other resources requires conversion data for those resources.
+
+There is an exact transport example. Give each edge $e$ an independently achievable ideal Bell-pair rate $1/\tau_e$, free local operations and classical communication, and charge the sum of active edge times. Every cut separating two terminals must carry one ebit per delivered pair. The cut bounds and max-flow/min-cut duality bound the cost below by the shortest path with weights $\tau_e$. Generating elementary pairs along such a path and swapping at the intermediate sites attains the bound. The cost measures total edge use. Identifying it with a signal arrival time in a Hamiltonian system is an additional experiment (Section~\ref{sec:bcc-dynamics}).
+
+\begin{proposition}[Positive curvature obstructs a global price assignment]\label{prop:geodesic-defect}
+At a point of a smooth Riemannian manifold, let $u,v$ be orthonormal and set $K=\sec(u,v)$, with positive curvature on a sphere. Place $A,B,C,D$ at the exponential images of $ru,rv,-ru,-rv$, respectively. For sufficiently small $r$, the sum of squared geodesic diagonals minus the sum of squared sides is
+\begin{equation}\label{eq:curvature-price-defect}
+\Delta_4(r)=\tfrac43 K r^4+O(r^6).
+\end{equation}
+If $K>0$, one genuine spectral point cannot assign all six geodesic distances.
+\end{proposition}
+\begin{proof}
+Each diagonal has length $2r$ inside a convex normal neighbourhood. For perpendicular unit vectors $u,v$, the normal-coordinate expansion gives
+$d(\exp_p ru,\exp_p rv)^2=2r^2-\tfrac13K r^4+O(r^5)$. The sum over the four sides is smooth and even in $r$, since changing its sign permutes the points. Its fifth-order term cancels. Subtracting from $8r^2$ gives~\eqref{eq:curvature-price-defect}, whereas every genuine point satisfies $\Delta_4\leq0$ by~\eqref{eq:four-point}.
+\end{proof}
+A sufficiently small geodesic simplex of bounded shape still has a positive Euclidean edge Gram matrix: the leading eigenvalues are of order $r^2$ and their perturbations of order $r^4$. Its edge data thus admit a Euclidean spectral realization \citep{EG2026}. Positive curvature gives a quantitative reason to glue local charts. Realizing their prices by a prescribed set of physical operations remains a separate condition.

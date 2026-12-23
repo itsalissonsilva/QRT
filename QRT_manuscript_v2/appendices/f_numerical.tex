@@ -1,0 +1,28 @@
+\section{Numerical measurements and controls}\label{app:numerical}
+The BCC torus has $L^3/4$ sites, reaching 268,435,456 at $L=1024$. The lattice spacing is held fixed. The entropy calculations use transverse translations, reflections and exchange of axes to sum all transverse modes with their multiplicities. For the occupied-band projector $P$ and a slab $B$, the cross-boundary block obeys $P_{B\bar B}P_{\bar B B}=P_B(1-P_B)$. Its singular values determine the free-fermion entropy and the derivative in~\eqref{eq:bcc-beta}. Gapped transverse sectors admit boundary-layer truncation. The threshold $2\times10^{-12}$ is applied to both projector and curvature-normalized derivative kernels. Long-ranged sectors retain the full slab. At $L=24$ a direct four-spinor derivative agrees with the reduced calculation to $4\times10^{-14}$ in $\beta/a^2$. The original midpoint hopping perturbation includes both the symmetrized lapse vertex and a Wilson-mass variation. The latter changes by only $2.82\times10^{-6}a^2$ for the primary mode on the last doubling.
+
+The retarded calculation uses the microscopic particle--hole transition weights and the dynamical links of~\eqref{eq:bcc-hamiltonian}. Positivity and the unit sum of link spectral weights bound the weight of every unexamined pole. The independently measured intercept and slope come from a line through the three measured values in a least-squares fit to $(\omega/c)^2=m^2+b\hat q^2$. Neither parameter is used to adjust the entropy prediction. Frequencies agree with direct diagonalization within $7.2\times10^{-13}$ in Hamiltonian units on the $L=24,48$ controls. The uniform curvature matrix element vanishes, so the finite-momentum extrapolation makes a stronger test than inserting the known uniform oscillator frequency.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{r r r r r}
+\toprule
+& \multicolumn{2}{c}{Raw $\beta_{\rm ent}/a^2$} & \multicolumn{2}{c}{Subtracted $\beta_{\rm sub}/a^2$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+$L$ & $n=2$ & $n=4$ & $n=2$ & $n=4$\\
+\midrule
+128 & 0.06699748 & 0.06293146 & 0.05503940 & 0.05453772\\
+256 & 0.07056738 & 0.06652677 & 0.05504029 & 0.05456868\\
+384 & 0.07265453 & 0.06861515 & 0.05503909 & 0.05456957\\
+512 & 0.07413563 & 0.07009584 & 0.05503838 & 0.05456875\\
+768 & 0.07622350 & 0.07218284 & 0.05503768 & 0.05456740\\
+1024 & 0.07770508 & 0.07366389 & 0.05503736 & 0.05456664\\
+\bottomrule
+\end{tabular}
+\caption{Static slab response at two axial mode numbers. Both springs require $\beta/a^2=0.07148133$ from their measured gap. Additional 8- and 16-period measurements check the box dependence at fixed wavelength.}\label{tab:bcc-sizes}
+\end{table}
+
+Table~\ref{tab:bcc-sizes} gives the two principal size sequences. The parameter-free predictions for the two reserved sizes concern the \emph{increments}. In units of $a^2$ these were $0.00356897$ and $0.00356770$ for $384\to768$, and $0.00356944$ and $0.00356805$ for $512\to1024$. The finite-mode offsets matter: increasing the box at fixed mode also increases the wavelength. At $\lambda=48a$ the remainders for 2, 4, 8 and 16 periods are $0.05503333$, $0.05456348$, $0.05452773$ and $0.05452546$. At eight periods increasing the wavelength from $64a$ to $96a$ changes the coefficient by $7.91\times10^{-7}a^2$. Using $q$ in the logarithm or each slab's flat entropy density shifts the two $L=1024$ remainders by less than $1.3\times10^{-7}a^2$. The observed plateau is a finite-range result. Freezing the anomaly amplitude at its $L=256$ value can leave residual asymptotic drift.
+
+\paragraph{Reproduction.}
+The accompanying research workspace contains the model definitions, numerical drivers and machine-readable results. The postulate, holographic, fuzzy-sphere, IKKT and bottom-up suites each have a verification driver under their respective model directory. The connected-lattice source and probe preparations are implemented in \texttt{run\_coupled\_bcc\_experiment.py}. Under \texttt{QRT\_nonequilibrium\_beyond\_einstein/code}, the drivers \texttt{test\_bcc\_starobinsky.py} and \texttt{test\_bcc\_neighbor\_starobinsky.py} generate the uncoupled and neighbour-coupled pole tests. The drivers \texttt{test\_bcc\_long\_wavelength.py} and \texttt{test\_bcc\_dirac\_subtraction.py} produce the size sequence and the fixed-scale comparison, respectively. The associated JSON records the spring constants, entropy modes, gap measurements and convergence controls. The broader model checks include independent tests of the matrix rotation sector, the propagation delay and the two-level entropy Hessian.

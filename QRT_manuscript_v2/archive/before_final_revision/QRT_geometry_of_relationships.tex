@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=0.9in,vmargin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[authoryear,round]{natbib}
+\setcitestyle{citesep={,},aysep={}}
+\usepackage{booktabs,array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing,shapes.geometric}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2.2ex plus .5ex minus .2ex}{1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .4ex minus .2ex}{.7ex plus .2ex}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\emergencystretch=1.5em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{postulate}{Postulate}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\spec}{\mathrm{spec}}
+\newcommand{\curv}{\mathrm{curv}}
+\newcommand{\geom}{\mathrm{geom}}
+\newcommand{\gen}{\mathrm{gen}}
+\newcommand{\Sspec}{\mathcal S_{\spec}}
+\newcommand{\Qcurv}{Q_{\curv}}
+\newcommand{\Qrel}{\mathfrak Q}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\rG}{\mathrm G}
+\newcommand{\rM}{\mathrm M}
+
+\title{Quantum Relational Theory:\\ The Geometry of Quantum Relationships}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Quantum Relational Theory investigates the geometric and dynamical content of physical quantum relationships. Its central hypothesis is that spacetime represents the organization of these relationships, while gravitation describes their equilibrium response. We develop a mathematical formulation in which asymptotic evaluations of quantum resources determine intrinsic metric data and curvature, while the state-dependent algebraic structure of physically accessible observables provides a route to relativistic localization. Calibrated pair evaluations reconstruct simplicial metrics, regional evaluations glue into an intrinsic geometry, and its curvature follows from an exact intrinsic-volume identity. When multipartite resource prices are themselves intrinsic volumes, that identity expresses Regge curvature directly as an alternating sum of prices, and a solid-angle defect shows that this stronger property is not automatic. The modular flow of a causal diamond and the first-order deformation of its central ball are governed by the same quadratic lapse $w_B$, which the adjoint of the scalar-curvature operator singles out. The statistical response of a region is described by its regional modular Hamiltonian $K_B$ and by physically constrained entropy variations. Together these give the relational response $\delta S_{\gen}|_V=\delta\langle K_B\rangle-2\pi\eta\,\delta\Sspec[w_B]$ of a ball at fixed volume, where $\Sspec$ is the reconstructed curvature weighted by $w_B$, and gravitational equilibrium is its vanishing. Under explicit continuum, stress-response and normalization hypotheses, equilibrium implies the linearized Einstein equation. No single microscopic system has yet been shown to realize all of these properties together, and the physical principle from which they would arise jointly remains open.
+\end{abstract}
+
+\noindent\textit{Keywords:} Emergent spacetime, Quantum relationships, Asymptotic spectra of tensors, Modular theory, Regge calculus, Entanglement equilibrium
+
+\input{sections/s1_qrt}
+\input{sections/s2_structure}
+\input{sections/s3_geometry}
+\input{sections/s4_localization}
+\input{sections/s5_curvature}
+\input{sections/s6_statistics}
+\input{sections/s7_gravity}
+\input{sections/s8_realizations}
+\input{sections/s9_discussion}
+
+\appendix
+\input{appendices/a_spectral}
+\input{appendices/b_curvature}
+\input{appendices/c_modular}
+\input{appendices/d_statistics}
+\input{appendices/e_gravity}
+\input{appendices/f_scope}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

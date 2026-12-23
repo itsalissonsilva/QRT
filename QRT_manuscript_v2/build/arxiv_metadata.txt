@@ -1,0 +1,8 @@
+Title (one line):
+Quantum Relational Theory: The Geometry of Quantum Relationships
+
+Authors:
+A. M. Silva
+
+Abstract (1194 characters):
+Quantum Relational Theory asks when the cost of preparing shared quantum states, the propagation of matter, and the entropy of a region describe a common geometry. Spectral prices reproduce the geodesic edge lengths of sufficiently small, well-shaped simplices and these simplices fit together along shared faces, with curvature encoded in the angle deficits of the resulting geometry. In a conformal diamond, the lapse that generates vacuum modular flow also weights the curvature response of the central ball at fixed volume. Under explicit assumptions about compatibility, equilibrium, and the local stress response, this relation yields the linearized Einstein equation. As an application, we derive the entropy Hessian exactly in a finite-trace cutoff model and examine whether a curvature coefficient inferred from entropy can also determine gravitational dynamics. On a body-centred cubic lattice with dynamical links, we isolate the Dirac contribution to fermion entropy using a subtraction scale fixed by the fermion band. We then compare the Starobinsky scalar mass inferred from the remaining coefficient with the gap measured independently from the propagation of a link excitation.

@@ -1,0 +1,44 @@
+\section{Physical structure of quantum relationships}\label{sec:foundations}
+
+The relationships that QRT studies are fixed by what can physically be done, not by a state and a Hamiltonian alone. If $V$ is a unitary commuting with a density matrix $\rho$ and a Hamiltonian $H$, then a subsystem decomposition $\cH_1\otimes\cH_2$ and its image under $V$ carry identical state and dynamical data, yet in general they define different subsystems and different relationships. What distinguishes them is which operations an observer can actually perform. The basic object of the theory therefore includes that operational information.
+
+\subsection{Quantum relational systems}
+
+\begin{definition}\label{def:system}
+A \emph{quantum relational system} $\Qrel$ consists of the following data.
+\begin{enumerate}
+\item A family $\cR$ of regions, which label physical access and are ordered by inclusion.
+\item For each region $R$, the algebra $\cA_R$ of observables accessible in $R$, and embeddings $\iota_{RS}:\cA_R\to\cA_S$ for $R\subseteq S$.
+\item A set $\cP$ of admissible processes (preparations, interventions, readouts and transformations), with rules for sequential and parallel composition.
+\item The physical states of the system, including reference states $\omega$.
+\item The physical constraints and measures: conserved or prepared charges $Q_a$, a physical trace or counting measure, and comparison maps that identify observables and states when a region or configuration changes.
+\end{enumerate}
+\end{definition}
+
+Regions are not subsets of a given manifold. They are the places where the system can be accessed, and any geometry they acquire is part of what the theory must derive.
+
+Several further structures are determined by $\Qrel$ once the relevant physical choices are declared. The resource preorder is determined by the admissible preparation and conversion processes. A resource $T$ precedes $T'$ if a free process converts $T'$ into $T$, and which processes are free, and how resources are combined, is physical information contained in $\cP$. The causal order is determined by which interventions in $\cP$ can change which accessible observables. The modular objects of a region are determined by its accessible algebra $\cA_R$ and the reference state $\omega$. Statistical quantities such as entropies and their responses are determined by the states, the physical measure, the constraints and the comparison maps.
+
+These structures belong to one system and refer to the same relationships, but none of them determines the others. Two states with the same tensor class have identical resource data and different entanglement entropies. One algebra in two reference states has different modular flows. One process can be priced by different conventions. In particular, the resource convention, the physical measure and the reference state cannot be derived from a bare state or Hamiltonian. They are part of the physical specification of $\Qrel$. A physical length calibration $c_U>0$ for each region $U$, which converts dimensionless resource prices into lengths through an independently measured cost, is part of the same specification.
+
+\subsection{Postulates}
+
+The theorems below use four physical postulates about quantum relational systems. They are organized by the physical properties of the relationships rather than by the mathematics later used to study them. They are sufficient for the conditional results of this paper. We do not claim that they form a minimal axiom system, and each result uses only the part it needs.
+
+\begin{postulate}[Physical accessibility and composition]\label{post:access}
+The quantum relational system is specified by a quantum theory. Its regions, accessible observables, admissible processes and their composition, states, charges, physical measure and comparison maps are physical data, given independently of any geometry.
+\end{postulate}
+
+\begin{postulate}[Intrinsic geometric representation]\label{post:geometry}
+The admissible preparation and conversion processes of each region admit genuine asymptotic spectral points. The prices relevant to geometry are selected and calibrated by independent physical procedures. Their calibrated pair evaluations reconstruct nondegenerate local Euclidean simplices whose shared faces agree. Where curvature or volume is used, the resulting piecewise flat geometry admits the stated continuum limit, including convergence of first variations.
+\end{postulate}
+
+\begin{postulate}[Relativistic localization and physical covariance]\label{post:modular}
+Where relativistic structure is used, the accessible algebras of the relevant regions and the reference state satisfy, in one representation, the standardness, inclusion and duality conditions required by the modular theorems invoked. The resulting modular geometry is the geometry of physical propagation, and the symmetries it reconstructs act covariantly on the regional resource evaluations, so that the intrinsic and modular descriptions refer to the same space.
+\end{postulate}
+
+\begin{postulate}[Statistical and geometric response]\label{post:equilibrium}
+For a region and its physically admissible variations, a physically defined generalized entropy has a geometric contribution that responds to area with a coefficient $\eta$ common to all regions in one phase, and it is stationary at fixed, independently reconstructed volume.
+\end{postulate}
+
+Three independent physical assumptions are contained in these postulates and are not derived anywhere in this paper. They are the physical selection of resource prices (Postulate~\ref{post:geometry}), the compatibility of resource geometry with modular geometry (Postulate~\ref{post:modular}), and generalized-entropy equilibrium (Postulate~\ref{post:equilibrium}). The final step to the Einstein equation also requires identifying $\eta$ with $1/(4\hbar G)$, which needs an independent determination of the gravitational coupling (Section~\ref{sec:einstein}).

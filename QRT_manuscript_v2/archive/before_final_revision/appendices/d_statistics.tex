@@ -1,0 +1,31 @@
+\section{Statistical proofs}\label{app:statistics}
+
+\paragraph{First law and stability.} Let $\sigma>0$ on a finite-dimensional support and $X$ traceless Hermitian on it. Differentiating $\Tr f(\sigma+tX)$ with $f(s)=-s\log s$ gives $\dd S_\sigma(X)=-\Tr\big((\log\sigma+I)X\big)=\Tr(K_\sigma X)$. Every such $X$ is a two-sided tangent, since $\sigma+tX>0$ for $|t|\,\|X\|<\lambda_{\min}(\sigma)$. The second derivative,
+\[
+\dd^2S_\sigma(X,X)=-\int_0^\infty\Tr\big[X(\sigma+s)^{-1}X(\sigma+s)^{-1}\big]\,\dd s<0 ,
+\]
+shows that a stationary faithful state is a strict local maximum of the joint entropy on an affine constraint set. This concerns the joint entropy only. A sum of reduced entropies has its own gradient and Hessian.
+
+\paragraph{Complete tangent criterion.} With $B=\Phi_\rG^*(K_\rG)+\Phi_\rM^*(K_\rM)$, the derivative of $S_\rG+S_\rM$ along $X$ is $\Tr(BX)$. In the real Hilbert space of supported Hermitian matrices, a functional vanishes on $\cC^\perp$ if and only if its representative lies in $(\cC^\perp)^\perp=\cC$, which is Theorem~\ref{thm:tangent}. If $B\notin\cC$, the projection $R$ of $B$ onto $\cC^\perp$ is an admissible direction along which the entropy sum increases at rate $\|R\|$. For arbitrary supported states the marginal sum differs from the joint modular Hamiltonian by the correlation operator $\mathcal L_\sigma=\log\sigma-(\log\sigma_\rG\otimes I+I\otimes\log\sigma_\rM)$, whose mean is the mutual information. At a joint constrained equilibrium, marginal compensation is equivalent to $\mathcal L_\sigma\in\cC$.
+
+\paragraph{Charge sectors.} If $\cH_Q=\bigoplus_q\cH_{\rG,q}\otimes\cH_{\rM,Q-q}$ with sector dimensions $g_q$ and $m_q$, and $\sigma$ is the uniform state on $\cH_Q$, the reduced states are block scalar and $B$ restricted to sector $q$ equals $\log\big(D^2/(g_qm_q)\big)$, with $D=\sum_qg_qm_q$. Normalization-only compensation therefore holds if and only if $g_qm_q$ is independent of $q$. With general budgets, the criterion is $\log(g_qm_q)=c+\sum_a\mu_ac_a(q)$.
+
+\paragraph{Common potentials and the charge--area criterion.} For $\sigma_\rG\propto e^{-\sum_a\lambda_aQ_{\rG,a}}$ and $\sigma_\rM\propto e^{-\sum_a\lambda_aQ_{\rM,a}}$, taking logarithms gives~\eqref{eq:common}, and every tangent that fixes the total charges annihilates its right side, giving~\eqref{eq:compensation}. The charges need not commute, since the statement concerns expectation constraints. If an independently defined area observable $\widehat A$ is the differential representative of the area at the reference, then $\dd\langle Q_\rG\rangle=\kappa\,\dd A$ on the full tangent if and only if $Q_\rG-\kappa\widehat A\in\cC$. When comparison maps move, $\dd S_R=\Tr\big(K_R[\Phi_0(\dot\rho)+\dot\Phi_0(\sigma)]\big)$, and both differentials include the second term.
+
+\paragraph{Proof of Theorem~\ref{thm:factor}.} Decompose the Hermitian operators orthogonally as
+\[
+\mathbb RI\oplus(\mathrm{Herm}_0(\cH_\rG)\otimes I)\oplus(I\otimes\mathrm{Herm}_0(\cH_\rM))\oplus(\mathrm{Herm}_0(\cH_\rG)\otimes\mathrm{Herm}_0(\cH_\rM)),
+\]
+where $\mathrm{Herm}_0$ denotes traceless Hermitian operators. The last component of $H$ is its genuine interaction
+\[
+H_{\mathrm{int}}=H-\frac{\Tr_\rM H}{d_\rM}\otimes I-I\otimes\frac{\Tr_\rG H}{d_\rG}+\frac{\Tr H}{d_\rG d_\rM}I ,
+\]
+assumed nonzero. Since $S(\rG|\rM)=S_{\rG\rM}-S_\rM$, the first law gives $\dd S(\rG|\rM)(X)=\Tr\big(X(K_\sigma-I\otimes K_\rM)\big)$ with no product assumption. Because $K_\sigma=\beta H+\log Z$ lies in $\cC=\operatorname{span}\{I,H,V\}$, the identity $\dd S(\rG|\rM)=\eta\,\dd A$ on $\cT=\cC^\perp$ holds if and only if $I\otimes K_\rM+\eta A=aI+bH+cV$ for some real $a,b,c$. The left side and $I,V$ have no interaction component, so $bH_{\mathrm{int}}=0$ and $b=0$. The pure-matter component then gives $K_\rM\propto I$, that is $\sigma_\rM=I/d_\rM$, and the pure-geometry component gives $\eta A_\rG\in\operatorname{span}\{I_\rG,V_\rG\}$. The converse follows by reversing these steps. If $\eta\ne0$ then $A_\rG=a'I+c'V_\rG$, so $\dd A=0$ whenever $\dd V=0$.
+
+The defect is quantitative. With $\mathcal D_0=\operatorname{span}\{I,V\}$, $h=\Pi_{\mathcal D_0^\perp}H=h_{\mathrm{loc}}+H_{\mathrm{int}}$ and $b=\Pi_{\mathcal D_0^\perp}(I\otimes K_\rM+\eta A)$, the residual $r_\eta$ of $I\otimes K_\rM+\eta A$ orthogonal to $\cC$ obeys
+\[
+\|r_\eta\|_2^2\ \ge\ \frac{\|H_{\mathrm{int}}\|_2^2}{\|h_{\mathrm{loc}}\|_2^2+\|H_{\mathrm{int}}\|_2^2}\Big[d_\rG\,\|K_\rM^0\|_2^2+\eta^2d_\rM\,\|A_\rG^\perp\|_2^2\Big],
+\]
+where $K_\rM^0$ is the traceless part of $K_\rM$ and $A_\rG^\perp$ the component of $A_\rG$ orthogonal to $I_\rG$ and $V_\rG$. The bound depends on dimension and norm and does not survive as the interaction vanishes. At zero interaction a product Gibbs reference can support a nontrivial energy-exchange area law, so the hypothesis $H_{\mathrm{int}}\ne0$ is essential. Nonfaithful references, moving comparisons, nonfactor algebras and type III algebras lie outside the theorem.
+
+\paragraph{Same partition function, different entropy.} A scalar weight $dw$ on a one-dimensional space and the operator $wI_d$ have the same partition function $Z_1=dw$, but replica moments $(dw)^n$ and $dw^n$, and entropies $0$ and $\log d$. The ordinary partition function alone does not identify a physical replica trace, and an action saddle need not be an entropy extremum.
