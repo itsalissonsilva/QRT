@@ -1,0 +1,243 @@
+{
+  "all_passed": true,
+  "num_suites": 8,
+  "num_passed": 8,
+  "suites": [
+    {
+      "name": "Suite 1A: Dynamical min-cost flow = geodesic propagation distance",
+      "n_nodes": 12,
+      "n_undirected_edges": 23,
+      "pairs_checked": 66,
+      "max_abs_error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "name": "Suite 1B: Curvature-Spectrality Dichotomy (Delta_CAT0 = (4/3) K r^4)",
+      "cases": {
+        "sphere_K=+1": [
+          {
+            "r": 0.1,
+            "delta_cat0": 0.00013351111037650243,
+            "leading_4_3_K_r4": 0.00013333333333333334,
+            "ratio": 1.0013333278237682,
+            "rel_err": 0.0013333278237681676
+          },
+          {
+            "r": 0.05,
+            "delta_cat0": 8.336111111062472e-06,
+            "leading_4_3_K_r4": 8.333333333333334e-06,
+            "ratio": 1.0003333333274966,
+            "rel_err": 0.0003333333274965842
+          },
+          {
+            "r": 0.01,
+            "delta_cat0": 1.3333511022822937e-08,
+            "leading_4_3_K_r4": 1.3333333333333334e-08,
+            "ratio": 1.0000133267117202,
+            "rel_err": 1.3326711720273891e-05
+          },
+          {
+            "r": 0.005,
+            "delta_cat0": 8.333360534561098e-10,
+            "leading_4_3_K_r4": 8.333333333333334e-10,
+            "ratio": 1.0000032641473318,
+            "rel_err": 3.264147331767558e-06
+          }
+        ],
+        "flat_K=0": [
+          {
+            "r": 0.1,
+            "delta_cat0": -1.3877787807814457e-17,
+            "leading_4_3_K_r4": 0.0,
+            "ratio": 1.0,
+            "rel_err": 1.3877787807814457e-17
+          },
+          {
+            "r": 0.05,
+            "delta_cat0": -3.469446951953614e-18,
+            "leading_4_3_K_r4": 0.0,
+            "ratio": 1.0,
+            "rel_err": 3.469446951953614e-18
+          },
+          {
+            "r": 0.01,
+            "delta_cat0": -2.168404344971009e-19,
+            "leading_4_3_K_r4": 0.0,
+            "ratio": 1.0,
+            "rel_err": 2.168404344971009e-19
+          },
+          {
+            "r": 0.005,
+            "delta_cat0": -5.421010862427522e-20,
+            "leading_4_3_K_r4": 0.0,
+            "ratio": 1.0,
+            "rel_err": 5.421010862427522e-20
+          }
+        ],
+        "hyperbolic_K=-1": [
+          {
+            "r": 0.1,
+            "delta_cat0": -0.0001331555562867348,
+            "leading_4_3_K_r4": -0.00013333333333333334,
+            "ratio": 0.9986666721505111,
+            "rel_err": 0.0013333278494889668
+          },
+          {
+            "r": 0.05,
+            "delta_cat0": -8.33055555766668e-06,
+            "leading_4_3_K_r4": -8.333333333333334e-06,
+            "ratio": 0.9996666669200016,
+            "rel_err": 0.00033333307999843594
+          },
+          {
+            "r": 0.01,
+            "delta_cat0": -1.3333157386865614e-08,
+            "leading_4_3_K_r4": -1.3333333333333334e-08,
+            "ratio": 0.999986804014921,
+            "rel_err": 1.3195985078956579e-05
+          },
+          {
+            "r": 0.005,
+            "delta_cat0": -8.333282244593274e-10,
+            "leading_4_3_K_r4": -8.333333333333334e-10,
+            "ratio": 0.9999938693511928,
+            "rel_err": 6.13064880718866e-06
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite 1C: Fat geodesic tetrahedron on S^3 admits Euclidean Gram chart",
+      "edge_length": 0.3258655429680036,
+      "gram_eigenvalues": [
+        0.05309417604691589,
+        0.05309417604691591,
+        0.21237670418766363
+      ],
+      "min_eigenvalue": 0.05309417604691589,
+      "passed": true
+    },
+    {
+      "name": "Suite 2A: CAT(0) four-point inequality forces Euclidean l_2 norm (Jordan-von Neumann)",
+      "norm_tests": {
+        "l_1": {
+          "max_cat0_violation": 4.0,
+          "satisfies_cat0": false
+        },
+        "l_1.5": {
+          "max_cat0_violation": 1.0396841995794919,
+          "satisfies_cat0": false
+        },
+        "l_2_euclidean": {
+          "max_cat0_violation": 8.881784197001252e-16,
+          "satisfies_cat0": true
+        },
+        "l_3": {
+          "max_cat0_violation": 0.4125989480318004,
+          "satisfies_cat0": false
+        },
+        "l_inf": {
+          "max_cat0_violation": 1.0,
+          "satisfies_cat0": false
+        }
+      },
+      "l2_random_500_max_parallelogram_err": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "name": "Suite 2B: Exact lattice valuation decomposition across transverse null rays",
+      "max_valuation_error": 6.1774708651734204e-15,
+      "max_ray_reconstruction_error": 4.669540497562317e-15,
+      "nonlocal_cross_term_violation": 2.527580096371884,
+      "passed": true
+    },
+    {
+      "name": "Suite 2C: Poincare Lie algebra iso(d,1) closure from Markov null-cut generators",
+      "dimensions": {
+        "d=2_(2+1D)": {
+          "expected_poincare_dim": 6,
+          "generated_lie_dim": 6,
+          "max_iso_constraint_error": 0.0,
+          "max_boost_dilation_weight_error": 0.0,
+          "passed": true
+        },
+        "d=3_(3+1D)": {
+          "expected_poincare_dim": 10,
+          "generated_lie_dim": 10,
+          "max_iso_constraint_error": 0.0,
+          "max_boost_dilation_weight_error": 0.0,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite 3A & 3B: Relational Crossed-Product Equilibrium & Theorem 6.3 Evasion",
+      "traciality_error": 5.084229945850415e-13,
+      "vacuum_norm_error": 2.220446049250313e-16,
+      "vacuum_S_II_minus_Tmax": 1.7763568394002505e-15,
+      "vacuum_matter_marginal_error": 1.6653345369377348e-16,
+      "commuting_finite": {
+        "norm_error": 4.440892098500626e-16,
+        "area_modular_balance_error": 2.220446049250313e-16,
+        "delta_S_II_vs_minus_S_rel_error": 9.992007221626409e-16,
+        "delta_S_II_vs_generalized_entropy_error": 1.1102230246251565e-15,
+        "delta_S_II": -0.9151041803228503,
+        "minus_S_rel": -0.9151041803228513
+      },
+      "noncommuting": {
+        "first_order_dS_II": 4.884981308350689e-10,
+        "first_order_area_modular_balance_error": 3.3685026989971334e-11,
+        "finite_eps_0.05_delta_S_II": -0.008442558404818001
+      },
+      "theorem_6_3_contrast_residual_norm": 1.4540547440491856,
+      "passed": true
+    },
+    {
+      "name": "Suite 3C: Integrated 3D Simplicial Regge Ball + Relational Crossed Product",
+      "flat_reference": {
+        "r0": 1.0,
+        "b_flat": 1.0514622242382672,
+        "min_gram_eigenvalue": 0.5527864045000418,
+        "flat_deficit_angle_epsilon_r": 1.7763568394002505e-15,
+        "V0": 2.536150710120409,
+        "A0": 9.574541383273939
+      },
+      "fixed_volume_variation": {
+        "dV_dr": 0.0,
+        "dA_dr_at_fixed_V": -21.40932544216767,
+        "deps_dr_at_fixed_V": 5.877852543179073,
+        "dC_spec_dr_at_fixed_V": 3.741957144361511,
+        "coarse_icosahedron_ratio_minus_dA_over_2pi_dC": 0.910592997442109
+      },
+      "refinement_convergence": [
+        {
+          "level": 0,
+          "n_tetrahedra": 20,
+          "flat_C_spec_error": 0.0,
+          "ratio_minus_dA_over_2pi_dC": 0.9105929974276744
+        },
+        {
+          "level": 1,
+          "n_tetrahedra": 80,
+          "flat_C_spec_error": 2.355966430713716e-16,
+          "ratio_minus_dA_over_2pi_dC": 0.9728439283039839
+        },
+        {
+          "level": 2,
+          "n_tetrahedra": 320,
+          "flat_C_spec_error": 7.539092578283892e-16,
+          "ratio_minus_dA_over_2pi_dC": 0.9928241286166227
+        }
+      ],
+      "coupled_crossed_product_equilibrium": {
+        "eta": 0.25,
+        "delta_K_M": 5.352331360541916,
+        "eta_delta_A_fixed_V": -5.352331360541918,
+        "relational_response_residual": -1.7763568394002505e-15
+      },
+      "passed": true
+    }
+  ]
+}
