@@ -1,0 +1,421 @@
+{
+  "all_passed": true,
+  "num_suites": 6,
+  "num_passed": 6,
+  "runtime_seconds": 110.26,
+  "suites": [
+    {
+      "name": "Suite S1 (WP-A): Two-Probe Separation of 4D Ricci R^(4) vs Normal Weyl C_abab on Connected BCC",
+      "L16_dense_vs_fft_err_cN": 4.077138557323501e-10,
+      "L16_dense_vs_fft_err_cOmega": 4.3481866024430715e-10,
+      "exact_dirac_weyl_doubling_prediction": 0.01071166384100404,
+      "sizes": [
+        {
+          "L": 32,
+          "eta": 0.2575247352847096,
+          "c_N_lapse": 0.05964395913401066,
+          "c_N_symmetrized": 0.022036781235588575,
+          "c_N_wilson": 0.037607177898422085,
+          "c_Omega_transverse": -0.018164871715666088,
+          "beta_R_pure_Ricci": 0.013826362472781524,
+          "gamma_C_pure_Weyl": 0.1374527899836874,
+          "weyl_free_probe_cN_plus_cO": 0.04147908741834457,
+          "ricci_free_probe_minus2cN_plus_cO": -0.1374527899836874,
+          "m_s_from_pure_beta_R": 3.4719255649870004
+        },
+        {
+          "L": 64,
+          "eta": 0.2574851834290213,
+          "c_N_lapse": 0.0633992499552811,
+          "c_N_symmetrized": 0.025521228836019608,
+          "c_N_wilson": 0.03787802111926149,
+          "c_Omega_transverse": -0.021174906188225727,
+          "beta_R_pure_Ricci": 0.014074781255685122,
+          "gamma_C_pure_Weyl": 0.14797340609878792,
+          "weyl_free_probe_cN_plus_cO": 0.04222434376705537,
+          "ricci_free_probe_minus2cN_plus_cO": -0.14797340609878792,
+          "m_s_from_pure_beta_R": 3.4411495552266107
+        },
+        {
+          "L": 128,
+          "eta": 0.2574739109023883,
+          "c_N_lapse": 0.06699748116989146,
+          "c_N_symmetrized": 0.029021660795350956,
+          "c_N_wilson": 0.037975820374540496,
+          "c_Omega_transverse": -0.024553438572404628,
+          "beta_R_pure_Ricci": 0.014148014199162277,
+          "gamma_C_pure_Weyl": 0.15854840091218755,
+          "weyl_free_probe_cN_plus_cO": 0.04244404259748683,
+          "ricci_free_probe_minus2cN_plus_cO": -0.15854840091218755,
+          "m_s_from_pure_beta_R": 3.4322319622075734
+        },
+        {
+          "L": 256,
+          "eta": 0.2574712054863769,
+          "c_N_lapse": 0.0705673754778977,
+          "c_N_symmetrized": 0.03256025944148254,
+          "c_N_wilson": 0.038007116036415156,
+          "c_Omega_transverse": -0.028062150649640724,
+          "beta_R_pure_Ricci": 0.014168408276085656,
+          "gamma_C_pure_Weyl": 0.1691969016054361,
+          "weyl_free_probe_cN_plus_cO": 0.04250522482825697,
+          "ricci_free_probe_minus2cN_plus_cO": -0.1691969016054361,
+          "m_s_from_pure_beta_R": 3.42976088683989
+        }
+      ],
+      "doublings": [
+        {
+          "transition": "32->64",
+          "delta_beta_R": 0.0002484187829035981,
+          "delta_gamma_C": 0.010520616115100523,
+          "weyl_anomaly_prediction": 0.01071166384100404,
+          "weyl_rel_error": 0.017835485573416767,
+          "ratio_delta_beta_R_over_delta_gamma_C": 0.023612569851972447
+        },
+        {
+          "transition": "64->128",
+          "delta_beta_R": 7.323294347715524e-05,
+          "delta_gamma_C": 0.01057499481339963,
+          "weyl_anomaly_prediction": 0.01071166384100404,
+          "weyl_rel_error": 0.012758898116392005,
+          "ratio_delta_beta_R_over_delta_gamma_C": 0.0069251044345063325
+        },
+        {
+          "transition": "128->256",
+          "delta_beta_R": 2.0394076923379093e-05,
+          "delta_gamma_C": 0.010648500693248547,
+          "weyl_anomaly_prediction": 0.01071166384100404,
+          "weyl_rel_error": 0.005896670087209614,
+          "ratio_delta_beta_R_over_delta_gamma_C": 0.0019152064230328236
+        }
+      ],
+      "conclusion": "100% of the universal ln(L) entropy growth is normal Weyl curvature C_abab (c_D = 1/20, verified at R^(4) = 0 to 0.58%). The pure 4D Ricci scalar coefficient beta_R = (c_N + c_Omega)/3 has ZERO logarithmic running and converges as O(1/L^2) to the finite lattice-scale value beta_R = 0.01417 a^2 (predicting m_{s,R}*a = 3.430).",
+      "passed": true
+    },
+    {
+      "name": "Suite S2 (WP-B): First-Principles Schwinger-Keldysh Polarization Pi^R(omega, q) & Unitary Damping",
+      "uniform_q0_decoupling_max_err": 1.853275409205039e-16,
+      "L16_static_SK_vs_sea_hessian": {
+        "Pi_R_0_q": -0.010041641541325197,
+        "2_d2E_sea_per_bond_fd": -0.010041663846564722,
+        "rel_error": 2.2212692902304497e-06
+      },
+      "L32_mode2_unitary_gamma0_response": {
+        "q": 0.39269908169872414,
+        "c_flat_times_q": 1.8185146122810707,
+        "omega_spacelike": 0.9092573061405353,
+        "omega_bare_pole": 7.298267900858535,
+        "omega_dressed_pole": 7.298428843322417,
+        "Im_Pi_R_FGR_spacelike": -3.1772413675705746e-12,
+        "Re_Pi_R_at_pole": 0.0004698456677083135,
+        "Im_Pi_R_FGR_at_pole": -0.0016693697586578227,
+        "spacelike_over_timelike_Im_ratio": 1.903258011649309e-09,
+        "emergent_unitary_decay_rate_Gamma_SK": 0.0005718250442988104,
+        "emergent_lifetime_1_over_Gamma_SK": 1748.7866436948927,
+        "L24_control_Im_Pi_R_FGR_at_pole": -0.005854862793214876
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite S3 (WP-C): KMS Entropy-Susceptibility Bridge & Sharp-Cutoff Dressed-Kubo Theorem",
+      "kms_bridge": {
+        "beta_0": 1.3,
+        "H_stat": [
+          [
+            3.067554854910387,
+            0.7438479648514661
+          ],
+          [
+            0.7438479646964165,
+            1.4126368093631063
+          ]
+        ],
+        "chi_kubo_0": [
+          [
+            3.9878213109541445,
+            0.9670023538416092
+          ],
+          [
+            0.9670023538416089,
+            1.8364278523146869
+          ]
+        ],
+        "max_abs_error_chi_vs_beta0_H": 4.652968010887548e-10,
+        "direct_srel_2nd_diff_error": 1.893822424214875e-06
+      },
+      "sharp_cutoff_dressed_kubo": {
+        "F_bare_matter_BKM": 7.4031878997532505,
+        "F_lift_cutoff_hessian": 6.394403390462762,
+        "chi_dressed_Kubo_in_A_BV": 6.39440339046276,
+        "dressed_kubo_vs_F_lift_error": 1.7763568394002505e-15,
+        "coherence_suppression_ratio": 0.8637364709702814
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite S4 (WP-D): Generalized-Volume Selection (alpha = 3 beta) & alpha != 3 beta Scaling Obstruction",
+      "beta": 0.16,
+      "results_by_alpha": {
+        "bare_volume_alpha=0": [
+          {
+            "ell": 1.0,
+            "starobinsky_O_ell4_term": 5.216839000761108,
+            "unmatched_term": 27.746546316505057,
+            "unmatched_over_starobinsky_ratio": 5.318651066758432
+          },
+          {
+            "ell": 0.5,
+            "starobinsky_O_ell4_term": 0.3218449473865115,
+            "unmatched_term": 5.353273881717007,
+            "unmatched_over_starobinsky_ratio": 16.633083493114867
+          },
+          {
+            "ell": 0.25,
+            "starobinsky_O_ell4_term": 0.020049567177890436,
+            "unmatched_term": 1.2393583018411733,
+            "unmatched_over_starobinsky_ratio": 61.814716040746745
+          },
+          {
+            "ell": 0.125,
+            "starobinsky_O_ell4_term": 0.0012520707293405503,
+            "unmatched_term": 0.3036545649235385,
+            "unmatched_over_starobinsky_ratio": 242.5218941772319
+          },
+          {
+            "ell": 0.0625,
+            "starobinsky_O_ell4_term": 7.823837028257189e-05,
+            "unmatched_term": 0.07552707807233743,
+            "unmatched_over_starobinsky_ratio": 965.3457478671636
+          }
+        ],
+        "naive_2beta": [
+          {
+            "ell": 1.0,
+            "starobinsky_O_ell4_term": 5.216839000761108,
+            "unmatched_term": 9.248848772168351,
+            "unmatched_over_starobinsky_ratio": 1.772883688919477
+          },
+          {
+            "ell": 0.5,
+            "starobinsky_O_ell4_term": 0.3218449473865115,
+            "unmatched_term": 1.784424627239003,
+            "unmatched_over_starobinsky_ratio": 5.544361164371624
+          },
+          {
+            "ell": 0.25,
+            "starobinsky_O_ell4_term": 0.020049567177890436,
+            "unmatched_term": 0.41311943394705775,
+            "unmatched_over_starobinsky_ratio": 20.60490534691558
+          },
+          {
+            "ell": 0.125,
+            "starobinsky_O_ell4_term": 0.0012520707293405503,
+            "unmatched_term": 0.10121818830784615,
+            "unmatched_over_starobinsky_ratio": 80.84063139241061
+          },
+          {
+            "ell": 0.0625,
+            "starobinsky_O_ell4_term": 7.823837028257189e-05,
+            "unmatched_term": 0.02517569269077914,
+            "unmatched_over_starobinsky_ratio": 321.78191595572116
+          }
+        ],
+        "iyer_wald_3beta": [
+          {
+            "ell": 1.0,
+            "starobinsky_O_ell4_term": 5.216839000761108,
+            "unmatched_term": 4.440892098500626e-15,
+            "unmatched_over_starobinsky_ratio": 8.512610985028912e-16
+          },
+          {
+            "ell": 0.5,
+            "starobinsky_O_ell4_term": 0.3218449473865115,
+            "unmatched_term": 1.3322676295501878e-15,
+            "unmatched_over_starobinsky_ratio": 4.1394703889827884e-15
+          },
+          {
+            "ell": 0.25,
+            "starobinsky_O_ell4_term": 0.020049567177890436,
+            "unmatched_term": -2.0816681711721685e-17,
+            "unmatched_over_starobinsky_ratio": 1.0382609024436788e-15
+          },
+          {
+            "ell": 0.125,
+            "starobinsky_O_ell4_term": 0.0012520707293405503,
+            "unmatched_term": 3.165870343657673e-17,
+            "unmatched_over_starobinsky_ratio": 2.5285075910408804e-14
+          },
+          {
+            "ell": 0.0625,
+            "starobinsky_O_ell4_term": 7.823837028257189e-05,
+            "unmatched_term": -9.025983085941824e-18,
+            "unmatched_over_starobinsky_ratio": 1.1536517252778745e-13
+          }
+        ]
+      },
+      "bare_volume_unmatched_halving_ratio_expect_4": 4.020472824762369,
+      "iyer_wald_3beta_max_unmatched_error": 4.440892098500626e-15,
+      "passed": true
+    },
+    {
+      "name": "Suite S5 (WP-F): Resolution of 14.5% BCC Mass Discrepancy (Coupling Sweep & Weyl Separation)",
+      "archived_beta_sub": 0.0545336,
+      "true_pure_Ricci_beta_R": 0.014168408276085656,
+      "weyl_finite_fraction_of_beta_sub": 0.7401893827642838,
+      "m_link_a_span_ratio": 99.54890173067466,
+      "continuum_regime_min_m_link_a": 0.03067761659575274,
+      "coupling_sweep": [
+        {
+          "label": "stiff_light_UV",
+          "K": 10.0,
+          "M": 0.05,
+          "J_bar": 1.1577023585174957,
+          "c_flat": 4.630809434069983,
+          "m_link_a": 3.0539230398219037,
+          "m_s_from_beta_sub_invariant": 1.7482047288536993,
+          "m_s_from_pure_beta_R_invariant": 3.42976088683989,
+          "ratio_m_s_sub_over_m_link": 0.5724455744489388,
+          "ratio_m_s_pure_R_over_m_link": 1.1230672293038215,
+          "fermion_dressed_freq_shift_frac": 3.570050211255816e-05,
+          "emergent_SK_decay_rate": 9.69926341989682e-147
+        },
+        {
+          "label": "archived_benchmark",
+          "K": 10.0,
+          "M": 0.2,
+          "J_bar": 1.1577023585174957,
+          "c_flat": 4.630809434069983,
+          "m_link_a": 1.5269615199109519,
+          "m_s_from_beta_sub_invariant": 1.7482047288536993,
+          "m_s_from_pure_beta_R_invariant": 3.42976088683989,
+          "ratio_m_s_sub_over_m_link": 1.1448911488978777,
+          "ratio_m_s_pure_R_over_m_link": 2.246134458607643,
+          "fermion_dressed_freq_shift_frac": 8.990239187566664e-05,
+          "emergent_SK_decay_rate": 0.001532068931968561
+        },
+        {
+          "label": "heavy_M2",
+          "K": 10.0,
+          "M": 2.0,
+          "J_bar": 1.1577023585174957,
+          "c_flat": 4.630809434069983,
+          "m_link_a": 0.4828676302351157,
+          "m_s_from_beta_sub_invariant": 1.7482047288536993,
+          "m_s_from_pure_beta_R_invariant": 3.42976088683989,
+          "ratio_m_s_sub_over_m_link": 3.6204637034842686,
+          "ratio_m_s_pure_R_over_m_link": 7.1029008201893475,
+          "fermion_dressed_freq_shift_frac": -6.99638922098167e-05,
+          "emergent_SK_decay_rate": 3.220703526735676e-05
+        },
+        {
+          "label": "very_heavy_M20",
+          "K": 10.0,
+          "M": 20.0,
+          "J_bar": 1.1577023585174957,
+          "c_flat": 4.630809434069983,
+          "m_link_a": 0.15269615199109518,
+          "m_s_from_beta_sub_invariant": 1.7482047288536993,
+          "m_s_from_pure_beta_R_invariant": 3.42976088683989,
+          "ratio_m_s_sub_over_m_link": 11.448911488978778,
+          "ratio_m_s_pure_R_over_m_link": 22.461344586076432,
+          "fermion_dressed_freq_shift_frac": -9.268244214095617e-06,
+          "emergent_SK_decay_rate": 4.912442988447323e-06
+        },
+        {
+          "label": "soft_heavy_continuum",
+          "K": 2.0,
+          "M": 5.0,
+          "J_bar": 1.7885117925874785,
+          "c_flat": 7.154047170349914,
+          "m_link_a": 0.08840527843524712,
+          "m_s_from_beta_sub_invariant": 1.7482047288536993,
+          "m_s_from_pure_beta_R_invariant": 3.42976088683989,
+          "ratio_m_s_sub_over_m_link": 19.774890818699024,
+          "ratio_m_s_pure_R_over_m_link": 38.79588354389987,
+          "fermion_dressed_freq_shift_frac": -1.0221246327890625e-05,
+          "emergent_SK_decay_rate": 1.5550338139081105e-05
+        },
+        {
+          "label": "continuum_m_ll_1",
+          "K": 1.0,
+          "M": 10.0,
+          "J_bar": 2.577023585174957,
+          "c_flat": 10.308094340699828,
+          "m_link_a": 0.03067761659575274,
+          "m_s_from_beta_sub_invariant": 1.7482047288536993,
+          "m_s_from_pure_beta_R_invariant": 3.42976088683989,
+          "ratio_m_s_sub_over_m_link": 56.98632823697702,
+          "ratio_m_s_pure_R_over_m_link": 111.80010924690721,
+          "fermion_dressed_freq_shift_frac": -1.7877217990344332e-06,
+          "emergent_SK_decay_rate": 5.9553504401634e-06
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Suite S6 (WP-H): Equilibrium Vacuum Self-Tuning & Collective Mode Stability Threshold",
+      "vacuum_self_tuning": [
+        {
+          "K": 2.0,
+          "J_bar_eq": 1.7885113080141526,
+          "emergent_speed_c": 7.15404523205661,
+          "vacuum_energy_per_site": -8.795090795577979
+        },
+        {
+          "K": 5.0,
+          "J_bar_eq": 1.315404523205661,
+          "emergent_speed_c": 5.261618092822644,
+          "vacuum_energy_per_site": -7.302890596699124
+        },
+        {
+          "K": 10.0,
+          "J_bar_eq": 1.1577022616028305,
+          "emergent_speed_c": 4.630809046411322,
+          "vacuum_energy_per_site": -6.805490530406173
+        },
+        {
+          "K": 20.0,
+          "J_bar_eq": 1.0788511308014153,
+          "emergent_speed_c": 4.315404523205661,
+          "vacuum_energy_per_site": -6.556790497259696
+        }
+      ],
+      "stability_threshold_sweep": [
+        {
+          "fermion_mass_mf": 0.0,
+          "pair_threshold_2_Jbar_mf": 0.0,
+          "omega_link_pole": 3.9681239436632962,
+          "below_threshold_stable": false,
+          "Im_Pi_R_FGR": -0.0003905794669608106,
+          "decay_rate_Gamma_SK": 4.9214625413166297e-05
+        },
+        {
+          "fermion_mass_mf": 0.5,
+          "pair_threshold_2_Jbar_mf": 1.1577022616028305,
+          "omega_link_pole": 3.9681239436632962,
+          "below_threshold_stable": false,
+          "Im_Pi_R_FGR": -0.0017611312427417572,
+          "decay_rate_Gamma_SK": 0.00022190980772590415
+        },
+        {
+          "fermion_mass_mf": 1.5,
+          "pair_threshold_2_Jbar_mf": 3.4731067848084916,
+          "omega_link_pole": 3.9681239436632962,
+          "below_threshold_stable": false,
+          "Im_Pi_R_FGR": -2.7228447829358994e-06,
+          "decay_rate_Gamma_SK": 3.4308968439405916e-07
+        },
+        {
+          "fermion_mass_mf": 3.0,
+          "pair_threshold_2_Jbar_mf": 6.946213569616983,
+          "omega_link_pole": 3.9681239436632962,
+          "below_threshold_stable": true,
+          "Im_Pi_R_FGR": -2.5175892555233134e-131,
+          "decay_rate_Gamma_SK": 3.172266405064862e-132
+        }
+      ],
+      "heavy_gap_over_gapless_decay_ratio": 6.445779843762036e-128,
+      "passed": true
+    }
+  ]
+}
