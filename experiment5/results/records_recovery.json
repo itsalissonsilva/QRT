@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "overlap": 0.0,
+      "fragments": 1,
+      "cq_mutual_information": 0.6931471805599453,
+      "holevo": 0.6931471805599453,
+      "helstrom_mutual_information": 0.6931471805599453,
+      "helstrom_error": 0.0
+    },
+    {
+      "overlap": 0.0,
+      "fragments": 2,
+      "cq_mutual_information": 0.6931471805599453,
+      "holevo": 0.6931471805599453,
+      "helstrom_mutual_information": 0.6931471805599453,
+      "helstrom_error": 0.0
+    },
+    {
+      "overlap": 0.0,
+      "fragments": 3,
+      "cq_mutual_information": 0.6931471805599453,
+      "holevo": 0.6931471805599453,
+      "helstrom_mutual_information": 0.6931471805599453,
+      "helstrom_error": 0.0
+    },
+    {
+      "overlap": 0.6,
+      "fragments": 1,
+      "cq_mutual_information": 0.5004024235381879,
+      "holevo": 0.5004024235381879,
+      "helstrom_mutual_information": 0.3680642071684971,
+      "helstrom_error": 0.09999999999999998
+    },
+    {
+      "overlap": 0.6,
+      "fragments": 2,
+      "cq_mutual_information": 0.6268694575724264,
+      "holevo": 0.6268694575724264,
+      "helstrom_mutual_information": 0.54636147610084,
+      "helstrom_error": 0.033523848412375934
+    },
+    {
+      "overlap": 0.6,
+      "fragments": 3,
+      "cq_mutual_information": 0.6696343095488462,
+      "holevo": 0.6696343095488462,
+      "helstrom_mutual_information": 0.6290144458525917,
+      "helstrom_error": 0.011803318323444556
+    },
+    {
+      "overlap": 0.95,
+      "fragments": 1,
+      "cq_mutual_information": 0.11690684913753112,
+      "holevo": 0.11690684913753112,
+      "helstrom_mutual_information": 0.04957480144555737,
+      "helstrom_error": 0.34387505004004004
+    },
+    {
+      "overlap": 0.95,
+      "fragments": 2,
+      "cq_mutual_information": 0.19481811575317862,
+      "holevo": 0.19481811575317862,
+      "helstrom_mutual_information": 0.09585088936198505,
+      "helstrom_error": 0.28465507319651107
+    },
+    {
+      "overlap": 0.95,
+      "fragments": 3,
+      "cq_mutual_information": 0.2570208215943752,
+      "holevo": 0.2570208215943752,
+      "helstrom_mutual_information": 0.13902744180047322,
+      "helstrom_error": 0.24265387637706676
+    }
+  ],
+  "werner_control": {
+    "p": 0.7476138334463577,
+    "mutual_information": 0.6931471805599453,
+    "system_entropy": 0.6931471805599453,
+    "accessible_classical_correlation": 0.31406187597678126,
+    "discord": 0.37908530458316403
+  },
+  "parity_control": {
+    "pairwise_conditional_information": [
+      2.220446049250313e-16,
+      2.220446049250313e-16,
+      2.220446049250313e-16
+    ],
+    "conditional_total_correlation": 0.6931471805599454
+  },
+  "markov_recovery": {
+    "classical": {
+      "cmi": 4.440892098500626e-16,
+      "petz_trace_distance": 0.0,
+      "minimum_eigenvalue": 0.010000000000000002
+    },
+    "perturbed_classical": {
+      "cmi": 0.0012642410601648724,
+      "petz_trace_distance": 0.012000000000000005,
+      "minimum_eigenvalue": 0.007000000000000002
+    },
+    "quantum_split_B": {
+      "cmi": 1.110223024625157e-16,
+      "petz_trace_distance": 1.6653345369377348e-16,
+      "minimum_eigenvalue": -1.0118992619003152e-16
+    }
+  },
+  "logs": "natural",
+  "assumptions": "Output channels, fragments, preparation/control classes explicitly supplied; no inferred metric."
+}

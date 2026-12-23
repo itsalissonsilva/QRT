@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-27",
+  "timezone": "America/Sao_Paulo",
+  "note": "Exact WP5 delivery snapshot. Excludes caches and this manifest itself; no historical priority claim.",
+  "prior_manifest": {
+    "path": "experiment4/ARTIFACT_MANIFEST.json",
+    "sha256": "367142bedb7f8e1a0b9691101bef81d4147c2a5a6ae050b0cba2269c1d37f72c",
+    "verified_files": 50
+  },
+  "files": [
+    {
+      "path": "experiment5/INTERIM_RESULTS.md",
+      "bytes": 3059,
+      "sha256": "942105e32a742095a167589d53bfd361d85f2f27df5a8e2894e28e757352f3fe"
+    },
+    {
+      "path": "experiment5/LITERATURE_VERIFICATION.md",
+      "bytes": 9998,
+      "sha256": "725dcf8314dca4df7e665b6c61b15c1a90432b0d17159a5c30d027262eae7360"
+    },
+    {
+      "path": "experiment5/README.md",
+      "bytes": 5886,
+      "sha256": "6d2b3e9273040000447f1f5f4fb40e997d7bab7d3c0a1a2906b91d71c729cfff"
+    },
+    {
+      "path": "experiment5/RESEARCH_LOG.md",
+      "bytes": 5811,
+      "sha256": "a3f40a38d0f0a71ba7ed1b47b8bb74baf70a47db3ca8622a14f39560c838c896"
+    },
+    {
+      "path": "experiment5/SYMBOLIC_IDENTITIES.md",
+      "bytes": 4840,
+      "sha256": "b25fda2277135c09d07537116467d9d005c96f190da41fea0a2bdf6e09bf002a"
+    },
+    {
+      "path": "experiment5/VALIDATION.md",
+      "bytes": 5058,
+      "sha256": "89189d34bc29cfe635029d2c69c415b1d6de3f7185ad1d3fe0810c85ca12281b"
+    },
+    {
+      "path": "experiment5/WP5_REQUEST.md",
+      "bytes": 42588,
+      "sha256": "03c2c6f530bb8fabc266e7ec315f8faf63ad367cbed68bb39b94ff8749c146f3"
+    },
+    {
+      "path": "experiment5/algebra_selection.py",
+      "bytes": 6353,
+      "sha256": "1af3e43c09a8e3deed72886c5bf2e5373f58a88bdd11b626628e11fcba9e1a62"
+    },
+    {
+      "path": "experiment5/audit_artifacts.py",
+      "bytes": 3428,
+      "sha256": "4e8798440b11a769feabd3175962ca0bb499d2e7cbea1064ae9b1f40f1a24d14"
+    },
+    {
+      "path": "experiment5/common.py",
+      "bytes": 4390,
+      "sha256": "10c832c373d5d5b518c404bd01f6ed0e12fdf22c2a2debbafc4637445a72df46"
+    },
+    {
+      "path": "experiment5/figures/wp5_controls.png",
+      "bytes": 270022,
+      "sha256": "2789fc00588c31de71c1f33fd9caac7d5fdb470c61f2e0f774a2a4caaef0fd52"
+    },
+    {
+      "path": "experiment5/figures/wp5_controls.svg",
+      "bytes": 96740,
+      "sha256": "f314c1bec83ba481e0bd97ac3b687a84090140f6ca5ed386117c397515d89ccd"
+    },
+    {
+      "path": "experiment5/gaussian_replica.py",
+      "bytes": 3794,
+      "sha256": "8b4b0c1f610703057b406245de038bf3871770448d6e747e2f010c60bfc9947d"
+    },
+    {
+      "path": "experiment5/graded_invariants.py",
+      "bytes": 1471,
+      "sha256": "80476d807780cd380f5c2451a66d39dc267806970247954895e07f387f8f19c3"
+    },
+    {
+      "path": "experiment5/induced_gravity.py",
+      "bytes": 2935,
+      "sha256": "c1f56368adf21104e416fb65e3f932d9b55573e974627c1095800b10016a1971"
+    },
+    {
+      "path": "experiment5/integrated_model.py",
+      "bytes": 4536,
+      "sha256": "9ea8c365b1f2e75322df2e9e0adcb179e84134cb7ba7e58301c1a3b964f3239e"
+    },
+    {
+      "path": "experiment5/modular_selection.py",
+      "bytes": 2736,
+      "sha256": "96c27f35c4bee83fa522f9dd66bd1e4de5af60fa61097ee6740fa29c3a844d7d"
+    },
+    {
+      "path": "experiment5/plot_results.py",
+      "bytes": 3287,
+      "sha256": "0c979d81e8bec3db14149ba570ebdcfc30d6dbe2df492c792f91fd80cb682c59"
+    },
+    {
+      "path": "experiment5/records_recovery.py",
+      "bytes": 3583,
+      "sha256": "5aaa3732e7d05c284a423ed6c3e334e51f406d128ad754f1c65cf65514811b2f"
+    },
+    {
+      "path": "experiment5/requirements.txt",
+      "bytes": 60,
+      "sha256": "15820a5f8df64e8b3adb16d7c738e78c36580b2169e393685907cd1e78fd37aa"
+    },
+    {
+      "path": "experiment5/results/algebra_selection.json",
+      "bytes": 6992,
+      "sha256": "7256177a04f20194344cbb4c053c7b22c813da14fa6feb76675e9d98275ef602"
+    },
+    {
+      "path": "experiment5/results/gaussian_replica.json",
+      "bytes": 10348,
+      "sha256": "687081ae866cc3ab7e7e84cad51ee09432fcbdc2f52a9b97a97efa19b47dad96"
+    },
+    {
+      "path": "experiment5/results/graded_invariants.json",
+      "bytes": 1377,
+      "sha256": "ab348e7ab9cc3ca4009a89bf023b1ec1bc30d9a2c156b88a748dd494bf5ba06c"
+    },
+    {
+      "path": "experiment5/results/induced_gravity.json",
+      "bytes": 20815,
+      "sha256": "99d4ed85ec7573e3aeca82f091a1a35693a3edbcc6d3721c11d82b1af680fc26"
+    },
+    {
+      "path": "experiment5/results/integrated_model.json",
+      "bytes": 4474,
+      "sha256": "192dbb6a61b3b74b2b216f7fccaa53fc3396db7b89c8656c4e7d0ce8dc893bd6"
+    },
+    {
+      "path": "experiment5/results/modular_selection.json",
+      "bytes": 4911,
+      "sha256": "15b8f7b4f91c6ee19ab57dc19015c8ca2e9176e36d3587347f7d76861f4d1775"
+    },
+    {
+      "path": "experiment5/results/records_recovery.json",
+      "bytes": 3412,
+      "sha256": "dac9873f36f0b76d3a1efba872deecd00c4b2937baec2d844e7d4e6957999c03"
+    },
+    {
+      "path": "experiment5/tests/test_wp5.py",
+      "bytes": 9084,
+      "sha256": "250b78de0044dfb39c2a800da438fe36321882e0a0647f680ffe3c4f8df0830b"
+    },
+    {
+      "path": "reports/WP5A_generalized_einselection_pointer_algebras.md",
+      "bytes": 14412,
+      "sha256": "1994b50ccfe45bbd7f6c872e470ee5c143b98f756e26b128a13fe391abf418fd"
+    },
+    {
+      "path": "reports/WP5B_quantum_darwinism_relational_structure.md",
+      "bytes": 13496,
+      "sha256": "506b19f73065f315bbde33cd0a10f4e9f8a7b7bfce4b8bbd3ab84880634131fa"
+    },
+    {
+      "path": "reports/WP5C_dynamical_algebras_modular_spacetime.md",
+      "bytes": 14530,
+      "sha256": "a0d59c650e0b1be856ed74e1ffdd9a649ed84bc8e616e9897e8db5ecdf60be31"
+    },
+    {
+      "path": "reports/WP5D_quantum_relational_induced_gravity.md",
+      "bytes": 12445,
+      "sha256": "e0ca8f275dea5d8685c8ef9d34070dc1d6cf5c35e06fa08ff97fab4a25ae4daa"
+    },
+    {
+      "path": "reports/WP5E_microscopic_replica_gravitational_thermodynamics.md",
+      "bytes": 15092,
+      "sha256": "dccc040b857d48176cbb5e267d8f3641f8b699715502ba70e494cc17f7a148bd"
+    },
+    {
+      "path": "reports/WP5F_graded_spectral_invariants.md",
+      "bytes": 8981,
+      "sha256": "baecbd716633c50d150e7e0f40d899ca8cb7a1b9f08cdc2ff67bc2202f262551"
+    },
+    {
+      "path": "reports/WP5G_integrated_foundational_synthesis.md",
+      "bytes": 22817,
+      "sha256": "7b4b94759f0b0f3da955f3d90e738f6abd52722c04388f6649218f8efabb2d34"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "random_unitary": {
+    "dimension": 1,
+    "center_dimension": 1,
+    "commuting_subspace_dimension": 1,
+    "multiplication_leakage": 2.8355204578515333e-16,
+    "adjoint_leakage": 5.342305857094665e-16,
+    "max_basis_commutator": 0.0,
+    "identity_leakage": 1.7031225534012762e-15
+  },
+  "generic_cptp": {
+    "dimension": 1,
+    "center_dimension": 1,
+    "commuting_subspace_dimension": 1,
+    "multiplication_leakage": 5.276592463454023e-16,
+    "adjoint_leakage": 5.458627925129002e-16,
+    "max_basis_commutator": 0.0,
+    "identity_leakage": 2.1135549284806497e-15,
+    "stationary_min_eigenvalue": 0.09685135547391763,
+    "stationarity_error": 1.8486661266700033e-16
+  },
+  "noiseless_M2": {
+    "dimension": 4,
+    "center_dimension": 1,
+    "commuting_subspace_dimension": 1,
+    "multiplication_leakage": 3.315213449533804e-16,
+    "adjoint_leakage": 6.329245045284194e-16,
+    "max_basis_commutator": 0.8164965809277264,
+    "identity_leakage": 5.578801654593729e-16
+  },
+  "scrambled_local_dephasing": {
+    "dimension": 4,
+    "center_dimension": 4,
+    "commuting_subspace_dimension": 4,
+    "multiplication_leakage": 6.035516569881613e-16,
+    "adjoint_leakage": 7.444086322577766e-16,
+    "max_basis_commutator": 4.733661450932168e-16,
+    "identity_leakage": 1.1829100315225691e-15,
+    "covariance_error": 2.203172006721508e-15
+  },
+  "collective_su2": {
+    "dimension": 5,
+    "center_dimension": 2,
+    "commuting_subspace_dimension": 2,
+    "multiplication_leakage": 2.523250806023066e-15,
+    "adjoint_leakage": 4.798763266284437e-15,
+    "max_basis_commutator": 0.754257730132926,
+    "identity_leakage": 4.557285043611514e-15,
+    "global_conjugation_error": 7.446908845898291e-15
+  },
+  "competing_decoherence": {
+    "Z_only": {
+      "dimension": 2,
+      "center_dimension": 2,
+      "commuting_subspace_dimension": 2,
+      "multiplication_leakage": 0.0,
+      "adjoint_leakage": 0.0,
+      "max_basis_commutator": 0.0,
+      "identity_leakage": 0.0
+    },
+    "Z_and_X": {
+      "dimension": 1,
+      "center_dimension": 1,
+      "commuting_subspace_dimension": 1,
+      "multiplication_leakage": 1.2412670766236366e-16,
+      "adjoint_leakage": 0.0,
+      "max_basis_commutator": 0.0,
+      "identity_leakage": 1.1102230246251565e-16
+    }
+  },
+  "global_degenerate_observable": {
+    "dimension": 14,
+    "center_dimension": 3,
+    "commuting_subspace_dimension": 3,
+    "multiplication_leakage": 6.685246005502431e-16,
+    "adjoint_leakage": 1.1161961498858398e-15,
+    "max_basis_commutator": 0.805402942407815,
+    "identity_leakage": 1.3646699808345233e-15
+  },
+  "metastable": {
+    "dimension": 4,
+    "center_dimension": 1,
+    "commuting_subspace_dimension": 1,
+    "multiplication_leakage": 3.6506598245287994e-14,
+    "adjoint_leakage": 5.154252225530629e-14,
+    "max_basis_commutator": 1.0,
+    "identity_leakage": 1.0308596751421013e-13,
+    "exact_dimension": 1,
+    "rates": [
+      0.0,
+      0.01,
+      0.01,
+      0.01,
+      1.0,
+      1.0,
+      1.0,
+      1.01,
+      1.01,
+      1.01,
+      1.01,
+      1.01,
+      1.01,
+      1.01,
+      1.01,
+      1.01
+    ],
+    "slow_retention_t5": 0.951229424500714,
+    "fast_retention_t5": 0.006737946999085467,
+    "perturbations": [
+      {
+        "delta": 0.0,
+        "projector_distance": 5.185259005179566e-14,
+        "dimension": 4,
+        "center_dimension": 1,
+        "commuting_subspace_dimension": 1,
+        "multiplication_leakage": 3.490736777800157e-16,
+        "adjoint_leakage": 3.7822596052983367e-16,
+        "max_basis_commutator": 0.9999999999999999,
+        "identity_leakage": 4.428125903442841e-16
+      },
+      {
+        "delta": 0.001,
+        "projector_distance": 0.0008604884399946846,
+        "dimension": 4,
+        "center_dimension": null,
+        "commuting_subspace_dimension": 1,
+        "multiplication_leakage": 2.4702353794257436e-07,
+        "adjoint_leakage": 6.088122819567586e-16,
+        "max_basis_commutator": 0.9999999999999749,
+        "identity_leakage": 5.280737790693021e-16
+      },
+      {
+        "delta": 0.01,
+        "projector_distance": 0.00860484601931474,
+        "dimension": 4,
+        "center_dimension": null,
+        "commuting_subspace_dimension": 1,
+        "multiplication_leakage": 2.4673225039530555e-05,
+        "adjoint_leakage": 9.293523887208687e-16,
+        "max_basis_commutator": 0.9999999997475542,
+        "identity_leakage": 1.1563501131298409e-15
+      },
+      {
+        "delta": 0.05,
+        "projector_distance": 0.043019530405320826,
+        "dimension": 4,
+        "center_dimension": null,
+        "commuting_subspace_dimension": 1,
+        "multiplication_leakage": 0.0006144089300676386,
+        "adjoint_leakage": 7.984396667160096e-16,
+        "max_basis_commutator": 0.9999998400587412,
+        "identity_leakage": 1.309379944019698e-15
+      }
+    ]
+  },
+  "slow_non_algebra": {
+    "dimension": 7,
+    "center_dimension": null,
+    "commuting_subspace_dimension": 1,
+    "multiplication_leakage": 1.0,
+    "adjoint_leakage": 0.0,
+    "max_basis_commutator": 1.4142135623730951,
+    "identity_leakage": 0.0,
+    "rates": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      2.0,
+      2.0
+    ],
+    "explicit_product_leakage": 1.0
+  },
+  "nonfaithful_counterexample": {
+    "dimension": 2,
+    "center_dimension": null,
+    "commuting_subspace_dimension": 2,
+    "multiplication_leakage": 0.24494897427831777,
+    "adjoint_leakage": 2.937633843618301e-16,
+    "max_basis_commutator": 1.2161883888976234e-16,
+    "identity_leakage": 2.895107444979072e-16,
+    "D_fixed_error": 0.0,
+    "D_squared_fixed_error": 1.0
+  },
+  "qec": {
+    "kl_residual": 0.0,
+    "normalized_choi_trace_distance": 1.1102230246251565e-16,
+    "recovery_tp_error": 0.0,
+    "uncorrected_phase_error_distance": 1.0,
+    "level": "1: prescribed code and noise"
+  },
+  "locality_chain_positive_control": [
+    {
+      "t": 0.001,
+      "near": 0.0019999998333328373,
+      "far": 9.99999833333344e-07
+    },
+    {
+      "t": 0.002,
+      "near": 0.0039999986666508,
+      "far": 3.999997333334044e-06
+    },
+    {
+      "t": 0.004,
+      "near": 0.007999989332825605,
+      "far": 1.5999957333378837e-05
+    }
+  ],
+  "locality_complete_negative_control": [
+    {
+      "t": 0.001,
+      "near": 0.0019999997499994594,
+      "far": 0.0019999997499994594
+    },
+    {
+      "t": 0.002,
+      "near": 0.0039999979999827,
+      "far": 0.0039999979999827
+    },
+    {
+      "t": 0.004,
+      "near": 0.007999983999446406,
+      "far": 0.007999983999446406
+    }
+  ],
+  "accessibility_warning": "All recovery and record channels must be independently admitted operational transformations; fixedness alone does not authorize them.",
+  "seed": 20261128
+}

@@ -1,0 +1,180 @@
+{
+  "beta": 1.2,
+  "H_eigenvalues": [
+    -0.4000000000000001,
+    -0.4,
+    0.2999999999999997,
+    0.2999999999999998,
+    0.3,
+    0.3,
+    0.39999999999999997,
+    0.40000000000000013
+  ],
+  "state_eigenvalues": [
+    0.08522693119126273,
+    0.08522693119126276,
+    0.09609309658792083,
+    0.09609309658792083,
+    0.09609309658792084,
+    0.09609309658792087,
+    0.22258687563289564,
+    0.2225868756328957
+  ],
+  "full_entropy": 1.9889463137224601,
+  "accessible_entropy": 1.0293724972777474,
+  "accessible_state_eigenvalues": [
+    0.38437238635168336,
+    0.1704538623825255,
+    0.4451737512657914
+  ],
+  "center_record_entropy": 0.6661641075997485,
+  "preserved_algebra": {
+    "dimension": 5,
+    "center_dimension": 2,
+    "commuting_subspace_dimension": 2,
+    "multiplication_leakage": 2.523250806023066e-15,
+    "adjoint_leakage": 4.798763266284437e-15,
+    "max_basis_commutator": 0.754257730132926,
+    "identity_leakage": 4.557285043611514e-15
+  },
+  "pointwise_fixed_dimension": 3,
+  "logical_X_motion_norm": 1.6000000000000005,
+  "stationarity_residual": 8.519862137380096e-17,
+  "conditional_expectation_state_error": 3.779776236014513e-16,
+  "central_record_disturbance": 2.9806004794181384e-15,
+  "common_GNS_cyclic_rank": 5,
+  "ambient_GNS_dimension": 64,
+  "replicas": [
+    {
+      "n": 1,
+      "state_logZ": 0.0,
+      "transfer_logZ": 0.0,
+      "error": 0.0
+    },
+    {
+      "n": 2,
+      "state_logZ": -1.893442575810663,
+      "transfer_logZ": -1.8934425758106634,
+      "error": 4.440892098500626e-16
+    },
+    {
+      "n": 3,
+      "state_logZ": -3.617733058359392,
+      "transfer_logZ": -3.617733058359392,
+      "error": 0.0
+    },
+    {
+      "n": 4,
+      "state_logZ": -5.229542206290212,
+      "transfer_logZ": -5.229542206290212,
+      "error": 0.0
+    }
+  ],
+  "kubo_covariance": [
+    [
+      0.23663025496199566,
+      -9.784869153254305e-17,
+      -0.10559473926833018
+    ],
+    [
+      -9.784869153254305e-17,
+      0.5723331018401372,
+      -1.5534267140102733e-17
+    ],
+    [
+      -0.10559473926833018,
+      -1.553426714010272e-17,
+      0.540156596300283
+    ]
+  ],
+  "collective_fluctuation_operator": [
+    [
+      4.629894734102908,
+      8.161141005004553e-16,
+      0.9050940609371495
+    ],
+    [
+      8.161141005004553e-16,
+      1.7472342535926182,
+      2.097898277709874e-16
+    ],
+    [
+      0.9050940609371494,
+      2.0978982777098731e-16,
+      2.0282510273537846
+    ]
+  ],
+  "source_hessian_error": 1.837011981097823e-08,
+  "noncommuting_relative_entropy": [
+    {
+      "epsilon": 0.02,
+      "relative_entropy": 8.736636766770722e-05,
+      "identity_residual": 2.211772431870429e-16,
+      "twice_D_over_eps2": 0.4368318383385361,
+      "bkm_limit": 0.43680856339815466
+    },
+    {
+      "epsilon": 0.01,
+      "relative_entropy": 2.1840719078403126e-05,
+      "identity_residual": 2.218277644905342e-16,
+      "twice_D_over_eps2": 0.4368143815680625,
+      "bkm_limit": 0.43680856339815466
+    },
+    {
+      "epsilon": 0.005,
+      "relative_entropy": 5.4601252239550035e-06,
+      "identity_residual": 2.2171934427328566e-16,
+      "twice_D_over_eps2": 0.4368100179164003,
+      "bkm_limit": 0.43680856339815466
+    }
+  ],
+  "noise_heat": [
+    {
+      "noise_rate": 0.5,
+      "s": 0.1,
+      "heat_trace": 57.38662141691775
+    },
+    {
+      "noise_rate": 0.5,
+      "s": 1.0,
+      "heat_trace": 27.3030912945269
+    },
+    {
+      "noise_rate": 0.5,
+      "s": 5.0,
+      "heat_trace": 7.2301242134152135
+    },
+    {
+      "noise_rate": 1.0,
+      "s": 0.1,
+      "heat_trace": 51.792747256672044
+    },
+    {
+      "noise_rate": 1.0,
+      "s": 1.0,
+      "heat_trace": 16.19477288606221
+    },
+    {
+      "noise_rate": 1.0,
+      "s": 5.0,
+      "heat_trace": 5.181932216533989
+    },
+    {
+      "noise_rate": 2.0,
+      "s": 0.1,
+      "heat_trace": 42.93438071884158
+    },
+    {
+      "noise_rate": 2.0,
+      "s": 1.0,
+      "heat_trace": 8.71606446129168
+    },
+    {
+      "noise_rate": 2.0,
+      "s": 5.0,
+      "heat_trace": 5.001225798105954
+    }
+  ],
+  "logical_pauli_error": 9.538310561199038e-16,
+  "assumptions": "Collective SU(2) noise, admissible central measurement/logical controls, beta and Hamiltonian supplied. No spatial metric, local net or gravitational action derived."
+}

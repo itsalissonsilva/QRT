@@ -1,0 +1,155 @@
+{
+  "finite_modular": [
+    {
+      "state": "product",
+      "t": -1.0,
+      "subspace_leakage": 4.606961452752792e-16,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    },
+    {
+      "state": "product",
+      "t": -0.2,
+      "subspace_leakage": 4.547716358387296e-16,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    },
+    {
+      "state": "product",
+      "t": 0.2,
+      "subspace_leakage": 4.547716358387296e-16,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    },
+    {
+      "state": "product",
+      "t": 1.0,
+      "subspace_leakage": 4.606961452752792e-16,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    },
+    {
+      "state": "correlated",
+      "t": -1.0,
+      "subspace_leakage": 0.9105574438330358,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    },
+    {
+      "state": "correlated",
+      "t": -0.2,
+      "subspace_leakage": 0.23731250147332544,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    },
+    {
+      "state": "correlated",
+      "t": 0.2,
+      "subspace_leakage": 0.23731250147332544,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    },
+    {
+      "state": "correlated",
+      "t": 1.0,
+      "subspace_leakage": 0.9105574438330358,
+      "common_GNS_cyclic_rank": 4,
+      "ambient_GNS_dimension": 16
+    }
+  ],
+  "prescribed_continuum_control": [
+    {
+      "n": 48,
+      "box": 8.0,
+      "width": 0.6,
+      "packet_lie_relative": 0.0002907104766190621,
+      "packet_covariance_relative": 4.85088393762427e-06,
+      "global_lie_relative": 6.323609187724604,
+      "minimum_translation_eigenvalue": 0.00016773131395125593,
+      "maximum_translation_eigenvalue": 1067.9748666102064
+    },
+    {
+      "n": 96,
+      "box": 8.0,
+      "width": 0.6,
+      "packet_lie_relative": 5.148597385127178e-13,
+      "packet_covariance_relative": 8.935726573956008e-14,
+      "global_lie_relative": 12.63454054769998,
+      "minimum_translation_eigenvalue": 0.00016773131395125593,
+      "maximum_translation_eigenvalue": 1261.663229348766
+    },
+    {
+      "n": 192,
+      "box": 8.0,
+      "width": 0.6,
+      "packet_lie_relative": 1.2218838953856722e-12,
+      "packet_covariance_relative": 1.0341353558394251e-13,
+      "global_lie_relative": 25.841751371003433,
+      "minimum_translation_eigenvalue": 0.00016773131395125593,
+      "maximum_translation_eigenvalue": 1371.3068731112055
+    },
+    {
+      "n": 48,
+      "box": 8.0,
+      "width": 1.2,
+      "packet_lie_relative": 7.872872627097237e-07,
+      "packet_covariance_relative": 8.674731112254461e-07,
+      "global_lie_relative": 6.323609187724604,
+      "minimum_translation_eigenvalue": 0.00016773131395125593,
+      "maximum_translation_eigenvalue": 1067.9748666102064
+    },
+    {
+      "n": 96,
+      "box": 8.0,
+      "width": 1.2,
+      "packet_lie_relative": 8.116629318284102e-07,
+      "packet_covariance_relative": 6.750967066466676e-07,
+      "global_lie_relative": 12.63454054769998,
+      "minimum_translation_eigenvalue": 0.00016773131395125593,
+      "maximum_translation_eigenvalue": 1261.663229348766
+    },
+    {
+      "n": 192,
+      "box": 8.0,
+      "width": 1.2,
+      "packet_lie_relative": 9.928030827817282e-07,
+      "packet_covariance_relative": 5.823127361223359e-07,
+      "global_lie_relative": 25.841751371003433,
+      "minimum_translation_eigenvalue": 0.00016773131395125593,
+      "maximum_translation_eigenvalue": 1371.3068731112055
+    }
+  ],
+  "boundary_regulator_control": [
+    {
+      "n": 128,
+      "box": 3.0,
+      "width": 1.2,
+      "packet_lie_relative": 1.6240636484034854,
+      "packet_covariance_relative": 0.30917611745469253,
+      "global_lie_relative": 46.80419067758327,
+      "minimum_translation_eigenvalue": 0.024893534183931972,
+      "maximum_translation_eigenvalue": 9.582876610837967
+    },
+    {
+      "n": 128,
+      "box": 5.0,
+      "width": 1.2,
+      "packet_lie_relative": 0.0365860134415078,
+      "packet_covariance_relative": 0.012334185107739998,
+      "global_lie_relative": 27.607839930373277,
+      "minimum_translation_eigenvalue": 0.0033689734995427335,
+      "maximum_translation_eigenvalue": 68.62986703084287
+    },
+    {
+      "n": 128,
+      "box": 8.0,
+      "width": 1.2,
+      "packet_lie_relative": 8.683755800773282e-07,
+      "packet_covariance_relative": 6.27846860159904e-07,
+      "global_lie_relative": 16.974152327326962,
+      "minimum_translation_eigenvalue": 0.00016773131395125593,
+      "maximum_translation_eigenvalue": 1315.343095149568
+    }
+  ],
+  "selection_to_HSMI": "Not obtained. These packets belong to a supplied affine representation, not to the selected finite algebras."
+}

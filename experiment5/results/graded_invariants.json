@@ -1,0 +1,62 @@
+{
+  "p": [
+    0.57,
+    0.28,
+    0.15
+  ],
+  "q": [
+    0.7,
+    0.3
+  ],
+  "tensor_coefficients": [
+    1.0,
+    1.5722704723629026,
+    1.4360925234240658,
+    0.9867185912525492,
+    0.5567957807159764
+  ],
+  "convolution": [
+    1.0,
+    1.5722704723629026,
+    1.436092523424066,
+    0.9867185912525496,
+    0.5567957807159764
+  ],
+  "tensor_error": 3.3306690738754696e-16,
+  "direct_sum_error": 1.1102230246251565e-16,
+  "entropy_coefficient": 0.9614061703080092,
+  "mixedness_control": {
+    "before": [
+      0.9,
+      0.1
+    ],
+    "after": [
+      0.5,
+      0.5
+    ],
+    "degree_two_before": 0.27009028274077723,
+    "degree_two_after": 0.2402265069591007,
+    "pointwise": [
+      {
+        "t": 0.1,
+        "before": 1.035425117262379,
+        "after": 1.0717734625362931
+      },
+      {
+        "t": 0.4,
+        "before": 1.1899290365105273,
+        "after": 1.3195079107728942
+      },
+      {
+        "t": 0.8,
+        "before": 1.6101057068411702,
+        "after": 1.7411011265922482
+      }
+    ]
+  },
+  "same_filtering_orbit_entropies": [
+    0.9614061703080092,
+    1.0986122886681096
+  ],
+  "scope": "Positive contractions, ordinary direct sum and tensor product, mixedness preorder; not the original local-restriction tensor spectrum. Coefficients have no derived geometric units."
+}
