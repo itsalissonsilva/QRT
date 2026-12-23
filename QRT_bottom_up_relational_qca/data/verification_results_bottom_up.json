@@ -1,0 +1,171 @@
+{
+  "all_passed": true,
+  "num_suites": 5,
+  "num_passed": 5,
+  "suites": [
+    {
+      "name": "Suite B1: Signature-Free Tetrahedral Wilson-Dirac Hopping -> Round 3+1D Light Cone (N_D = 1)",
+      "n_weyl_nodes_in_BCC_BZ": 2,
+      "n_emergent_3plus1D_dirac_fermions": 1,
+      "nielsen_ninomiya_chirality_sum": 0,
+      "omega_at_origin": 0.0,
+      "min_gap_away_from_origin_32cubed_BZ": 0.7813069574158649,
+      "origin_principal_speeds": [
+        4.0,
+        4.0,
+        4.0
+      ],
+      "round_light_cone_isotropy_100_dirs": {
+        "|k|=0.01": {
+          "min_ratio": 0.9999646712337001,
+          "max_ratio": 0.999986340777401,
+          "max_anisotropy_err": 3.532876629985804e-05
+        },
+        "|k|=0.001": {
+          "min_ratio": 0.9999996467069314,
+          "max_ratio": 0.9999998634069701,
+          "max_anisotropy_err": 3.532930685778979e-07
+        },
+        "|k|=0.0001": {
+          "min_ratio": 0.9999999964670688,
+          "max_ratio": 0.9999999986340695,
+          "max_anisotropy_err": 3.5329311698362176e-09
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite B2: Dynamic Coincidence of Emergent Weyl Propagation & QRT Resource Metrics",
+      "max_isotropic_curved_metric_error": 2.7755575615628914e-17,
+      "exact_anisotropic_3axis_metric_error": 1.5515838457795457e-17,
+      "tetrahedral_4link_shear_eigenvalue_ratios": [
+        0.6666666667475197,
+        0.6666666666193223,
+        0.6666666665338572,
+        0.6666666665338572
+      ],
+      "note_shear_factor": "Exact 1.0 on conformal mode and exact 2/3 renormalization on pure tetrahedral shear mode (sum delta_a = 0)",
+      "passed": true
+    },
+    {
+      "name": "Suite B3: Direct 3D Tetrahedral Wilson-Dirac Area Law (Slab > Cube!) & Peschel First Law",
+      "lattice_size": "10x10x10 (4-component Wilson-Dirac, N_D=1)",
+      "area_law_R2_tetrahedral_cut_links": 0.996286310205998,
+      "volume_law_R2_control": 0.9684061712140476,
+      "same_V8_larger_A_witness_4x2x1_vs_2x2x2": {
+        "A_4x2x1": 64.0,
+        "S_4x2x1": 14.88552832126586,
+        "A_2x2x2": 56.0,
+        "S_2x2x2": 13.65280819585631,
+        "passed": true
+      },
+      "smaller_V_larger_A_witness_4x4x1_vs_3x3x2": {
+        "V_4x4x1": 16.0,
+        "A_4x4x1": 128.0,
+        "S_4x4x1": 29.537511327006033,
+        "V_3x3x2": 18.0,
+        "A_3x3x2": 112.0,
+        "S_3x3x2": 27.824931722866083,
+        "passed": true
+      },
+      "area_law_slope_S_over_A_tet": 0.2520276447076186,
+      "sample_box_A_tet": [
+        8.0,
+        32.0,
+        56.0,
+        64.0,
+        72.0,
+        112.0,
+        128.0,
+        152.0,
+        160.0,
+        224.0,
+        240.0
+      ],
+      "sample_box_volumes": [
+        1.0,
+        4.0,
+        8.0,
+        8.0,
+        9.0,
+        18.0,
+        16.0,
+        27.0,
+        20.0,
+        40.0,
+        48.0
+      ],
+      "sample_box_entropies": [
+        1.8734016397282125,
+        7.493606558912846,
+        13.65280819585631,
+        14.88552832126586,
+        16.700543632112648,
+        27.824931722866083,
+        29.537511327006033,
+        38.13453564767119,
+        36.85363455089736,
+        56.20547110561546,
+        60.68598739225121
+      ],
+      "peschel_first_law_dS_numeric": -0.13302290646777237,
+      "peschel_first_law_Tr_KB_dC": -0.1330229097341586,
+      "peschel_first_law_abs_error": 3.266386217060102e-09,
+      "passed": true
+    },
+    {
+      "name": "Suite B4: QRT-Driven Curvature Backreaction & Microscopic Redshift (Zero Einstein Action)",
+      "n_tetrahedra": 320,
+      "flat_C_spec_error": 7.539092578283892e-16,
+      "injected_positive_matter_delta_K_B": 1.0,
+      "forced_delta_J_rad_over_J0_REDSHIFT": -0.07740831197061987,
+      "forced_delta_J_bdy_over_J0": 0.04055200003369731,
+      "forced_delta_A_fixed_V": -1.0,
+      "forced_positive_delta_C_spec": 0.16030527513294002,
+      "ratio_minus_dA_over_2pi_dC_spec": 0.9928241161116456,
+      "type_II1_equilibrium_residual": 0.0,
+      "second_order_stability_delta_S_II": -0.0006602403199517035,
+      "passed": true
+    },
+    {
+      "name": "Suite B5: Pure Emergent Dirac Fermion Self-Consistency (4 hbar G_ind eta_ent = 1)",
+      "n_dirac_fermions": 1,
+      "n_weyl_fermions": 2,
+      "contact_term": 0.0,
+      "max_ratio_error_across_5_regulators": 0.0,
+      "regulators": {
+        "sharp_proper_time": {
+          "I1": 1.0,
+          "inv_4G_ind": 1.326291192432461,
+          "eta_bare_entanglement": 1.326291192432461,
+          "ratio_4G_ind_times_eta": 1.0
+        },
+        "pauli_villars_2term": {
+          "I1": 0.9999999999999543,
+          "inv_4G_ind": 1.3262911924324003,
+          "eta_bare_entanglement": 1.3262911924324003,
+          "ratio_4G_ind_times_eta": 1.0
+        },
+        "gaussian_cutoff": {
+          "I1": 1.7724538509055545,
+          "inv_4G_ind": 2.3507899314490355,
+          "eta_bare_entanglement": 2.3507899314490355,
+          "ratio_4G_ind_times_eta": 1.0
+        },
+        "rational_cutoff": {
+          "I1": 1.5707963267948966,
+          "inv_4G_ind": 2.083333333333333,
+          "eta_bare_entanglement": 2.083333333333333,
+          "ratio_4G_ind_times_eta": 1.0
+        },
+        "lattice_spectral_3term": {
+          "I1": 0.49999999999994066,
+          "inv_4G_ind": 0.6631455962161518,
+          "eta_bare_entanglement": 0.6631455962161518,
+          "ratio_4G_ind_times_eta": 1.0
+        }
+      },
+      "passed": true
+    }
+  ]
+}
