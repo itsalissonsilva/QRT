@@ -1,0 +1,320 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{booktabs,array,graphicx,enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\usepackage[capitalise,nameinlink]{cleveref}
+\setlength{\emergencystretch}{2.5em}
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle #1|}
+\newcommand{\khat}{\hat k}
+
+\title{From Quantum Information Flow to Intrinsic Curvature:\\ Local Spectral Geometry and Relational Dynamics}
+\author{[Authors withheld in this draft]}
+\date{Draft, 28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We ask how much spatial and spacetime geometry can be read off from the flow of quantum influence alone, and whether letting the couplings that carry the influence become dynamical produces gravity. We work on quantum harmonic lattices, where influence is exactly captured by commutator kernels.
+
+On the geometric side:
+\begin{itemize}[nosep]
+\item Arrival times of influence determine the optical metric through an inverse eikonal problem. The reconstruction is chart-covariant and insensitive to source offsets, and it flags anisotropic, Finsler and graph-distance light cones.
+\item Three curvature estimators that share no information beyond the arrival maps recover integrated Gaussian curvature on flat, spherical, hyperbolic, conical and sign-changing calibrations. A first-derivative Gauss--Bonnet estimator is accurate to 2--6\% for smooth curvature.
+\item A global wall measure on $S^3$ yields $4\pi R$ instead of the Regge value $3\pi R$. Local operational cut systems built from pair arrivals do recover nonzero interior Regge deficits, to within 2--15\%.
+\item The modular temperature of a half-chain equals $2\pi$ times the operational optical distance, in the boundary-conformal form, to within one percent near the cut and to $2.3\%$ across a smooth inhomogeneity. It fails ($13$--$15\%$) at lattice-scale gradients. An impedance-mismatched control with identical arrival times is distinguished by its modular data.
+\end{itemize}
+
+On the dynamical side, we make the couplings a field $q$ with an ultralocal Hamiltonian and compute its induced action exactly at the lattice regulator. The result is not generally covariant:
+\begin{itemize}[nosep]
+\item the ratio of tensor to conformal stiffness is $+0.010$, against the covariant value $-1/4$;
+\item the tensor mode is massive;
+\item the Born--Oppenheimer kinetic term obeys $\lambda\le 1/3$, which we prove in general;
+\item a field coupled linearly to energy, such as a clock rate, is never stiffened by vacuum polarisation, which we also prove.
+\end{itemize}
+Genuine backreaction gives contact responses. A $1/r$ potential appears only after independent fine-tunings, and there is no Newtonian limit for slow matter. Four Newton-like constants (spectral, action, entropy, response) do not agree, and the entropic one is a field. We state precisely which levels of a geometric hierarchy are reached and which fail.
+\end{abstract}
+
+\tableofcontents
+
+\section{Introduction}\label{sec:intro}
+
+Previous work in this programme~\cite{wp8,wp9} related the influence structure of quantum processes to asymptotic spectra and integral geometry. Two results from it are used here:
+\begin{enumerate}[nosep]
+\item The Petz family of the erasure dichotomy of a unitary equals the R\'enyi spectrum of its own Choi tensor across a directed cut.
+\item For any measure on the cuts of a simplicial complex, the alternating sum of cut valuations equals the average Euler characteristic of cut sections. When the cut valuations realise simplex mean widths, this is Regge curvature~\cite{regge1961}.
+\end{enumerate}
+Two gaps were left open: which measure the dynamics actually selects in curved regimes, and whether any of this is gravitational.
+
+This paper addresses both, in models where every quantity can be computed exactly. Its distinctive feature is a separation of three questions that are often run together:
+\begin{itemize}[nosep]
+\item \emph{recovery} of a hidden geometry from relational data (\cref{sec:tomo,sec:regge});
+\item \emph{coherence} of different relational structures, here modular versus spectral (\cref{sec:modular});
+\item \emph{dynamics}: whether couplings that encode a geometry respond to matter as gravity does (\cref{sec:dyn,sec:thermo}).
+\end{itemize}
+
+We find substantial positive results for the first two questions and a sharp, explained negative result for the third.
+
+\paragraph{Scope.} We insert no Einstein--Hilbert, Regge or Poisson structure, and we never use known curvature to define a measure. Where a calibration is used (the Bisognano--Wichmann $2\pi$, a pair-fixed wire constant), it is stated. We do not interpret a metric or a curvature term as evidence of gravity. Antecedents are acknowledged: travel-time tomography~\cite{suv2016}, analogue gravity~\cite{unruh1981,blv2011}, induced gravity~\cite{sakharov1967,visser2002,jacobson1994}, lattice entanglement Hamiltonians~\cite{peschel2009,dvz2018,cardytonni2016}, and anisotropic gravity~\cite{horava2009}. The present contribution lies in the operational construction and in the theorems and exact numbers that delimit it.
+
+\section{Model and influence observables}\label{sec:model}
+
+The calibration and principal models are harmonic lattices,
+\begin{equation}
+H=\sum_x n_x\Big[\frac{\pi_x^2}{2m_x}+\frac{\mu^2 m_x\phi_x^2}{2}\Big]+\sum_{\ell=\langle xy\rangle} n_\ell J_\ell\frac{(\phi_x-\phi_y)^2}{2},
+\end{equation}
+with site inertias $m_x$, link stiffnesses $J_\ell$ and clock rates $n_x$. The commutator kernel $[\phi_x(t),\pi_c(0)]=iG_{xc}(t)$ obeys the classical lattice wave equation. The Gaussian (R\'enyi-2) influence of $c$ on $x$ is therefore a function of $|G_{xc}(t)|$, and classical simulation computes the quantum influence exactly.
+
+\paragraph{Arrival notions.} We distinguish five notions of when influence arrives:
+\begin{itemize}[nosep]
+\item \emph{support} arrival: immediate, $t=0^+$, for Hamiltonian lattices; graph distance for circuits;
+\item \emph{threshold} arrival: logarithmic in the threshold~\cite{liebrobinson1972};
+\item \emph{peak} arrival: dependent on pulse content through dispersion;
+\item \emph{front} velocity: the maximal group velocity;
+\item \emph{characteristic} velocity: read from the principal symbol $\omega^2=n^2G^{ab}k_ak_b$, with $G^{ab}=\sum_{\ell\ni x}J_\ell e_\ell^ae_\ell^b/m_x$.
+\end{itemize}
+We use peak arrivals with sub-step refinement. As shown below, they determine the characteristic (optical) metric up to a uniform dispersive factor.
+
+\section{Operational metric tomography}\label{sec:tomo}
+
+The optical inverse metric is reconstructed from $G^{ab}(x)\,\partial_aa_c\,\partial_ba_c=1$ by least squares over sources $c$.
+
+\begin{proposition}[local identifiability and covariance]\label{prop:ident}
+In dimension $d$, $G(x)$ is uniquely determined by the gradients $p_c=\nabla a_c(x)$ if and only if $\{p_c\otimes p_c\}$ spans $\mathrm{Sym}^2(\mathbb R^d)^*$. The error obeys $\|\delta G\|\le\kappa(A)\,2\|\delta p\|/\|p\|\,\|G\|$, where $A_c=\mathrm{vec}(p_c\otimes p_c)$. Arrival maps are scalars, so $G^{ab}$ transforms as a contravariant tensor under any change of chart. Constant source offsets cancel. The reconstruction determines the optical inverse metric $v^{2}h^{-1}$ only: a lapse and a spatial conformal factor that leave $h/v^2$ invariant are indistinguishable, and a uniform scale requires a standard.
+\end{proposition}
+\begin{proof}
+The equations are linear in the components of $G$, with rows $p_c\otimes p_c$; uniqueness holds exactly when these rows span the space of symmetric forms. Perturbation of a least-squares solution gives the bound. Covariance follows because gradients of scalars are covectors. An offset $a_c\mapsto a_c+t_c$ leaves $\nabla a_c$ unchanged. The eikonal Hamiltonian depends on $(h,v)$ only through $v^{2}h^{-1}$.
+\end{proof}
+
+\paragraph{Calibrations.} We use 8 sources outside the analysis region and an absorbing layer outside the source ring; the spacing is $\delta=0.015$ ($0.006$ for the hyperbolic case). Six media were tested:
+\begin{itemize}[nosep]
+\item flat;
+\item round sphere: stereographic factor $e^{2\sigma}$ with $\sigma=\log\frac{2}{1+r^2}$;
+\item hyperbolic: $\sigma=\log\frac{2}{1-r^2}$;
+\item smoothed cone: total curvature $2\pi\cdot0.2$;
+\item Gaussian bump: curvature changes sign;
+\item anisotropic: $y$-couplings $1.6\times$ stronger.
+\end{itemize}
+After removing a uniform dispersive scale of $1.010$--$1.037$, the median metric error is $0.04$--$1.9\%$. The anisotropic control gives $G^{yy}/G^{xx}=1.607$ against $1.6$, with $G^{xy}=10^{-15}$. Offset invariance holds to machine precision.
+
+\paragraph{Non-Riemannian controls.}
+\begin{itemize}[nosep]
+\item Arrivals governed by the smooth Finsler norm $\|v\|_4$ leave a median residual of $0.071$. Riemannian calibrations leave $0.002$--$0.03$, and exact Euclidean data leave $3\times10^{-5}$.
+\item Graph-distance (support) arrivals of a nearest-neighbour circuit make the problem rank-deficient: the smallest singular value is $3\times10^{-14}$, because gradients take only the values $(\pm1,\pm1)$.
+\end{itemize}
+Both failure modes are flagged. The separation between lattice noise and Finsler signal is a factor of 2--30, so a residual criterion needs calibration.
+
+\paragraph{Curvature by three methods.}
+\begin{itemize}[nosep]
+\item (A) Brioschi's formula applied to a polynomial fit (degree 4--8) of the reconstructed metric. This uses second derivatives.
+\item (B) Regge deficits from operational pair arrivals between mesh vertices, with source-specific offsets removed. No metric reconstruction is involved.
+\item (C) Gauss--Bonnet on coordinate circles, $\int_DK\,dA=2\pi-\oint k_g\,ds$, using the reconstructed metric and its Christoffel symbols. This uses first derivatives only.
+\end{itemize}
+The three methods share no information beyond the arrival maps. \Cref{tab:curv} and \cref{fig:summary}(a) summarise the results. Method C is within $2$--$6\%$ for smooth curvature. A fails for concentrated curvature. B gives correct totals and signs but noisy individual deficits.
+
+\begin{table}[t]\centering\small
+\caption{Operational curvature on 2D calibrations.}\label{tab:curv}
+\begin{tabular}{lcccc}\toprule
+medium & truth & A: Brioschi $\bar K$ & B: $\sum\epsilon$ op / exact-length & C: GB tomographic / true\\\midrule
+flat & 0 & $-0.022$ & $0.000/0.000$ & $-0.008/0$\\
+sphere & $K=1$ & $0.72$--$0.89$ & $3.507/3.453$ & $1.056/1.038$\\
+hyperbolic & $K=-1$ & $-1.007$ & $-1.292/-1.349$ & $-0.299/-0.289$\\
+cone & $\int K=1.257$ & fails & $1.320/1.248$ & $1.274/1.223$\\
+bump & sign-changing & fails & $0.302/0.277$ & $1.276/1.387$\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Curvature from cut systems}\label{sec:regge}
+
+\subsection{The global-wall obstruction}
+On a triangulated unit $S^3$ (convex hulls of $n$ points in $\mathbb R^4$), global arrival walls are built from sources at every vertex, the counting measure, and a single wire constant fixed by pairs. The constant converges to its continuum value $\kappa=2$. The alternating wall functional converges to $4\pi R$, while Regge$/2\pi$ converges to $3\pi R$: for $n=120$, $250$, $500$ the values are $11.30$, $11.59$, $11.87$ against $8.96$, $9.13$, $9.25$ (\cref{fig:summary}b).
+
+A global cut system realises the mean widths of geodesic balls seen from all sources, which is a different valuation from $\sum\ell\epsilon$. No normalisation fitted to the answer was introduced, so the obstruction stands.
+
+\subsection{Local operational cut systems}
+The remedy is to change the cut system. Each simplex $\sigma$ receives a local measure $\mu_\sigma$, realised by the operational lengths of its edges, with $P(\sigma)=V_1(\sigma;\ell_{\rm op})$. An edge length is a property of the pair $(u,v)$, symmetrised over source directions, so simplices sharing an edge see the same length. This is exactly the compatibility condition of a piecewise-flat metric. By the cut-section theorem of~\cite{wp9}, $\sum(-1)^{\dim\sigma}P(\sigma)=\frac{1}{2\pi}\sum_e\ell_e(2\pi-\pi\chi(\mathrm{lk}\,e)-\sum\theta)$ for every such local family. Deficits are outputs.
+
+\paragraph{Results.}
+\begin{itemize}[nosep]
+\item On a 3D $S^3$ stereographic patch (matter lattice $m=e^{3\sigma}$, $J=e^{\sigma}$, Kuhn mesh), the interior $\sum\ell\epsilon$ from pair arrivals is $4.68$ against $4.95$ for exact lengths ($5^3$ mesh) and $5.33$ against $5.58$ ($6^3$). Halving the lattice spacing gives $4.26$ against $4.95$.
+\item The 2D interior totals are in \cref{tab:curv}.
+\end{itemize}
+Physical influence data thus recover nonzero interior Regge curvature with the correct sign and magnitude, without any curvature input.
+
+\paragraph{The curvature-scale error problem.} In 3D, $\ell\epsilon=O(a^3)$ per edge and $\delta\epsilon\sim\delta\ell/a$. Convergence therefore requires relative length errors $o(a^2)$; in 4D, $O(a^4)$ errors appear. Uniform relative errors cancel, because dihedral angles are scale-invariant, so only direction-dependent arrival bias matters. Our median length errors of $2$--$6\%$ do not decrease systematically: the maximum is dominated by diagonal edges and lattice dispersion anisotropy. Convergence is not established. The complex is a Kuhn subdivision of the chart: its fatness is checkable from operational lengths, but it is not derived.
+
+\section{Spectral versus modular structure}\label{sec:modular}
+
+\begin{proposition}[Petz family and the relative modular operator]\label{prop:petz}
+Let $\Delta_{\sigma|\rho}X=\sigma X\rho^{-1}$ on $\mathrm{supp}\,\rho$, with $\rho=\sum r_j\ket{e_j}\bra{e_j}$ and $\sigma=\sum s_i\ket{f_i}\bra{f_i}$. Then
+\[
+Q_\alpha(\rho\|\sigma)=\Tr\rho^\alpha\sigma^{1-\alpha}=\langle\rho^{1/2},\Delta^{1-\alpha}\rho^{1/2}\rangle=\int\lambda^{1-\alpha}\,d\mu_{\rho,\sigma}(\lambda),
+\]
+where $\mu_{\rho,\sigma}=\sum_{ij}r_j|\langle f_i|e_j\rangle|^2\delta_{s_i/r_j}$. The Petz family therefore determines exactly one scalar spectral measure, and not $\Delta$. For example, the pairs $r=(\frac12,\frac12)$, $s=(\frac14,\frac34)$ and $r=(\frac14,\frac14,\frac12)$, $s=(\frac18,\frac18,\frac34)$ have equal $Q_\alpha$ for all $\alpha$, but $\Delta$ spectra $\{\frac12,\frac32\}$ and $\{\frac14,\frac12,\frac32,3\}$.
+\end{proposition}
+\begin{proof}
+$\ket{f_i}\bra{e_j}$ are eigenvectors of $\Delta$ with eigenvalue $s_i/r_j$, and $\rho^{1/2}$ has components $r_j^{1/2}\langle f_i|e_j\rangle$ in this basis. The example follows by direct computation. Numerically, the three expressions agree to $7\times10^{-14}$.
+\end{proof}
+
+The obstructions found earlier in the programme are retained: there is no bounded modular generator, no state-preserving conditional expectation onto a local algebra, and the erasure expectation is not vacuum-preserving. Modular structure is therefore compared with spectral structure, not substituted for it.
+
+\paragraph{Modular temperature versus arrival time.}
+
+\emph{Setup.} Take the half-chain $A=\{x>x_c\}$ of a chain with Dirichlet walls. The exact Gaussian modular Hamiltonian $K_A=\frac12\phi K_\phi\phi+\frac12\pi K_\pi\pi$ is computed in 320-digit arithmetic: entanglement energies reach $\sim 500$, and double precision saturates at $\epsilon\approx 37$.
+
+\emph{Prediction.} The profile $\beta(x)=m_xK_\pi(x,x)$ is compared with the boundary-conformal form~\cite{cardytonni2016} evaluated in the \emph{operational} optical coordinate $s(x)$, obtained from arrival-time increments:
+\[
+\beta_{\rm pred}=2U\,\frac{\cos(\pi x_b/U)-\cos(\pi\ell/U)}{\sin(\pi\ell/U)},
+\]
+where $U$ is the total optical length, $\ell$ the optical length of $A$, and $x_b$ the optical distance to the far wall. Only the Bisognano--Wichmann $2\pi$ is calibrated~\cite{bw1975,bw1976,chm2011}.
+
+\emph{Cases.} Three chains are compared:
+\begin{itemize}[nosep]
+\item a homogeneous chain;
+\item an impedance-matched inhomogeneous chain ($mJ=1$), which is a conformally coupled scalar on $-v^2dt^2+dx^2$;
+\item an impedance-mismatched chain ($m=1$, $J=v^2$), with the same characteristic speeds but not conformally coupled.
+\end{itemize}
+
+\emph{Results.} \begin{itemize}[nosep]
+\item No mode reaches the precision floor, and 200- and 320-digit runs give identical profiles.
+\item \emph{Near the cut}, $\beta$ equals $2\pi$ times the operational optical distance in the boundary-conformal form to better than $1\%$, for the homogeneous chain ($0.9\%$ median over 41 sites) and the matched chain alike. $K$ is local: $3\%$ off-diagonal weight in $K_\pi$.
+\item The mismatched chain, whose arrivals are those of the matched one, deviates by $2.6$--$4.7\%$ at the cut. Modular data carry impedance information that arrival tomography cannot see.
+\item \emph{Beyond a sharp inhomogeneity}, where the speed triples over about 4 sites, both inhomogeneous chains deviate by $13$--$15\%$ and $K$ loses locality ($11$--$17\%$ off-diagonal). The deviation persists with the exact optical coordinate and with the cut on the fast side, which excludes protocol and frequency-band effects.
+\item For a smooth profile (width 10, speed rising $48\%$ over the compared range), the deviation is $\le2.3\%$ and locality is restored ($1.5\%$).
+\end{itemize}
+Modular and spectral reconstructions therefore agree on one optical geometry for conformally coupled, slowly varying media. At gradients on the lattice scale the lattice is not conformally covariant. See \cref{fig:summary}(c).
+
+\section{Dynamical couplings}\label{sec:dyn}
+
+\paragraph{Principal model.} The couplings $q=\{m_x,J_\ell,n_x\}$ become dynamical, with
+\[
+H=\sum_A\frac{p_A^2}{2M_A}+U(q)+H_{\rm matter}(\phi,\pi;q).
+\]
+$U$ is ultralocal; no metric is declared. The geometry $g[q]=-n^2dt^2+(G^{-1})_{ab}dx^adx^b$ is reconstructed from the matter principal symbol, which is the tomography of \cref{sec:tomo}. Continuum diffeomorphisms are not symmetries of the lattice, so $q$ has no gauge redundancy.
+
+\begin{theorem}[clock-rate concavity]\label{thm:concave}
+If $H_{\rm matter}$ depends linearly on couplings $n$, then $E_0[n]=\min_\psi\bra\psi H[n]\ket\psi$ is concave, homogeneous of degree one under uniform rescaling, and $\Hess E_0\preceq0$, with a null direction along uniform rescaling. Vacuum polarisation can never stiffen a clock-rate field.
+\end{theorem}
+\begin{proof}
+A pointwise minimum of linear functions is concave. Uniform rescaling multiplies $H$ by a constant, which gives homogeneity of degree one.
+\end{proof}
+
+\begin{theorem}[Born--Oppenheimer kinetic positivity]\label{thm:bo}
+For slow couplings $q^A(t)$, the adiabatic kinetic metric is
+\[
+M_{AB}=2\sum_{n\ne0}\mathrm{Re}\,\bra0\partial_AH\ket n\bra n\partial_BH\ket0/(E_n-E_0)^3\succeq0.
+\]
+In ADM form $K_{ab}K^{ab}-\lambda K^2$ in $d$ spatial dimensions, this implies $\lambda_{\rm eff}\le1/d$. The value $\lambda=1$ of general relativity~\cite{dewitt1967} cannot arise from adiabatic elimination of positive-norm matter with a physical cutoff.
+\end{theorem}
+\begin{proof}
+$M$ is a Gram matrix with positive weights. The DeWitt form evaluated on the pure-trace direction equals $d(1-\lambda d)$.
+\end{proof}
+
+\paragraph{Exact induced action.}
+
+\emph{Method.} We compute $E_0=\frac12\sum\omega$ exactly for $z$-modulated couplings, separating transverse momenta (lattice $32^2\times64$; finite-size changes $\le0.5\%$). We fit $e_2(k)=a_0+a_2\khat^2+a_4\khat^4$ in three sectors:
+\begin{itemize}[nosep]
+\item conformal: $m=e^{3\sigma}$, $J=e^{\sigma}$;
+\item transverse-traceless (TT): $h_{xx}=-h_{yy}$;
+\item clock rate: $n=1+h$.
+\end{itemize}
+
+\emph{What covariance would require.} A covariant $E_0=\int\sqrt h(\rho+BR+\dots)$ requires $a_2^{\rm TT}/a_2^{\rm conf}=-1/4$, $a_0^{\rm TT}=-\rho/2$, and $e_2\equiv0$ for the clock rate.
+
+\emph{Results} (nearest-neighbour regulator; improved regulator $J_2=-1/12$ in parentheses):
+\begin{itemize}[nosep]
+\item $a_2^{\rm conf}=0.0638$ ($0.0607$);
+\item $a_2^{\rm TT}=6.6\times10^{-4}$ ($8.0\times10^{-4}$);
+\item ratio $+0.0103$ ($+0.0132$);
+\item $a_0^{\rm TT}=+0.377$, a tensor mass;
+\item clock rate: $e_2(0)=0$ exactly, $a_2\approx0$, leading term $-9.6\times10^{-4}\khat^4$;
+\item $\lambda_{\rm eff}=-0.872$ ($-0.773$), against the continuum isotropic value $-1/2$.
+\end{itemize}
+The induced action is not covariant, and its signs are the same under both regulators (\cref{fig:summary}d). Gradient coefficients are measure-independent; $a_0$ is not.
+
+\paragraph{Backreaction and weak field.}
+
+\emph{Clock-rate backreaction.} A dynamical clock-rate field responds to a heavy excitation through $(U_2+\Hess E_0)\delta n=-E_s e_{x_0}$, with the vacuum readjusting adiabatically. The response is softened but confined: less than $0.7\%$ of its weight lies beyond three sites (\cref{fig:summary}e).
+
+\emph{Point sources.} From the measured kernels, the lattice Green function of $U''+a_0+a_2\khat^2$ shows a $1/r$ tail only if $U''=-a_0$. In that case the fitted coefficient is $1.320$ against $1/(4\pi a_2)=1.247$ (\cref{fig:summary}f). Untuned, the ranges are $0.33$ (conformal) and $0.042$ (TT) lattice spacings. The conformal and TT tunings are independent.
+
+\emph{No Newtonian limit.} The conformal field does not couple to rest energy: the $k=0$ frequency of a massive mode is $\sigma$-independent. The clock-rate field does couple to rest energy, but by \cref{thm:concave} it has no $k^2$ stiffness. There is therefore no Newtonian limit for slow matter.
+
+\emph{Universality.} Characteristic cones are universal only if all species share their coupling functions. With couplings $J$ and $J^p$, the speed ratio is $(1+h)^{(p-1)/2}$.
+
+\paragraph{Lorentzian reconstruction.} In a 1+1 moving medium ($H\ni u\pi\partial\phi$), forward and backward arrivals give the shift ($0.288$ against $0.3$) and the lapse times speed ($0.990$ against $1$), hence the conformal class of the acoustic metric. The conformal factor requires a clock, which a massive mode supplies.
+
+\section{Entropy and the Newton constants}\label{sec:thermo}
+
+Replica partition functions $Z_n/Z_1^n=\Tr\rho_A^n$ of the half-space vacuum give area coefficients $s_1=0.02387$, $s_2=0.00820$, $s_3=0.00621$ per unit lattice area (nearest-neighbour), and $s_1=0.02726$ (improved).
+
+\begin{proposition}[area-term invariance]\label{prop:inv}
+The rescalings $(m,J)\mapsto\lambda(m,J)$ and $V\mapsto\mu V$ leave $X_AP_A$ invariant, and hence every R\'enyi entropy. A uniform conformal change of $q$ therefore rescales the reconstructed proper area by $e^{2c}$ and leaves $S$ unchanged. The constant defined by $S=A_{\rm proper}/4G$ is a field, $G\propto e^{2c}$.
+\end{proposition}
+\begin{proof}
+The canonical transformation $\phi\mapsto\sqrt\lambda\phi$ removes the first rescaling. Under the second, $X\propto\mu^{-1/2}$ and $P\propto\mu^{1/2}$. Numerically, the entropies agree to $4\times10^{-14}$.
+\end{proof}
+
+Four constants are defined from independent observables of the same vacuum (lattice units). None is calibrated to another.
+\begin{itemize}[nosep]
+\item $G_{\rm spectral}$ is undefined: the spectral Regge functional has only a unit constant, and the induced action is not of Regge form.
+\item $G_{\rm TT}=1/(32\pi a_2^{\rm TT})=15.1$ ($12.4$).
+\item $G_{\rm conf}=-1/(8\pi a_2^{\rm conf})=-0.62$ ($-0.66$).
+\item $G_{\rm entropy}=1/(4s_1)=10.5$ ($9.2$).
+\item $G_{\rm response}=1/(4\pi a_2^{\rm conf})=1.25$, which is tied to $G_{\rm conf}$ and so not independent.
+\end{itemize}
+The tensor and entropic constants agree to a factor of $1.44$ ($1.35$). This is suggestive, but it is not an equality: they differ in principle, because the action is not covariant.
+
+The WP5 benchmark, in which a covariant regulator on a supplied metric matches the action and entropy coefficients~\cite{jacobson1994}, is not contradicted. Its premise, covariance of the regulator, is exactly what the dynamical lattice lacks.
+
+The Jacobson route~\cite{jacobson1995} has a first law (exact) and Bisognano--Wichmann behaviour (verified in matched media), but no universal area density.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{figures/wp10_summary.pdf}
+\caption{(a) Three operational curvature estimators relative to their references. (b) Global walls versus Regge curvature on $S^3$. (c) Modular inverse temperature of a half-chain (dots) against the boundary-conformal form in the operational optical coordinate (lines, no fit), for homogeneous, sharp matched, sharp mismatched and smooth matched media, shown where $\beta<130$ (the precision budget). (d) Induced static stiffness of the couplings by sector. (e) Genuine Born--Oppenheimer backreaction of a clock-rate field: a contact response. (f) Point-source response in the conformal sector, tuned and untuned.}\label{fig:summary}
+\end{figure}
+
+\section{Levels achieved and limitations}\label{sec:disc}
+
+\begin{table}[h]\centering\small
+\begin{tabular}{p{4.4cm}p{9.8cm}}\toprule
+Level & Outcome\\\midrule
+I.\ Operational curved geometry & achieved: optical metric and nonzero curvature by three methods, with controls\\
+II.\ Spectral curvature & achieved with interior deficits (2--15\%) from local cut systems; convergence open; global walls obstructed\\
+III.\ Lorentzian geometry & partial: lapse, shift, conformal class (1+1), clock from a massive mode; no common 3+1 metric across species\\
+IV.\ Dynamical geometry & achieved: genuine Born--Oppenheimer backreaction of a dynamical coupling field\\
+V.\ Gravitational effective theory & achieved at static plus adiabatic order: exact induced action, modes and symmetries; verdict: non-covariant medium\\
+VI.\ General-relativistic limit & not achieved (\cref{thm:concave,thm:bo}; wrong-sign tensor/conformal ratio)\\
+VII.\ Unified thermodynamic gravity & tested; fails (four constants disagree; entropic $G$ is a field)\\\bottomrule
+\end{tabular}
+\end{table}
+
+The highest level reached is V, in the sense of an effective theory of a dynamical geometry whose verdict is non-gravitational. Level III is partial; modular--spectral coherence holds in the regime stated in \cref{sec:modular}. The negative dynamical results are not failures of numerics. They follow from \cref{thm:concave,thm:bo} and from the absence of diffeomorphism invariance in the coupling space: any lattice model whose geometric variables are local couplings, with positive-norm matter and an ultralocal bare Hamiltonian, inherits them.
+
+A route to gravity must change one of these premises:
+\begin{itemize}[nosep]
+\item a gauge redundancy acting on $q$;
+\item negative-norm (Pauli--Villars-like) regulator sectors;
+\item constraints;
+\item interactions that drive universality.
+\end{itemize}
+
+\paragraph{Reproducibility.} The scripts, results and regression tests are provided with the WP10 package (\texttt{code/}).
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

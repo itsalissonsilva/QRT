@@ -1,0 +1,38 @@
+homogeneous_v1.5 {'eps_max': 450.6001, 'optical_length_U': 67.9989, 'beta_rel_dev_median': 0.009, 'beta_rel_dev_max': 0.0433, 'K_pi_offdiag_weight': 0.0309, 'K_phi_beyond_nn_weight': 0.009, 'beta_rel_dev_exact_optical_median': 0.0163, 'beta_rel_dev_exact_optical_max': 0.0535}
+matched_inhomogeneous_mJ=1 {'eps_max': 503.5589, 'optical_length_U': 147.1584, 'beta_rel_dev_median': 0.0797, 'beta_rel_dev_max': 0.1281, 'K_pi_offdiag_weight': 0.1134, 'K_phi_beyond_nn_weight': 0.0132, 'beta_rel_dev_exact_optical_median': 0.0998, 'beta_rel_dev_exact_optical_max': 0.151}
+mismatched_inhomogeneous_m=1 {'eps_max': 504.2837, 'optical_length_U': 147.4966, 'beta_rel_dev_median': 0.0705, 'beta_rel_dev_max': 0.1061, 'K_pi_offdiag_weight': 0.173, 'K_phi_beyond_nn_weight': 0.0136, 'beta_rel_dev_exact_optical_median': 0.0975, 'beta_rel_dev_exact_optical_max': 0.1454}
+petz max dev 6.750155989720952e-14
+{
+ "measure_A": {
+  "0.5": 0.5,
+  "1.5": 0.5
+ },
+ "measure_B": {
+  "0.5": 0.5,
+  "1.5": 0.5
+ },
+ "Delta_spectrum_A": [
+  0.5,
+  1.5
+ ],
+ "Delta_spectrum_B": [
+  0.25,
+  0.5,
+  1.5,
+  3.0
+ ],
+ "Q_A": [
+  0.9718867233078963,
+  1.1153550716504106,
+  1.6863790893490038
+ ],
+ "Q_B": [
+  0.9718867233078963,
+  1.1153550716504106,
+  1.6863790893490038
+ ],
+ "dims": [
+  2,
+  3
+ ]
+}

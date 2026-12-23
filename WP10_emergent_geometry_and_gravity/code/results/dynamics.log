@@ -1,0 +1,10 @@
+BO {'hessian_eigs_min': -0.12037587610070671, 'hessian_eigs_max': -4.157053280970113e-08, 'hessian_row': [-0.05797541291485686, 0.030363720426862528, -0.0009211635898509485, -0.0001284305994886381, -7.492140241538436e-05, -5.4720672437724716e-05, -4.178524193321209e-05, -3.239897239382117e-05, -2.532374310248997e-05, -1.9888091173925204e-05, -1.5692336319261813e-05, -1.241140523688955e-05], 'statement': 'Hess E_0 <= 0 (H linear in n); with any stable ultralocal U2 the BO response is confined to a few lattice spacings: genuine backreaction, no Newtonian tail.'}
+   U2=0.5 True 0.0011 [-4.0000e-04  8.0000e-04 -1.5600e-02  1.5830e-01 -2.2841e+00  1.5830e-01
+ -1.5600e-02  8.0000e-04 -4.0000e-04]
+   U2=0.2 True 0.0065 [-0.0292  0.1083 -0.4526  1.7776 -7.8068  1.7777 -0.4526  0.1083 -0.0292]
+   U2=0.2408 True 0.003 [-0.0085  0.0362 -0.2013  1.0031 -5.8064  1.0031 -0.2013  0.0362 -0.0085]
+conformal untuned_U2=0 True 0.0015 1.2471 0.32679849643802733 [0.000345 0.      ]
+conformal tuned_U2=-a0 True 1.3204 1.2471 None [0.394843 0.172694]
+TT untuned_U2=0 True 0.0 120.6589 0.041843134315382405 [0. 0.]
+TT tuned_U2=-a0 True 127.7508 120.6589 None [38.2017   16.708467]
+{'null_speed_right': 0.7023705004389815, 'null_speed_left': 1.2779552715654952, 'shift_reconstructed': -0.2877923855632568, 'lapse_times_speed_reconstructed': 0.9901628860022383, 'hidden_shift': 0.3, 'hidden_speed': 1.0, 'acoustic_metric': 'ds^2 = Omega^2 [-(alpha^2 - beta^2) dt^2 - 2 beta dt dx + dx^2] (sign of beta: flow direction)', 'note': 'Causal order (two null speeds) fixes the conformal class; the factor Omega needs a clock or volume standard (massive-mode frequency), not supplied by causal order alone.'}

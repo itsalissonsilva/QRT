@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "n": 120,
+      "tets": 691,
+      "euler": 0,
+      "regge_over_2pi": 8.95519340168225,
+      "kappa": 1.994384492428664,
+      "walls_functional": 11.29557434086463
+    },
+    {
+      "n": 250,
+      "tets": 1556,
+      "euler": 0,
+      "regge_over_2pi": 9.129493536786333,
+      "kappa": 2.0030215437026806,
+      "walls_functional": 11.587412351694855
+    },
+    {
+      "n": 500,
+      "tets": 3170,
+      "euler": 0,
+      "regge_over_2pi": 9.24619255874903,
+      "kappa": 2.005702642922404,
+      "walls_functional": 11.864745756426528
+    }
+  ],
+  "continuum_regge": 9.42477796076938,
+  "continuum_walls": 12.566370614359172,
+  "kappa_continuum": 2.0,
+  "statement": "Global walls converge to 4 pi R, Regge to 3 pi R: correct metric, wrong curvature."
+}

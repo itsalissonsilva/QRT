@@ -1,0 +1,285 @@
+{
+  "flat": {
+    "metric_rel_err_median": 0.0207257259681779,
+    "metric_rel_err_max": 0.022353233329681865,
+    "uniform_scale": 1.021012205137293,
+    "metric_rel_err_after_scale_median": 0.0003858849575358869,
+    "eikonal_rms_residual": 0.003511495722348932,
+    "positive_definite_fraction": 1.0,
+    "offset_invariance": 2.0872192862952943e-14,
+    "K_true_mean": 0.0,
+    "K_brioschi_mean": {
+      "4": -0.022975297549617777,
+      "6": -0.022379276598940828,
+      "8": -0.02132068449218429
+    },
+    "K_rms_err": {
+      "4": 0.02297670544207263,
+      "6": 0.024104930705682686,
+      "8": 0.02454716171864357
+    },
+    "int_K_dA_true": 0.0,
+    "int_K_dA_tomography": -0.021719690819681493,
+    "gauss_bonnet": {
+      "0.3": {
+        "tomography": -0.008210039187491525,
+        "exact_metric": 0.0,
+        "true": 0.0
+      },
+      "0.5": {
+        "tomography": -0.015282658635696222,
+        "exact_metric": 0.0,
+        "true": 0.0
+      }
+    },
+    "regge": {
+      "sum_deficit_operational": 7.002938488653854e-06,
+      "sum_deficit_exact_lengths": -8.881784197001252e-16,
+      "sum_K_dA_reference": 0.0,
+      "corr_operational_vs_reference": null,
+      "max_abs_deficit_operational": 0.011520544834236368,
+      "rms_deficit_error": 0.004727348078454028,
+      "n_interior": 121
+    }
+  },
+  "sphere": {
+    "metric_rel_err_median": 0.033664583846532294,
+    "metric_rel_err_max": 0.07465105698290579,
+    "uniform_scale": 1.0369723294219393,
+    "metric_rel_err_after_scale_median": 0.0038789238244285214,
+    "eikonal_rms_residual": 0.015208463142102844,
+    "positive_definite_fraction": 1.0,
+    "offset_invariance": 7.327471962526033e-15,
+    "K_true_mean": 0.9999999979585428,
+    "K_brioschi_mean": {
+      "4": 0.8171031681387848,
+      "6": 0.7181661443395965,
+      "8": 0.886787843697886
+    },
+    "K_rms_err": {
+      "4": 0.45121224742859956,
+      "6": 0.9762981468948781,
+      "8": 1.2857454627863698
+    },
+    "int_K_dA_true": 2.8957654211514416,
+    "int_K_dA_tomography": 2.4397845264340523,
+    "gauss_bonnet": {
+      "0.3": {
+        "tomography": 1.0558129072892282,
+        "exact_metric": 1.0235453944463853,
+        "true": 1.0375895878973642
+      },
+      "0.5": {
+        "tomography": 2.5826062127130824,
+        "exact_metric": 2.47589273166778,
+        "true": 2.5132711233461102
+      }
+    },
+    "regge": {
+      "sum_deficit_operational": 3.5070232560583383,
+      "sum_deficit_exact_lengths": 3.4529376413667805,
+      "sum_K_dA_reference": 3.4686954963891736,
+      "corr_operational_vs_reference": -0.07915556429357279,
+      "max_abs_deficit_operational": 0.08541225184599543,
+      "rms_deficit_error": 0.032046803660655675,
+      "n_interior": 121
+    }
+  },
+  "hyperbolic": {
+    "metric_rel_err_median": 0.009169191400412002,
+    "metric_rel_err_max": 0.012114721473669954,
+    "uniform_scale": 1.0100975422918816,
+    "metric_rel_err_after_scale_median": 0.0007790414744484096,
+    "eikonal_rms_residual": 0.0017556750626976387,
+    "positive_definite_fraction": 1.0,
+    "offset_invariance": 5.9396931817445875e-15,
+    "K_true_mean": -1.0000000059914154,
+    "K_brioschi_mean": {
+      "4": -1.0106859212852157,
+      "6": -1.006687298760483,
+      "8": -1.007756543782332
+    },
+    "K_rms_err": {
+      "4": 0.01918883672769612,
+      "6": 0.01816503231611887,
+      "8": 0.019223934348165366
+    },
+    "int_K_dA_true": -1.110525583960431,
+    "int_K_dA_tomography": -1.1287420324533706,
+    "gauss_bonnet": {
+      "0.15": {
+        "tomography": -0.29867045942936343,
+        "exact_metric": -0.2900965330199812,
+        "true": -0.2892514154437796
+      },
+      "0.25": {
+        "tomography": -0.8506602869281004,
+        "exact_metric": -0.8386107534319569,
+        "true": -0.8377582825546446
+      }
+    },
+    "regge": {
+      "sum_deficit_operational": -1.292314074088404,
+      "sum_deficit_exact_lengths": -1.3494864680287213,
+      "sum_K_dA_reference": -1.3451620201054837,
+      "corr_operational_vs_reference": 0.2816316459828019,
+      "max_abs_deficit_operational": 0.042697652880669956,
+      "rms_deficit_error": 0.013015393783717686,
+      "n_interior": 121
+    }
+  },
+  "cone": {
+    "metric_rel_err_median": 0.02916393211238415,
+    "metric_rel_err_max": 1.9819712896883188,
+    "uniform_scale": 1.0321935309560808,
+    "metric_rel_err_after_scale_median": 0.019246543606760105,
+    "eikonal_rms_residual": 0.031918277896198936,
+    "positive_definite_fraction": 1.0,
+    "offset_invariance": 1.199040866595169e-14,
+    "K_true_mean": 0.4875437795632441,
+    "K_brioschi_mean": {
+      "4": 0.48343027596028215,
+      "6": 0.0616132176682903,
+      "8": -2.5052456461643517
+    },
+    "K_rms_err": {
+      "4": 3.0909375315866017,
+      "6": 3.9535626379219684,
+      "8": 8.43796142450199
+    },
+    "int_K_dA_true": 1.2459181447344037,
+    "int_K_dA_tomography": 0.5133154727600876,
+    "gauss_bonnet": {
+      "0.3": {
+        "tomography": 1.274281573763263,
+        "exact_metric": 1.230276123113578,
+        "true": 1.2226214393392123
+      },
+      "0.5": {
+        "tomography": 1.4261952044966923,
+        "exact_metric": 1.2425281547650489,
+        "true": 1.244058528132702
+      }
+    },
+    "regge": {
+      "sum_deficit_operational": 1.320431998229929,
+      "sum_deficit_exact_lengths": 1.2483578030166331,
+      "sum_K_dA_reference": 2.021931134743582,
+      "corr_operational_vs_reference": 0.6901881003813355,
+      "max_abs_deficit_operational": 0.23879933312664292,
+      "rms_deficit_error": 0.12540469463279968,
+      "n_interior": 121
+    }
+  },
+  "bump": {
+    "metric_rel_err_median": 0.017776276778251457,
+    "metric_rel_err_max": 0.057435947690447964,
+    "uniform_scale": 1.0223110960205934,
+    "metric_rel_err_after_scale_median": 0.0071280617355699944,
+    "eikonal_rms_residual": 0.013139558214761175,
+    "positive_definite_fraction": 1.0,
+    "offset_invariance": 1.965094753586527e-14,
+    "K_true_mean": 0.04090420403233762,
+    "K_brioschi_mean": {
+      "4": 0.5215429135326182,
+      "6": -0.23690565668415853,
+      "8": -0.2510827053961332
+    },
+    "K_rms_err": {
+      "4": 2.585751456569758,
+      "6": 1.931282019569692,
+      "8": 1.12783134055513
+    },
+    "int_K_dA_true": 0.4821387708836382,
+    "int_K_dA_tomography": 0.18882397428330794,
+    "gauss_bonnet": {
+      "0.3": {
+        "tomography": 1.2756196902053683,
+        "exact_metric": 1.335188966090862,
+        "true": 1.3868655164846406
+      },
+      "0.5": {
+        "tomography": 0.7447465575040555,
+        "exact_metric": 0.6774396065255859,
+        "true": 0.6511014064678311
+      }
+    },
+    "regge": {
+      "sum_deficit_operational": 0.3019418715929758,
+      "sum_deficit_exact_lengths": 0.2772333333584083,
+      "sum_K_dA_reference": 0.2588394470235539,
+      "corr_operational_vs_reference": 0.8803828547332875,
+      "max_abs_deficit_operational": 0.09540684017902112,
+      "rms_deficit_error": 0.015322567237978181,
+      "n_interior": 121
+    }
+  },
+  "anisotropic": {
+    "metric_rel_err_median": 0.01979593753589648,
+    "metric_rel_err_max": 0.025006367264664764,
+    "uniform_scale": 1.021707071778417,
+    "metric_rel_err_after_scale_median": 0.0013250021215700514,
+    "eikonal_rms_residual": 0.0031219227839535727,
+    "positive_definite_fraction": 1.0,
+    "offset_invariance": 4.218847493575595e-14,
+    "K_true_mean": 0.0,
+    "K_brioschi_mean": {
+      "4": -0.013324231106399789,
+      "6": -0.012095237639351919,
+      "8": -0.010160834860934866
+    },
+    "K_rms_err": {
+      "4": 0.025153912866743244,
+      "6": 0.026063582457963294,
+      "8": 0.024102675873375425
+    },
+    "int_K_dA_true": 0.0,
+    "int_K_dA_tomography": -0.011738162130821728,
+    "gauss_bonnet": {
+      "0.3": {
+        "tomography": 0.00040783345014805406,
+        "exact_metric": 0.0,
+        "true": 0.0
+      },
+      "0.5": {
+        "tomography": -0.006203952711739902,
+        "exact_metric": 0.0,
+        "true": 0.0
+      }
+    },
+    "anisotropic_G": {
+      "G_xx": 0.9767883624340925,
+      "G_xy": 9.720453780323834e-16,
+      "G_yy": 1.569705592995159,
+      "G_ratio": 1.607169961643442,
+      "G_ratio_true": 1.6
+    },
+    "regge": {
+      "sum_deficit_operational": 7.002938488653854e-06,
+      "sum_deficit_exact_lengths": -8.881784197001252e-16,
+      "sum_K_dA_reference": 0.0,
+      "corr_operational_vs_reference": null,
+      "max_abs_deficit_operational": 0.011520544834236368,
+      "rms_deficit_error": 0.004727348078454028,
+      "n_interior": 121
+    }
+  },
+  "finsler_control": {
+    "p=2": {
+      "eikonal_residual_median": 2.8241719774519547e-05,
+      "posdef_fraction": 1.0,
+      "min_singular_value_median": 1.4106452744510876
+    },
+    "p=4": {
+      "eikonal_residual_median": 0.07134818141803421,
+      "posdef_fraction": 1.0,
+      "min_singular_value_median": 0.9760723217803018
+    },
+    "p=1": {
+      "eikonal_residual_median": 7.443463752859418e-15,
+      "posdef_fraction": 0.9885688157293095,
+      "min_singular_value_median": 2.6289852483853998e-14
+    },
+    "note": "p=2: quadratic (Riemannian) control, residual ~0; p=4: smooth Finsler, residual flags the non-quadratic speed function; p=1: support arrival of a nearest-neighbour circuit (graph distance), gradients take only the four values (+-1,+-1): the quadratic fit is rank-deficient (a one-parameter family fits exactly), so it is flagged by non-uniqueness, not by residual."
+  }
+}
