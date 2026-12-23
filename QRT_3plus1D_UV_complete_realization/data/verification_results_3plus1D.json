@@ -1,0 +1,201 @@
+{
+  "all_passed": true,
+  "num_suites": 5,
+  "num_passed": 5,
+  "suites": [
+    {
+      "name": "Suite H1: Global CAT(0) of H^3 & Exact CFT_3 Kinematic-Space Crofton Formula",
+      "global_cat0_1000_quadruples_max_violation": -0.06762098333114253,
+      "segment_crofton_checks": [
+        {
+          "l_exact": 0.2,
+          "phi_kin_numeric": 0.19999999999999998,
+          "abs_error": 2.7755575615628914e-17
+        },
+        {
+          "l_exact": 0.75,
+          "phi_kin_numeric": 0.75,
+          "abs_error": 0.0
+        },
+        {
+          "l_exact": 1.5,
+          "phi_kin_numeric": 1.4999999999999998,
+          "abs_error": 2.220446049250313e-16
+        },
+        {
+          "l_exact": 2.5,
+          "phi_kin_numeric": 2.500000000000001,
+          "abs_error": 8.881784197001252e-16
+        }
+      ],
+      "ball_crofton_checks": [
+        {
+          "r": 0.1,
+          "phi_kin_ball": 0.401336002541094,
+          "V1_ext_minus_Vol_over_pi": 0.401336002541094,
+          "abs_error": 0.0,
+          "ratio_to_euclidean_4r": 1.003340006352735
+        },
+        {
+          "r": 0.5,
+          "phi_kin_ball": 2.1752011936438014,
+          "V1_ext_minus_Vol_over_pi": 2.1752011936438014,
+          "abs_error": 0.0,
+          "ratio_to_euclidean_4r": 1.0876005968219007
+        },
+        {
+          "r": 1.0,
+          "phi_kin_ball": 5.626860407847019,
+          "V1_ext_minus_Vol_over_pi": 5.626860407847019,
+          "abs_error": 0.0,
+          "ratio_to_euclidean_4r": 1.4067151019617548
+        },
+        {
+          "r": 1.8,
+          "phi_kin_ball": 21.88545536061535,
+          "V1_ext_minus_Vol_over_pi": 21.885455360615346,
+          "abs_error": 3.552713678800501e-15,
+          "ratio_to_euclidean_4r": 3.039646577863243
+        }
+      ],
+      "tetrahedron_crofton_check": {
+        "r_tet": 0.6,
+        "edge_length": 0.997747191383776,
+        "dihedral_angle_rad": 1.1837258669009059,
+        "V1_ext": 1.8654131546528794,
+        "Vol_H3": 0.09008488383056933,
+        "formula_V1_ext_minus_Vol_over_pi": 1.8367382455338908,
+        "direct_CFT3_crofton_integral": 1.8367202765566202,
+        "abs_error": 1.7968977270577113e-05
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite H2: Exact H^3 Adjoint Lapse & Smooth AdS_4 Matter-Ball Relational Equilibrium",
+      "lapse_adjoint_checks": [
+        {
+          "ell_over_L": 0.1,
+          "chi_mean_curvature": 20.066622264507977,
+          "max_adjoint_eq_error": 3.552713678800501e-15,
+          "w_boundary": 0.0,
+          "wp_boundary": -1.0
+        },
+        {
+          "ell_over_L": 0.5,
+          "chi_mean_curvature": 4.327906827477305,
+          "max_adjoint_eq_error": 8.881784197001252e-16,
+          "w_boundary": 0.0,
+          "wp_boundary": -1.0
+        },
+        {
+          "ell_over_L": 1.0,
+          "chi_mean_curvature": 2.6260705709986625,
+          "max_adjoint_eq_error": 4.440892098500626e-16,
+          "w_boundary": 0.0,
+          "wp_boundary": -1.0
+        },
+        {
+          "ell_over_L": 2.0,
+          "chi_mean_curvature": 2.0746294414550963,
+          "max_adjoint_eq_error": 0.0,
+          "w_boundary": 0.0,
+          "wp_boundary": -1.0
+        }
+      ],
+      "matter_ball_ell_1.2": {
+        "G_N": 0.05,
+        "eta": 5.0,
+        "Lambda": -3.0,
+        "delta_A_fixed_V": -3.3099019832308922,
+        "minus_2pi_delta_C_spec": -3.309901983230891,
+        "geometric_identity_error": 1.3322676295501878e-15,
+        "delta_K_B": 16.549509916154456,
+        "2pi_eta_delta_C_spec": 16.549509916154456,
+        "equilibrium_error": 0.0,
+        "delta_S_gen_fixed_V_residual": 7.105427357601002e-15
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite H3: Exact so(3,2) Closure from CFT_3 Modular Seeds & Sub-AdS iso(3,1) Contraction",
+      "generated_so32_dim": 10,
+      "max_so32_metric_error": 0.0,
+      "contraction_L": 10000.0,
+      "max_MP_poincare_commutator_error": 0.0,
+      "max_PP_curvature_commutator_norm": 1.4142135623730952e-08,
+      "bisognano_wichmann_null_dilation_error": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Suite H4: Microscopic ABJM U(N)_k x U(N)_{-k} Coupling Identity & Scale Hierarchy",
+      "parameters": {
+        "N": 1000000000000000.0,
+        "k": 10000.0,
+        "lambda_tHooft": 100000000000.0,
+        "N_over_k5_typeIIA": 1e-05,
+        "L_AdS": 1.0
+      },
+      "F_S3": 4.683209820693818e+24,
+      "c_T": 3.0368535185799556e+25,
+      "G_action": 3.3541019662496844e-25,
+      "G_entropy": 3.354101966249684e-25,
+      "G_dynamical": 3.3541019662496844e-25,
+      "G_equilibrium": 3.3541019662496844e-25,
+      "max_relative_discrepancy_among_4_G_definitions": 1.3690027477112608e-16,
+      "scales": {
+        "L_Pl": 5.791460926441345e-13,
+        "ell_gap_string": 0.0008436602061358455,
+        "ell_diamond": 0.02904582941036192,
+        "L_AdS": 1.0,
+        "ratio_ell_diamond_over_L_Pl": 50152853967.72864,
+        "ratio_ell_diamond_over_ell_gap": 34.428350654819184,
+        "ratio_L_AdS_over_ell_diamond": 34.42835065481918
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite H5: Integrated 3D H^3 Simplicial Ball (ell/L=0.8) + Type II_1 Crossed Product",
+      "ell_over_L": 0.8,
+      "refinement_convergence": [
+        {
+          "level": 0,
+          "n_tetrahedra": 20,
+          "V_H3_ref": 1.175102465769437,
+          "A_H3_ref": 6.409791049345568,
+          "flat_H3_C_spec_error": 2.894340970887719e-16,
+          "dA_dr_fixed_V": -21.179541334692686,
+          "dC_spec_dr_fixed_V": 3.7400388372062587,
+          "ratio_minus_dA_over_2pi_dC": 0.9012817359814925
+        },
+        {
+          "level": 1,
+          "n_tetrahedra": 80,
+          "V_H3_ref": 1.9732933034606457,
+          "A_H3_ref": 8.716927719446701,
+          "flat_H3_C_spec_error": 1.3603402563172278e-15,
+          "dA_dr_fixed_V": -12.034672062224416,
+          "dC_spec_dr_fixed_V": 1.972474172545503,
+          "ratio_minus_dA_over_2pi_dC": 0.9710532963385425
+        },
+        {
+          "level": 2,
+          "n_tetrahedra": 320,
+          "V_H3_ref": 2.306214712498507,
+          "A_H3_ref": 9.58331852848772,
+          "flat_H3_C_spec_error": 4.862492831091367e-15,
+          "dA_dr_fixed_V": -10.821285501130262,
+          "dC_spec_dr_fixed_V": 1.7353395468253678,
+          "ratio_minus_dA_over_2pi_dC": 0.9924634526218488
+        }
+      ],
+      "coupled_type_II1_equilibrium": {
+        "eta": 0.5,
+        "delta_K_M": 5.410642750565131,
+        "eta_delta_A_fixed_V": -5.410642750565131,
+        "first_order_residual": 0.0,
+        "second_order_delta_S_II": -0.0006553515431445417
+      },
+      "passed": true
+    }
+  ]
+}
