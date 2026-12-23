@@ -1,0 +1,1950 @@
+{
+  "section_events": [
+    [
+      -6,
+      6
+    ],
+    [
+      -4,
+      6
+    ],
+    [
+      -2,
+      6
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      6,
+      6
+    ]
+  ],
+  "services": [
+    {
+      "targets": [
+        [
+          -6,
+          6
+        ],
+        [
+          -4,
+          6
+        ]
+      ],
+      "source_event": [
+        -5,
+        5
+      ],
+      "channel_crossings": [
+        [
+          [
+            -5,
+            5
+          ],
+          [
+            -6,
+            6
+          ]
+        ],
+        [
+          [
+            -5,
+            5
+          ],
+          [
+            -4,
+            6
+          ]
+        ]
+      ],
+      "cost_per_Bell_bit": 2,
+      "first_signal_arrival_ticks": 2
+    },
+    {
+      "targets": [
+        [
+          -4,
+          6
+        ],
+        [
+          -2,
+          6
+        ]
+      ],
+      "source_event": [
+        -3,
+        5
+      ],
+      "channel_crossings": [
+        [
+          [
+            -3,
+            5
+          ],
+          [
+            -4,
+            6
+          ]
+        ],
+        [
+          [
+            -3,
+            5
+          ],
+          [
+            -2,
+            6
+          ]
+        ]
+      ],
+      "cost_per_Bell_bit": 2,
+      "first_signal_arrival_ticks": 2
+    },
+    {
+      "targets": [
+        [
+          -2,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "source_event": [
+        -1,
+        5
+      ],
+      "channel_crossings": [
+        [
+          [
+            -1,
+            5
+          ],
+          [
+            -2,
+            6
+          ]
+        ],
+        [
+          [
+            -1,
+            5
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      ],
+      "cost_per_Bell_bit": 2,
+      "first_signal_arrival_ticks": 2
+    },
+    {
+      "targets": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "source_event": [
+        1,
+        5
+      ],
+      "channel_crossings": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        [
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      ],
+      "cost_per_Bell_bit": 2,
+      "first_signal_arrival_ticks": 2
+    },
+    {
+      "targets": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "source_event": [
+        3,
+        5
+      ],
+      "channel_crossings": [
+        [
+          [
+            3,
+            5
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        [
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ]
+      ],
+      "cost_per_Bell_bit": 2,
+      "first_signal_arrival_ticks": 2
+    },
+    {
+      "targets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "source_event": [
+        5,
+        5
+      ],
+      "channel_crossings": [
+        [
+          [
+            5,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        [
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ]
+        ]
+      ],
+      "cost_per_Bell_bit": 2,
+      "first_signal_arrival_ticks": 2
+    }
+  ],
+  "one_calibrated_scale": 1.0,
+  "reconstructed_coordinates": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+  ],
+  "width": 12.0,
+  "laminar_weights": [
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666,
+    0.16666666666666666
+  ],
+  "pairs": [
+    {
+      "i": 0,
+      "j": 1,
+      "arrival_ticks": 2,
+      "measured_source_budget": 2.0,
+      "one_scale_prediction": 2.0,
+      "calibration_pair": true
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "arrival_ticks": 4,
+      "measured_source_budget": 4.0,
+      "one_scale_prediction": 4.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "arrival_ticks": 6,
+      "measured_source_budget": 6.0,
+      "one_scale_prediction": 6.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "arrival_ticks": 8,
+      "measured_source_budget": 8.0,
+      "one_scale_prediction": 8.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 0,
+      "j": 5,
+      "arrival_ticks": 10,
+      "measured_source_budget": 10.0,
+      "one_scale_prediction": 10.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 0,
+      "j": 6,
+      "arrival_ticks": 12,
+      "measured_source_budget": 12.0,
+      "one_scale_prediction": 12.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "arrival_ticks": 2,
+      "measured_source_budget": 2.0,
+      "one_scale_prediction": 2.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "arrival_ticks": 4,
+      "measured_source_budget": 4.0,
+      "one_scale_prediction": 4.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "arrival_ticks": 6,
+      "measured_source_budget": 6.0,
+      "one_scale_prediction": 6.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 1,
+      "j": 5,
+      "arrival_ticks": 8,
+      "measured_source_budget": 8.0,
+      "one_scale_prediction": 8.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 1,
+      "j": 6,
+      "arrival_ticks": 10,
+      "measured_source_budget": 10.0,
+      "one_scale_prediction": 10.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "arrival_ticks": 2,
+      "measured_source_budget": 2.0,
+      "one_scale_prediction": 2.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "arrival_ticks": 4,
+      "measured_source_budget": 4.0,
+      "one_scale_prediction": 4.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 2,
+      "j": 5,
+      "arrival_ticks": 6,
+      "measured_source_budget": 6.0,
+      "one_scale_prediction": 6.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 2,
+      "j": 6,
+      "arrival_ticks": 8,
+      "measured_source_budget": 8.0,
+      "one_scale_prediction": 8.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "arrival_ticks": 2,
+      "measured_source_budget": 2.0,
+      "one_scale_prediction": 2.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "arrival_ticks": 4,
+      "measured_source_budget": 4.0,
+      "one_scale_prediction": 4.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 3,
+      "j": 6,
+      "arrival_ticks": 6,
+      "measured_source_budget": 6.0,
+      "one_scale_prediction": 6.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "arrival_ticks": 2,
+      "measured_source_budget": 2.0,
+      "one_scale_prediction": 2.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 4,
+      "j": 6,
+      "arrival_ticks": 4,
+      "measured_source_budget": 4.0,
+      "one_scale_prediction": 4.0,
+      "calibration_pair": false
+    },
+    {
+      "i": 5,
+      "j": 6,
+      "arrival_ticks": 2,
+      "measured_source_budget": 2.0,
+      "one_scale_prediction": 2.0,
+      "calibration_pair": false
+    }
+  ],
+  "shared_labels": [
+    {
+      "indices": [
+        0
+      ],
+      "source_cost_per_bit": 0.0,
+      "normalized_price": 0.0
+    },
+    {
+      "indices": [
+        1
+      ],
+      "source_cost_per_bit": 0.0,
+      "normalized_price": 0.0
+    },
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "source_cost_per_bit": 2.0,
+      "normalized_price": 0.16666666666666666
+    },
+    {
+      "indices": [
+        2
+      ],
+      "source_cost_per_bit": 0.0,
+      "normalized_price": 0.0
+    },
+    {
+      "indices": [
+        0,
+        2
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        1,
+        2
+      ],
+      "source_cost_per_bit": 2.0,
+      "normalized_price": 0.16666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        3
+      ],
+      "source_cost_per_bit": 0.0,
+      "normalized_price": 0.0
+    },
+    {
+      "indices": [
+        0,
+        3
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        1,
+        3
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        2,
+        3
+      ],
+      "source_cost_per_bit": 2.0,
+      "normalized_price": 0.16666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        4
+      ],
+      "source_cost_per_bit": 0.0,
+      "normalized_price": 0.0
+    },
+    {
+      "indices": [
+        0,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        1,
+        4
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        1,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        2,
+        4
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        2,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        1,
+        2,
+        4
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        3,
+        4
+      ],
+      "source_cost_per_bit": 2.0,
+      "normalized_price": 0.16666666666666666
+    },
+    {
+      "indices": [
+        0,
+        3,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        1,
+        3,
+        4
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        2,
+        3,
+        4
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        5
+      ],
+      "source_cost_per_bit": 0.0,
+      "normalized_price": 0.0
+    },
+    {
+      "indices": [
+        0,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        2,
+        5
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        2,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        2,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        3,
+        5
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        3,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        3,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        2,
+        3,
+        5
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        4,
+        5
+      ],
+      "source_cost_per_bit": 2.0,
+      "normalized_price": 0.16666666666666666
+    },
+    {
+      "indices": [
+        0,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        2,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        6
+      ],
+      "source_cost_per_bit": 0.0,
+      "normalized_price": 0.0
+    },
+    {
+      "indices": [
+        0,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        3,
+        6
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        3,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        3,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        3,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        4,
+        6
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        5,
+        6
+      ],
+      "source_cost_per_bit": 2.0,
+      "normalized_price": 0.16666666666666666
+    },
+    {
+      "indices": [
+        0,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 4.0,
+      "normalized_price": 0.3333333333333333
+    },
+    {
+      "indices": [
+        0,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 6.0,
+      "normalized_price": 0.5
+    },
+    {
+      "indices": [
+        0,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 8.0,
+      "normalized_price": 0.6666666666666666
+    },
+    {
+      "indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    },
+    {
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 10.0,
+      "normalized_price": 0.8333333333333334
+    },
+    {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_cost_per_bit": 12.0,
+      "normalized_price": 1.0
+    }
+  ],
+  "regional_scales": [
+    10.0,
+    10.0,
+    4.0
+  ],
+  "GHZ_preparations": [
+    {
+      "q": 2,
+      "target_sites": 2,
+      "success_probability": 1.0000000000000002,
+      "expected_repetitions": 0.9999999999999998,
+      "logical_crossings": 2.0,
+      "normalized_GHZ_error": 1.5700924586837752e-16
+    },
+    {
+      "q": 2,
+      "target_sites": 3,
+      "success_probability": 0.5,
+      "expected_repetitions": 2.0,
+      "logical_crossings": 4.0,
+      "normalized_GHZ_error": 0.0
+    },
+    {
+      "q": 2,
+      "target_sites": 4,
+      "success_probability": 0.25000000000000006,
+      "expected_repetitions": 3.999999999999999,
+      "logical_crossings": 6.0,
+      "normalized_GHZ_error": 1.5700924586837752e-16
+    },
+    {
+      "q": 2,
+      "target_sites": 5,
+      "success_probability": 0.125,
+      "expected_repetitions": 8.0,
+      "logical_crossings": 8.0,
+      "normalized_GHZ_error": 0.0
+    },
+    {
+      "q": 3,
+      "target_sites": 2,
+      "success_probability": 1.0,
+      "expected_repetitions": 1.0,
+      "logical_crossings": 3.169925001442312,
+      "normalized_GHZ_error": 1.9229626863835638e-16
+    },
+    {
+      "q": 3,
+      "target_sites": 3,
+      "success_probability": 0.3333333333333333,
+      "expected_repetitions": 3.0,
+      "logical_crossings": 6.339850002884624,
+      "normalized_GHZ_error": 1.9229626863835638e-16
+    },
+    {
+      "q": 3,
+      "target_sites": 4,
+      "success_probability": 0.11111111111111113,
+      "expected_repetitions": 8.999999999999998,
+      "logical_crossings": 9.509775004326936,
+      "normalized_GHZ_error": 1.9229626863835638e-16
+    },
+    {
+      "q": 3,
+      "target_sites": 5,
+      "success_probability": 0.037037037037037035,
+      "expected_repetitions": 27.0,
+      "logical_crossings": 12.679700005769249,
+      "normalized_GHZ_error": 1.9229626863835638e-16
+    }
+  ],
+  "heterogeneous_tariffs": [
+    1.0,
+    1.5,
+    0.7,
+    2.0,
+    1.2,
+    0.9
+  ],
+  "heterogeneous_negative_control": [
+    {
+      "i": 0,
+      "j": 1,
+      "arrival_ticks": 2,
+      "source_budget": 2.0,
+      "calibrated_c_times_t": 2.0,
+      "difference": 0.0
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "arrival_ticks": 4,
+      "source_budget": 5.0,
+      "calibrated_c_times_t": 4.0,
+      "difference": 1.0
+    },
+    {
+      "i": 0,
+      "j": 3,
+      "arrival_ticks": 6,
+      "source_budget": 6.4,
+      "calibrated_c_times_t": 6.0,
+      "difference": 0.40000000000000036
+    },
+    {
+      "i": 0,
+      "j": 4,
+      "arrival_ticks": 8,
+      "source_budget": 10.4,
+      "calibrated_c_times_t": 8.0,
+      "difference": 2.4000000000000004
+    },
+    {
+      "i": 0,
+      "j": 5,
+      "arrival_ticks": 10,
+      "source_budget": 12.8,
+      "calibrated_c_times_t": 10.0,
+      "difference": 2.8000000000000007
+    },
+    {
+      "i": 0,
+      "j": 6,
+      "arrival_ticks": 12,
+      "source_budget": 14.600000000000001,
+      "calibrated_c_times_t": 12.0,
+      "difference": 2.6000000000000014
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "arrival_ticks": 2,
+      "source_budget": 3.0,
+      "calibrated_c_times_t": 2.0,
+      "difference": 1.0
+    },
+    {
+      "i": 1,
+      "j": 3,
+      "arrival_ticks": 4,
+      "source_budget": 4.4,
+      "calibrated_c_times_t": 4.0,
+      "difference": 0.40000000000000036
+    },
+    {
+      "i": 1,
+      "j": 4,
+      "arrival_ticks": 6,
+      "source_budget": 8.4,
+      "calibrated_c_times_t": 6.0,
+      "difference": 2.4000000000000004
+    },
+    {
+      "i": 1,
+      "j": 5,
+      "arrival_ticks": 8,
+      "source_budget": 10.8,
+      "calibrated_c_times_t": 8.0,
+      "difference": 2.8000000000000007
+    },
+    {
+      "i": 1,
+      "j": 6,
+      "arrival_ticks": 10,
+      "source_budget": 12.600000000000001,
+      "calibrated_c_times_t": 10.0,
+      "difference": 2.6000000000000014
+    },
+    {
+      "i": 2,
+      "j": 3,
+      "arrival_ticks": 2,
+      "source_budget": 1.4,
+      "calibrated_c_times_t": 2.0,
+      "difference": -0.6000000000000001
+    },
+    {
+      "i": 2,
+      "j": 4,
+      "arrival_ticks": 4,
+      "source_budget": 5.4,
+      "calibrated_c_times_t": 4.0,
+      "difference": 1.4000000000000004
+    },
+    {
+      "i": 2,
+      "j": 5,
+      "arrival_ticks": 6,
+      "source_budget": 7.800000000000001,
+      "calibrated_c_times_t": 6.0,
+      "difference": 1.8000000000000007
+    },
+    {
+      "i": 2,
+      "j": 6,
+      "arrival_ticks": 8,
+      "source_budget": 9.600000000000001,
+      "calibrated_c_times_t": 8.0,
+      "difference": 1.6000000000000014
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "arrival_ticks": 2,
+      "source_budget": 4.0,
+      "calibrated_c_times_t": 2.0,
+      "difference": 2.0
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "arrival_ticks": 4,
+      "source_budget": 6.4,
+      "calibrated_c_times_t": 4.0,
+      "difference": 2.4000000000000004
+    },
+    {
+      "i": 3,
+      "j": 6,
+      "arrival_ticks": 6,
+      "source_budget": 8.200000000000001,
+      "calibrated_c_times_t": 6.0,
+      "difference": 2.200000000000001
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "arrival_ticks": 2,
+      "source_budget": 2.4,
+      "calibrated_c_times_t": 2.0,
+      "difference": 0.3999999999999999
+    },
+    {
+      "i": 4,
+      "j": 6,
+      "arrival_ticks": 4,
+      "source_budget": 4.2,
+      "calibrated_c_times_t": 4.0,
+      "difference": 0.20000000000000018
+    },
+    {
+      "i": 5,
+      "j": 6,
+      "arrival_ticks": 2,
+      "source_budget": 1.8,
+      "calibrated_c_times_t": 2.0,
+      "difference": -0.19999999999999996
+    }
+  ],
+  "delay_control": {
+    "section_link_costs": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "section_link_arrival_ticks": [
+      2,
+      6,
+      2,
+      4,
+      2,
+      2
+    ],
+    "single_scale_matches_all": false
+  },
+  "square_graph_control": {
+    "diagonal_squared_sum": 8.0,
+    "side_squared_sum": 4.0,
+    "compatible": false
+  },
+  "resource_convention": "standardized Bell services; additive transmitted-logical-qubit budgets; ordinary local restriction with recorded branch; no expected-time or deadline-optimality claim",
+  "parallel_capacity": "independent declared copies or internal registers per service; not one fixed-capacity wire used arbitrarily many times in one tick"
+}

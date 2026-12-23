@@ -1,0 +1,156 @@
+{
+  "status": "passed",
+  "scope": "synthetic signed edge measures; no metric realization claimed",
+  "ell": 1.0,
+  "edges": [
+    {
+      "p": [
+        -1.4,
+        0.1,
+        0.0
+      ],
+      "q": [
+        1.2,
+        0.1,
+        0.0
+      ],
+      "deficit": 0.41,
+      "full_length": 2.5999999999999996,
+      "clipped_length": 1.98997487421324,
+      "weighted_length": 0.6566917084903697,
+      "weighted_contribution": 0.26924360048105156
+    },
+    {
+      "p": [
+        -0.7,
+        -0.6,
+        0.2
+      ],
+      "q": [
+        0.7,
+        0.6,
+        0.2
+      ],
+      "deficit": -0.27,
+      "full_length": 1.8439088914585773,
+      "clipped_length": 1.8439088914585773,
+      "weighted_length": 0.6238558416101521,
+      "weighted_contribution": -0.16844107723474105
+    },
+    {
+      "p": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "q": [
+        0.95,
+        0.15,
+        0.15
+      ],
+      "deficit": 0.19,
+      "full_length": 0.7999999999999999,
+      "clipped_length": 0.7999999999999999,
+      "weighted_length": 0.23966666666666667,
+      "weighted_contribution": 0.04553666666666667
+    },
+    {
+      "p": [
+        1.1,
+        -0.3,
+        0.0
+      ],
+      "q": [
+        1.3,
+        0.7,
+        0.0
+      ],
+      "deficit": -0.13,
+      "full_length": 1.019803902718557,
+      "clipped_length": 0.0,
+      "weighted_length": 0.0,
+      "weighted_contribution": -0.0
+    },
+    {
+      "p": [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      "q": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "deficit": 0.32,
+      "full_length": 1.2,
+      "clipped_length": 0.8,
+      "weighted_length": 0.23466666666666675,
+      "weighted_contribution": 0.07509333333333336
+    }
+  ],
+  "direct_weighted_integral": 0.22143252324631052,
+  "nested_integral": 0.2214325232463885,
+  "quadrature_error_estimate": 9.189918784686377e-12,
+  "spectral_weighted_value": 0.03524208063596134,
+  "midpoint_value": 0.4020794076669683,
+  "boundary_contaminated_value": 0.2714325232463885,
+  "refinements": [
+    {
+      "samples": 32,
+      "layer_value": 0.22136795949028068,
+      "absolute_error": 6.456375602983955e-05
+    },
+    {
+      "samples": 64,
+      "layer_value": 0.2214139744389118,
+      "absolute_error": 1.8548807398710565e-05
+    },
+    {
+      "samples": 128,
+      "layer_value": 0.22143455457757374,
+      "absolute_error": 2.031331263224745e-06
+    },
+    {
+      "samples": 256,
+      "layer_value": 0.22142777031951366,
+      "absolute_error": 4.752926796858237e-06
+    },
+    {
+      "samples": 512,
+      "layer_value": 0.2214324419473078,
+      "absolute_error": 8.129900272435542e-08
+    },
+    {
+      "samples": 1024,
+      "layer_value": 0.2214325505609978,
+      "absolute_error": 2.7314687289781148e-08
+    }
+  ],
+  "radius_relabeling": {
+    "original": 0.3333333333333333,
+    "relabel_s_squared": 0.25
+  },
+  "derivative_control": [
+    {
+      "a": 0.1,
+      "uniform_bound": 0.1,
+      "derivative_at_zero": 10.0
+    },
+    {
+      "a": 0.05,
+      "uniform_bound": 0.05,
+      "derivative_at_zero": 20.0
+    },
+    {
+      "a": 0.025,
+      "uniform_bound": 0.025,
+      "derivative_at_zero": 40.0
+    },
+    {
+      "a": 0.0125,
+      "uniform_bound": 0.0125,
+      "derivative_at_zero": 80.0
+    }
+  ]
+}

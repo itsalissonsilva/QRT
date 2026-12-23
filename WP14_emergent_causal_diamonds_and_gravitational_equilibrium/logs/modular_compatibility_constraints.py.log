@@ -1,0 +1,7 @@
+{
+  "status": "All assertions passed",
+  "files": [
+    "equilibrium_compatibility_kernel.json",
+    "equilibrium_modular_controls.json"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "status": "all analytic checks passed",
+  "checks": [
+    "flat Hessian, adjoint and normalization",
+    "moment-null control with nonzero Dirichlet defect",
+    "ellipsoid defects and convex uniform bound",
+    "Nariai cylinder bulk equation and both outward derivatives"
+  ],
+  "theorem_scope": "convex, exact Dirichlet, uniform Hessian and Neumann bounds",
+  "ellipsoids": [
+    {
+      "shape": 0.0,
+      "axes": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "volume": 4.1887902047863905,
+      "scale_L": 1.0,
+      "lambda_bulk": 2.0,
+      "bulk_op": 0.0,
+      "dirichlet_max": 0.0,
+      "neumann_max": 2.220446049250313e-16,
+      "mean_curvature_max": 8.881784197001252e-16,
+      "hessian_epsilon": 0.0,
+      "c": 1.0,
+      "actual_radial_deviation": 0.0,
+      "proven_bound": 2.220446049250313e-16
+    },
+    {
+      "shape": 0.01,
+      "axes": [
+        1.010050167084168,
+        0.9950124791926823,
+        0.9950124791926823
+      ],
+      "volume": 4.1887902047863905,
+      "scale_L": 1.0,
+      "lambda_bulk": 2.000199338316728,
+      "bulk_op": 0.019900995851608094,
+      "dirichlet_max": 0.0,
+      "neumann_max": 0.009950166250831782,
+      "mean_curvature_max": 0.04020334173678375,
+      "hessian_epsilon": 0.019900995851608316,
+      "c": 1.000099669158364,
+      "actual_radial_deviation": 0.010149826309580723,
+      "proven_bound": 0.030452172194755878
+    },
+    {
+      "shape": 0.03,
+      "axes": [
+        1.030454533953517,
+        0.9851119396030626,
+        0.9851119396030626
+      ],
+      "volume": 4.1887902047863905,
+      "scale_L": 1.0,
+      "lambda_bulk": 2.001782400994188,
+      "bulk_op": 0.05912666691284585,
+      "dirichlet_max": 0.0,
+      "neumann_max": 0.029554466451491956,
+      "mean_curvature_max": 0.12189069209653125,
+      "hessian_epsilon": 0.059126666912845516,
+      "c": 1.000891200497094,
+      "actual_radial_deviation": 0.03134494091948026,
+      "proven_bound": 0.0941089661031661
+    },
+    {
+      "shape": 0.06,
+      "axes": [
+        1.0618365465453596,
+        0.9704455335485082,
+        0.9704455335485082
+      ],
+      "volume": 4.1887902047863905,
+      "scale_L": 1.0,
+      "lambda_bulk": 2.007062353205251,
+      "bulk_op": 0.1166107398854681,
+      "dirichlet_max": 0.0,
+      "neumann_max": 0.05823546641575128,
+      "mean_curvature_max": 0.2479313499535003,
+      "hessian_epsilon": 0.1166107398854681,
+      "c": 1.0035311766026256,
+      "actual_radial_deviation": 0.0653552978158285,
+      "proven_bound": 0.1966759078838606
+    },
+    {
+      "shape": 0.1,
+      "axes": [
+        1.1051709180756477,
+        0.951229424500714,
+        0.951229424500714
+      ],
+      "volume": 4.1887902047863905,
+      "scale_L": 1.0,
+      "lambda_bulk": 2.0193817261528513,
+      "bulk_op": 0.1909601099984437,
+      "dirichlet_max": 0.0,
+      "neumann_max": 0.09516258196404048,
+      "mean_curvature_max": 0.42342379016748843,
+      "hessian_epsilon": 0.19096010999844393,
+      "c": 1.0096908630764256,
+      "actual_radial_deviation": 0.1147687696862868,
+      "proven_bound": 0.3472324498553314
+    },
+    {
+      "shape": 0.2,
+      "axes": [
+        1.2214027581601699,
+        0.9048374180359595,
+        0.9048374180359595
+      ],
+      "volume": 4.1887902047863905,
+      "scale_L": 1.0,
+      "lambda_bulk": 2.075417041570653,
+      "bulk_op": 0.36738847474968717,
+      "dirichlet_max": 0.0,
+      "neumann_max": 0.18126924692201807,
+      "mean_curvature_max": 0.9082323537118882,
+      "hessian_epsilon": 0.36738847474968717,
+      "c": 1.0377085207853265,
+      "actual_radial_deviation": 0.2577410169583043,
+      "proven_bound": 0.7985848959205051
+    },
+    {
+      "shape": 0.4,
+      "axes": [
+        1.4918246976412703,
+        0.8187307530779818,
+        0.8187307530779818
+      ],
+      "volume": 4.1887902047863905,
+      "scale_L": 1.0,
+      "lambda_bulk": 2.2886522395998417,
+      "bulk_op": 0.6949971556826995,
+      "dirichlet_max": 0.0,
+      "neumann_max": 0.3296799539643608,
+      "mean_curvature_max": 2.162429617385095,
+      "hessian_epsilon": 0.6949971556826993,
+      "c": 1.1443261197999208,
+      "actual_radial_deviation": 0.6179479393489362,
+      "proven_bound": 2.085380401051331
+    }
+  ],
+  "negative_controls": {
+    "moment_null_coefficients": [
+      "5/21",
+      "-10/9",
+      "1"
+    ],
+    "moment_null_radial_moments": [
+      "0",
+      "0"
+    ],
+    "moment_null_boundary": "8/63",
+    "correct_bulk_shifted_lapse_dirichlet": 0.2,
+    "scaled_lapse_neumann_defect": 0.1,
+    "nariai": {
+      "dimension": 3,
+      "r0": 1.0,
+      "k": 1.0,
+      "lambda_value": 0.0,
+      "scalar_curvature": 2.0,
+      "boundary_components": 2,
+      "residual": 0.0,
+      "outward_derivatives": [
+        -1.0,
+        -1.0
+      ]
+    }
+  }
+}

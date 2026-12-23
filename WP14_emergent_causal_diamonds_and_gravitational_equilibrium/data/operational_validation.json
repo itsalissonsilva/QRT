@@ -1,0 +1,1981 @@
+{
+  "count": 395,
+  "all_passed": true,
+  "checks": {
+    "QCA_unitarity": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-10": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-9": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_-1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_9": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_neighbors_10": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_1_-1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_1_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_2_-2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_2_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_2_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_3_-3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_3_-1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_3_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_3_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_4_-4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_4_-2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_4_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_4_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_4_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_5_-5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_5_-3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_5_-1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_5_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_5_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_5_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_6_-6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_6_-4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_6_-2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_6_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_6_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_6_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_6_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_-7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_-5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_-3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_-1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_7_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_-8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_-6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_-4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_-2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_controlled_route_8_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "measured_reachability_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_reflexive_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_antisymmetric_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_transitive_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "product_order_grid_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "interval_count_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "central_free_CAR_timeslice_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_2_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_2_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_2_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_2_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_2_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_reflexive_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_antisymmetric_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_transitive_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "product_order_grid_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "interval_count_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "central_free_CAR_timeslice_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_4_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_reflexive_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_antisymmetric_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_transitive_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "product_order_grid_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "interval_count_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "central_free_CAR_timeslice_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_9": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_10": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_11": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_6_12": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_reflexive_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_antisymmetric_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_transitive_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "product_order_grid_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "interval_count_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "central_free_CAR_timeslice_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_9": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_10": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_11": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_12": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_13": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_14": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_15": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_8_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_reflexive_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "order_antisymmetric_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "product_order_grid_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "interval_count_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "central_free_CAR_timeslice_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_9": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_10": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_11": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_12": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_13": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_14": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_15": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_17": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_18": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_19": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_20": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_21": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_22": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_23": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_24": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_25": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_26": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_27": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_28": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_29": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_30": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_31": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "level_maximal_antichain_16_32": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "nested_intervals": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "inverse_circuit_net_cross_influence": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "intervention_breaks_inverse_cancellation": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Bell_correlation_without_signal": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "operator_system_nonclosure_positive": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Bessel_exterior_bound_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Bessel_exterior_bound_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Bessel_exterior_bound_32": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Bessel_exterior_bound_64": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "service_target_events_-6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "service_target_events_-4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "service_target_events_-2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "service_target_events_0": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "service_target_events_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "service_target_events_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_0_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_0_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_0_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_0_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_0_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_0_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_1_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_1_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_1_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_1_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_1_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_2_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_2_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_2_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_2_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_3_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_3_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_3_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_4_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_4_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "causal_spectral_pair_5_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_8": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_9": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_10": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_11": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_12": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_13": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_14": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_15": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_16": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_17": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_18": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_19": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_20": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_21": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_22": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_23": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_24": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_25": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_26": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_27": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_28": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_29": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_30": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_31": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_32": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_33": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_34": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_35": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_36": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_37": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_38": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_39": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_40": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_41": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_42": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_43": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_44": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_45": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_46": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_47": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_48": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_49": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_50": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_51": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_52": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_53": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_54": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_55": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_56": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_57": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_58": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_59": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_60": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_61": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_62": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_63": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_64": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_65": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_66": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_67": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_68": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_69": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_70": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_71": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_72": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_73": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_74": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_75": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_76": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_77": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_78": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_79": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_80": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_81": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_82": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_83": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_84": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_85": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_86": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_87": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_88": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_89": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_90": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_91": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_92": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_93": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_94": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_95": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_96": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_97": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_98": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_99": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_100": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_101": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_102": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_103": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_104": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_105": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_106": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_107": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_108": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_109": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_110": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_111": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_112": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_113": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_114": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_115": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_116": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_117": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_118": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_119": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_120": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_121": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_122": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_123": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_124": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_125": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_126": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "spectral_all_subset_127": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_0_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_0_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_0_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_0_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_0_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_1_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_1_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_1_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_1_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_2_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_2_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_2_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_3_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_3_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_0_5_4_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_1_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_1_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_1_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_1_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_1_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_2_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_2_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_2_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_2_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_3_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_3_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_3_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_4_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_4_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_1_6_5_6": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_2_4_2_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_2_4_2_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "scale_overlap_2_4_3_4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "positive_scale_triple_cocycle": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "heterogeneous_cost_failure_nonzero": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_2_2": {
+      "residual": 1.5700924586837752e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_2_2": {
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_2_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_2_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_2_4": {
+      "residual": 1.5700924586837752e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_2_4": {
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_2_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_2_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_3_2": {
+      "residual": 1.9229626863835638e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_3_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_3_3": {
+      "residual": 1.9229626863835638e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_3_3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_3_4": {
+      "residual": 1.9229626863835638e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_3_4": {
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_filter_3_5": {
+      "residual": 1.9229626863835638e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "section_GHZ_probability_3_5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    }
+  }
+}

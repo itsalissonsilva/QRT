@@ -1,0 +1,23 @@
+# WP14 research log
+
+Date: 2026-11-28, user timezone America/Sao_Paulo. This records decisions and evidence, not invented wall-clock milestones.
+
+1. Read the complete attached WP14 mandate and preserved an unchanged request copy. Recovered WP13's established results and unresolved localization/equilibrium boundaries; consulted the foundations manuscript's explicit operational and continuum assumptions.
+2. Chose an exact two-chirality shift process to avoid using thresholded Hamiltonian tails as exact causal boundaries. Delegated operational/spectral, modular, and equilibrium analysis as independent workstreams in the same model.
+3. Derived parity-resolved reachability. Rejected silently merging checkerboard components or adding unpriced one-tick storage. Identified the actual central section by characteristic mode coverage, not just maximal-antichain status.
+4. Found the decisive reference-state obstruction: the naive full-chain half-band state becomes a product state on the selected component. Adopted and explicitly labelled a component-product chiral reference. Kept the failed state as a required same-dynamics control.
+5. Connected the source layer to actual predecessor-event Bell preparation and QCA crossings. Kept successful-branch ordinary restriction, initial product auxiliary resources, probability records and capacity limits separate from the modular reference.
+6. Proved strong microscopic covariance scaling with cell averages, then actual regional modular-action scaling using bounded endpoint-sensitive functional calculus. Constructed the shared particle–hole representation and specified the physical cyclic subspace.
+7. Verified primary Fermi-net modular covariance and twisted duality only after identifying the limiting net. Restricted the localization claim to the proven twisted field equality and its global-charge fixed point. Left the stronger observable-only ordinary-relative-commutant claim open.
+8. Computed actual regional matrix logarithms at high precision and measured whole-flow, bilinear and half-side localization errors. Retained coarse errors, wrong signs, altered/thermal states and disconnected-region transfers.
+9. Derived the arbitrary-domain geometric response characterization, flat ball classification including holes, explicit conditional quantitative estimate, and normalized static-cylinder counterexample. An independent review caught the need to state \(n\ge2\) already in the response characterization; this was corrected.
+10. Derived the signed nested interior-curvature identity, implemented partial-edge restrictions, and showed why algebra nesting cannot calibrate radius. Used synthetic edge measures solely to check integration, with no fictitious Regge realization.
+11. Linearized actual process/translated-modular compatibility, computed its kernel, and verified nonlinear positive preparation paths. Entropy changes while geometry stays fixed. Examined frozen flows, frame transport, central gluing and null Markov identities without inserting an area term.
+12. Audited conditional gravitational normalization, small-ball error scaling, rich-family requirements and the WP11 induced-coupling boundary. No new determinant, fitted \(\eta\), gravitational action or nonequilibrium extension was added.
+13. Integrated reports A–I, all thirty answers, the ten gates, source/dependency/control ledgers and the focused manuscript. The diagnostic figure was rendered and visually inspected for legible labels and correct scope separation.
+14. Ran all six calculation/figure programs successfully. The first structural audit misread mathematical application notation as Markdown links; its parser was corrected to exclude math spans/blocks, then the audit passed all 41 checks. The generated validation/run/preservation records report the final outcome. All 56 recorded files in WP12 and all 56 in WP13 matched their saved hashes.
+15. Independent modular review requested an explicit quasifree KMS/uniqueness bridge between the limiting one-particle flow and the actual state modular group. It was added to C and the manuscript with primary-source verification. A final review also qualified the sharp regional stress-tensor expression in the type-III limit; it is not asserted to be a local affiliated self-adjoint charge or a limiting regional density matrix.
+
+## Review boundaries
+
+Independent agents reviewed the geometric signs, quantitative estimate, curved counterexample and gravitational normalization, and the common-model modular proof. Automated audits check artifacts, links, numerical identities and preservation; they are not formal theorem verification. No external peer review, journal contact or priority certification is implied.

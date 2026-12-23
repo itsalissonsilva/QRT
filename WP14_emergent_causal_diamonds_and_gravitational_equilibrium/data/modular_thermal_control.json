@@ -1,0 +1,20 @@
+[
+  {
+    "n": 16,
+    "beta": 0.3,
+    "t": 0.12,
+    "hamiltonian_branch": "epsilon(k)=-k/h; nonlocal continuous-time interpolation of the same shift",
+    "thermal_modular_flow_relative_error": 0.02704903996043925,
+    "thermal_vs_vacuum_target_difference": 0.9202424595328123,
+    "minimum_covariance_gap": "0.0000333073326020603358471799494588"
+  },
+  {
+    "n": 32,
+    "beta": 0.3,
+    "t": 0.12,
+    "hamiltonian_branch": "epsilon(k)=-k/h; nonlocal continuous-time interpolation of the same shift",
+    "thermal_modular_flow_relative_error": 0.007712140153649004,
+    "thermal_vs_vacuum_target_difference": 0.9307279422281566,
+    "minimum_covariance_gap": "2.97373203821796814460756044354e-10"
+  }
+]

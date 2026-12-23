@@ -1,0 +1,58 @@
+{
+  "nesting_and_frames": {
+    "nesting_generator_intertwining_defect": 4.512077349974154,
+    "nesting_unitary_intertwining_defect": 1.0163257919358484,
+    "nesting_cross_block_generator": 4.378882926814911,
+    "transported_regional_covariance_error": 1.2312873708212255e-15,
+    "transported_regional_entropy_change": 0.0,
+    "transported_regional_tangent_norm": 4.1219026029258455e-17,
+    "transported_process_state_error": 4.387932178879546e-15,
+    "interpretation": "Outer common-unitary diagram equivalence preserves abstract localization but is not a change of measured geometry at fixed ports."
+  },
+  "full_modular_and_centre": {
+    "full_modular_annihilation": 0.0,
+    "fixed_full_generator_tangent_expectation": 0.0,
+    "regional_entropy_derivative": 0.04054651081081642,
+    "complement_entropy_derivative": 0.04054651081081642,
+    "centre_weight_reference": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "centre_weight_direction": [
+      1.0,
+      -1.0
+    ],
+    "central_flow_change": 1.7554167342883506e-16,
+    "charge_gluing_residual": 0.0,
+    "centre_entropy_derivative": 0.6931471805599454,
+    "edge_entropy_derivative": -0.4054651081081645,
+    "total_centre_edge_derivative": 0.2876820724517808,
+    "supplied_edge_dimensions": [
+      2,
+      3
+    ],
+    "interpretation": "Matching charges and all sector-preserving modular/embedding relations leave p free; no spectral area is identified with log d."
+  },
+  "markov": {
+    "reference_entropies": [
+      1.2396912176574677,
+      1.1372661178478278,
+      0.6730116670092565,
+      1.7039456684960395
+    ],
+    "entropy_derivatives": [
+      0.29500322965558823,
+      0.7533938017778573,
+      0.40546510816086284,
+      0.6429319232781339
+    ],
+    "conditional_mutual_information": -4.440892098500626e-16,
+    "modular_operator_identity_error": 6.753223014464259e-16,
+    "entropy_derivative_combination": -5.551115123125783e-12,
+    "domain_t_interval": [
+      -0.4,
+      0.6
+    ],
+    "interpretation": "A Markov modular identity controls an entropy combination, not each regional entropy."
+  }
+}

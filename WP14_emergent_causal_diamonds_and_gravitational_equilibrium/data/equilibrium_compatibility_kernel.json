@@ -1,0 +1,242 @@
+{
+  "model": "Two flavors, each with R/L chiral coarse checkerboard wires; fixed antiperiodic regulator and ports.",
+  "vacuum_paths": [
+    {
+      "coarse_sites": 6,
+      "region_coarse_sites": 3,
+      "flavors": 2,
+      "vacuum_projector_error": 1.2592465450546686e-15,
+      "regional_covariance_gap": 0.02859547920896799,
+      "entropy_derivative": 13.295471789658263,
+      "positive_spectral_formula": 13.295471789658277,
+      "right_derivative_fd": 13.295471795515823,
+      "number_derivative": 0.0,
+      "physical_branch_energy_derivative": 18.84955592153877,
+      "physical_global_epsilon_domain": [
+        0.0,
+        2.0
+      ],
+      "compatibility_along_path": [
+        {
+          "epsilon": 0.0,
+          "process_covariance": 1.5900152542930736e-15,
+          "regional_generator_covariance": 2.1816465714193606e-14,
+          "regional_unitary_covariance": 9.69699652659426e-15
+        },
+        {
+          "epsilon": 0.001,
+          "process_covariance": 1.5891076183887044e-15,
+          "regional_generator_covariance": 3.030607601073005e-14,
+          "regional_unitary_covariance": 1.3052595975017562e-14
+        },
+        {
+          "epsilon": 0.08,
+          "process_covariance": 1.5186942816454732e-15,
+          "regional_generator_covariance": 1.2082028808943403e-14,
+          "regional_unitary_covariance": 5.186574019050813e-15
+        },
+        {
+          "epsilon": 0.3,
+          "process_covariance": 1.1012092225676465e-15,
+          "regional_generator_covariance": 5.6367715858824656e-15,
+          "regional_unitary_covariance": 2.2867727664075505e-15
+        }
+      ],
+      "geometry_response": 0.0,
+      "domain": "At epsilon=0 this is a one-sided physical tangent cone; negative epsilon is forbidden."
+    },
+    {
+      "coarse_sites": 8,
+      "region_coarse_sites": 4,
+      "flavors": 2,
+      "vacuum_projector_error": 1.7790061074803045e-15,
+      "regional_covariance_gap": 0.004277569313094531,
+      "entropy_derivative": 25.056746352190963,
+      "positive_spectral_formula": 25.056746352190963,
+      "right_derivative_fd": 25.056746338680824,
+      "number_derivative": 2.220446049250313e-16,
+      "physical_branch_energy_derivative": 25.132741228718338,
+      "physical_global_epsilon_domain": [
+        0.0,
+        2.0
+      ],
+      "compatibility_along_path": [
+        {
+          "epsilon": 0.0,
+          "process_covariance": 4.182774901586769e-15,
+          "regional_generator_covariance": 2.977447372903614e-13,
+          "regional_unitary_covariance": 1.280548095269549e-13
+        },
+        {
+          "epsilon": 0.001,
+          "process_covariance": 4.180275273215215e-15,
+          "regional_generator_covariance": 2.0002589411128033e-13,
+          "regional_unitary_covariance": 8.540234033536487e-14
+        },
+        {
+          "epsilon": 0.08,
+          "process_covariance": 3.863665561466327e-15,
+          "regional_generator_covariance": 2.957149308877579e-14,
+          "regional_unitary_covariance": 1.2436702271702718e-14
+        },
+        {
+          "epsilon": 0.3,
+          "process_covariance": 2.862399487978135e-15,
+          "regional_generator_covariance": 8.543543709992411e-15,
+          "regional_unitary_covariance": 3.657488514701989e-15
+        }
+      ],
+      "geometry_response": 0.0,
+      "domain": "At epsilon=0 this is a one-sided physical tangent cone; negative epsilon is forbidden."
+    },
+    {
+      "coarse_sites": 10,
+      "region_coarse_sites": 5,
+      "flavors": 2,
+      "vacuum_projector_error": 2.1030417255836447e-15,
+      "regional_covariance_gap": 0.0005575918086333509,
+      "entropy_derivative": 40.26170033544386,
+      "positive_spectral_formula": 40.26170033544373,
+      "right_derivative_fd": 40.26169925319678,
+      "number_derivative": 4.440892098500626e-16,
+      "physical_branch_energy_derivative": 31.41592653589793,
+      "physical_global_epsilon_domain": [
+        0.0,
+        2.0
+      ],
+      "compatibility_along_path": [
+        {
+          "epsilon": 0.0,
+          "process_covariance": 4.176435097034689e-15,
+          "regional_generator_covariance": 1.4362696169075245e-12,
+          "regional_unitary_covariance": 6.168735249824347e-13
+        },
+        {
+          "epsilon": 0.001,
+          "process_covariance": 4.173307507476843e-15,
+          "regional_generator_covariance": 6.309526528825273e-13,
+          "regional_unitary_covariance": 2.709546428309995e-13
+        },
+        {
+          "epsilon": 0.08,
+          "process_covariance": 3.795627886247742e-15,
+          "regional_generator_covariance": 2.8288340795544057e-14,
+          "regional_unitary_covariance": 1.2037769176407345e-14
+        },
+        {
+          "epsilon": 0.3,
+          "process_covariance": 2.938071984939868e-15,
+          "regional_generator_covariance": 1.074073192561451e-14,
+          "regional_unitary_covariance": 4.475436870508229e-15
+        }
+      ],
+      "geometry_response": 0.0,
+      "domain": "At epsilon=0 this is a one-sided physical tangent cone; negative epsilon is forbidden."
+    }
+  ],
+  "regular_kernel_tests": [
+    {
+      "coarse_sites": 6,
+      "region_coarse_sites": 3,
+      "flavors": 2,
+      "one_particle_dimension": 24,
+      "declared_real_tangent_dimension": 144,
+      "epsilon_reference": 0.08,
+      "Jacobian_rank": 121,
+      "kernel_dimension": 23,
+      "expected_kernel_dimension": 23,
+      "smallest_nonzero_singular_value": 0.9999999999999979,
+      "largest_null_singular_value": 5.349744485861748e-15,
+      "entropy_covector_kernel_norm": 4.319003406940696,
+      "entropy_derivative": 4.319003406940691,
+      "entropy_derivative_fd": 4.319003407271538,
+      "number_derivative": -9.165434950266823e-16,
+      "physical_branch_energy_derivative": 7.255197456936872,
+      "exact_process_kernel_error": 2.7126724476569016e-15,
+      "Jacobian_annihilation_error": 3.2932486109425463e-14,
+      "Jacobian_finite_difference_relative_error": 8.943280927179104e-10,
+      "positive_global_interval": [
+        -0.13856406460550882,
+        3.3255375505322227
+      ],
+      "step": 1e-05,
+      "post_perturbation_compatibility": {
+        "process_covariance": 1.5186987075871976e-15,
+        "regional_generator_covariance": 1.5426182576854073e-14,
+        "regional_unitary_covariance": 6.490098570560817e-15
+      },
+      "volume_derivative": 0.0,
+      "spectral_geometry_response": 0.0,
+      "eta_dependence": "none: geometric derivative zero"
+    },
+    {
+      "coarse_sites": 8,
+      "region_coarse_sites": 4,
+      "flavors": 2,
+      "one_particle_dimension": 32,
+      "declared_real_tangent_dimension": 256,
+      "epsilon_reference": 0.08,
+      "Jacobian_rank": 225,
+      "kernel_dimension": 31,
+      "expected_kernel_dimension": 31,
+      "smallest_nonzero_singular_value": 0.7653668647301787,
+      "largest_null_singular_value": 1.5822828221120632e-14,
+      "entropy_covector_kernel_norm": 5.720711335837429,
+      "entropy_derivative": 5.720711335837423,
+      "entropy_derivative_fd": 5.720711336598682,
+      "number_derivative": 2.3966929630099477e-16,
+      "physical_branch_energy_derivative": 8.400741607096691,
+      "exact_process_kernel_error": 6.291779214443063e-15,
+      "Jacobian_annihilation_error": 1.2920210072580754e-13,
+      "Jacobian_finite_difference_relative_error": 1.4050192262689339e-09,
+      "positive_global_interval": [
+        -0.17798887198176905,
+        4.271732927562475
+      ],
+      "step": 1e-05,
+      "post_perturbation_compatibility": {
+        "process_covariance": 3.863681543801682e-15,
+        "regional_generator_covariance": 2.4433197922409836e-14,
+        "regional_unitary_covariance": 1.0474324850025364e-14
+      },
+      "volume_derivative": 0.0,
+      "spectral_geometry_response": 0.0,
+      "eta_dependence": "none: geometric derivative zero"
+    },
+    {
+      "coarse_sites": 10,
+      "region_coarse_sites": 5,
+      "flavors": 2,
+      "one_particle_dimension": 40,
+      "declared_real_tangent_dimension": 400,
+      "epsilon_reference": 0.08,
+      "Jacobian_rank": 361,
+      "kernel_dimension": 39,
+      "expected_kernel_dimension": 39,
+      "smallest_nonzero_singular_value": 0.6180339887498942,
+      "largest_null_singular_value": 1.7027471563001422e-14,
+      "entropy_covector_kernel_norm": 6.952325579364099,
+      "entropy_derivative": 6.952325579364096,
+      "entropy_derivative_fd": 6.9523255794123875,
+      "number_derivative": -4.943364167191129e-16,
+      "physical_branch_energy_derivative": 9.482948668504806,
+      "exact_process_kernel_error": 4.250380231099339e-15,
+      "Jacobian_annihilation_error": 1.5032454902999377e-13,
+      "Jacobian_finite_difference_relative_error": 1.7107708377847798e-09,
+      "positive_global_interval": [
+        -0.2095401402571368,
+        5.028963366171271
+      ],
+      "step": 1e-05,
+      "post_perturbation_compatibility": {
+        "process_covariance": 3.79563719843774e-15,
+        "regional_generator_covariance": 3.01985221226783e-14,
+        "regional_unitary_covariance": 1.2637147276307593e-14
+      },
+      "volume_derivative": 0.0,
+      "spectral_geometry_response": 0.0,
+      "eta_dependence": "none: geometric derivative zero"
+    }
+  ],
+  "constraint_scope": "Actual process stationarity and translated regional modular unitary covariance, with fixed mean number; not conformal/HSMI persistence."
+}

@@ -1,0 +1,6 @@
+n 16 max flow error 0.6118606435280867
+n 24 max flow error 0.43671121473399543
+n 32 max flow error 0.2917049334441205
+n 48 max flow error 0.19893388724280206
+n 64 max flow error 0.15037294537041973
+10 checks passed; data written.

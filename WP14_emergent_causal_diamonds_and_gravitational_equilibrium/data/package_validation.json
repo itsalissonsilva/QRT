@@ -1,0 +1,172 @@
+{
+  "all_passed": true,
+  "check_count": 41,
+  "checks": [
+    {
+      "name": "required:WP14A_operational_causal_intervals.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14B_spectral_geometry_of_operational_regions.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14C_operational_modular_localization.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14D_spectral_modular_geometric_rigidity.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14E_emergent_causal_diamond_generators.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14F_modularly_weighted_spectral_curvature.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14G_microscopic_gravitational_equilibrium.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14H_common_model_and_scaling_experiments.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14I_gravitational_implications_and_consistency.md",
+      "passed": true
+    },
+    {
+      "name": "required:WP14_final_synthesis.md",
+      "passed": true
+    },
+    {
+      "name": "required:README.md",
+      "passed": true
+    },
+    {
+      "name": "required:manuscript_operational_intervals_and_modular_limits.md",
+      "passed": true
+    },
+    {
+      "name": "required:ledgers/negative_controls.md",
+      "passed": true
+    },
+    {
+      "name": "required:ledgers/theorem_dependencies.md",
+      "passed": true
+    },
+    {
+      "name": "required:ledgers/literature_verification.md",
+      "passed": true
+    },
+    {
+      "name": "required:logs/research_log.md",
+      "passed": true
+    },
+    {
+      "name": "operational assertions",
+      "passed": true
+    },
+    {
+      "name": "modular assertions",
+      "passed": true
+    },
+    {
+      "name": "reported flow trend",
+      "passed": true
+    },
+    {
+      "name": "reported allowed localization trend",
+      "passed": true
+    },
+    {
+      "name": "equilibrium kernel dimensions",
+      "passed": true
+    },
+    {
+      "name": "equilibrium counterexample entropy",
+      "passed": true
+    },
+    {
+      "name": "integrable kernel Jacobian",
+      "passed": true
+    },
+    {
+      "name": "geometry checks",
+      "passed": true
+    },
+    {
+      "name": "rigidity bound:0.0",
+      "passed": true
+    },
+    {
+      "name": "rigidity bound:0.01",
+      "passed": true
+    },
+    {
+      "name": "rigidity bound:0.03",
+      "passed": true
+    },
+    {
+      "name": "rigidity bound:0.06",
+      "passed": true
+    },
+    {
+      "name": "rigidity bound:0.1",
+      "passed": true
+    },
+    {
+      "name": "rigidity bound:0.2",
+      "passed": true
+    },
+    {
+      "name": "rigidity bound:0.4",
+      "passed": true
+    },
+    {
+      "name": "signed layer cake",
+      "passed": true
+    },
+    {
+      "name": "boundary contamination detected",
+      "passed": true
+    },
+    {
+      "name": "all 22 required controls",
+      "passed": true
+    },
+    {
+      "name": "all 30 questions",
+      "passed": true
+    },
+    {
+      "name": "run manifest",
+      "passed": true
+    },
+    {
+      "name": "figure:png",
+      "passed": true
+    },
+    {
+      "name": "figure:pdf",
+      "passed": true
+    },
+    {
+      "name": "local links",
+      "passed": true
+    },
+    {
+      "name": "preserved:WP12_spectral_symplectic_regge_entanglement_equilibrium",
+      "passed": true
+    },
+    {
+      "name": "preserved:WP13_spectral_modular_gravitational_equilibrium",
+      "passed": true
+    }
+  ],
+  "broken_links": [],
+  "scope": "Structural and numerical audit; proofs reviewed by independent agents, not formally verified."
+}

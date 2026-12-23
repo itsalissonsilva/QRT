@@ -1,0 +1,16 @@
+[
+  {
+    "package": "WP12_spectral_symplectic_regge_entanglement_equilibrium",
+    "manifest_found": true,
+    "files_checked": 56,
+    "mismatches": [],
+    "all_unchanged": true
+  },
+  {
+    "package": "WP13_spectral_modular_gravitational_equilibrium",
+    "manifest_found": true,
+    "files_checked": 56,
+    "mismatches": [],
+    "all_unchanged": true
+  }
+]

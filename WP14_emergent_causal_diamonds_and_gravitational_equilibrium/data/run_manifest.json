@@ -1,0 +1,44 @@
+{
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "programs": [
+    {
+      "program": "operational_intervals.py",
+      "returncode": 0,
+      "seconds": 3.756514900000184
+    },
+    {
+      "program": "microscopic_modular_scaling.py",
+      "returncode": 0,
+      "seconds": 41.043058400005975
+    },
+    {
+      "program": "modular_compatibility_constraints.py",
+      "returncode": 0,
+      "seconds": 3.805599799998163
+    },
+    {
+      "program": "geometric_rigidity.py",
+      "returncode": 0,
+      "seconds": 2.6445364999963203
+    },
+    {
+      "program": "nested_curvature.py",
+      "returncode": 0,
+      "seconds": 2.8989852000013343
+    },
+    {
+      "program": "make_figures.py",
+      "returncode": 0,
+      "seconds": 5.121868099995481
+    }
+  ],
+  "all_passed": true
+}

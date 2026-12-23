@@ -1,0 +1,38 @@
+[
+  {
+    "full_grid_n": 32,
+    "selected_modes": 26,
+    "region": [
+      [
+        0.0,
+        0.4
+      ],
+      [
+        0.6,
+        1.0
+      ]
+    ],
+    "modular_time": 0.15,
+    "initial_right_norm": 0.0,
+    "evolved_right_fraction": 0.11406145079175849,
+    "interpretation": "Actual two-interval covariance: component-local scalar flow cannot produce this transfer."
+  },
+  {
+    "full_grid_n": 64,
+    "selected_modes": 52,
+    "region": [
+      [
+        0.0,
+        0.4
+      ],
+      [
+        0.6,
+        1.0
+      ]
+    ],
+    "modular_time": 0.15,
+    "initial_right_norm": 0.0,
+    "evolved_right_fraction": 0.12533644263453272,
+    "interpretation": "Actual two-interval covariance: component-local scalar flow cannot produce this transfer."
+  }
+]
