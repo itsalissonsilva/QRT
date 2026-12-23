@@ -1,0 +1,50 @@
+{
+  "numerical_entries": 9889,
+  "records": [
+    {
+      "job": "current",
+      "numbers": 6646,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "clocks",
+      "numbers": 398,
+      "max_absolute_difference": 0
+    },
+    {
+      "job": "release",
+      "numbers": 584,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "medium/orbital",
+      "numbers": 799,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "interferometry/tomography",
+      "numbers": 125,
+      "max_absolute_difference": 0
+    },
+    {
+      "job": "interferometry/parity",
+      "numbers": 986,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "partner/charging",
+      "numbers": 39,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "partner/return_transfer",
+      "numbers": 36,
+      "max_absolute_difference": 1.1893819262809302e-12
+    },
+    {
+      "job": "partner/vacuum_cone",
+      "numbers": 276,
+      "max_absolute_difference": 0
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "U": 1.43,
+  "filling": 2,
+  "echo_time": 2.196917939573282,
+  "many_body_gap": 1.233866574492788,
+  "release_frequency_support": [
+    -2.103168304041183,
+    -1.358808707838263,
+    -0.6731683040411832,
+    -0.1249421333454741,
+    0.07119129216173692,
+    0.7269191452249196,
+    1.3050578666545258,
+    2.1569191452249195
+  ],
+  "covariance_change": 0.15298766384235413,
+  "isometry_change": 0.17663410804822524,
+  "positive_factor_change": 0.13450525506845892,
+  "post_pulse_covariance_idempotency_error": 0.0014425395813003339,
+  "vacuum_occupations": [
+    0.7357133708770986,
+    0.8950410393306059
+  ],
+  "vacuum_scores": [
+    2.171718911758954,
+    2.7127563149746385
+  ],
+  "tangent_step": 1e-05,
+  "completion_from_entropy": -1.7964277434279194,
+  "completion_from_echo": -1.7964277433313984,
+  "local_matched_contact_error": 1.2412670766236366e-16,
+  "inactive_signal": 0.0,
+  "echo_error": 2.74152176864806e-16,
+  "moment_change_error": 4.415500768285511e-16,
+  "delays": [
+    {
+      "delay": 0.17,
+      "full_matrix_error": 1.5597532471040569e-15,
+      "response_change_norm": 0.08587575362450982
+    },
+    {
+      "delay": 0.91,
+      "full_matrix_error": 1.4756533101041817e-15,
+      "response_change_norm": 0.42898863029978607
+    },
+    {
+      "delay": 2.196917939573282,
+      "full_matrix_error": 1.817102761240015e-15,
+      "response_change_norm": 0.7082482860960755
+    },
+    {
+      "delay": 3.1196234741940603,
+      "full_matrix_error": 2.091682350325805e-15,
+      "response_change_norm": 0.5596259332653062
+    }
+  ]
+}

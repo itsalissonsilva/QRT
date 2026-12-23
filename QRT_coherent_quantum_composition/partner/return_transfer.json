@@ -1,0 +1,58 @@
+{
+  "reference_occupations": [
+    0.24,
+    0.5,
+    0.77
+  ],
+  "normalized_reference_return": [
+    0.18239999999999995,
+    0.2500000000000005,
+    0.17710000000000015
+  ],
+  "reference_scores": [
+    2.2166913652661258,
+    2.0,
+    2.237613344304693
+  ],
+  "records": [
+    {
+      "step": 0.002,
+      "completion": 0.7445928084450215,
+      "from_return": 0.7445904723761999,
+      "component_probability_slopes": [
+        -0.2564376247176786,
+        3.12320794226828e-08,
+        -0.07872113689689347
+      ],
+      "partner_rotation": 0.48872710797154817,
+      "outside_Slater_manifold": 3.312582852766852e-08,
+      "tomography_error": 1.8214596497960435e-17
+    },
+    {
+      "step": 0.0005,
+      "completion": 0.7445957054708074,
+      "from_return": 0.744595559465971,
+      "component_probability_slopes": [
+        -0.25643949766068763,
+        1.9520496330471815e-09,
+        -0.07872152873988902
+      ],
+      "partner_rotation": 0.4887265742697316,
+      "outside_Slater_manifold": 2.0740436529020084e-09,
+      "tomography_error": 1.647987302188031e-17
+    },
+    {
+      "step": 0.000125,
+      "completion": 0.7445958865357483,
+      "from_return": 0.744595877405432,
+      "component_probability_slopes": [
+        -0.2564396147187731,
+        1.226796442210798e-10,
+        -0.07872155322985463
+      ],
+      "partner_rotation": 0.48872654091366446,
+      "outside_Slater_manifold": 1.296849854454822e-10,
+      "tomography_error": 1.908277697018016e-17
+    }
+  ]
+}
