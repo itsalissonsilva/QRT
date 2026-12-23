@@ -1,0 +1,10 @@
+{
+  "cnot_chi_target_from_control": 0.6666666666666665,
+  "cnot_chi_control_from_target": 0.6666666666666665,
+  "cnot_mixed_background_signal_target_from_control": 5.551438547932556e-16,
+  "cnot_product_background_signal_target_from_control": 0.8541833383806974,
+  "cnot_mixed_background_signal_control_from_target": 6.106428002685372e-16,
+  "cnot_product_background_signal_control_from_target": 0.8679916442707512,
+  "note": "CNOT: chi = 2/3 in both directions. With every other input maximally mixed the marginal test reports zero signalling in both directions; pure product backgrounds expose it (random-trial values are lower bounds on the worst-case signalling, which equals 1).",
+  "formula_check_max_error": 4.440892098500626e-16
+}

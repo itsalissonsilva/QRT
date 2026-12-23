@@ -1,0 +1,523 @@
+{
+  "parameters": {
+    "n_qubits": 4,
+    "smoothing_s": 0.02,
+    "restarts": 4,
+    "iters": 500,
+    "seed": 7101,
+    "layout": "open chain, one brickwork step: Haar gates on (0,1),(2,3), then (1,2)",
+    "zero_threshold": 1e-06,
+    "score": "sum_U sum_{i!=j} sqrt(chi_ji + s^2)"
+  },
+  "true_interfaces": {
+    "U1": {
+      "total_chi": 4.754271864524279,
+      "zero_pairs": 4,
+      "score": 6.120078695310674
+    },
+    "U2": {
+      "total_chi": 5.476276753373762,
+      "zero_pairs": 4,
+      "score": 6.6695760591985245
+    },
+    "U3": {
+      "total_chi": 5.911923696704067,
+      "zero_pairs": 4,
+      "score": 6.948869775295774
+    },
+    "U4": {
+      "total_chi": 5.709255675590265,
+      "zero_pairs": 4,
+      "score": 6.705035480650746
+    },
+    "U5": {
+      "total_chi": 4.622067681107032,
+      "zero_pairs": 4,
+      "score": 6.109541677481976
+    },
+    "heldout_dynamics_U5": {
+      "total_chi": 4.622067681107032,
+      "zero_pairs": 4,
+      "score": 6.109541677481976
+    },
+    "heldout_time_U1sq": {
+      "total_chi": 6.6617203678138734,
+      "zero_pairs": 0,
+      "score": 8.784798500865275
+    }
+  },
+  "gauge_commutant_of_U1": {
+    "U1": {
+      "total_chi": 4.754271864524274,
+      "zero_pairs": 4,
+      "score": 6.120078695310623
+    },
+    "U2": {
+      "total_chi": 9.119719690355872,
+      "zero_pairs": 0,
+      "score": 10.463369178064065
+    },
+    "heldout_dynamics_U5": {
+      "total_chi": 9.023895552015349,
+      "zero_pairs": 0,
+      "score": 10.40793920177346
+    },
+    "commutator_norm_W_U1": 4.9148789360479505e-15,
+    "chi_matrix_difference_U1": 4.440892098500626e-16,
+    "product_preparation_marginal_difference": 3.3283575981343372e-15,
+    "interface_distance_to_true": 0.9998350607524945
+  },
+  "family_m1": {
+    "true_score": 6.120078695310579,
+    "near_truth_start": {
+      "final_score": 1.123562940224026,
+      "iterations": 500,
+      "interface_distance_to_true": 0.9975951906612593,
+      "heldout": {
+        "heldout_dynamics_U5": {
+          "total_chi": 8.79627849378442,
+          "zero_pairs": 0,
+          "score": 10.275831991147072
+        },
+        "heldout_time_U1sq": {
+          "total_chi": 0.4616364019712844,
+          "zero_pairs": 0,
+          "score": 2.1663084961045427
+        }
+      }
+    },
+    "random_starts": [
+      {
+        "final_score": 1.0155179770169276,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9993485136753978,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.864535643932344,
+            "zero_pairs": 0,
+            "score": 10.314749598238391
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 0.3850440690529109,
+            "zero_pairs": 0,
+            "score": 1.9642855899587417
+          }
+        }
+      },
+      {
+        "final_score": 1.4686186718049463,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9997518043571931,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.902547923750362,
+            "zero_pairs": 0,
+            "score": 10.337420624301998
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 0.774919720590833,
+            "zero_pairs": 0,
+            "score": 2.8261616444637774
+          }
+        }
+      },
+      {
+        "final_score": 0.9026687887335987,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9989523882809421,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.936566942925374,
+            "zero_pairs": 0,
+            "score": 10.356833358094729
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 0.27217446617787167,
+            "zero_pairs": 0,
+            "score": 1.7390400066604093
+          }
+        }
+      },
+      {
+        "final_score": 1.1098598164511566,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9999418407010812,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.03024432409608,
+            "zero_pairs": 0,
+            "score": 10.411768426053918
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 0.4250852326390553,
+            "zero_pairs": 0,
+            "score": 2.144616217109318
+          }
+        }
+      }
+    ],
+    "best_random_score": 0.9026687887335987,
+    "physical_interfaces_beat_all_found_minima": false
+  },
+  "family_m2": {
+    "true_score": 12.789654754509005,
+    "near_truth_start": {
+      "final_score": 12.356023800363008,
+      "iterations": 500,
+      "interface_distance_to_true": 0.8037901622392309,
+      "heldout": {
+        "heldout_dynamics_U5": {
+          "total_chi": 6.412247823999577,
+          "zero_pairs": 0,
+          "score": 8.627992777700825
+        },
+        "heldout_time_U1sq": {
+          "total_chi": 5.537821057388535,
+          "zero_pairs": 0,
+          "score": 7.878757477632201
+        }
+      }
+    },
+    "random_starts": [
+      {
+        "final_score": 12.25190052328328,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9994506076782341,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.98634062898999,
+            "zero_pairs": 0,
+            "score": 10.386442916356991
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 9.02994007813361,
+            "zero_pairs": 0,
+            "score": 10.410802972243495
+          }
+        }
+      },
+      {
+        "final_score": 11.670286011976241,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9996791103417958,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.105276946898108,
+            "zero_pairs": 0,
+            "score": 10.454897536099725
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 8.96248775072391,
+            "zero_pairs": 0,
+            "score": 10.37231597135258
+          }
+        }
+      },
+      {
+        "final_score": 11.673619811135248,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9993881075557739,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.889803488275524,
+            "zero_pairs": 0,
+            "score": 10.33010517495646
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 0.7137448970058377,
+            "zero_pairs": 0,
+            "score": 2.5712021535670315
+          }
+        }
+      },
+      {
+        "final_score": 11.952535224910028,
+        "iterations": 500,
+        "interface_distance_to_true": 0.999760324236694,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.922314278056781,
+            "zero_pairs": 0,
+            "score": 10.348573417500901
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 1.1233996428773714,
+            "zero_pairs": 0,
+            "score": 3.2362324765495187
+          }
+        }
+      }
+    ],
+    "best_random_score": 11.670286011976241,
+    "physical_interfaces_beat_all_found_minima": false
+  },
+  "family_m3": {
+    "true_score": 19.73852452980472,
+    "near_truth_start": {
+      "final_score": 19.706946299162457,
+      "iterations": 409,
+      "interface_distance_to_true": 0.021384740277876742,
+      "heldout": {
+        "heldout_dynamics_U5": {
+          "total_chi": 4.615615624887869,
+          "zero_pairs": 0,
+          "score": 6.1213348080225884
+        },
+        "heldout_time_U1sq": {
+          "total_chi": 6.613594163179156,
+          "zero_pairs": 0,
+          "score": 8.746457039317033
+        }
+      }
+    },
+    "random_starts": [
+      {
+        "final_score": 22.548257961103197,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9991396093945821,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.173390186712723,
+            "zero_pairs": 0,
+            "score": 10.493510805557793
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 8.909238471407955,
+            "zero_pairs": 0,
+            "score": 10.341787420009895
+          }
+        }
+      },
+      {
+        "final_score": 21.795782784963492,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9999723173057598,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.051489688936936,
+            "zero_pairs": 0,
+            "score": 10.42364249431881
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 9.13358737696905,
+            "zero_pairs": 0,
+            "score": 10.471256555202704
+          }
+        }
+      },
+      {
+        "final_score": 22.70510833454291,
+        "iterations": 500,
+        "interface_distance_to_true": 0.999656872660975,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.81607716903434,
+            "zero_pairs": 0,
+            "score": 10.286853664359539
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 9.185975682548555,
+            "zero_pairs": 0,
+            "score": 10.501059188797832
+          }
+        }
+      },
+      {
+        "final_score": 21.823382992398372,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9996363091925702,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.032160841208748,
+            "zero_pairs": 0,
+            "score": 10.41307904463566
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 0.6286203354604397,
+            "zero_pairs": 0,
+            "score": 2.632069007418635
+          }
+        }
+      }
+    ],
+    "best_random_score": 21.795782784963492,
+    "physical_interfaces_beat_all_found_minima": true
+  },
+  "family_m4": {
+    "true_score": 26.443560010455432,
+    "near_truth_start": {
+      "final_score": 26.41452735743343,
+      "iterations": 107,
+      "interface_distance_to_true": 0.018236967247199722,
+      "heldout": {
+        "heldout_dynamics_U5": {
+          "total_chi": 4.6155193674676855,
+          "zero_pairs": 0,
+          "score": 6.114967660337809
+        },
+        "heldout_time_U1sq": {
+          "total_chi": 6.62576145553551,
+          "zero_pairs": 0,
+          "score": 8.756537315884668
+        }
+      }
+    },
+    "random_starts": [
+      {
+        "final_score": 32.3619545826741,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9997992141197828,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.113763936715076,
+            "zero_pairs": 0,
+            "score": 10.459749610915063
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 0.8250376887362556,
+            "zero_pairs": 0,
+            "score": 3.1370902995878023
+          }
+        }
+      },
+      {
+        "final_score": 32.46696429559706,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9996860918634681,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.016971071468674,
+            "zero_pairs": 0,
+            "score": 10.40252007937882
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 9.134209854657357,
+            "zero_pairs": 0,
+            "score": 10.471161818423862
+          }
+        }
+      },
+      {
+        "final_score": 32.76239431096653,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9996184474743937,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 9.165005661709998,
+            "zero_pairs": 0,
+            "score": 10.488710576416713
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 9.013179001273514,
+            "zero_pairs": 0,
+            "score": 10.401325760703129
+          }
+        }
+      },
+      {
+        "final_score": 32.67361026723111,
+        "iterations": 500,
+        "interface_distance_to_true": 0.9998634684805483,
+        "heldout": {
+          "heldout_dynamics_U5": {
+            "total_chi": 8.975350093316772,
+            "zero_pairs": 0,
+            "score": 10.379680434507971
+          },
+          "heldout_time_U1sq": {
+            "total_chi": 9.161260549124112,
+            "zero_pairs": 0,
+            "score": 10.487101692092054
+          }
+        }
+      }
+    ],
+    "best_random_score": 32.3619545826741,
+    "physical_interfaces_beat_all_found_minima": true
+  },
+  "control_m1_spectrum_matched": {
+    "random_starts": [
+      {
+        "final_score": 1.6552132902102312,
+        "iterations": 500
+      },
+      {
+        "final_score": 2.4012737367009866,
+        "iterations": 500
+      },
+      {
+        "final_score": 1.881444846253514,
+        "iterations": 500
+      },
+      {
+        "final_score": 1.8212767887840675,
+        "iterations": 500
+      }
+    ],
+    "best_random_score": 1.6552132902102312
+  },
+  "control_m1_haar": {
+    "random_starts": [
+      {
+        "final_score": 2.5589699430566606,
+        "iterations": 500
+      },
+      {
+        "final_score": 2.2672232478069776,
+        "iterations": 500
+      },
+      {
+        "final_score": 1.5881529915102193,
+        "iterations": 500
+      },
+      {
+        "final_score": 2.297943861929998,
+        "iterations": 500
+      }
+    ],
+    "best_random_score": 1.5881529915102193
+  },
+  "control_m3_haar_family": {
+    "random_starts": [
+      {
+        "final_score": 22.214695387625543,
+        "iterations": 500
+      },
+      {
+        "final_score": 23.5318489098406,
+        "iterations": 500
+      },
+      {
+        "final_score": 21.45616829277938,
+        "iterations": 500
+      },
+      {
+        "final_score": 22.77294337186336,
+        "iterations": 500
+      }
+    ],
+    "best_random_score": 21.45616829277938
+  },
+  "robustness_m3": {
+    "eps": 0.001,
+    "perturbed_score": 19.712818195287667,
+    "interface_shift": 0.003157882416682657,
+    "heldout": {
+      "heldout_dynamics_U5": {
+        "total_chi": 4.616739862214177,
+        "zero_pairs": 0,
+        "score": 6.124150472716317
+      },
+      "heldout_time_U1sq": {
+        "total_chi": 6.612932702712479,
+        "zero_pairs": 0,
+        "score": 8.745958271286387
+      }
+    }
+  },
+  "covariance_m3": {
+    "score_hidden": 19.706946299162457,
+    "score_unhidden_same_start": 19.706946299162436,
+    "heldout_chi_difference": 2.220446049250313e-16
+  }
+}

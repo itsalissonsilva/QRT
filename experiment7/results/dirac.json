@@ -1,0 +1,95 @@
+{
+  "continuum": [
+    {
+      "a": 0.2,
+      "evolution_error": 0.11914493561466939,
+      "bound": 0.5599999999999999,
+      "vacuum_projector_error": 0.06681800110529171,
+      "heldout_boost_error": 0.22630678306587346,
+      "mass_shell_error": 0.026449525158997123,
+      "exact_dispersion_residual": 2.220446049250313e-16,
+      "boosted_dispersion_residual": 0.04566964346968127
+    },
+    {
+      "a": 0.1,
+      "evolution_error": 0.05897091978775944,
+      "bound": 0.27999999999999997,
+      "vacuum_projector_error": 0.033127727589551785,
+      "heldout_boost_error": 0.10713027945056518,
+      "mass_shell_error": 0.006552940954372755,
+      "exact_dispersion_residual": 1.1102230246251565e-16,
+      "boosted_dispersion_residual": 0.01174522594984406
+    },
+    {
+      "a": 0.05,
+      "evolution_error": 0.029410758419932636,
+      "bound": 0.13999999999999999,
+      "vacuum_projector_error": 0.016529081863944257,
+      "heldout_boost_error": 0.05261197727013988,
+      "mass_shell_error": 0.001634556409926713,
+      "exact_dispersion_residual": 1.1102230246251565e-16,
+      "boosted_dispersion_residual": 0.0029571501701575183
+    },
+    {
+      "a": 0.025,
+      "evolution_error": 0.014696057055364507,
+      "bound": 0.06999999999999999,
+      "vacuum_projector_error": 0.008260204916023804,
+      "heldout_boost_error": 0.026132331905525538,
+      "mass_shell_error": 0.0004084097381791274,
+      "exact_dispersion_residual": 1.1102230246251565e-16,
+      "boosted_dispersion_residual": 0.0007405958797335187
+    }
+  ],
+  "causal_support": {
+    "outside_probability": 0.0,
+    "norm": 1.0000000000000007
+  },
+  "port_reconstruction": {
+    "degree": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "conjugation_invariance": 1.887379141862766e-15,
+    "haar_degree": [
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11
+    ]
+  },
+  "unequal_velocity": {
+    "rows": [
+      {
+        "a": 0.1,
+        "residual": 3.446968946206959
+      },
+      {
+        "a": 0.05,
+        "residual": 3.4536918339931715
+      },
+      {
+        "a": 0.025,
+        "residual": 3.455366628108366
+      }
+    ],
+    "continuum_limit": 3.455924367805098
+  },
+  "scope": "Cells, adjacency, components, step order and time calibration are supplied inputs."
+}

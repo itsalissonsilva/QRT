@@ -1,0 +1,215 @@
+{
+  "model_A_exact_1p1": {
+    "rows": [
+      {
+        "v1": 1.0,
+        "v2": 1.0,
+        "g": 0.0,
+        "u_minus": 1.0,
+        "u_plus": 1.0,
+        "lattice_u": [
+          0.9999999999999813,
+          0.9999999999999813
+        ],
+        "common_cone": true
+      },
+      {
+        "v1": 1.0,
+        "v2": 1.0,
+        "g": 0.3,
+        "u_minus": 0.8366600265340756,
+        "u_plus": 1.140175425099138,
+        "lattice_u": [
+          0.8366600265340599,
+          1.1401754250991165
+        ],
+        "common_cone": false
+      },
+      {
+        "v1": 1.0,
+        "v2": 1.5,
+        "g": 0.0,
+        "u_minus": 1.0,
+        "u_plus": 1.5,
+        "lattice_u": [
+          0.9999999999999813,
+          1.499999999999972
+        ],
+        "common_cone": false
+      },
+      {
+        "v1": 1.0,
+        "v2": 1.5,
+        "g": 0.4,
+        "u_minus": 0.9396589253645221,
+        "u_plus": 1.5385191269473355,
+        "lattice_u": [
+          0.9396589253645046,
+          1.5385191269473069
+        ],
+        "common_cone": false
+      },
+      {
+        "v1": 1.0,
+        "v2": 1.2,
+        "g": -0.5,
+        "u_minus": 0.8208166595836695,
+        "u_plus": 1.329007152482599,
+        "lattice_u": [
+          0.820816659583654,
+          1.3290071524825744
+        ],
+        "common_cone": false
+      }
+    ],
+    "statement": "Exactly marginal Gaussian couplings: normal-mode velocities are scale independent; one cone iff v1=v2 and g=0. Interaction splits equal bare velocities: u^2 = v^2 +- g."
+  },
+  "model_B_LI_checks": {
+    "a_at_r1": 0.0063325739776461136,
+    "b_at_r1": 0.006332573977646113,
+    "a_minus_b_at_r1": 8.673617379884035e-19,
+    "twice_gamma_psi_expected": 0.006332573977646111,
+    "scalar_coefficient": 0.025330295910584444,
+    "twice_gamma_phi_expected": 0.025330295910584444
+  },
+  "model_B_linearisation": {
+    "d_bminusa_dr_at_1_numeric": 0.004221716101188329,
+    "d_bminusa_dr_at_1_exact": 0.004221715985097407,
+    "decay_rate_coefficient": 0.02955201189568185,
+    "decay_rate_exact": 0.02955201189568185,
+    "log_exponent": 0.4666666666666667,
+    "statement": "d delta/dL = -(7/(24 pi^2)) (g^2/v^3) delta + O(delta^2, g^4); with g^2(L) = g0^2/(1+5 g0^2 L/(8 pi^2)): delta(L) = delta0 (1+5 g0^2 L/(8 pi^2))^(-7/15)."
+  },
+  "model_B_coefficients": [
+    {
+      "r": 0.5,
+      "a": 0.022515818587186178,
+      "b": 0.015010545724790785,
+      "b_minus_a": -0.007505272862395393,
+      "closed_form_error": 6.938893903907228e-18
+    },
+    {
+      "r": 0.8,
+      "a": 0.009772490706244,
+      "b": 0.008469491945411465,
+      "b_minus_a": -0.0013029987608325355,
+      "closed_form_error": 1.734723475976807e-18
+    },
+    {
+      "r": 1.0,
+      "a": 0.0063325739776461136,
+      "b": 0.006332573977646113,
+      "b_minus_a": -8.673617379884035e-19,
+      "closed_form_error": 2.6020852139652106e-18
+    },
+    {
+      "r": 1.25,
+      "a": 0.004002812193277542,
+      "b": 0.0046699475588237995,
+      "b_minus_a": 0.0006671353655462575,
+      "closed_form_error": 8.673617379884035e-19
+    },
+    {
+      "r": 2.0,
+      "a": 0.001407238661699136,
+      "b": 0.00234539776949856,
+      "b_minus_a": 0.0009381591077994239,
+      "closed_form_error": 2.168404344971009e-19
+    }
+  ],
+  "model_B_flow": {
+    "trajectory": [
+      {
+        "g0_squared": 0.5,
+        "L": 0,
+        "v": 1.0,
+        "c": 1.2,
+        "delta": 0.1823215567939546,
+        "delta_linear_powerlaw": 0.1823215567939546,
+        "g_squared": 0.5
+      },
+      {
+        "g0_squared": 0.5,
+        "L": 10,
+        "v": 1.0024252679441485,
+        "c": 1.1809210479385157,
+        "delta": 0.1638723513796903,
+        "delta_linear_powerlaw": 0.16035720296256606,
+        "g_squared": 0.3797577862197954
+      },
+      {
+        "g0_squared": 0.5,
+        "L": 43.7,
+        "v": 1.0070021813178893,
+        "c": 1.146417368185893,
+        "delta": 0.12966396772522254,
+        "delta_linear_powerlaw": 0.12155981937004721,
+        "g_squared": 0.209760806848561
+      },
+      {
+        "g0_squared": 0.5,
+        "L": 100,
+        "v": 1.0105598088812509,
+        "c": 1.120859946360021,
+        "delta": 0.10359175641885249,
+        "delta_linear_powerlaw": 0.09367457586349807,
+        "g_squared": 0.12001093571160866
+      },
+      {
+        "g0_squared": 0.5,
+        "L": 200,
+        "v": 1.013516357967658,
+        "c": 1.100400948433172,
+        "delta": 0.08224878511017635,
+        "delta_linear_powerlaw": 0.07195345886223034,
+        "g_squared": 0.06818887904293404
+      },
+      {
+        "g0_squared": 2.0,
+        "L": 0,
+        "v": 1.0,
+        "c": 1.2,
+        "delta": 0.1823215567939546,
+        "delta_linear_powerlaw": 0.1823215567939546,
+        "g_squared": 2.0
+      },
+      {
+        "g0_squared": 2.0,
+        "L": 10,
+        "v": 1.0066467826889316,
+        "c": 1.149029432547083,
+        "delta": 0.13229282410451965,
+        "delta_linear_powerlaw": 0.12445261503913768,
+        "g_squared": 0.8824120645598393
+      },
+      {
+        "g0_squared": 2.0,
+        "L": 43.7,
+        "v": 1.012961892361277,
+        "c": 1.104185884373628,
+        "delta": 0.08622970124652256,
+        "delta_linear_powerlaw": 0.0759277137101373,
+        "g_squared": 0.30605984775595774
+      },
+      {
+        "g0_squared": 2.0,
+        "L": 100,
+        "v": 1.0161336925003246,
+        "c": 1.0828465355972239,
+        "delta": 0.06358832732228825,
+        "delta_linear_powerlaw": 0.05381268510175265,
+        "g_squared": 0.14635772744295253
+      },
+      {
+        "g0_squared": 2.0,
+        "L": 200,
+        "v": 1.0182938430040331,
+        "c": 1.0687338392824477,
+        "delta": 0.04834609618587568,
+        "delta_linear_powerlaw": 0.03962403286778148,
+        "g_squared": 0.075958128497694
+      }
+    ],
+    "note": "L = ln(Lambda/mu); L = 43.7 corresponds to Lambda/mu = 1e19. Flow stops below the particle masses; only logarithmic approach to a common velocity, whose value is not predicted."
+  }
+}

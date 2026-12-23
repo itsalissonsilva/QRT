@@ -1,0 +1,85 @@
+{
+  "lattice": {
+    "dims": {
+      "(1,)": 4,
+      "(2,)": 4,
+      "(3,)": 4,
+      "(1, 2)": 16,
+      "(2, 3)": 16,
+      "(1, 2, 3)": 64
+    },
+    "intersection_12_23": 4,
+    "expected_intersection_dim": 4,
+    "join_12_23_generated_dim": 64,
+    "expected_join_dim": 64,
+    "disjoint_commutator": 1.5370645383657222e-16
+  },
+  "history_consistency_max_error": 2.8117260217566646e-16,
+  "preserving_expectation_test": [
+    {
+      "outputs": 1,
+      "algebra_dim": 4,
+      "product_state_trace_norm": 0.35130752800714676,
+      "mutual_information": 0.1237629471430639
+    },
+    {
+      "outputs": 2,
+      "algebra_dim": 16,
+      "product_state_trace_norm": 0.45278850809195614,
+      "mutual_information": 0.195554993664264
+    },
+    {
+      "outputs": 3,
+      "algebra_dim": 64,
+      "product_state_trace_norm": 0.505798968011881,
+      "mutual_information": 0.23479361091140083
+    }
+  ],
+  "amplitudes": {
+    "occupations": [
+      0.5640078056130255,
+      0.17378126591797408,
+      0.14358133753392047,
+      0.11862959093507981
+    ],
+    "analytic": [
+      0.5640078056130254,
+      0.17378126591797408,
+      0.14358133753392044,
+      0.1186295909350798
+    ],
+    "max_error": 1.1102230246251565e-16,
+    "scaling_limit": [
+      {
+        "collisions": 20,
+        "retention": 0.4945426642814006,
+        "error": 0.0020426395100089367
+      },
+      {
+        "collisions": 40,
+        "retention": 0.4955677295003781,
+        "error": 0.0010175742910314423
+      },
+      {
+        "collisions": 80,
+        "retention": 0.49607744684041205,
+        "error": 0.0005078569509974762
+      },
+      {
+        "collisions": 160,
+        "retention": 0.4963316070996549,
+        "error": 0.0002536966917546235
+      }
+    ]
+  },
+  "channel_operator_system": {
+    "memory": "two qubits",
+    "probe_input": "|0>",
+    "operator_system_dim": 4,
+    "generated_algebra_dim": 16,
+    "is_algebra": false,
+    "enlarged_dilation_operator_system_dim": 4,
+    "dilation_independence_projector_error": 1.189389084786283e-15
+  },
+  "scope": "Memory, probes, schedule and coherent output access are supplied; windows are relational consequences of these inputs, not selected interfaces."
+}
