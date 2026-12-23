@@ -1,0 +1,36 @@
+{
+  "records": 6,
+  "numeric_entries": 546,
+  "results": [
+    {
+      "path": "discrimination.json",
+      "numeric_entries": 91,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "refinement_test.json",
+      "numeric_entries": 110,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "tensor_check.json",
+      "numeric_entries": 111,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "shear_readout.json",
+      "numeric_entries": 151,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "overlap.json",
+      "numeric_entries": 55,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "collective_readout.json",
+      "numeric_entries": 28,
+      "max_abs_difference": 0.0
+    }
+  ]
+}

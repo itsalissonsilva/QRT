@@ -1,0 +1,44 @@
+{
+  "a": 0.75,
+  "quantum_discrimination_per_copy": 0.13081203594113697,
+  "pure_completion_slope": 1.0986122886681098,
+  "collective_pointer_slope": 0.0,
+  "measurements": [
+    {
+      "copies": 2,
+      "first_loss_per_copy": 0.12526488024111723,
+      "pooling_loss_per_copy": 1.3877787807814457e-17,
+      "upper_bound": 0.5493061443340549
+    },
+    {
+      "copies": 8,
+      "first_loss_per_copy": 0.1009874754652473,
+      "pooling_loss_per_copy": 0.00020843110836516257,
+      "upper_bound": 0.27465307216702745
+    },
+    {
+      "copies": 32,
+      "first_loss_per_copy": 0.05932811293603528,
+      "pooling_loss_per_copy": 3.230057191203062e-05,
+      "upper_bound": 0.10926586129582751
+    },
+    {
+      "copies": 128,
+      "first_loss_per_copy": 0.025185380075534128,
+      "pooling_loss_per_copy": 5.6001726783661e-07,
+      "upper_bound": 0.03796728440907556
+    },
+    {
+      "copies": 512,
+      "first_loss_per_copy": 0.00897518340912895,
+      "pooling_loss_per_copy": 8.472725548935855e-09,
+      "upper_bound": 0.012188038760099159
+    },
+    {
+      "copies": 2048,
+      "first_loss_per_copy": 0.002918907009928917,
+      "pooling_loss_per_copy": 1.313196495988933e-10,
+      "upper_bound": 0.0037231968497260255
+    }
+  ]
+}

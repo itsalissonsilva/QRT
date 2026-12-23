@@ -1,0 +1,126 @@
+{
+  "reference_filling": 0.25,
+  "slots": 4,
+  "tilt": 0.7,
+  "shell_challenges": [
+    {
+      "reservoir": 28,
+      "geometry_challenge_loss": 1.1102230246251565e-16,
+      "pooling_loss": 0.002579525705019625,
+      "modular_score_steps": [
+        1.5686159179138452,
+        1.3437347467010943,
+        1.1451323043030026,
+        0.965080896043587
+      ],
+      "completion": 1.236122386005789,
+      "count_change": 0.9795708640239668,
+      "score_prediction": 1.2361223857375592,
+      "constant_coefficient_prediction": 1.076168588837968,
+      "constant_coefficient_error": 0.1599537971678211
+    },
+    {
+      "reservoir": 60,
+      "geometry_challenge_loss": 0.0,
+      "pooling_loss": 0.0005912503291222171,
+      "modular_score_steps": [
+        1.3062516534463533,
+        1.2110902720948,
+        1.1205911953868855,
+        1.0340737675305385
+      ],
+      "completion": 1.1481263555435106,
+      "count_change": 0.9795708640239668,
+      "score_prediction": 1.1481263554619519,
+      "constant_coefficient_prediction": 1.076168588837968,
+      "constant_coefficient_error": 0.07195776670554266
+    },
+    {
+      "reservoir": 124,
+      "geometry_challenge_loss": -2.7755575615628914e-16,
+      "pooling_loss": 0.00014196529076970776,
+      "modular_score_steps": [
+        1.1970523614813626,
+        1.1526795099383853,
+        1.1093075777848576,
+        1.0668635903535295
+      ],
+      "completion": 1.1104989303678536,
+      "count_change": 0.9795708640239668,
+      "score_prediction": 1.110498930253107,
+      "constant_coefficient_prediction": 1.076168588837968,
+      "constant_coefficient_error": 0.03433034152988568
+    },
+    {
+      "reservoir": 252,
+      "geometry_challenge_loss": -5.551115123125783e-17,
+      "pooling_loss": 3.480482566931009e-05,
+      "modular_score_steps": [
+        1.1466215078544704,
+        1.1251390430015382,
+        1.1038893457689534,
+        1.0828639316999704
+      ],
+      "completion": 1.0929558580397014,
+      "count_change": 0.9795708640239668,
+      "score_prediction": 1.0929558580860752,
+      "constant_coefficient_prediction": 1.076168588837968,
+      "constant_coefficient_error": 0.016787269201733457
+    },
+    {
+      "reservoir": 508,
+      "geometry_challenge_loss": 5.551115123125783e-17,
+      "pooling_loss": 8.617944734057303e-06,
+      "modular_score_steps": [
+        1.1223288152854256,
+        1.111753082229168,
+        1.1012335221479843,
+        1.0907691112070836
+      ],
+      "completion": 1.0844715554458872,
+      "count_change": 0.9795708640239668,
+      "score_prediction": 1.0844715557409215,
+      "constant_coefficient_prediction": 1.076168588837968,
+      "constant_coefficient_error": 0.008302966607919293
+    },
+    {
+      "reservoir": 1020,
+      "geometry_challenge_loss": -3.3306690738754696e-16,
+      "pooling_loss": 2.1442315369935017e-06,
+      "modular_score_steps": [
+        1.1104002444201522,
+        1.1051525343487194,
+        1.0999186245821653,
+        1.094698389346973
+      ],
+      "completion": 1.0802978553936526,
+      "count_change": 0.9795708640239668,
+      "score_prediction": 1.0802978556456002,
+      "constant_coefficient_prediction": 1.076168588837968,
+      "constant_coefficient_error": 0.004129266555684685
+    },
+    {
+      "reservoir": null,
+      "geometry_challenge_loss": 5.551115123125783e-17,
+      "pooling_loss": 2.220446049250313e-16,
+      "modular_score_steps": [
+        1.09861228866811,
+        1.0986122886681096,
+        1.09861228866811,
+        1.0986122886681096
+      ],
+      "completion": 1.076168588465265,
+      "count_change": 0.9795708640239668,
+      "score_prediction": 1.076168588837968,
+      "constant_coefficient_prediction": 1.076168588837968,
+      "constant_coefficient_error": -3.727029795896897e-10
+    }
+  ],
+  "noisy_binary": {
+    "bitflip": 0.13,
+    "calibration_loss": 0.03153137654617014,
+    "completion": 0.230708580620303,
+    "measured_area_change": 0.1554,
+    "signed_response_ratio": 1.4846112009028511
+  }
+}
