@@ -1,0 +1,312 @@
+{
+  "material_spacing": 0.25,
+  "period_in_lattice_units": 16,
+  "inertia": 4.0,
+  "thresholds_in_spacing_units": [
+    1.1,
+    2.1,
+    2.6,
+    3.1,
+    4.1
+  ],
+  "minimum_mask_clearance_in_units_of_a": 0.09999999999999964,
+  "inner_site": [
+    1,
+    1,
+    1
+  ],
+  "outer_site": [
+    2,
+    2,
+    2
+  ],
+  "omitted_site": [
+    6,
+    0,
+    0
+  ],
+  "runs": [
+    {
+      "coupling": 0.25,
+      "phase_sign": -1,
+      "initial_energy": 2.0374999999999996,
+      "rotor_momentum_slope": -0.002755675960631075,
+      "probability_current_into_inner": 0.002755675960631075,
+      "initially_occupied_basis_states": 3,
+      "nonzero_tangent_entries": 263,
+      "rods": [
+        {
+          "amplitude": 0.18,
+          "rms": 1.0005061219203009,
+          "rms_squared_slope": 0.0
+        },
+        {
+          "amplitude": 0.18,
+          "rms": 1.0005061219203009,
+          "rms_squared_slope": 0.0
+        }
+      ],
+      "cuts": {
+        "D": {
+          "entropy": 0.5004024235381879,
+          "slope": 0.003820178045296498,
+          "tangent_vector_checks": [
+            0.003820120793196491,
+            0.003820173930080273,
+            0.0038201777510238344
+          ]
+        },
+        "X": {
+          "entropy": 1.0296530140645734,
+          "slope": 0.0011173304512883489,
+          "tangent_vector_checks": [
+            0.001117332119493497,
+            0.0011173305556333446,
+            0.001117330459265986
+          ]
+        },
+        "Y": {
+          "entropy": 0.6108643020548934,
+          "slope": -0.0023348783453631624,
+          "tangent_vector_checks": [
+            -0.002334873769826995,
+            -0.002334878059340184,
+            -0.0023348783289023345
+          ]
+        },
+        "XY": {
+          "entropy": 0.6931471805599453,
+          "slope": 2.0736560899080128e-19,
+          "tangent_vector_checks": [
+            5.551115123125783e-14,
+            0.0,
+            0.0
+          ]
+        },
+        "m": {
+          "entropy": 0.5004024235381879,
+          "slope": 0.003820178045296498,
+          "tangent_vector_checks": [
+            0.0038201235917911802,
+            0.003820174104163243,
+            0.0038201777643465107
+          ]
+        },
+        "n": {
+          "entropy": 0.6108643020548934,
+          "slope": -0.0023348783453631624,
+          "tangent_vector_checks": [
+            -0.002334858471397805,
+            -0.002334876864518165,
+            -0.0023348782383081357
+          ]
+        },
+        "mn": {
+          "entropy": 1.0296530140645734,
+          "slope": 0.0011173304512883489,
+          "tangent_vector_checks": [
+            0.0011173231020400465,
+            0.0011173299920841373,
+            0.0011173304237388493
+          ]
+        }
+      },
+      "omitted_MI_slope": -0.0034522087966515113,
+      "matter_MI_slope": 0.00036796924864498665,
+      "J": 0.0014852996999333355,
+      "L": -0.0015421197740032623,
+      "R": -0.0007927585713599001,
+      "defect": 0.003820178045296498,
+      "area_slope": 0,
+      "proper_volume_slope": 0
+    },
+    {
+      "coupling": 0.25,
+      "phase_sign": 1,
+      "initial_energy": 2.0374999999999996,
+      "rotor_momentum_slope": 0.002755675960631075,
+      "probability_current_into_inner": -0.002755675960631075,
+      "initially_occupied_basis_states": 3,
+      "nonzero_tangent_entries": 263,
+      "rods": [
+        {
+          "amplitude": 0.18,
+          "rms": 1.0005061219203009,
+          "rms_squared_slope": 0.0
+        },
+        {
+          "amplitude": 0.18,
+          "rms": 1.0005061219203009,
+          "rms_squared_slope": 0.0
+        }
+      ],
+      "cuts": {
+        "D": {
+          "entropy": 0.5004024235381879,
+          "slope": -0.003820178045296498,
+          "tangent_vector_checks": [
+            -0.0038201207930854686,
+            -0.003820173928748005,
+            -0.0038201777554647265
+          ]
+        },
+        "X": {
+          "entropy": 1.0296530140645734,
+          "slope": -0.0011173304512883489,
+          "tangent_vector_checks": [
+            -0.001117332119493497,
+            -0.0011173305556333446,
+            -0.001117330459265986
+          ]
+        },
+        "Y": {
+          "entropy": 0.6108643020548934,
+          "slope": 0.0023348783453631624,
+          "tangent_vector_checks": [
+            0.002334873769826995,
+            0.002334878059340184,
+            0.0023348783289023345
+          ]
+        },
+        "XY": {
+          "entropy": 0.6931471805599453,
+          "slope": -2.0736560899080128e-19,
+          "tangent_vector_checks": [
+            -5.551115123125783e-14,
+            0.0,
+            0.0
+          ]
+        },
+        "m": {
+          "entropy": 0.5004024235381879,
+          "slope": -0.003820178045296498,
+          "tangent_vector_checks": [
+            -0.0038201235917911802,
+            -0.003820174104163243,
+            -0.0038201777643465107
+          ]
+        },
+        "n": {
+          "entropy": 0.6108643020548934,
+          "slope": 0.0023348783453631624,
+          "tangent_vector_checks": [
+            0.002334858471397805,
+            0.002334876864518165,
+            0.0023348782383081357
+          ]
+        },
+        "mn": {
+          "entropy": 1.0296530140645734,
+          "slope": -0.0011173304512883489,
+          "tangent_vector_checks": [
+            -0.0011173231020400465,
+            -0.0011173299920841373,
+            -0.0011173304237388493
+          ]
+        }
+      },
+      "omitted_MI_slope": 0.0034522087966515113,
+      "matter_MI_slope": -0.00036796924864498665,
+      "J": -0.0014852996999333355,
+      "L": 0.0015421197740032623,
+      "R": 0.0007927585713599001,
+      "defect": -0.003820178045296498,
+      "area_slope": 0,
+      "proper_volume_slope": 0
+    },
+    {
+      "coupling": 0.0,
+      "phase_sign": -1,
+      "initial_energy": 2.0374999999999996,
+      "rotor_momentum_slope": -0.0,
+      "probability_current_into_inner": 0.0,
+      "initially_occupied_basis_states": 3,
+      "nonzero_tangent_entries": 75,
+      "rods": [
+        {
+          "amplitude": 0.18,
+          "rms": 1.0,
+          "rms_squared_slope": 0.0
+        },
+        {
+          "amplitude": 0.18,
+          "rms": 1.0,
+          "rms_squared_slope": 0.0
+        }
+      ],
+      "cuts": {
+        "D": {
+          "entropy": 0.5004024235381879,
+          "slope": -0.0,
+          "tangent_vector_checks": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "X": {
+          "entropy": 1.0296530140645734,
+          "slope": -0.0,
+          "tangent_vector_checks": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "Y": {
+          "entropy": 0.6108643020548934,
+          "slope": -0.0,
+          "tangent_vector_checks": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "XY": {
+          "entropy": 0.6931471805599453,
+          "slope": -0.0,
+          "tangent_vector_checks": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "m": {
+          "entropy": 0.5004024235381879,
+          "slope": -0.0,
+          "tangent_vector_checks": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "n": {
+          "entropy": 0.6108643020548934,
+          "slope": -0.0,
+          "tangent_vector_checks": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "mn": {
+          "entropy": 1.0296530140645734,
+          "slope": -0.0,
+          "tangent_vector_checks": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "omitted_MI_slope": 0.0,
+      "matter_MI_slope": 0.0,
+      "J": -0.0,
+      "L": 0.0,
+      "R": 0.0,
+      "defect": -0.0,
+      "area_slope": 0,
+      "proper_volume_slope": 0
+    }
+  ]
+}

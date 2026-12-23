@@ -1,0 +1,54 @@
+{
+  "native_tick_centered_rates": [
+    {
+      "period": 24,
+      "clock_period": 384,
+      "ticks_from_flat": 64,
+      "spacing": 0.25,
+      "J": -1.3444465773111556e-05,
+      "half_L": -7.999225502955997e-06,
+      "R": -0.16853882906872772,
+      "balance": 0.16853338382845756,
+      "balance_at_384_entropy_normalization": 0.16853338382845756,
+      "central_reference_modular_slope": -5.445239849840282e-06,
+      "four_port_proper_area_slope": 0.0019600759697905408
+    },
+    {
+      "period": 24,
+      "clock_period": 768,
+      "ticks_from_flat": 128,
+      "spacing": 0.25,
+      "J": -1.345414991243531e-05,
+      "half_L": -8.006519249336688e-06,
+      "R": -0.17718282830158003,
+      "balance": 0.17717738067091693,
+      "balance_at_384_entropy_normalization": 0.16855596108619417,
+      "central_reference_modular_slope": -5.447629994008868e-06,
+      "four_port_proper_area_slope": 0.0019603385669970694
+    },
+    {
+      "period": 32,
+      "clock_period": 384,
+      "ticks_from_flat": 64,
+      "spacing": 0.25,
+      "J": -1.5581769098500164e-06,
+      "half_L": -7.863661068508624e-07,
+      "R": -0.16853882906872772,
+      "balance": 0.16853805725792473,
+      "balance_at_384_entropy_normalization": 0.16853805725792473,
+      "central_reference_modular_slope": -7.718105763479107e-07,
+      "four_port_proper_area_slope": 0.0019600759697905408
+    }
+  ],
+  "evolved_instantaneous_Wilson_flux": {
+    "period": 24,
+    "clock_period": 384,
+    "phase_step_for_area": 0.001,
+    "central_reference_modular_slope": -5.447722829589797e-06,
+    "exterior_supported_modular_tangent": -8.006429241363845e-06,
+    "J": -1.3454152070953642e-05,
+    "half_L": -8.006429241363845e-06,
+    "R": -0.16856941027838576,
+    "balance": 0.16856396255555617
+  }
+}

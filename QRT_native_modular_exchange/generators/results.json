@@ -1,0 +1,424 @@
+{
+  "phase_histories": [
+    {
+      "period_x": 10,
+      "period_transverse": 10,
+      "spacing": 0.2,
+      "ticks": 8,
+      "duration": 0.39269908169872414,
+      "readout_time": 1.5707963267948966,
+      "radius": 0.48,
+      "gap": 0.2,
+      "source": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "source_ramp": 0.036000000000000004,
+      "derivatives": {
+        "D": {
+          "entropy": 15.735082127463324,
+          "derivative": -0.0025844574819740476,
+          "least_occupation": 0.0008445839336166732,
+          "greatest_occupation": 0.9991554160663829,
+          "sites": 15,
+          "reference_relative_change_from_initial": 0.00016428470748888958
+        },
+        "X": {
+          "entropy": 14.676074735479006,
+          "derivative": 0.0003725827762193128,
+          "least_occupation": 0.08450179328126202,
+          "greatest_occupation": 0.9154982067187367,
+          "sites": 8,
+          "reference_relative_change_from_initial": 5.811375650447535e-05
+        },
+        "Y": {
+          "entropy": 51.23781805628342,
+          "derivative": -0.0009178493425754835,
+          "least_occupation": 0.05684246718601068,
+          "greatest_occupation": 0.943157532813989,
+          "sites": 33,
+          "reference_relative_change_from_initial": 0.0036558784334959986
+        },
+        "XY": {
+          "entropy": 61.86788434692757,
+          "derivative": -3.0933927717503537e-05,
+          "least_occupation": 0.017212503969687015,
+          "greatest_occupation": 0.9827874960303132,
+          "sites": 41,
+          "reference_relative_change_from_initial": 0.0032980333427205175
+        }
+      },
+      "matter_MI_slope": -0.0005143326386386672,
+      "outer_purifier_MI_slope": -0.0013213660465122997,
+      "J": -0.0035023068245495313,
+      "half_L": -0.0009178493425754835,
+      "R": 0.0,
+      "defect": -0.0025844574819740476,
+      "curvature": -0.0864,
+      "volume_slope": 0.0
+    },
+    {
+      "period_x": 16,
+      "period_transverse": 16,
+      "spacing": 0.2,
+      "ticks": 8,
+      "duration": 0.39269908169872414,
+      "readout_time": 1.5707963267948966,
+      "radius": 0.48,
+      "gap": 0.2,
+      "source": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "source_ramp": 0.036000000000000004,
+      "derivatives": {
+        "D": {
+          "entropy": 15.725031137375133,
+          "derivative": -0.0025837401738194182,
+          "least_occupation": 0.0008268019271308726,
+          "greatest_occupation": 0.9991731980728702,
+          "sites": 15,
+          "reference_relative_change_from_initial": 1.467442389681771e-05
+        },
+        "X": {
+          "entropy": 14.665087359135047,
+          "derivative": 0.00037378236603049033,
+          "least_occupation": 0.08418902492067476,
+          "greatest_occupation": 0.9158109750793261,
+          "sites": 8,
+          "reference_relative_change_from_initial": 1.0927922331622614e-05
+        },
+        "Y": {
+          "entropy": 51.12988318900479,
+          "derivative": -0.0009228514921671209,
+          "least_occupation": 0.055898038773827353,
+          "greatest_occupation": 0.9441019612261724,
+          "sites": 33,
+          "reference_relative_change_from_initial": 5.3675403911565155e-05
+        },
+        "XY": {
+          "entropy": 61.742714338995796,
+          "derivative": -3.0038702881003346e-05,
+          "least_occupation": 0.01714634532651675,
+          "greatest_occupation": 0.982853654673486,
+          "sites": 41,
+          "reference_relative_change_from_initial": 5.3310046356073226e-05
+        }
+      },
+      "matter_MI_slope": -0.0005190304232556272,
+      "outer_purifier_MI_slope": -0.0013266725610786147,
+      "J": -0.0035065916659865392,
+      "half_L": -0.000922851492167121,
+      "R": 0.0,
+      "defect": -0.0025837401738194182,
+      "curvature": -0.0864,
+      "volume_slope": 0.0
+    },
+    {
+      "period_x": 24,
+      "period_transverse": 16,
+      "spacing": 0.2,
+      "ticks": 8,
+      "duration": 0.39269908169872414,
+      "readout_time": 1.5707963267948966,
+      "radius": 0.48,
+      "gap": 0.2,
+      "source": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "source_ramp": 0.036000000000000004,
+      "derivatives": {
+        "D": {
+          "entropy": 15.726241983576466,
+          "derivative": -0.00258366426240346,
+          "least_occupation": 0.0008316338824228783,
+          "greatest_occupation": 0.9991683661175769,
+          "sites": 15,
+          "reference_relative_change_from_initial": 5.825911921914587e-06
+        },
+        "X": {
+          "entropy": 14.664987926159492,
+          "derivative": 0.0003738341483372768,
+          "least_occupation": 0.08418408369075185,
+          "greatest_occupation": 0.9158159163092481,
+          "sites": 8,
+          "reference_relative_change_from_initial": 4.479358131294198e-06
+        },
+        "Y": {
+          "entropy": 51.13078206850083,
+          "derivative": -0.0009229162663126694,
+          "least_occupation": 0.05590624458540598,
+          "greatest_occupation": 0.9440937554145938,
+          "sites": 33,
+          "reference_relative_change_from_initial": 1.9060361684849128e-05
+        },
+        "XY": {
+          "entropy": 61.74403028533912,
+          "derivative": -3.0129595113288017e-05,
+          "least_occupation": 0.017144435869683946,
+          "greatest_occupation": 0.9828555641303175,
+          "sites": 41,
+          "reference_relative_change_from_initial": 1.9362511174942302e-05
+        }
+      },
+      "matter_MI_slope": -0.0005189525228621046,
+      "outer_purifier_MI_slope": -0.0013268800097632342,
+      "J": -0.0035065805287161295,
+      "half_L": -0.0009229162663126694,
+      "R": 0.0,
+      "defect": -0.0025836642624034603,
+      "curvature": -0.0864,
+      "volume_slope": 0.0
+    },
+    {
+      "period_x": 24,
+      "period_transverse": 24,
+      "spacing": 0.2,
+      "ticks": 8,
+      "duration": 0.39269908169872414,
+      "readout_time": 1.5707963267948966,
+      "radius": 0.48,
+      "gap": 0.2,
+      "source": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "source_ramp": 0.036000000000000004,
+      "derivatives": {
+        "D": {
+          "entropy": 15.725033320611967,
+          "derivative": -0.0025839481309926143,
+          "least_occupation": 0.0008267167776126971,
+          "greatest_occupation": 0.9991732832223881,
+          "sites": 15,
+          "reference_relative_change_from_initial": 2.8393675770852533e-06
+        },
+        "X": {
+          "entropy": 14.665273037022587,
+          "derivative": 0.0003738397796556649,
+          "least_occupation": 0.0841932105497171,
+          "greatest_occupation": 0.9158067894502825,
+          "sites": 8,
+          "reference_relative_change_from_initial": 2.1730230983826886e-06
+        },
+        "Y": {
+          "entropy": 51.13087905851232,
+          "derivative": -0.0009236534395411939,
+          "least_occupation": 0.05590032766755345,
+          "greatest_occupation": 0.9440996723324471,
+          "sites": 33,
+          "reference_relative_change_from_initial": 9.396254975515215e-06
+        },
+        "XY": {
+          "entropy": 61.74415402028859,
+          "derivative": -3.060962074981886e-05,
+          "least_occupation": 0.0171477269170156,
+          "greatest_occupation": 0.9828522730829862,
+          "sites": 41,
+          "reference_relative_change_from_initial": 9.525976418464679e-06
+        }
+      },
+      "matter_MI_slope": -0.0005192040391357101,
+      "outer_purifier_MI_slope": -0.0013281028399466776,
+      "J": -0.003507601570533808,
+      "half_L": -0.0009236534395411938,
+      "R": 0.0,
+      "defect": -0.0025839481309926143,
+      "curvature": -0.0864,
+      "volume_slope": 0.0
+    },
+    {
+      "period_x": 24,
+      "period_transverse": 24,
+      "spacing": 0.2,
+      "ticks": 16,
+      "duration": 0.39269908169872414,
+      "readout_time": 1.5707963267948966,
+      "radius": 0.48,
+      "gap": 0.2,
+      "source": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "source_ramp": 0.036000000000000004,
+      "derivatives": {
+        "D": {
+          "entropy": 15.725033320962636,
+          "derivative": -0.002584029219741257,
+          "least_occupation": 0.0008267167789406545,
+          "greatest_occupation": 0.9991732832210597,
+          "sites": 15,
+          "reference_relative_change_from_initial": 2.83915261786199e-06
+        },
+        "X": {
+          "entropy": 14.665273037061548,
+          "derivative": 0.0003736020097972201,
+          "least_occupation": 0.08419321054971292,
+          "greatest_occupation": 0.9158067894502858,
+          "sites": 8,
+          "reference_relative_change_from_initial": 2.172858604063403e-06
+        },
+        "Y": {
+          "entropy": 51.13087905890902,
+          "derivative": -0.0009234276857314477,
+          "least_occupation": 0.055900327668161685,
+          "greatest_occupation": 0.9440996723318391,
+          "sites": 33,
+          "reference_relative_change_from_initial": 9.395543234015316e-06
+        },
+        "XY": {
+          "entropy": 61.74415402088988,
+          "derivative": -3.0792860861351956e-05,
+          "least_occupation": 0.0171477269170205,
+          "greatest_occupation": 0.9828522730829806,
+          "sites": 41,
+          "reference_relative_change_from_initial": 9.525254953952586e-06
+        }
+      },
+      "matter_MI_slope": -0.0005190328150728757,
+      "outer_purifier_MI_slope": -0.0013278225563900198,
+      "J": -0.003507456905472705,
+      "half_L": -0.0009234276857314477,
+      "R": 0.0,
+      "defect": -0.002584029219741257,
+      "curvature": -0.0864,
+      "volume_slope": 0.0
+    }
+  ],
+  "direct_finite_angle": [
+    {
+      "period": 10,
+      "angle": 0.04908738521234052,
+      "ticks": 8,
+      "states": [
+        {
+          "D": 15.735224888451476,
+          "X": 14.676053994937245,
+          "Y": 51.23786897810825,
+          "XY": 61.867885932725294
+        },
+        {
+          "D": 15.735082127463377,
+          "X": 14.676074735479034,
+          "Y": 51.23781805628344,
+          "XY": 61.86788434692764
+        },
+        {
+          "D": 15.73497126351271,
+          "X": 14.676090553637994,
+          "Y": 51.23777890569824,
+          "XY": 61.867882893996146
+        }
+      ],
+      "central_slopes": {
+        "D": -0.0025834024125468108,
+        "X": 0.0003723838679858677,
+        "Y": -0.0009174700345205343,
+        "XY": -3.0952240929874776e-05
+      }
+    },
+    {
+      "period": 10,
+      "angle": 0.02454369260617026,
+      "ticks": 8,
+      "states": [
+        {
+          "D": 15.735149541115762,
+          "X": 14.676064976666831,
+          "Y": 51.2378420530963,
+          "XY": 61.86788512285087
+        },
+        {
+          "D": 15.735082127463377,
+          "X": 14.676074735479034,
+          "Y": 51.23781805628344,
+          "XY": 61.86788434692764
+        },
+        {
+          "D": 15.735022689308842,
+          "X": 14.676083263431035,
+          "Y": 51.237797002740066,
+          "XY": 61.86788360416728
+        }
+      ],
+      "central_slopes": {
+        "D": -0.0025842037902656153,
+        "X": 0.00037253490128124906,
+        "Y": -0.0009177583210010693,
+        "XY": -3.093836803452688e-05
+      }
+    },
+    {
+      "period": 10,
+      "angle": 0.001,
+      "ticks": 8,
+      "states": [
+        {
+          "D": 15.735084718554042,
+          "X": 14.676074361872136,
+          "Y": 51.2378189765808,
+          "XY": 61.8678843778889
+        },
+        {
+          "D": 15.735082127463377,
+          "X": 14.676074735479034,
+          "Y": 51.23781805628344,
+          "XY": 61.86788434692764
+        },
+        {
+          "D": 15.735079549613022,
+          "X": 14.676075107042472,
+          "Y": 51.237817140872274,
+          "XY": 61.867884316021375
+        }
+      ],
+      "central_slopes": {
+        "D": -0.0025844705096034204,
+        "X": 0.00037258516805138697,
+        "Y": -0.0009178542619281416,
+        "XY": -3.0933762218410266e-05
+      }
+    }
+  ]
+}

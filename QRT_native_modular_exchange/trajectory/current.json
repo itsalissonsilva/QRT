@@ -1,0 +1,17 @@
+{
+  "period": 24,
+  "spacing": 0.25,
+  "clock_period": 384,
+  "central_tick": 64,
+  "covered_fibers": 144,
+  "central_and_outer_complement": [
+    {
+      "rate": -5.447722829589797e-06,
+      "derivative_norm": 2.0463823988224227e-05
+    },
+    {
+      "rate": -8.006429241363845e-06,
+      "derivative_norm": 3.0094765244095315e-05
+    }
+  ]
+}

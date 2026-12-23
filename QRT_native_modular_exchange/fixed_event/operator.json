@@ -1,0 +1,62 @@
+[
+  {
+    "spacing": 0.4,
+    "period": 20,
+    "sites": 18,
+    "occupation_floor": 1e-05,
+    "min_occupation": 0.0006746335654804083,
+    "max_occupation": 0.9993253664345189,
+    "modular_slope": -5.783143652460541e-16,
+    "compressed_generator_commutator_min": -1.9633231810536673,
+    "compressed_generator_commutator_max": 1.9633231810537133,
+    "rms_compressed_generator_commutator": 0.7411309120360061
+  },
+  {
+    "spacing": 0.3,
+    "period": 28,
+    "sites": 40,
+    "occupation_floor": 1e-05,
+    "min_occupation": 0.00010811366463710674,
+    "max_occupation": 0.9998918863353631,
+    "modular_slope": -1.857476046558272e-15,
+    "compressed_generator_commutator_min": -3.3069571756298752,
+    "compressed_generator_commutator_max": 3.3069571756301865,
+    "rms_compressed_generator_commutator": 1.513513321612455
+  },
+  {
+    "spacing": 0.25,
+    "period": 32,
+    "sites": 68,
+    "occupation_floor": 1e-05,
+    "min_occupation": 1.5677761181219895e-05,
+    "max_occupation": 0.9999843222388194,
+    "modular_slope": 1.1268754144354903e-15,
+    "compressed_generator_commutator_min": -4.33950137510146,
+    "compressed_generator_commutator_max": 4.339501375102024,
+    "rms_compressed_generator_commutator": 2.1991045398945155
+  },
+  {
+    "spacing": 0.3,
+    "period": 28,
+    "sites": 40,
+    "occupation_floor": 1e-07,
+    "min_occupation": 0.00010316468547226909,
+    "max_occupation": 0.9998968353145279,
+    "modular_slope": -9.470724881738187e-16,
+    "compressed_generator_commutator_min": -3.320808190912779,
+    "compressed_generator_commutator_max": 3.3208081909129668,
+    "rms_compressed_generator_commutator": 1.518532369497367
+  },
+  {
+    "spacing": 0.3,
+    "period": 28,
+    "sites": 40,
+    "occupation_floor": 0.0,
+    "min_occupation": 0.00010311469578392855,
+    "max_occupation": 0.999896885304216,
+    "modular_slope": -1.832663553092327e-15,
+    "compressed_generator_commutator_min": -3.3209505457917468,
+    "compressed_generator_commutator_max": 3.3209505457909128,
+    "rms_compressed_generator_commutator": 1.5185838496573423
+  }
+]

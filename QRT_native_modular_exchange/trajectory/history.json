@@ -1,0 +1,95 @@
+[
+  {
+    "period": 24,
+    "spacing": 0.25,
+    "clock_period": 384,
+    "central_tick": 64,
+    "transverse_fibers": 144,
+    "step": 0.016362461737446838,
+    "maximum_norm_error": 1.8425261316679098e-12,
+    "three_matter_entropies": [
+      [
+        12.31043333611676,
+        14.948401172416215
+      ],
+      [
+        12.31043324758002,
+        14.948401041519398
+      ],
+      [
+        12.31043315792169,
+        14.948400910642173
+      ]
+    ],
+    "central_matter_slope": -5.44524027015556e-06,
+    "central_reference_modular_slope": -5.445239849840282e-06,
+    "exterior_matter_slope": -7.999225502955997e-06,
+    "J_centered_entropy_slope": -1.3444465773111556e-05,
+    "half_L_centered_entropy_slope": -7.999225502955997e-06,
+    "geometric_residual": -0.16833005367640003,
+    "balance": 0.16832460843612987,
+    "balance_in_this_register": 0.16832460843612987
+  },
+  {
+    "period": 24,
+    "spacing": 0.25,
+    "clock_period": 768,
+    "central_tick": 128,
+    "transverse_fibers": 144,
+    "step": 0.008181230868723419,
+    "maximum_norm_error": 1.454392162258955e-14,
+    "three_matter_entropies": [
+      [
+        12.31043329191407,
+        14.948401106772112
+      ],
+      [
+        12.31043324748612,
+        14.948401041267438
+      ],
+      [
+        12.310433202777421,
+        14.948400975765747
+      ]
+    ],
+    "central_matter_slope": -5.447630663098623e-06,
+    "central_reference_modular_slope": -5.447629994008868e-06,
+    "exterior_matter_slope": -8.006519249336688e-06,
+    "J_centered_entropy_slope": -1.345414991243531e-05,
+    "half_L_centered_entropy_slope": -8.006519249336688e-06,
+    "geometric_residual": -0.1683525792837552,
+    "balance": 0.1683471316530921,
+    "balance_in_this_register": 0.17695787022738596
+  },
+  {
+    "period": 32,
+    "spacing": 0.25,
+    "clock_period": 384,
+    "central_tick": 64,
+    "transverse_fibers": 256,
+    "step": 0.016362461737446838,
+    "maximum_norm_error": 1.8426371539703723e-12,
+    "three_matter_entropies": [
+      [
+        12.310438165375878,
+        14.94839289178073
+      ],
+      [
+        12.310438151980431,
+        14.948392876954212
+      ],
+      [
+        12.310438140118428,
+        14.948392866046959
+      ]
+    ],
+    "central_matter_slope": -7.71810802999154e-07,
+    "central_reference_modular_slope": -7.718105763479107e-07,
+    "exterior_matter_slope": -7.863661068508624e-07,
+    "J_centered_entropy_slope": -1.5581769098500164e-06,
+    "half_L_centered_entropy_slope": -7.863661068508624e-07,
+    "geometric_residual": -0.16833005367640003,
+    "balance": 0.16832928186559704,
+    "balance_in_this_register": 0.16832928186559704
+  }
+]
