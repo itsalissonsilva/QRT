@@ -1,0 +1,186 @@
+{
+  "sizes": {
+    "768": {
+      "speed": 4.630809630366335,
+      "uniform_mass": 1.5269614551842623,
+      "uniform_required_beta": 0.07148132610897866,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.0711693010835655,
+              "link_weight": 0.9104263828840096,
+              "unvisited_weight_bound": 0.08957371711599044,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.008181208052469578,
+              "rms_squared_frequency_spread": 0.00018200326625548985,
+              "far_self_energy_error_bound": 1.6197366965493472e-21,
+              "omega2_over_c2": 2.3316782161332457
+            },
+            {
+              "omega": 7.07147376398946,
+              "link_weight": 0.9991701144938989,
+              "unvisited_weight_bound": 0.0008299855061010801,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.016362279207874256,
+              "rms_squared_frequency_spread": 0.0007280022763708171,
+              "far_self_energy_error_bound": 2.5915019042324635e-20,
+              "omega2_over_c2": 2.3318790103098044
+            },
+            {
+              "omega": 7.071981154555755,
+              "link_weight": 0.9831132810821817,
+              "unvisited_weight_bound": 0.016886818917818344,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.02454307657143985,
+              "rms_squared_frequency_spread": 0.001637960021031839,
+              "far_self_energy_error_bound": 1.311875593717597e-19,
+              "omega2_over_c2": 2.332213655080736
+            }
+          ],
+          "mass": 1.5269614541513572,
+          "slope": 1.000016198221258,
+          "required_beta": 0.071481326205685
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.07113542336587,
+              "link_weight": 0.9997801607211639,
+              "unvisited_weight_bound": 0.0002199392788360648,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.008181208052469578,
+              "rms_squared_frequency_spread": 0.00018200326625548985,
+              "far_self_energy_error_bound": 1.6197366965493472e-21,
+              "omega2_over_c2": 2.3316558742138898
+            },
+            {
+              "omega": 7.071338251202038,
+              "link_weight": 0.9583722501440197,
+              "unvisited_weight_bound": 0.04162784985598028,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.016362279207874256,
+              "rms_squared_frequency_spread": 0.0007280022763708171,
+              "far_self_energy_error_bound": 2.5915019042324635e-20,
+              "omega2_over_c2": 2.331789638162677
+            },
+            {
+              "omega": 7.071676271163574,
+              "link_weight": 0.9859652475332497,
+              "unvisited_weight_bound": 0.014034852466750344,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.02454307657143985,
+              "rms_squared_frequency_spread": 0.001637960021031839,
+              "far_self_energy_error_bound": 1.311875593717597e-19,
+              "omega2_over_c2": 2.33201256917068
+            }
+          ],
+          "mass": 1.5269614549616608,
+          "slope": 0.6661836763406422,
+          "required_beta": 0.07148132612981983
+        }
+      }
+    },
+    "1024": {
+      "speed": 4.630809630366773,
+      "uniform_mass": 1.526961455184118,
+      "uniform_required_beta": 0.07148132610899217,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.071124901263288,
+              "link_weight": 0.9996828819731307,
+              "unvisited_weight_bound": 0.0003172180268692897,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.006135913525931952,
+              "rms_squared_frequency_spread": 0.00010237720137859509,
+              "far_self_energy_error_bound": 5.124984595912481e-22,
+              "omega2_over_c2": 2.3316489350438325
+            },
+            {
+              "omega": 7.071296164900003,
+              "link_weight": 0.999182348255027,
+              "unvisited_weight_bound": 0.000817751744972947,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.01227176929830895,
+              "rms_squared_frequency_spread": 0.0004095053919045779,
+              "far_self_energy_error_bound": 8.199838646267338e-21,
+              "omega2_over_c2": 2.331761882139976
+            },
+            {
+              "omega": 7.071581587190541,
+              "link_weight": 0.920687630246823,
+              "unvisited_weight_bound": 0.07931246975317702,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.01840750956411964,
+              "rms_squared_frequency_spread": 0.0009213728614285483,
+              "far_self_energy_error_bound": 4.151039729864125e-20,
+              "omega2_over_c2": 2.3319501220986956
+            }
+          ],
+          "mass": 1.5269614552029378,
+          "slope": 1.0000001730707075,
+          "required_beta": 0.07148132610723014
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.071105843400231,
+              "link_weight": 0.9993351535946386,
+              "unvisited_weight_bound": 0.0006649464053613523,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.006135913525931952,
+              "rms_squared_frequency_spread": 0.00010237720137859509,
+              "far_self_energy_error_bound": 5.124984595912481e-22,
+              "omega2_over_c2": 2.3316363666938624
+            },
+            {
+              "omega": 7.071219935809761,
+              "link_weight": 0.9943882535039981,
+              "unvisited_weight_bound": 0.005611846496001935,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.01227176929830895,
+              "rms_squared_frequency_spread": 0.0004095053919045779,
+              "far_self_energy_error_bound": 8.199838646267338e-21,
+              "omega2_over_c2": 2.3317116092834236
+            },
+            {
+              "omega": 7.071410071073562,
+              "link_weight": 0.8804748151963275,
+              "unvisited_weight_bound": 0.11952528480367247,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.01840750956411964,
+              "rms_squared_frequency_spread": 0.0009213728614285483,
+              "far_self_energy_error_bound": 4.151039729864125e-20,
+              "omega2_over_c2": 2.331837003929997
+            }
+          ],
+          "mass": 1.5269614557608524,
+          "slope": 0.6661537665002706,
+          "required_beta": 0.07148132605499508
+        }
+      }
+    }
+  }
+}

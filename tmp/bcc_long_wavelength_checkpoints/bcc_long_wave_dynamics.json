@@ -1,0 +1,769 @@
+{
+  "sizes": {
+    "24": {
+      "speed": 4.630809046411323,
+      "uniform_mass": 1.5269616477373964,
+      "uniform_required_beta": 0.07148130808108316,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.173727359163725,
+              "link_weight": 0.9810727300083819,
+              "unvisited_weight_bound": 0.01892736999161809,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.26105238444010315,
+              "rms_squared_frequency_spread": 0.18484541531788198,
+              "omega2_over_c2": 2.3998051894088177
+            },
+            {
+              "omega": 7.471433058563886,
+              "link_weight": 0.5398230703425158,
+              "unvisited_weight_bound": 0.0519595520715434,
+              "interval_radius": 1,
+              "mode": 2,
+              "qhat": 0.5176380902050415,
+              "rms_squared_frequency_spread": 0.7281860273747677,
+              "omega2_over_c2": 2.603119307091236
+            },
+            {
+              "omega": 7.911926371894381,
+              "link_weight": 0.48768043893972146,
+              "unvisited_weight_bound": 0.23912658740317677,
+              "interval_radius": 1,
+              "mode": 3,
+              "qhat": 0.7653668647301796,
+              "rms_squared_frequency_spread": 1.5925154761222964,
+              "omega2_over_c2": 2.919111797416585
+            }
+          ],
+          "mass": 1.527300926469858,
+          "slope": 1.0023950480793962,
+          "required_beta": 0.07144955350872845
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.139644491689166,
+              "link_weight": 0.9954105579209735,
+              "unvisited_weight_bound": 0.0045895420790264515,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.26105238444010315,
+              "rms_squared_frequency_spread": 0.18484541531788198,
+              "omega2_over_c2": 2.3770560834302628
+            },
+            {
+              "omega": 7.33741305568059,
+              "link_weight": 0.5576160840182356,
+              "unvisited_weight_bound": 0.4423840159817644,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.5176380902050415,
+              "rms_squared_frequency_spread": 0.7281860273747677,
+              "omega2_over_c2": 2.510569163461237
+            },
+            {
+              "omega": 7.650576411530841,
+              "link_weight": 0.5194932054179857,
+              "unvisited_weight_bound": 0.4805068945820143,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.7653668647301796,
+              "rms_squared_frequency_spread": 1.5925154761222964,
+              "omega2_over_c2": 2.729446387218622
+            }
+          ],
+          "mass": 1.526304693167126,
+          "slope": 0.6814887776611186,
+          "required_beta": 0.07154285552771966
+        }
+      }
+    },
+    "48": {
+      "speed": 4.630809589776297,
+      "uniform_mass": 1.5269614685684065,
+      "uniform_required_beta": 0.0714813248558804,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.0969632888208345,
+              "link_weight": 0.9956225535273316,
+              "unvisited_weight_bound": 0.004377546472668356,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.13080625846028612,
+              "rms_squared_frequency_spread": 0.046496698024205245,
+              "omega2_over_c2": 2.348720127222955
+            },
+            {
+              "omega": 7.173650401991279,
+              "link_weight": 0.9679562026671145,
+              "unvisited_weight_bound": 0.03204389733288554,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.26105238444010315,
+              "rms_squared_frequency_spread": 0.1852813748316585,
+              "omega2_over_c2": 2.3997531380280126
+            },
+            {
+              "omega": 7.299561713204177,
+              "link_weight": 0.44010059992744427,
+              "unvisited_weight_bound": 0.06751533390546877,
+              "interval_radius": 1,
+              "mode": 3,
+              "qhat": 0.3901806440322565,
+              "rms_squared_frequency_spread": 0.41394915161566853,
+              "omega2_over_c2": 2.484732961712071
+            }
+          ],
+          "mass": 1.5268771115896573,
+          "slope": 1.006928541781972,
+          "required_beta": 0.07148922348128713
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.088335750121889,
+              "link_weight": 0.997781664338727,
+              "unvisited_weight_bound": 0.002218435661273052,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.13080625846028612,
+              "rms_squared_frequency_spread": 0.046496698024205245,
+              "omega2_over_c2": 2.343013078719431
+            },
+            {
+              "omega": 7.139539990303947,
+              "link_weight": 0.9034932285848036,
+              "unvisited_weight_bound": 0.09650687141519637,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.26105238444010315,
+              "rms_squared_frequency_spread": 0.1852813748316585,
+              "omega2_over_c2": 2.3769859412427126
+            },
+            {
+              "omega": 7.223423794468423,
+              "link_weight": 0.802217524004171,
+              "unvisited_weight_bound": 0.197782575995829,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.3901806440322565,
+              "rms_squared_frequency_spread": 0.41394915161566853,
+              "omega2_over_c2": 2.4331693823383382
+            }
+          ],
+          "mass": 1.5269459322682783,
+          "slope": 0.6672718144024757,
+          "required_beta": 0.07148277947315644
+        }
+      }
+    },
+    "64": {
+      "speed": 4.630809617317194,
+      "uniform_mass": 1.5269614594870815,
+      "uniform_required_beta": 0.07148132570612473,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.085667530775208,
+              "link_weight": 0.9428550919590469,
+              "unvisited_weight_bound": 0.05714500804095307,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.09813534865483603,
+              "rms_squared_frequency_spread": 0.02617808382372276,
+              "omega2_over_c2": 2.341249450385248
+            },
+            {
+              "omega": 7.129074731444989,
+              "link_weight": 0.8063766839008477,
+              "unvisited_weight_bound": 0.1936234160991523,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.1960342806591212,
+              "rms_squared_frequency_spread": 0.10448890763997107,
+              "omega2_over_c2": 2.370022567641175
+            },
+            {
+              "omega": 7.20047943381797,
+              "link_weight": 0.7762989154525688,
+              "unvisited_weight_bound": 0.2237011845474312,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.2934609489107235,
+              "rms_squared_frequency_spread": 0.2341687021462035,
+              "omega2_over_c2": 2.417736547024391
+            }
+          ],
+          "mass": 1.5269604982972809,
+          "slope": 1.0000310076502006,
+          "required_beta": 0.0714814156981617
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.080791270224596,
+              "link_weight": 0.9952067680257715,
+              "unvisited_weight_bound": 0.00479333197422854,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.09813534865483603,
+              "rms_squared_frequency_spread": 0.02617808382372276,
+              "omega2_over_c2": 2.338028126796615
+            },
+            {
+              "omega": 7.109811223843527,
+              "link_weight": 0.9491622097798236,
+              "unvisited_weight_bound": 0.05083789022017643,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.1960342806591212,
+              "rms_squared_frequency_spread": 0.10448890763997107,
+              "omega2_over_c2": 2.3572317729766716
+            },
+            {
+              "omega": 7.157978407357242,
+              "link_weight": 0.6527982369555343,
+              "unvisited_weight_bound": 0.3472018630444657,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.2934609489107235,
+              "rms_squared_frequency_spread": 0.2341687021462035,
+              "omega2_over_c2": 2.389279268585362
+            }
+          ],
+          "mass": 1.5269366159449165,
+          "slope": 0.670244004682023,
+          "required_beta": 0.07148365175392177
+        }
+      }
+    },
+    "96": {
+      "speed": 4.630809627759753,
+      "uniform_mass": 1.5269614560437559,
+      "uniform_required_beta": 0.07148132602850807,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.077556019772456,
+              "link_weight": 0.9407188939476193,
+              "unvisited_weight_bound": 0.059281206052380686,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.06543816564355227,
+              "rms_squared_frequency_spread": 0.01164225052078278,
+              "omega2_over_c2": 2.335892089869728
+            },
+            {
+              "omega": 7.096969405879324,
+              "link_weight": 0.9714541043489411,
+              "unvisited_weight_bound": 0.028545995651058916,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.13080625846028612,
+              "rms_squared_frequency_spread": 0.04652483644561021,
+              "omega2_over_c2": 2.348724137541407
+            },
+            {
+              "omega": 7.1291333717314185,
+              "link_weight": 0.8474846392621116,
+              "unvisited_weight_bound": 0.1525154607378884,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.1960342806591212,
+              "rms_squared_frequency_spread": 0.10449648621570141,
+              "omega2_over_c2": 2.3700615464083965
+            }
+          ],
+          "mass": 1.526959485356785,
+          "slope": 1.0006702245795989,
+          "required_beta": 0.07148151053557604
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.075386348583855,
+              "link_weight": 0.6403084744643949,
+              "unvisited_weight_bound": 0.35969162553560513,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.06543816564355227,
+              "rms_squared_frequency_spread": 0.01164225052078278,
+              "omega2_over_c2": 2.334460143327573
+            },
+            {
+              "omega": 7.08833070885226,
+              "link_weight": 0.984035552973986,
+              "unvisited_weight_bound": 0.01596454702601396,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.13080625846028612,
+              "rms_squared_frequency_spread": 0.04652483644561021,
+              "omega2_over_c2": 2.3430097075525977
+            },
+            {
+              "omega": 7.109717677125274,
+              "link_weight": 0.4034535237144804,
+              "unvisited_weight_bound": 0.13769217194250122,
+              "interval_radius": 1,
+              "mode": 3,
+              "qhat": 0.1960342806591212,
+              "rms_squared_frequency_spread": 0.10449648621570141,
+              "omega2_over_c2": 2.3571697326127805
+            }
+          ],
+          "mass": 1.5269643469645913,
+          "slope": 0.664961373002217,
+          "required_beta": 0.07148105536513659
+        }
+      }
+    },
+    "128": {
+      "speed": 4.630809629538748,
+      "uniform_mass": 1.5269614554571507,
+      "uniform_required_beta": 0.07148132608342933,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.074720084109797,
+              "link_weight": 0.9990710024999424,
+              "unvisited_weight_bound": 0.0009290975000575934,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.049082457045824576,
+              "rms_squared_frequency_spread": 0.006550254579662002,
+              "omega2_over_c2": 2.3340205062829416
+            },
+            {
+              "omega": 7.085642518922366,
+              "link_weight": 0.4985793136366697,
+              "unvisited_weight_bound": 0.034997549568630715,
+              "interval_radius": 1,
+              "mode": 2,
+              "qhat": 0.09813534865483603,
+              "rms_squared_frequency_spread": 0.02618704055229862,
+              "omega2_over_c2": 2.34123290920122
+            },
+            {
+              "omega": 7.103830690436126,
+              "link_weight": 0.9052566063906222,
+              "unvisited_weight_bound": 0.09474349360937778,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.14712912719933485,
+              "rms_squared_frequency_spread": 0.05886244987686129,
+              "omega2_over_c2": 2.3532677807106683
+            }
+          ],
+          "mass": 1.5269593498315388,
+          "slope": 1.0005941162587149,
+          "required_beta": 0.07148152322425663
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.073500336289717,
+              "link_weight": 0.9366853097303605,
+              "unvisited_weight_bound": 0.06331479026963954,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.049082457045824576,
+              "rms_squared_frequency_spread": 0.006550254579662002,
+              "omega2_over_c2": 2.333215761791788
+            },
+            {
+              "omega": 7.080782586539643,
+              "link_weight": 0.7865377471983417,
+              "unvisited_weight_bound": 0.21346235280165832,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.09813534865483603,
+              "rms_squared_frequency_spread": 0.02618704055229862,
+              "omega2_over_c2": 2.3380223798742037
+            },
+            {
+              "omega": 7.0928689071791124,
+              "link_weight": 0.5088388692478419,
+              "unvisited_weight_bound": 0.49116123075215806,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.14712912719933485,
+              "rms_squared_frequency_spread": 0.05886244987686129,
+              "omega2_over_c2": 2.3460108203975945
+            }
+          ],
+          "mass": 1.526962687465817,
+          "slope": 0.6650658067070031,
+          "required_beta": 0.07148121073604273
+        }
+      }
+    },
+    "192": {
+      "speed": 4.630809630202913,
+      "uniform_mass": 1.5269614552381492,
+      "uniform_required_beta": 0.07148132610393347,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.072691363079797,
+              "link_weight": 0.9954321672252744,
+              "unvisited_weight_bound": 0.004567932774725611,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.03272346325297356,
+              "rms_squared_frequency_spread": 0.0029116972692166173,
+              "omega2_over_c2": 2.3326821070559713
+            },
+            {
+              "omega": 7.077557920762921,
+              "link_weight": 0.9845809778056027,
+              "unvisited_weight_bound": 0.01541912219439728,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.06543816564355227,
+              "rms_squared_frequency_spread": 0.011644027547602872,
+              "omega2_over_c2": 2.33589334221923
+            },
+            {
+              "omega": 7.085658070361909,
+              "link_weight": 0.9473528293524,
+              "unvisited_weight_bound": 0.05264727064760005,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.09813534865483603,
+              "rms_squared_frequency_spread": 0.026187521195697568,
+              "omega2_over_c2": 2.341243185531878
+            }
+          ],
+          "mass": 1.5269613139061475,
+          "slope": 1.000169992268544,
+          "required_beta": 0.07148133933622595
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.07214942613632,
+              "link_weight": 0.9996122925190626,
+              "unvisited_weight_bound": 0.0003878074809374159,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.03272346325297356,
+              "rms_squared_frequency_spread": 0.0029116972692166173,
+              "omega2_over_c2": 2.3323246425170447
+            },
+            {
+              "omega": 7.07539551756732,
+              "link_weight": 0.41963805857656356,
+              "unvisited_weight_bound": 0.02725549027784163,
+              "interval_radius": 1,
+              "mode": 2,
+              "qhat": 0.06543816564355227,
+              "rms_squared_frequency_spread": 0.011644027547602872,
+              "omega2_over_c2": 2.3344661913156157
+            },
+            {
+              "omega": 7.08078849668402,
+              "link_weight": 0.8488977660737121,
+              "unvisited_weight_bound": 0.15110233392628786,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.09813534865483603,
+              "rms_squared_frequency_spread": 0.026187521195697568,
+              "omega2_over_c2": 2.3380262821776694
+            }
+          ],
+          "mass": 1.5269618289965596,
+          "slope": 0.6660538306216959,
+          "required_beta": 0.07148129111059827
+        }
+      }
+    },
+    "256": {
+      "speed": 4.630809630315013,
+      "uniform_mass": 1.5269614552011854,
+      "uniform_required_beta": 0.07148132610739423,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.071981146466697,
+              "link_weight": 0.9976646618330196,
+              "unvisited_weight_bound": 0.002335438166980394,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.02454307657143985,
+              "rms_squared_frequency_spread": 0.0016379228850504884,
+              "omega2_over_c2": 2.3322136497971764
+            },
+            {
+              "omega": 7.074720319188229,
+              "link_weight": 0.9253225180211334,
+              "unvisited_weight_bound": 0.07467758197886659,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.049082457045824576,
+              "rms_squared_frequency_spread": 0.00655081772108074,
+              "omega2_over_c2": 2.334020660609863
+            },
+            {
+              "omega": 7.079279799587206,
+              "link_weight": 0.9759887136915419,
+              "unvisited_weight_bound": 0.024011386308458057,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.07361444588271766,
+              "rms_squared_frequency_spread": 0.014735687554455958,
+              "omega2_over_c2": 2.337030065985272
+            }
+          ],
+          "mass": 1.5269615246143704,
+          "slope": 0.9999224953881594,
+          "required_beta": 0.07148131960854494
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.071676248739622,
+              "link_weight": 0.9978815178613785,
+              "unvisited_weight_bound": 0.0021185821386215356,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.02454307657143985,
+              "rms_squared_frequency_spread": 0.0016379228850504884,
+              "omega2_over_c2": 2.332012554432967
+            },
+            {
+              "omega": 7.073501767899571,
+              "link_weight": 0.5734225100744967,
+              "unvisited_weight_bound": 0.42657758992550326,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.049082457045824576,
+              "rms_squared_frequency_spread": 0.00655081772108074,
+              "omega2_over_c2": 2.3332167054514428
+            },
+            {
+              "omega": 7.076539613344669,
+              "link_weight": 0.9067103248039969,
+              "unvisited_weight_bound": 0.09328977519600307,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.07361444588271766,
+              "rms_squared_frequency_spread": 0.014735687554455958,
+              "omega2_over_c2": 2.335221221460438
+            }
+          ],
+          "mass": 1.5269615405734358,
+          "slope": 0.6661310282273102,
+          "required_beta": 0.0714813181143684
+        }
+      }
+    },
+    "384": {
+      "speed": 4.6308096303567075,
+      "uniform_mass": 1.526961455187437,
+      "uniform_required_beta": 0.07148132610868144,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.071473760685685,
+              "link_weight": 0.9749058841967152,
+              "unvisited_weight_bound": 0.0250942158032848,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.016362279207874256,
+              "rms_squared_frequency_spread": 0.0007279953114789286,
+              "omega2_over_c2": 2.3318790081406053
+            },
+            {
+              "omega": 7.072691392329496,
+              "link_weight": 0.9906321955322732,
+              "unvisited_weight_bound": 0.00936790446772678,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.03272346325297356,
+              "rms_squared_frequency_spread": 0.002911808632059603,
+              "omega2_over_c2": 2.332682126195028
+            },
+            {
+              "omega": 7.074719936560955,
+              "link_weight": 0.9865938487144321,
+              "unvisited_weight_bound": 0.01340625128556788,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.049082457045824576,
+              "rms_squared_frequency_spread": 0.006550847872040288,
+              "omega2_over_c2": 2.334020408102747
+            }
+          ],
+          "mass": 1.5269614536328524,
+          "slope": 1.000016804968694,
+          "required_beta": 0.0714813262542303
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.071338250968747,
+              "link_weight": 0.99099647251319,
+              "unvisited_weight_bound": 0.009003627486809992,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.016362279207874256,
+              "rms_squared_frequency_spread": 0.0007279953114789286,
+              "omega2_over_c2": 2.331789638018517
+            },
+            {
+              "omega": 7.072149484416369,
+              "link_weight": 0.9692448829153346,
+              "unvisited_weight_bound": 0.030755217084665384,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.03272346325297356,
+              "rms_squared_frequency_spread": 0.002911808632059603,
+              "omega2_over_c2": 2.332324680802489
+            },
+            {
+              "omega": 7.073501173426029,
+              "link_weight": 0.9363998141522383,
+              "unvisited_weight_bound": 0.06360028584776173,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.049082457045824576,
+              "rms_squared_frequency_spread": 0.006550847872040288,
+              "omega2_over_c2": 2.3332163132315253
+            }
+          ],
+          "mass": 1.5269614465288484,
+          "slope": 0.666247722898593,
+          "required_beta": 0.07148132691934682
+        }
+      }
+    },
+    "512": {
+      "speed": 4.630809630363727,
+      "uniform_mass": 1.5269614551851225,
+      "uniform_required_beta": 0.07148132610889811,
+      "couplings": {
+        "speed_matched": 1.072219621216242,
+        "elastic": 0.7142857142857143
+      },
+      "branches": {
+        "speed_matched": {
+          "poles": [
+            {
+              "omega": 7.071296165696039,
+              "link_weight": 0.9967403421955917,
+              "unvisited_weight_bound": 0.003259757804408289,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.01227176929830895,
+              "rms_squared_frequency_spread": 0.0004095031879512189,
+              "omega2_over_c2": 2.33176188266803
+            },
+            {
+              "omega": 7.0719811454183965,
+              "link_weight": 0.981944357615126,
+              "unvisited_weight_bound": 0.018055742384874004,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.02454307657143985,
+              "rms_squared_frequency_spread": 0.0016379581348598157,
+              "omega2_over_c2": 2.332213649056687
+            },
+            {
+              "omega": 7.073122516615484,
+              "link_weight": 0.9818515419543615,
+              "unvisited_weight_bound": 0.01814855804563847,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.03681345981160964,
+              "rms_squared_frequency_spread": 0.0036851774888942905,
+              "omega2_over_c2": 2.332966517662541
+            }
+          ],
+          "mass": 1.5269614553909083,
+          "slope": 1.000000420309138,
+          "required_beta": 0.07148132608963129
+        },
+        "elastic": {
+          "poles": [
+            {
+              "omega": 7.0712199344316025,
+              "link_weight": 0.9939263971071575,
+              "unvisited_weight_bound": 0.006073702892842534,
+              "interval_radius": 0,
+              "mode": 1,
+              "qhat": 0.01227176929830895,
+              "rms_squared_frequency_spread": 0.0004095031879512189,
+              "omega2_over_c2": 2.331711608377605
+            },
+            {
+              "omega": 7.07167632634441,
+              "link_weight": 0.829491491922748,
+              "unvisited_weight_bound": 0.17050860807725204,
+              "interval_radius": 0,
+              "mode": 2,
+              "qhat": 0.02454307657143985,
+              "rms_squared_frequency_spread": 0.0016379581348598157,
+              "omega2_over_c2": 2.3320126055670563
+            },
+            {
+              "omega": 7.07243668944864,
+              "link_weight": 0.9768158880258347,
+              "unvisited_weight_bound": 0.023184211974165255,
+              "interval_radius": 0,
+              "mode": 3,
+              "qhat": 0.03681345981160964,
+              "rms_squared_frequency_spread": 0.0036851774888942905,
+              "omega2_over_c2": 2.332514119377944
+            }
+          ],
+          "mass": 1.526961459530215,
+          "slope": 0.6661813287633322,
+          "required_beta": 0.07148132570208632
+        }
+      }
+    }
+  }
+}

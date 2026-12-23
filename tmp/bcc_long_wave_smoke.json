@@ -1,0 +1,259 @@
+{
+  "K": 10.0,
+  "M": 0.2,
+  "couplings": {
+    "speed_matched": 1.072219621216242,
+    "elastic": 0.7142857142857143
+  },
+  "spring_calibration_length": 24,
+  "spacing": 1,
+  "entropy_modes": [
+    2,
+    4
+  ],
+  "pole_modes": [
+    1,
+    2,
+    3
+  ],
+  "supplementary_entropy_modes": [
+    8,
+    16
+  ],
+  "transverse_shell_lower_edges": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.6
+  ],
+  "sizes": {
+    "24": {
+      "entropy": {
+        "S": 296.6980081665281,
+        "eta": 0.2575503543112223,
+        "full_sector_orbits": 27,
+        "largest_side": 12,
+        "kernel_tolerance": 2e-12,
+        "modes": {
+          "2": {
+            "qhat": 0.5176380902050415,
+            "beta": 0.05797319075618843,
+            "symmetric": 0.020561897811730567,
+            "wilson": 0.037411292944457865,
+            "mass": 1.6955506701325216,
+            "shells": [
+              [
+                0.0021194176202950026,
+                0.00017038344642481012
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0029776241010952714,
+                0.001563407893331125
+              ],
+              [
+                0.0007543367722952787,
+                0.0039984738117826235
+              ],
+              [
+                0.011624762611319681,
+                0.02348835884980818
+              ],
+              [
+                0.003085756706725336,
+                0.008190668943111132
+              ]
+            ]
+          },
+          "4": {
+            "qhat": 0.9999999999999999,
+            "beta": 0.053657519160538715,
+            "symmetric": 0.016459803547746607,
+            "wilson": 0.03719771561279211,
+            "mass": 1.762418651030492,
+            "shells": [
+              [
+                0.0006168490086381875,
+                0.0001555792081550072
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.001916694141155895,
+                0.0013994914651831948
+              ],
+              [
+                0.0006725957987925135,
+                0.0038355060806781454
+              ],
+              [
+                0.010430716729836274,
+                0.023473260877548235
+              ],
+              [
+                0.0028229478693237342,
+                0.008333877981227525
+              ]
+            ]
+          }
+        }
+      },
+      "dynamics": {
+        "speed": 4.630809046411322,
+        "uniform_mass": 1.5269616477373968,
+        "uniform_required_beta": 0.07148130808108313,
+        "couplings": {
+          "speed_matched": 1.072219621216242,
+          "elastic": 0.7142857142857143
+        },
+        "branches": {
+          "speed_matched": {
+            "poles": [
+              {
+                "omega": 7.173727359163725,
+                "link_weight": 0.9810727300083891,
+                "unvisited_weight_bound": 0.018927369991610873,
+                "interval_radius": 0,
+                "mode": 1,
+                "qhat": 0.26105238444010315,
+                "rms_squared_frequency_spread": 0.18484541531788198,
+                "far_self_energy_error_bound": 0.0,
+                "omega2_over_c2": 2.399805189408819
+              },
+              {
+                "omega": 7.4714330585638855,
+                "link_weight": 0.5398230703426221,
+                "unvisited_weight_bound": 0.05195955207157149,
+                "interval_radius": 1,
+                "mode": 2,
+                "qhat": 0.5176380902050415,
+                "rms_squared_frequency_spread": 0.7281860273747677,
+                "far_self_energy_error_bound": 0.0,
+                "omega2_over_c2": 2.603119307091237
+              },
+              {
+                "omega": 7.911926371894382,
+                "link_weight": 0.4876804389398007,
+                "unvisited_weight_bound": 0.23912658740309628,
+                "interval_radius": 1,
+                "mode": 3,
+                "qhat": 0.7653668647301796,
+                "rms_squared_frequency_spread": 1.592515476122296,
+                "far_self_energy_error_bound": 0.0,
+                "omega2_over_c2": 2.9191117974165866
+              }
+            ],
+            "mass": 1.5273009264698583,
+            "slope": 1.0023950480793957,
+            "required_beta": 0.07144955350872843
+          },
+          "elastic": {
+            "poles": [
+              {
+                "omega": 7.139644491689166,
+                "link_weight": 0.9954105579209735,
+                "unvisited_weight_bound": 0.0045895420790264515,
+                "interval_radius": 0,
+                "mode": 1,
+                "qhat": 0.26105238444010315,
+                "rms_squared_frequency_spread": 0.18484541531788198,
+                "far_self_energy_error_bound": 0.0,
+                "omega2_over_c2": 2.3770560834302636
+              },
+              {
+                "omega": 7.33741305568059,
+                "link_weight": 0.5576160840181497,
+                "unvisited_weight_bound": 0.44238401598185034,
+                "interval_radius": 0,
+                "mode": 2,
+                "qhat": 0.5176380902050415,
+                "rms_squared_frequency_spread": 0.7281860273747677,
+                "far_self_energy_error_bound": 0.0,
+                "omega2_over_c2": 2.510569163461238
+              },
+              {
+                "omega": 7.65057641153084,
+                "link_weight": 0.519493205417991,
+                "unvisited_weight_bound": 0.48050689458200896,
+                "interval_radius": 0,
+                "mode": 3,
+                "qhat": 0.7653668647301796,
+                "rms_squared_frequency_spread": 1.592515476122296,
+                "far_self_energy_error_bound": 0.0,
+                "omega2_over_c2": 2.7294463872186228
+              }
+            ],
+            "mass": 1.5263046931671262,
+            "slope": 0.6814887776611177,
+            "required_beta": 0.07154285552771965
+          }
+        }
+      }
+    }
+  },
+  "scaling": {
+    "doublings_by_upper_size": {},
+    "equal_q_mode4_minus_mode2": {},
+    "fixed_wavelength_by_number_of_periods": {
+      "12": {
+        "2": 0.05797319075618843
+      },
+      "6": {
+        "4": 0.053657519160538715
+      }
+    },
+    "primary_holdout_extrapolations_by_training_endpoint": {}
+  },
+  "checks": {
+    "dense_omega_max_abs_error_L24": 7.140954494389007e-13,
+    "four_spinor_beta_abs_error_L24": {
+      "2": 3.6866343311459104e-14,
+      "4": 4.73232564246473e-15
+    },
+    "largest_lattice_full_cut_sector_checks": {
+      "L": 24,
+      "orbits": [
+        {
+          "i": 0,
+          "j": 0,
+          "entropy_abs_error": 0.0,
+          "max_abs_derivative_error_over_qhat2": 0.0
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "entropy_abs_error": 0.0,
+          "max_abs_derivative_error_over_qhat2": 0.0
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "entropy_abs_error": 0.0,
+          "max_abs_derivative_error_over_qhat2": 0.0
+        },
+        {
+          "i": 6,
+          "j": 6,
+          "entropy_abs_error": 5.254869241218064e-46,
+          "max_abs_derivative_error_over_qhat2": 1.7516230804060217e-46
+        }
+      ]
+    }
+  }
+}
