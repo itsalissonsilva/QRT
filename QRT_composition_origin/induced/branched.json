@@ -1,0 +1,49 @@
+{
+  "arm_costs": [
+    1.1,
+    1.26,
+    1.19,
+    1.27,
+    1.22,
+    1.15
+  ],
+  "price_tangent": [
+    0.11,
+    -0.07,
+    0.06,
+    -0.03,
+    0.04,
+    -0.02
+  ],
+  "branch_area": 10.04178862993196,
+  "branch_area_derivative": 0.32814361739852416,
+  "base_curvature": 231.57924488048153,
+  "base_derivative": 5.9700494902870105,
+  "schlafli_from_areas": 5.970049490285869,
+  "covers": [
+    {
+      "copies": 2,
+      "hinge_classes": 36,
+      "sewn_curvature_excess": -126.18883755478305,
+      "from_independent_areas": -126.18883755478303,
+      "sewn_area_response": -4.123574311165612,
+      "from_price_response": -4.123574310966333
+    },
+    {
+      "copies": 3,
+      "hinge_classes": 52,
+      "sewn_curvature_excess": -252.37767510956604,
+      "from_independent_areas": -252.37767510956607,
+      "sewn_area_response": -8.247148621620681,
+      "from_price_response": -8.247148621932666
+    },
+    {
+      "copies": 4,
+      "hinge_classes": 68,
+      "sewn_curvature_excess": -378.56651266434915,
+      "from_independent_areas": -378.5665126643491,
+      "sewn_area_response": -12.370722932359968,
+      "from_price_response": -12.370722932899
+    }
+  ]
+}

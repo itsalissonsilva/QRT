@@ -1,0 +1,169 @@
+{
+  "model": "periodic antiferromagnetic spin-half XXZ, zero magnetization",
+  "calculations": [
+    {
+      "size": 12,
+      "hilbert_dimension": 924,
+      "anisotropy": 0.5,
+      "primary_dimension": 0.3333333333333333,
+      "source_step": 0.00025,
+      "energies": [
+        -4.557066915858549,
+        -4.557272440830392,
+        -4.5574779679210575
+      ],
+      "intervals": [
+        {
+          "cuts": [
+            0.5,
+            5.5
+          ],
+          "modular_slope": 0.15856272400616384,
+          "minus_log_return_over_12dim": 0.09226735873821361,
+          "continuum_prediction": 0.10275039983249395
+        },
+        {
+          "cuts": [
+            3.5,
+            7.5
+          ],
+          "modular_slope": -0.08875083033103048,
+          "minus_log_return_over_12dim": -0.08629422882303181,
+          "continuum_prediction": -0.10458927678402725
+        },
+        {
+          "cuts": [
+            6.5,
+            9.5
+          ],
+          "modular_slope": 0.02839442938073096,
+          "minus_log_return_over_12dim": 0.052599136785767865,
+          "continuum_prediction": 0.0481177247425393
+        }
+      ]
+    },
+    {
+      "size": 16,
+      "hilbert_dimension": 12870,
+      "anisotropy": 0.5,
+      "primary_dimension": 0.3333333333333333,
+      "source_step": 0.00025,
+      "energies": [
+        -6.042490804633246,
+        -6.0427633181785,
+        -6.043035833023766
+      ],
+      "intervals": [
+        {
+          "cuts": [
+            1.5,
+            7.5
+          ],
+          "modular_slope": 0.12034605202328746,
+          "minus_log_return_over_12dim": 0.07843858240201833,
+          "continuum_prediction": 0.09170871005905416
+        },
+        {
+          "cuts": [
+            5.5,
+            10.5
+          ],
+          "modular_slope": -0.10336865297240025,
+          "minus_log_return_over_12dim": -0.0858893386587189,
+          "continuum_prediction": -0.08904949886049109
+        },
+        {
+          "cuts": [
+            8.5,
+            13.5
+          ],
+          "modular_slope": 0.053172664650029906,
+          "minus_log_return_over_12dim": 0.060536957914964704,
+          "continuum_prediction": 0.0589087025751149
+        }
+      ]
+    },
+    {
+      "size": 20,
+      "hilbert_dimension": 184756,
+      "anisotropy": 0.5,
+      "primary_dimension": 0.3333333333333333,
+      "source_step": 0.00025,
+      "energies": [
+        -7.533799529266354,
+        -7.534139300458946,
+        -7.534479072640032
+      ],
+      "intervals": [
+        {
+          "cuts": [
+            1.5,
+            9.5
+          ],
+          "modular_slope": 0.1053053725037182,
+          "minus_log_return_over_12dim": 0.08353805656848601,
+          "continuum_prediction": 0.09157830175060964
+        },
+        {
+          "cuts": [
+            6.5,
+            13.5
+          ],
+          "modular_slope": -0.0931442993181579,
+          "minus_log_return_over_12dim": -0.08587484468882028,
+          "continuum_prediction": -0.08713022449993173
+        },
+        {
+          "cuts": [
+            10.5,
+            16.5
+          ],
+          "modular_slope": 0.0642553937132904,
+          "minus_log_return_over_12dim": 0.06051446828345552,
+          "continuum_prediction": 0.06466741994871199
+        }
+      ]
+    }
+  ],
+  "finite_difference_half_step": {
+    "size": 12,
+    "hilbert_dimension": 924,
+    "anisotropy": 0.5,
+    "primary_dimension": 0.3333333333333333,
+    "source_step": 0.000125,
+    "energies": [
+      -4.557169678079565,
+      -4.557272440830392,
+      -4.55737520411093
+    ],
+    "intervals": [
+      {
+        "cuts": [
+          0.5,
+          5.5
+        ],
+        "modular_slope": 0.1585627228682937,
+        "minus_log_return_over_12dim": 0.09226735821931831,
+        "continuum_prediction": 0.10275039983249395
+      },
+      {
+        "cuts": [
+          3.5,
+          7.5
+        ],
+        "modular_slope": -0.08875082646342036,
+        "minus_log_return_over_12dim": -0.08629422756776632,
+        "continuum_prediction": -0.10458927678402725
+      },
+      {
+        "cuts": [
+          6.5,
+          9.5
+        ],
+        "modular_slope": 0.02839442938847187,
+        "minus_log_return_over_12dim": 0.052599136396392805,
+        "continuum_prediction": 0.0481177247425393
+      }
+    ]
+  }
+}

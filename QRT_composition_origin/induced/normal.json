@@ -1,0 +1,10 @@
+{
+  "spatial_vertices": 64,
+  "four_simplices": 1536,
+  "unique_edges": 1408,
+  "independent_vertical_struts": 64,
+  "max_vertical_profile_error": 0.0,
+  "max_spatial_price_derivative": 0.0,
+  "min_gram_after_perturbation": 0.2786089593015807,
+  "nonzero_discrete_x_hessian_at_origin": -2.0
+}

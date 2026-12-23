@@ -1,0 +1,362 @@
+[
+  {
+    "size": [
+      5,
+      5,
+      3
+    ],
+    "beta": 1.6,
+    "source_xy": [
+      1,
+      0
+    ],
+    "flip_prob": 0.49909391575689604,
+    "deficits": [
+      0.0,
+      1.0471975511965974
+    ],
+    "volumes": [
+      64.95190528383289,
+      64.95190528383289
+    ],
+    "energy_by_assembly": [
+      1.2811563338223313,
+      1.2332030893688133
+    ],
+    "curvature_response": 0.020086542011434894,
+    "energy_response_to_deficit_source": 0.02008654210072791,
+    "mixed_derivative": 0.020086542101952178,
+    "regional_entropy": [
+      {
+        "material_sites": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "conditional_entropies": [
+          0.932459389742884,
+          0.9315099425277635
+        ],
+        "flag_entropy": 0.6931455385817357,
+        "full_entropy": 1.62513106499622,
+        "replica_entropy": 1.6251310753717663,
+        "flag_slope": 6.951937379557054e-05,
+        "redistribution_slope": -1.8211689442694523e-05,
+        "intrasector_slope": -0.2366688189984275,
+        "full_statistical_slope": -0.23661751131407463,
+        "replica_slope": -0.2366175227974665
+      },
+      {
+        "material_sites": [
+          0,
+          1,
+          5,
+          6,
+          2,
+          7
+        ],
+        "conditional_entropies": [
+          1.3234096874468433,
+          1.3222665057071823
+        ],
+        "flag_entropy": 0.6931455385817357,
+        "full_entropy": 2.015984670977709,
+        "replica_entropy": 2.015984686240535,
+        "flag_slope": 6.951937379557054e-05,
+        "redistribution_slope": -2.192780696011823e-05,
+        "intrasector_slope": -0.25229852258449786,
+        "full_statistical_slope": -0.25225093101766244,
+        "replica_slope": -0.25225093958081146
+      }
+    ]
+  },
+  {
+    "size": [
+      7,
+      7,
+      3
+    ],
+    "beta": 1.6,
+    "source_xy": [
+      1,
+      0
+    ],
+    "flip_prob": 0.49870700211443614,
+    "deficits": [
+      0.0,
+      1.0471975511965974
+    ],
+    "volumes": [
+      127.30573435631246,
+      127.30573435631246
+    ],
+    "energy_by_assembly": [
+      1.2811567256688963,
+      1.233007845504002
+    ],
+    "curvature_response": 0.020168421092251407,
+    "energy_response_to_deficit_source": 0.02016842072682934,
+    "mixed_derivative": 0.020168420885939755,
+    "regional_entropy": [
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "conditional_entropies": [
+          0.8570453353813858,
+          0.8551428036382402
+        ],
+        "flag_entropy": 0.6931438368691534,
+        "full_entropy": 1.5492403663484904,
+        "replica_entropy": 1.549240376716443,
+        "flag_slope": 9.960974287250186e-05,
+        "redistribution_slope": -3.664151368635432e-05,
+        "intrasector_slope": -0.2367887221797014,
+        "full_statistical_slope": -0.23672575395051526,
+        "replica_slope": -0.2367257528890221
+      },
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8,
+          2,
+          9
+        ],
+        "conditional_entropies": [
+          1.2373574657765967,
+          1.235189995172647
+        ],
+        "flag_entropy": 0.6931438368691534,
+        "full_entropy": 1.9294203698786874,
+        "replica_entropy": 1.9294203851744074,
+        "flag_slope": 9.960974287250186e-05,
+        "redistribution_slope": -4.1744016475827456e-05,
+        "intrasector_slope": -0.2522410413960076,
+        "full_statistical_slope": -0.25218317566961096,
+        "replica_slope": -0.2521831743429459
+      }
+    ]
+  },
+  {
+    "size": [
+      7,
+      7,
+      3
+    ],
+    "beta": 1.6,
+    "source_xy": [
+      0,
+      0
+    ],
+    "flip_prob": 0.49870700211443614,
+    "deficits": [
+      0.0,
+      1.0471975511965974
+    ],
+    "volumes": [
+      127.30573435631246,
+      127.30573435631246
+    ],
+    "energy_by_assembly": [
+      1.2811567256688974,
+      1.328853500285478
+    ],
+    "curvature_response": -0.0199790445083069,
+    "energy_response_to_deficit_source": -0.019979044687534753,
+    "mixed_derivative": -0.01997904462314022,
+    "regional_entropy": [
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "conditional_entropies": [
+          0.8570453353813858,
+          0.8551428036382402
+        ],
+        "flag_entropy": 0.6931438368691534,
+        "full_entropy": 1.5492403663484904,
+        "replica_entropy": 1.549240376716443,
+        "flag_slope": -9.867448796955017e-05,
+        "redistribution_slope": 3.629761505399495e-05,
+        "intrasector_slope": -0.2385340394850024,
+        "full_statistical_slope": -0.23859641635791795,
+        "replica_slope": -0.238596412072134
+      },
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8,
+          2,
+          9
+        ],
+        "conditional_entropies": [
+          1.2373574657765967,
+          1.235189995172647
+        ],
+        "flag_entropy": 0.6931438368691534,
+        "full_entropy": 1.9294203698786874,
+        "replica_entropy": 1.9294203851744074,
+        "flag_slope": -9.867448796955017e-05,
+        "redistribution_slope": 4.1352275935883226e-05,
+        "intrasector_slope": -0.2387832600539483,
+        "full_statistical_slope": -0.23884058226598195,
+        "replica_slope": -0.23884057509526713
+      }
+    ]
+  },
+  {
+    "size": [
+      7,
+      7,
+      3
+    ],
+    "beta": 1.6,
+    "source_xy": [
+      3,
+      3
+    ],
+    "flip_prob": 0.49870700211443614,
+    "deficits": [
+      0.0,
+      1.0471975511965974
+    ],
+    "volumes": [
+      127.30573435631246,
+      127.30573435631246
+    ],
+    "energy_by_assembly": [
+      1.2811567256688976,
+      1.2811617793016565
+    ],
+    "curvature_response": -2.1167728586560298e-06,
+    "energy_response_to_deficit_source": -2.1169577202329037e-06,
+    "mixed_derivative": -2.1168465799803473e-06,
+    "regional_entropy": [
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "conditional_entropies": [
+          0.8570453353813858,
+          0.8551428036382402
+        ],
+        "flag_entropy": 0.6931438368691534,
+        "full_entropy": 1.5492403663484904,
+        "replica_entropy": 1.549240376716443,
+        "flag_slope": -1.052357964420755e-08,
+        "redistribution_slope": 4.036972839915914e-09,
+        "intrasector_slope": -0.0005855253702432536,
+        "full_statistical_slope": -0.000585531856850058,
+        "replica_slope": -0.0005855343987448691
+      },
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8,
+          2,
+          9
+        ],
+        "conditional_entropies": [
+          1.2373574657765967,
+          1.235189995172647
+        ],
+        "flag_entropy": 0.6931438368691534,
+        "full_entropy": 1.9294203698786874,
+        "replica_entropy": 1.9294203851744074,
+        "flag_slope": -1.052357964420755e-08,
+        "redistribution_slope": 4.657380576588577e-09,
+        "intrasector_slope": -0.0009165057110738115,
+        "full_statistical_slope": -0.0009165115772728791,
+        "replica_slope": -0.0009165140868461208
+      }
+    ]
+  },
+  {
+    "size": [
+      7,
+      7,
+      3
+    ],
+    "beta": 3.2,
+    "source_xy": [
+      1,
+      0
+    ],
+    "flip_prob": 0.49821360053764446,
+    "deficits": [
+      0.0,
+      1.0471975511965974
+    ],
+    "volumes": [
+      127.30573435631246,
+      127.30573435631246
+    ],
+    "energy_by_assembly": [
+      1.2239252024060296,
+      1.179213555088123
+    ],
+    "curvature_response": 0.037457063887253006,
+    "energy_response_to_deficit_source": 0.03745706402269455,
+    "mixed_derivative": 0.037457063923587344,
+    "regional_entropy": [
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8
+        ],
+        "conditional_entropies": [
+          0.37811310122032626,
+          0.3772522260308699
+        ],
+        "flag_entropy": 0.6931407981002808,
+        "full_entropy": 1.0708249995928638,
+        "replica_entropy": 1.0708250070479153,
+        "flag_slope": 0.0002555909401710556,
+        "redistribution_slope": -3.079247008903711e-05,
+        "intrasector_slope": -0.02027584242929442,
+        "full_statistical_slope": -0.0200510439592124,
+        "replica_slope": -0.020051046933922123
+      },
+      {
+        "material_sites": [
+          0,
+          1,
+          7,
+          8,
+          2,
+          9
+        ],
+        "conditional_entropies": [
+          0.5299587743677847,
+          0.5290910115824634
+        ],
+        "flag_entropy": 0.6931407981002808,
+        "full_entropy": 1.222667241246391,
+        "replica_entropy": 1.222667251902232,
+        "flag_slope": 0.0002555909401710556,
+        "redistribution_slope": -3.103880942326165e-05,
+        "intrasector_slope": -0.024164875372513987,
+        "full_statistical_slope": -0.023940323241766193,
+        "replica_slope": -0.023940330273752863
+      }
+    ]
+  }
+]

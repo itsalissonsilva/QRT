@@ -1,0 +1,142 @@
+{
+  "ensemble": "Gibbs reference with physical mean energy fixed",
+  "data": [
+    {
+      "size": 192,
+      "beta": 16.0,
+      "beta_slope": -1.4130166245182316,
+      "energy_derivative": 1.3701330306937193e-19,
+      "intervals": [
+        {
+          "endpoints": [
+            70.5,
+            93.5
+          ],
+          "modular": -0.6432498019577295,
+          "conditional_completion": 0.6432498019577295,
+          "volume_over_six": 0.6156646604422638,
+          "stress_lapse": -0.6417133924348352
+        },
+        {
+          "endpoints": [
+            83.5,
+            108.5
+          ],
+          "modular": -0.6145359604628677,
+          "conditional_completion": 0.6145359604628677,
+          "volume_over_six": 0.5883461805469533,
+          "stress_lapse": -0.6131199859843844
+        },
+        {
+          "endpoints": [
+            77.5,
+            102.5
+          ],
+          "modular": -0.8719645622638369,
+          "conditional_completion": 0.8719645622638369,
+          "volume_over_six": 0.8315615784123928,
+          "stress_lapse": -0.870576481143272
+        }
+      ]
+    },
+    {
+      "size": 384,
+      "beta": 32.0,
+      "beta_slope": -2.8260332490364632,
+      "energy_derivative": -4.899925494404069e-19,
+      "intervals": [
+        {
+          "endpoints": [
+            141.5,
+            188.5
+          ],
+          "modular": -0.6713995798211819,
+          "conditional_completion": 0.6713995798211819,
+          "volume_over_six": 0.6642901528392158,
+          "stress_lapse": -0.6710292419315328
+        },
+        {
+          "endpoints": [
+            168.5,
+            215.5
+          ],
+          "modular": -0.5588666877291134,
+          "conditional_completion": 0.5588666877291134,
+          "volume_over_six": 0.5532230091343405,
+          "stress_lapse": -0.5585166968043788
+        },
+        {
+          "endpoints": [
+            155.5,
+            204.5
+          ],
+          "modular": -0.84467809074393,
+          "conditional_completion": 0.84467809074393,
+          "volume_over_six": 0.8351658598600156,
+          "stress_lapse": -0.8443347188552356
+        }
+      ]
+    },
+    {
+      "size": 768,
+      "beta": 64.0,
+      "beta_slope": -5.6520664980729265,
+      "energy_derivative": 5.334595275425722e-19,
+      "intervals": [
+        {
+          "endpoints": [
+            283.5,
+            376.5
+          ],
+          "modular": -0.661493023827912,
+          "conditional_completion": 0.661493023827912,
+          "volume_over_six": 0.6597562250168628,
+          "stress_lapse": -0.6614003089851401
+        },
+        {
+          "endpoints": [
+            337.5,
+            430.5
+          ],
+          "modular": -0.5488759753004455,
+          "conditional_completion": 0.5488759753004455,
+          "volume_over_six": 0.5475037753935815,
+          "stress_lapse": -0.5487887745232065
+        },
+        {
+          "endpoints": [
+            310.5,
+            411.5
+          ],
+          "modular": -0.8478288572834711,
+          "conditional_completion": 0.8478288572834711,
+          "volume_over_six": 0.845441192378395,
+          "stress_lapse": -0.847749087168452
+        }
+      ]
+    }
+  ],
+  "finite_energy_lifts": [
+    {
+      "amplitude": 0.001,
+      "beta": 7.999294278465843,
+      "mean_energy_error": -7.105427357601002e-15,
+      "upper_minus_lower_entropy": 4.209010331379659e-07,
+      "gap_over_s_squared": 0.4209010331379659
+    },
+    {
+      "amplitude": 0.002,
+      "beta": 7.998590127008773,
+      "mean_energy_error": -7.105427357601002e-15,
+      "upper_minus_lower_entropy": 1.6809713514476243e-06,
+      "gap_over_s_squared": 0.4202428378619061
+    },
+    {
+      "amplitude": 0.004,
+      "beta": 7.997186513539381,
+      "mean_energy_error": -7.105427357601002e-15,
+      "upper_minus_lower_entropy": 6.70290155646569e-06,
+      "gap_over_s_squared": 0.41893134727910564
+    }
+  ]
+}

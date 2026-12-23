@@ -1,0 +1,120 @@
+{
+  "geometries": [
+    {
+      "m": 4,
+      "vertices": 162,
+      "integrated_scalar_curvature": 25.132741228718235,
+      "local_deficit_max": 0.0775701889775533,
+      "minimum_port_success": 0.673004831701732,
+      "area": 1116.7212498743288,
+      "first_gap_times_area_over_4pi": 1.962218944071651,
+      "diffusion_times_over_area_radius_squared": [
+        0.14,
+        0.19,
+        0.24,
+        0.29
+      ],
+      "trace_minus_volume": [
+        1.1766013267778668,
+        0.7706109786115629,
+        0.6116355681381291,
+        0.5333229823975261
+      ],
+      "trace_truncation_bound": 0.0
+    },
+    {
+      "m": 8,
+      "vertices": 642,
+      "integrated_scalar_curvature": 25.132741228717858,
+      "local_deficit_max": 0.019573786003676652,
+      "minimum_port_success": 0.5799258415683645,
+      "area": 5968.349334212118,
+      "first_gap_times_area_over_4pi": 1.9904338819441376,
+      "diffusion_times_over_area_radius_squared": [
+        0.14,
+        0.19,
+        0.24,
+        0.29
+      ],
+      "trace_minus_volume": [
+        0.5114666353769959,
+        0.43948775707738985,
+        0.4096635678228946,
+        0.3955671346362535
+      ],
+      "trace_truncation_bound": 1.320619278602408e-05
+    },
+    {
+      "m": 12,
+      "vertices": 1442,
+      "integrated_scalar_curvature": 25.13274122871759,
+      "local_deficit_max": 0.008714542728405661,
+      "minimum_port_success": 0.5336300124051035,
+      "area": 15836.368224171356,
+      "first_gap_times_area_over_4pi": 1.9957363544790758,
+      "diffusion_times_over_area_radius_squared": [
+        0.14,
+        0.19,
+        0.24,
+        0.29
+      ],
+      "trace_minus_volume": [
+        0.4158217093388714,
+        0.3870465195169386,
+        0.3762091858127583,
+        0.3721705258004522
+      ],
+      "trace_truncation_bound": 3.3656056092418355e-06
+    },
+    {
+      "m": 16,
+      "vertices": 2562,
+      "integrated_scalar_curvature": 25.132741228716796,
+      "local_deficit_max": 0.004904906562984479,
+      "minimum_port_success": 0.5039309920032895,
+      "area": 31619.471532841402,
+      "first_gap_times_area_over_4pi": 1.997597998936044,
+      "diffusion_times_over_area_radius_squared": [
+        0.14,
+        0.19,
+        0.24,
+        0.29
+      ],
+      "trace_minus_volume": [
+        0.3835735494597978,
+        0.36916803736478254,
+        0.3647331300499861,
+        0.36411311971228066
+      ],
+      "trace_truncation_bound": 2.5986145613048507e-06
+    },
+    {
+      "m": 20,
+      "vertices": 4002,
+      "integrated_scalar_curvature": 25.13274122871672,
+      "local_deficit_max": 0.0031400226422704236,
+      "minimum_port_success": 0.48176038396747917,
+      "area": 54045.00325699633,
+      "first_gap_times_area_over_4pi": 1.9984606909634097,
+      "diffusion_times_over_area_radius_squared": [
+        0.14,
+        0.19,
+        0.24,
+        0.29
+      ],
+      "trace_minus_volume": [
+        0.3688475993800555,
+        0.36097219475716624,
+        0.3594606583047266,
+        0.3604060307559216
+      ],
+      "trace_truncation_bound": 2.7031934541389994e-06
+    }
+  ],
+  "heat_constant_after_mesh_and_small_time_extrapolation": {
+    "quadratic_all": 0.33941531423536664,
+    "quadratic_last_four": 0.33366330591717286,
+    "linear_last_two": 0.33225487498503053
+  },
+  "minimal_scalar_smooth_prediction": 0.3333333333333333
+}
