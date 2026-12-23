@@ -1,0 +1,164 @@
+{
+  "panel_dimension": 6,
+  "clockwise_and_anticlockwise_rates": 1.0,
+  "interpretation": "Permutation and sign-reversal transport of labeled differences.",
+  "results": [
+    {
+      "flip_rate": 0.0,
+      "invariant_maps": 6,
+      "relaxation_gap": 0.9999999999999987,
+      "projected_rank": 6,
+      "release": [
+        {
+          "time": 0.0,
+          "transient_fraction": 1.0
+        },
+        {
+          "time": 1.0,
+          "transient_fraction": 0.24115164816874307
+        },
+        {
+          "time": 5.0,
+          "transient_fraction": 0.004377800740079962
+        },
+        {
+          "time": 15.0,
+          "transient_fraction": 1.9875184588813133e-07
+        }
+      ]
+    },
+    {
+      "flip_rate": 0.001,
+      "invariant_maps": 1,
+      "relaxation_gap": 0.0006659262883871946,
+      "projected_rank": 6,
+      "release": [
+        {
+          "time": 0.0,
+          "transient_fraction": 1.0
+        },
+        {
+          "time": 1.0,
+          "transient_fraction": 0.3879969421110288
+        },
+        {
+          "time": 5.0,
+          "transient_fraction": 0.31251801034320015
+        },
+        {
+          "time": 15.0,
+          "transient_fraction": 0.3104156706857555
+        }
+      ]
+    },
+    {
+      "flip_rate": 0.01,
+      "invariant_maps": 1,
+      "relaxation_gap": 0.006592957888906906,
+      "projected_rank": 6,
+      "release": [
+        {
+          "time": 0.0,
+          "transient_fraction": 1.0
+        },
+        {
+          "time": 1.0,
+          "transient_fraction": 0.3848951267623077
+        },
+        {
+          "time": 5.0,
+          "transient_fraction": 0.30230511821837863
+        },
+        {
+          "time": 15.0,
+          "transient_fraction": 0.28291889374750284
+        }
+      ]
+    },
+    {
+      "flip_rate": 0.25,
+      "invariant_maps": 1,
+      "relaxation_gap": 0.12671587650214283,
+      "projected_rank": 6,
+      "release": [
+        {
+          "time": 0.0,
+          "transient_fraction": 1.0
+        },
+        {
+          "time": 1.0,
+          "transient_fraction": 0.32000976893388844
+        },
+        {
+          "time": 5.0,
+          "transient_fraction": 0.14498082694092754
+        },
+        {
+          "time": 15.0,
+          "transient_fraction": 0.03747094848037061
+        }
+      ]
+    },
+    {
+      "flip_rate": 1.0,
+      "invariant_maps": 1,
+      "relaxation_gap": 0.26794919243112236,
+      "projected_rank": 6,
+      "release": [
+        {
+          "time": 0.0,
+          "transient_fraction": 1.0
+        },
+        {
+          "time": 1.0,
+          "transient_fraction": 0.24003709317914237
+        },
+        {
+          "time": 5.0,
+          "transient_fraction": 0.05941372134527579
+        },
+        {
+          "time": 15.0,
+          "transient_fraction": 0.0039068913445217505
+        }
+      ]
+    }
+  ],
+  "finite_size": [
+    {
+      "panel_size": 8,
+      "gap": 0.15224093497742563,
+      "rescaled_gap": 9.74341983855524,
+      "lower_bound": 0.0078125,
+      "upper_bound": 0.585786437626905
+    },
+    {
+      "panel_size": 16,
+      "gap": 0.03842943919353964,
+      "rescaled_gap": 9.837936433546147,
+      "lower_bound": 0.001953125,
+      "upper_bound": 0.15224093497742647
+    },
+    {
+      "panel_size": 32,
+      "gap": 0.009630546655606243,
+      "rescaled_gap": 9.861679775340793,
+      "lower_bound": 0.00048828125,
+      "upper_bound": 0.038429439193539104
+    },
+    {
+      "panel_size": 64,
+      "gap": 0.002409087589654402,
+      "rescaled_gap": 9.86762276722443,
+      "lower_bound": 0.0001220703125,
+      "upper_bound": 0.009630546655606228
+    },
+    {
+      "panel_size": 128,
+      "gap": 0.0006023626075913756,
+      "rescaled_gap": 9.869108962777098,
+      "lower_bound": 3.0517578125e-05,
+      "upper_bound": 0.0024090875896552147
+    }
+  ]
+}

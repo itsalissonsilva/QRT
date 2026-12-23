@@ -1,0 +1,10 @@
+{
+  "initial_inputs": "Four Python sources only; no archived numerical data.",
+  "numerical_records": [
+    "receiver.json",
+    "transport.json",
+    "dynamics.json"
+  ],
+  "figure": "collective_responses.png",
+  "scope": "Algebraic selection, receiver tomography and regional dynamics."
+}

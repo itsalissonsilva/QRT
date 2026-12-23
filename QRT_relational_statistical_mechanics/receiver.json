@@ -1,0 +1,85 @@
+{
+  "flag_probability": 0.7142857142857143,
+  "reference_completion_nats": 1.3476405604700559,
+  "marginal_conversion_nats": 0.9162907318741551,
+  "native_fixed_algebra_dimension": 20,
+  "tested_screen_record_dimension": 6,
+  "routing": [
+    {
+      "amplitude_gain": 0.25,
+      "frame_singular_values": [
+        1.684024198163435,
+        0.48412291827592724,
+        0.4841229182759272,
+        0.4841229182759271,
+        0.4841229182759271,
+        0.4841229182759271
+      ],
+      "frame_rank": 6,
+      "covariance_error": 1.8965705364352724e-16,
+      "incremental_merging_nats": -0.03975462410608177,
+      "transport_prediction_nats": -0.03975462410608227
+    },
+    {
+      "amplitude_gain": 0.5,
+      "frame_singular_values": [
+        1.8371173070873836,
+        0.3872983346207418,
+        0.38729833462074176,
+        0.38729833462074176,
+        0.38729833462074165,
+        0.3872983346207416
+      ],
+      "frame_rank": 6,
+      "covariance_error": 1.9588602031659558e-16,
+      "incremental_merging_nats": -0.0392428348404501,
+      "transport_prediction_nats": -0.03924283484045066
+    },
+    {
+      "amplitude_gain": 0.9,
+      "frame_singular_values": [
+        2.2943553924069104,
+        0.09811557810392132,
+        0.09811557810392131,
+        0.09811557810392121,
+        0.09811557810392119,
+        0.09811557810392119
+      ],
+      "frame_rank": 6,
+      "covariance_error": 5.0317742812223273e-17,
+      "incremental_merging_nats": -0.038503824139713316,
+      "transport_prediction_nats": -0.03850382413971349
+    },
+    {
+      "amplitude_gain": 0.99,
+      "frame_singular_values": [
+        2.4332414608227158,
+        0.010276315811937194,
+        0.010276315811937114,
+        0.010276315811937092,
+        0.010276315811937027,
+        0.01027631581193702
+      ],
+      "frame_rank": 6,
+      "covariance_error": 1.0024174693945188e-16,
+      "incremental_merging_nats": -0.038351090880818006,
+      "transport_prediction_nats": -0.03835109088081862
+    },
+    {
+      "amplitude_gain": 1.0,
+      "frame_singular_values": [
+        2.449489742783179,
+        2.866583523299505e-16,
+        1.0947644252537631e-47,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "frame_rank": 1,
+      "covariance_error": 0.0,
+      "incremental_merging_nats": -0.03833442764227346,
+      "transport_prediction_nats": -0.038334427642274085
+    }
+  ],
+  "scope": "Statistical receiver and accessible directional probes only."
+}
