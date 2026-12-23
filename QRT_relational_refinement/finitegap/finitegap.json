@@ -1,0 +1,719 @@
+{
+  "native": {
+    "mu": 0.8180394129044247,
+    "J": 1.0874267937330635,
+    "p0": 0.29959058299014496,
+    "p1": 0.15516264663468404,
+    "bright_gap": 0.8139410298049851,
+    "path_empty": 0.09724936893826115,
+    "path_occupied": 0.018701327657840428,
+    "path_asym": 0.039274020640210364,
+    "same_bond": 0.11708872173899067,
+    "energy_gradient_asym": 0.03934401965464328,
+    "double_excitation": 5.288147526114194e-06,
+    "high_rod_matrix": 0.030590031912277438,
+    "dlogJ": -0.0562613172464951
+  },
+  "half_filled_ring": [
+    {
+      "t": 0.001,
+      "k": 1.5707963267948966,
+      "upper_gap": 0.8093104882023532,
+      "energy_low": 4.018847042860591e-12,
+      "energy_high": 8.626967814446213e-08,
+      "mixed_low": 3.6914984135719626e-06,
+      "mixed_high": 2.1865635498125357e-05,
+      "high_energy_prediction": 8.697888688965454e-08,
+      "high_mixed_prediction": 2.1630419001884273e-05,
+      "low_mixed_prediction": 3.691716960466899e-06,
+      "high_energy_ratio": 0.9918461965822563,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931471992798448,
+          "matter": 0.6931471805599456,
+          "excess": 1.8719899186336875e-08,
+          "purity_ratio": 0.9999999982888056,
+          "excess_slope": 3.136380044566067e-11
+        },
+        {
+          "sites": 2,
+          "full": 0.8329910807813881,
+          "matter": 0.8329911191161724,
+          "excess": -3.833478434689397e-08,
+          "purity_ratio": 1.0000000400193216,
+          "excess_slope": 1.4325207686738395e-08
+        },
+        {
+          "sites": 3,
+          "full": 0.6931471992798447,
+          "matter": 0.6931477353135329,
+          "excess": -5.360336882143102e-07,
+          "purity_ratio": 1.0000000565975575,
+          "excess_slope": -1.1102230246251565e-12
+        }
+      ]
+    },
+    {
+      "t": 0.001,
+      "k": 3.141592653589793,
+      "upper_gap": 0.8093104882023532,
+      "energy_low": 1.8097308398598324e-11,
+      "energy_high": 2.300467189817944e-07,
+      "mixed_low": 1.107874547204643e-05,
+      "mixed_high": 4.3719594249058164e-05,
+      "high_energy_prediction": 2.3193312207735982e-07,
+      "high_mixed_prediction": 4.326083800376854e-05,
+      "low_mixed_prediction": 1.1078437869321393e-05,
+      "high_energy_ratio": 0.991866607586405,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931471992798448,
+          "matter": 0.6931471805599456,
+          "excess": 1.8719899186336875e-08,
+          "purity_ratio": 0.9999999982888056,
+          "excess_slope": 0.0
+        },
+        {
+          "sites": 2,
+          "full": 0.8329910807813881,
+          "matter": 0.8329911191161724,
+          "excess": -3.833478434689397e-08,
+          "purity_ratio": 1.0000000400193216,
+          "excess_slope": 2.220446049250313e-12
+        },
+        {
+          "sites": 3,
+          "full": 0.6931471992798447,
+          "matter": 0.6931477353135329,
+          "excess": -5.360336882143102e-07,
+          "purity_ratio": 1.0000000565975575,
+          "excess_slope": 2.129357801194942e-07
+        }
+      ]
+    },
+    {
+      "t": 0.004,
+      "k": 1.5707963267948966,
+      "upper_gap": 0.7952157386123146,
+      "energy_low": 2.5719322886900415e-10,
+      "energy_high": 1.3471388559742465e-06,
+      "mixed_low": 1.4766375932810036e-05,
+      "mixed_high": 9.022597441846124e-05,
+      "high_energy_prediction": 1.3916621902344727e-06,
+      "high_mixed_prediction": 8.652167600753709e-05,
+      "low_mixed_prediction": 1.4766867841867595e-05,
+      "high_energy_ratio": 0.9680070820543564,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931474323408314,
+          "matter": 0.6931471805599454,
+          "excess": 2.517808860291737e-07,
+          "purity_ratio": 0.9999999737001758,
+          "excess_slope": 1.668387650255454e-09
+        },
+        {
+          "sites": 2,
+          "full": 0.8329913233518393,
+          "matter": 0.8329919924060722,
+          "excess": -6.690542329046423e-07,
+          "purity_ratio": 1.0000006464034272,
+          "excess_slope": 2.3453239350601507e-07
+        },
+        {
+          "sites": 3,
+          "full": 0.6931474323408314,
+          "matter": 0.6931548186901635,
+          "excess": -7.386349332061393e-06,
+          "purity_ratio": 1.000000913918374,
+          "excess_slope": -2.7755575615628914e-13
+        }
+      ]
+    },
+    {
+      "t": 0.004,
+      "k": 3.141592653589793,
+      "upper_gap": 0.7952157386123146,
+      "energy_low": 1.158551414790574e-09,
+      "energy_high": 3.5925642176376983e-06,
+      "mixed_low": 4.432847388589406e-05,
+      "mixed_high": 0.00018026343497070703,
+      "high_energy_prediction": 3.710929953237757e-06,
+      "high_mixed_prediction": 0.00017304335201507416,
+      "low_mixed_prediction": 4.431375147728557e-05,
+      "high_energy_ratio": 0.9681034842770919,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931474323408314,
+          "matter": 0.6931471805599454,
+          "excess": 2.517808860291737e-07,
+          "purity_ratio": 0.9999999737001758,
+          "excess_slope": -8.326672684688674e-13
+        },
+        {
+          "sites": 2,
+          "full": 0.8329913233518393,
+          "matter": 0.8329919924060722,
+          "excess": -6.690542329046423e-07,
+          "purity_ratio": 1.0000006464034272,
+          "excess_slope": 2.4980018054066022e-12
+        },
+        {
+          "sites": 3,
+          "full": 0.6931474323408314,
+          "matter": 0.6931548186901635,
+          "excess": -7.386349332061393e-06,
+          "purity_ratio": 1.000000913918374,
+          "excess_slope": 2.936940968201185e-06
+        }
+      ]
+    },
+    {
+      "t": 0.0125,
+      "k": 1.5707963267948966,
+      "upper_gap": 0.7536597279146067,
+      "energy_low": 7.856929759394544e-09,
+      "energy_high": 1.230221636802731e-05,
+      "mixed_low": 4.622510041764714e-05,
+      "mixed_high": 0.0003050013603410895,
+      "high_energy_prediction": 1.3590451076508528e-05,
+      "high_mixed_prediction": 0.0002703802375235535,
+      "low_mixed_prediction": 4.6146462005836246e-05,
+      "high_energy_ratio": 0.9052103052923706,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931491305424391,
+          "matter": 0.693147180559945,
+          "excess": 1.949982494142688e-06,
+          "purity_ratio": 0.9999997703179865,
+          "excess_slope": 3.855388230888934e-08
+        },
+        {
+          "sites": 2,
+          "full": 0.8329931000085522,
+          "matter": 0.8330003585052622,
+          "excess": -7.258496710016438e-06,
+          "purity_ratio": 1.0000064771278303,
+          "excess_slope": 2.43796122179063e-06
+        },
+        {
+          "sites": 3,
+          "full": 0.6931491305424389,
+          "matter": 0.6932125956500899,
+          "excess": -6.346510765098401e-05,
+          "purity_ratio": 1.000009151061854,
+          "excess_slope": 5.551115123125783e-13
+        }
+      ]
+    },
+    {
+      "t": 0.0125,
+      "k": 3.141592653589793,
+      "upper_gap": 0.7536597279146067,
+      "energy_low": 3.5436328598715206e-08,
+      "energy_high": 3.2819571194072915e-05,
+      "mixed_low": 0.00013889626376998562,
+      "mixed_high": 0.0006081134982713765,
+      "high_energy_prediction": 3.6239550324587485e-05,
+      "high_mixed_prediction": 0.0005407604750471068,
+      "low_mixed_prediction": 0.00013848047336651744,
+      "high_energy_ratio": 0.9056285439559052,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931491305424391,
+          "matter": 0.693147180559945,
+          "excess": 1.949982494142688e-06,
+          "purity_ratio": 0.9999997703179865,
+          "excess_slope": -2.248201624865942e-11
+        },
+        {
+          "sites": 2,
+          "full": 0.8329931000085522,
+          "matter": 0.8330003585052622,
+          "excess": -7.258496710016438e-06,
+          "purity_ratio": 1.0000064771278303,
+          "excess_slope": -2.7755575615628914e-12
+        },
+        {
+          "sites": 3,
+          "full": 0.6931491305424389,
+          "matter": 0.6932125956500899,
+          "excess": -6.346510765098401e-05,
+          "purity_ratio": 1.000009151061854,
+          "excess_slope": 2.5421782734458276e-05
+        }
+      ]
+    },
+    {
+      "t": 0.025,
+      "k": 1.5707963267948966,
+      "upper_gap": 0.6885867615555948,
+      "energy_low": 6.31490484835799e-08,
+      "energy_high": 4.4801232288164764e-05,
+      "mixed_low": 9.310512750624022e-05,
+      "mixed_high": 0.0006709111740657204,
+      "high_energy_prediction": 5.436180430603411e-05,
+      "high_mixed_prediction": 0.000540760475047107,
+      "low_mixed_prediction": 9.229292401167249e-05,
+      "high_energy_ratio": 0.824130708317786,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.69315335517378,
+          "matter": 0.6931471805599454,
+          "excess": 6.174613834564191e-06,
+          "purity_ratio": 0.9999992160318989,
+          "excess_slope": 2.2950114031417002e-07
+        },
+        {
+          "sites": 2,
+          "full": 0.8329975375422056,
+          "matter": 0.8330294224405552,
+          "excess": -3.1884898349598956e-05,
+          "purity_ratio": 1.0000268362654159,
+          "excess_slope": 1.0604813971415439e-05
+        },
+        {
+          "sites": 3,
+          "full": 0.6931533551737801,
+          "matter": 0.6933894130299569,
+          "excess": -0.00023605785617686337,
+          "purity_ratio": 1.0000378819251132,
+          "excess_slope": 5.551115123125783e-13
+        }
+      ]
+    },
+    {
+      "t": 0.025,
+      "k": 3.141592653589793,
+      "upper_gap": 0.6885867615555948,
+      "energy_low": 2.855713133337008e-07,
+      "energy_high": 0.00011962636882058712,
+      "mixed_low": 0.00028024505849515895,
+      "mixed_high": 0.001333958484484945,
+      "high_energy_prediction": 0.00014495820129834994,
+      "high_mixed_prediction": 0.0010815209500942137,
+      "low_mixed_prediction": 0.0002769609467330349,
+      "high_energy_ratio": 0.8252473316385502,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.69315335517378,
+          "matter": 0.6931471805599454,
+          "excess": 6.174613834564191e-06,
+          "purity_ratio": 0.9999992160318989,
+          "excess_slope": -2.600697435184429e-10
+        },
+        {
+          "sites": 2,
+          "full": 0.8329975375422056,
+          "matter": 0.8330294224405552,
+          "excess": -3.1884898349598956e-05,
+          "purity_ratio": 1.0000268362654159,
+          "excess_slope": -8.326672684688674e-13
+        },
+        {
+          "sites": 3,
+          "full": 0.6931533551737801,
+          "matter": 0.6933894130299569,
+          "excess": -0.00023605785617686337,
+          "purity_ratio": 1.0000378819251132,
+          "excess_slope": 9.564033648379322e-05
+        }
+      ]
+    },
+    {
+      "t": 0.05,
+      "k": 1.5707963267948966,
+      "upper_gap": 0.5482409377294756,
+      "energy_low": 5.159299774140888e-07,
+      "energy_high": 0.00015091748099842857,
+      "mixed_low": 0.00019201593666969604,
+      "mixed_high": 0.0015448786441652612,
+      "high_energy_prediction": 0.00021744721722413644,
+      "high_mixed_prediction": 0.001081520950094214,
+      "low_mixed_prediction": 0.00018458584802334498,
+      "high_energy_ratio": 0.6940419055483634,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931642393172948,
+          "matter": 0.6931471805599454,
+          "excess": 1.705875734936413e-05,
+          "purity_ratio": 0.9999976734692366,
+          "excess_slope": 1.1295131496780186e-06
+        },
+        {
+          "sites": 2,
+          "full": 0.8330090096034304,
+          "matter": 0.8331533982970689,
+          "excess": -0.0001443886936385308,
+          "purity_ratio": 1.00011425733616,
+          "excess_slope": 4.8994696077997446e-05
+        },
+        {
+          "sites": 3,
+          "full": 0.6931642393172948,
+          "matter": 0.694053005934965,
+          "excess": -0.0008887666176702336,
+          "purity_ratio": 1.0001610846726077,
+          "excess_slope": 0.0
+        }
+      ]
+    },
+    {
+      "t": 0.05,
+      "k": 3.141592653589793,
+      "upper_gap": 0.5482409377294756,
+      "energy_low": 2.3523711526879535e-06,
+      "energy_high": 0.00040416687623717675,
+      "mixed_low": 0.0005806604162946672,
+      "mixed_high": 0.003055377468161971,
+      "high_energy_prediction": 0.0005798328051933998,
+      "high_mixed_prediction": 0.0021630419001884274,
+      "low_mixed_prediction": 0.0005539218934660698,
+      "high_energy_ratio": 0.6970403754619736,
+      "actual_regional_sewing": [
+        {
+          "sites": 1,
+          "full": 0.6931642393172948,
+          "matter": 0.6931471805599454,
+          "excess": 1.705875734936413e-05,
+          "purity_ratio": 0.9999976734692366,
+          "excess_slope": -2.3189783426857957e-09
+        },
+        {
+          "sites": 2,
+          "full": 0.8330090096034304,
+          "matter": 0.8331533982970689,
+          "excess": -0.0001443886936385308,
+          "purity_ratio": 1.00011425733616,
+          "excess_slope": -1.3877787807814457e-12
+        },
+        {
+          "sites": 3,
+          "full": 0.6931642393172948,
+          "matter": 0.694053005934965,
+          "excess": -0.0008887666176702336,
+          "purity_ratio": 1.0001610846726077,
+          "excess_slope": 0.00036713905304797123
+        }
+      ]
+    }
+  ],
+  "cubic_derivative": [
+    {
+      "length": 32,
+      "mode": 1,
+      "k": 0.19634954084936207,
+      "khat_squared": 0.038429439193539104,
+      "bond_correlation": 0.19896736211517438,
+      "energy_dirac": 1.0015656114086265e-08,
+      "energy_high_single": 1.1173695572171958e-09,
+      "energy_high_double": 2.3540093244705886e-13,
+      "high_over_dirac": 0.11158579581998784,
+      "mixed_high": 2.3389762876981043e-07,
+      "mixed_odd": 2.028948049177704e-08,
+      "mixed_dressing": -5.634940060664057e-10,
+      "mixed_sum": 2.5362361525552104e-07
+    },
+    {
+      "length": 32,
+      "mode": 2,
+      "k": 0.39269908169872414,
+      "khat_squared": 0.15224093497742647,
+      "bond_correlation": 0.19896736211517438,
+      "energy_dirac": 1.4284389258052492e-07,
+      "energy_high_single": 4.4663055077839365e-09,
+      "energy_high_double": 9.325574039686586e-13,
+      "high_over_dirac": 0.031273567140223404,
+      "mixed_high": 9.266019603769191e-07,
+      "mixed_odd": 8.33458587722385e-08,
+      "mixed_dressing": -8.03658555719718e-09,
+      "mixed_sum": 1.0019112335919605e-06
+    },
+    {
+      "length": 32,
+      "mode": 4,
+      "k": 0.7853981633974483,
+      "khat_squared": 0.585786437626905,
+      "bond_correlation": 0.19896736211517438,
+      "energy_dirac": 1.3428267526012637e-06,
+      "energy_high_single": 1.7768150047815743e-08,
+      "energy_high_double": 3.5882562047743247e-12,
+      "high_over_dirac": 0.013234572717287545,
+      "mixed_high": 3.565341092707979e-06,
+      "mixed_odd": 3.524760572785465e-07,
+      "mixed_dressing": -7.554920193518049e-08,
+      "mixed_sum": 3.842267948051345e-06
+    },
+    {
+      "length": 32,
+      "mode": 8,
+      "k": 1.5707963267948966,
+      "khat_squared": 2.0000000000000004,
+      "bond_correlation": 0.19896736211517438,
+      "energy_dirac": 6.501032168151969e-06,
+      "energy_high_single": 6.715586324604108e-08,
+      "energy_high_double": 1.225107299960991e-11,
+      "high_over_dirac": 0.010331915391542263,
+      "mixed_high": 1.2172835913209694e-05,
+      "mixed_odd": 1.4565190666053997e-06,
+      "mixed_dressing": -3.657566332420678e-07,
+      "mixed_sum": 1.3263598346573026e-05
+    },
+    {
+      "length": 64,
+      "mode": 1,
+      "k": 0.09817477042468103,
+      "khat_squared": 0.009630546655606228,
+      "bond_correlation": 0.1989668848456014,
+      "energy_dirac": 8.655891806776416e-10,
+      "energy_high_single": 2.7938001459779566e-10,
+      "energy_high_double": 5.899222636280753e-14,
+      "high_over_dirac": 0.32283098386857695,
+      "mixed_high": 5.8615391493592636e-08,
+      "mixed_odd": 5.023899213009257e-09,
+      "mixed_dressing": -4.8699187499238564e-11,
+      "mixed_sum": 6.359059151910266e-08
+    },
+    {
+      "length": 64,
+      "mode": 2,
+      "k": 0.19634954084936207,
+      "khat_squared": 0.038429439193539104,
+      "bond_correlation": 0.1989668848456014,
+      "energy_dirac": 1.2816546093836982e-08,
+      "energy_high_single": 1.1173695409562231e-09,
+      "energy_high_double": 2.3540077806292503e-13,
+      "high_over_dirac": 0.08720016559466846,
+      "mixed_high": 2.3389706771185493e-07,
+      "mixed_odd": 2.0290177697974222e-08,
+      "mixed_dressing": -7.2107576578969e-10,
+      "mixed_sum": 2.5346616964403947e-07
+    },
+    {
+      "length": 64,
+      "mode": 4,
+      "k": 0.39269908169872414,
+      "khat_squared": 0.15224093497742647,
+      "bond_correlation": 0.1989668848456014,
+      "energy_dirac": 1.4763366270488375e-07,
+      "energy_high_single": 4.466305252583557e-09,
+      "energy_high_double": 9.325567923650191e-13,
+      "high_over_dirac": 0.030258937748539275,
+      "mixed_high": 9.265997377062396e-07,
+      "mixed_odd": 8.334537713212495e-08,
+      "mixed_dressing": -8.306064333701516e-09,
+      "mixed_sum": 1.001639050504663e-06
+    },
+    {
+      "length": 64,
+      "mode": 8,
+      "k": 0.7853981633974483,
+      "khat_squared": 0.585786437626905,
+      "bond_correlation": 0.1989668848456014,
+      "energy_dirac": 1.3485701620628946e-06,
+      "energy_high_single": 1.7768146269510367e-08,
+      "energy_high_double": 3.588253851470876e-12,
+      "high_over_dirac": 0.013178205349120724,
+      "mixed_high": 3.5653325404067226e-06,
+      "mixed_odd": 3.5246450097830806e-07,
+      "mixed_dressing": -7.587233371697782e-08,
+      "mixed_sum": 3.841924707668053e-06
+    },
+    {
+      "length": 128,
+      "mode": 1,
+      "k": 0.04908738521234052,
+      "khat_squared": 0.0024090875896552147,
+      "bond_correlation": 0.19896685551843332,
+      "energy_dirac": 6.894079619199125e-11,
+      "energy_high_single": 6.984716622312617e-11,
+      "energy_high_double": 1.4756943688836794e-14,
+      "high_over_dirac": 1.0133611305018662,
+      "mixed_high": 1.4662676631537589e-08,
+      "mixed_odd": 1.252075338396861e-09,
+      "mixed_dressing": -3.878700005783581e-12,
+      "mixed_sum": 1.5910873269928666e-08
+    },
+    {
+      "length": 128,
+      "mode": 2,
+      "k": 0.09817477042468103,
+      "khat_squared": 0.009630546655606228,
+      "bond_correlation": 0.19896685551843332,
+      "energy_dirac": 1.0399868938168676e-09,
+      "energy_high_single": 2.7938001453504393e-10,
+      "energy_high_double": 5.899222398544515e-14,
+      "high_over_dirac": 0.2686947387706562,
+      "mixed_high": 5.8615382853846184e-08,
+      "mixed_odd": 5.0239441344988955e-09,
+      "mixed_dressing": -5.85110325652278e-11,
+      "mixed_sum": 6.358081595577985e-08
+    },
+    {
+      "length": 128,
+      "mode": 4,
+      "k": 0.19634954084936207,
+      "khat_squared": 0.038429439193539104,
+      "bond_correlation": 0.19896685551843332,
+      "energy_dirac": 1.3117020581213885e-08,
+      "energy_high_single": 1.117369539957023e-09,
+      "energy_high_double": 2.354007685763708e-13,
+      "high_over_dirac": 0.08520265206614268,
+      "mixed_high": 2.3389703323607455e-07,
+      "mixed_odd": 2.0290103048676927e-08,
+      "mixed_dressing": -7.3798085624848e-10,
+      "mixed_sum": 2.53449155428503e-07
+    },
+    {
+      "length": 128,
+      "mode": 8,
+      "k": 0.39269908169872414,
+      "khat_squared": 0.15224093497742647,
+      "bond_correlation": 0.19896685551843332,
+      "energy_dirac": 1.479974400586773e-07,
+      "energy_high_single": 4.466305236902074e-09,
+      "energy_high_double": 9.325567547833651e-13,
+      "high_over_dirac": 0.030184561245692555,
+      "mixed_high": 9.265996011280031e-07,
+      "mixed_odd": 8.334451161670912e-08,
+      "mixed_dressing": -8.326530926810385e-09,
+      "mixed_sum": 1.0016175818179018e-06
+    }
+  ],
+  "separated_slabs": [
+    {
+      "length": 64,
+      "radius": 4.0,
+      "separation": 12.0,
+      "sum_rule_error": 1.6653345369377348e-16,
+      "contact_leakage": -7.689876838749532e-18,
+      "energy_per_t": 1.7557378599040008e-06,
+      "mixed_per_t": -6.391340854381243e-08,
+      "number_multiplier": 5.1308030168920595,
+      "closure_per_energy": -0.036402591755529526,
+      "rod_per_energy": 0.02053599882508448,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 64,
+      "radius": 8,
+      "separation": 24,
+      "sum_rule_error": 1.6653345369377348e-16,
+      "contact_leakage": -3.0944763431395063e-20,
+      "energy_per_t": 1.2925322019024617e-07,
+      "mixed_per_t": -5.1606154854364014e-09,
+      "number_multiplier": 4.39750228173316,
+      "closure_per_energy": -0.03992639779373045,
+      "rod_per_energy": 0.022523903344254536,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 128,
+      "radius": 8.0,
+      "separation": 24.0,
+      "sum_rule_error": 8.326672684688674e-17,
+      "contact_leakage": 1.4587293262312005e-18,
+      "energy_per_t": 1.0376349434066616e-07,
+      "mixed_per_t": -3.8552058624860025e-09,
+      "number_multiplier": 4.974481804516616,
+      "closure_per_energy": -0.037153778281877894,
+      "rod_per_energy": 0.020959769905069908,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 128,
+      "radius": 12,
+      "separation": 36,
+      "sum_rule_error": 8.326672684688674e-17,
+      "contact_leakage": -7.450915979014489e-19,
+      "energy_per_t": 2.174686682120026e-08,
+      "mixed_per_t": -8.334437401100382e-10,
+      "number_multiplier": 4.730798845947383,
+      "closure_per_energy": -0.038324773263316396,
+      "rod_per_energy": 0.02162036988994181,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 192,
+      "radius": 8,
+      "separation": 24,
+      "sum_rule_error": 1.6653345369377348e-16,
+      "contact_leakage": -2.0138616519983448e-18,
+      "energy_per_t": 1.0211704554916341e-07,
+      "mixed_per_t": -3.7634537947863305e-09,
+      "number_multiplier": 5.03679976927664,
+      "closure_per_energy": -0.036854315306002916,
+      "rod_per_energy": 0.020790832172228654,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 192,
+      "radius": 12.0,
+      "separation": 36.0,
+      "sum_rule_error": 1.6653345369377348e-16,
+      "contact_leakage": 7.194130419205654e-19,
+      "energy_per_t": 2.0380805292616002e-08,
+      "mixed_per_t": -7.616094830130693e-10,
+      "number_multiplier": 4.929702840930873,
+      "closure_per_energy": -0.03736895927704101,
+      "rod_per_energy": 0.021081161170107485,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 256,
+      "radius": 8,
+      "separation": 24,
+      "sum_rule_error": 1.6653345369377348e-16,
+      "contact_leakage": -1.2297636227043967e-18,
+      "energy_per_t": 1.018329299053576e-07,
+      "mixed_per_t": -3.746795057567251e-09,
+      "number_multiplier": 5.049444851046452,
+      "closure_per_energy": -0.03679355058377954,
+      "rod_per_energy": 0.02075655262772352,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 256,
+      "radius": 12,
+      "separation": 36,
+      "sum_rule_error": 1.6653345369377348e-16,
+      "contact_leakage": 6.930237104225445e-19,
+      "energy_per_t": 2.0105629062878256e-08,
+      "mixed_per_t": -7.463746451531027e-10,
+      "number_multiplier": 4.980955281367706,
+      "closure_per_energy": -0.037122670612239686,
+      "rod_per_energy": 0.020942220960438945,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    },
+    {
+      "length": 256,
+      "radius": 16.0,
+      "separation": 48.0,
+      "sum_rule_error": 1.6653345369377348e-16,
+      "contact_leakage": 6.470661144786593e-20,
+      "energy_per_t": 6.437924022885843e-09,
+      "mixed_per_t": -2.407570354624348e-10,
+      "number_multiplier": 4.923932538787853,
+      "closure_per_energy": -0.037396687908490385,
+      "rod_per_energy": 0.021096803878920357,
+      "infrared_closure_per_energy": -0.037031153051870394,
+      "infrared_rod_per_energy": 0.02089059264438826
+    }
+  ]
+}

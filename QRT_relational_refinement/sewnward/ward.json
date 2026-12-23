@@ -1,0 +1,365 @@
+{
+  "transfer": {
+    "generator_error": 1.3877787807814457e-16,
+    "temporal_error": 7.632783294297951e-17,
+    "time_hessian_eigenvalues": [
+      0.0,
+      1.016569938529795
+    ],
+    "records": [
+      {
+        "space_rates": [
+          1.0
+        ],
+        "times": [
+          0.16,
+          0.64
+        ],
+        "transition": 0.026037975103445025
+      },
+      {
+        "space_rates": [
+          1.0
+        ],
+        "times": [
+          0.57,
+          0.23
+        ],
+        "transition": 0.026037975103445014
+      },
+      {
+        "space_rates": [
+          0.81,
+          0.19
+        ],
+        "times": [
+          0.16,
+          0.64
+        ],
+        "transition": 0.026037975103444966
+      },
+      {
+        "space_rates": [
+          0.81,
+          0.19
+        ],
+        "times": [
+          0.57,
+          0.23
+        ],
+        "transition": 0.026037975103444966
+      },
+      {
+        "space_rates": [
+          0.08,
+          0.34,
+          0.58
+        ],
+        "times": [
+          0.16,
+          0.64
+        ],
+        "transition": 0.0260379751034451
+      },
+      {
+        "space_rates": [
+          0.08,
+          0.34,
+          0.58
+        ],
+        "times": [
+          0.57,
+          0.23
+        ],
+        "transition": 0.02603797510344496
+      }
+    ],
+    "marked_at_016": -0.13050229527486434,
+    "marked_at_057": -0.1507397214067263
+  },
+  "ring_ground": {
+    "energy": -0.1825706994778047,
+    "p": [
+      0.7996963387624032,
+      0.005595651072751281,
+      0.19470801016484549
+    ],
+    "spectrum": [
+      0.7996963387624032,
+      0.04867700254121137,
+      0.04867700254121137,
+      0.04867700254121137,
+      0.04867700254121137,
+      0.005595651072751281
+    ],
+    "cut_entropy": 0.7962828404181018,
+    "center_entropy": 0.5263602238617022,
+    "completion_optimum": -0.26992261655639965,
+    "edge_entropy": 0.26992261655639965,
+    "mean_character": 1.0499189507787936
+  },
+  "cut_measurements": [
+    {
+      "links": 2,
+      "kept": [
+        0
+      ],
+      "cut_endpoints": 2,
+      "spectrum_error": 1.3877787807814457e-17,
+      "entropy": 0.796282840418102,
+      "direct_optimal_joint_purity": 0.6774567547632742,
+      "replicas": [
+        {
+          "n": 1.0002,
+          "regional_trace": 0.9998407828086472,
+          "vacuum_quotient": 1.0001592425455037,
+          "optimal_quotient": 1.0000539679716456
+        },
+        {
+          "n": 1.3,
+          "regional_trace": 0.8276391377887927,
+          "vacuum_quotient": 1.2082560554974533,
+          "optimal_quotient": 1.048994917377474
+        },
+        {
+          "n": 2.0,
+          "regional_trace": 0.6490233478465088,
+          "vacuum_quotient": 1.5407766196979644,
+          "optimal_quotient": 1.0438095285957099
+        },
+        {
+          "n": 3.0,
+          "regional_trace": 0.5118787179142517,
+          "vacuum_quotient": 1.9535877640599955,
+          "optimal_quotient": 1.0135193452306657
+        }
+      ]
+    },
+    {
+      "links": 3,
+      "kept": [
+        0
+      ],
+      "cut_endpoints": 2,
+      "spectrum_error": 3.3306690738754696e-16,
+      "entropy": 0.7962828404181018,
+      "direct_optimal_joint_purity": 0.6774567547632765,
+      "replicas": [
+        {
+          "n": 1.0002,
+          "regional_trace": 0.9998407828086475,
+          "vacuum_quotient": 1.0001592425455033,
+          "optimal_quotient": 1.0000539679716454
+        },
+        {
+          "n": 1.3,
+          "regional_trace": 0.8276391377887932,
+          "vacuum_quotient": 1.2082560554974526,
+          "optimal_quotient": 1.0489949173774733
+        },
+        {
+          "n": 2.0,
+          "regional_trace": 0.6490233478465094,
+          "vacuum_quotient": 1.540776619697963,
+          "optimal_quotient": 1.043809528595709
+        },
+        {
+          "n": 3.0,
+          "regional_trace": 0.5118787179142522,
+          "vacuum_quotient": 1.9535877640599932,
+          "optimal_quotient": 1.0135193452306648
+        }
+      ]
+    },
+    {
+      "links": 3,
+      "kept": [
+        0,
+        1
+      ],
+      "cut_endpoints": 2,
+      "spectrum_error": 2.7755575615628914e-17,
+      "entropy": 0.796282840418102,
+      "direct_optimal_joint_purity": 0.6774567547632765,
+      "replicas": [
+        {
+          "n": 1.0002,
+          "regional_trace": 0.9998407828086473,
+          "vacuum_quotient": 1.0001592425455035,
+          "optimal_quotient": 1.0000539679716456
+        },
+        {
+          "n": 1.3,
+          "regional_trace": 0.8276391377887927,
+          "vacuum_quotient": 1.2082560554974533,
+          "optimal_quotient": 1.048994917377474
+        },
+        {
+          "n": 2.0,
+          "regional_trace": 0.6490233478465088,
+          "vacuum_quotient": 1.5407766196979644,
+          "optimal_quotient": 1.0438095285957099
+        },
+        {
+          "n": 3.0,
+          "regional_trace": 0.5118787179142517,
+          "vacuum_quotient": 1.9535877640599955,
+          "optimal_quotient": 1.0135193452306657
+        }
+      ]
+    },
+    {
+      "links": 4,
+      "kept": [
+        0,
+        1
+      ],
+      "cut_endpoints": 2,
+      "spectrum_error": 2.220446049250313e-16,
+      "entropy": 0.7962828404181019,
+      "direct_optimal_joint_purity": 0.6774567547632737,
+      "replicas": [
+        {
+          "n": 1.0002,
+          "regional_trace": 0.9998407828086467,
+          "vacuum_quotient": 1.0001592425455041,
+          "optimal_quotient": 1.000053967971646
+        },
+        {
+          "n": 1.3,
+          "regional_trace": 0.8276391377887925,
+          "vacuum_quotient": 1.2082560554974537,
+          "optimal_quotient": 1.0489949173774742
+        },
+        {
+          "n": 2.0,
+          "regional_trace": 0.6490233478465085,
+          "vacuum_quotient": 1.540776619697965,
+          "optimal_quotient": 1.0438095285957105
+        },
+        {
+          "n": 3.0,
+          "regional_trace": 0.5118787179142512,
+          "vacuum_quotient": 1.953587764059997,
+          "optimal_quotient": 1.0135193452306666
+        }
+      ]
+    },
+    {
+      "links": 4,
+      "kept": [
+        0,
+        2
+      ],
+      "cut_endpoints": 4,
+      "spectrum_error": 8.673617379884035e-18,
+      "entropy": 1.0662054569745012,
+      "direct_optimal_joint_purity": 0.6774567547632737,
+      "replicas": [
+        {
+          "n": 1.0002,
+          "regional_trace": 0.9997868383882735,
+          "vacuum_quotient": 1.0002132070592868,
+          "optimal_quotient": 1.0001079268052422
+        },
+        {
+          "n": 1.3,
+          "regional_trace": 0.8008860415501717,
+          "vacuum_quotient": 1.2486170917206012,
+          "optimal_quotient": 1.0840359351034219
+        },
+        {
+          "n": 2.0,
+          "regional_trace": 0.6419149961173176,
+          "vacuum_quotient": 1.5578386640732693,
+          "optimal_quotient": 1.055368325807831
+        },
+        {
+          "n": 3.0,
+          "regional_trace": 0.5114462013452699,
+          "vacuum_quotient": 1.9552398617287112,
+          "optimal_quotient": 1.0143764518210419
+        }
+      ]
+    },
+    {
+      "links": 5,
+      "kept": [
+        0,
+        1
+      ],
+      "cut_endpoints": 2,
+      "spectrum_error": 5.551115123125783e-16,
+      "entropy": 0.7962828404181013,
+      "direct_optimal_joint_purity": 0.67745675476327,
+      "replicas": [
+        {
+          "n": 1.0002,
+          "regional_trace": 0.9998407828086476,
+          "vacuum_quotient": 1.0001592425455033,
+          "optimal_quotient": 1.0000539679716451
+        },
+        {
+          "n": 1.3,
+          "regional_trace": 0.8276391377887934,
+          "vacuum_quotient": 1.2082560554974524,
+          "optimal_quotient": 1.048994917377473
+        },
+        {
+          "n": 2.0,
+          "regional_trace": 0.6490233478465097,
+          "vacuum_quotient": 1.5407766196979622,
+          "optimal_quotient": 1.0438095285957085
+        },
+        {
+          "n": 3.0,
+          "regional_trace": 0.5118787179142527,
+          "vacuum_quotient": 1.9535877640599915,
+          "optimal_quotient": 1.013519345230664
+        }
+      ]
+    }
+  ],
+  "source_response": {
+    "modular": 2.9013563832105267,
+    "finite_difference": {
+      "energy": -1.049918941196104,
+      "cut_entropy": 2.9013564057911445,
+      "center_entropy": 1.5921870404017602,
+      "completion_optimum": -1.3091693653910497,
+      "edge_entropy": 1.3091693653910497,
+      "mean_character": 2.8334383903561022
+    },
+    "actual_conditional_from_replica": -2.9013562151196712,
+    "optimized_conditional_from_replica": -1.309169207064382
+  },
+  "tetrahedral_bipyramid": {
+    "coarse": {
+      "vertices": 5,
+      "edges": 9,
+      "boundary_vertices": 3,
+      "entropy": 1.3862943611198904,
+      "regional_purity": 0.2499999999999999,
+      "pulled_back_entropy": 1.3862943611198906,
+      "pulled_back_purity": 0.25
+    },
+    "refined": {
+      "vertices": 6,
+      "edges": 14,
+      "boundary_vertices": 4,
+      "entropy": 2.079441541679836,
+      "regional_purity": 0.12500000000000003,
+      "pulled_back_entropy": 1.3862943611198906,
+      "pulled_back_purity": 0.2500000000000001
+    }
+  },
+  "spacetime_simplex": {
+    "boundary_assignments": 1024,
+    "compatible_boundaries": 16,
+    "raw_refinement_lifts": [
+      0,
+      2
+    ],
+    "normalized_max_error": 0.0
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "proper_length": 20.0,
+  "mass": 0.3,
+  "source_step": 0.001,
+  "reference_packet_delay": 5.707120552432724,
+  "rows": [
+    {
+      "intervals": 80,
+      "regulator": "proper",
+      "warp": 0,
+      "impedance_right": 1,
+      "s_at_material_8_7": 8.7,
+      "min_delay_step": 0.25,
+      "max_delay_step": 0.25,
+      "pulse": null,
+      "zero_point_energy": 202.3823288726022,
+      "zero_point_source_slope": 0.9304635006373019,
+      "proper_receiver": {
+        "S_A_given_B": 0.3622268580228751,
+        "mutual_information": 0.060440723636626226,
+        "replica_ratio_n2": 0.8088053947493784,
+        "d_S_A_given_B": -0.3755512720159393,
+        "d_mutual_information": -0.1828080064092963,
+        "d_replica_ratio_n2": 0.24188739794833714
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3622268580228751,
+        "mutual_information": 0.060440723636626226,
+        "replica_ratio_n2": 0.8088053947493784,
+        "d_S_A_given_B": -0.3755512720159393,
+        "d_mutual_information": -0.1828080064092963,
+        "d_replica_ratio_n2": 0.24188739794833714
+      }
+    },
+    {
+      "intervals": 80,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.25,
+      "max_delay_step": 0.25,
+      "pulse": null,
+      "zero_point_energy": 202.3823288726022,
+      "zero_point_source_slope": 0.9304635006373019,
+      "proper_receiver": {
+        "S_A_given_B": 0.3622268580228751,
+        "mutual_information": 0.060440723636626226,
+        "replica_ratio_n2": 0.8088053947493784,
+        "d_S_A_given_B": -0.3755512720159393,
+        "d_mutual_information": -0.1828080064092963,
+        "d_replica_ratio_n2": 0.24188739794833714
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.332032168270897,
+        "mutual_information": 0.05880702497529822,
+        "replica_ratio_n2": 0.8271422152162157,
+        "d_S_A_given_B": -0.21404834315333354,
+        "d_mutual_information": -0.03313405350036103,
+        "d_replica_ratio_n2": 0.12849181145174748
+      }
+    },
+    {
+      "intervals": 80,
+      "regulator": "material",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.13511819317641738,
+      "max_delay_step": 0.3648818068235826,
+      "pulse": null,
+      "zero_point_energy": 228.04607894788762,
+      "zero_point_source_slope": 0.8660736665007107,
+      "proper_receiver": {
+        "S_A_given_B": 0.35514359261901535,
+        "mutual_information": 0.060605882639038766,
+        "replica_ratio_n2": 0.8128804787084064,
+        "d_S_A_given_B": -0.3736994332929622,
+        "d_mutual_information": -0.18309692540541267,
+        "d_replica_ratio_n2": 0.2408219886834706
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3301764944345431,
+        "mutual_information": 0.058784962655588524,
+        "replica_ratio_n2": 0.8282790996731467,
+        "d_S_A_given_B": -0.21394377721634106,
+        "d_mutual_information": -0.03309283797703344,
+        "d_replica_ratio_n2": 0.12835726044541085
+      }
+    },
+    {
+      "intervals": 80,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1.8,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.25,
+      "max_delay_step": 0.25,
+      "pulse": null,
+      "zero_point_energy": 202.3823288726022,
+      "zero_point_source_slope": 0.9558679121681735,
+      "proper_receiver": {
+        "S_A_given_B": 0.4018963973201918,
+        "mutual_information": 0.056425535668600424,
+        "replica_ratio_n2": 0.7854770867212542,
+        "d_S_A_given_B": -0.47727557498428164,
+        "d_mutual_information": -0.18548853450955916,
+        "d_replica_ratio_n2": 0.3046509846835743
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3002276286908044,
+        "mutual_information": 0.05497195305905744,
+        "replica_ratio_n2": 0.8459780398945184,
+        "d_S_A_given_B": -0.19566407123844387,
+        "d_mutual_information": -0.026891903207759693,
+        "d_replica_ratio_n2": 0.11623376209063396
+      }
+    },
+    {
+      "intervals": 160,
+      "regulator": "proper",
+      "warp": 0,
+      "impedance_right": 1,
+      "s_at_material_8_7": 8.7,
+      "min_delay_step": 0.125,
+      "max_delay_step": 0.125,
+      "pulse": {
+        "delay": 6.140523280267027,
+        "amplitude_ratio": 0.9108638011423507,
+        "peaks_at": [
+          3.075801135229678,
+          9.216324415496706
+        ]
+      },
+      "zero_point_energy": 811.6373686705366,
+      "zero_point_source_slope": 1.0689074997003445,
+      "proper_receiver": {
+        "S_A_given_B": 0.36768832726939427,
+        "mutual_information": 0.06031723869306482,
+        "replica_ratio_n2": 0.8057156092563107,
+        "d_S_A_given_B": -0.3768673843210224,
+        "d_mutual_information": -0.18257677489497137,
+        "d_replica_ratio_n2": 0.24247728440157656
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.36768832726939427,
+        "mutual_information": 0.06031723869306482,
+        "replica_ratio_n2": 0.8057156092563107,
+        "d_S_A_given_B": -0.3768673843210224,
+        "d_mutual_information": -0.18257677489497137,
+        "d_replica_ratio_n2": 0.24247728440157656
+      }
+    },
+    {
+      "intervals": 160,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.125,
+      "max_delay_step": 0.125,
+      "pulse": {
+        "delay": 6.140523280267027,
+        "amplitude_ratio": 0.9108638011423507,
+        "peaks_at": [
+          3.075801135229678,
+          9.216324415496706
+        ]
+      },
+      "zero_point_energy": 811.6373686705366,
+      "zero_point_source_slope": 1.0689074997003445,
+      "proper_receiver": {
+        "S_A_given_B": 0.36768832726939427,
+        "mutual_information": 0.06031723869306482,
+        "replica_ratio_n2": 0.8057156092563107,
+        "d_S_A_given_B": -0.3768673843210224,
+        "d_mutual_information": -0.18257677489497137,
+        "d_replica_ratio_n2": 0.24247728440157656
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3360418665729082,
+        "mutual_information": 0.058672482513319135,
+        "replica_ratio_n2": 0.8249390842899449,
+        "d_S_A_given_B": -0.2142110260057173,
+        "d_mutual_information": -0.033146905948688854,
+        "d_replica_ratio_n2": 0.12859838454570838
+      }
+    },
+    {
+      "intervals": 160,
+      "regulator": "material",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.067514777565016,
+      "max_delay_step": 0.18248522243498222,
+      "pulse": {
+        "delay": 6.501671568047634,
+        "amplitude_ratio": 0.9044634311646343,
+        "peaks_at": [
+          3.3221089207408574,
+          9.823780488788492
+        ]
+      },
+      "zero_point_energy": 914.4466139318223,
+      "zero_point_source_slope": 1.00473910981691,
+      "proper_receiver": {
+        "S_A_given_B": 0.365915847304004,
+        "mutual_information": 0.06034906353596181,
+        "replica_ratio_n2": 0.8067347138463167,
+        "d_S_A_given_B": -0.37645161829971685,
+        "d_mutual_information": -0.18262534810759012,
+        "d_replica_ratio_n2": 0.24224944268408377
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3355684885890854,
+        "mutual_information": 0.058669986776335725,
+        "replica_ratio_n2": 0.8252294508842284,
+        "d_S_A_given_B": -0.2141771291496175,
+        "d_mutual_information": -0.03313478200223097,
+        "d_replica_ratio_n2": 0.12856021626594938
+      }
+    },
+    {
+      "intervals": 160,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1.8,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.125,
+      "max_delay_step": 0.125,
+      "pulse": {
+        "delay": 6.140523280266776,
+        "amplitude_ratio": 1.1711106014687336,
+        "peaks_at": [
+          3.075801135230148,
+          9.216324415496924
+        ]
+      },
+      "zero_point_energy": 811.6373686705366,
+      "zero_point_source_slope": 1.0947448651563718,
+      "proper_receiver": {
+        "S_A_given_B": 0.4074606169487398,
+        "mutual_information": 0.05630454923823969,
+        "replica_ratio_n2": 0.7823325068277224,
+        "d_S_A_given_B": -0.47891735211014197,
+        "d_mutual_information": -0.18537721113681682,
+        "d_replica_ratio_n2": 0.3052545327638656
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3041596578171429,
+        "mutual_information": 0.05483785455161694,
+        "replica_ratio_n2": 0.8438286615437396,
+        "d_S_A_given_B": -0.19591388822737255,
+        "d_mutual_information": -0.026939126156977355,
+        "d_replica_ratio_n2": 0.11644805313215656
+      }
+    },
+    {
+      "intervals": 320,
+      "regulator": "proper",
+      "warp": 0,
+      "impedance_right": 1,
+      "s_at_material_8_7": 8.7,
+      "min_delay_step": 0.0625,
+      "max_delay_step": 0.0625,
+      "pulse": {
+        "delay": 5.813836621620361,
+        "amplitude_ratio": 0.9872015941706334,
+        "peaks_at": [
+          2.9073227906905466,
+          8.721159412310907
+        ]
+      },
+      "zero_point_energy": 3252.356952773892,
+      "zero_point_source_slope": 1.2072247889136634,
+      "proper_receiver": {
+        "S_A_given_B": 0.36906055554206,
+        "mutual_information": 0.06028435303718227,
+        "replica_ratio_n2": 0.8049391963829097,
+        "d_S_A_given_B": -0.37718462634250827,
+        "d_mutual_information": -0.18251969857585593,
+        "d_replica_ratio_n2": 0.24261538288228301
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.36906055554206,
+        "mutual_information": 0.06028435303718227,
+        "replica_ratio_n2": 0.8049391963829097,
+        "d_S_A_given_B": -0.37718462634250827,
+        "d_mutual_information": -0.18251969857585593,
+        "d_replica_ratio_n2": 0.24261538288228301
+      }
+    },
+    {
+      "intervals": 320,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.0625,
+      "max_delay_step": 0.0625,
+      "pulse": {
+        "delay": 5.813836621620361,
+        "amplitude_ratio": 0.9872015941706334,
+        "peaks_at": [
+          2.9073227906905466,
+          8.721159412310907
+        ]
+      },
+      "zero_point_energy": 3252.356952773892,
+      "zero_point_source_slope": 1.2072247889136634,
+      "proper_receiver": {
+        "S_A_given_B": 0.36906055554206,
+        "mutual_information": 0.06028435303718227,
+        "replica_ratio_n2": 0.8049391963829097,
+        "d_S_A_given_B": -0.37718462634250827,
+        "d_mutual_information": -0.18251969857585593,
+        "d_replica_ratio_n2": 0.24261538288228301
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3370417303381175,
+        "mutual_information": 0.0586396448264237,
+        "replica_ratio_n2": 0.824390365517187,
+        "d_S_A_given_B": -0.21425586972356747,
+        "d_mutual_information": -0.0331494419006928,
+        "d_replica_ratio_n2": 0.12862586226736195
+      }
+    },
+    {
+      "intervals": 320,
+      "regulator": "material",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.033751847302450955,
+      "max_delay_step": 0.09124815269754727,
+      "pulse": {
+        "delay": 5.903110721188091,
+        "amplitude_ratio": 1.0164237232760132,
+        "peaks_at": [
+          2.964260567855562,
+          8.867371289043653
+        ]
+      },
+      "zero_point_energy": 3663.748062483388,
+      "zero_point_source_slope": 1.1431246998654387,
+      "proper_receiver": {
+        "S_A_given_B": 0.3686200638283095,
+        "mutual_information": 0.060291745310439016,
+        "replica_ratio_n2": 0.8051924702258211,
+        "d_S_A_given_B": -0.37708396032976044,
+        "d_mutual_information": -0.18253041943883108,
+        "d_replica_ratio_n2": 0.2425609358306935
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.33692258699258315,
+        "mutual_information": 0.058638332995184284,
+        "replica_ratio_n2": 0.8244633492503969,
+        "d_S_A_given_B": -0.21424728472690946,
+        "d_mutual_information": -0.03314628999456781,
+        "d_replica_ratio_n2": 0.1286163282298025
+      }
+    },
+    {
+      "intervals": 320,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1.8,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.0625,
+      "max_delay_step": 0.0625,
+      "pulse": {
+        "delay": 5.813836621619055,
+        "amplitude_ratio": 1.2692591925051004,
+        "peaks_at": [
+          2.907322790691549,
+          8.721159412310604
+        ]
+      },
+      "zero_point_energy": 3252.356952773892,
+      "zero_point_source_slope": 1.233191335813899,
+      "proper_receiver": {
+        "S_A_given_B": 0.4088554775112002,
+        "mutual_information": 0.05627340868105213,
+        "replica_ratio_n2": 0.7815442233257439,
+        "d_S_A_given_B": -0.4793134974444002,
+        "d_mutual_information": -0.18535289651755438,
+        "d_replica_ratio_n2": 0.30539450555511216
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.30514019954358407,
+        "mutual_information": 0.05480520420921031,
+        "replica_ratio_n2": 0.843293105501148,
+        "d_S_A_given_B": -0.19598091925232541,
+        "d_mutual_information": -0.02695020163168138,
+        "d_replica_ratio_n2": 0.11650271558749647
+      }
+    },
+    {
+      "intervals": 640,
+      "regulator": "proper",
+      "warp": 0,
+      "impedance_right": 1,
+      "s_at_material_8_7": 8.7,
+      "min_delay_step": 0.03125,
+      "max_delay_step": 0.03125,
+      "pulse": {
+        "delay": 5.734600688406868,
+        "amplitude_ratio": 0.9955599466172552,
+        "peaks_at": [
+          2.8673228119795233,
+          8.601923500386391
+        ]
+      },
+      "zero_point_energy": 13022.936124124022,
+      "zero_point_source_slope": 1.3455035359584144,
+      "proper_receiver": {
+        "S_A_given_B": 0.3694043033668228,
+        "mutual_information": 0.06027651977522119,
+        "replica_ratio_n2": 0.8047446884739462,
+        "d_S_A_given_B": -0.37726317044017854,
+        "d_mutual_information": -0.18250614027853773,
+        "d_replica_ratio_n2": 0.24264926524170116
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3694043033668228,
+        "mutual_information": 0.06027651977522119,
+        "replica_ratio_n2": 0.8047446884739462,
+        "d_S_A_given_B": -0.37726317044017854,
+        "d_mutual_information": -0.18250614027853773,
+        "d_replica_ratio_n2": 0.24264926524170116
+      }
+    },
+    {
+      "intervals": 640,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.03125,
+      "max_delay_step": 0.03125,
+      "pulse": {
+        "delay": 5.734600688406868,
+        "amplitude_ratio": 0.9955599466172552,
+        "peaks_at": [
+          2.8673228119795233,
+          8.601923500386391
+        ]
+      },
+      "zero_point_energy": 13022.936124124022,
+      "zero_point_source_slope": 1.3455035359584144,
+      "proper_receiver": {
+        "S_A_given_B": 0.3694043033668228,
+        "mutual_information": 0.06027651977522119,
+        "replica_ratio_n2": 0.8047446884739462,
+        "d_S_A_given_B": -0.37726317044017854,
+        "d_mutual_information": -0.18250614027853773,
+        "d_replica_ratio_n2": 0.24264926524170116
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3372915959438815,
+        "mutual_information": 0.05863113240548157,
+        "replica_ratio_n2": 0.8242531617768247,
+        "d_S_A_given_B": -0.21426715071573565,
+        "d_mutual_information": -0.03315001208009649,
+        "d_replica_ratio_n2": 0.12863274097502098
+      }
+    },
+    {
+      "intervals": 640,
+      "regulator": "material",
+      "warp": 0.46,
+      "impedance_right": 1,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.01687523091614551,
+      "max_delay_step": 0.04562476908385538,
+      "pulse": {
+        "delay": 5.755880445104918,
+        "amplitude_ratio": 1.0007009220138288,
+        "peaks_at": [
+          2.881576155981135,
+          8.637456601086052
+        ]
+      },
+      "zero_point_energy": 14668.654609531022,
+      "zero_point_source_slope": 1.2814237388738547,
+      "proper_receiver": {
+        "S_A_given_B": 0.36929424268534616,
+        "mutual_information": 0.06027845812089794,
+        "replica_ratio_n2": 0.8048079676266395,
+        "d_S_A_given_B": -0.37723803368408526,
+        "d_mutual_information": -0.18250895897198305,
+        "d_replica_ratio_n2": 0.24263570930144196
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.337261806078885,
+        "mutual_information": 0.058630808304458104,
+        "replica_ratio_n2": 0.8242714071821436,
+        "d_S_A_given_B": -0.2142650600080176,
+        "d_mutual_information": -0.033149227365192324,
+        "d_replica_ratio_n2": 0.1286303947514167
+      }
+    },
+    {
+      "intervals": 640,
+      "regulator": "proper",
+      "warp": 0.46,
+      "impedance_right": 1.8,
+      "s_at_material_8_7": 11.508025180497567,
+      "min_delay_step": 0.03125,
+      "max_delay_step": 0.03125,
+      "pulse": {
+        "delay": 5.734600688406967,
+        "amplitude_ratio": 1.2800056456507531,
+        "peaks_at": [
+          2.8673228119788696,
+          8.601923500385837
+        ]
+      },
+      "zero_point_energy": 13022.936124124022,
+      "zero_point_source_slope": 1.3715076238440815,
+      "proper_receiver": {
+        "S_A_given_B": 0.40920493941658725,
+        "mutual_information": 0.05626597682512069,
+        "replica_ratio_n2": 0.7813467284682799,
+        "d_S_A_given_B": -0.47941170894499896,
+        "d_mutual_information": -0.18534753377513757,
+        "d_replica_ratio_n2": 0.30542878092715275
+      },
+      "material_receiver": {
+        "S_A_given_B": 0.3053852311005206,
+        "mutual_information": 0.054796745682587744,
+        "replica_ratio_n2": 0.8431591884999857,
+        "d_S_A_given_B": -0.1959977438295013,
+        "d_mutual_information": -0.026952912359823333,
+        "d_replica_ratio_n2": 0.11651638118520546
+      }
+    }
+  ]
+}

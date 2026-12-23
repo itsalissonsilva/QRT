@@ -1,0 +1,250 @@
+{
+  "bracket_parameter": 0.12,
+  "source_step": 0.0002,
+  "observable_order": [
+    "conditional_entropy",
+    "log_purity_ratio"
+  ],
+  "rows": [
+    {
+      "t": 0.0125,
+      "upper_gap": 0.7536597279146067,
+      "ground_T": 1.0000000000000002,
+      "bracket_ground_norm": 0.0034207859314789703,
+      "bracket_ground_low_norm": 7.507971360987382e-18,
+      "bracket_ground_translation_error": 1.7439498267250157e-16,
+      "bracket_six_band_input_norm": 0.009824266644715817,
+      "bracket_six_band_output_high_norm": 0.009811782216807449,
+      "bracket_six_band_within_norm": 0.0004951210320889877,
+      "within_band_distance_to_translation_algebra": 1.7008438816412684e-06,
+      "bracket_band_high_squared_fraction": 0.9974600657915724,
+      "cuts": {
+        "0": {
+          "conditional_entropy": 1.949982494142688e-06,
+          "log_purity_ratio": -2.2968203989638986e-07,
+          "static_cosine_slopes": [
+            3.855388230888934e-08,
+            -4.82752837557923e-09
+          ],
+          "bracket_slopes": [
+            0.0,
+            -2.7755584438888783e-15
+          ],
+          "bracket_change": [
+            6.712373106232405e-07,
+            -8.446202180570309e-08
+          ],
+          "bracket_half_change": [
+            1.7087391324110968e-07,
+            -2.11155041997617e-08
+          ],
+          "complete_bracket_density_trace_speed": 4.394666769393598e-17
+        },
+        "1": {
+          "conditional_entropy": 1.9499824936985988e-06,
+          "log_purity_ratio": -2.2968203601060838e-07,
+          "static_cosine_slopes": [
+            0.0,
+            -1.6653349339844288e-12
+          ],
+          "bracket_slopes": [
+            4.625929269271486e-16,
+            -3.2381515913975236e-15
+          ],
+          "bracket_change": [
+            6.712373110673298e-07,
+            -8.446202613557394e-08
+          ],
+          "bracket_half_change": [
+            1.708739139072435e-07,
+            -2.1115509528833487e-08
+          ],
+          "complete_bracket_density_trace_speed": 4.384215581185956e-17
+        },
+        "2": {
+          "conditional_entropy": 1.9499824936985988e-06,
+          "log_purity_ratio": -2.2968203634367536e-07,
+          "static_cosine_slopes": [
+            -3.8553049641620873e-08,
+            4.8205894801533104e-09
+          ],
+          "bracket_slopes": [
+            0.0,
+            -1.3877792219444392e-15
+          ],
+          "bracket_change": [
+            6.712373109563075e-07,
+            -8.446202513637293e-08
+          ],
+          "bracket_half_change": [
+            1.708739137962212e-07,
+            -2.1115508085543158e-08
+          ],
+          "complete_bracket_density_trace_speed": 4.471951693728904e-17
+        },
+        "01": {
+          "conditional_entropy": -7.258496710016438e-06,
+          "log_purity_ratio": 6.477106853804741e-06,
+          "static_cosine_slopes": [
+            2.43796122179063e-06,
+            -1.738665163500959e-06
+          ],
+          "bracket_slopes": [
+            2.7755575615628914e-15,
+            -7.40143742057912e-15
+          ],
+          "bracket_change": [
+            3.78658349120542e-09,
+            -3.453186463853305e-10
+          ],
+          "bracket_half_change": [
+            9.466111228206842e-10,
+            -8.632594236190563e-11
+          ],
+          "complete_bracket_density_trace_speed": 0.001957474745235977
+        },
+        "12": {
+          "conditional_entropy": -7.258496709017237e-06,
+          "log_purity_ratio": 6.477106850252051e-06,
+          "static_cosine_slopes": [
+            -2.437965107571216e-06,
+            1.738676820764367e-06
+          ],
+          "bracket_slopes": [
+            -9.251858538542972e-16,
+            2.775539915043157e-15
+          ],
+          "bracket_change": [
+            3.78658215893779e-09,
+            -3.4531420552287817e-10
+          ],
+          "bracket_half_change": [
+            9.46610123619962e-10,
+            -8.632238967194375e-11
+          ],
+          "complete_bracket_density_trace_speed": 0.0019574747452359965
+        }
+      }
+    },
+    {
+      "t": 0.05,
+      "upper_gap": 0.5482409377294756,
+      "ground_T": 1.0000000000000009,
+      "bracket_ground_norm": 0.013196752317407565,
+      "bracket_ground_low_norm": 1.2176187097216183e-17,
+      "bracket_ground_translation_error": 7.227603781855494e-17,
+      "bracket_six_band_input_norm": 0.040320284564495434,
+      "bracket_six_band_output_high_norm": 0.03954032012445564,
+      "bracket_six_band_within_norm": 0.007892302060708106,
+      "within_band_distance_to_translation_algebra": 0.0001098086104998977,
+      "bracket_band_high_squared_fraction": 0.961685759578926,
+      "cuts": {
+        "0": {
+          "conditional_entropy": 1.705875734936413e-05,
+          "log_purity_ratio": -2.3265334697515286e-06,
+          "static_cosine_slopes": [
+            1.1295131496780186e-06,
+            -1.6533507504071285e-07
+          ],
+          "bracket_slopes": [
+            4.625929269271486e-16,
+            -4.163350459560125e-15
+          ],
+          "bracket_change": [
+            8.446454571431339e-06,
+            -1.2564478584403162e-06
+          ],
+          "bracket_half_change": [
+            2.1671593825045576e-06,
+            -3.1411256803930354e-07
+          ],
+          "complete_bracket_density_trace_speed": 1.585385467336114e-17
+        },
+        "1": {
+          "conditional_entropy": 1.7058757349253106e-05,
+          "log_purity_ratio": -2.3265334689743707e-06,
+          "static_cosine_slopes": [
+            5.551115123125783e-13,
+            -2.4980070993625226e-12
+          ],
+          "bracket_slopes": [
+            0.0,
+            0.0
+          ],
+          "bracket_change": [
+            8.446454571542361e-06,
+            -1.2564478601056558e-06
+          ],
+          "bracket_half_change": [
+            2.16715938261558e-06,
+            -3.141125679282808e-07
+          ],
+          "complete_bracket_density_trace_speed": 1.618345443475244e-17
+        },
+        "2": {
+          "conditional_entropy": 1.7058757349253106e-05,
+          "log_purity_ratio": -2.3265334689743707e-06,
+          "static_cosine_slopes": [
+            -1.1295123170107502e-06,
+            1.6533285458831085e-07
+          ],
+          "bracket_slopes": [
+            0.0,
+            1.387784074737366e-15
+          ],
+          "bracket_change": [
+            8.446454571653383e-06,
+            -1.2564478598836104e-06
+          ],
+          "bracket_half_change": [
+            2.1671593825045576e-06,
+            -3.141125673731676e-07
+          ],
+          "complete_bracket_density_trace_speed": 1.2405777564908441e-17
+        },
+        "01": {
+          "conditional_entropy": -0.0001443886936385308,
+          "log_purity_ratio": 0.00011425080928783034,
+          "static_cosine_slopes": [
+            4.8994696077997446e-05,
+            -3.496201320039681e-05
+          ],
+          "bracket_slopes": [
+            -2.312964634635743e-15,
+            2.7752187483839896e-15
+          ],
+          "bracket_change": [
+            7.787293387906402e-08,
+            -2.252995477295761e-08
+          ],
+          "bracket_half_change": [
+            1.9461172562351692e-08,
+            -5.631940702170647e-09
+          ],
+          "complete_bracket_density_trace_speed": 0.007530034676907167
+        },
+        "12": {
+          "conditional_entropy": -0.00014438869363830875,
+          "log_purity_ratio": 0.00011425080928982851,
+          "static_cosine_slopes": [
+            -4.899469357999564e-05,
+            3.496200542968267e-05
+          ],
+          "bracket_slopes": [
+            3.23815048849004e-15,
+            -1.2951133763518252e-14
+          ],
+          "bracket_change": [
+            7.787293332395251e-08,
+            -2.252995654911116e-08
+          ],
+          "bracket_half_change": [
+            1.9461172118262482e-08,
+            -5.631941146205647e-09
+          ],
+          "complete_bracket_density_trace_speed": 0.0075300346769071776
+        }
+      }
+    }
+  ]
+}

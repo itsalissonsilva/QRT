@@ -1,0 +1,62 @@
+[
+  {
+    "x": 0.5,
+    "independent": {
+      "ground": -2.118033988749895,
+      "log_Z": 2.3465053725157734,
+      "conditional": -2.220446049250313e-16,
+      "replica_quotient": 1.0000000000000004,
+      "ground_force": -0.44721359406807437,
+      "conditional_slope": 2.220446049250313e-12
+    },
+    "coupled": {
+      "ground": -2.118033988749895,
+      "log_Z": 2.3465053725157734,
+      "conditional": -0.5895144857350483,
+      "replica_quotient": 1.6666666666666674,
+      "ground_force": -0.44721359406807437,
+      "conditional_slope": 0.34432714978493983
+    },
+    "analytical_slope": 0.34432715277120307
+  },
+  {
+    "x": 1.0,
+    "independent": {
+      "ground": -2.414213562373095,
+      "log_Z": 2.5985664901605876,
+      "conditional": 0.0,
+      "replica_quotient": 1.0,
+      "ground_force": -0.7071067802999487,
+      "conditional_slope": -2.220446049250313e-12
+    },
+    "coupled": {
+      "ground": -2.414213562373095,
+      "log_Z": 2.5985664901605876,
+      "conditional": -0.4164955306996875,
+      "replica_quotient": 1.3333333333333333,
+      "ground_force": -0.7071067802999487,
+      "conditional_slope": 0.3116126197794111
+    },
+    "analytical_slope": 0.31161262007011514
+  },
+  {
+    "x": 1.5,
+    "independent": {
+      "ground": -2.802775637731995,
+      "log_Z": 2.9565134927626744,
+      "conditional": 0.0,
+      "replica_quotient": 1.0,
+      "ground_force": -0.8320502939440644,
+      "conditional_slope": 0.0
+    },
+    "coupled": {
+      "ground": -2.802775637731995,
+      "log_Z": 2.9565134927626744,
+      "conditional": -0.2883715921229999,
+      "replica_quotient": 1.1818181818181817,
+      "ground_force": -0.8320502939440644,
+      "conditional_slope": 0.2039185821300915
+    },
+    "analytical_slope": 0.20391858186826015
+  }
+]
