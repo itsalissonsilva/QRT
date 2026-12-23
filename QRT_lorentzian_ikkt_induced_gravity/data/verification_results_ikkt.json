@@ -1,0 +1,113 @@
+{
+  "all_passed": true,
+  "num_suites": 5,
+  "num_passed": 5,
+  "suites": [
+    {
+      "name": "Suite I1: Pure Lorentzian IKKT Exact Solution M^{3,1} from so(4,2) (Zero Crutches)",
+      "so42_algebra_max_error": 0.0,
+      "microscopic_so31_commutator_error": 0.0,
+      "pure_IKKT_eom_eigenvalue_ratios_over_r2": [
+        2.9999999999999996,
+        2.9999999999999996,
+        2.9999999999999996,
+        2.9999999999999996
+      ],
+      "pure_IKKT_eom_6D_max_error": 0.0,
+      "pure_IKKT_eom_4D_spinor_doubleton_seed_error": 8.881784197001252e-16,
+      "spinor_casimir_X_sq_error": 0.0,
+      "passed": true
+    },
+    {
+      "name": "Suite I2: Covariant Phase Space & Microscopic Matrix BW Boost M^{01}=[X^0,X^1]/(ir^2)",
+      "bw_null_dilation_Xplus_error": 0.0,
+      "bw_null_dilation_Xminus_error": 0.0,
+      "transverse_invariance_error": 0.0,
+      "finite_boost_covariant_pairing_error": 4.440892098500626e-16,
+      "cauchy_symplectic_skew_error": 0.0,
+      "cauchy_symplectic_SO3_invariance_error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "name": "Suite I3: Exact Induced Newton Constant Resolution (4 hbar G_ind eta_gen = 1) Across 5 Regulators",
+      "regulator_moments_I1": {
+        "sharp_proper_time": 1.0,
+        "pauli_villars_2term": 0.9999999999997962,
+        "gaussian_cutoff": 1.7724538509055154,
+        "rational_cutoff": 1.5707963267948966,
+        "matrix_spectral_3term": 0.49999999999977796
+      },
+      "max_regulator_ratio_error_across_all_species": 0.0,
+      "IKKT_quartic_CC_vanishes_and_G_ind_positive": true,
+      "conformal_N4_SYM_exact_zero_control": true,
+      "species_summary": {
+        "minimal_scalar_xi=0": {
+          "a0": 1.0,
+          "c_ind": 1.0,
+          "c_bulk": 1.0,
+          "c_contact_edge": 0.0,
+          "c_gen": 1.0
+        },
+        "conformal_scalar_1/6": {
+          "a0": 1.0,
+          "c_ind": 0.0,
+          "c_bulk": 1.0,
+          "c_contact_edge": -1.0,
+          "c_gen": 0.0
+        },
+        "weyl_fermion": {
+          "a0": -2.0,
+          "c_ind": 1.0,
+          "c_bulk": 1.0,
+          "c_contact_edge": 0.0,
+          "c_gen": 1.0
+        },
+        "abelian_gauge_boson": {
+          "a0": 2.0,
+          "c_ind": -4.0,
+          "c_bulk": 2.0,
+          "c_contact_edge": -6.0,
+          "c_gen": -4.0
+        },
+        "IKKT_10D_N1_multiplet": {
+          "a0": 0.0,
+          "c_ind": 6.0,
+          "c_bulk": 12.0,
+          "c_contact_edge": -6.0,
+          "c_gen": 6.0
+        },
+        "conformal_N4_SYM_ctrl": {
+          "a0": 0.0,
+          "c_ind": 0.0,
+          "c_bulk": 12.0,
+          "c_contact_edge": -12.0,
+          "c_gen": 0.0
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite I4: U(k) IKKT Brane-Stack Species Hierarchy & a_2 Higher-Derivative Suppression",
+      "k_branes": 10000.0,
+      "N_eff_adjoint_multiplets": 100000000.0,
+      "L_Pl_over_ell_NC": 0.00025066282746310007,
+      "ell_diamond_over_ell_NC": 300.0,
+      "ell_diamond_over_L_Pl": 1196826.841204298,
+      "anomaly_ratio_a_over_c": 1.0,
+      "relative_a2_over_EH_suppression_at_ell_300": 3.1687680414756666e-05,
+      "passed": true
+    },
+    {
+      "name": "Suite I5: End-to-End IKKT M^{3,1} H^3 Diamond + Induced eta_gen + Type II_1 Equilibrium",
+      "G_ind": 6.283185307179586e-08,
+      "eta_gen": 3978873.5772973835,
+      "delta_A_fixed_V": -0.009076734054803552,
+      "delta_C_spec": 0.0014446070919525253,
+      "delta_K_B": 36115.177298813134,
+      "geometric_identity_rel_error": 1.7200582488729936e-15,
+      "equilibrium_identity_rel_error": 0.0,
+      "delta_S_II_fixed_V_rel_error": 1.6117229726401012e-15,
+      "passed": true
+    }
+  ]
+}
