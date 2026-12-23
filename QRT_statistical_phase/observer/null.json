@@ -1,0 +1,676 @@
+{
+  "chiral_central_charge": 1,
+  "circle_radius": 1,
+  "sets": [
+    {
+      "fourier": {
+        "2": [
+          0.31,
+          -0.22
+        ],
+        "4": [
+          -0.07,
+          0.13
+        ]
+      },
+      "regulated": [
+        {
+          "modes": 96,
+          "stress": [
+            {
+              "mode": 2,
+              "direct": [
+                0.01750704374010849,
+                0.024669016179243778
+              ],
+              "central": [
+                0.01750704374010849,
+                0.024669016179243778
+              ]
+            },
+            {
+              "mode": 4,
+              "direct": [
+                -0.10345071300973196,
+                -0.05570423008216339
+              ],
+              "central": [
+                -0.10345071300973198,
+                -0.055704230082163374
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.07069244670076263,
+              "clip_change": 7.52259640690589e-09,
+              "endpoint_entropy": 0.07000000000000002,
+              "stress_modular": 0.07000000000000002,
+              "abs_difference": 0.0006924467007626139
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": 0.026584939724796322,
+              "clip_change": 4.428029682507217e-09,
+              "endpoint_entropy": 0.026548220313557525,
+              "stress_modular": 0.02654822031355757,
+              "abs_difference": 3.671941123879752e-05
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": 0.3207615729389162,
+              "clip_change": 1.844617542046123e-08,
+              "endpoint_entropy": 0.3200000000000001,
+              "stress_modular": 0.3200000000000002,
+              "abs_difference": 0.0007615729389160997
+            }
+          ]
+        },
+        {
+          "modes": 192,
+          "stress": [
+            {
+              "mode": 2,
+              "direct": [
+                0.01750704374010849,
+                0.024669016179243778
+              ],
+              "central": [
+                0.01750704374010849,
+                0.024669016179243778
+              ]
+            },
+            {
+              "mode": 4,
+              "direct": [
+                -0.10345071300973196,
+                -0.05570423008216339
+              ],
+              "central": [
+                -0.10345071300973198,
+                -0.055704230082163374
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.07017272525893437,
+              "clip_change": 1.1320200180020557e-08,
+              "endpoint_entropy": 0.07000000000000002,
+              "stress_modular": 0.07000000000000002,
+              "abs_difference": 0.00017272525893434476
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": 0.02655736022692999,
+              "clip_change": 2.6326580880586814e-09,
+              "endpoint_entropy": 0.026548220313557525,
+              "stress_modular": 0.02654822031355757,
+              "abs_difference": 9.139913372466224e-06
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": 0.32019003050679884,
+              "clip_change": 3.757088729017255e-08,
+              "endpoint_entropy": 0.3200000000000001,
+              "stress_modular": 0.3200000000000002,
+              "abs_difference": 0.0001900305067987218
+            }
+          ]
+        },
+        {
+          "modes": 384,
+          "stress": [
+            {
+              "mode": 2,
+              "direct": [
+                0.01750704374010849,
+                0.024669016179243778
+              ],
+              "central": [
+                0.01750704374010849,
+                0.024669016179243778
+              ]
+            },
+            {
+              "mode": 4,
+              "direct": [
+                -0.10345071300973196,
+                -0.05570423008216339
+              ],
+              "central": [
+                -0.10345071300973198,
+                -0.055704230082163374
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.07004315720668758,
+              "clip_change": 6.861053336582046e-09,
+              "endpoint_entropy": 0.07000000000000002,
+              "stress_modular": 0.07000000000000002,
+              "abs_difference": 4.315720668755796e-05
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": 0.0265505028050013,
+              "clip_change": 3.679133525613665e-09,
+              "endpoint_entropy": 0.026548220313557525,
+              "stress_modular": 0.02654822031355757,
+              "abs_difference": 2.2824914437738486e-06
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": 0.32004748500718383,
+              "clip_change": 4.667576591899092e-08,
+              "endpoint_entropy": 0.3200000000000001,
+              "stress_modular": 0.3200000000000002,
+              "abs_difference": 4.748500718371185e-05
+            }
+          ]
+        },
+        {
+          "modes": 768,
+          "stress": [
+            {
+              "mode": 2,
+              "direct": [
+                0.01750704374010849,
+                0.024669016179243778
+              ],
+              "central": [
+                0.01750704374010849,
+                0.024669016179243778
+              ]
+            },
+            {
+              "mode": 4,
+              "direct": [
+                -0.10345071300973196,
+                -0.05570423008216339
+              ],
+              "central": [
+                -0.10345071300973198,
+                -0.055704230082163374
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.07001078779462032,
+              "clip_change": 8.236635914982138e-09,
+              "endpoint_entropy": 0.07000000000000002,
+              "stress_modular": 0.07000000000000002,
+              "abs_difference": 1.078779462029833e-05
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": 0.02654879078082558,
+              "clip_change": 3.6732202626788e-09,
+              "endpoint_entropy": 0.026548220313557525,
+              "stress_modular": 0.02654822031355757,
+              "abs_difference": 5.704672680559297e-07
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": 0.32001186983453567,
+              "clip_change": 3.785830438030047e-08,
+              "endpoint_entropy": 0.3200000000000001,
+              "stress_modular": 0.3200000000000002,
+              "abs_difference": 1.1869834535549462e-05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fourier": {
+        "3": [
+          -0.12,
+          0.19
+        ],
+        "5": [
+          0.09,
+          0.04
+        ]
+      },
+      "regulated": [
+        {
+          "modes": 96,
+          "stress": [
+            {
+              "mode": 3,
+              "direct": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ],
+              "central": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ]
+            },
+            {
+              "mode": 5,
+              "direct": [
+                -0.06366197723675814,
+                0.1432394487827058
+              ],
+              "central": [
+                -0.06366197723675814,
+                0.14323944878270578
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.29433985410226454,
+              "clip_change": 3.12836473947975e-08,
+              "endpoint_entropy": 0.2933333333333333,
+              "stress_modular": 0.2933333333333332,
+              "abs_difference": 0.0010065207689312627
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": -0.3076869026643868,
+              "clip_change": -4.3177286968010264e-08,
+              "endpoint_entropy": -0.3066091868576563,
+              "stress_modular": -0.30660918685765637,
+              "abs_difference": 0.0010777158067304948
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": 3.048336079566032e-15,
+              "clip_change": 7.124090929544681e-15,
+              "endpoint_entropy": -5.551115123125783e-17,
+              "stress_modular": -1.3877787807814457e-15,
+              "abs_difference": 3.1038472307972897e-15
+            }
+          ]
+        },
+        {
+          "modes": 192,
+          "stress": [
+            {
+              "mode": 3,
+              "direct": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ],
+              "central": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ]
+            },
+            {
+              "mode": 5,
+              "direct": [
+                -0.06366197723675814,
+                0.1432394487827058
+              ],
+              "central": [
+                -0.06366197723675814,
+                0.14323944878270578
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.293584186728213,
+              "clip_change": 4.734337283318624e-08,
+              "endpoint_entropy": 0.2933333333333333,
+              "stress_modular": 0.2933333333333332,
+              "abs_difference": 0.00025085339487973535
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": -0.3068779707901895,
+              "clip_change": -2.8925434158999508e-08,
+              "endpoint_entropy": -0.3066091868576563,
+              "stress_modular": -0.30660918685765637,
+              "abs_difference": 0.000268783932533212
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": 2.8247605969725306e-15,
+              "clip_change": -2.389042040486726e-15,
+              "endpoint_entropy": -5.551115123125783e-17,
+              "stress_modular": -1.3877787807814457e-15,
+              "abs_difference": 2.8802717482037884e-15
+            }
+          ]
+        },
+        {
+          "modes": 384,
+          "stress": [
+            {
+              "mode": 3,
+              "direct": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ],
+              "central": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ]
+            },
+            {
+              "mode": 5,
+              "direct": [
+                -0.06366197723675814,
+                0.1432394487827058
+              ],
+              "central": [
+                -0.06366197723675814,
+                0.14323944878270578
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.29339599829538876,
+              "clip_change": 2.87364739781637e-08,
+              "endpoint_entropy": 0.2933333333333333,
+              "stress_modular": 0.2933333333333332,
+              "abs_difference": 6.266496205548089e-05
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": -0.30667634264559573,
+              "clip_change": -4.199468967014397e-08,
+              "endpoint_entropy": -0.3066091868576563,
+              "stress_modular": -0.30660918685765637,
+              "abs_difference": 6.715578793942134e-05
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": -7.489808570193242e-19,
+              "clip_change": 3.77374298404563e-15,
+              "endpoint_entropy": -5.551115123125783e-17,
+              "stress_modular": -1.3877787807814457e-15,
+              "abs_difference": 5.47621703742385e-17
+            }
+          ]
+        },
+        {
+          "modes": 768,
+          "stress": [
+            {
+              "mode": 3,
+              "direct": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ],
+              "central": [
+                -0.060478878374920234,
+                -0.03819718634205488
+              ]
+            },
+            {
+              "mode": 5,
+              "direct": [
+                -0.06366197723675814,
+                0.1432394487827058
+              ],
+              "central": [
+                -0.06366197723675814,
+                0.14323944878270578
+              ]
+            }
+          ],
+          "windows": [
+            {
+              "interval_in_turns": [
+                0,
+                0.25
+              ],
+              "restricted_entropy": 0.2933489965481651,
+              "clip_change": 3.451104230167701e-08,
+              "endpoint_entropy": 0.2933333333333333,
+              "stress_modular": 0.2933333333333332,
+              "abs_difference": 1.5663214831818095e-05
+            },
+            {
+              "interval_in_turns": [
+                0.125,
+                0.5
+              ],
+              "restricted_entropy": -0.30662597329074504,
+              "clip_change": -4.229983197046039e-08,
+              "endpoint_entropy": -0.3066091868576563,
+              "stress_modular": -0.30660918685765637,
+              "abs_difference": 1.6786433088722408e-05
+            },
+            {
+              "interval_in_turns": [
+                0.25,
+                0.75
+              ],
+              "restricted_entropy": 6.759214683221566e-15,
+              "clip_change": 1.1286991668608477e-14,
+              "endpoint_entropy": -5.551115123125783e-17,
+              "stress_modular": -1.3877787807814457e-15,
+              "abs_difference": 6.814725834452824e-15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "line": {
+    "operators": [
+      {
+        "total_conformal_moments": [
+          4.119968255444917e-18,
+          0.0,
+          -6.735605996566196e-18
+        ],
+        "half_flux": 2.168404344971009e-18,
+        "modular": -0.08333333333333337,
+        "minus_entropy_slope": 0.08333333333333333
+      },
+      {
+        "total_conformal_moments": [
+          0.0,
+          -3.469446951953614e-18,
+          0.0
+        ],
+        "half_flux": 0.013262911924324607,
+        "modular": 2.0328790734103208e-17,
+        "minus_entropy_slope": 0.0
+      }
+    ],
+    "relative_hessian": [
+      [
+        0.12500000000000003,
+        0.048465534985697695
+      ],
+      [
+        0.048465534985697695,
+        0.062499999999999986
+      ]
+    ],
+    "hessian_eigenvalues": [
+      0.036083106712344146,
+      0.15141689328765587
+    ],
+    "cmi_vac": 0.057792917880231075,
+    "finite": [
+      {
+        "s": 0.15,
+        "entropy": -0.009444057108916938,
+        "modular": -0.008825218917467579,
+        "relative": 0.0006188381914493604,
+        "relative_over_half_s_squared": 0.05500783923994315,
+        "conditional_mutual_information": 0.0536759218859553
+      },
+      {
+        "s": 0.075,
+        "entropy": -0.004855742343664652,
+        "modular": -0.004699453073783533,
+        "relative": 0.00015628926988111902,
+        "relative_over_half_s_squared": 0.05556951817995343,
+        "conditional_mutual_information": 0.05568292549554916
+      },
+      {
+        "s": 0.0375,
+        "entropy": -0.0024632335201287023,
+        "modular": -0.0024239312483227264,
+        "relative": 3.93022718059759e-05,
+        "relative_over_half_s_squared": 0.055896564346276836,
+        "conditional_mutual_information": 0.05672443462111015
+      },
+      {
+        "s": -0.075,
+        "entropy": 0.0051562836431739605,
+        "modular": 0.005316830096326891,
+        "relative": 0.00016054645315292997,
+        "relative_over_half_s_squared": 0.05708318334326399,
+        "conditional_mutual_information": 0.06001627636654571
+      }
+    ],
+    "heldout_hessian": 0.056256579212586054
+  },
+  "resolution_cost": {
+    "alpha": 0.12,
+    "log_window_coefficient": 1.6382705813948923,
+    "rows": [
+      {
+        "log_range": 2.0,
+        "inner_resolution": 0.1353352832366127,
+        "minus_entropy": 0.01,
+        "inner_relative": 0.0004914811744184677,
+        "full_relative": 0.005150630477779487,
+        "full_line_energy": 0.0014304195014415114,
+        "minimum_outer_slope": 0.9021414602501835,
+        "compensating_length": 0.04892926987490824,
+        "anchor_error": 6.518688239186541e-17
+      },
+      {
+        "log_range": 4.0,
+        "inner_resolution": 0.01831563888873418,
+        "minus_entropy": 0.01,
+        "inner_relative": 0.00024574058720923386,
+        "full_relative": 0.0010443711864796309,
+        "full_line_energy": 0.0008408894087876771,
+        "minimum_outer_slope": 0.9583545732009803,
+        "compensating_length": 0.020822713399509852,
+        "anchor_error": 2.7741427021567926e-17
+      },
+      {
+        "log_range": 8.0,
+        "inner_resolution": 0.00033546262790251185,
+        "minus_entropy": 0.01,
+        "inner_relative": 0.00012287029360461693,
+        "full_relative": 0.00016586128236237705,
+        "full_line_energy": 0.0037875997363388332,
+        "minimum_outer_slope": 0.9901916771319608,
+        "compensating_length": 0.004904161434019615,
+        "anchor_error": 6.533655528632762e-18
+      },
+      {
+        "log_range": 16.0,
+        "inner_resolution": 1.1253517471925912e-07,
+        "minus_entropy": 0.01,
+        "inner_relative": 6.143514680230847e-05,
+        "full_relative": 6.194435400845131e-05,
+        "full_line_energy": 0.42339262029320907,
+        "minimum_outer_slope": 0.9989282098088498,
+        "compensating_length": 0.0005358950955751106,
+        "anchor_error": 7.139556886694241e-19
+      },
+      {
+        "log_range": 32.0,
+        "inner_resolution": 1.2664165549094176e-14,
+        "minus_entropy": 0.01,
+        "inner_relative": 3.071757340115423e-05,
+        "full_relative": 3.071840070865612e-05,
+        "full_line_energy": 34937.60526808807,
+        "minimum_outer_slope": 0.999956778290394,
+        "compensating_length": 2.1610854803008357e-05,
+        "anchor_error": 2.8791442300957235e-20
+      },
+      {
+        "log_range": 64.0,
+        "inner_resolution": 1.603810890548638e-28,
+        "minus_entropy": 0.01,
+        "inner_relative": 1.5358786700577116e-05,
+        "full_relative": 1.5358786786390217e-05,
+        "full_line_energy": 3591010458890114.5,
+        "minimum_outer_slope": 0.9999995597960646,
+        "compensating_length": 2.2010196769730183e-07,
+        "anchor_error": 2.9323472676341632e-22
+      }
+    ]
+  }
+}

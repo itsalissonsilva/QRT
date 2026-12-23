@@ -1,0 +1,959 @@
+{
+  "units": "J=hbar=a=1; yield in nats per independently supplied dimer",
+  "uniform": [
+    {
+      "L": 16,
+      "g": 0.7,
+      "r": 8,
+      "visibility": 0.8442721157596456,
+      "attempts_per_ebit": 1.084438669819725,
+      "bright_probability": 0.9221360578798228,
+      "transverse_mixing": 0.3773229383806776,
+      "local_yield": 0.0729797165794418,
+      "yield_slope": 0.256535932151288,
+      "pair_gap": 1.3676292330041935
+    },
+    {
+      "L": 32,
+      "g": 0.7,
+      "r": 16,
+      "visibility": 0.8450669051028291,
+      "attempts_per_ebit": 1.0839715321263843,
+      "bright_probability": 0.9225334525514146,
+      "transverse_mixing": 0.37684110683603,
+      "local_yield": 0.07278859635536278,
+      "yield_slope": 0.2523748737061579,
+      "pair_gap": 1.2441310712874227
+    },
+    {
+      "L": 64,
+      "g": 0.7,
+      "r": 32,
+      "visibility": 0.8450697265907513,
+      "attempts_per_ebit": 1.083969874512831,
+      "bright_probability": 0.9225348632953756,
+      "transverse_mixing": 0.376839977225334,
+      "local_yield": 0.07278814860916893,
+      "yield_slope": 0.25235483777000156,
+      "pair_gap": 1.2111902332020923
+    },
+    {
+      "L": 128,
+      "g": 0.7,
+      "r": 64,
+      "visibility": 0.8450697266227732,
+      "attempts_per_ebit": 1.0839698744940183,
+      "bright_probability": 0.9225348633113866,
+      "transverse_mixing": 0.3768399772165373,
+      "local_yield": 0.07278814860568222,
+      "yield_slope": 0.2523548374545174,
+      "pair_gap": 1.202807740748714
+    },
+    {
+      "L": 256,
+      "g": 0.7,
+      "r": 128,
+      "visibility": 0.845069726622778,
+      "attempts_per_ebit": 1.0839698744940154,
+      "bright_probability": 0.922534863311389,
+      "transverse_mixing": 0.3768399772165373,
+      "local_yield": 0.07278814860568222,
+      "yield_slope": 0.2523548374545174,
+      "pair_gap": 1.2007025771618727
+    },
+    {
+      "L": 512,
+      "g": 0.7,
+      "r": 256,
+      "visibility": 0.8450697266227848,
+      "attempts_per_ebit": 1.0839698744940114,
+      "bright_probability": 0.9225348633113923,
+      "transverse_mixing": 0.3768399772165373,
+      "local_yield": 0.07278814860568222,
+      "yield_slope": 0.2523548374545174,
+      "pair_gap": 1.2001756845019544
+    },
+    {
+      "L": 16,
+      "g": 1.0,
+      "r": 8,
+      "visibility": 0.42918565800376673,
+      "attempts_per_ebit": 1.399398313857645,
+      "bright_probability": 0.7145928290018834,
+      "transverse_mixing": 0.6376435773361455,
+      "local_yield": 0.2199718104877854,
+      "yield_slope": 0.7881819981359491,
+      "pair_gap": 0.7841371226364848
+    },
+    {
+      "L": 32,
+      "g": 1.0,
+      "r": 16,
+      "visibility": 0.36100879555481646,
+      "attempts_per_ebit": 1.4694982181835925,
+      "bright_probability": 0.6805043977774082,
+      "transverse_mixing": 0.6368755077217536,
+      "local_yield": 0.2193930348155187,
+      "yield_slope": 0.9531879255004038,
+      "pair_gap": 0.39254139461934373
+    },
+    {
+      "L": 64,
+      "g": 1.0,
+      "r": 32,
+      "visibility": 0.3035938295072623,
+      "attempts_per_ebit": 1.5342202108734806,
+      "bright_probability": 0.6517969147536311,
+      "transverse_mixing": 0.6366836927259822,
+      "local_yield": 0.2192486483666654,
+      "yield_slope": 1.1188848314996949,
+      "pair_gap": 0.1963298281832983
+    },
+    {
+      "L": 128,
+      "g": 1.0,
+      "r": 64,
+      "visibility": 0.25529576707885493,
+      "attempts_per_ebit": 1.5932500152168236,
+      "bright_probability": 0.6276478835394275,
+      "transverse_mixing": 0.6366357516148734,
+      "local_yield": 0.2192125709333408,
+      "yield_slope": 1.284807441034881,
+      "pair_gap": 0.0981723062857594
+    },
+    {
+      "L": 256,
+      "g": 1.0,
+      "r": 128,
+      "visibility": 0.21467830559272608,
+      "attempts_per_ebit": 1.6465264842480747,
+      "bright_probability": 0.6073391527963631,
+      "transverse_mixing": 0.6366237671267634,
+      "local_yield": 0.21920355277309855,
+      "yield_slope": 1.4507997814415357,
+      "pair_gap": 0.0490870771932358
+    },
+    {
+      "L": 512,
+      "g": 1.0,
+      "r": 256,
+      "visibility": 0.18052242999426396,
+      "attempts_per_ebit": 1.6941651841462408,
+      "bright_probability": 0.590261214997132,
+      "transverse_mixing": 0.6366207710540868,
+      "local_yield": 0.2192012983079092,
+      "yield_slope": 1.6168128865025218,
+      "pair_gap": 0.02454365410372781
+    },
+    {
+      "L": 16,
+      "g": 1.3,
+      "r": 8,
+      "visibility": 0.0576369206723562,
+      "attempts_per_ebit": 1.891008115269434,
+      "bright_probability": 0.5288184603361781,
+      "transverse_mixing": 0.8281991730683891,
+      "local_yield": 0.4001983455798499,
+      "yield_slope": 0.38563018300658375,
+      "pair_gap": 1.4964398869402051
+    },
+    {
+      "L": 32,
+      "g": 1.3,
+      "r": 16,
+      "visibility": 0.005158256976252278,
+      "attempts_per_ebit": 1.989736428188394,
+      "bright_probability": 0.5025791284881261,
+      "transverse_mixing": 0.8294429361362085,
+      "local_yield": 0.40167140850371785,
+      "yield_slope": 0.3709319938376365,
+      "pair_gap": 1.2807479730363072
+    },
+    {
+      "L": 64,
+      "g": 1.3,
+      "r": 32,
+      "visibility": 5.554877416402282e-05,
+      "attempts_per_ebit": 1.9998889086226619,
+      "bright_probability": 0.500027774387082,
+      "transverse_mixing": 0.8294568829423115,
+      "local_yield": 0.40168795458699313,
+      "yield_slope": 0.37055792804347865,
+      "pair_gap": 1.2207002178523723
+    },
+    {
+      "L": 128,
+      "g": 1.3,
+      "r": 64,
+      "visibility": 8.933706187465634e-09,
+      "attempts_per_ebit": 1.9999999821325878,
+      "bright_probability": 0.5000000044668531,
+      "transverse_mixing": 0.829456885205466,
+      "local_yield": 0.40168795727198425,
+      "yield_slope": 0.37055780117405024,
+      "pair_gap": 1.2052091694962765
+    }
+  ],
+  "critical_scaling": [
+    {
+      "L": 32,
+      "fringe_exponent": 0.24956787958998294,
+      "gap_exponent": 0.9982611631777476,
+      "log_yield_coefficient": 0.2380532331259832
+    },
+    {
+      "L": 64,
+      "fringe_exponent": 0.24989151858790337,
+      "gap_exponent": 0.9995654217799009,
+      "log_yield_coefficient": 0.23905010457582201
+    },
+    {
+      "L": 128,
+      "fringe_exponent": 0.24997285112450138,
+      "gap_exponent": 0.999891363626635,
+      "log_yield_coefficient": 0.239375725947769
+    },
+    {
+      "L": 256,
+      "fringe_exponent": 0.24999321099338967,
+      "gap_exponent": 0.9999728414179354,
+      "log_yield_coefficient": 0.23947632633023325
+    },
+    {
+      "L": 512,
+      "fringe_exponent": 0.24999830263663647,
+      "gap_exponent": 0.9999932103864375,
+      "log_yield_coefficient": 0.23950628339406313
+    }
+  ],
+  "ordered_plateau": 0.845069726622771,
+  "critical_yield_log_coefficient": 0.23951840678074723,
+  "alternating_critical": [
+    {
+      "L": 16,
+      "J_even": 0.5,
+      "J_odd": 2.0,
+      "h": 1.0,
+      "visibility": 0.45070543061935603,
+      "pair_gap": 0.6255139468105325,
+      "mixing": 0.5495069979001144
+    },
+    {
+      "L": 32,
+      "J_even": 0.5,
+      "J_odd": 2.0,
+      "h": 1.0,
+      "visibility": 0.37930428003035277,
+      "pair_gap": 0.3138094011200326,
+      "mixing": 0.5486708245233498
+    },
+    {
+      "L": 64,
+      "J_even": 0.5,
+      "J_odd": 2.0,
+      "h": 1.0,
+      "visibility": 0.3190216899332575,
+      "pair_gap": 0.15703592179119452,
+      "mixing": 0.5484620959505655
+    },
+    {
+      "L": 128,
+      "J_even": 0.5,
+      "J_odd": 2.0,
+      "h": 1.0,
+      "visibility": 0.2682781647518513,
+      "pair_gap": 0.07853435317057067,
+      "mixing": 0.5484099338772334
+    },
+    {
+      "L": 256,
+      "J_even": 0.5,
+      "J_odd": 2.0,
+      "h": 1.0,
+      "visibility": 0.2255970878518767,
+      "pair_gap": 0.039269225295345885,
+      "mixing": 0.5483968946196949
+    }
+  ],
+  "alternating_last_fringe_exponent": 0.24998119330415686,
+  "alternating_critical_speed": 1.6,
+  "critical_memory": [
+    {
+      "time": 8.0,
+      "raw_t_chi_y": 0.2048492481228208,
+      "window_t_chi_y": 0.2394647317417829
+    },
+    {
+      "time": 16.0,
+      "raw_t_chi_y": 0.23908311539273144,
+      "window_t_chi_y": 0.23927058808070706
+    },
+    {
+      "time": 32.0,
+      "raw_t_chi_y": 0.2532890593054282,
+      "window_t_chi_y": 0.23960958783603153
+    },
+    {
+      "time": 64.0,
+      "raw_t_chi_y": 0.2481380571608433,
+      "window_t_chi_y": 0.23949866343171028
+    },
+    {
+      "time": 128.0,
+      "raw_t_chi_y": 0.23404203336762627,
+      "window_t_chi_y": 0.23955458497990847
+    },
+    {
+      "time": 256.0,
+      "raw_t_chi_y": 0.23662726270200282,
+      "window_t_chi_y": 0.23961920848700416
+    }
+  ],
+  "g0_thermal_correlation_length": [
+    {
+      "temperature": 0.5,
+      "xi": 27.296022136966577
+    },
+    {
+      "temperature": 0.75,
+      "xi": 7.184362525097656
+    },
+    {
+      "temperature": 1,
+      "xi": 3.671860932510951
+    },
+    {
+      "temperature": 1.5,
+      "xi": 1.8520560293998125
+    }
+  ],
+  "spin_checks": [
+    {
+      "L": 8,
+      "g": 0.7,
+      "fringes": [
+        {
+          "r": 1,
+          "bright_probability": 0.9280168791667707,
+          "visibility": 0.8560337583335413
+        },
+        {
+          "r": 2,
+          "bright_probability": 0.9195353690715502,
+          "visibility": 0.8390707381431004
+        },
+        {
+          "r": 4,
+          "bright_probability": 0.9167260742037622,
+          "visibility": 0.8334521484075244
+        }
+      ],
+      "distillable_yield": 0.07747940015029453,
+      "post_kick": [
+        {
+          "time": 0.11,
+          "fd_yield": 0.3277377394528269,
+          "native_kernel": 0.327737739538803
+        },
+        {
+          "time": 0.4,
+          "fd_yield": 0.7069134988268998,
+          "native_kernel": 0.7069134992627325
+        },
+        {
+          "time": 0.72,
+          "fd_yield": 0.24784392389509688,
+          "native_kernel": 0.24784392407292097
+        },
+        {
+          "time": 1.3,
+          "fd_yield": 0.05441234641190284,
+          "native_kernel": 0.05441234643475555
+        },
+        {
+          "time": 2.2,
+          "fd_yield": 0.07111763501432833,
+          "native_kernel": 0.07111763503200512
+        }
+      ],
+      "regional_frontiers": [
+        {
+          "K": 1.0088610726438598,
+          "calibration_x": 0.38847572762762433,
+          "calibration_b": 0.8560337583335413,
+          "source": [
+            [
+              0.73,
+              [
+                [
+                  1,
+                  "Y"
+                ],
+                [
+                  2,
+                  "Z"
+                ]
+              ]
+            ],
+            [
+              -0.39,
+              [
+                [
+                  5,
+                  "Y"
+                ]
+              ]
+            ],
+            [
+              0.21,
+              [
+                [
+                  6,
+                  "X"
+                ]
+              ]
+            ]
+          ],
+          "interval": [
+            1,
+            2,
+            3
+          ],
+          "response": [
+            {
+              "t": 0.1,
+              "net_yield": -0.4479324102779625,
+              "net_cost": -0.4439981447412755,
+              "full_defect": 3.427760445276484e-08,
+              "interval_defect": -0.21159606140753592,
+              "from_energy": -0.2115960877457056,
+              "defect_derivative": 0.4383228335257539,
+              "from_current": 0.438323277359468
+            },
+            {
+              "t": 0.45,
+              "net_yield": 0.2980259116844297,
+              "net_cost": 0.2954082946543535,
+              "full_defect": -1.7328454733622767e-08,
+              "interval_defect": 0.07554659046401818,
+              "from_energy": 0.07554660294330989,
+              "defect_derivative": 0.8176208128915258,
+              "from_current": 0.8176215760036865
+            },
+            {
+              "t": 1.1,
+              "net_yield": -0.058159585424877314,
+              "net_cost": -0.05764875691871563,
+              "full_defect": 1.3167232651434269e-09,
+              "interval_defect": 0.0020380637569118887,
+              "from_energy": 0.002038061233568751,
+              "defect_derivative": -0.5368482832443764,
+              "from_current": -0.5368487091893819
+            }
+          ],
+          "source_step": 0.0002,
+          "curvature": -3.7004711722167114,
+          "spectral_prediction": -3.700471317186168,
+          "energy_curvature": 6.317822553905402
+        },
+        {
+          "K": 1.0088610726438598,
+          "calibration_x": 0.38847572762762433,
+          "calibration_b": 0.8560337583335413,
+          "source": [
+            [
+              -0.24,
+              [
+                [
+                  3,
+                  "Y"
+                ],
+                [
+                  4,
+                  "Z"
+                ]
+              ]
+            ],
+            [
+              0.58,
+              [
+                [
+                  1,
+                  "X"
+                ]
+              ]
+            ],
+            [
+              0.37,
+              [
+                [
+                  2,
+                  "Y"
+                ]
+              ]
+            ]
+          ],
+          "interval": [
+            1,
+            2,
+            3
+          ],
+          "response": [
+            {
+              "t": 0.1,
+              "net_yield": 0.3420073591059447,
+              "net_cost": 0.33900343165860214,
+              "full_defect": -6.587102075600315e-09,
+              "interval_defect": 0.06358236978692665,
+              "from_energy": 0.0635823749981842,
+              "defect_derivative": 0.783841217612881,
+              "from_current": 0.7838418969763465
+            },
+            {
+              "t": 0.45,
+              "net_yield": 0.34117479756179403,
+              "net_cost": 0.33817819265202775,
+              "full_defect": -1.6621892570678476e-08,
+              "interval_defect": 0.1863247277248843,
+              "from_energy": 0.186324741326979,
+              "defect_derivative": -0.21424420206124983,
+              "from_current": -0.21424445377183327
+            },
+            {
+              "t": 1.1,
+              "net_yield": -0.0047882531950538265,
+              "net_cost": -0.0047461977376039854,
+              "full_defect": 9.454851901402606e-10,
+              "interval_defect": -0.11585069673425655,
+              "from_energy": -0.11585069682060803,
+              "defect_derivative": 0.009945838403535606,
+              "from_current": 0.009946052259637708
+            }
+          ],
+          "source_step": 0.0002,
+          "curvature": -2.290141637792108,
+          "spectral_prediction": -2.290141716111987,
+          "energy_curvature": 3.909963825011867
+        }
+      ]
+    },
+    {
+      "L": 8,
+      "g": 1.0,
+      "fringes": [
+        {
+          "r": 1,
+          "bright_probability": 0.8203644309676883,
+          "visibility": 0.6407288619353766
+        },
+        {
+          "r": 2,
+          "bright_probability": 0.7773468299108881,
+          "visibility": 0.5546936598217762
+        },
+        {
+          "r": 4,
+          "bright_probability": 0.7548946464736382,
+          "visibility": 0.5097892929472765
+        }
+      ],
+      "distillable_yield": 0.22230674786812032,
+      "post_kick": [
+        {
+          "time": 0.11,
+          "fd_yield": 0.5499434999139963,
+          "native_kernel": 0.549943500055655
+        },
+        {
+          "time": 0.4,
+          "fd_yield": 1.0493100522784848,
+          "native_kernel": 1.0493100528932051
+        },
+        {
+          "time": 0.72,
+          "fd_yield": 0.37719286895554477,
+          "native_kernel": 0.37719286922914996
+        },
+        {
+          "time": 1.3,
+          "fd_yield": 0.5452483272716524,
+          "native_kernel": 0.545248327590982
+        },
+        {
+          "time": 2.2,
+          "fd_yield": -0.2147440871264061,
+          "native_kernel": -0.2147440873074315
+        }
+      ],
+      "regional_frontiers": [
+        {
+          "K": 1.0221615000357929,
+          "calibration_x": 0.6407288619353764,
+          "calibration_b": 0.6407288619353768,
+          "source": [
+            [
+              0.73,
+              [
+                [
+                  1,
+                  "Y"
+                ],
+                [
+                  2,
+                  "Z"
+                ]
+              ]
+            ],
+            [
+              -0.39,
+              [
+                [
+                  5,
+                  "Y"
+                ]
+              ]
+            ],
+            [
+              0.21,
+              [
+                [
+                  6,
+                  "X"
+                ]
+              ]
+            ]
+          ],
+          "interval": [
+            1,
+            2,
+            3
+          ],
+          "response": [
+            {
+              "t": 0.1,
+              "net_yield": -0.7372742453112813,
+              "net_cost": -0.7212894588609631,
+              "full_defect": 6.991804603340146e-08,
+              "interval_defect": -0.21699580179191233,
+              "from_energy": -0.2169958652862556,
+              "defect_derivative": 0.6306841186453996,
+              "from_current": 0.630685149963116
+            },
+            {
+              "t": 0.45,
+              "net_yield": 0.5424428570766082,
+              "net_cost": 0.5306821808759299,
+              "full_defect": -3.69697981950079e-08,
+              "interval_defect": 0.12594294981541418,
+              "from_energy": 0.12594298175298985,
+              "defect_derivative": 0.6716109417343427,
+              "from_current": 0.6716116589979936
+            },
+            {
+              "t": 1.1,
+              "net_yield": -0.07125597443369269,
+              "net_cost": -0.06971107332554016,
+              "full_defect": 8.458465872163146e-10,
+              "interval_defect": -0.02509069048507538,
+              "from_energy": -0.025090694602035005,
+              "defect_derivative": -0.00959604976381559,
+              "from_current": -0.009595588361991958
+            }
+          ],
+          "source_step": 0.0002,
+          "curvature": -5.208498014228163,
+          "spectral_prediction": -5.208497930907379,
+          "energy_curvature": 6.858618029701043
+        },
+        {
+          "K": 1.0221615000357929,
+          "calibration_x": 0.6407288619353764,
+          "calibration_b": 0.6407288619353768,
+          "source": [
+            [
+              -0.24,
+              [
+                [
+                  3,
+                  "Y"
+                ],
+                [
+                  4,
+                  "Z"
+                ]
+              ]
+            ],
+            [
+              0.58,
+              [
+                [
+                  1,
+                  "X"
+                ]
+              ]
+            ],
+            [
+              0.37,
+              [
+                [
+                  2,
+                  "Y"
+                ]
+              ]
+            ]
+          ],
+          "interval": [
+            1,
+            2,
+            3
+          ],
+          "response": [
+            {
+              "t": 0.1,
+              "net_yield": 0.5697540480406604,
+              "net_cost": 0.557401211093711,
+              "full_defect": -1.001265481637148e-08,
+              "interval_defect": 0.03684053782920099,
+              "from_energy": 0.03684054525138258,
+              "defect_derivative": 1.1965901685683886,
+              "from_current": 1.1965915060523808
+            },
+            {
+              "t": 0.45,
+              "net_yield": 0.45314632444462544,
+              "net_cost": 0.44332166643124005,
+              "full_defect": -1.5113098314478712e-08,
+              "interval_defect": 0.23227939106715906,
+              "from_energy": 0.23227940385133566,
+              "defect_derivative": -0.3279087355457098,
+              "from_current": -0.32790937960378647
+            },
+            {
+              "t": 1.1,
+              "net_yield": 0.3011520966195169,
+              "net_cost": 0.29462281805892054,
+              "full_defect": -5.032361784229611e-09,
+              "interval_defect": -0.09122996742865185,
+              "from_energy": -0.09122996342322151,
+              "defect_derivative": 0.16904826048452098,
+              "from_current": 0.16904885076452952
+            }
+          ],
+          "source_step": 0.0002,
+          "curvature": -2.5572458329266468,
+          "spectral_prediction": -2.557245779836034,
+          "energy_curvature": 3.367414606787567
+        }
+      ]
+    },
+    {
+      "L": 8,
+      "g": 1.3,
+      "fringes": [
+        {
+          "r": 1,
+          "bright_probability": 0.7208479200354869,
+          "visibility": 0.44169584007097384
+        },
+        {
+          "r": 2,
+          "bright_probability": 0.6456809895484465,
+          "visibility": 0.2913619790968931
+        },
+        {
+          "r": 4,
+          "bright_probability": 0.605237665645113,
+          "visibility": 0.2104753312902261
+        }
+      ],
+      "distillable_yield": 0.3870460338013504,
+      "post_kick": [
+        {
+          "time": 0.11,
+          "fd_yield": 0.6760869614319542,
+          "native_kernel": 0.6760869615866344
+        },
+        {
+          "time": 0.4,
+          "fd_yield": 0.9491115723903042,
+          "native_kernel": 0.9491115730361007
+        },
+        {
+          "time": 0.72,
+          "fd_yield": 0.07840333413056122,
+          "native_kernel": 0.07840333421803779
+        },
+        {
+          "time": 1.3,
+          "fd_yield": 0.3062552980465094,
+          "native_kernel": 0.30625529826359843
+        },
+        {
+          "time": 2.2,
+          "fd_yield": -1.3193226832991511,
+          "native_kernel": -1.3193226838783354
+        }
+      ],
+      "regional_frontiers": [
+        {
+          "K": 0.9172912827420429,
+          "calibration_x": 0.8169071624099323,
+          "calibration_b": 0.44169584007097357,
+          "source": [
+            [
+              0.73,
+              [
+                [
+                  1,
+                  "Y"
+                ],
+                [
+                  2,
+                  "Z"
+                ]
+              ]
+            ],
+            [
+              -0.39,
+              [
+                [
+                  5,
+                  "Y"
+                ]
+              ]
+            ],
+            [
+              0.21,
+              [
+                [
+                  6,
+                  "X"
+                ]
+              ]
+            ]
+          ],
+          "interval": [
+            1,
+            2,
+            3
+          ],
+          "response": [
+            {
+              "t": 0.1,
+              "net_yield": -0.8706665347640863,
+              "net_cost": -0.9491713964193682,
+              "full_defect": 1.1299949209675475e-07,
+              "interval_defect": -0.11870432751495255,
+              "from_energy": -0.11870443847693372,
+              "defect_derivative": 0.6322644816776204,
+              "from_current": 0.6322663728652133
+            },
+            {
+              "t": 0.45,
+              "net_yield": 0.8054771067066147,
+              "net_cost": 0.878104042852379,
+              "full_defect": -7.714241777312392e-08,
+              "interval_defect": 0.10702352923076784,
+              "from_energy": 0.10702360406060031,
+              "defect_derivative": -0.07209141054973581,
+              "from_current": -0.07209184760387473
+            },
+            {
+              "t": 1.1,
+              "net_yield": 0.016457636516920005,
+              "net_cost": 0.017941568183355017,
+              "full_defect": -7.576393519503899e-09,
+              "interval_defect": 0.07063889267063511,
+              "from_energy": 0.07063889195314291,
+              "defect_derivative": 0.4233203235685535,
+              "from_current": 0.42332165829106433
+            }
+          ],
+          "source_step": 0.0002,
+          "curvature": -6.840438289446037,
+          "spectral_prediction": -6.840438385142395,
+          "energy_curvature": 7.749861908081055
+        },
+        {
+          "K": 0.9172912827420429,
+          "calibration_x": 0.8169071624099323,
+          "calibration_b": 0.44169584007097357,
+          "source": [
+            [
+              -0.24,
+              [
+                [
+                  3,
+                  "Y"
+                ],
+                [
+                  4,
+                  "Z"
+                ]
+              ]
+            ],
+            [
+              0.58,
+              [
+                [
+                  1,
+                  "X"
+                ]
+              ]
+            ],
+            [
+              0.37,
+              [
+                [
+                  2,
+                  "Y"
+                ]
+              ]
+            ]
+          ],
+          "interval": [
+            1,
+            2,
+            3
+          ],
+          "response": [
+            {
+              "t": 0.1,
+              "net_yield": 0.6901550640565912,
+              "net_cost": 0.7523837719219939,
+              "full_defect": -1.1204031147293847e-08,
+              "interval_defect": -0.01665567311167465,
+              "from_energy": -0.016655665331629793,
+              "defect_derivative": 1.4610194816990854,
+              "from_current": 1.4610217671096462
+            },
+            {
+              "t": 0.45,
+              "net_yield": 0.2450201161821597,
+              "net_cost": 0.26711266951084944,
+              "full_defect": -7.0700987564453754e-09,
+              "interval_defect": 0.2146770031139255,
+              "from_energy": 0.2146770102617957,
+              "defect_derivative": -0.5266142136232893,
+              "from_current": -0.5266155529384442
+            },
+            {
+              "t": 1.1,
+              "net_yield": 0.19642496970950774,
+              "net_cost": 0.21413587619201202,
+              "full_defect": -2.8437542459736065e-09,
+              "interval_defect": -0.06575729375019834,
+              "from_energy": -0.06575729101817046,
+              "defect_derivative": 0.23500500971836313,
+              "from_current": 0.23500555207142673
+            }
+          ],
+          "source_step": 0.0002,
+          "curvature": -2.601063881368468,
+          "spectral_prediction": -2.6010639140308043,
+          "energy_curvature": 2.946870509295864
+        }
+      ]
+    }
+  ]
+}

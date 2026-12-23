@@ -1,0 +1,45 @@
+{
+  "numerical_entries": 2570,
+  "records": [
+    {
+      "job": "selection",
+      "numbers": 334,
+      "max_absolute_difference": 0
+    },
+    {
+      "job": "exchange",
+      "numbers": 270,
+      "max_absolute_difference": 0
+    },
+    {
+      "job": "stress_rank",
+      "numbers": 264,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "transition/ordering",
+      "numbers": 572,
+      "max_absolute_difference": 0
+    },
+    {
+      "job": "volume/aperture",
+      "numbers": 411,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "sewing/stream",
+      "numbers": 229,
+      "max_absolute_difference": 0
+    },
+    {
+      "job": "sewing/null_seam",
+      "numbers": 124,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "job": "observer/null",
+      "numbers": 366,
+      "max_absolute_difference": 0
+    }
+  ]
+}

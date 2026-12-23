@@ -1,0 +1,198 @@
+{
+  "interval_width": 1.0,
+  "geometries": [
+    {
+      "center_distance_over_width": 1.5,
+      "full_analytic": 0.10460349194518631,
+      "relative_resolution_error": 0.014019790465579563,
+      "packet_resolutions": [
+        {
+          "modes_per_interval": 4,
+          "coefficient": 0.07893071930311799,
+          "branch_modular": 0.006147844534151173,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 8,
+          "coefficient": 0.08708274684740719,
+          "branch_modular": 0.0067827988133333204,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 16,
+          "coefficient": 0.09315918901710313,
+          "branch_modular": 0.007256087567191805,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 32,
+          "coefficient": 0.09742975372283763,
+          "branch_modular": 0.007588718108454267,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 64,
+          "coefficient": 0.10026175030616238,
+          "branch_modular": 0.007809299839743801,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 128,
+          "coefficient": 0.10205043692775778,
+          "branch_modular": 0.007948619072706161,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 256,
+          "coefficient": 0.10313697290614686,
+          "branch_modular": 0.008033248407597579,
+          "phase": 0.28
+        }
+      ],
+      "two_smooth_modes": {
+        "z": 0.09009925232812087,
+        "quadratic_entropy_coefficient": 0.032829977730470375,
+        "phase": 0.002,
+        "measured_quadratic": 0.03282993099595899,
+        "measured_modular": 1.3131986715325455e-07,
+        "ratio_to_full": 0.31385164223459905
+      }
+    },
+    {
+      "center_distance_over_width": 2.0,
+      "full_analytic": 0.04942502649024093,
+      "relative_resolution_error": 0.009271227860247536,
+      "packet_resolutions": [
+        {
+          "modes_per_interval": 4,
+          "coefficient": 0.03842597500232589,
+          "branch_modular": 0.0029929655078939276,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 8,
+          "coefficient": 0.04219246672241417,
+          "branch_modular": 0.003286334246184224,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 16,
+          "coefficient": 0.044928765360118306,
+          "branch_modular": 0.0034994621483775638,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 32,
+          "coefficient": 0.04675811347714161,
+          "branch_modular": 0.0036419484695683307,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 64,
+          "coefficient": 0.04790148542291742,
+          "branch_modular": 0.003731004708124062,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 128,
+          "coefficient": 0.04857989436654103,
+          "branch_modular": 0.003783845386042581,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 256,
+          "coefficient": 0.048966795807651134,
+          "branch_modular": 0.003813980800139846,
+          "phase": 0.28
+        }
+      ],
+      "two_smooth_modes": {
+        "z": 0.06613380377733231,
+        "quadratic_entropy_coefficient": 0.017597826223064307,
+        "phase": 0.002,
+        "measured_quadratic": 0.017597801882374142,
+        "measured_modular": 7.039128139262251e-08,
+        "ratio_to_full": 0.35605092142012373
+      }
+    },
+    {
+      "center_distance_over_width": 4.0,
+      "full_analytic": 0.010826917657250301,
+      "relative_resolution_error": 0.006883886974901955,
+      "packet_resolutions": [
+        {
+          "modes_per_interval": 4,
+          "coefficient": 0.008578831827328704,
+          "branch_modular": 0.0006681976906420715,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 8,
+          "coefficient": 0.00939100093642677,
+          "branch_modular": 0.0007314568305851813,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 16,
+          "coefficient": 0.009966933171519103,
+          "branch_modular": 0.0007763156875027857,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 32,
+          "coefficient": 0.010337283751555635,
+          "branch_modular": 0.0008051619695263497,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 64,
+          "coefficient": 0.010558657479978233,
+          "branch_modular": 0.0008224045751759131,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 128,
+          "coefficient": 0.010684061611634335,
+          "branch_modular": 0.0008321721930662398,
+          "phase": 0.28
+        },
+        {
+          "modes_per_interval": 256,
+          "coefficient": 0.01075238637981122,
+          "branch_modular": 0.0008374939493799127,
+          "phase": 0.28
+        }
+      ],
+      "two_smooth_modes": {
+        "z": 0.032445456388272266,
+        "quadratic_entropy_coefficient": 0.0042167559032313985,
+        "phase": 0.002,
+        "measured_quadratic": 0.004216750226770927,
+        "measured_modular": 1.686701787489046e-08,
+        "ratio_to_full": 0.3894696567132037
+      }
+    }
+  ],
+  "far_field": [
+    {
+      "distance": 8,
+      "full": 0.0026288752095296186,
+      "normalized": 1.0094880804593735
+    },
+    {
+      "distance": 16,
+      "full": 0.0006525721017126701,
+      "normalized": 1.0023507482306613
+    },
+    {
+      "distance": 32,
+      "full": 0.00016285585511402467,
+      "normalized": 1.0005863738205676
+    },
+    {
+      "distance": 64,
+      "full": 4.0696065740072895e-05,
+      "normalized": 1.0001465116280315
+    }
+  ]
+}
