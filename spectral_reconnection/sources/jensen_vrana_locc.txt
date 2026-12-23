@@ -1,0 +1,975 @@
+=== PDF PAGE 1 ===
+          The asymptotic spectrum of LOCC transformations
+
+                          AsgerKjærulﬀJensen1andPéterVrana2,1
+
+      1QMATH,DepartmentofMathematicalSciences,UniversityofCopenhagen,
+                      Universitetsparken5,2100Copenhagen,Denmark
+  2DepartmentofGeometry,BudapestUniversityofTechnologyandEconomics,Egry
+                             Józsefu.1.,1111Budapest,Hungary
+
+                                         August17,2018
+
+
+                                             Abstract
+         Westudyexact,non-deterministicconversionofmultipartitepurequantumstatesinto
+      one-anothervialocaloperationsandclassicalcommunication(LOCC)andasymptotic
+      entanglementtransformationundersuchchannels.Inparticular,weconsiderthemaximal
+      numberofcopiesofanygiventargetstatethatcanbeextractedexactlyfrommanycopiesof
+      anygiveninitialstateasafunctionoftheexponentialdecayinsuccessprobability,known
+      astheconvereseerrorexponent. Wegiveaformulafortheoptimalratepresentedasan
+      inﬁmumovertheasymptoticspectrumofLOCCconversion.Afullunderstandingofexact
+      asymptoticextractionratesbetweenpurestatesintheconverseregimethusdependsona
+      fullunderstandingofthisspectrum.Wepresentacharacterisationofspectralpointsand
+      useittodescribethespectruminthebipartitecase. Thisleadstoafulldescriptionof
+      thespectrumandthusanexplicitformulafortheasymptoticextractionratebetweenpure
+      bipartitestates,givenaconverseerrorexponent.Thisextendstheresultonentanglement
+      concentrationin[1],wherethetargetstateisﬁxedastheBellstate.Inthelimitofvanishing
+      converseerrorexponenttherateformulaprovidesanupperboundontheexactasymptotic
+      extractionratebetweentwostates,whentheprobabilityofsuccessgoesto1.Inthebipartite
+      caseweprovethatthisboundholdswithequality.
+
+1.Introduction
+
+Theprimaryobjectsofstudyinthispaperareentangledk-partitepurestatesofﬁnitedimensional
+quantumsystems,representedbyvectorsinthetensorproductofkﬁnitedimensionalHilbert
+spaces. Allowingforcertainquantumoperationsofthesesystemsyieldsaresourcetheory,
+viewingquantumstatesasresourcesandquantumoperationsasmethodsofextractingone
+resourcefromanother.OneimportantsetofquantumoperationsareLOCCchannels,which
+allowforlocalapplicationofcompletelypositivemapsandthesendingofclassicalinformation
+betweenparties. Foranytworesources|ψ⟩and|φ⟩,onecanaskthequestion: Can|ψ⟩be
+transformedinto|φ⟩?Andasymptotically:Howmanycopiesof|φ⟩canbeextractedpercopy
+of|ψ⟩?Somepartsofthesequestionshavebeenansweredboth,mostlyinthebipartitecase,
+k = 2,[1][2][3][4].Inherentintheapplicationofquantummeasurementsistheuncertaintyof
+outcomes.Forthisreasonsomeresourcescanonlybeconvertedtootherswithcertainprobability,
+andthequestionofasymptoticextractionthereforedependsonhowonedemandsthatthe
+probabilityofsuccessfulconversionbehavesasymptotically. Givenaprobabilitydistribution
+P = (pi)di=1,weconsiderthebipartitepurestate|ψP⟩=∑i√pi|ii⟩.In[1],thefollowingformula
+wasderivedforthenumberofEPRpairsthatcanbeasymptoticallyextractedfrom|ψP⟩given
+thatthesuccessprobabilitybehavesas 2−nr+o(n):
+                                  E∗(r) =   infα∈[0,1)rα+log∑ipαi
+                                                       1−α  .                         (1)
+
+                                                  1
+
+=== PDF PAGE 2 ===
+risknownastheconverseerrorexponent.
+
+    Fortwomultipartitepurestates,|ψ⟩and|φ⟩,weletE∗(r,ψ,φ)bethenumberofcopiesof
+|φ⟩thatcanbeasymptoticallyextractedpercopyof|ψ⟩withsuccessprobabilitybehavinglike
+2−nr+o(n).InTheorem2.16weshowthatfor         kparties,theoptimalratecanbeexpressedas
+
+                             E∗(r,ψ,φ) =    inff∈∆(Sk)rα(f)+logf(|ψ⟩)
+                                                         logf(|φ⟩)   ,                     (2)
+
+where ∆(Sk)isacertainsetoffunctions,whichwecalltheasymptoticLOCCspectrum. In
+particular,anexplicitdescriptionofthepointsof ∆(Sk)wouldimplyacompleteunderstanding
+oftheasymptoticextractionrates.InTheorem3.1wepresentacharacterizationofthefunctions
+in ∆(Sk).
+
+    InthebipartitecasethecharacterizationfromTheorem3.1allowsforanexplicitdescription
+of ∆(S2)(Theorem4.1).Wepresentthefollowingformulafortheextractionratebetween     |ψP⟩
+and|ψQ⟩withconverseerrorexponentr,generalisingtheformulaforE∗(r):
+
+                              E∗(r,ψP,ψQ) =   infα∈[0,1)rα+log∑ipαi
+                                                          log∑iqαi  .                     (3)
+
+    Whileitdoesnotfollowfromthegeneraltheory,onemightreasonablyconjecturethatinthe
+r→0limit,oneobtainstheoptimalextractionratewithsuccessprobabilitygoingto1.Inthe
+bipartitecaseweshowthatthisisindeedtrue.ExpressedwithRényientropiesinTheorem5.4,
+theformulafortheoptimalextractionratebetweenbipartitepurestateswithsuccessprobability
+goingto1is
+                                    E(ψP,ψQ) =  minα∈[0,1]Hα(P)
+                                                         Hα(Q).                          (4)
+Thisresultmuchresemblestheformulaconjecturedin[5,Example8.26]andprovenin[6],where
+theminimumistakenoverallof [0,∞],describingtheextractionrateunderthecondition,that
+theprobabilityofsuccessisidentically 1forsuﬃcientlymanycopies.
+
+    OurresultsareinspiredbytheworkofStrassenontheasymptoticrestrictionproblemfor
+tensors[7].Inthatpaperheestablishesacharacterizationintermsoftheasymptoticspectrum
+associatedwiththesemiringofequivalenceclassesoftensors,equippedwiththepreorderinduced
+bytensorrestriction.WeprovethatthesemiringSkoflocalunitaryequivalenceclassesofpure
+unnormalizedstates,equippedwiththepreorderinducedbyLOCCconvertibilitysatisﬁessimilar
+properties,whichleadstothecharacterizationin(2).
+
+2.The asymptotic LOCC spectrum
+
+In[7],Strassenconsidersthesemiringofequivalenceclassesoftensorsunderinvertiblelocal
+lineartransformations.Thisisasemiringwithrespecttodirectsumandtensorproductsandthe
+preorder,givenbyconvertibilityvialocallineartransformations,respectsthealgebraicstructure
+ofthissemiring.Byapplyingthespectraltheorem[7,Theorem2.3],onegetstheasymptotic
+spectrum ∆(B)oftensors.Firstwerecallthenecessarydeﬁnitionsandstatethetheorem.
+
+Deﬁnition2.1.Acommutativesemiring (S,+,·)isasetSwithtwobinary,commutative,
+andassociativeoperations (+,·)containingdistinctadditiveandmultiplicativeidentityelements
+0,1∈S,satisfyingthedistributivelaw:
+
+                                         a(b+c) =ab+ac.                              (5)
+
+
+                                                  2
+
+=== PDF PAGE 3 ===
+   Notethatwhatdistinguishesasemiringfromaring,isthatthereisnoguaranteeofan
+additiveinverse. Infactthesemiringwewillconsiderinthispaperhasnoadditiveinverses,
+exceptfor0. Inthispaperallsemiringsarecommutitativeandsemiringshallthereforebe
+understoodtoimplicitlymeancommutativesemiring.
+
+Deﬁnition2.2.Apreorder≤onSisabinaryrelationwhichistransistiveandreﬂexive(but
+notnecessarilyantisymmetric).Wesaythat (S,+,·,≤)isapreorderedsemiring,if≤respects
+thealgebraicstructureonS.Thatis,whena≤bandc≤d:
+
+                                        a+c≤b+d                                 (6)
+                                           ac≤bd.                                  (7)
+
+Remark2.3.Notethatinordertoshowconditions(6)and(7)itsuﬃcestoshow   a+c≤b+c
+andac≤bcwhenevera≤b,sincethisimpliesa+c≤b+c≤b+dwhenevera≤bandc≤d,
+andsimilarlyfortheproduct.
+   Onecanalwaysturnasemiringintoapreorderedsemiringbydeﬁning≤tobeeitherthe
+equalitypreorder(x≤y⇐⇒x =y)ortheotherextremepreorder(∀x,y∈S:x≤y). We
+shallonlybeinterestedincertainnon-trivialpreorders,namelysemiringswhere N⊂Sandthe
+preorderrestrictedtoNistheusualorderingofN.
+Theorem2.4(Strassen,[7],seealso[8,Theorem2.2]).Let (S,≤)beapreorderedsemiring
+with N⊂Ssatisfyingthefollowing:
+
+   1.≤restrictedto Nistheusualorderingof N.
+
+   2.Forany a,b∈S\{0}thereisanr∈Nsuchthata≤rb.
+
+Deﬁnetheasymptoticpreorder≲onSby;a≲bifandonlyifaN≤2xNbNforsomeinterger-
+valuedsequencexN∈o(N).Then (S,≲)isalsoapreorderedsemiring.Let
+                        {                                                  }
+                ∆(S) =   f∈Hom(S,R+)|∀a,b∈S:a≤b  =⇒f(a)≤f(b)                 .
+
+Then
+                          a≲b ⇐⇒ ∀f∈∆(S) :f(a)≤f(b).                    (8)
+Let ∆(S) be equipped with the topology generated by the maps ˆa  :  ∆(B)→R, given by
+ˆa :f↦→f(a).Thatis, ∆(S)isequippedwiththecoarsesttopologymakingthesemapscontinuous.
+Then ∆(S)isacompactHausdorﬀspaceanda↦→ˆaisasemiringhomomorphismS→C(∆(S)),
+which,by(8),respectsboth   ≲and≤onS. ∆(S)willbecalledtheasymptoticspectrumofS.
+Remark2.5.Inthispaper,weareinterestedintheasymptoticorderingofSand(8)istherefore
+theimportantpropertyoftheasymptoticspectrum.Thetopologyon ∆(S)willnotplayarole,
+butthefactthatSmapsintoC(∆(S))inanorderpreservingmannerexplainstheuseofthe
+termspectrum.
+
+   Thegoalofthissectionistostudythesemiringoflocalunitaryorbitsofunnormalisedpure
+stateswithpreorderdeﬁnedbyLOCCconvertibility.Weshowthatthisisapreorderedsemiring
+andthattheconditionsofTheorem2.4aresatisﬁed,yieldinganLOCCspectrum.
+Deﬁnition2.6.Wedeﬁnestatestobepositiveelements
+
+                            ρ∈B(H1)⊗···⊗B(Hk)⊗Diag(CX),
+
+where(Hi)ki=1areﬁnitedimensionalHilbertspaces,XisaﬁnitesetandDiag(CX) = span{|x⟩⟨x||x∈X}
+isthespaceofdiagonalmatricesactingon CX.Theconeofpositiveelementsin
+B(H1)⊗···⊗B(Hk)⊗Diag(CX)willbecalledak-partitestatespace.
+
+                                              3
+
+=== PDF PAGE 4 ===
+   TheHi’saretobeviewedasphysicallyseperatedquantumsystemsandX asaclassical
+register.Noticethatwearenotdemandingthatthestatesarenormalizedto Tr(ρ) = 1. We
+associatetoeachunnormalizedstate,ρ,thenormalizedstate  ρTrρ. AsweconsiderLOCC
+conversionsbetweenunnomalizedstates,theratioofthetraceswillcorrespondtotheprobability
+ofsuccessfulconversionbetweenthenormalizedstates.
+
+Deﬁnition2.7.Wedeﬁneaone-stepLOCCchanneltobeamap
+
+   Λ :B(H1)⊗···⊗B(Hk)⊗Diag(CX)→B(H1)⊗···⊗B(H′i)⊗···⊗B(Hk)⊗Diag(CY)
+
+betweentwostatespacesthatisgivenby
+                            (                     (
+                Λ :ρ↦→      (Kj)i⊗⏐⏐g(j)⟩⟨f(j)⏐⏐)ρ(Kj∗)i⊗⏐⏐f(j)⟩⟨g(j)⏐⏐).
+                        j∈J
+Herei≤kisapositiveinteger,Jisaﬁniteindexsetandf :J→X,g :J→Yaremaps.For
+eachj∈J,Kj :Hi→H′iisalinearmapand (Kj)i =IH1⊗···⊗Kj⊗···⊗IHk.Thesemaps
+needtosatisfy           
+                                  Kj∗Kj⊗⏐⏐f(j)⟩⟨f(j)⏐⏐≤I,                          (9)
+                               j∈J
+whereIdenotestheidentityoperatoronHi⊗CX.TheoperatorsKjarecalledtheKrausoperators.
+
+AnLOCCprotocolisaﬁnitesequenceofcomposableone-stepLOCCchannelsandthecomposition
+isanLOCCchannel.
+
+   Thereadermayhavenoticedthatthedeﬁnitionweusediﬀersfromthatfoundelsewherein
+theliterature.Inourformulationthelocalchannelsdonotdependexplicitlyonearlierrounds,
+butinsteadactjointlyonthelocalsystemandthesharedclassicalregister,whichissupposedto
+storetherequiredmeasurementresults.Conveniently,thisalsoremovestheneedtomodelthe
+passingofclassicalmessagesbetweentheparties.Onecanthinkofaone-stepLOCCchannel
+inoursenseastheactofreadingtheclassicalregister(f),applyingthechannelgivenbythe
+KrausoperatorsKj(withjinthepreimageoftheclassicalvariableunderf)andwritinga
+functionofthemeasurementresultandtheoldvalueintotheregister(g).Allowingasequence
+ofsuchtransformationsisclearlyequivalenttotheusualnotionofLOCC.Ifgisinjective,this
+correspondstorememberingtheoutcomeofeachmeasurement. Thereislittletogainfrom
+forgettingthemeasurementoutcomes,andthereforeitisoftenconvenienttouseone-stepLOCC
+channelsofthefollowingform.
+
+Deﬁnition2.8.Wesaythataone-stepLOCCchannel, Λ,isrememberingiftheKrausoperators
+areindexedoverJ =YandgistheidentitymaponY.Thatis
+                              (                    (
+                   Λ :ρ↦→     (Ky)i⊗⏐⏐y⟩⟨f(y)⏐⏐)ρ(Ky∗)i⊗⏐⏐f(y)⟩⟨y⏐⏐).             (10)
+                           y∈Y
+   Giventwostatesρ1andρ2,wesaythatρ2canbeextractedfromρ1underLOCCandwrite
+ρ1  LOCC−−−−→ρ2ifthereexistsanLOCCchannel Λ,suchthat Λ(ρ1) =ρ2.Undertheidentiﬁcation
+B(H1)⊗···⊗B(Hk)≃B(H1)⊗···⊗B(Hk)⊗Diag(C)weshallalsoconsiderpositiveelements
+oftheformerasstates.
+
+   Toanyvector|ψ⟩∈H1⊗···⊗Hkweassociatethepurestate|ψ⟩⟨ψ|∈B(H1)⊗···⊗B(Hk)
+andwewrite|ψ⟩LOCC−−−−→|φ⟩ifthecorrespondingstatementistruefortheirrespectivestates.
+
+Remark 2.9. Note that we allow for trace non-increasing completely positive maps. So
+                                                                           φ||2
+|ψ⟩LOCC−−−−→|φ⟩meansthatwecanconvert|ψ⟩||ψ||to|φ⟩||φ||withsuccessprobability||||ψ||2.
+
+                                            4
+
+=== PDF PAGE 5 ===
+Deﬁnition2.10.Givenk∈NandﬁnitedimensionalHilbertspacesH1,H′1,...,Hk,H′kwesay
+that|φ⟩∈H1⊗···⊗Hkand|ψ⟩∈H′1⊗···⊗H′karelocallyunitarilyequivalent,ifthereexist
+partialisometriesUj :Hj→H′jsuchthat
+
+                                |ψ⟩= (U1⊗···⊗Uk)|φ⟩
+
+and
+                               |φ⟩= (U∗1⊗···⊗U∗k)|ψ⟩.
+LetSkdenotethesetofequivalenceclasses.
+
+   Notethatforanytworepresentatives, [|ψ⟩] = [|φ⟩],ofanelementofSk,thepartialisometries
+witnessingthisequivalencedeﬁnek-stepLOCCchannelsmappingonetotheotherandback;
+|ψ⟩LOCC−−−−→|φ⟩LOCC−−−−→|ψ⟩. Inotherwords,statesthatarelocallyunitarilyequivalentarealso
+LOCC-equivalent.Thefollowingpreorderisthereforewell-deﬁned:
+                             [|ψ⟩]≥[|φ⟩]iﬀ|ψ⟩LOCC−−−−→|φ⟩.
+
+
+By[9,Corollary1],LOCCequivalencealsoimplieslocalunitaryequivalence. Sotheabove
+preorderisinfactapartialorder.Thisisnotofimportanceforthetheorytowork,butstill
+worthnoting.
+
+When|ψ⟩∈H1⊗···⊗Hk and|φ⟩∈H′1⊗···⊗H′k wemaytakedirectsumandtensor
+producttogetnewk-partitestates
+
+                        |ψ⟩⊕|φ⟩∈(H1⊕H′1)⊗···⊗(Hk⊕H′k)
+
+                        |ψ⟩⊗|φ⟩∈(H1⊗H′1)⊗···⊗(Hk⊗H′k).
+Bothsumandproductrespectlocalunitaryequivalence,turning (Sk,⊕,⊗)intoasemiring.We
+wishtoapplyTheorem2.4to                   (Sk,⊕,⊗,≤).Forthispurpose,whatremainstobeshownisthat
+(Sk,⊕,⊗,≤)isapreorderedsemiringandthatconditions1and2ofTheorem2.4aresatisﬁed.
+Westartoutbyshowingthatitisapreorderedsemiring.(7)isimmediate,soweproceedto
+proving(6),whichisdoneinProposition2.14.
+
+Wesaythatastateρ∈B(H1)⊗···⊗B(Hk)⊗Diag(CX)isconditionallypureifitcan
+bewrittenintheform
+                                ρ=    |φx⟩⟨φx|⊗|x⟩⟨x|.                          (11)
+                                    x∈X
+Proposition2.13iswellknownandestablishesthatwecanrestrictourattentiontoprotocols
+whichkeeptrackofallmeasurementsuntilﬁnallythrowingawaytheregister.Forcompleteness
+weprovideaproofofProposition2.13.Theproofwillbeinductiononthefollowinglemma:
+
+Lemma2.11.Let Λ = Λ 2◦Λ1beatwo-stepLOCCchannel. Then Λ = Λ′2◦Λ′1,forsome
+two-stepLOCCprotocol (Λ′2,Λ′1)where Λ′1isremembering.
+
+Proof. LetAr =B(Hr1)⊗···⊗B(Hrk)⊗Diag(CXr)forr = 0,1,2bethethreestatespacesin
+question.
+                                    A0 Λ1→A1 Λ2→A2.                              (12)
+Let ΛrbedeﬁnedasinDeﬁnition2.7by        fr,gr,Jr,irand (Krj)j∈Jrforr = 1,2.Weﬁrstexpand
+theregister,X1ofA1:Let
+
+                       J =X ={(j1,j2)∈J1×J2|f2(j2) =g1(j1)}               (13)
+
+
+                                           5
+
+=== PDF PAGE 6 ===
+andletA′1 =B(H11)⊗···⊗B(H1k)⊗Diag(CX).DeﬁnetherememberingchannelΛ′1 :A0→A′1
+bytheindexmapf′1 :X→X0givenasf′1 : (j1,j2)↦→f1(j1).TheKrausoperatorsfor Λ′1are
+(K1x)x∈X,whereK1(j1,j2) =K1j1.DeﬁneΛ′2inasimilarmanner:TheKrausoperators (K2x)x∈X
+areindexedoverXwithK2(j1,j2) =K2j2andappliedviatheindexmapsf′2 =id :X→Xand
+g′2 : (j1,j2)↦→g2(j2).Now
+
+      Λ′2◦Λ′1(ρ))                            [ )                              [
+
+     =        (K2j2)i2(K1j1)i1⊗⏐⏐g2(j2)⟩⟨f1(j1)⏐⏐ρ(K1j1)∗i1(K2j2)∗i2⊗⏐⏐f1(j1)⟩⟨g2(j2)⏐⏐(14)
+       (j1,j2)∈X
+     =Λ2◦Λ1(ρ).
+
+
+
+Remark2.12.NotethatfortheconstructionintheproofofLemma2.11,if    X1 =X2isa
+one-pointsetandA1 =A2and Λ2 =IA1istheidentitychannel,then Λ′2 = TrDiag(CX)isjust
+thepartialtraceoftheregister.
+
+Proposition2.13.Givenachannel Λforwhichtheﬁnalstatespacehasaone-pointregister,
+thereexistsanLOCCprotocol (Λn,...,Λ1),consistingofrememberingone-stepLOCCchannels,
+suchthat
+                              Λ = TrDiag(CXn)◦Λn◦···◦Λ1.                        (15)
+HereXiisthei’thregisterandTrDiag(CXn)isthepartialtraceoftheﬁnalregister.
+
+Proof. Let Λbethecompositionofann-stepLOCCprotocolandletAnbetheﬁnalstatespace.
+Then Λ =IAn◦Λ.ByapplyingLemma2.11     ntimesandbyRemark2.12
+
+                              Λ = TrDiag(CXn)◦Λn◦···◦Λ1,                        (16)
+
+where Λiisarememberingone-stepchannelfori = 1,...,n.
+
+Proposition2.14.Let|φ1⟩,|φ2⟩and|ψ⟩bek-tensors,then
+
+                  |φ1⟩LOCC−−−−→|φ2⟩=⇒ |φ1⟩⊕|ψ⟩LOCC−−−−→|φ2⟩⊕|ψ⟩.
+
+Proof. ByProposition2.13,
+
+                        |φ2⟩⟨φ2|= TrDiag(CXn)◦Λn◦···◦Λ1|φ1⟩⟨φ1|               (17)
+
+forsomerememberingprotocol (Λn,...,Λ1).Thisimpliesthat
+
+                      Λn◦···◦Λ1|φ1⟩⟨φ1|=       ay|φ2⟩⟨φ2|⊗|y⟩⟨y|              (18)
+                                            y∈Xn
+
+forsomeay≥0with∑yay = 1.ItsuﬃcestoshowthatthereexistssomeLOCCchannelΛ′
+suchthat
+                   Λ′|φ1⊕ψ⟩⟨φ1⊕ψ|=        ay|φ2⊕ψ⟩⟨φ2⊕ψ|⊗|y⟩⟨y|.             (19)
+                                       y∈Xn
+Thisisshownbyinductiononn.Forn = 0itistrivial.Assumethatitispossiblefor (n−1)-step
+protocols.Let (Kx)x∈X1betheKrausoperatorsfor Λ1actingonsystemi.
+
+                            Λ1|φ1⟩⟨φ1|=     |φx⟩⟨φx|⊗|x⟩⟨x|                   (20)
+                                         x∈X1
+
+
+
+                                           6
+
+=== PDF PAGE 7 ===
+where|φx⟩= (Kx)i|φ1⟩and∑⟨φx|φx⟩≤⟨φ1|φ1⟩.Foreachx∈X1
+
+                     Λn◦···◦Λ2|φx⟩⟨φx|=       ay|φ2⟩⟨φ2|⊗|y⟩⟨y|,                 (21)
+                                           y∈Yx
+
+where (Yx)x∈X1isapartitionofXn.Letcx =∑y∈Yxay.Bytheinductionhypothesisthereexist
+channels (Λ′x)x∈X1suchthat
+            [⏐⏐φx⊕√                        ]
+         Λ′x        cxψ⟩⟨φx⊕√cxψ⏐⏐⊗|x⟩⟨x|=        ay|φ2⊕ψ⟩⟨φ2⊕ψ|⊗|y⟩⟨y|.     (22)
+                                               y∈Yx
+
+DeﬁneΛ′1bytheKrausoperatorsK′x =Kx⊕√cxIforeachx∈X1,whereIistheidentity
+operatoractingonthei’thsystemonwhich|ψ⟩lives.Then
+               Λ′                =     ⏐⏐φx⊕√cxψ⟩⟨φx⊕√cxψ⏐⏐⊗|x⟩⟨x|.          (23)
+                 1|φ1⊕ψ⟩⟨φ1⊕ψ|
+                                   x∈X1
+
+Let ˜ΛbetheLOCCchannel
+                                                 [          ]
+                        ˜Λ :  ρx⊗|x⟩⟨x|↦→Λ′x      ρx⊗|x⟩⟨x|                      (24)
+
+                           x∈X1             x∈X1
+Now
+             ˜Λ◦Λ′                = ˜Λ    ⏐⏐φx⊕√cxψ⟩⟨φx⊕√cxψ⏐⏐⊗|x⟩⟨x|
+                  1|φ1⊕ψ⟩⟨φ1⊕ψ|
+                                      x∈X1
+                                         
+                                  =         ay|φ2⊕ψ⟩⟨φ2⊕ψ|⊗|y⟩⟨y|                (25)
+                                     x∈X1y∈Yx
+                                  =     ay|φ2⊕ψ⟩⟨φ2⊕ψ|⊗|y⟩⟨y|.
+                                     y∈Xn
+
+
+
+   ByRemark2.3itfollowsthatequation(6)holdsfor                      (Sk,⊕,⊗,≤),whichisthereforea
+preorderedsemiring.
+
+   Itremainstobeshownthatconditions1and2inTheorem2.4aresatisﬁed.Themultiplicative
+unitinSkisrepresentedbythepurestate|0...0⟩∈C⊗kandtheadditiveunitisrepresented
+bythezero-vector 0∈C⊗k. NembedsintoSkinthefollowingsense: Anintegerd∈Nis
+representedinSkbythed-level,k-partite,unnormalizedGHZstate
+
+                                      d−1
+                             |GHZd⟩=     |i...i⟩∈(Cd)⊗k,                        (26)
+                                      i=0
+
+and|GHZd1⟩LOCC−−−−→|GHZd2⟩iﬀd1≥d2,so1holds.
+
+   Weproceedbyprovingthatcondition2holds:
+
+Proposition2.15.Foranynon-zeropurestates|ψ⟩and|φ⟩,thereisad∈Nsuchthat
+
+                               |GHZd⟩⊗|ψ⟩LOCC−−−−→|φ⟩.                          (27)
+
+Proof. Byhavingonepartylocallyconstructthenormalized|φ⟩,converting GHZstatesto
+EPRpairsbetweenpartiesandusingquantumteleportation[10][11,s.6.5.3],oneobtainsa
+
+
+                                          7
+
+=== PDF PAGE 8 ===
+protocolthatextractsthenormalizedversionof|φ⟩.Furthermore|ψ⟩LOCC−−−−→∥ψ∥|GHZ1⟩.So
+forsuﬃcientlylarged
+
+                    |GHZd⟩⊗|ψ⟩LOCC−−−−→1         ψ⟩LOCC−−−−→∥ψ∥
+                                        ∥φ∥|φ⟩⊗|∥φ∥|φ⟩.               (28)
+
+Inordertoobtain|φ⟩onesimplyincreasesdtodnforlargeenoughnandtracesoutthe GHZ
+statesnotusedforteleportation:
+
+ |GHZdn⟩⊗|ψ⟩=|GHZn⟩⊗|GHZd⟩⊗|ψ⟩LOCC−−−−→∥ψ∥GHZn⟩⊗|φ⟩LOCC−−−−→2n/2∥ψ∥
+                                               ∥φ∥|                       ∥φ∥|φ⟩.(29)
+
+Andforn> 2log∥φ∥∥ψ∥
+
+                                 2n/2∥ψ∥∥φ∥|φ⟩LOCC−−−−→|φ⟩.                           (30)
+
+
+
+   Theorem2.4nowappliesto     Sk.
+
+Theorem2.16.Let ∆(Sk)bethesetoforderpreservingsemiringhomomorphismsSk→R+.
+Then          [|ψ⟩]≳[|φ⟩]⇐⇒∀
+                                       f∈∆(Sk) :f(|ψ⟩)≥f(|φ⟩).               (31)
+Wecall ∆(Sk)theasymptoticLOCCspectrum.
+
+   Concretely [|ψ⟩]≳ [|φ⟩]meansthat
+
+                           |GHZ2⟩⊗o(n)⊗|ψ⟩⊗n  LOCC−−−−→|φ⟩⊗n,                      (32)
+
+where|GHZ2⟩=|0...0⟩+|1...1⟩istheunnormalizedtwo-levelGHZstate.Inotherwords;to
+extractncopiesof|ψ⟩,weneedncopiesof|φ⟩,aproportionallyvanishingnumberofGHZstates
+                                         2−log∥φ∥2)+o(n).Sinceweonlyneedaproportionally
+andthesuccessprobabilitydecaysas 2n(log∥ψ∥
+vanishingamountofGHZstateswemay,assumingthat|ψ⟩isgloballyentangled,i.e. that
+tracingoutanynumberofsubsystemsalwaysleavesamixedstate,extractthese GHZstates
+from|φ⟩⊗nwithoutfurthercostintheasymptoticlimit.Indeed,onecanshowthatwhen|ψ⟩is
+globallyentangled,|ψ⟩⊗k  LOCC−−−−→x|GHZ2⟩forsomex> 0.
+
+Thatis,foranygloballyentangled|ψ⟩
+                     {                                                         }
+     E∗(r,ψ,φ) = sup  τ∈R+⏐⏐⏐2nr/2+o(n)|ψ⟩⊗n  LOCC−−−−→|φ⟩⊗⌊τn⌋forsuﬃcientlylargen.
+
+Thisimplies
+                              {
+              E∗(r,ψ,φ) = sup   τ∈R+⏐⏐⏐∀f∈∆(Sk) :f(2r/2|ψ⟩)≥f(|φ⟩)τ}.         (33)
+
+Theformulaalsoholdsforstatesthatarenotgloballyentangled,buttheargumentgetssomewhat
+lengthy.
+
+3.Spectral points
+
+ThegoalofthissectionistoproveTheorem3.1,whichestablishesaconditionforasemiring
+homomorphismf :Sk→R+tobemonotone(i.e.orderpreserving)andhencedeﬁneapointin
+∆(Sk).
+
+                                           8
+
+=== PDF PAGE 9 ===
+Theorem3.1.Letf :Sk→R+beasemiringhomomorphism.Thenfismonotoneifandonly
+ifthereisanα∈[0,1]suchthatf(√p|0...0⟩) =pαand
+                          (  (       )1/α+f(           )1/α)α
+                   f(|φ⟩)≥f   (Π)i|φ⟩        (I−Π)i|φ⟩                      (34)
+
+forany|φ⟩∈H1⊗···⊗Hk,i∈{1,...,k}andorthogonalprojection Π∈B(Hi).
+Proposition3.2.Letf :Sk→R+beamonotonesemiringhomomorphism.Thereisanα≥0
+suchthat
+                              f(√p|φ⟩)=pαf(|φ⟩)                           (35)
+foreach|φ⟩andeachp> 0.
+Proof. Sincep↦→f(√p|0...0⟩)ismultiplicative,nondecreasing,sends 0to 0and 1to 1,it
+followsfromthesolutiontotheCauchyfunctionalequationthat
+                               f(√p|0...0⟩)=pα
+forallp> 0andsomeα≥0.Therefore
+      f(√p|φ⟩)=f(√p|φ⟩⊗|0...0⟩)=f(|φ⟩)f(√p|0...0⟩)=pαf(|φ⟩)f(|0...0⟩)
+               =pαf(|φ⟩).
+
+
+   FortheproofofTheorem3.1weintroducethefollowingextensionofamonotonehomomor-
+phismf :Sk→R+toconditionallypurestates.Givenfsuchthatf(√p|0...0⟩) =pαforsome
+α>0,wedeﬁne                           (                (α
+                    f   |φx⟩⟨φx|⊗|x⟩⟨x|( =   f(|φx⟩)1/α(
+                       x∈X                   x∈X
+andifα= 0,wedeﬁne
+                                         (
+                      f    |φx⟩⟨φx|⊗|x⟩⟨x|( = maxx∈Xf(|φx⟩).
+                         x∈X
+Proposition3.3.Theextensionoffismultiplicativeundertensorproduct.
+Proof. Forα>0
+                          (                    ((
+       f)   |φx⟩⟨φx|⊗|x⟩⟨x|(⊗   |ψx⟩⟨ψx|⊗|x⟩⟨x|([(
+
+           x∈X                    y∈Y
+                                         (
+           )))(               ⏐⏐)       [[[(
+       =f        |φx⟩⟨φx|⊗⏐⏐ψy⟩⟨ψy⊗|xy⟩⟨xy|
+
+            x∈Xy∈Y
+                            (α                        (α
+         )))               [[[( )))                 [[[(                (36)
+       =      f(|φx⟩⊗|ψy⟩)1/α   =      f(|φx⟩)1/αf(|ψy⟩)1/α
+
+           x∈Xy∈Y                  x∈Xy∈Y
+                                  (α                (α             (α
+       =    f(|φx⟩)1/α f(|ψy⟩)1/α( =    f(|φx⟩)1/α(    f(|ψy⟩)1/α(
+           x∈X         y∈Y                x∈X             y∈J
+                            (                    (
+       =f     |φx⟩⟨φx|⊗|x⟩⟨x|(f  ⏐⏐φy⟩⟨φy⏐⏐⊗|y⟩⟨y|(.
+
+            x∈X                   y∈Y
+
+                                       9
+
+=== PDF PAGE 10 ===
+Ifα= 0,then
+                                         (                      ((
+                   f )   |φx⟩⟨φx|⊗|x⟩⟨x|(⊗      ⏐⏐φy⟩⟨φy⏐⏐⊗|y⟩⟨y|([(
+
+                        x∈X                      y∈Y
+                  =max  f(|φx⟩)f(|ψy⟩)= maxx∈Xf(|φx⟩)maxy∈Yf(|ψy⟩)                   (37)
+                    x∈Xy∈Y
+                                        (                      (
+                  =f     |φx⟩⟨φx|⊗|x⟩⟨x|(f    ⏐⏐φy⟩⟨φy⏐⏐⊗|y⟩⟨y|(.
+
+                       x∈X                     y∈Y
+
+
+   ThefollowingtheoremistrueforgeneralLOCCchannels,butsinceitisnotneededinfull
+generality,weshallproveitonlyforrememberingLOCCchannels.
+Proposition3.4.Iffismonotone,thentheextensionismonotoneunderrememberingLOCC
+channels.
+Proof. Firstassumeα>0andstartwiththecasewheretheinitialstateispure:
+
+                                  LOCC−−−−→
+                           |ψ⟩⟨ψ|          P(i)|φi⟩⟨φi|⊗|i⟩⟨i|.                     (38)
+                                        i∈I
+Herethe|φi⟩’sarenormalizedandP :I→R+isamap.
+Givenn∈NwesaythataprobabilitymeasureQ :I→R+isann-type,ifnQ(i)∈Nforeach
+i∈N.Givenann-typeQ,wesaythatasequenceinInisoftypeQ,ifiappearsnQ(i)times.
+ThetypeclassTnQ⊂InisthesetofsequencesoftypeQ.Givenanyn-typeQ:
+                                                       (⊗n
+                  |ψ⟩⟨ψ|⊗n  LOCC−−−−→P(i)|φi⟩⟨φi|⊗|i⟩⟨i|(
+                                   i∈I
+                                  n∏       n⨂⏐⏐⏐φaj⟩] ⏐⏐⏐⊗|a⟩⟨a|
+                           =       P(aj)          φaj                               (39)
+
+                             a∈Inj=1      j=1
+                           LOCC−−−−→|TnQ|2−n(H(Q)+D(Q||P))⨂|φi⟩⟨φi|⊗nQ(i).
+
+                                                      i∈I
+ThelastLOCCtransformationistheprojectionontothemultiindicesoftypeQfollowedbyauni-
+taryreshuﬄingofindiciesandapartialtraceontheclassicalregister.H(Q) =−∑iQ(i)logQ(i)
+istheShannonentropyofQandD(Q||P) =∑Q(i)logQ(i)P(i)istherelativeentropy.Sincethe
+lastexpressionin(39)isapurestatewecanapplymonotonicityof  fonpurestatestoget
+                              (                     (α∏
+                    f(|ψ⟩)n≥|TnQ|2−n(H(Q)+D(Q||P))        f(|φi⟩)nQ(i).              (40)
+
+                                                       i∈I
+Since|TnQ|≥2nH(Q)−|I|log(n+1)[1,Lemma4],thisimplies,bytakingthe n-throot;
+                           (
+                                   P)+∑             )1/α)α     log(n+1)
+                   f(|ψ⟩)≥2−D(Q||iQ(i)logf(|φi⟩           2−α|I|n .             (41)
+
+LetZ =∑                )1/αandletPφbetheprobabilitydistributionPφ(i) =P(i)f(|φi⟩)1/α
+           i∈IP(i)f(|φi⟩                                                          Z    .
+Then
+                                                 (       )             (     )
+         −D(Q∥P)+       Q(i)logf(|φi⟩)1/α=−D     Q∥ZPφ    = logZ−D     Q∥Pφ   .    (42)
+                       i
+
+                                           10
+
+=== PDF PAGE 11 ===
+Using(42),(41)becomes
+
+                                                         log(n+1)
+                          f(|ψ⟩)≥2(logZ−D(Q∥Pφ))α2−α|I|n .                    (43)
+
+Foreachn∈N,letQnbeann-typewithsuppQn =suppPφsuchthat limnQn =Pφ. Then
+D(Qn∥Pφ)→D(Pφ∥Pφ) = 0.InsertingQnin(43)andletting  n→∞yields
+                           )                [α     (                     (
+            f(|ψ⟩)≥Zα=          P(i)f(|φi⟩)1/α  =f       P(i)|φi⟩⟨φi|⊗|i⟩⟨i|,        (44)
+                             i∈I                      i∈I
+showingthattheextensionismonotoneunderrememberingone-stepLOCCchannelsapplied
+topurestates. Weusethisresulttogeneralizetorememberingone-stepLOCCchannelson
+conditionallypurestates:
+                     ⏐⏐ψj⟩⟨ψj⏐⏐⊗|j⟩⟨j|LOCC−−−−→  ⏐⏐φi,j⟩⟨φi,j⏐⏐⊗|ij⟩⟨ij|.             (45)
+
+                   j∈J                       j∈Ji∈Ij
+ByrestrictingtheprotocoltoonlytheKrausoperatorsactingon|ψj⟩onegets
+                           ⏐⏐ψj⟩⟨ψj⏐⏐LOCC−−−−→⏐⏐φi,j⟩⟨φi,j⏐⏐⊗|i⟩⟨i|.                     (46)
+
+                                          i∈Ij
+Therefore         (                  (    (             (α
+                f      ⏐⏐ψj⟩⟨ψj⏐⏐⊗|j⟩⟨j|=       f(|ψj⟩)1/α
+
+                    j∈J                    (j∈J              (α
+                                                
+                                        ≥           f(|φi,j⟩)1/α
+                                             j∈Ji∈Ij
+                                            (      ⏐⏐φi,j⟩⟨φi,j⏐⏐⊗|ij⟩⟨ij|(
+                                        =f                               .
+                                              j∈Ji∈Ij
+Forthecaseα= 0,notethat
+                            ⏐⏐ψj⟩⟨ψj⏐⏐LOCC−−−−→⏐⏐φi,j⟩⟨φi,j⏐⏐⊗|i⟩⟨i|                  (47)
+
+                                           i∈Ij
+
+implies|ψj⟩LOCC−−−−→|φi,j⟩for eachi, which by monotonicity off on pure states implies
+f(|ψj⟩)≥maxif(|φi,j⟩).Therefore
+                  (   ⏐⏐ψj⟩⟨ψj⏐⏐⊗|j⟩⟨j|(
+                f                       = maxj f(|ψj⟩)
+                    j∈J
+                                        ≥maxi,j f(|φi,j⟩)
+                                            (      ⏐⏐φi,j⟩⟨φi,j⏐⏐⊗|ij⟩⟨ij|(
+                                        =f                               .
+                                              j∈Ji∈Ij
+
+
+Lemma3.5.Letf :Sk→R+beasemiringhomomorphismwithf(√p|0...0⟩) =pαforsome
+α∈[0,1]whichsatisﬁes(34)foranychoiceofpurestateandorthogonalprojection.Then
+                       (    )   (  (        )1/α+f  (        )1/α(α
+                      f  |φ⟩≥f      (A)i|φ⟩          (B)i|φ⟩                          (48)
+
+forany|φ⟩∈H1⊗···⊗Hk,i∈{1,...,k}andA,B∈B(Hi)withA∗A+B∗B≤I.
+
+                                            11
+
+=== PDF PAGE 12 ===
+                                 )                 (
+                                 ])       A        [ :Hi→H3i. Thisisanisometry,so
+Proof. ConsidertheoperatorU =             B√
+                                     I−A∗A−B∗B
+f(|φ⟩) =f(|ψ⟩),where|ψ⟩= (U)i|φ⟩. Let Π  :H3i→H3i betheprojectionontotheﬁrst
+summand.Then [(Π)i|ψ⟩] = [(A)i|φ⟩]and [(I−Π)i|ψ⟩]≥[(B)i|φ⟩],so
+                 (   )            (  (       )1/α+f(              )1/α(α
+               f  |φ⟩=f(|ψ⟩)≥f        (Π)i|ψ⟩         (I−Π)i|ψ⟩
+                                  (  (       )1/α+f(          )1/α(α                (49)
+                                ≥f    (A)i|φ⟩         (B)i|φ⟩       .
+
+
+
+ProofofTheorem3.1.      Supposefismonotone,thenbyProposition3.2thereisan      α≥0such
+thatf(√p|φ⟩) =pαf(|φ⟩)forall|φ⟩andp> 0. Considertheextensionofftoconditionally
+purestates.Let|φ⟩,i,and Π begivenasinthestatementofthetheorem,then
+           |φ⟩⟨φ|LOCC−−−−→(Π)i|φ⟩⟨φ|(Π)i⊗|0⟩⟨0|+(I−Π)i|φ⟩⟨φ|(I−Π)i⊗|1⟩⟨1|,       (50)
+
+sobymonotonicityoftheextensionoffweget
+                     (   )   (  (        )1/α+f(             )1/α(α
+                    f |φ⟩≥f      (Π)i|φ⟩          (I−Π)i|φ⟩        .
+
+                                 )1   0[             )0   0[
+When|φ⟩=|0...0⟩+|1...1⟩, Π =      0   0 andI−Π =      0   1,wegetby(34)
+
+     (   )    ( (        )1/α+f (          )1/α(α    (  (       )1/α+f(         )1/α(α
+2 =f  |φ⟩≥f      (Π)1|φ⟩         (I−Π)1|φ⟩         =   f |0...0⟩         |1...1⟩       = 2α,
+                                                                                    (51)
+showingthatα≤1.Thisconcludestheproofofthe“onlyif”statement.
+
+Conversely,supposef isahomomorphismsatisfyingequation(34). ByLemma3.5,         f sat-
+isﬁes(48).Considertheextensionof  ftoconditionallypurestates.ByLemma2.13weneed
+onlycheckthatfismonotoneunderrememberingone-stepchannelsandmonotonewhentracing
+outtheregisterofastateoftheform∑iai|φ⟩⟨φ|⊗|i⟩⟨i|.fismonotoneunderthelatter,since
+               (     (√      )1/α(α   (ai)α             (          )
+                    f    ai|φ⟩       =           f(|φ⟩) =f     √ai|φ⟩.          (52)
+
+                  i                                          i
+Formonotonicityunderrememberingone-stepchannels,weﬁrstconsiderpurestates,thatis,
+weneedtoshow:                (   )   ( r   (        )1/α(α
+                           f  |φ⟩≥        f  (Ki)j|φ⟩                               (53)
+                                       i=1
+whenever∑iK∗iKi≤I. Assumeforthesakeofinductionthat(53)istruefor  d−1andlet
+(Ki)di=1beKrausoperatorswith∑iK∗iKi≤I.Set
+                                        √
+                                            d
+                                    A =       K∗iKi,                              (54)
+                                           i=1
+
+                                        B =Kd,                                  (55)
+
+                                           12
+
+=== PDF PAGE 13 ===
+and                                             ˜Ki =KiA−1 i = 1,...,d−1.                        (56)
+
+
+HereA−1denotestheMoore–Penrosepseudoinverse.Since
+
+                      d−1            d−1
+                          ˜K∗i ˜Ki =A−1  K∗iKiA−1 =A−1A2A−1≤I,                (57)
+                      i=1             i=1
+
+wemayapplytheinductionhypothesistotheoperators (˜Ki)d−1i  andthevectorAj|φ⟩toobtain
+                (    )   (  (      )1/α+f(         )1/α(
+               f  |φ⟩≥f      Aj|φ⟩          Bj|φ⟩
+                         ((d−1   (          )1/α(α(1/α      (      )1/α(α
+                       ≥         f (˜KA)j|φ⟩             +f   Bj|φ⟩     (
+                              i=1                                                      (58)
+                         (d−1  (         )1/α+f(           )1/α(α
+                       =      f  (Ki)j|φ⟩          (Kd)j|φ⟩
+                         ( di=1
+                                (        )1/α(α
+                       =      f  (Ki)j|φ⟩       ,
+                           i=1
+ﬁnishingtheinductionstep.
+
+JustlikeintheproofofProposition 3.4,thisextendstoconditionallypurestates.
+
+   Notethatforα= 0anLOCCspectralpointisinfactapointintheasymptoticspectrumof
+tensorsinthesenseof[12]and[7].Forα= 1thereisjustonespectralpoint,thenormsquared:
+
+Proposition3.6.Letf :B+→Rbeamonotonesemiringhomomorphismwithf(√p|0...0⟩) =pf(|0...0⟩)
+forp> 0,then
+                                      f(|φ⟩) =⟨φ|φ⟩.
+
+Proof. Given|φ⟩ofnorm 1wehave   1√d|GHZd⟩LOCC−−−−→|φ⟩LOCC−−−−→|0...0⟩forsuﬃcientlylarged.
+Furthermore
+              ( 1          )      d                d
+             f  √d|GHZd⟩= 1d         f(|i...i⟩) = 1d  f(|0...0⟩) =f(|0...0⟩),        (59)
+                                 i=0               i=0
+showingthatf(|φ⟩) =f(|0...0⟩) = 1.Sof(√p|φ⟩) =pforp> 0.
+
+   InlightofProposition3.2,wegetaconcreteformulafortheextractionratewithconverse
+errorexponentr:
+                          {        ⏐⏐⏐⏐∀f∈∆(Sk) :f(2r/2|ψ⟩
+          E∗(r,ψ,φ) =sup    τ∈R+                          )≥f(|φ⟩)τ}
+                          {        ⏐⏐⏐⏐∀f∈∆(Sk) :rα(f)+logf(|ψ⟩                 }
+                    =sup    τ∈R+                                 )≥τlogf(|φ⟩)          (60)
+                    =    inff∈∆(Sk)rα(f)+logf(|ψ⟩)
+                                  logf(|φ⟩)   .
+                 (√          )
+Hereα(f) = logf     2|0...0⟩istheαfromTheorem3.1.
+
+
+
+
+                                            13
+
+=== PDF PAGE 14 ===
+4.Example: Bipartite states and    ∆(S2)
+
+Whenk = 2,wemay,bytheSchmidtdecomposition,writeanyelementinS2asaﬁnitedirect
+sumoftermsoftheform√p|00⟩. Thereforeanymonotonesemiringhomomorphism,f,is
+entirelydeterminedbythevalueofα(f)∈[0,1]: For|φ⟩=|ψP⟩=∑i√pi|ii⟩amonotone
+semiringhomomorphism,f,mustbegivenby
+
+                             f(|φ⟩) =    pαi  = Tr[(Tr2|φ⟩⟨φ|)α],                      (61)
+                                       i
+where Tr2isthepartialtraceofthesecondsystem.
+Thequestiontoansweristhen:Forwhichα∈[0,1]doesfα:|φ⟩↦→Tr[(Tr2|φ⟩⟨φ|)α]satisfy
+equation(34).Theanswerisallofthem.
+
+Theorem4.1. ∆(S2) ={fα|α∈[0,1]}where
+
+                                 fα:|φ⟩↦→Tr[(Tr2|φ⟩⟨φ|)α].
+
+Proof. Whenα= 0,fα(|ψ⟩)istheSchmidtrank,whichismonotone. Assumeinsteadthat
+α∈(0,1].Let|φ⟩∈Cd⊗Cdand Π∈B(Cd)beanorthogonalprojection.Itsuﬃcestoverify
+(34)forprojectionsactingontheﬁrstsystem.Let X∈B(Cd)besuchthat
+
+                                            d
+                                     |φ⟩=     X|i⟩⊗|i⟩.
+                                           i=1
+Sincethecoeﬃcientsof|φ⟩arethesquarerootsoftheeigenvaluesof Tr2|φ⟩⟨φ|and
+
+                                           d
+                              Tr2|φ⟩⟨φ|=     X|i⟩⟨i|X∗=XX∗,
+                                          i=1
+(34)isequivalentto
+
+            [Tr(XX∗)α]1/α≥[Tr(ΠXX∗Π)α]1/α+[Tr((I−Π)XX∗(I−Π))α]1/α.
+
+SinceYY∗andY∗Y alwayshavethesameeigenvalueswemayformulateitinsteadas
+
+                 [Tr(X∗X)α]1/α≥[Tr(X∗ΠX)α]1/α+[Tr(X∗(I−Π)X)α]1/α.
+
+Forα= 1thisinequalityholdssinceX∗X =X∗IX =X∗(Π+(I−Π))X =X∗ΠX+X∗(I−Π)X.
+Forα∈(0,1)itfollowsfrom[13,Proposition3.7].
+
+   Notethatthetopologyon ∆(S2)asdescribedinTheorem2.4istheEuclideantopologyon
+[0,1],suchthat ∆(S2)cantopologicallybeidentiﬁedwiththeunitinterval.
+
+   Since ∆(S2)isknownwegetthefollowingformulafortheasymptoticextractionratebetween
+normalizedstatesgivenconverseerrorexponentr. Hα(P) =     11−αlog∑ipαi istheα-Rényi
+entropy.
+                E∗(r,ψP,ψQ) =   infα∈[0,1)rα+log∑pαi          r α1−α+Hα(P)
+                                          log∑qαi      =   infα∈[0,1)Hα(Q)  .          (62)
+When|ψQ⟩=   1√2(|00⟩+|11⟩)isthemaximallymixedstateweretrievetheresult[1,eq.(114)]:
+
+               E∗(r,ψP,ψQ) =   infα∈[0,1)rα+log∑pαi
+                                          1−α     =   infα∈[0,1)r α1−α+Hα(P).         (63)
+
+
+
+                                              14
+
+=== PDF PAGE 15 ===
+5.Bipartite states and success probability going to 1
+
+Sofarwehaveconsideredoptimalextractionrateswherethesuccessprobabilityisallowedtogo
+to0.Settingr = 0inequation(62)givestheoptimalextractionratebetweenthetwostates,
+wherethesuccessrateisallowedtogoto0,butnotexponentiallyfast.Thisisagoodcandidate
+fortheoptimalextractionrate,whenwedemandthatthesuccessprobabilitygoesto1.Indeed,
+asweshowinTheorem5.4,setting        r = 0in(62)yieldstheextractionratebetweenthetwo
+stateswhendemandingthatsuccessprobabilitygoesto1.Forthispurposewemakeuseofthe
+Nielsen’sTheoremonLOCCconvertibilitybetweenbipartitestates.Themethodsofthissection
+arenotrelatedtotheasymptoticspectrum.
+
+Theorem5.1(Nielsen,[3]).LetP = (pi)d1i=1andQ = (qi)d2i=1betwoprobabilitydistributions,
+wherepiandqiareorderednon-increasingly.Then
+
+                                |ψP⟩LOCC−−−−→|ψQ⟩⇐⇒P⪯Q.                       (64)
+
+HereP⪯QmeansthatQmajorizesP,i.e.
+
+                                          N      N
+                                            pi≤      qi                                (65)
+                                         i=1     i=1
+forallN.
+
+Proposition5.2.LetP = (pi)d1i=1andQ = (qi)d2i=1betwoprobabilitydistributionswhichare
+orderednon-increasingly,andassumethat
+
+                    infα∈[0,1)logfα(|ψP⟩)      log∑ipαi          Hα(P)
+                         logfα(|ψQ⟩) =   infα∈[0,1)log∑iqαi  =  minα∈[0,1]Hα(Q)> 1.           (66)
+
+Thenforsuﬃcientlylargen  √
+                                    xn|ψP⟩⊗n  LOCC−−−−→|ψQ⟩⊗n                          (67)
+forsomesequenceofxn≥1withxn→1.Thatis;onecanasymptoticallytransformncopies
+of|ψ⟩toncopiesof|φ⟩withprobabilityofsuccessgoingto1asn→∞.
+
+Proof. WithoutlossofgeneralitywecanassumethatPandQarenon-uniform.
+                              |ψP⟩⊗n =|ψP⊗n⟩=          √pI|II⟩,                      (68)
+
+                                                  I∈[d1]n
+
+wherepI =nj=1pIj.From(66)weconcludethat  H(P)>H(Q).LetV∗>−H(P)bechosen
+suchthat[6,Proposition3.5]applies.Set tn = 2nV∗andnotethat
+                                           
+                           |ψP⟩⊗n  LOCC−−−−→pI,√tn)|II⟩.                   (69)
+                                          I∈[d1]nmin(√
+          (∑                   )−1
+Letxn =       I∈[d1]nmin(pI,tn)     suchthat
+
+                             |ηn⟩=√xn                pI,√tn)|II⟩                  (70)
+
+                                         I∈[d1]nmin(√
+
+isnormalizedand       √
+                                     xn|ψP⟩⊗n  LOCC−−−−→|ηn⟩.                          (71)
+
+
+
+                                               15
+
+=== PDF PAGE 16 ===
+Theproofiscompletewhenitisshownthatxn→1and|ηn⟩LOCC−−−−→|ψQ⟩⊗nforlargen.First
+notethat              
+                                                               pI.                       (72)
+                                I∈[d1]nmin(pI,tn)≥1−I∈[d1]n
+                                                         pI≥tn
+By[6,Proposition2.6,eq.(26)]
+
+                                     limn→∞1          pI< 0,                           (73)
+                                          nlogI∈[d1]n
+                                                pI≥tn
+
+whichimplies                                  
+                                        limn→∞     pI = 0.                             (74)
+
+                                             I∈[d1]n
+                                             pI≥tn
+Soxn→1.
+Let  ˜Pn  =(˜pn,I)
+                  I∈[d1]n  =  (xnmin(pI,tn))I∈[d1]n be the probability distribution, such that
+|ηn⟩=|ψ˜Pn⟩.ByTheorem5.1,itmustbeshownthat                    ˜Pn⪯Q⊗nforlargen.
+
+Notethat  ˜Pn⪯P⊗n. By[6,Proposition3.5],wehaveforlargenandforallN suchthat
+P⊗n↓(N)≤2nV∗
+                            N−1         N−1           N−1
+                                 ˜P↓n(i)≤    P⊗n↓(i)≤        Q⊗n↓(i).                   (75)
+                            i=1          i=1             i=1
+LetN∗bethelargestnumbersuchthatP⊗n↓(N∗)> 2nV∗.By(75)
+
+                                     N∗         N∗
+                                        ˜P↓n(i)≤    Q⊗n↓(i),                           (76)
+                                     i=1         i=1
+
+andsince  ˜P↓n(i)isconstantfori∈[N∗],wehave
+
+                                      N          N
+                                         ˜P↓n(i)≤   Q⊗n↓(i)                           (77)
+                                     i=1         i=1
+forallN≤N∗.
+
+Corollary5.3.Givenn,m∈Nwith
+
+                                     m           logfα(|ψ⟩)
+                                     n>   infα∈[0,1)logfα(|φ⟩).                           (78)
+
+Then            √
+                                     xk|ψ⟩⊗nk  LOCC−−−−→|φ⟩⊗mk                          (79)
+forsomesequencexk→1.
+
+    LetE(ψ,φ)denotetheoptimalrateatwhichonecanextract|φ⟩from|ψ⟩withchanceof
+successgoingto 1asymptotically.CombiningCorollary5.3andequation(62)with          r = 0,yields
+respectivelyalowerandupperboundonE(ψ,φ),whichcanbesummedupas:
+
+Theorem5.4.GivenprobabilitydistributionsPandQ
+
+                                  E(ψP,ψQ) =  minα∈[0,1]Hα(P)
+                                                       Hα(Q).                         (80)
+
+                                               16
+
+=== PDF PAGE 17 ===
+Acknowledgements.  WeacknowledgeﬁnancialsupportfromtheEuropeanResearchCouncil
+(ERCGrantAgreementno. 337603)andVILLUMFONDENviatheQMATHCentreof
+Excellence(Grantno.10059).PVacknowledgessupportfromtheHungarianResearchGrant
+NKFIK124152.
+
+References
+
+ [1] M.Hayashi,M.Koashi,K.Matsumoto,F.Morikoshi,andA.Winter,“Errorexponentsfor
+     entanglementconcentration,”J.Phys.A,vol.36,no.2,pp.527–553,2003.
+
+ [2] C.H.Bennett,H.J.Bernstein,S.Popescu,andB.Schumacher,“Concentratingpartial
+     entanglementbylocaloperations,”Phys.Rev.A,vol.53,pp.2046–2052,Apr1996.
+
+ [3]M.A.Nielsen,“Conditionsforaclassofentanglementtransformations,”Phys.Rev.Lett.,
+     vol.83,pp.436–439,Jul1999.
+
+ [4] G.Vidal,“Entanglementofpurestatesforasinglecopy,”Phys.Rev.Lett.,vol.83,pp.1046–
+    1049,Aug1999.
+
+ [5] T.Fritz,“Resourceconvertibilityandorderedcommutativemonoids,”MathematicalStruc-
+    turesinComputerScience,vol.27,no.6,p.850–938,2017.
+
+ [6] A.  K.  Jensen,  “Asymptotic  majorization  of  ﬁnite  probability  distributions,”
+    arXiv:1808.05157,Aug.2018.
+
+ [7] V.Strassen,“Theasymptoticspectrumoftensors,”J.ReineAngew.Math.,vol.384,
+     pp.102–152,1988.
+
+ [8] J. Zuiddam, “The asymptotic spectrum of graphs and the Shannon capacity,”
+    arXiv:1807.00169,June2018.
+
+ [9] C.H.Bennett,S.Popescu,D.Rohrlich,J.A.Smolin,andA.V.Thapliyal,“Exactand
+     asymptoticmeasuresofmultipartitepure-stateentanglement,”Phys.Rev.A,vol.63,
+     p.012307,Dec2000.
+
+[10] C.H.Bennett,G.Brassard,C.Crépeau,R.Jozsa,A.Peres,andW.K.Wootters,“Tele-
+     portinganunknownquantumstateviadualclassicalandeinstein-podolsky-rosenchannels,”
+    Phys.Rev.Lett.,vol.70,pp.1895–1899,Mar1993.
+
+[11] M.A.NielsenandI.L.Chuang,QuantumComputationandQuantumInformation:10th
+    AnniversaryEdition.NewYork,NY,USA:CambridgeUniversityPress,10thed.,2011.
+
+[12] M.Christandl,P.Vrana,andJ.Zuiddam,“Universalpointsintheasymptoticspectrumof
+     tensors,”arXiv:1709.07851,Sept.2017.
+
+[13] J.-C.BourinandF.Hiai,“Normandanti-norminequalitiesforpositivesemi-deﬁnite
+     matrices,”arXiv:1012.5171,Dec.2010.
+
+
+
+
+
+
+
+
+
+
+
+
+                                               17

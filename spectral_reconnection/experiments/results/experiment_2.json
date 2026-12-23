@@ -1,0 +1,19 @@
+{
+  "inverse_insertion_state_error": 6.698586835664778e-16,
+  "original_f_half": 1.3570081004945758,
+  "transformed_algebra_f_half": 1.3570081004945755,
+  "wrong_fixed_factor_f_half": 1.4062908096223397,
+  "kraus_rotation_choi_error": 2.0281231614026192e-16,
+  "enlarged_environment_choi_error": 1.3877787807814457e-16,
+  "channel_output_error": 1.6887123186306391e-16,
+  "gate_ranks": [
+    2,
+    2
+  ],
+  "composite_rank": 1,
+  "channel_phase_control_expectation": [
+    0.9999999999999998,
+    -0.9999999999999998
+  ],
+  "interpretation": "Equivalent Kraus families have the same accessible channel; arbitrary gate counts do not. Coherent control of I versus -I requires an implementation phase."
+}

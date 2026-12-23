@@ -1,0 +1,161 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\setlength{\emergencystretch}{2em}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{definition}{Definition}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\LOCC}{\mathrm{LOCC}}
+\title{Operational Process Resources and Their Spectral Sectors:\\A Conditional Dictionary and Geometric Obstructions}
+\author{WP-S technical audit}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We examine the conditions under which contextual quantum processes admit an asymptotic resource spectrum. A general process category does not supply a canonical additive semiring. In a fully specified pure-preparation sector, the established Jensen--Vrana LOCC spectrum applies, and its probability-insensitive face is exactly the tensor spectrum. A separate, reference-dependent output-dichotomy sector gives a genuine spectral response metric, reducing to Fisher information for classical records. These are known mathematical frameworks applied under explicit operational hypotheses. We prove elementary normalization, representation and composition constraints and exhibit finite counterexamples to inferring tensor mean-width laws from Euclidean-looking pair prices. A normalized cut sector gives only a two-point quotient. No spacetime metric or gravitational action follows. This working note records a completed audit; it makes no claim of historical priority or readiness as a new standalone research paper.
+\end{abstract}
+
+\section{Context and resource structure}
+An operational specification includes an observable algebra, reference preparation, composable CP processes, typed input/output ports, permitted interventions and readouts, retention rules and, where relevant, costs. Ports and independent preparations are input data. A process can be a channel, instrument or causally ordered comb. A multitime process should not be replaced by its final channel if intermediate interventions are part of the task.
+
+Two descriptions are operationally equivalent when every admissible surrounding experiment has the same outcome probabilities, including success records. This must be a congruence for permitted composition. Free interconvertibility is a different equivalence: a free local unitary can relate states distinguished by an untransported measurement. Resource monotones need not separate such states.
+
+Given a class $\mathfrak F$ of free supermaps, write $X\preceq Y$ when a free map sends $Y$ to an operationally equivalent copy of $X$. Identities and composition give a preorder. Closure under independent parallel use gives a compatible commutative product on resource classes. Sequential composition remains typed and generally noncommutative. An additive operation requires separate justification. These distinctions follow the general resource-theory viewpoint \cite{CFS,CDP}.
+
+\begin{proposition}[Free superchannel collapse]
+Making every deterministic superchannel free makes all finite channels interconvertible.
+\end{proposition}
+\begin{proof}
+Given $N:A\to B$ and desired $M:C\to D$, preprocess an input $\rho_C$ to $\tau_A\otimes\rho_E$, where $E\cong C$ is bypass memory. Apply $N$ to $A$, discard $B$, and apply $M$ to $E$. This is a valid superchannel of the standard pre/postprocessing form and its result is $M$, independently of $N$. Reverse their roles for the converse.
+\end{proof}
+Thus admissible operations cannot all be declared free without regard to the resource task. Free LOCC, for example, already treats classical communication as unpriced and cannot simultaneously measure its physical travel time.
+
+\section{A precise preparation sector}
+Fix $k\ge2$ independently accessible laboratories. Assume the resource domain contains all finite unnormalized pure preparations $\psi\in\bigotimes_i H_i$, modulo local unitaries and unused zero dimensions. Keep all declared output factors; do not add an inaccessible purification environment as a free party. Successful conversion is a finite trace-nonincreasing LOCC map on $|\psi\rangle\langle\psi|$. The ratio of squared output and input norms is its success probability.
+
+Assume independent product and coherent block alternatives are available as resource constructions. In the latter, each local space becomes $H_i\oplus K_i$, and the two vectors occupy the all-first and all-second blocks. This is not a dephased flag and need not be free to prepare. Arbitrary positive weights are relative intensities, not probabilities of one normalized experiment. With these assumptions the sector is precisely the established semiring $S_k$ of Jensen--Vrana \cite{JV}.
+
+The Strassen theorem used there requires a preordered commutative semiring, the usual order on embedded natural numbers, and boundedness: for nonzero $a,b$ some integer $r$ satisfies $a\preceq rb$. Its spectrum consists of normalized monotone homomorphisms to $\mathbb R_{\ge0}$ and characterizes
+\[
+ a^n\preceq 2^{o(n)}b^n.
+\]
+The overhead is a sublinear number of the binary semiring resource, not an unspecified trace-distance error. Jensen--Vrana prove the coherent-sum compatibility and GHZ boundedness. If physical controls realize only a proper subtheory, restricted evaluations remain monotones, but full-sector duality cannot simply be asserted.
+
+For two parties, the complete spectrum is
+\begin{equation}
+ f_\alpha(\psi)=\sum_i\lambda_i^\alpha,\qquad 0\le\alpha\le1,
+ \label{eq:pure}
+\end{equation}
+where $\lambda_i$ are unnormalized Schmidt weights and $f_0$ counts nonzero weights. A cut of a multipartite system supplies examples by grouping parties; it is not a multipartite classification. Block sums concatenate weights, products multiply them, and
+\[
+ f_\alpha(\sqrt p\,\psi)=p^\alpha f_\alpha(\psi).
+\]
+For normalized bipartite states with entangled target and positive success exponent $r$, the exact-target conversion rate is
+\[
+ E^*(r;\psi,\phi)=\inf_{0\le\alpha<1}
+ \frac{r\alpha+\log_2 f_\alpha(\psi)}{\log_2 f_\alpha(\phi)}.
+\]
+This task differs from vanishing-output-error entanglement conversion. Fixed-format continuity at positive $\alpha$ does not supply dimension-uniform continuity at a rank boundary.
+
+\section{The tensor correspondence}
+Let $T_k$ be the complex tensor semiring with local linear restriction, coherent block sum and grouped tensor product.
+
+\begin{theorem}[Known probability-forgetting correspondence]
+The map $q:S_k\to T_k$ taking a local-unitary vector class to its local-linear tensor class is a monotone semiring map. Its pullback identifies the tensor spectrum with the scalar-exponent-zero face of the LOCC spectrum.
+\end{theorem}
+\begin{proof}
+The operations are preserved by construction. Resolve a successful pure-to-pure LOCC protocol into terminal branches. Every branch has a product Kraus operator. Positivity of the sum of branch density matrices forces each nonzero successful branch to be collinear with the pure target. One branch therefore witnesses a tensor restriction, after absorbing its nonzero scalar.
+
+Conversely, rescale each local linear map in a nonzero restriction until its operator norm is at most one. These contractions can be implemented as local filter outcomes and give the target up to a positive nonzero scalar. A tensor spectral point ignores all such scalars, since scalar multiplication and its inverse are restrictions. Its pullback is therefore a zero-exponent LOCC point. A zero-exponent LOCC point, in turn, ignores the rescaling in every filtered restriction and hence descends to a tensor spectral point.
+\end{proof}
+This face identification is already noted in \cite{JV}. It is not a functor for arbitrary serial channel composition, nor a proof that every multipartite tensor point deforms continuously into positive-exponent points.
+
+For $\psi_p=\sqrt p|00\rangle+\sqrt{1-p}|11\rangle$, rank is two for all $0<p<1$, whereas $f_\alpha$ varies for $0<\alpha<1$. The limit $\alpha\downarrow0$ is not uniform: with $p_\alpha=e^{-1/\alpha^2}$, $f_\alpha(\psi_{p_\alpha})\to1$, although every exact rank is two. Uniform convergence holds on a fixed finite stratum with nonzero weights bounded away from zero and infinity.
+
+Two algebraic shortcuts fail. First, $\operatorname{rank}^{1-\alpha}\|\psi\|^{2\alpha}$ is not generally additive: rank-one weights 1 and 4 give $\sqrt{10}$ on their block sum at $\alpha=1/2$, versus the sum 3. Second, dividing $f_\alpha$ by $\|\psi\|^{2\alpha}$ restores scalar invariance but destroys addition: two normalized product vectors give $2^{1-\alpha}$ on their coherent sum rather than 2. Normalization is a substantive operation.
+
+\section{Output dichotomies and a response metric}
+A separate experiment compares two processes using the same input and retained output. It yields a pair $(\rho,\sigma)$, with $\supp\rho\subseteq\supp\sigma$. A common admissible output map induces a pair conversion. It must be the same map under both unknown hypotheses; arbitrary input-changing preprocessing does not preserve a fixed-input evaluation.
+
+The established unnormalized dichotomy semiring uses block sum and tensor product, with conversion witnessed by CP trace-nonincreasing $T$ satisfying $T(\rho)\ge\rho'$ and $T(\sigma)=\sigma'$. Its generalized asymptotic spectrum includes
+\begin{equation}
+ \widetilde Q_\beta(\rho\|\sigma)
+ =\Tr\left(\sigma^{(1-\beta)/(2\beta)}\rho\sigma^{(1-\beta)/(2\beta)}\right)^\beta,
+ \qquad\beta\ge1,
+\end{equation}
+as well as $\Tr\sigma$ \cite{PVW}. The polynomial-growth comparison theorem is different from ordinary integer boundedness. No full channel duality follows from merely evaluating its outputs.
+
+\begin{proposition}[Known chi-square response geometry]
+For faithful normalized $\sigma$, Hermitian traceless $X$, and $\epsilon$ small enough for positivity,
+\[
+ \widetilde Q_2(\sigma+\epsilon X\|\sigma)=1+\epsilon^2g_\sigma(X,X),\qquad
+ g_\sigma(X,X)=\Tr(X\sigma^{-1/2}X\sigma^{-1/2}).
+\]
+This positive tangent metric contracts under common CPTP processing with faithful output reference and is covariant under simultaneous unitary representation changes.
+\end{proposition}
+\begin{proof}
+Let $A=\sigma^{-1/4}X\sigma^{-1/4}$. The trace of $(\sigma^{1/2}+\epsilon A)^2$ has constant term 1, linear term $2\epsilon\Tr X=0$, and quadratic term $\epsilon^2\Tr A^2$. Data processing for $\widetilde Q_2$, followed by subtraction of 1 and division by $\epsilon^2$, proves contraction. Covariance follows from functional calculus and trace invariance.
+\end{proof}
+This belongs to known monotone information geometry \cite{Temme,Petz}. Pulling it back along a declared process-output family gives a geometry of statistically distinguishable capabilities, with null directions where the experiment is insensitive. For classical weights it is Fisher's quadratic form $\sum_z x_z^2/q_z=4\sum_z(d\sqrt{q_z})^2$. The reference, tester and spectral choice remain input. It is not a metric on physical events or a uniquely selected quantum information metric.
+
+The relative-modular generating function
+\[
+ G_{\rho,\sigma}(t)=\Tr\rho^{1+t}\sigma^{-t}
+\]
+has tensor multiplication and block addition. Its Taylor coefficients convolve; the first derivative at zero is relative entropy for normalized states. In the commuting case, coefficient $k$ is $\sum_zp_z\log^k(p_z/q_z)/k!$ and may have either sign. This does not give a positive coefficientwise order or an area valuation. $G$ and $\widetilde Q_{1+t}$ coincide on commuting pairs, not in general.
+
+\section{Composition, geometry and normalization}
+\begin{proposition}[Conditional price composition]
+Suppose free wiring converts two independent resources $R_{I\to J}\boxtimes R_{J\to K}$ into a chain, and that chain freely simulates a specified comparator $R_{I\to K}$. For a positive multiplicative monotone $F$,
+\[
+ \log F(R_{I\to K})\le\log F(R_{I\to J})+\log F(R_{J\to K}).
+\]
+\end{proposition}
+\begin{proof}
+Apply monotonicity to the two conversions, multiplicativity to the product, then logarithms.
+\end{proof}
+The comparator assumption is indispensable. No symmetry, positive sign, zero identity value or clock calibration follows. A heralded identity $K=\sqrt\eta I_d$, in the normalized-Choi preparation task, has $\log_2f_\alpha=(1-\alpha)\log_2d+\alpha\log_2\eta$, which can be negative. Serial composition is a link contraction, not the independent tensor product. A normalized Bell contraction between normalized unitary Choi vectors supplies a factor $1/d$ in amplitude for that branch; this is not a universal cost of physical composition, since other teleportation branches may be corrected.
+
+The tensor geometry theorem \cite{EG} assumes a compatible price system, trivial prices for nonzero local vectors, and an entire Euclidean flat for its mean-width law. Finite Euclidean pair data do not establish these hypotheses. For a fixed LOCC cut $C|\bar C$, unnormalized binary shared-label prices are 1 across the cut and $\alpha$ within a side, while the full shared label has price 1. Three sites at $\alpha=1/2$ yield sides $(1,1,1/2)$ and width $1.25$, not 1. At $\alpha=1$, four sites give the regular edge-one tetrahedron with width
+\[
+ V_1=\frac{3\arccos(-1/3)}{\pi}=1.8245203439\ldots,
+\]
+while the norm-only shared-label price remains 1. These are failures of transferring hypotheses, not counterexamples to \cite{EG}.
+
+Normalized shared labels give a legitimate weaker construction:
+\[
+ d_C(i,j)=(1-\alpha)|\mathbf1_C(i)-\mathbf1_C(j)|.
+\]
+This is a two-block pseudometric. Its shared labels match the width of the resulting segment. It does not produce a nondegenerate triangle or independently selected spatial geometry.
+
+Compatible scaled LOCC prices have a common scalar coefficient $\kappa$ in $H(\sqrt p\psi)-H(\psi)=\kappa\log_2p$. Deterministic conversion of an unnormalized Bell state to a product vector of squared norm 2 implies $H(E_{ij}(2))\ge\kappa$. Arbitrarily short distinct wires with fixed calibration therefore force $\kappa=0$. Literal zero-price coincidence rules do so as well. Discrete minimal-length models and rescaling limits are not excluded.
+
+\section{Finite controls and interpretation}
+The archived implementation uses one memory and three fresh qubits with $U_j=\exp[-i\theta(XX+YY)/2]$. An initially excited memory yields probe amplitudes $-i\sin\theta\cos^{j-1}\theta$ and retained-memory amplitude $\cos^3\theta$. Window cut weights are $(p_I,1-p_I)$ with $p_I=\sum_{j\in I}\sin^2\theta\cos^{2(j-1)}\theta$. Matrix evolution agrees with this independent solution to $1.67\times10^{-16}$.
+
+The controls verify inverse insertion, jointly conjugated algebras, Kraus/environment equivalence, local-filter success, noncommuting dichotomy data processing and the exact response-metric identity. A gate and its inverse have operator Schmidt ranks 2 and 2 but composite rank 1, defeating decomposition-rank sums as process invariants. Generic Haar controls receive Euclidean tester geometry automatically, so Euclidean appearance does not certify physical locality. Twenty-six regression/analytic checks pass in the archived environment.
+
+Four physical classical records form a Hellinger square with side 1, while their total-variation distances have side $1/2$ and diagonal 1, violating the tensor squared four-point inequality. Normalized root-probability vectors have unit norm; a strict convex combination of distinct ones has smaller norm. Hence a distinct Euclidean triangle-interior point cannot be another normalized root-probability record. No missing interior test is filled by assigning coordinates externally.
+
+\section{Scope and publication decision}
+The algebraic correspondence is valid in a declared preparation sector. A second established spectrum gives auxiliary response geometry relative to process experiments. Neither supplies a canonical spectrum of all contextual processes, a nondegenerate compatible tensor flat, a Lorentzian event geometry or a selected gravitational action.
+
+Existing three-dimensional spectral Regge representations and four-dimensional intrinsic-volume identities require compatible simplicial geometry. No map selecting that complex, its calibrated lengths and its simplex prices is obtained here. Degree-one log prices cannot give a general degree-two curvature action through fixed linear combinations. Quantum Taylor coefficients have no derived geometric homogeneity. Independent copies alone give a log value linear in replica number and therefore zero replica entropy; microscopic cyclic gluing requires a separately specified state and contraction.
+
+The appropriate publication decision is to retain the unified spectral-spacetime proposal as future research while preserving this completed audit. A foundational operational-locality manuscript should remain independent. A future companion paper would require a new, justified process semiring or a physically selected compatible geometric price family, together with a targeted novelty assessment.
+
+\begin{thebibliography}{9}
+\bibitem{JV} A. K. Jensen and P. Vrana, \emph{The asymptotic spectrum of LOCC transformations}, \href{https://arxiv.org/abs/1807.05130}{arXiv:1807.05130}.
+\bibitem{PVW} C. Perry, P. Vrana and A. H. Werner, \emph{The semiring of dichotomies and asymptotic relative submajorization}, \href{https://arxiv.org/abs/2004.10587}{arXiv:2004.10587}.
+\bibitem{CFS} B. Coecke, T. Fritz and R. W. Spekkens, \emph{A mathematical theory of resources}, \href{https://arxiv.org/abs/1409.5531}{arXiv:1409.5531}.
+\bibitem{CDP} G. Chiribella, G. M. D'Ariano and P. Perinotti, \emph{Transforming quantum operations: quantum supermaps}, \href{https://arxiv.org/abs/0804.0180}{arXiv:0804.0180}.
+\bibitem{Temme} K. Temme et al., \emph{The chi-square divergence and mixing times of quantum Markov processes}, \href{https://arxiv.org/abs/1005.2358}{arXiv:1005.2358}.
+\bibitem{Petz} D. Petz and C. Ghinea, \emph{Introduction to quantum Fisher information}, \href{https://arxiv.org/abs/1008.2417}{arXiv:1008.2417}.
+\bibitem{EG} OpenAI, \emph{Euclidean geometry in the asymptotic spectrum of tensors}, 24 November 2026, \href{https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}{author-hosted preprint}.
+\end{thebibliography}
+\end{document}

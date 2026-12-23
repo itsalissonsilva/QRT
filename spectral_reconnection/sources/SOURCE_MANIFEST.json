@@ -1,0 +1,14 @@
+[
+  {
+    "name": "openai_euclidean_spectrum",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+    "pages": 86,
+    "sha256": "7800f8d812fefb03a080baf10662fa905cb932aaa3da94c8897eb8477fc385e5"
+  },
+  {
+    "name": "jensen_vrana_locc",
+    "url": "https://arxiv.org/pdf/1807.05130",
+    "pages": 17,
+    "sha256": "4e49a3a25d1bff3a38c5fa4feb7d7d3ec993ecb2ebe1d46f687ea56a8b4c5889"
+  }
+]
