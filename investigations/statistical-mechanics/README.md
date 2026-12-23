@@ -13,10 +13,11 @@ I compare the cost of acquiring resources with the yield available from an exist
 - [Regional composition](regional-composition/)
 - [Optimal relational completion](optimal-completion/)
 - [General relational equilibrium](equilibrium/)
+- [Equilibrium, quantum chaos and the response of area and entropy](../microscopic-models/octahedral-network/)
 - [Native quantum composition](composition/)
 - [Acquisition and yield](resource-acquisition/)
 - [Coherent composition](coherent-composition/)
 - [Statistical phases and the area law](phase-transitions/)
-- [Statistical mechanics of quantum relationships](relational-mechanics/)
+- [General statistical mechanics of quantum relations](relational-mechanics/)
 
 [All investigations](../)

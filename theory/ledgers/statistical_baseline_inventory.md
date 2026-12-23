@@ -2,7 +2,7 @@
 
 **D — preservation.** The parent captured 968 historical regular artifacts before Final research. This branch writes only inside theory. Prior programs were neither edited nor executed in place. No WP18 or WP-M3 directory was present in the baseline.
 
-**D — request scope.** Freshly read Final mandate/preservation/classification, complete G/I requirements, Audit 5, manuscript-III standards, canonical VII/VIII and the editorial contract. Other brief sections are covered by the parent and other agents; this individual ledger does not claim an independent full-request read.
+**D — request scope.** Freshly read Final mandate/preservation/classification, complete G/I requirements, Audit 5, manuscript-III standards, canonical VII/VIII and the consolidation contract. Other brief sections are covered by the parent and other agents; this individual ledger does not claim an independent full-request read.
 
 **D — retained full reads.** This is the continuing WP12–WP17 statistical/geometry branch. The previous full authoring and independent audits of WP15D/F, WP16E/F/G, WP17E/F/G and their implementations remain available. WP15E's replica theorem and actual trace counterexample were independently read in the earlier phase. WP17 H/J and focused manuscript were fully reread during the immediately preceding final integration. All ten WP16 reports and their synthesis/manuscript were read in the preceding package phases, with exact records in the preserved baseline ledgers. These are retained reads, not falsely represented as fresh full reads of every file in this Final phase.
 

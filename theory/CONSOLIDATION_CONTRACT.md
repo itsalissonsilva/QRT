@@ -1,4 +1,4 @@
-# Final consolidation contract
+# CONSOLIDATION CONTRACT
 
 All work is confined to this directory. The immutable baseline contains 968 prior regular artifacts, including WP-M and WP-M2. Do not modify prior files. No WP18 or WP-M3 directory was present at capture; do not delay closure or start successors.
 

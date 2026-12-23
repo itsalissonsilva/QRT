@@ -1,6 +1,6 @@
 # Audit 5 — Statistical equilibrium
 
-**D/C/O/N.** Audit completed for canonical VII/VIII and their local/counting applications. The complete proofs are [statistical_equilibrium.md](../proofs/statistical_equilibrium.md). No claim of a complete microscopic gravitational equilibrium is accepted. Status terms follow the Final editorial contract, not older packages' sometimes different letter conventions.
+**D/C/O/N.** Audit completed for canonical VII/VIII and their local/counting applications. The complete proofs are [statistical_equilibrium.md](../proofs/statistical_equilibrium.md). No claim of a complete microscopic gravitational equilibrium is accepted. The [consolidation contract](../CONSOLIDATION_CONTRACT.md) defines the status labels used here.
 
 | Required check | Verified formulation | Outcome |
 |---|---|---|

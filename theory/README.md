@@ -4,12 +4,14 @@ The current research cycle is closed at the level of a conditional mathematical 
 
 ## Start here
 
+- [Review notes](review/)
 - [Definitive synthesis: all 25 answers and 10 acceptance gates](foundations/WPFinal_definitive_synthesis.md)
 - [What is established and what remains open](open-problems/ESTABLISHED_AND_OPEN.md)
 - [Principal mathematical results](theorems/QRT_principal_theorems.md)
 - [Common-model compatibility matrix](physical-realizations/QRT_common_model_compatibility_matrix.md)
 - [Reproducibility guide](REPRODUCIBILITY.md)
-- [Final preservation/integrity audit](FINAL_INTEGRITY_AUDIT.md)
+- [Consolidation contract](CONSOLIDATION_CONTRACT.md)
+- [Final audit](FINAL_AUDIT.md)
 
 ## Manuscripts and reader documents
 

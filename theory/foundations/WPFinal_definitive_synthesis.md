@@ -128,7 +128,7 @@ For a flat three-dimensional ball, \(w_B=(\ell^2-r^2)/(2\ell)\). The spectral va
 | 9 — Manuscripts | Pass for mathematical presentation and review | Editable sources, six compiled/visually checked PDFs; explicit external inspection debts and physical conjectures retained |
 | 10 — Research closure | Pass | Six finite conjectures and prioritized unlaunched roadmap; no successor package |
 
-The definitive release is accompanied by FINAL_INTEGRITY_AUDIT.md and data/PDF_VISUAL_QA.md. Gate9 concerns a coherent reviewable mathematical presentation, not journal acceptance or independent resolution of the open physical premises.
+The definitive release is accompanied by [the final audit](../FINAL_AUDIT.md) and data/PDF_VISUAL_QA.md. Gate9 concerns a coherent reviewable mathematical presentation, not journal acceptance or independent resolution of the open physical premises.
 
 ## Formal closure
 

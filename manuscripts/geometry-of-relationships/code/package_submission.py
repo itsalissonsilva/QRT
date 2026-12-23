@@ -7,8 +7,7 @@ Steps:
      dropping full-line % comments (all of them are drafting notes inside TikZ figures),
   4. strip trailing whitespace and normalize blank lines in the flattened source,
   5. compile the single file alone in a clean folder and check the PDF,
-  6. build the title-only edition from the same single file,
-  7. zip the single .tex and verify the archive byte for byte.
+  6. zip the single .tex and verify the archive byte for byte.
 
 Usage: python -X utf8 code/package_submission.py
 Sends nothing anywhere.
@@ -133,21 +132,12 @@ with tempfile.TemporaryDirectory() as tmp:
             assert doc.extract_font(xref)[3], "font not embedded"
         print(f"PDF: {len(doc)} pages, {len(fonts)} fonts embedded, text identical to the multi-file build")
 
-    title_only = tmp / "title_only"
-    title_only.mkdir()
-    (title_only / src.name).write_text("\\def\\QRTomitSubtitle{}\n" + flat, encoding="utf-8", newline="\n")
-    tectonic(title_only, src.name)
-    title_only_pdf = title_only / pdf.name
-    for edition, expected in (
-        (pdf, "Quantum Relational Theory: The Geometry of Quantum Relationships"),
-        (title_only_pdf, "Quantum Relational Theory"),
-    ):
-        with pymupdf.open(edition) as doc:
-            assert doc.metadata["title"] == expected, "incorrect PDF title"
-            printed = " ".join(doc[0].get_text().split("A. M. Silva", 1)[0].split())
-            assert printed == expected, f"unexpected printed title: {printed}"
-    copy_submission(pdf, f"{name}_submission")
-    copy_submission(title_only_pdf, "QRT_submission_without_subtitle")
+    expected = "Quantum Relational Theory"
+    with pymupdf.open(pdf) as doc:
+        assert doc.metadata["title"] == expected, "incorrect PDF title"
+        printed = " ".join(doc[0].get_text().split("A. M. Silva", 1)[0].split())
+        assert printed == expected, f"unexpected printed title: {printed}"
+    copy_submission(pdf, f"{name}_submission_3")
 
 with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
     z.write(src, src.name)
@@ -159,6 +149,6 @@ print(f"Verified {archive.name}: 1 file, {archive.stat().st_size} bytes")
 print("Source SHA256", hashlib.sha256(src.read_bytes()).hexdigest())
 abstract = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", main, re.S).group(1)
 abstract = " ".join(abstract.split()).replace(r"\%", "%")
-metadata = ("Title (one line):\nQuantum Relational Theory: The Geometry of Quantum Relationships\n\n"
+metadata = ("Title (one line):\nQuantum Relational Theory\n\n"
             f"Authors:\nA. M. Silva\n\nAbstract ({len(abstract)} characters):\n{abstract}\n")
 (root / "build" / "arxiv_metadata.txt").write_text(metadata, encoding="utf-8", newline="\n")

@@ -1,8 +1,8 @@
 # Manuscripts
 
-## The Geometry of Quantum Relationships
+## Quantum Relational Theory
 
-[Read the paper](geometry-of-relationships/build/QRT_geometry_of_relationships_submission_3.pdf) · [Edition without the subtitle](geometry-of-relationships/build/QRT_submission_without_subtitle.pdf) · [Rebuild the submission](geometry-of-relationships/)
+[Read the paper](geometry-of-relationships/build/QRT_geometry_of_relationships_submission_3.pdf) · [Rebuild the submission](geometry-of-relationships/)
 
 The [revision report](geometry-of-relationships/revisions/REVISION_REPORT.md) maps theorem numbers between the [original manuscript](../archive/previous-manuscripts/original/) and the revised edition.
 

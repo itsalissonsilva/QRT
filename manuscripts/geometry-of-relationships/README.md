@@ -1,6 +1,6 @@
-# Quantum Relational Theory: The Geometry of Quantum Relationships (revised manuscript)
+# Quantum Relational Theory
 
-[Submission PDF with subtitle](build/QRT_geometry_of_relationships_submission_3.pdf) · [Submission PDF without subtitle](build/QRT_submission_without_subtitle.pdf) · [Self-contained LaTeX source package](qrt_manuscript.zip). Both editions use the same abstract and article text.
+[Revised manuscript](build/QRT_geometry_of_relationships_submission_3.pdf) · [Self-contained LaTeX source package](qrt_manuscript.zip)
 
 - [Editable LaTeX](QRT_geometry_of_relationships.tex), with [sections](source/sections/), [appendices](source/appendices/) and TikZ [figures](figures/).
 - [BibTeX bibliography](bibliography/references.bib).

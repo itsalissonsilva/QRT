@@ -1,0 +1,62 @@
+{
+  "seed": 801,
+  "slow_space_dimension": 9,
+  "factors": [
+    2,
+    2,
+    2
+  ],
+  "basis_residuals": [
+    2.7726263326962356e-15,
+    3.020897169986847e-15,
+    4.947758983195509e-15,
+    3.4047065732920012e-15,
+    2.1141286613642463e-15,
+    2.2040141141843046e-15
+  ],
+  "double_commutator_nonzero": [
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "uniform_noise_slow_dimension": 63,
+  "uniform_noise_factors": [
+    8
+  ],
+  "perturbed_noise_slow_dimension": 1,
+  "perturbed_noise_factors": null,
+  "slow_band": [
+    {
+      "epsilon": 1e-06,
+      "dimension": 9,
+      "projector_distance": 1.227564751919576e-05
+    },
+    {
+      "epsilon": 1e-05,
+      "dimension": 9,
+      "projector_distance": 0.0001227523016861593
+    },
+    {
+      "epsilon": 0.0001,
+      "dimension": 9,
+      "projector_distance": 0.001227104371734836
+    },
+    {
+      "epsilon": 0.001,
+      "dimension": 9,
+      "projector_distance": 0.012227905284199779
+    }
+  ]
+}

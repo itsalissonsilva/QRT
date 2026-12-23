@@ -1,0 +1,184 @@
+{
+  "charts": [
+    {
+      "kappa": 0.01,
+      "shared_edge_values": [
+        2.992659268566882,
+        2.992659268566882
+      ],
+      "success_probability_01_shift": -0.033219280948873386
+    },
+    {
+      "kappa": 0.2,
+      "shared_edge_values": [
+        2.8634812109275845,
+        2.8634812109275845
+      ],
+      "success_probability_01_shift": -0.6643856189774726
+    },
+    {
+      "kappa": 1.0,
+      "shared_edge_values": [
+        2.478009159018621,
+        2.478009159018621
+      ],
+      "success_probability_01_shift": -3.3219280948873617
+    },
+    {
+      "kappa": 10.0,
+      "shared_edge_values": [
+        1.6553901102223418,
+        1.6553901102223418
+      ],
+      "success_probability_01_shift": -33.21928094887362
+    },
+    {
+      "kappa": 100.0,
+      "shared_edge_values": [
+        1.4348452464755623,
+        1.434845246475563
+      ],
+      "success_probability_01_shift": -332.19280948873626
+    }
+  ],
+  "graph_checks": [
+    {
+      "s": 0.0,
+      "states": 4096,
+      "worst_error": 0.0,
+      "optimum": 3.0
+    },
+    {
+      "s": 0.0,
+      "states": 64,
+      "worst_error": 0.0,
+      "optimum": 2.668787557440792
+    },
+    {
+      "s": 0.1,
+      "states": 4096,
+      "worst_error": 0.0,
+      "optimum": 2.9503072323896595
+    },
+    {
+      "s": 0.1,
+      "states": 64,
+      "worst_error": 2.4424906541753444e-15,
+      "optimum": 2.6381902727818116
+    },
+    {
+      "s": 1.0,
+      "states": 4096,
+      "worst_error": 2.220446049250313e-16,
+      "optimum": 2.643856189774725
+    },
+    {
+      "s": 1.0,
+      "states": 64,
+      "worst_error": 2.220446049250313e-16,
+      "optimum": 2.3692338096657193
+    },
+    {
+      "s": 4.0,
+      "states": 4096,
+      "worst_error": 0.0,
+      "optimum": 2.277294425838819
+    },
+    {
+      "s": 4.0,
+      "states": 64,
+      "worst_error": 0.0,
+      "optimum": 1.4971711716930414
+    }
+  ],
+  "hub": [
+    {
+      "s": 0.0,
+      "AB_AC_BC": [
+        3.0,
+        4.0,
+        5.0
+      ]
+    },
+    {
+      "s": 0.1,
+      "AB_AC_BC": [
+        2.9351556748154914,
+        3.8133669299384234,
+        4.748522604753915
+      ]
+    },
+    {
+      "s": 1.0,
+      "AB_AC_BC": [
+        2.584962500721156,
+        3.0,
+        3.584962500721156
+      ]
+    },
+    {
+      "s": 4.0,
+      "AB_AC_BC": [
+        2.238549077596719,
+        2.380890489014253,
+        2.619439566610972
+      ]
+    },
+    {
+      "s": 16.0,
+      "AB_AC_BC": [
+        2.0624993120667723,
+        2.0990592390496023,
+        2.1615585511163746
+      ]
+    }
+  ],
+  "faces": [
+    {
+      "s": 0.0,
+      "edge": 1.5,
+      "eta": 3.3828485365203416,
+      "eta_from_face": 3.3828485374120256,
+      "four_point_excess": 9.0,
+      "triangle_spectral_ghz": 2.25,
+      "expected_single_ghz": 3.0
+    },
+    {
+      "s": 0.1,
+      "edge": 1.4751536161948298,
+      "eta": 3.679634443522362,
+      "eta_from_face": 3.679634444382016,
+      "four_point_excess": 8.704312765490732,
+      "triangle_spectral_ghz": 2.2127304242922445,
+      "expected_single_ghz": 3.0
+    },
+    {
+      "s": 1.0,
+      "edge": 1.3219280948873624,
+      "eta": 6.651681550662007,
+      "eta_from_face": 6.651681552058391,
+      "four_point_excess": 6.989975552210126,
+      "triangle_spectral_ghz": 1.9828921423310435,
+      "expected_single_ghz": 3.0
+    },
+    {
+      "s": 4.0,
+      "edge": 1.1386472129194094,
+      "eta": 19.357384665072633,
+      "eta_from_face": 19.35738466881997,
+      "four_point_excess": 5.1860699019565555,
+      "triangle_spectral_ghz": 1.707970819379114,
+      "expected_single_ghz": 3.0
+    },
+    {
+      "s": 16.0,
+      "edge": 1.0365596976735036,
+      "eta": 81.43678382533443,
+      "eta_from_face": 81.43678383231918,
+      "four_point_excess": 4.297824027363941,
+      "triangle_spectral_ghz": 1.5548395465102556,
+      "expected_single_ghz": 3.0
+    }
+  ],
+  "fixed_mean_edge_flagged_price_at_s1": 1.1498780803580453
+}

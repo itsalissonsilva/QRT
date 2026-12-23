@@ -1,4 +1,4 @@
-# General statistical mechanics of quantum relationships
+# General statistical mechanics of quantum relations
 
 **Native equilibrium can select one conversion rate between families of observables while preserving many independent collective degrees of freedom.** The selection depends on what happens when physical implementations of a receiver are exchanged, rearranged and returned to their starting point. If those closed operations allow only one nonzero response map up to scale, a single reference resource calibration predicts every equilibrated response in the tested family. The proof permits six independent stress directions and distinguishable arrival histories. Whether the complete quantum matter receiver and the independently priced optical screen in a Lorentzian vacuum undergo this same transport is still open. [Selection mechanism and proof](equilibrium.md)
 

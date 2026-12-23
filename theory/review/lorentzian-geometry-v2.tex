@@ -1,0 +1,137 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb}
+\usepackage[left=34.8mm,right=29.8mm,top=29mm,bottom=27mm]{geometry}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\newcommand{\topic}[1]{\par\addvspace{13pt}\noindent\llap{\textbullet\hspace{9pt}}\textbf{#1}\par\nobreak\vspace{4pt}}
+\begin{document}
+\setlength{\abovedisplayskip}{8pt plus 1pt minus 3pt}
+\setlength{\belowdisplayskip}{8pt plus 1pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt plus 1pt minus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt minus 2pt}
+\raggedbottom
+Suppose it costs twice as much to establish a Bell pair between $A$ and $B$ as between $A$ and $D$. Does a signal from $A$ also take twice as long to reach $B$?
+
+In Quantum Relational Theory we measure distance by the minimum expected number $C$ of attempts needed to establish a Bell pair. If this geometry also governs propagation, we expect the earliest arrival time $T$ to satisfy
+\[
+ C(A,B)=c\,T(A,B)
+\]
+at large distances, with the same $c$ in every direction. We will construct a quantum circuit in which this relation follows from a symmetry of the transmission mechanism.
+
+\topic{Two experiments on the same channel.}
+Each link carries a qubit in one clock tick. With probability $1-p$ the environment copies its computational basis value into an inaccessible register. A flag at the receiver tells us whether the copy occurred. If $\Delta$ deletes the off-diagonal entries of the density matrix, the channel is
+\[
+ \Phi(\rho)=p\,\rho\otimes|1\rangle\langle1|
+ +(1-p)\Delta(\rho)\otimes|0\rangle\langle0|.
+\]
+Suppose we send either $|0\rangle$ or $|1\rangle$. The receiver can distinguish them perfectly in both cases. If instead we send half of a Bell pair, copying leaves an equal mixture of $|00\rangle$ and $|11\rangle$. Repeating until the pair survives costs $1/p$ attempts on average.
+
+Let the laboratories start without shared entanglement. Local operations, storage and classical messages are free, although a message still takes one tick per link. On each use of a link $e$ in either direction, the environment makes a fresh choice after we commit to the attempt. For paths $\gamma$ from $A$ to $B$ we obtain
+\[
+ \boxed{T(A,B)=\min_\gamma|\gamma|,\qquad
+ C(A,B)=\min_\gamma\sum_{e\in\gamma}\frac1{p_e}.}
+\]
+A bit can advance one link per tick. To see why parallel attempts cannot lower the second minimum, let $N_e$ count attempts and $S_e$ intact transmissions. Independence gives $\mathbb E S_e=p_e\mathbb E N_e$ even with feedback. The intact links must connect $A$ to $B$ in every completed run, since across any cut without an intact transmission we have only local operations and classical communication. Hence
+\[
+ \mathbb E\sum_e N_e=\mathbb E\sum_e S_e/p_e
+ \geq \min_\gamma\sum_{e\in\gamma}1/p_e .
+\]
+Retrying each link of a minimizing path and swapping the resulting pairs attains the bound. On a square lattice with $p_x=1$ and $p_y=1/2$, equal travel times along the two axes would therefore give distances differing by a factor of two.
+
+\topic{When do the two distances agree?}
+Give each laboratory the same finite set of ports, including reverse moves. Port $f$ moves a qubit by $v_f$ with coherence probability $p_f>0$. The average displacement per tick is a convex combination of the $v_f$. Per attempt the weights are the fractions of cost spent on each port. Repeating moves in these proportions gives the unit balls at large distances
+\[
+ K_T=\operatorname{conv}\{v_f\},\qquad K_C=\operatorname{conv}\{p_fv_f\}.
+\]
+Thus $C=cT$ in this limit precisely when $K_C$ is a copy of $K_T$ scaled by $1/c$.
+\newpage
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 2pt}
+\topic{A symmetry of the transmission mechanism.}
+Let $X(w)$ be the column sums of a table $w$ of $m$ rows of three independent fair signs, divided by $\sqrt m$. Each function $f$ assigning a sign to every table specifies a port with fixed displacement $v_f=\mathbb E_w[f(w)X(w)]$. We omit zero moves.
+
+On each attempt we draw two fresh tables $w,w'$ and let the environment copy the bit if $f(w)=f(w')$. If $f$ assigns a positive sign to a fraction $r_f$ of the tables, the probability of preserving coherence is
+\[
+ p_f=\Pr[f(w)\ne f(w')]=2r_f(1-r_f)\leq\tfrac12.
+\]
+For $m=1$, choosing the first sign gives $v_f=(1,0,0)$ and $p_f=1/2$. Choosing $+1$ only for $(1,1,1)$ gives $v_f=(1,1,1)/4$ and $p_f=7/32$.
+
+To advance as far as possible in a direction $u$, choose $f(w)$ to have the sign of $u\cdot X(w)$. Since $X(-w)=-X(w)$ we can assign opposite signs to $w$ and $-w$ even when the projection vanishes. This maximizing port is therefore balanced, $r_f=1/2$, and also preserves coherence with the highest possible probability. Thus
+\[
+ \max_f p_f\,u\cdot v_f=\tfrac12\max_f u\cdot v_f
+ =\tfrac12\mathbb E|u\cdot X|.
+\]
+These maxima determine the two convex balls $K_C$ and $K_T$. Writing $T_m$ and $C_m$ for the large-distance limits at fixed $m$, we obtain
+\[
+ \boxed{K_C=\tfrac12 K_T,\qquad C_m(x)=2T_m(x).}
+\]
+
+\topic{How does the Lorentzian cone arise?}
+As $m$ increases, $u\cdot X$ approaches a centered Gaussian by the central limit theorem. The fixed second moment ensures convergence of the mean absolute projection,
+\[
+ \mathbb E|u\cdot X|\longrightarrow a\sqrt{u_1^2+u_2^2+u_3^2},
+ \qquad a=\sqrt{2/\pi}.
+\]
+Thus the signal ball has limiting radius $a$ and the cost ball radius $a/2$. Let $C_*$ be the limiting cost. A signal from the origin can reach $x$ by time $t\geq0$ precisely when
+\[
+ C_*^2(x)=\frac4{a^2}(x_1^2+x_2^2+x_3^2)\leq4t^2.
+\]
+The boundary is the future null cone of the metric
+\[
+ \boxed{ds^2=-4\,dt^2+\frac4{a^2}(dx_1^2+dx_2^2+dx_3^2).}
+\]
+We supplied three address coordinates, a clock and a growing set of ports. Whether moving clocks measure the proper time of this metric remains open.
+
+\topic{Which flow does the quantum state select?}
+The circuit tells us when a signal can arrive. To determine how observables in a region $B$ transform under modular flow we also need a reference state. For a finite system with a strictly positive reduced density matrix $\rho_B$, define
+\[
+ K_B=-\log\rho_B,\qquad
+ \sigma_s(A)=\rho_B^{is}A\rho_B^{-is}=e^{-isK_B}Ae^{isK_B}.
+\]
+For a thermal state $\rho_B\propto e^{-\beta H}$ this is Hamiltonian evolution through time $-\beta s$ in units with $\hbar=1$. For a maximally mixed state every observable stays fixed, even if the circuit can transmit a signal. To compare the two flows we must identify a state whose modular action moves observables within the diamond determined by our signals.
+\newpage
+\topic{Modular flow in a causal diamond.}
+With $\tau=2t$ and $y_i=2x_i/a$ the limiting signal speed is one. Consider an event at time $\tau$ and radius $r=|y|$. It can receive a signal from the origin at time $-\ell$ and send a reply that arrives there by $\ell$ precisely when $|\tau|+r\leq\ell$. These events form a causal diamond whose central section at $\tau=0$ is the ball $B$ of radius $\ell$.
+
+To see what the circuit would have to reproduce, consider the vacuum of a conformal field theory in this geometry. Along a diameter with signed coordinate $x$, both null coordinates $q_\pm=\tau\pm x$ lie in $(-\ell,\ell)$. The vacuum modular flow acts on each of them by a dilation after mapping the interval to a half-line,
+\[
+ Y(q)=\frac{\ell+q}{\ell-q},\qquad
+ Y(q_s)=e^{-2\pi s}Y(q_0),\qquad
+ \frac{dq_s}{ds}=-2\pi\frac{\ell^2-q_s^2}{2\ell}.
+\]
+The last equality follows by differentiating $\log Y$. Adding and subtracting the two null velocities gives the flow of a local observable along the diamond,
+\[
+ \frac{d}{ds}=-2\pi\zeta_D,\qquad
+ \zeta_D=\frac{\ell^2-\tau^2-r^2}{2\ell}\,\partial_\tau
+             -\frac{\tau r}{\ell}\,\partial_r .
+\]
+On the central ball the radial velocity vanishes. The coefficient of $\partial_\tau$ in the future-directed field $\zeta_D$ is the lapse $w_B$,
+\[
+ \boxed{\left.\zeta_D\right|_{\tau=0}=w_B(r)\partial_\tau,\qquad
+ w_B(r)=\frac{\ell^2-r^2}{2\ell}.}
+\]
+For the same infinitesimal change in $s$, the time displacement at $r=\ell/2$ is three quarters of that at the centre. It vanishes at the boundary because the modular flow fixes the edge of the diamond.
+
+\topic{Why does the same weight enter the curvature?}
+In a finite system the entropy is $S_B=-\operatorname{Tr}(\rho_B\log\rho_B)$. Since $\operatorname{Tr}(\delta\rho_B)=0$, its first variation is $\delta S_B=\operatorname{Tr}(\delta\rho_B K_B)$ with $K_B$ held at its reference value. For a ball in the conformal vacuum, Casini, Huerta and Myers (2011) give a local expression for the regional generator. The continuum first law then weights the energy density by the lapse of the diamond,
+\[
+ \delta S_{\rm matter}=\delta\langle K_B\rangle
+ =2\pi\int_B w_B(r)\,\delta\langle T_{00}\rangle\,dV.
+\]
+Independently, perturb the spatial metric of the same flat ball by $\gamma_{ij}$. The linearized scalar curvature is
+\[
+ \delta R^{(3)}=\partial_i\partial_j\gamma_{ij}-\nabla^2\operatorname{tr}\gamma.
+\]
+Integrating twice by parts moves the derivatives onto $w_B$. Its Hessian $-\delta_{ij}/\ell$ gives the volume term, while $w_B(\ell)=0$ and $w'_B(\ell)=-1$ leave the area term,
+\[
+ \int_B w_B\,\delta R^{(3)}\,dV=\frac4\ell\,\delta V-2\delta A .
+\]
+If $\delta S_{\rm geom}=\eta\,\delta A$, adding the two responses at fixed volume gives
+\[
+ \boxed{\left.\delta S_{\rm gen}\right|_V=
+ \int_B w_B\left(2\pi\,\delta\langle T_{00}\rangle-\frac{\eta}{2}\,\delta R^{(3)}\right)dV.}
+\]
+The circuit determines which laboratories lie in $B$. The open question is whether a reference state of that same system gives the weight $w_B$ when we calculate its modular generator. Even if the weights agree, entropy stationarity requires a further argument.
+\end{document}

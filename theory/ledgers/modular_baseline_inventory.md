@@ -6,7 +6,7 @@
 
 The following are complete reads, assembled from untruncated chunks where necessary. Overlapping re-reads are not counted as additional evidence.
 
-- Final request, editorial contract, and current notation/status convention.
+- Final request, consolidation contract, and current notation/status convention.
 - research-history/working-papers/wp-m-operational-reconstruction: reports B, C, D, E, F, G, H, I; WPM_proofs.md; WPM_final_synthesis.md; ledgers/literature_verification_ledger.md; ledgers/negative_control_ledger.md.
 - research-history/working-papers/wp-m2-modular-symmetry: WPM2_WPM_technical_audit.md; proofs/audit_proofs.md; proofs/modular_proofs.md; proofs/resource_proofs.md; WPM2B_modular_symmetry_group_reconstruction.md; WPM2D_translation_cones_and_lorentzian_symmetry.md; WPM2G_physical_selection_of_modular_configurations.md; WPM2H_general_physical_causal_diamonds.md; WPM2_final_synthesis.md; WPM2_final_integrity_audit.md.
 - WP-M2 ledgers: modular_sources.md, audit_source_checks.md, negative_control_ledger.md, modular_configuration_ledger.md, geometry_input_dependency_ledger.md.

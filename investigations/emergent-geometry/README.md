@@ -9,5 +9,6 @@ I use operational distances, clocks and state variations to test which observabl
 - [Operational density of relationships](relationship-density/)
 - [Stationary scaling](stationary-scaling/)
 - [Collective geometry](collective-geometry/)
+- [Success probabilities and spectral geometry](probabilistic-spectrum/)
 
 [All investigations](../)

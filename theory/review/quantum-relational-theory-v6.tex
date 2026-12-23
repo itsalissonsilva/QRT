@@ -1,0 +1,125 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[left=34.8mm,right=29.8mm,top=29mm,bottom=27mm]{geometry}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\newcommand{\topic}[1]{\par\addvspace{13pt}\noindent\llap{\textbullet\hspace{9pt}}\textbf{#1}\par\nobreak\vspace{4pt}}
+\begin{document}
+\setlength{\abovedisplayskip}{8pt plus 1pt minus 3pt}
+\setlength{\belowdisplayskip}{8pt plus 1pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt plus 1pt minus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt minus 2pt}
+\raggedbottom
+OpenAI showed in \emph{Euclidean geometry in the asymptotic spectrum of tensors} that one can assign prices to tensors in such a way that the price of sharing a coherent bit between any two points of a Euclidean space is precisely their distance.
+
+Let $x_1,\ldots,x_n$ be the sites at which we place the indices of a tensor $T$, and write $D_{ij}=|00\rangle+|11\rangle$ for an unnormalized Bell pair shared by $x_i$ and $x_j$. For any finite set of at least two distinct sites we can choose a point $F$ of Strassen's asymptotic spectrum and a scale $c>0$ such that for all pairs
+\[
+ \boxed{P(T)=c\log_2 F(T),\qquad P(D_{ij})=\|x_i-x_j\|.}
+\]
+The same $F$ evaluates all tensors on these sites. We can add sites while preserving all previous prices. To see what this requires, write $T\preceq U$ if $T$ can be obtained from $U$ by applying a linear map at each site. A spectral point is a nonnegative function with $F(1)=1$ satisfying
+\[
+ F(T\oplus U)=F(T)+F(U),\qquad F(T\otimes U)=F(T)F(U),
+\]
+and $F(T)\leq F(U)$ whenever $T\preceq U$. By Strassen's theorem, $U$ can supply $T$ asymptotically at unit rate if and only if this inequality holds for every spectral point. Taking logarithms makes the prices of independent resources additive.
+
+On a triangle $ABC$ of perimeter $L$, compare three independent bits, one on each edge, with a single bit common to all three sites. For an assignment realizing distances throughout the plane, the OpenAI paper gives
+\[
+ P(D_{AB}\otimes D_{BC}\otimes D_{CA})=L,\qquad
+ P(|000\rangle+|111\rangle)=\frac L2 .
+\]
+More generally, the price of a common bit is the mean width of the convex hull of the sites, normalized to give a segment its length.
+
+\topic{The inverse problem.}
+In Quantum Relational Theory (QRT) we ask how much geometry we can recover from the physical cost of establishing quantum relations between systems.
+
+Suppose three laboratories can communicate only through a relay $H$. They start without shared entanglement. Local operations, classical communication and storage are free. Each attempt to transmit a qubit costs one unit and succeeds independently with probability $p$. A failure is signalled and supplies no entanglement. The mean cost of establishing a Bell pair on a link is therefore
+\[
+ C(p)=\sum_{n=1}^\infty n p(1-p)^{n-1}=\frac1p .
+\]
+Let the costs on $AH,BH,CH$ be $1,2,3$. Both links must succeed to entangle two terminals. Swapping at $H$ attains this bound and gives
+\[
+ d_{AB}=3,\qquad d_{AC}=4,\qquad d_{BC}=5.
+\]
+The relay can prepare the three-qubit state and teleport one qubit to each terminal at a mean cost of $1+2+3=6$, precisely half the perimeter.
+
+Now replace the relay by direct links of costs $3,4,5$. The distances stay the same, but sharing a common bit requires successes on at least two links. Retrying the two cheapest costs $3+4=7$ attempts on average. Ordinary tensor restriction identifies $T$ with $\sqrt p\,T$ for $p>0$ and loses the probability that enters the physical cost.
+\newpage
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 2pt}
+\begingroup
+\centering
+% Manuscript Figure 1, figures/fig_simplex.tex
+\begin{tikzpicture}[scale=1.0,
+  lab/.style={circle,draw,fill=white,inner sep=1.6pt,font=\small},
+  box/.style={draw,rounded corners=2pt,align=center,font=\small,inner sep=5pt},
+  arr/.style={-{Stealth[length=2.2mm]},thick}]
+% left: laboratories and pair resources
+\begin{scope}
+\node[lab] (a) at (0,0) {$0$};
+\node[lab] (b) at (2.4,-0.2) {$1$};
+\node[lab] (c) at (1.3,1.9) {$2$};
+\node[lab] (d) at (1.05,0.75) {$3$};
+\foreach \u/\v in {a/b,a/c,b/c,a/d,b/d,c/d}{\draw[densely dashed,gray] (\u)--(\v);}
+\node[font=\small,align=center] at (1.2,-1.0) {laboratories and\\ shared-bit resources $D_{ij}(2)$};
+\end{scope}
+% middle: price box
+\node[box] (p) at (5.4,0.6) {$l_{ij}=c_U\log_2F_U\big(D_{ij}(2)\big)$\\[3pt] $G_{ij}=\tfrac12\big(l_{0i}^2+l_{0j}^2-l_{ij}^2\big)$};
+\draw[arr] (2.9,0.6) -- (p.west);
+% right: reconstructed tetrahedron
+\begin{scope}[shift={(8.2,-0.2)}]
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.5,-0.25);
+\coordinate (C) at (1.35,2.0);
+\coordinate (D) at (1.6,0.75);
+\fill[blue!8] (A)--(B)--(C)--cycle;
+\draw[thick] (A)--(B)--(C)--cycle;
+\draw[thick] (A)--(D) (C)--(D);
+\draw[thick,dashed] (B)--(D);
+\node[font=\scriptsize] at (0.55,0.95) {$l_{02}$};
+\node[font=\scriptsize] at (1.25,-0.38) {$l_{01}$};
+\draw[gray] ($(C)!0.22!(A)$) arc[start angle=233,end angle=290,radius=0.42];
+\node[font=\scriptsize] at (1.35,1.45) {$\theta_e$};
+\node[font=\small,align=center] at (1.25,-1.0) {Euclidean simplex: volume,\\ areas $a_f$, angles $\theta_e$};
+\end{scope}
+\draw[arr] (p.east) -- (8.1,0.6);
+\end{tikzpicture}
+\par\vspace{4pt}
+\endgroup
+{\small \textbf{Figure 1.} The six pair prices in a region $U$ give the Gram matrix $G$ of the three edges from vertex $0$. When $G$ is positive definite, it determines a tetrahedron up to isometry.\par}
+
+\topic{How can flat tetrahedra give rise to curvature?}
+In Figure 1 let $0,1,2,3$ denote $A,C,B_1,B_2$. Two copies $ACB_1$ and $ACB_2$ of our triangle can turn about $AC$ until we specify the sixth length, say $d_{B_1B_2}=4$.
+
+Since $3^2+4^2=5^2$, both $AB_1$ and $AB_2$ are perpendicular to $AC$. The interior dihedral angle at $AC$ is therefore the angle at $A$ in $AB_1B_2$, so
+\[
+ \cos\theta=\frac{3^2+3^2-4^2}{2\cdot3\cdot3}=\frac19,
+ \qquad \theta=\arccos(1/9)\simeq83.62^\circ.
+\]
+If adjacent regions agree on the three lengths of their common face $ACB_i$, we can join $n$ such tetrahedra $ACB_iB_{i+1}$ in a cycle around $AC$, with $B_{n+1}=B_1$.
+
+In a section perpendicular to $AC$ at an interior point, each tetrahedron contributes a sector of angle $\theta$. A small circle of radius $r$ about that point has circumference $C(r)=nr\theta$. The angle missing from a full turn is the \emph{Regge deficit}
+\[
+ \boxed{\epsilon_{AC}=2\pi-\frac{C(r)}r=2\pi-n\arccos(1/9).}
+\]
+With four tetrahedra the deficit is $25.52^\circ$ and with five it is $-58.10^\circ$. The curvature changes sign although all six lengths of each tetrahedron remain the same.
+
+\topic{Curvature from spectral prices.}
+Near the edge the geometry is a cone times a line. The cone has integrated Gaussian curvature $\epsilon_e$. Since scalar curvature is twice the Gaussian curvature in this product, integrating along the edges of a closed triangulated three-manifold gives
+\[
+ \frac12\int R^{(3)}\,dV=\sum_e\ell_e\epsilon_e,\qquad
+ \epsilon_e=2\pi-\sum_{T\supset e}\theta_{eT}.
+\]
+By the OpenAI result, the price of a bit shared by the vertices of each Euclidean simplex is its normalized mean width. For edges, faces and tetrahedra we have
+\[
+ P(e)=\ell_e,\quad P(f)=\frac12\sum_{e\subset f}\ell_e,\quad
+ P(T)=\frac1{2\pi}\sum_{e\subset T}\ell_e(\pi-\theta_{eT}).
+\]
+Each edge belongs to as many faces as tetrahedra, so the $\pi$ terms cancel and we obtain
+\[
+ \boxed{\sum_e\ell_e\epsilon_e=2\pi\left(\sum_T P(T)-\sum_f P(f)+\sum_e P(e)\right)\longrightarrow\frac12\int R^{(3)}\,dV.}
+\]
+Pair costs and shared faces fix the curvature. Using measured costs on the right also requires testing the mean width formula for three and four laboratories.
+\end{document}

@@ -1,0 +1,108 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[left=34.8mm,right=29.8mm,top=29mm,bottom=27mm]{geometry}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.2em}
+\newcommand{\topic}[1]{\par\addvspace{13pt}\noindent\llap{\textbullet\hspace{9pt}}\textbf{#1}\par\nobreak\vspace{4pt}}
+\begin{document}
+\setlength{\abovedisplayskip}{8pt plus 1pt minus 3pt}
+\setlength{\belowdisplayskip}{8pt plus 1pt minus 3pt}
+\setlength{\abovedisplayshortskip}{3pt plus 1pt minus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt minus 2pt}
+\raggedbottom
+Suppose it costs twice as much to establish a Bell pair between $A$ and $B$ as between $A$ and $D$. Does a signal from $A$ also take twice as long to reach $B$?
+
+In Quantum Relational Theory we measure distance by the minimum expected number $C$ of attempts needed to establish a Bell pair. If this geometry also governs propagation, we expect the earliest arrival time $T$ to satisfy
+\[
+ C(A,B)=c\,T(A,B)
+\]
+at large distances, with the same $c$ in every direction. We will construct a quantum circuit in which this relation follows from a symmetry of the transmission mechanism.
+
+\topic{Two experiments on the same channel.}
+Each link carries a qubit in one clock tick. With probability $1-p$ the environment copies its computational basis value into an inaccessible register. A flag at the receiver tells us whether the copy occurred. If $\Delta$ deletes the off-diagonal entries of the density matrix, the channel is
+\[
+ \Phi(\rho)=p\,\rho\otimes|1\rangle\langle1|
+ +(1-p)\Delta(\rho)\otimes|0\rangle\langle0|.
+\]
+Suppose we send either $|0\rangle$ or $|1\rangle$. The receiver can distinguish them perfectly in both cases. If instead we send half of a Bell pair, copying leaves an equal mixture of $|00\rangle$ and $|11\rangle$. Repeating until the pair survives costs $1/p$ attempts on average.
+
+Let the laboratories start without shared entanglement. Local operations, storage and classical messages are free, although a message still takes one tick per link. On each use of a link $e$ in either direction, the environment makes a fresh choice after we commit to the attempt. For paths $\gamma$ from $A$ to $B$ we obtain
+\[
+ \boxed{T(A,B)=\min_\gamma|\gamma|,\qquad
+ C(A,B)=\min_\gamma\sum_{e\in\gamma}\frac1{p_e}.}
+\]
+A bit can advance one link per tick. To see why parallel attempts cannot lower the second minimum, let $N_e$ count attempts and $S_e$ intact transmissions. Independence gives $\mathbb E S_e=p_e\mathbb E N_e$ even with feedback. The intact links must connect $A$ to $B$ in every completed run, since across any cut without an intact transmission we have only local operations and classical communication. Hence
+\[
+ \mathbb E\sum_e N_e=\mathbb E\sum_e S_e/p_e
+ \geq \min_\gamma\sum_{e\in\gamma}1/p_e .
+\]
+Retrying each link of a minimizing path and swapping the resulting pairs attains the bound. On a square lattice with $p_x=1$ and $p_y=1/2$, equal travel times along the two axes would therefore give distances differing by a factor of two.
+
+\topic{When do the two distances agree?}
+Give each laboratory the same finite set of ports, including reverse moves. Port $f$ moves a qubit by $v_f$ with coherence probability $p_f>0$. The average displacement per tick is a convex combination of the $v_f$. Per attempt the weights are the fractions of cost spent on each port. Repeating moves in these proportions gives the unit balls at large distances
+\[
+ K_T=\operatorname{conv}\{v_f\},\qquad K_C=\operatorname{conv}\{p_fv_f\}.
+\]
+Thus $C=cT$ in this limit precisely when $K_C$ is a copy of $K_T$ scaled by $1/c$.
+\newpage
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 2pt}
+\begingroup
+\centering
+\begin{tikzpicture}[x=1.55cm,y=1.55cm,signal/.style={draw=black,thick,fill=blue!5},cost/.style={draw=black,thick,fill=blue!19}]
+\newcommand{\plotballs}[3]{
+\begin{scope}[shift={(#1,0)}]
+\path[signal] #2;
+\begin{scope}[scale=0.5]
+\path[cost] #2;
+\end{scope}
+\draw[gray,densely dashed,thin] (-1.08,0)--(1.08,0) (0,-1.08)--(0,1.08);
+\fill (0,0) circle[radius=0.9pt];
+\node[font=\small] at (0,-1.32) {#3};
+\end{scope}}
+\plotballs{0}{(1,0)--(0,1)--(-1,0)--(0,-1)--cycle}{$m=1$}
+\plotballs{3}{(0.75,0.28125)--(0.6875,0.40625)--(0.40625,0.6875)--(0.28125,0.75)--(-0.28125,0.75)--(-0.40625,0.6875)--(-0.6875,0.40625)--(-0.75,0.28125)--(-0.75,-0.28125)--(-0.6875,-0.40625)--(-0.40625,-0.6875)--(-0.28125,-0.75)--(0.28125,-0.75)--(0.40625,-0.6875)--(0.6875,-0.40625)--(0.75,-0.28125)--cycle}{$m=4$}
+\plotballs{6}{(0,0) circle[radius=0.79788456]}{$m\to\infty$}
+\end{tikzpicture}
+\par\vspace{4pt}
+\endgroup
+{\small \textbf{Figure 1.} Projections of $K_T$ (outer) and $K_C$ (inner) onto two address coordinates. Their radii have ratio $2:1$ in every direction even before the fronts become spherical.\par}
+
+\topic{A symmetry of the transmission mechanism.}
+Let $X(w)$ be the column sums of a table $w$ of $m$ rows of three independent fair signs, divided by $\sqrt m$. Each function $f$ assigning a sign to every table specifies a port with fixed displacement $v_f=\mathbb E_w[f(w)X(w)]$. We omit zero moves.
+
+On each attempt we draw two fresh tables $w,w'$ and let the environment copy the bit if $f(w)=f(w')$. If $f$ assigns a positive sign to a fraction $r_f$ of the tables, the probability of preserving coherence is
+\[
+ p_f=\Pr[f(w)\ne f(w')]=2r_f(1-r_f)\leq\tfrac12.
+\]
+For $m=1$, choosing the first sign gives $v_f=(1,0,0)$ and $p_f=1/2$. Choosing $+1$ only for $(1,1,1)$ gives $v_f=(1,1,1)/4$ and $p_f=7/32$.
+
+To advance as far as possible in a direction $u$, choose $f(w)$ to have the sign of $u\cdot X(w)$. Since $X(-w)=-X(w)$ we can assign opposite signs to $w$ and $-w$ even when the projection vanishes. This maximizing port is therefore balanced, $r_f=1/2$, and also preserves coherence with the highest possible probability. Thus
+\[
+ \max_f p_f\,u\cdot v_f=\tfrac12\max_f u\cdot v_f
+ =\tfrac12\mathbb E|u\cdot X|.
+\]
+These maxima determine the two balls in Figure~1. Writing $T_m$ and $C_m$ for the large-distance limits at fixed $m$, we obtain
+\[
+ \boxed{K_C=\tfrac12 K_T,\qquad C_m(x)=2T_m(x).}
+\]
+
+\topic{How does the Lorentzian cone arise?}
+As $m$ increases, $u\cdot X$ approaches a centered Gaussian by the central limit theorem. The fixed second moment ensures convergence of the mean absolute projection,
+\[
+ \mathbb E|u\cdot X|\longrightarrow a\sqrt{u_1^2+u_2^2+u_3^2},
+ \qquad a=\sqrt{2/\pi}.
+\]
+Thus the signal ball has limiting radius $a$ and the cost ball radius $a/2$. Let $C_*$ be the limiting cost. A signal from the origin can reach $x$ by time $t\geq0$ precisely when
+\[
+ C_*^2(x)=\frac4{a^2}(x_1^2+x_2^2+x_3^2)\leq4t^2.
+\]
+The boundary is the future null cone of the metric
+\[
+ \boxed{ds^2=-4\,dt^2+\frac4{a^2}(dx_1^2+dx_2^2+dx_3^2).}
+\]
+We supplied three address coordinates, a clock and a growing set of ports. Whether moving clocks measure the proper time of this metric remains open.
+\end{document}

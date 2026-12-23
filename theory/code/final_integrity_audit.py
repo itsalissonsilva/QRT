@@ -52,7 +52,7 @@ report=dict(audited_utc=datetime.datetime.now(datetime.timezone.utc).isoformat()
  preserved=not missing and not changed,
  final_source_manifest_exclusions=["tmp/**","**/__pycache__/**","data/final_artifact_manifest.json"])
 (DATA/"final_integrity_audit.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
-summary=f"""# Final integrity audit
+summary=f"""# FINAL AUDIT
 
 Audit time (UTC): {report['audited_utc']}.
 
@@ -67,7 +67,7 @@ Machine-readable details: data/final_integrity_audit.json.
 Every prior baseline file was compared by size and SHA-256. Hash preservation does not claim that every historical file was reread or every numerical run repeated.
 The final artifact manifest excludes temporary cache/render files, bytecode and its own self-entry. No earlier source was repaired or rewritten by this audit.
 """
-(ROOT/"FINAL_INTEGRITY_AUDIT.md").write_text(summary,encoding="utf-8")
+(ROOT/"FINAL_AUDIT.md").write_text(summary,encoding="utf-8")
 assert not missing and not changed and not logs
 manifest={}
 for path in sorted(ROOT.rglob("*")):

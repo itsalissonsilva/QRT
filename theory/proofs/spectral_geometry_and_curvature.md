@@ -1,6 +1,6 @@
 # Genuine spectral geometry, calibrated atlases and curvature: consolidated proofs
 
-**[D,L,C]** This document proves the finite statements underlying canonical Theorems I, II and III and the geometric response in IX. Imported existence and extension results are identified where used. Physical interpretation is conditional on separately specified resource services, calibration and accessible regions. The results require no entropy postulate. Labels follow the [editorial contract](../EDITORIAL_CONTRACT.md).
+**[D,L,C]** This document proves the finite statements underlying canonical Theorems I, II and III and the geometric response in IX. Imported existence and extension results are identified where used. Physical interpretation is conditional on separately specified resource services, calibration and accessible regions. The results require no entropy postulate. Labels follow the [consolidation contract](../CONSOLIDATION_CONTRACT.md).
 
 ## 1. Objects and operational distinctions
 

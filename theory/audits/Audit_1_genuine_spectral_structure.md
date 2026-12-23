@@ -1,6 +1,6 @@
 # Audit 1 — Genuine spectral structure
 
-28 November 2026. **[D,L,O] Disposition:** canonical Theorems I and II are retained with the explicit extension, calibration and regional hypotheses below. They do not select a physical spectral point or turn every operational cost into one. This audit precedes the companion manuscript. The status vocabulary is that of the [editorial contract](../EDITORIAL_CONTRACT.md), not the letter conventions of earlier packages.
+28 November 2026. **[D,L,O] Disposition:** canonical Theorems I and II are retained with the explicit extension, calibration and regional hypotheses below. They do not select a physical spectral point or turn every operational cost into one. This audit precedes the companion manuscript. The status vocabulary is that of the [consolidation contract](../CONSOLIDATION_CONTRACT.md), not the letter conventions of earlier packages.
 
 ## 1. Exact mathematical input
 

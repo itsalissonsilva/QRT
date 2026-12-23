@@ -1,4 +1,4 @@
-# Final integrity audit
+# FINAL AUDIT
 
 Audit time (UTC): 2026-11-28T20:26:59.643038+00:00.
 
