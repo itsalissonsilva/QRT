@@ -1,0 +1,138 @@
+{
+  "side": 128,
+  "physical_sites": 524288,
+  "mass": 0.0,
+  "rotor_gap": 0.125,
+  "time_order_per_panel": 8,
+  "matter_mean_edge_at_zero_coupling": -0.3942560218891529,
+  "rms_gain_coefficient": 3.404048175113223,
+  "observed_ports": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ]
+  ],
+  "slabs": [
+    {
+      "width": 4,
+      "gap": 4,
+      "orientation_pair_values": [
+        3.954133488541156e-11,
+        1.8704790969657752e-11,
+        1.5072407379600724e-11
+      ],
+      "all_angle_half_mi_per_area_g4": 3.6809329681731117e-10,
+      "u2_scaled": 5.889492749076979e-09,
+      "u12_scaled": 0.006175580748856142
+    },
+    {
+      "width": 8,
+      "gap": 8,
+      "orientation_pair_values": [
+        2.7647166637895284e-14,
+        1.2894908949099369e-14,
+        2.4207824829946306e-15
+      ],
+      "all_angle_half_mi_per_area_g4": 2.2343106807635461e-13,
+      "u2_scaled": 1.4299588356886695e-11,
+      "u12_scaled": 0.015354066084772683
+    },
+    {
+      "width": 12,
+      "gap": 12,
+      "orientation_pair_values": [
+        8.017158960007401e-17,
+        3.5646248385669276e-17,
+        2.837600499745236e-17
+      ],
+      "all_angle_half_mi_per_area_g4": 7.193603654754596e-16,
+      "u2_scaled": 1.0358789262846619e-13,
+      "u12_scaled": 0.006413889277073346
+    },
+    {
+      "width": 16,
+      "gap": 16,
+      "orientation_pair_values": [
+        1.0824410435396035e-18,
+        4.925471778952563e-19,
+        1.836170243790854e-18
+      ],
+      "all_angle_half_mi_per_area_g4": 1.561482257248388e-17,
+      "u2_scaled": 3.997394578555873e-15,
+      "u12_scaled": 0.004395181819930926
+    },
+    {
+      "width": 20,
+      "gap": 20,
+      "orientation_pair_values": [
+        8.808363038283851e-20,
+        4.247524225787669e-20,
+        2.1701138733085065e-19
+      ],
+      "all_angle_half_mi_per_area_g4": 1.56018200891777e-18,
+      "u2_scaled": 6.24072803567108e-16,
+      "u12_scaled": 0.006390505508527186
+    },
+    {
+      "width": 24,
+      "gap": 24,
+      "orientation_pair_values": [
+        1.3444709416285222e-20,
+        6.7194525517394516e-21,
+        3.9158496943813094e-20
+      ],
+      "all_angle_half_mi_per_area_g4": 2.641684458543089e-19,
+      "u2_scaled": 1.5216102481208192e-16,
+      "u12_scaled": 0.00964752342424246
+    }
+  ],
+  "periodic_two_collar_slabs": [
+    {
+      "gap": 4,
+      "width": 60,
+      "half_angle_mi_per_area_per_interface_g4": 3.707322078738492e-10,
+      "u2_scaled": 5.9317153259815875e-09
+    },
+    {
+      "gap": 8,
+      "width": 56,
+      "half_angle_mi_per_area_per_interface_g4": 2.2349668810800583e-13,
+      "u2_scaled": 1.4303788038912373e-11
+    },
+    {
+      "gap": 12,
+      "width": 52,
+      "half_angle_mi_per_area_per_interface_g4": 7.201508986233155e-16,
+      "u2_scaled": 1.0370172940175743e-13
+    },
+    {
+      "gap": 16,
+      "width": 48,
+      "half_angle_mi_per_area_per_interface_g4": 1.5670355485876483e-17,
+      "u2_scaled": 4.0116110043843796e-15
+    },
+    {
+      "gap": 20,
+      "width": 44,
+      "half_angle_mi_per_area_per_interface_g4": 1.5734723938642673e-18,
+      "u2_scaled": 6.293889575457069e-16
+    },
+    {
+      "gap": 24,
+      "width": 40,
+      "half_angle_mi_per_area_per_interface_g4": 2.6828012221419465e-19,
+      "u2_scaled": 1.545293503953761e-16
+    }
+  ]
+}

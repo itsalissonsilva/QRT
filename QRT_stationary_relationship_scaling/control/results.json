@@ -1,0 +1,184 @@
+{
+  "units": "one material Cartesian step, natural logarithms",
+  "masses": {
+    "0.0": {
+      "moments": [
+        3.999999999999992,
+        2.962002883959606
+      ],
+      "gains": [
+        {
+          "target": 0.9,
+          "polarization": -0.8612522135413533,
+          "measured_gain": 0.9,
+          "coarse_grid_gain": 0.8999999998817435,
+          "full_distribution_gain": 0.9000000000000001
+        },
+        {
+          "target": 1.0,
+          "polarization": -0.015180273586979105,
+          "measured_gain": 1.0000000000000002,
+          "coarse_grid_gain": 0.9999999999999671,
+          "full_distribution_gain": 1.0
+        },
+        {
+          "target": 1.1,
+          "polarization": 0.8466085622945378,
+          "measured_gain": 1.1,
+          "coarse_grid_gain": 1.0999999999065073,
+          "full_distribution_gain": 1.1
+        }
+      ],
+      "slabs": [
+        {
+          "proper_gap": 10,
+          "gain": 0.9,
+          "material_gap": 9,
+          "scaled": 0.0061660098183306,
+          "per_material_area": 7.612357800408149e-05,
+          "per_proper_area": 6.166009818330601e-05
+        },
+        {
+          "proper_gap": 10,
+          "gain": 1.0,
+          "material_gap": 10,
+          "scaled": 0.006180472214921255,
+          "per_material_area": 6.180472214921255e-05,
+          "per_proper_area": 6.180472214921255e-05
+        },
+        {
+          "proper_gap": 10,
+          "gain": 1.1,
+          "material_gap": 11,
+          "scaled": 0.0062071938678080855,
+          "per_material_area": 5.129912287444699e-05,
+          "per_proper_area": 6.207193867808087e-05
+        },
+        {
+          "proper_gap": 20,
+          "gain": 0.9,
+          "material_gap": 18,
+          "scaled": 0.006309228710185796,
+          "per_material_area": 1.9472928117857395e-05,
+          "per_proper_area": 1.577307177546449e-05
+        },
+        {
+          "proper_gap": 20,
+          "gain": 1.0,
+          "material_gap": 20,
+          "scaled": 0.0063221521760881885,
+          "per_material_area": 1.580538044022047e-05,
+          "per_proper_area": 1.580538044022047e-05
+        },
+        {
+          "proper_gap": 20,
+          "gain": 1.1,
+          "material_gap": 22,
+          "scaled": 0.006331786712685872,
+          "per_material_area": 1.3082203951830315e-05,
+          "per_proper_area": 1.582946678171468e-05
+        },
+        {
+          "proper_gap": 40,
+          "gain": 0.9,
+          "material_gap": 36,
+          "scaled": 0.006360885973087482,
+          "per_material_area": 4.9080910286168845e-06,
+          "per_proper_area": 3.975553733179676e-06
+        },
+        {
+          "proper_gap": 40,
+          "gain": 1.0,
+          "material_gap": 40,
+          "scaled": 0.006364214922958687,
+          "per_material_area": 3.977634326849179e-06,
+          "per_proper_area": 3.977634326849179e-06
+        },
+        {
+          "proper_gap": 40,
+          "gain": 1.1,
+          "material_gap": 44,
+          "scaled": 0.006366682071935859,
+          "per_material_area": 3.2885754503800927e-06,
+          "per_proper_area": 3.979176294959913e-06
+        }
+      ]
+    },
+    "0.12": {
+      "moments": [
+        3.9999999999999933,
+        3.1413218726995433
+      ],
+      "gains": [
+        {
+          "target": 0.9,
+          "polarization": -0.8607221301823937,
+          "measured_gain": 0.9,
+          "coarse_grid_gain": 0.9000000007056612,
+          "full_distribution_gain": 0.8999999999999998
+        },
+        {
+          "target": 1.0,
+          "polarization": -0.015180122043193819,
+          "measured_gain": 1.0000000000000002,
+          "coarse_grid_gain": 1.0000000000001976,
+          "full_distribution_gain": 1.0
+        },
+        {
+          "target": 1.1,
+          "polarization": 0.8470444735796647,
+          "measured_gain": 1.1,
+          "coarse_grid_gain": 1.1000000005591557,
+          "full_distribution_gain": 1.1
+        }
+      ],
+      "slabs": [
+        {
+          "proper_gap": 10,
+          "gain": 1.0,
+          "material_gap": 10,
+          "scaled": 0.0018401219558606273,
+          "per_material_area": 1.8401219558606273e-05,
+          "per_proper_area": 1.8401219558606273e-05
+        },
+        {
+          "proper_gap": 20,
+          "gain": 1.0,
+          "material_gap": 20,
+          "scaled": 0.0002614176030285042,
+          "per_material_area": 6.535440075712605e-07,
+          "per_proper_area": 6.535440075712605e-07
+        },
+        {
+          "proper_gap": 40,
+          "gain": 1.0,
+          "material_gap": 40,
+          "scaled": 3.4895152900429475e-06,
+          "per_material_area": 2.180947056276842e-09,
+          "per_proper_area": 2.180947056276842e-09
+        }
+      ]
+    }
+  },
+  "checks": {
+    "8": {
+      "width_twice_gap": 0.00846977018644893
+    },
+    "16": {
+      "width_twice_gap": 0.008627962206808393
+    },
+    "9": {
+      "refined_quadrature": 0.006165966952783221,
+      "doubled_period": 0.006166065442120301
+    },
+    "44": {
+      "refined_quadrature": 0.0063666443896926135,
+      "doubled_period": 0.006366737645458538
+    }
+  },
+  "direct_dressing": {
+    "total_mi": 0.4315231086776714,
+    "matter_mi": 2.220446049250313e-16,
+    "undressed": 0.4315231086776713
+  }
+}

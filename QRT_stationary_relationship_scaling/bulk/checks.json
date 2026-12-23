@@ -1,0 +1,113 @@
+{
+  "small_ground_state_entropy_check": {
+    "spectral_covariance_coefficient": 0.48000000000000004,
+    "expected_half_mi_coefficient": 0.23040000000000005,
+    "runs": [
+      {
+        "coupling": 0.08,
+        "covariance_over_g2": 0.48027025694425773,
+        "half_angle_mi_over_g4": 0.23024693489390655
+      },
+      {
+        "coupling": 0.04,
+        "covariance_over_g2": 0.48006894473221484,
+        "half_angle_mi_over_g4": 0.23036298987648052
+      },
+      {
+        "coupling": 0.02,
+        "covariance_over_g2": 0.4800173223850419,
+        "half_angle_mi_over_g4": 0.23039082231137742
+      }
+    ]
+  },
+  "mixed_orientation_check": {
+    "direct_occupied_empty_sum": -0.003666051519247659,
+    "fft_quadrature": -0.003666051519247658
+  },
+  "local_log_slopes": [
+    {
+      "first_width": 4,
+      "second_width": 8,
+      "observed_exponent": 10.482124434755994
+    },
+    {
+      "first_width": 8,
+      "second_width": 12,
+      "observed_exponent": 14.410894392350881
+    },
+    {
+      "first_width": 12,
+      "second_width": 16,
+      "observed_exponent": 14.950105785864439
+    },
+    {
+      "first_width": 16,
+      "second_width": 20,
+      "observed_exponent": 11.201879238666054
+    },
+    {
+      "first_width": 20,
+      "second_width": 24,
+      "observed_exponent": 10.361973365311032
+    },
+    {
+      "first_width": 24,
+      "second_width": 28,
+      "observed_exponent": 10.522827429513049
+    },
+    {
+      "first_width": 28,
+      "second_width": 32,
+      "observed_exponent": 10.704260503398478
+    },
+    {
+      "first_width": 32,
+      "second_width": 40,
+      "observed_exponent": 10.581103248410251
+    }
+  ],
+  "all_ports_matched_orientation_error": 4.440892098500626e-16,
+  "all_ports_period128_vs160": {
+    "4": 6.936176842220476e-06,
+    "8": 9.487526180196326e-05,
+    "12": 0.0008335731597954865,
+    "16": 0.007062602133487417,
+    "20": 0.026782817346104215,
+    "24": 0.0904413113199325
+  },
+  "broad_over_equal_width_at_160": {
+    "4": 1.0071688601731978,
+    "8": 1.0002923169349993,
+    "12": 1.001029888287886,
+    "16": 1.00238715905761,
+    "20": 1.003079268630511,
+    "24": 1.005577079685913,
+    "28": 1.010893818795662
+  },
+  "quadrature_order8_vs14": {
+    "4": 3.358741211823002e-07,
+    "6": 1.9370401593832298e-07,
+    "8": -1.4067619169555456e-07,
+    "10": -1.8270928792141206e-07
+  },
+  "period64_vs128": {
+    "4": 0.00010797299754239376,
+    "6": 0.0005125414575164466,
+    "8": 0.001822925991669555,
+    "10": 0.0034353044296313584
+  },
+  "period128_vs192": {
+    "4": 6.090523504642675e-06,
+    "8": 8.248591080328715e-05,
+    "12": 8.801754625920033e-05,
+    "16": -0.0039771322101505024,
+    "20": -0.012960513762187431
+  },
+  "massive_over_massless_minus_one": {
+    "4": -0.9971083141815226,
+    "6": -0.999640678938118,
+    "8": -0.9999527497030344,
+    "10": -0.9999944274458806,
+    "12": -0.9999990541526403
+  }
+}

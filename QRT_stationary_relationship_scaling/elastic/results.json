@@ -1,0 +1,634 @@
+{
+  "units": "a=1, natural log; scaled quantities include factor material_gap^2",
+  "mass": 0.2,
+  "untruncated_four_orientation_check": 2.4778790130852713e-14,
+  "reference_gain_variance": 0.30621599938489263,
+  "unpinned": [
+    {
+      "material_gap": 2,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.001972098490453283,
+      "scaled_gain_readout_half_mi": 0.0007253558490373709,
+      "scaled_log_negativity": 3.556856154654213e-05,
+      "material_quantum_density": 0.0004930246226133207
+    },
+    {
+      "material_gap": 4,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.00219158598429792,
+      "scaled_gain_readout_half_mi": 0.0009678259470651557,
+      "scaled_log_negativity": 0.0003723251246603706,
+      "material_quantum_density": 0.00013697412401862
+    },
+    {
+      "material_gap": 5,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0022200472927603543,
+      "scaled_gain_readout_half_mi": 0.0010268400729287084,
+      "scaled_log_negativity": 0.0004894046363837859,
+      "material_quantum_density": 8.880189171041417e-05
+    },
+    {
+      "material_gap": 6,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0022354809343755216,
+      "scaled_gain_readout_half_mi": 0.0010680920301749277,
+      "scaled_log_negativity": 0.0005700224445023083,
+      "material_quantum_density": 6.209669262154227e-05
+    },
+    {
+      "material_gap": 8,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0022507113905862347,
+      "scaled_gain_readout_half_mi": 0.0011216243265590854,
+      "scaled_log_negativity": 0.0006501452560917445,
+      "material_quantum_density": 3.5167365477909916e-05
+    },
+    {
+      "material_gap": 10,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0022576949052043223,
+      "scaled_gain_readout_half_mi": 0.0011546678514765434,
+      "scaled_log_negativity": 0.000669274275970408,
+      "material_quantum_density": 2.2576949052043224e-05
+    },
+    {
+      "material_gap": 12,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.002261465629113233,
+      "scaled_gain_readout_half_mi": 0.0011770233408704455,
+      "scaled_log_negativity": 0.0006635445333577948,
+      "material_quantum_density": 1.570462242439745e-05
+    },
+    {
+      "material_gap": 16,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.002265197015503248,
+      "scaled_gain_readout_half_mi": 0.0012052732385797185,
+      "scaled_log_negativity": 0.0006349025391532763,
+      "material_quantum_density": 8.848425841809563e-06
+    },
+    {
+      "material_gap": 20,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.002266917011714725,
+      "scaled_gain_readout_half_mi": 0.0012223558466150565,
+      "scaled_log_negativity": 0.0006099083593066599,
+      "material_quantum_density": 5.667292529286812e-06
+    },
+    {
+      "material_gap": 24,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.002267848091504079,
+      "scaled_gain_readout_half_mi": 0.001233787834478967,
+      "scaled_log_negativity": 0.0005931370795856015,
+      "material_quantum_density": 3.9372362699723594e-06
+    },
+    {
+      "material_gap": 32,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0022687674400528775,
+      "scaled_gain_readout_half_mi": 0.0012481157700067484,
+      "scaled_log_negativity": 0.0005767058121823336,
+      "material_quantum_density": 2.215593203176638e-06
+    }
+  ],
+  "pinned": [
+    {
+      "material_gap": 1,
+      "pinning": 10.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.00010413526231126427,
+      "scaled_gain_readout_half_mi": 6.005040478752e-06,
+      "scaled_log_negativity": 0.00012075113579632112,
+      "material_quantum_density": 0.00010413526231126427
+    },
+    {
+      "material_gap": 2,
+      "pinning": 10.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 1.5660803941639994e-05,
+      "scaled_gain_readout_half_mi": 5.971822872229502e-07,
+      "scaled_log_negativity": 4.954034246781171e-07,
+      "material_quantum_density": 3.9152009854099986e-06
+    },
+    {
+      "material_gap": 3,
+      "pinning": 10.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 1.2838599755641757e-06,
+      "scaled_gain_readout_half_mi": 4.4151475758975646e-08,
+      "scaled_log_negativity": 4.757939308048577e-07,
+      "material_quantum_density": 1.4265110839601953e-07
+    },
+    {
+      "material_gap": 4,
+      "pinning": 10.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 9.236122617420401e-08,
+      "scaled_gain_readout_half_mi": 2.975250548778948e-09,
+      "scaled_log_negativity": 1.0503510335243555e-07,
+      "material_quantum_density": 5.772576635887751e-09
+    },
+    {
+      "material_gap": 1,
+      "pinning": 10.0,
+      "neighbor_spring": 0.7142857142857143,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 6.019822479594281e-05,
+      "scaled_gain_readout_half_mi": 2.2490284306332613e-06,
+      "scaled_log_negativity": 7.537967175918365e-05,
+      "material_quantum_density": 6.019822479594281e-05
+    },
+    {
+      "material_gap": 2,
+      "pinning": 10.0,
+      "neighbor_spring": 0.7142857142857143,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 5.517339870032166e-06,
+      "scaled_gain_readout_half_mi": 1.3060037816667098e-07,
+      "scaled_log_negativity": 1.5491544647020671e-07,
+      "material_quantum_density": 1.3793349675080414e-06
+    },
+    {
+      "material_gap": 3,
+      "pinning": 10.0,
+      "neighbor_spring": 0.7142857142857143,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 2.6823584718662237e-07,
+      "scaled_gain_readout_half_mi": 5.6801505717608946e-09,
+      "scaled_log_negativity": 1.0636505918312601e-07,
+      "material_quantum_density": 2.980398302073582e-08
+    },
+    {
+      "material_gap": 4,
+      "pinning": 10.0,
+      "neighbor_spring": 0.7142857142857143,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 1.1437127087046786e-08,
+      "scaled_gain_readout_half_mi": 2.256888442932101e-10,
+      "scaled_log_negativity": 1.430590633538684e-08,
+      "material_quantum_density": 7.148204429404241e-10
+    }
+  ],
+  "other_widths": [
+    {
+      "material_gap": 4,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 2,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.002461142455914071,
+      "scaled_gain_readout_half_mi": 0.001011756709007093,
+      "scaled_log_negativity": 0.0011956747096616917,
+      "material_quantum_density": 0.00015382140349462945
+    },
+    {
+      "material_gap": 4,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 4,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0025994038200897267,
+      "scaled_gain_readout_half_mi": 0.0010258637493210862,
+      "scaled_log_negativity": 0.0018873810724696373,
+      "material_quantum_density": 0.00016246273875560792
+    },
+    {
+      "material_gap": 8,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 2,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0025203346952062293,
+      "scaled_gain_readout_half_mi": 0.0011632875857639604,
+      "scaled_log_negativity": 0.001614378863430334,
+      "material_quantum_density": 3.938022961259733e-05
+    },
+    {
+      "material_gap": 8,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 4,
+      "period_per_gap": 56,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0026587451034157596,
+      "scaled_gain_readout_half_mi": 0.0011768425827555083,
+      "scaled_log_negativity": 0.00228517470581642,
+      "material_quantum_density": 4.1542892240871243e-05
+    }
+  ],
+  "precision": [
+    {
+      "material_gap": 4,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 112,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.00219559489471998,
+      "scaled_gain_readout_half_mi": 0.0009711437740506385,
+      "scaled_log_negativity": 0.000372328984157369,
+      "material_quantum_density": 0.00013722468091999874
+    },
+    {
+      "material_gap": 4,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        7,
+        27,
+        16
+      ],
+      "scaled_quantum_half_mi": 0.0021921981184602414,
+      "scaled_gain_readout_half_mi": 0.0009683091485698489,
+      "scaled_log_negativity": 0.00037232540821621095,
+      "material_quantum_density": 0.0001370123824037651
+    },
+    {
+      "material_gap": 16,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 112,
+      "orders": [
+        4,
+        17,
+        9
+      ],
+      "scaled_quantum_half_mi": 0.0022692063793775556,
+      "scaled_gain_readout_half_mi": 0.0012087022885981739,
+      "scaled_log_negativity": 0.0006349106436767968,
+      "material_quantum_density": 8.864087419443577e-06
+    },
+    {
+      "material_gap": 16,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 56,
+      "orders": [
+        7,
+        27,
+        16
+      ],
+      "scaled_quantum_half_mi": 0.0022658093451973695,
+      "scaled_gain_readout_half_mi": 0.001205776886907624,
+      "scaled_log_negativity": 0.0006349075385764186,
+      "material_quantum_density": 8.850817754677225e-06
+    }
+  ],
+  "refined_gain_comparison": [
+    {
+      "material_gap": 16,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 112,
+      "orders": [
+        6,
+        25,
+        13
+      ],
+      "scaled_quantum_half_mi": 0.0022684520953112834,
+      "scaled_gain_readout_half_mi": 0.0012080203245939491,
+      "scaled_log_negativity": 0.000634915022758333,
+      "material_quantum_density": 8.8611409973097e-06
+    },
+    {
+      "material_gap": 20,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 112,
+      "orders": [
+        6,
+        25,
+        13
+      ],
+      "scaled_quantum_half_mi": 0.002270172975717067,
+      "scaled_gain_readout_half_mi": 0.0012251094924826647,
+      "scaled_log_negativity": 0.0006099171745627493,
+      "material_quantum_density": 5.675432439292667e-06
+    },
+    {
+      "material_gap": 24,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 112,
+      "orders": [
+        6,
+        25,
+        13
+      ],
+      "scaled_quantum_half_mi": 0.002271106020954462,
+      "scaled_gain_readout_half_mi": 0.001236546169250242,
+      "scaled_log_negativity": 0.0005931476617616773,
+      "material_quantum_density": 3.942892397490385e-06
+    },
+    {
+      "material_gap": 16,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 224,
+      "orders": [
+        6,
+        25,
+        13
+      ],
+      "scaled_quantum_half_mi": 0.002269325608433993,
+      "scaled_gain_readout_half_mi": 0.0012087863587619673,
+      "scaled_log_negativity": 0.0006349155046302508,
+      "material_quantum_density": 8.864553157945285e-06
+    },
+    {
+      "material_gap": 20,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 224,
+      "orders": [
+        6,
+        25,
+        13
+      ],
+      "scaled_quantum_half_mi": 0.0022710464883473292,
+      "scaled_gain_readout_half_mi": 0.001225876939412359,
+      "scaled_log_negativity": 0.000609917670767452,
+      "material_quantum_density": 5.677616220868323e-06
+    },
+    {
+      "material_gap": 24,
+      "pinning": 0.0,
+      "neighbor_spring": 1.072219621216242,
+      "width_per_gap": 1,
+      "period_per_gap": 224,
+      "orders": [
+        6,
+        25,
+        13
+      ],
+      "scaled_quantum_half_mi": 0.002271979534493958,
+      "scaled_gain_readout_half_mi": 0.0012373145567536115,
+      "scaled_log_negativity": 0.0005931481640499913,
+      "material_quantum_density": 3.944408914052011e-06
+    }
+  ],
+  "second_unpinned_spring": {
+    "material_gap": 8,
+    "pinning": 0.0,
+    "neighbor_spring": 0.7142857142857143,
+    "width_per_gap": 1,
+    "period_per_gap": 56,
+    "orders": [
+      4,
+      17,
+      9
+    ],
+    "scaled_quantum_half_mi": 0.0022507113904958517,
+    "scaled_gain_readout_half_mi": 0.0011216243265596332,
+    "scaled_log_negativity": 0.0006501452560925184,
+    "material_quantum_density": 3.516736547649768e-05
+  },
+  "rod_scan": [
+    {
+      "proper_gap": 5,
+      "boundary_mean": 0.7278476765240367,
+      "rms_rod_gain": 0.8,
+      "material_gap": 4,
+      "proper_density": 8.766343937191681e-05,
+      "proper_over_flat": 0.9871798638906265
+    },
+    {
+      "proper_gap": 5,
+      "boundary_mean": 0.9999999999999999,
+      "rms_rod_gain": 1.0,
+      "material_gap": 5,
+      "proper_density": 8.880189171041417e-05,
+      "proper_over_flat": 1.0
+    },
+    {
+      "proper_gap": 5,
+      "boundary_mean": 1.2548844726624648,
+      "rms_rod_gain": 1.2,
+      "material_gap": 6,
+      "proper_density": 8.941923737502086e-05,
+      "proper_over_flat": 1.0069519427200928
+    },
+    {
+      "proper_gap": 10,
+      "boundary_mean": 0.7278476765240367,
+      "rms_rod_gain": 0.8,
+      "material_gap": 8,
+      "proper_density": 2.2507113905862352e-05,
+      "proper_over_flat": 0.9969067943582682
+    },
+    {
+      "proper_gap": 10,
+      "boundary_mean": 0.9999999999999999,
+      "rms_rod_gain": 1.0,
+      "material_gap": 10,
+      "proper_density": 2.2576949052043224e-05,
+      "proper_over_flat": 1.0
+    },
+    {
+      "proper_gap": 10,
+      "boundary_mean": 1.2548844726624648,
+      "rms_rod_gain": 1.2,
+      "material_gap": 12,
+      "proper_density": 2.2614656291132327e-05,
+      "proper_over_flat": 1.001670165397556
+    },
+    {
+      "proper_gap": 20,
+      "boundary_mean": 0.7278476765240367,
+      "rms_rod_gain": 0.8,
+      "material_gap": 16,
+      "proper_density": 5.662992538758121e-06,
+      "proper_over_flat": 0.9992412619418408
+    },
+    {
+      "proper_gap": 20,
+      "boundary_mean": 0.9999999999999999,
+      "rms_rod_gain": 1.0,
+      "material_gap": 20,
+      "proper_density": 5.667292529286812e-06,
+      "proper_over_flat": 1.0
+    },
+    {
+      "proper_gap": 20,
+      "boundary_mean": 1.2548844726624648,
+      "rms_rod_gain": 1.2,
+      "material_gap": 24,
+      "proper_density": 5.669620228760198e-06,
+      "proper_over_flat": 1.0004107251322136
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "real_space_covariances": [
+    {
+      "period": 6,
+      "link_count": 216,
+      "pinning": 0.0,
+      "half_MI": 0.029138960994027796,
+      "readout_half_MI": 0.008569113965782194,
+      "log_negativity": 0.00941032286580674,
+      "largest_fourier_error": 6.5503158452884236e-15
+    },
+    {
+      "period": 6,
+      "link_count": 216,
+      "pinning": 10.0,
+      "half_MI": 0.0034424618633863147,
+      "readout_half_MI": 0.0002090550471098851,
+      "log_negativity": 0.0013816906225853104,
+      "largest_fourier_error": 1.6306400674181987e-14
+    }
+  ],
+  "uniform_energy_slopes": [
+    {
+      "period": 16,
+      "native_rotor_sea_energy_per_link": -0.3942542679562072,
+      "earlier_linear_link_sea_energy_per_link": -1.5770170718248289,
+      "compact_clamped_phase_stiffness_per_link": 0.0985635669890518
+    },
+    {
+      "period": 32,
+      "native_rotor_sea_energy_per_link": -0.39425589629373914,
+      "earlier_linear_link_sea_energy_per_link": -1.5770235851749566,
+      "compact_clamped_phase_stiffness_per_link": 0.09856397407343478
+    },
+    {
+      "period": 64,
+      "native_rotor_sea_energy_per_link": -0.39425601082324635,
+      "earlier_linear_link_sea_energy_per_link": -1.5770240432929854,
+      "compact_clamped_phase_stiffness_per_link": 0.09856400270581159
+    },
+    {
+      "period": 128,
+      "native_rotor_sea_energy_per_link": -0.39425601846171743,
+      "earlier_linear_link_sea_energy_per_link": -1.5770240738468697,
+      "compact_clamped_phase_stiffness_per_link": 0.09856400461542936
+    }
+  ]
+}

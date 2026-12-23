@@ -1,0 +1,458 @@
+{
+  "sites": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ]
+  ],
+  "mass": 0,
+  "inertia": 4.0,
+  "coupling": 0.25,
+  "fermions": 8,
+  "orbitals": 16,
+  "free_matter_MI": 0.762573021690617,
+  "free_one_particle_energies": [
+    -0.48329347361959923,
+    -0.483293473619599,
+    -0.3333272577515495,
+    -0.3333272577515494,
+    -0.06250000000000004,
+    -0.062499999999999986,
+    -0.054558295396155004,
+    -0.05455829539615485,
+    0.05455829539615499,
+    0.054558295396155046,
+    0.06249999999999996,
+    0.06250000000000004,
+    0.33332725775154937,
+    0.3333272577515496,
+    0.4832934736195989,
+    0.48329347361959896
+  ],
+  "runs": [
+    {
+      "cutoff": 1,
+      "amplitude": 0.0,
+      "dimension": 51480,
+      "energy": -1.867358053534607,
+      "gap_to_first_excited_lower_bound": 0.1091165907923104,
+      "residual": 9.06184582428262e-16,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.762573021690621,
+          "matter_MI": 0.762573021690621,
+          "controller_MI": 4.440892098500625e-16,
+          "excess": 0.0
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7625730216906219,
+          "matter_MI": 0.7625730216906224,
+          "controller_MI": 4.440892098500625e-16,
+          "excess": -2.220446049250313e-16
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7625730216906184,
+          "matter_MI": 0.7625730216906188,
+          "controller_MI": 5.551115123125782e-16,
+          "excess": -2.220446049250313e-16
+        }
+      ],
+      "outside_residual_upper_bound": 0.0,
+      "excited_component_norm_bound": 8.304736940994331e-15,
+      "binary_flag_ritz_excess": 0.0,
+      "binary_entropy_continuity_error": 9.355426647141305e-13,
+      "untruncated_excess_lower_bound": 0.0,
+      "gains": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "last_shell_probability": 0.0
+    },
+    {
+      "cutoff": 1,
+      "amplitude": 0.1,
+      "dimension": 51480,
+      "energy": -1.8702823937172728,
+      "gap_to_first_excited_lower_bound": 0.04443684456002628,
+      "residual": 3.637445343830314e-10,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.7625113658263163,
+          "matter_MI": 0.7622866965699013,
+          "controller_MI": 5.337799404264709e-05,
+          "excess": 0.00011233462820747775
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7625113658263207,
+          "matter_MI": 0.7622866965698933,
+          "controller_MI": 5.3377994042758115e-05,
+          "excess": 0.000112334628213695
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7625113658263181,
+          "matter_MI": 0.7622866965699013,
+          "controller_MI": 5.337799404284138e-05,
+          "excess": 0.00011233462820836593
+        }
+      ],
+      "outside_residual_upper_bound": 0.004739046299337595,
+      "excited_component_norm_bound": 0.10664677805679923,
+      "binary_flag_ritz_excess": 0.00011233462820747775,
+      "binary_entropy_continuity_error": 2.3384049365096216,
+      "untruncated_excess_lower_bound": 0.0,
+      "gains": [
+        1.0031266359889774,
+        1.0031266359889774,
+        1.0031266359889774
+      ],
+      "last_shell_probability": 0.02183805526415458
+    },
+    {
+      "cutoff": 2,
+      "amplitude": 0.1,
+      "dimension": 128700,
+      "energy": -1.8703271468110014,
+      "gap_to_first_excited_lower_bound": 0.04448159765375492,
+      "residual": 9.741000028215627e-11,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.7624588405491934,
+          "matter_MI": 0.7622871104593885,
+          "controller_MI": 1.0205193315404593e-07,
+          "excess": 8.586504490248892e-05
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7624588405491957,
+          "matter_MI": 0.7622871104593942,
+          "controller_MI": 1.0205193304302362e-07,
+          "excess": 8.586504490071256e-05
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7624588405491952,
+          "matter_MI": 0.7622871104593933,
+          "controller_MI": 1.0205193291812353e-07,
+          "excess": 8.58650449009346e-05
+        }
+      ],
+      "outside_residual_upper_bound": 0.0003760276004352651,
+      "excited_component_norm_bound": 0.008453554284679235,
+      "binary_flag_ritz_excess": 8.578239092549289e-05,
+      "binary_entropy_continuity_error": 0.25094126724342686,
+      "untruncated_excess_lower_bound": 0.0,
+      "gains": [
+        1.0032197530409763,
+        1.0032197530409763,
+        1.0032197530409763
+      ],
+      "last_shell_probability": 0.00017135775245261895
+    },
+    {
+      "cutoff": 3,
+      "amplitude": 0.1,
+      "dimension": 257400,
+      "energy": -1.8703273513326522,
+      "gap_to_first_excited_lower_bound": 0.04448180217540565,
+      "residual": 1.5997144517472445e-10,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.762458797012687,
+          "matter_MI": 0.7622871475284536,
+          "controller_MI": 3.3939066931831796e-08,
+          "excess": 8.582474211671354e-05
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7624587970126875,
+          "matter_MI": 0.7622871475284505,
+          "controller_MI": 3.3939067126120825e-08,
+          "excess": 8.58247421184899e-05
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7624587970126857,
+          "matter_MI": 0.7622871475284483,
+          "controller_MI": 3.393906679305392e-08,
+          "excess": 8.582474211871194e-05
+        }
+      ],
+      "outside_residual_upper_bound": 1.7825426041271296e-05,
+      "excited_component_norm_bound": 0.0004007352483538749,
+      "binary_flag_ritz_excess": 8.575546801115053e-05,
+      "binary_entropy_continuity_error": 0.015566137589846471,
+      "untruncated_excess_lower_bound": 0.0,
+      "gains": [
+        1.0032204122719477,
+        1.0032204122719477,
+        1.0032204122719477
+      ],
+      "last_shell_probability": 4.831629247771042e-07
+    },
+    {
+      "cutoff": 1,
+      "amplitude": 0.05,
+      "dimension": 51480,
+      "energy": -1.8681015195546908,
+      "gap_to_first_excited_lower_bound": 0.07605801360491937,
+      "residual": 9.46065174338398e-11,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.762547413217014,
+          "matter_MI": 0.7624997650509608,
+          "controller_MI": 3.671191115953154e-06,
+          "excess": 2.3824083026591225e-05
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7625474132170118,
+          "matter_MI": 0.76249976505096,
+          "controller_MI": 3.6711911157311095e-06,
+          "excess": 2.382408302592509e-05
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7625474132170118,
+          "matter_MI": 0.7624997650509573,
+          "controller_MI": 3.6711911158386623e-06,
+          "excess": 2.382408302725736e-05
+        }
+      ],
+      "outside_residual_upper_bound": 0.0012152654988228785,
+      "excited_component_norm_bound": 0.01597813880777291,
+      "binary_flag_ritz_excess": 2.3824083026591225e-05,
+      "binary_entropy_continuity_error": 0.4436078124020437,
+      "untruncated_excess_lower_bound": 0.0,
+      "gains": [
+        1.0008077974082727,
+        1.0008077974082727,
+        1.0008077974082727
+      ],
+      "last_shell_probability": 0.005742599877402806
+    },
+    {
+      "cutoff": 2,
+      "amplitude": 0.05,
+      "dimension": 128700,
+      "energy": -1.8681044537705251,
+      "gap_to_first_excited_lower_bound": 0.07606094782075368,
+      "residual": 4.903113390840993e-11,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.7625437910515487,
+          "matter_MI": 0.7624997798356214,
+          "controller_MI": 3.308392587664244e-09,
+          "excess": 2.2005607963615503e-05
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7625437910515487,
+          "matter_MI": 0.7624997798356197,
+          "controller_MI": 3.3083927056254403e-09,
+          "excess": 2.2005607964503682e-05
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7625437910515553,
+          "matter_MI": 0.7624997798356237,
+          "controller_MI": 3.308392591133691e-09,
+          "excess": 2.200560796583595e-05
+        }
+      ],
+      "outside_residual_upper_bound": 4.808406912755407e-05,
+      "excited_component_norm_bound": 0.0006321781479885668,
+      "binary_flag_ritz_excess": 2.200096097548787e-05,
+      "binary_entropy_continuity_error": 0.023691499464908103,
+      "untruncated_excess_lower_bound": 0.0,
+      "gains": [
+        1.0008140565458146,
+        1.0008140565458146,
+        1.0008140565458146
+      ],
+      "last_shell_probability": 1.1207015787100854e-05
+    },
+    {
+      "cutoff": 3,
+      "amplitude": 0.05,
+      "dimension": 257400,
+      "energy": -1.868104457120099,
+      "gap_to_first_excited_lower_bound": 0.07606095117032763,
+      "residual": 9.316388688423074e-11,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.7625437903993197,
+          "matter_MI": 0.7624997804258533,
+          "controller_MI": 2.255973033382652e-09,
+          "excess": 2.200498673321505e-05
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7625437903993335,
+          "matter_MI": 0.7624997804258498,
+          "controller_MI": 2.255973043790993e-09,
+          "excess": 2.2004986741874788e-05
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7625437903993251,
+          "matter_MI": 0.7624997804258458,
+          "controller_MI": 2.2559733733884535e-09,
+          "excess": 2.2004986739654342e-05
+        }
+      ],
+      "outside_residual_upper_bound": 1.1417021522230507e-06,
+      "excited_component_norm_bound": 1.5010358646021911e-05,
+      "binary_flag_ritz_excess": 2.2000562891255626e-05,
+      "binary_entropy_continuity_error": 0.0007309775089865671,
+      "untruncated_excess_lower_bound": 0.0,
+      "gains": [
+        1.0008140675251738,
+        1.0008140675251738,
+        1.0008140675251738
+      ],
+      "last_shell_probability": 7.929968337248858e-09
+    },
+    {
+      "cutoff": 4,
+      "amplitude": 0.05,
+      "dimension": 450450,
+      "energy": -1.8681044571210785,
+      "gap_to_first_excited_lower_bound": 0.07606095117130707,
+      "residual": 1.428813336709858e-10,
+      "pairs": [
+        {
+          "stations": [
+            1,
+            2
+          ],
+          "full_MI": 0.7625437903990138,
+          "matter_MI": 0.7624997804258364,
+          "controller_MI": 2.255583466531652e-09,
+          "excess": 2.200498658866401e-05
+        },
+        {
+          "stations": [
+            1,
+            3
+          ],
+          "full_MI": 0.7625437903990151,
+          "matter_MI": 0.7624997804258347,
+          "controller_MI": 2.2555833624482435e-09,
+          "excess": 2.2004986590218323e-05
+        },
+        {
+          "stations": [
+            2,
+            3
+          ],
+          "full_MI": 0.7625437903990098,
+          "matter_MI": 0.7624997804258338,
+          "controller_MI": 2.2555831334647447e-09,
+          "excess": 2.2004986587997877e-05
+        }
+      ],
+      "outside_residual_upper_bound": 1.4096895806768548e-08,
+      "excited_component_norm_bound": 1.8534635275180297e-07,
+      "binary_flag_ritz_excess": 2.200056276513429e-05,
+      "binary_entropy_continuity_error": 1.1469424148792472e-05,
+      "untruncated_excess_lower_bound": 1.0531138616341819e-05,
+      "gains": [
+        1.0008140675286186,
+        1.0008140675286186,
+        1.0008140675286186
+      ],
+      "last_shell_probability": 1.2591940497013098e-12
+    }
+  ]
+}

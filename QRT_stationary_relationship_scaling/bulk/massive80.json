@@ -1,0 +1,104 @@
+{
+  "side": 80,
+  "native_sites": 128000,
+  "mass": 0.4,
+  "rotor_gap": 0.125,
+  "time_order_per_panel": 8,
+  "minimum_matter_energy": 0.4068605840784023,
+  "slabs": [
+    {
+      "width": 4,
+      "gap": 4,
+      "half_angle_mi_per_area_g4": 1.1434111733181268e-13,
+      "u2_scaled": 1.829457877309003e-12,
+      "u12_scaled": 1.918325623157165e-06
+    },
+    {
+      "width": 6,
+      "gap": 6,
+      "half_angle_mi_per_area_g4": 3.4172000135671026e-16,
+      "u2_scaled": 1.2301920048841569e-14,
+      "u12_scaled": 7.438500628111829e-07
+    },
+    {
+      "width": 8,
+      "gap": 8,
+      "half_angle_mi_per_area_g4": 1.306336833898561e-18,
+      "u2_scaled": 8.36055573695079e-17,
+      "u12_scaled": 8.977078366647206e-08
+    },
+    {
+      "width": 10,
+      "gap": 10,
+      "half_angle_mi_per_area_g4": 7.384569721811494e-21,
+      "u2_scaled": 7.384569721811494e-19,
+      "u12_scaled": 7.384569721811494e-09
+    },
+    {
+      "width": 12,
+      "gap": 12,
+      "half_angle_mi_per_area_g4": 7.583008634646138e-23,
+      "u2_scaled": 1.0919532433890439e-20,
+      "u12_scaled": 6.761086668649755e-10
+    }
+  ],
+  "witnesses": [
+    {
+      "bond_steps": 2,
+      "material_distance": 3.4641016151377544,
+      "cov_g2": 0.0008056847384285932
+    },
+    {
+      "bond_steps": 3,
+      "material_distance": 5.196152422706632,
+      "cov_g2": -1.8939772211874092e-05
+    },
+    {
+      "bond_steps": 4,
+      "material_distance": 6.928203230275509,
+      "cov_g2": 7.213745770012355e-07
+    },
+    {
+      "bond_steps": 6,
+      "material_distance": 10.392304845413264,
+      "cov_g2": 1.4902955301299458e-09
+    },
+    {
+      "bond_steps": 8,
+      "material_distance": 13.856406460551018,
+      "cov_g2": 8.541299940902102e-12
+    },
+    {
+      "bond_steps": 12,
+      "material_distance": 20.784609690826528,
+      "cov_g2": 5.6481706416825e-15
+    },
+    {
+      "bond_steps": 16,
+      "material_distance": 27.712812921102035,
+      "cov_g2": 1.0270950914391805e-17
+    },
+    {
+      "bond_steps": 20,
+      "material_distance": 34.64101615137754,
+      "cov_g2": 2.6774135476230746e-20
+    },
+    {
+      "bond_steps": 24,
+      "material_distance": 41.569219381653056,
+      "cov_g2": 9.068278382153458e-23
+    },
+    {
+      "bond_steps": 32,
+      "material_distance": 55.42562584220407,
+      "cov_g2": 6.339688774833564e-27
+    }
+  ],
+  "fixed_width_gap_control": [],
+  "independent_spectral_check": {
+    "side": 4,
+    "separation_steps": 2,
+    "spectral_sum": 0.004490505823490828,
+    "fft_quadrature": 0.004490505823490824
+  }
+}
