@@ -1,0 +1,111 @@
+{
+  "d": 3,
+  "g": 0.25,
+  "energy_ground": -4.383929980905868,
+  "gap_restricted": 0.5815898873432146,
+  "true_receiver_matter_entropy": 1.2953816995343217,
+  "initial_pair_entropy": 2.3939097204392685,
+  "vacuum_join_deficit": 1.0865983086233135,
+  "local_conditional_ceiling": 2.18512632952826,
+  "station_record_fixed": {
+    "certificate": {
+      "primal_entropy": 3.480505316477479,
+      "dual_entropy": 3.480505316477794,
+      "gap": 3.1530333899354446e-13,
+      "min_primal_eigenvalue": 2.862260315507657e-06,
+      "max_marginal_error": 5.572975313602454e-17,
+      "iterations": 256,
+      "raw_gradient": 8.833586043199837e-09
+    },
+    "min_join_deficit": 2.712585103203935e-06,
+    "optimal_conditional": 2.185123616943157,
+    "trace_distance_to_ground_reduction": 0.6613446806383413,
+    "original_rod": 1.2481147507012966,
+    "optimal_rod": 1.015504800579495,
+    "minimum_budget_for_optimizer_lower": 0.25437308836864214,
+    "filtered_seam_witness": {
+      "global_energy": -3.9302973835041737,
+      "marginal_trace_error": 2.01657404653356e-15,
+      "herald_success": 0.9819563239994226,
+      "sufficient_budget": 0.45363259740169415
+    },
+    "maximum_global_conditional_entropy": 4.913428045803,
+    "entropy_maximizing_global_energy": -0.9663573081755327,
+    "max_global_entropy_sufficient_budget": 3.4175726727303353
+  },
+  "matter_record_only": {
+    "exact_conditional": 2.1972245773362196,
+    "exact_join_deficit": 0.0,
+    "optimal_rod": 1.015504800579495,
+    "max_global_conditional_entropy": 4.925529006196062,
+    "entropy_maximizing_global_energy": -0.9584883626945431
+  },
+  "vacuum_global_conditional_entropy": -1.2953816995343217,
+  "complement_log_dimension_mean": 2.728304428859843,
+  "matter_parity_randomization": {
+    "matter_entropy_derivative": 5.2741090745287735,
+    "conditional_derivative_dual": 6.0945595088770965e-05,
+    "conditional_derivative_differences": [
+      6.09545302417774e-05,
+      6.100139473724565e-05
+    ],
+    "steps": [
+      7.57608333830633e-06,
+      3.788041669153165e-06
+    ],
+    "concave_secant_enclosures": [
+      [
+        6.006469100043189e-05,
+        6.184434601437835e-05
+      ],
+      [
+        5.9670255490731025e-05,
+        6.233248704627114e-05
+      ]
+    ],
+    "optimal_rod_slope": 0.0
+  },
+  "native_translation_orbit": [
+    {
+      "nonzero_translation_probability": 0.0,
+      "energy_slack": 0.0,
+      "best_orbit_conditional": 1.0985280209049468,
+      "orbit_join_deficit": 1.0865983086233135,
+      "rod_rms": 1.2481147507012966,
+      "all_extensions_deficit_lower": 0.8747534395276962
+    },
+    {
+      "nonzero_translation_probability": 0.02,
+      "energy_slack": 0.013607646482630154,
+      "best_orbit_conditional": 1.2090290115115752,
+      "orbit_join_deficit": 0.9760973180166852,
+      "rod_rms": 1.2417705979731581,
+      "all_extensions_deficit_lower": 0.5169067594800708
+    },
+    {
+      "nonzero_translation_probability": 0.1,
+      "energy_slack": 0.06803823241315077,
+      "best_orbit_conditional": 1.488449233625982,
+      "orbit_join_deficit": 0.6966770959022783,
+      "rod_rms": 1.216063060157834,
+      "all_extensions_deficit_lower": 0.2039211583115253
+    },
+    {
+      "nonzero_translation_probability": 0.3,
+      "energy_slack": 0.2041146972394523,
+      "best_orbit_conditional": 1.90827934615883,
+      "orbit_join_deficit": 0.27684698336943026,
+      "rod_rms": 1.1492811827420597,
+      "all_extensions_deficit_lower": 0.009504013894422795
+    },
+    {
+      "nonzero_translation_probability": 0.6666666666666666,
+      "energy_slack": 0.45358821608767175,
+      "best_orbit_conditional": 2.184969569156733,
+      "orbit_join_deficit": 0.0001567603715275645,
+      "rod_rms": 1.015504800579495,
+      "all_extensions_deficit_lower": 2.712582787900596e-06
+    }
+  ],
+  "energy_per_frustrated_bond": 0.34019116206575384
+}

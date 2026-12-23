@@ -1,0 +1,61 @@
+{
+  "archives": 11,
+  "numeric_fields": 5655,
+  "results": [
+    {
+      "archive": "vacuum_check.json",
+      "numeric_fields": 146,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "sequential.json",
+      "numeric_fields": 99,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "seam/join.json",
+      "numeric_fields": 77,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "focusing/selected_cuts.json",
+      "numeric_fields": 3994,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "focusing/equal_delay.json",
+      "numeric_fields": 129,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "rods/rods_d3.json",
+      "numeric_fields": 397,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "rods/bandlimited_d3.json",
+      "numeric_fields": 49,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "rods/rods_d5.json",
+      "numeric_fields": 333,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "rods/bandlimited_d5.json",
+      "numeric_fields": 49,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "rods/rods_d7.json",
+      "numeric_fields": 333,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "archive": "rods/bandlimited_d7.json",
+      "numeric_fields": 49,
+      "max_absolute_difference": 0.0
+    }
+  ]
+}

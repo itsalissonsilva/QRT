@@ -1,0 +1,204 @@
+{
+  "budget": 0.35,
+  "matter_tangent": [
+    0.19,
+    -0.11,
+    0.31
+  ],
+  "predicted_frame_slope": 0.19808333543098283,
+  "additional_constraint": 0.28808333543098286,
+  "extra_energy": 0.022931991508117026,
+  "runs": {
+    "matter": {
+      "least_energy": 0.06619949643953726,
+      "log_coefficient": 0.2838005035604627,
+      "runs": [
+        {
+          "eps": 0.03,
+          "beta": 8.241403614596805,
+          "scaled_residual": 6.064304151435588e-13,
+          "entropy": 0.00235664206745101,
+          "dual_discrepancy": 1.7442644550946795e-15,
+          "entropy_log_coefficient": 0.37337059058085964,
+          "theorem_entropy_over_eps2": 2.631568417219226,
+          "measured_entropy_over_eps2": 2.6184911860566777,
+          "scaled_mixed_weight": 0.2814687068161718,
+          "tangent_error": 0.003227235254535238,
+          "frame_slope": 0.20068304805706186
+        },
+        {
+          "eps": 0.01,
+          "beta": 10.455086549315475,
+          "scaled_residual": 1.282475644778791e-12,
+          "entropy": 0.00032494333134844094,
+          "dual_discrepancy": 7.791076811480835e-16,
+          "entropy_log_coefficient": 0.3528027393397196,
+          "theorem_entropy_over_eps2": 3.2551418587026695,
+          "measured_entropy_over_eps2": 3.2494333134844093,
+          "scaled_mixed_weight": 0.2831031221001715,
+          "tangent_error": 0.0010716485631253937,
+          "frame_slope": 0.1990556352567449
+        },
+        {
+          "eps": 0.003,
+          "beta": 12.871996151910233,
+          "scaled_residual": 2.8087377244022806e-11,
+          "entropy": 3.5427389006369954e-05,
+          "dual_discrepancy": 4.000170691648847e-15,
+          "entropy_log_coefficient": 0.33880871609002494,
+          "theorem_entropy_over_eps2": 3.938518034984276,
+          "measured_entropy_over_eps2": 3.936376556263328,
+          "scaled_mixed_weight": 0.2836070811303101,
+          "tangent_error": 0.00032085459771504567,
+          "frame_slope": 0.19838581190607693
+        },
+        {
+          "eps": 0.001,
+          "beta": 15.07267225544389,
+          "scaled_residual": 2.2298936429857507e-11,
+          "entropy": 4.561249763107844e-06,
+          "dual_discrepancy": 2.4644609947612264e-15,
+          "entropy_log_coefficient": 0.3301542671167086,
+          "theorem_entropy_over_eps2": 4.56209147646772,
+          "measured_entropy_over_eps2": 4.561249763107845,
+          "scaled_mixed_weight": 0.28373896190034326,
+          "tangent_error": 0.0001068775986259949,
+          "frame_slope": 0.19818516990025534
+        },
+        {
+          "eps": 0.0003,
+          "beta": 17.48211543175152,
+          "scaled_residual": 6.010588439472541e-11,
+          "entropy": 4.7206562344057955e-07,
+          "dual_discrepancy": 2.3977952666475767e-15,
+          "entropy_log_coefficient": 0.32330802634875583,
+          "theorem_entropy_over_eps2": 5.245467652749326,
+          "measured_entropy_over_eps2": 5.245173593784218,
+          "scaled_mixed_weight": 0.2837826415971311,
+          "tangent_error": 3.2054702354535515e-05,
+          "frame_slope": 0.19811399067372198
+        }
+      ]
+    },
+    "additional_record": {
+      "least_energy": 0.0891314879476543,
+      "log_coefficient": 0.2608685120523457,
+      "runs": [
+        {
+          "eps": 0.03,
+          "beta": 8.36162950480964,
+          "scaled_residual": 1.2029825438266942e-12,
+          "entropy": 0.0022040006491575274,
+          "dual_discrepancy": 7.32400251557408e-15,
+          "entropy_log_coefficient": 0.34918710625692023,
+          "theorem_entropy_over_eps2": 2.4409087313787468,
+          "measured_entropy_over_eps2": 2.4488896101750304,
+          "scaled_mixed_weight": 0.2612193744439452,
+          "tangent_error": 0.009166393981777618,
+          "frame_slope": 0.2880833354309642
+        },
+        {
+          "eps": 0.01,
+          "beta": 10.556227058879674,
+          "scaled_residual": 1.1111717015260814e-12,
+          "entropy": 0.00030175127313570525,
+          "dual_discrepancy": 7.927144184127766e-16,
+          "entropy_log_coefficient": 0.32762228207529437,
+          "theorem_entropy_over_eps2": 3.0140954375132902,
+          "measured_entropy_over_eps2": 3.0175127313570522,
+          "scaled_mixed_weight": 0.26106510083719847,
+          "tangent_error": 0.0029323219333208554,
+          "frame_slope": 0.28808333543094683
+        },
+        {
+          "eps": 0.003,
+          "beta": 12.962777041849838,
+          "scaled_residual": 1.8172950711183137e-11,
+          "entropy": 3.279152095239848e-05,
+          "dual_discrepancy": 8.315424087149137e-16,
+          "entropy_log_coefficient": 0.3136006751873151,
+          "theorem_entropy_over_eps2": 3.6422526255452845,
+          "measured_entropy_over_eps2": 3.6435023280442755,
+          "scaled_mixed_weight": 0.26094174969941414,
+          "tangent_error": 0.0008631519415948834,
+          "frame_slope": 0.28808333543111964
+        },
+        {
+          "eps": 0.001,
+          "beta": 15.159535286303774,
+          "scaled_residual": 1.925311183064945e-11,
+          "entropy": 4.215923216273081e-06,
+          "dual_discrepancy": 1.3196891902834615e-15,
+          "entropy_log_coefficient": 0.3051586981592015,
+          "theorem_entropy_over_eps2": 4.2154393316798275,
+          "measured_entropy_over_eps2": 4.215923216273081,
+          "scaled_mixed_weight": 0.2608955166738953,
+          "tangent_error": 0.00028601825537221743,
+          "frame_slope": 0.28808333543116293
+        },
+        {
+          "eps": 0.0003,
+          "beta": 17.56729403071108,
+          "scaled_residual": 3.385830388735165e-11,
+          "entropy": 4.359387528361294e-07,
+          "dual_discrepancy": 3.4560680665517325e-15,
+          "entropy_log_coefficient": 0.2985654764715736,
+          "theorem_entropy_over_eps2": 4.843596519711821,
+          "measured_entropy_over_eps2": 4.843763920401439,
+          "scaled_mixed_weight": 0.26087714017316793,
+          "tangent_error": 8.562260148344816e-05,
+          "frame_slope": 0.2880833354303841
+        }
+      ]
+    }
+  },
+  "scaled_entropy_slack": [
+    {
+      "eps": 0.03,
+      "measured": 0.024183484323939387
+    },
+    {
+      "eps": 0.01,
+      "measured": 0.02518045726442526
+    },
+    {
+      "eps": 0.003,
+      "measured": 0.025208040902709873
+    },
+    {
+      "eps": 0.001,
+      "measured": 0.02499556895750708
+    },
+    {
+      "eps": 0.0003,
+      "measured": 0.02474254987718222
+    }
+  ],
+  "faithful_regulator": [
+    {
+      "beta": 2.0,
+      "frame_slope": 0.07197540374670791,
+      "BKM_squared_norm_divided_by_2beta": 0.06621539407073512
+    },
+    {
+      "beta": 5.0,
+      "frame_slope": 0.18762017388931684,
+      "BKM_squared_norm_divided_by_2beta": 0.06583004162750355
+    },
+    {
+      "beta": 10.0,
+      "frame_slope": 0.1980109822675206,
+      "BKM_squared_norm_divided_by_2beta": 0.06619702893519344
+    },
+    {
+      "beta": 20.0,
+      "frame_slope": 0.19808333214885407,
+      "BKM_squared_norm_divided_by_2beta": 0.06619949632840413
+    },
+    {
+      "beta": 40.0,
+      "frame_slope": 0.19808333543098272,
+      "BKM_squared_norm_divided_by_2beta": 0.06619949643953789
+    }
+  ]
+}
