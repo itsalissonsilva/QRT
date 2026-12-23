@@ -1,0 +1,563 @@
+{
+  "coefficients": [
+    {
+      "Lambda": 0.4,
+      "m2": 0.0,
+      "xi": 0.0,
+      "M_F": 0.16000000000000003,
+      "J": 0.16000000000000003,
+      "B_F": 0.00016886863940389634,
+      "B_PT": -8.443431970194817e-05,
+      "invG_F": -0.008488263631567754,
+      "invG_PT": 0.004244131815783877
+    },
+    {
+      "Lambda": 0.4,
+      "m2": 0.0,
+      "xi": 0.16666666666666666,
+      "M_F": 0.16000000000000003,
+      "J": 0.16000000000000003,
+      "B_F": 0.0,
+      "B_PT": -0.0,
+      "invG_F": -0.0,
+      "invG_PT": 0.0
+    },
+    {
+      "Lambda": 0.4,
+      "m2": 0.0,
+      "xi": 0.3333333333333333,
+      "M_F": 0.16000000000000003,
+      "J": 0.16000000000000003,
+      "B_F": -0.00016886863940389634,
+      "B_PT": 8.443431970194817e-05,
+      "invG_F": 0.008488263631567754,
+      "invG_PT": -0.004244131815783877
+    },
+    {
+      "Lambda": 0.4,
+      "m2": 0.01,
+      "xi": 0.0,
+      "M_F": 0.1721309801335758,
+      "J": 0.12773699104179267,
+      "B_F": 0.0001816720275901003,
+      "B_PT": -6.740866212117256e-05,
+      "invG_F": -0.009131832115837141,
+      "invG_PT": 0.0033883289233310764
+    },
+    {
+      "Lambda": 0.4,
+      "m2": 0.01,
+      "xi": 0.16666666666666666,
+      "M_F": 0.1721309801335758,
+      "J": 0.12773699104179267,
+      "B_F": 0.0,
+      "B_PT": -0.0,
+      "invG_F": -0.0,
+      "invG_PT": 0.0
+    },
+    {
+      "Lambda": 0.4,
+      "m2": 0.01,
+      "xi": 0.3333333333333333,
+      "M_F": 0.1721309801335758,
+      "J": 0.12773699104179267,
+      "B_F": -0.0001816720275901003,
+      "B_PT": 6.740866212117256e-05,
+      "invG_F": 0.009131832115837141,
+      "invG_PT": -0.0033883289233310764
+    },
+    {
+      "Lambda": 0.6,
+      "m2": 0.0,
+      "xi": 0.0,
+      "M_F": 0.35999999999999993,
+      "J": 0.35999999999999993,
+      "B_F": 0.00037995443865876654,
+      "B_PT": -0.00018997721932938327,
+      "invG_F": -0.019098593171027436,
+      "invG_PT": 0.009549296585513718
+    },
+    {
+      "Lambda": 0.6,
+      "m2": 0.0,
+      "xi": 0.16666666666666666,
+      "M_F": 0.35999999999999993,
+      "J": 0.35999999999999993,
+      "B_F": 0.0,
+      "B_PT": -0.0,
+      "invG_F": -0.0,
+      "invG_PT": 0.0
+    },
+    {
+      "Lambda": 0.6,
+      "m2": 0.0,
+      "xi": 0.3333333333333333,
+      "M_F": 0.35999999999999993,
+      "J": 0.35999999999999993,
+      "B_F": -0.00037995443865876654,
+      "B_PT": 0.00018997721932938327,
+      "invG_F": 0.019098593171027436,
+      "invG_PT": -0.009549296585513718
+    },
+    {
+      "Lambda": 0.6,
+      "m2": 0.01,
+      "xi": 0.0,
+      "M_F": 0.37652835628907777,
+      "J": 0.31979871841516744,
+      "B_F": 0.0003973989451470129,
+      "B_PT": -0.0001687624201933721,
+      "invG_F": -0.019975449705891022,
+      "invG_PT": 0.008482924471704505
+    },
+    {
+      "Lambda": 0.6,
+      "m2": 0.01,
+      "xi": 0.16666666666666666,
+      "M_F": 0.37652835628907777,
+      "J": 0.31979871841516744,
+      "B_F": 0.0,
+      "B_PT": -0.0,
+      "invG_F": -0.0,
+      "invG_PT": 0.0
+    },
+    {
+      "Lambda": 0.6,
+      "m2": 0.01,
+      "xi": 0.3333333333333333,
+      "M_F": 0.37652835628907777,
+      "J": 0.31979871841516744,
+      "B_F": -0.0003973989451470129,
+      "B_PT": 0.0001687624201933721,
+      "invG_F": 0.019975449705891022,
+      "invG_PT": -0.008482924471704505
+    }
+  ],
+  "variation": {
+    "noncommuting": {
+      "full": -0.3302288928913177,
+      "finite_difference": -0.3302288932471864,
+      "naive": -0.3837876184398602,
+      "PT": -0.26031387596601974,
+      "PT_finite_difference": -0.26031387624775304
+    },
+    "flat_mass_variation": [
+      {
+        "m2": 0.0,
+        "ordinary_mass_derivative": 0.004052847345693451,
+        "regulator_response": -0.008105694691395278,
+        "full_mass_derivative": -0.004052847345701827,
+        "independent_integration_by_parts": -0.004052847345693512
+      },
+      {
+        "m2": 0.01,
+        "ordinary_mass_derivative": 0.0038645581295800677,
+        "regulator_response": -0.008041273600380282,
+        "full_mass_derivative": -0.004176715470800214,
+        "independent_integration_by_parts": -0.004176715470792563
+      },
+      {
+        "m2": 0.3,
+        "ordinary_mass_derivative": 0.0018184683076304918,
+        "regulator_response": -0.006044729923795339,
+        "full_mass_derivative": -0.004226261616164848,
+        "independent_integration_by_parts": -0.0042262616161597094
+      }
+    ],
+    "ultrastatic_eigenvalue_integrals": [
+      {
+        "eigenvalue": 0.01,
+        "integral": -0.1791928641593941,
+        "closed_form": -0.17919286415939922
+      },
+      {
+        "eigenvalue": 0.4,
+        "integral": -0.037452957858724614,
+        "closed_form": -0.03745295785872463
+      },
+      {
+        "eigenvalue": 2.0,
+        "integral": -0.0011337111918317037,
+        "closed_form": -0.0011337111918317006
+      }
+    ]
+  },
+  "replica": {
+    "rows": [
+      {
+        "epsilon": 2.0,
+        "m2": 0.0,
+        "xi": 0.0,
+        "phi2": 0.0031662869888230555,
+        "ordinary_entropy": 0.003315727981081153,
+        "contact": -0.0,
+        "replica_with_counterterm": -0.005480731448810096,
+        "action_with_counterterm": -0.005480731448970268,
+        "matter_mass_response": 0.0015831434944115277
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.0,
+        "xi": 0.16666666666666666,
+        "phi2": 0.0031662869888230555,
+        "ordinary_entropy": 0.003315727981081153,
+        "contact": -0.0033157279810811526,
+        "replica_with_counterterm": -0.008796459429894564,
+        "action_with_counterterm": -0.008796459430051421,
+        "matter_mass_response": 0.0015831434944115277
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.0,
+        "xi": 0.3333333333333333,
+        "phi2": 0.0031662869888230555,
+        "ordinary_entropy": 0.003315727981081153,
+        "contact": -0.006631455962162305,
+        "replica_with_counterterm": -0.012112187410979032,
+        "action_with_counterterm": -0.012112187411132574,
+        "matter_mass_response": 0.0015831434944115277
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.01,
+        "xi": 0.0,
+        "phi2": 0.0028911509536408554,
+        "ordinary_entropy": 0.003027606198792412,
+        "contact": -0.0,
+        "replica_with_counterterm": -0.005768853231113519,
+        "action_with_counterterm": -0.005768853231259003,
+        "matter_mass_response": 0.0014455754768204277
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.01,
+        "xi": 0.16666666666666666,
+        "phi2": 0.0028911509536408554,
+        "ordinary_entropy": 0.003027606198792412,
+        "contact": -0.0030276061987924117,
+        "replica_with_counterterm": -0.008796459429908959,
+        "action_with_counterterm": -0.008796459430051421,
+        "matter_mass_response": 0.0014455754768204277
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.01,
+        "xi": 0.3333333333333333,
+        "phi2": 0.0028911509536408554,
+        "ordinary_entropy": 0.003027606198792412,
+        "contact": -0.0060552123975848235,
+        "replica_with_counterterm": -0.011824065628704397,
+        "action_with_counterterm": -0.01182406562884384,
+        "matter_mass_response": 0.0014455754768204277
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.3,
+        "xi": 0.0,
+        "phi2": 0.0008744775973173167,
+        "ordinary_entropy": 0.0009157507984869786,
+        "contact": -0.0,
+        "replica_with_counterterm": -0.007880708631526573,
+        "action_with_counterterm": -0.007880708631564442,
+        "matter_mass_response": 0.00043723879865865836
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.3,
+        "xi": 0.16666666666666666,
+        "phi2": 0.0008744775973173167,
+        "ordinary_entropy": 0.0009157507984869786,
+        "contact": -0.0009157507984869785,
+        "replica_with_counterterm": -0.008796459430014468,
+        "action_with_counterterm": -0.008796459430051421,
+        "matter_mass_response": 0.00043723879865865836
+      },
+      {
+        "epsilon": 2.0,
+        "m2": 0.3,
+        "xi": 0.3333333333333333,
+        "phi2": 0.0008744775973173167,
+        "ordinary_entropy": 0.0009157507984869786,
+        "contact": -0.001831501596973957,
+        "replica_with_counterterm": -0.009712210228502362,
+        "action_with_counterterm": -0.0097122102285384,
+        "matter_mass_response": 0.00043723879865865836
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.0,
+        "xi": 0.0,
+        "phi2": 0.0010132118364233778,
+        "ordinary_entropy": 0.001061032953945969,
+        "contact": -0.0,
+        "replica_with_counterterm": -0.007735426476060179,
+        "action_with_counterterm": -0.007735426476105451,
+        "matter_mass_response": 0.0005066059182116889
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.0,
+        "xi": 0.16666666666666666,
+        "phi2": 0.0010132118364233778,
+        "ordinary_entropy": 0.001061032953945969,
+        "contact": -0.0010610329539459688,
+        "replica_with_counterterm": -0.008796459430007208,
+        "action_with_counterterm": -0.008796459430051421,
+        "matter_mass_response": 0.0005066059182116889
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.0,
+        "xi": 0.3333333333333333,
+        "phi2": 0.0010132118364233778,
+        "ordinary_entropy": 0.001061032953945969,
+        "contact": -0.0021220659078919376,
+        "replica_with_counterterm": -0.009857492383954239,
+        "action_with_counterterm": -0.00985749238399739,
+        "matter_mass_response": 0.0005066059182116889
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.01,
+        "xi": 0.0,
+        "phi2": 0.0008089039454540657,
+        "ordinary_entropy": 0.0008470822308327638,
+        "contact": -0.0,
+        "replica_with_counterterm": -0.007949377199184288,
+        "action_with_counterterm": -0.00794937719921865,
+        "matter_mass_response": 0.0004044519727270328
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.01,
+        "xi": 0.16666666666666666,
+        "phi2": 0.0008089039454540657,
+        "ordinary_entropy": 0.0008470822308327638,
+        "contact": -0.0008470822308327637,
+        "replica_with_counterterm": -0.008796459430017898,
+        "action_with_counterterm": -0.008796459430051421,
+        "matter_mass_response": 0.0004044519727270328
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.01,
+        "xi": 0.3333333333333333,
+        "phi2": 0.0008089039454540657,
+        "ordinary_entropy": 0.0008470822308327638,
+        "contact": -0.0016941644616655274,
+        "replica_with_counterterm": -0.009643541660851507,
+        "action_with_counterterm": -0.00964354166088419,
+        "matter_mass_response": 0.0004044519727270328
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.3,
+        "xi": 0.0,
+        "phi2": 4.4794426118287626e-05,
+        "ordinary_entropy": 4.6908613338327716e-05,
+        "contact": -0.0,
+        "replica_with_counterterm": -0.0087495508167195,
+        "action_with_counterterm": -0.008749550816713093,
+        "matter_mass_response": 2.2397213059143813e-05
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.3,
+        "xi": 0.16666666666666666,
+        "phi2": 4.4794426118287626e-05,
+        "ordinary_entropy": 4.6908613338327716e-05,
+        "contact": -4.6908613338327716e-05,
+        "replica_with_counterterm": -0.008796459430057876,
+        "action_with_counterterm": -0.008796459430051421,
+        "matter_mass_response": 2.2397213059143813e-05
+      },
+      {
+        "epsilon": 6.25,
+        "m2": 0.3,
+        "xi": 0.3333333333333333,
+        "phi2": 4.4794426118287626e-05,
+        "ordinary_entropy": 4.6908613338327716e-05,
+        "contact": -9.381722667665543e-05,
+        "replica_with_counterterm": -0.00884336804339625,
+        "action_with_counterterm": -0.00884336804338975,
+        "matter_mass_response": 2.2397213059143813e-05
+      }
+    ],
+    "shell_integral": 0.3288152677784879,
+    "shell_difference": 0.3288152677784879,
+    "scope": "Planar cone; nonminimal result is first order at n=1, not a finite-n delta-potential theory."
+  },
+  "four_dimensional": {
+    "rows": [
+      {
+        "m2": 0.01,
+        "xi": 0.0,
+        "B_PT": -6.740866212117254e-05,
+        "TT_temporal": 1.685216553029314e-05,
+        "TT_spatial": 1.6852165530293107e-05,
+        "TT_expected": 1.6852165530293134e-05,
+        "maximum_EH_coefficient_error": 1.2112571145736495e-19,
+        "maximum_mixed_Ward_residual": 1.1000936685314013e-19,
+        "Hessian_rank": 6,
+        "radial_moments": [
+          0.0004044519727270352,
+          -0.0008089039454540704,
+          0.0024267118363622115,
+          -0.009706847345448846
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      },
+      {
+        "m2": 0.01,
+        "xi": 0.1,
+        "B_PT": -2.6963464848469012e-05,
+        "TT_temporal": 6.740866212117259e-06,
+        "TT_spatial": 6.740866212117225e-06,
+        "TT_expected": 6.740866212117253e-06,
+        "maximum_EH_coefficient_error": 1.1434944787933055e-19,
+        "maximum_mixed_Ward_residual": 8.934107021566905e-20,
+        "Hessian_rank": 6,
+        "radial_moments": [
+          0.0004044519727270352,
+          -0.0008089039454540704,
+          0.0024267118363622115,
+          -0.009706847345448846
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      },
+      {
+        "m2": 0.01,
+        "xi": 0.16666666666666666,
+        "B_PT": -0.0,
+        "TT_temporal": 6.776263578034403e-21,
+        "TT_spatial": -2.710505431213761e-20,
+        "TT_expected": 0.0,
+        "maximum_EH_coefficient_error": 1.2536087619363645e-19,
+        "maximum_mixed_Ward_residual": 8.393430685350864e-20,
+        "Hessian_rank": 0,
+        "radial_moments": [
+          0.0004044519727270352,
+          -0.0008089039454540704,
+          0.0024267118363622115,
+          -0.009706847345448846
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      },
+      {
+        "m2": 0.01,
+        "xi": 0.3333333333333333,
+        "B_PT": 6.740866212117254e-05,
+        "TT_temporal": -1.6852165530293127e-05,
+        "TT_spatial": -1.685216553029316e-05,
+        "TT_expected": -1.6852165530293134e-05,
+        "maximum_EH_coefficient_error": 1.2620790914089075e-19,
+        "maximum_mixed_Ward_residual": 1.0992271858768736e-19,
+        "Hessian_rank": 6,
+        "radial_moments": [
+          0.0004044519727270352,
+          -0.0008089039454540704,
+          0.0024267118363622115,
+          -0.009706847345448846
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      },
+      {
+        "m2": 0.3,
+        "xi": 0.0,
+        "B_PT": -3.7328688431906362e-06,
+        "TT_temporal": 9.332172107976598e-07,
+        "TT_spatial": 9.332172107976577e-07,
+        "TT_expected": 9.332172107976591e-07,
+        "maximum_EH_coefficient_error": 7.835054762102278e-21,
+        "maximum_mixed_Ward_residual": 4.994033150487904e-21,
+        "Hessian_rank": 6,
+        "radial_moments": [
+          2.2397213059143806e-05,
+          -4.479442611828761e-05,
+          0.00013438327835486286,
+          -0.0005375331134194513
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      },
+      {
+        "m2": 0.3,
+        "xi": 0.1,
+        "B_PT": -1.4931475372762544e-06,
+        "TT_temporal": 3.7328688431906466e-07,
+        "TT_spatial": 3.7328688431906254e-07,
+        "TT_expected": 3.732868843190636e-07,
+        "maximum_EH_coefficient_error": 9.019577399278214e-21,
+        "maximum_mixed_Ward_residual": 3.6192419884015485e-21,
+        "Hessian_rank": 6,
+        "radial_moments": [
+          2.2397213059143806e-05,
+          -4.479442611828761e-05,
+          0.00013438327835486286,
+          -0.0005375331134194513
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      },
+      {
+        "m2": 0.3,
+        "xi": 0.16666666666666666,
+        "B_PT": -0.0,
+        "TT_temporal": 1.2705494208814505e-21,
+        "TT_spatial": -8.470329472543003e-22,
+        "TT_expected": 0.0,
+        "maximum_EH_coefficient_error": 9.039429733979486e-21,
+        "maximum_mixed_Ward_residual": 4.0437604364160155e-21,
+        "Hessian_rank": 0,
+        "radial_moments": [
+          2.2397213059143806e-05,
+          -4.479442611828761e-05,
+          0.00013438327835486286,
+          -0.0005375331134194513
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      },
+      {
+        "m2": 0.3,
+        "xi": 0.3333333333333333,
+        "B_PT": 3.7328688431906362e-06,
+        "TT_temporal": -9.332172107976573e-07,
+        "TT_spatial": -9.332172107976594e-07,
+        "TT_expected": -9.332172107976591e-07,
+        "maximum_EH_coefficient_error": 8.258571235729428e-21,
+        "maximum_mixed_Ward_residual": 4.276938137111651e-21,
+        "Hessian_rank": 6,
+        "radial_moments": [
+          2.2397213059143806e-05,
+          -4.479442611828761e-05,
+          0.00013438327835486286,
+          -0.0005375331134194513
+        ],
+        "quadrature_weight_sum": 0.9999999999999998
+      }
+    ],
+    "scope": "4D continuum scalar determinant, complete q^2 response including all 10 metric components; volume tadpole subtracted. Not a microscopic gravitational constraint derivation."
+  },
+  "hydrodynamic_control": {
+    "enthalpy": 2.0,
+    "lagrangian": "v1**2 + v2**2 + v3**2 - 1",
+    "velocity_Hessian": [
+      [
+        2.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        2.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        2.0
+      ]
+    ],
+    "rank": 3,
+    "primary_constraints": 0,
+    "meaning": "Perfect-fluid F(b)=-b^2 has an invertible displacement-velocity Hessian despite conserved currents and volume-preserving relabeling symmetry."
+  }
+}

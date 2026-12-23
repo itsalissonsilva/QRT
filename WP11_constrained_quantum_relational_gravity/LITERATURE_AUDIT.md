@@ -1,0 +1,15 @@
+# WP11 supplementary literature verification
+
+28 November 2026. These are primary papers or author reviews. The audit uses the listed passages; it does not claim an independent verification of every result in each paper. The new calculations are applications and checks of established induced-gravity and canonical-gravity theory, not claims of historical priority.
+
+| Source | Inspected material | Use and limit |
+|---|---|---|
+| D. V. Vassilevich, [Heat kernel expansion: user's manual](https://arxiv.org/pdf/hep-th/0306138) | Operator convention and heat coefficient Eq. (4.27) | Scalar coefficient with endomorphism E=-xi R; no microscopic derivation of the metric. |
+| F. Larsen and F. Wilczek, [Renormalization of Black Hole Entropy and of the Gravitational Coupling Constant](https://arxiv.org/pdf/hep-th/9506066) | Section 3, cone coefficient and nonminimal defect, including Eq. (3.11) discussion | Smooth/cone comparison and contact distinction. Nonminimal finite-n completion is not imported. |
+| S. Solodukhin, [Entanglement entropy of black holes](https://arxiv.org/pdf/1104.3712) | Cone/heat-kernel sections and nonminimal discussion, Eqs. (322)–(323) | Distinguishes ordinary entropy from the nonminimal subtraction/contact term. Used with the direct WP5/WP11 derivation. |
+| R. Arnowitt, S. Deser and C. Misner, [The Dynamics of General Relativity](https://arxiv.org/pdf/gr-qc/0405109) | Eqs. (3.13)–(3.14), canonical kinetic and curvature terms | Corrects the missing momentum dependence and potential sign. Units and momentum conventions translated explicitly. |
+| S. Hojman, K. Kuchar and C. Teitelboim, [Geometrodynamics regained](https://doi.org/10.1016/0003-4916(76)90112-3) | Original-paper text available through [public transcription](https://www.academia.edu/21803228/Geometrodynamics_regained): abstract, canonical variables and sections 4, 6–8 excerpts | Canonical metric/momentum and representation assumptions are inputs. Publisher endpoint returned HTTP 403; no claim of fresh full-PDF verification. ADM supplies the independently checked explicit constraint. |
+| M. Varadarajan, [Dirac Quantization of Parametrized Field Theory](https://arxiv.org/pdf/gr-qc/0607068) | Abstract and Eqs. (1.1), (2.4), canonical setup | Embedding constraints include embedding momenta; induced metric is built from a fixed target. Does not justify a general anomaly-free lattice or Fock implementation of arbitrary foliations. |
+| S. Dubovsky, L. Hui, A. Nicolis and D. Son, [Effective field theory for hydrodynamics](https://arxiv.org/pdf/1107.0731) | Section II, internal translations/rotations and volume-preserving relabeling Eq. (5) | Fluid symmetry construction. The Hessian/constraint negative control is derived here. |
+
+Internal comparisons: WP5D–E supplied the earlier matched cutoff/cone benchmark and its density-matrix qualification. WP11F–H and all three relevant original scripts were inspected. Inspection of `pft_constraints.py` confirmed that its canonical matrices contain matter coordinates/momenta, not embedding or gravitational metric pairs. Existing WP5 experiments were not rerun.

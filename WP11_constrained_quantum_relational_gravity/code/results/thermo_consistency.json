@@ -1,0 +1,43 @@
+{
+  "rows": [
+    {
+      "regulator": "gauss_L0.4",
+      "slope_inv4G_measured": 0.014489090948669937,
+      "slope_inv4G_theory": 0.01273239544735163,
+      "phi2": 0.0017810067500151885,
+      "slope_Sgen": -0.0111903954436831,
+      "opposite_signs": true,
+      "ratio_theory_slope_to_2pi_phi2": 1.1377967393045954,
+      "continuum_identity": "Massless leading-UV identity for the unmatched positive-weight comparison; not the full regulated-action variance."
+    },
+    {
+      "regulator": "gauss_L0.6",
+      "slope_inv4G_measured": 0.03462009432202653,
+      "slope_inv4G_theory": 0.02864788975654116,
+      "phi2": 0.004443089173829305,
+      "slope_Sgen": -0.027916752615492976,
+      "opposite_signs": true,
+      "ratio_theory_slope_to_2pi_phi2": 1.026189906509485,
+      "continuum_identity": "Massless leading-UV identity for the unmatched positive-weight comparison; not the full regulated-action variance."
+    },
+    {
+      "regulator": "power3_L0.6",
+      "slope_inv4G_measured": 0.017505892529307045,
+      "slope_inv4G_theory": 0.01432394487827058,
+      "phi2": 0.002118254869224851,
+      "slope_Sgen": -0.013309387871175199,
+      "opposite_signs": true,
+      "ratio_theory_slope_to_2pi_phi2": 1.0762286753467196,
+      "continuum_identity": "Massless leading-UV identity for the unmatched positive-weight comparison; not the full regulated-action variance."
+    }
+  ],
+  "proper_time_benchmark": {
+    "slope_inv4G": -0.039788735772973836,
+    "slope_Sgen": -0.039788735772973836,
+    "equal": true
+  },
+  "status": "Historical unmatched prescription comparison, not a common-measure no-go.",
+  "corollary": "The old H.2 interpretation is withdrawn: no replica functional of the spectral energy was constructed.",
+  "theorem": "Proper time uses positive-norm scalar matter and matches action, entropy and contact terms. See common_measure_audit.json.",
+  "regulator_variation": "Differentiating spectral energy includes F prime; positive weighted field variance is not the complete action response."
+}

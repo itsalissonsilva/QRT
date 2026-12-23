@@ -1,0 +1,54 @@
+{
+  "n=3": {
+    "n": 3,
+    "dim_fixed_algebra": 5,
+    "dim_centre": 2,
+    "semigroup_limit_vs_haar_twirl": 8.215650387165422e-15,
+    "haar_twirl_vs_kernel_projector": 1.6375798571492006e-15,
+    "dirac_physical_dim": 0,
+    "group_average_is_singlet_projector": 3.178422502396236e-18,
+    "Jz_outcome_TV_distance_between_gauge_related_states": 0.17848981960118837,
+    "commutant_observable_expectation_difference": 1.249000902703301e-16
+  },
+  "n=4": {
+    "n": 4,
+    "dim_fixed_algebra": 14,
+    "dim_centre": 3,
+    "semigroup_limit_vs_haar_twirl": 1.490474412746116e-14,
+    "haar_twirl_vs_kernel_projector": 1.915134717478395e-15,
+    "dirac_physical_dim": 2,
+    "group_average_is_singlet_projector": 3.111400026512001e-14,
+    "physical_hamiltonian_eigs": [
+      0.11080330010498768,
+      1.0447323716058738
+    ],
+    "physical_dynamics_nontrivial": true,
+    "physical_algebra_dim": 4,
+    "physical_inner_product_positive": true,
+    "code_condition_PUgP_minus_P": 5.551115123125783e-16,
+    "dim_commutant_H": 54,
+    "dim_commutant_H_and_J": 6,
+    "Jz_outcome_TV_distance_between_gauge_related_states": 0.30996530148209384,
+    "commutant_observable_expectation_difference": 2.0842686321125833e-16
+  },
+  "sector_identity": {
+    "rows": [
+      {
+        "alpha": 0.5,
+        "centre_preserving_err": 2.220446049250313e-16,
+        "centre_changing_err": 4.440892098500626e-16
+      },
+      {
+        "alpha": 1.5,
+        "centre_preserving_err": 2.6645352591003757e-15,
+        "centre_changing_err": 5.773159728050814e-15
+      },
+      {
+        "alpha": 2.0,
+        "centre_preserving_err": 1.0658141036401503e-14,
+        "centre_changing_err": 5.684341886080802e-14
+      }
+    ],
+    "max_err": 5.684341886080802e-14
+  }
+}
