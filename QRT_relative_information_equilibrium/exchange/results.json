@@ -1,0 +1,291 @@
+{
+  "pulse": {
+    "dimension": 20,
+    "ground_gap": 0.26794919243112286,
+    "distribution": [
+      0.19999999999999998,
+      0.6,
+      0.19999999999999998
+    ],
+    "distribution_slope": [
+      0.3,
+      -0.6,
+      0.3
+    ],
+    "predicted_functional_slope": 0.3295836866004329,
+    "raw": [
+      {
+        "theta": -0.004,
+        "mean_k": 1.0,
+        "mean_energy": 2.877428490272502e-05,
+        "matter": 2.578166010721344,
+        "full_mutual_information": 5.991426147517582,
+        "matter_mutual_information": 4.208678011100203,
+        "boundary": 0.8913740682086893,
+        "functional": 3.4695400789300335
+      },
+      {
+        "theta": -0.002,
+        "mean_k": 1.0,
+        "mean_energy": 7.196792803197281e-06,
+        "matter": 2.5790085884314258,
+        "full_mutual_information": 5.991454947133581,
+        "matter_mutual_information": 4.209059095928078,
+        "boundary": 0.8911979256027518,
+        "functional": 3.4702065140341776
+      },
+      {
+        "theta": -0.001,
+        "mean_k": 1.0,
+        "mean_energy": 1.799599550118903e-06,
+        "matter": 2.5794271768876964,
+        "full_mutual_information": 5.991462147109582,
+        "matter_mutual_information": 4.20924130346017,
+        "boundary": 0.8911104218247057,
+        "functional": 3.470537598712402
+      },
+      {
+        "theta": 0.0,
+        "mean_k": 1.0,
+        "mean_energy": 1.2412670766236366e-16,
+        "matter": 2.579843965218024,
+        "full_mutual_information": 5.991464547107982,
+        "matter_mutual_information": 4.209417391202809,
+        "boundary": 0.8910235779525864,
+        "functional": 3.4708675431706104
+      },
+      {
+        "theta": 0.001,
+        "mean_k": 1.0000000000000002,
+        "mean_energy": 1.800399549831964e-06,
+        "matter": 2.580258953549851,
+        "full_mutual_information": 5.991462147109582,
+        "matter_mutual_information": 4.209586518406429,
+        "boundary": 0.8909378143515765,
+        "functional": 3.4711967679014273
+      },
+      {
+        "theta": 0.002,
+        "mean_k": 1.0,
+        "mean_energy": 7.203192796933751e-06,
+        "matter": 2.5806721420286216,
+        "full_mutual_information": 5.991454947133581,
+        "matter_mutual_information": 4.209749507903595,
+        "boundary": 0.8908527196149931,
+        "functional": 3.4715248616436147
+      },
+      {
+        "theta": 0.004,
+        "mean_k": 1.0,
+        "mean_energy": 2.882548469792517e-05,
+        "matter": 2.581493120098702,
+        "full_mutual_information": 5.991426147517582,
+        "matter_mutual_information": 4.210058711678411,
+        "boundary": 0.8906837179195852,
+        "functional": 3.4721768380182874
+      }
+    ],
+    "central_slopes": [
+      {
+        "functional": 0.3295948860317366,
+        "matter": 0.4158886721697397,
+        "boundary": -0.08629378613800309,
+        "mean_energy": 6.399974400018684e-06,
+        "mean_k": 0.0
+      },
+      {
+        "functional": 0.3295869023592912,
+        "matter": 0.41588839929895816,
+        "boundary": -0.08630149693966693,
+        "mean_energy": 1.5999984341174157e-06,
+        "mean_k": 0.0
+      },
+      {
+        "functional": 0.3295845945125997,
+        "matter": 0.4158883310771966,
+        "boundary": -0.08630373656459689,
+        "mean_energy": 3.999998565304365e-07,
+        "mean_k": 1.1102230246251565e-13
+      }
+    ],
+    "full_density_check_error": 2.220446049250313e-15
+  },
+  "sizes": [
+    {
+      "geometry_sites": 2,
+      "matter_sites": 4,
+      "total_excitations": 3,
+      "reference": {
+        "matter": 2.579843965218024,
+        "boundary": 0.8910235779525844,
+        "functional": 3.470867543170608,
+        "label_entropy": 0.9502705392332347,
+        "variance": 0.39999999999999997
+      },
+      "functional_maximum": {
+        "matter": 2.6257317350854423,
+        "boundary": 0.8697389256404832,
+        "functional": 3.4954706607259256,
+        "label_entropy": 1.0327255884324502,
+        "variance": 0.4901860076256961
+      },
+      "variance_ratio": 1.2254650190642402,
+      "functional_gain": 0.02460311755531741,
+      "excess_over_microcanonical_log_count": 0.4751352696166169
+    },
+    {
+      "geometry_sites": 4,
+      "matter_sites": 8,
+      "total_excitations": 6,
+      "reference": {
+        "matter": 5.34213322872232,
+        "boundary": 2.115259628449416,
+        "functional": 7.457392857171736,
+        "label_entropy": 1.2573615710601005,
+        "variance": 0.7272727272727273
+      },
+      "functional_maximum": {
+        "matter": 5.4288718075172415,
+        "boundary": 2.069902494255885,
+        "functional": 7.4987743017731265,
+        "label_entropy": 1.4053289616172233,
+        "variance": 0.9948886355490361
+      },
+      "variance_ratio": 1.3679718738799245,
+      "functional_gain": 0.041381444601390704,
+      "excess_over_microcanonical_log_count": 0.6286807855300509
+    },
+    {
+      "geometry_sites": 8,
+      "matter_sites": 16,
+      "total_excitations": 12,
+      "reference": {
+        "matter": 10.881266565356558,
+        "boundary": 4.720865424612371,
+        "functional": 15.602131989968928,
+        "label_entropy": 1.5836631663607572,
+        "variance": 1.3913043478260871
+      },
+      "functional_maximum": {
+        "matter": 10.989734054144002,
+        "boundary": 4.6618073699228475,
+        "functional": 15.65154142406685,
+        "label_entropy": 1.7666097896975321,
+        "variance": 2.0112365355662445
+      },
+      "variance_ratio": 1.445576259938238,
+      "functional_gain": 0.04940943409792098,
+      "excess_over_microcanonical_log_count": 0.7918315831803788
+    },
+    {
+      "geometry_sites": 16,
+      "matter_sites": 32,
+      "total_excitations": 24,
+      "reference": {
+        "matter": 21.96820450521973,
+        "boundary": 10.096156582002669,
+        "functional": 32.0643610872224,
+        "label_entropy": 1.9197924704255274,
+        "variance": 2.7234042553191604
+      },
+      "functional_maximum": {
+        "matter": 22.083127535725165,
+        "boundary": 10.033260717836018,
+        "functional": 32.11638825356118,
+        "label_entropy": 2.1141289010608553,
+        "variance": 4.018243635453592
+      },
+      "variance_ratio": 1.4754488348931096,
+      "functional_gain": 0.05202716633878168,
+      "excess_over_microcanonical_log_count": 0.959896235212792
+    },
+    {
+      "geometry_sites": 32,
+      "matter_sites": 64,
+      "total_excitations": 48,
+      "reference": {
+        "matter": 44.147182336722324,
+        "boundary": 21.01494811414024,
+        "functional": 65.16213045086256,
+        "label_entropy": 2.2611413701288856,
+        "variance": 5.389473684210543
+      },
+      "functional_maximum": {
+        "matter": 44.264445690596986,
+        "boundary": 20.95078097797381,
+        "functional": 65.21522666857079,
+        "label_entropy": 2.4598431649231283,
+        "variance": 8.019770733358072
+      },
+      "variance_ratio": 1.4880433977910439,
+      "functional_gain": 0.05309621770823014,
+      "excess_over_microcanonical_log_count": 1.130570685064228
+    },
+    {
+      "geometry_sites": 64,
+      "matter_sites": 128,
+      "total_excitations": 96,
+      "reference": {
+        "matter": 88.50773429454189,
+        "boundary": 43.023236328695845,
+        "functional": 131.53097062323775,
+        "label_entropy": 2.6051061436645107,
+        "variance": 10.722513089005187
+      },
+      "functional_maximum": {
+        "matter": 88.62608524422535,
+        "boundary": 42.95848972759141,
+        "functional": 131.58457497181678,
+        "label_entropy": 2.8058561568470064,
+        "variance": 16.020340013605423
+      },
+      "variance_ratio": 1.494084444628247,
+      "functional_gain": 0.05360434857902874,
+      "excess_over_microcanonical_log_count": 1.3025530718335574
+    },
+    {
+      "geometry_sites": 128,
+      "matter_sites": 256,
+      "total_excitations": 192,
+      "reference": {
+        "matter": 177.23013943259892,
+        "boundary": 87.21180244784857,
+        "functional": 264.4419418804475,
+        "label_entropy": 2.9503764305808504,
+        "variance": 21.389033942558143
+      },
+      "functional_maximum": {
+        "matter": 177.3490190018011,
+        "boundary": 87.14677605336804,
+        "functional": 264.49579505516914,
+        "label_entropy": 3.1521252553734427,
+        "variance": 32.02059501909808
+      },
+      "variance_ratio": 1.4970566274798476,
+      "functional_gain": 0.05385317472166662,
+      "excess_over_microcanonical_log_count": 1.4751882152977487
+    },
+    {
+      "geometry_sites": 256,
+      "matter_sites": 512,
+      "total_excitations": 384,
+      "reference": {
+        "matter": 354.67560064863017,
+        "boundary": 175.76157161520712,
+        "functional": 530.4371722638373,
+        "label_entropy": 3.2962986675766164,
+        "variance": 42.72229465449405
+      },
+      "functional_maximum": {
+        "matter": 354.7947411186311,
+        "boundary": 175.69640753116983,
+        "functional": 530.491148649801,
+        "label_entropy": 3.4985411707401526,
+        "variance": 64.02071614569871
+      },
+      "variance_ratio": 1.4985317774583589,
+      "functional_gain": 0.05397638596366505,
+      "excess_over_microcanonical_log_count": 1.6481493337590791
+    }
+  ]
+}

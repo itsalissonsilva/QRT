@@ -1,0 +1,317 @@
+[
+  {
+    "radius": 1,
+    "cells_per_gap": 12,
+    "radius_over_gap": 4,
+    "flat_interface_slopes": [
+      -1.2241801356797553,
+      15.637746293708705,
+      -13.530243200325838,
+      1.6753394732606601
+    ],
+    "flat_nats_per_area_spherical": 0.1018059433978524,
+    "scale_ward_residual": -1.640243788925133e-05,
+    "individual_flat_experiments": [
+      {
+        "step": 0.00075,
+        "half_information_at_opposite_steps": [
+          1.2230577895634989,
+          1.2268957832099445
+        ],
+        "slope": 2.5586624309637727,
+        "power": 0
+      },
+      {
+        "step": 0.00025,
+        "half_information_at_opposite_steps": [
+          1.2275385797589025,
+          1.2224212220920991
+        ],
+        "slope": -10.234715333606648,
+        "power": 1
+      },
+      {
+        "step": 8.333333333333333e-05,
+        "half_information_at_opposite_steps": [
+          1.2248472347262196,
+          1.2251042321067034
+        ],
+        "slope": 1.541984282902753,
+        "power": 2
+      },
+      {
+        "step": 2.777777777777778e-05,
+        "half_information_at_opposite_steps": [
+          1.224805445969251,
+          1.2251465504133299
+        ],
+        "slope": 6.139879993419584,
+        "power": 3
+      }
+    ],
+    "profiles": {
+      "quadratic": {
+        "interface_velocities": [
+          -0.026953125,
+          -0.035026041666666674,
+          0.06627604166666667,
+          0.308203125
+        ],
+        "flat_calibration_prediction": -0.8951189740468495,
+        "cubic_velocity_expansion_using_scale_invariance": -0.8951124130716928,
+        "observed_slope": -0.8950882238278801
+      },
+      "zero_area_zero_boundary_scalar": {
+        "interface_velocities": [
+          -0.018831686292375888,
+          -0.004047495826842327,
+          -0.0032039893619597434,
+          0.03640523365565729
+        ],
+        "flat_calibration_prediction": 0.06410154367064652,
+        "cubic_velocity_expansion_using_scale_invariance": -0.008644515844436632,
+        "observed_slope": 0.06459433837424644
+      },
+      "axial": {
+        "interface_velocities": [
+          -0.02938562714811952,
+          -0.03583076607712954,
+          0.06473267711042321,
+          0.2857302546977678
+        ],
+        "flat_calibration_prediction": -0.9214928183063555,
+        "cubic_velocity_expansion_using_scale_invariance": -0.9203205153277518,
+        "observed_slope": -0.9214823637017489
+      },
+      "localized": {
+        "interface_velocities": [
+          -0.03228082510473505,
+          -0.03671289621216437,
+          0.06317947341974536,
+          0.2652690904446897
+        ],
+        "flat_calibration_prediction": -0.9450072741962526,
+        "cubic_velocity_expansion_using_scale_invariance": -0.9443129164866813,
+        "observed_slope": -0.9449976263669058
+      }
+    },
+    "direct_null_area_run": {
+      "step": 0.002,
+      "half_information_at_opposite_steps": [
+        1.2248468472823557,
+        1.2251052246358527
+      ],
+      "slope": 0.06459433837424644
+    }
+  },
+  {
+    "radius": 1,
+    "cells_per_gap": 16,
+    "radius_over_gap": 4,
+    "flat_interface_slopes": [
+      -1.2317459577639485,
+      15.68179686881288,
+      -13.568959467428533,
+      1.6824307882175409
+    ],
+    "flat_nats_per_area_spherical": 0.10199930873074396,
+    "scale_ward_residual": -6.03044917824036e-06,
+    "individual_flat_experiments": [
+      {
+        "step": 0.000375,
+        "half_information_at_opposite_steps": [
+          1.2264233962664273,
+          1.2283460379403057
+        ],
+        "slope": 2.563522231837941,
+        "power": 0
+      },
+      {
+        "step": 0.000125,
+        "half_information_at_opposite_steps": [
+          1.2286672613739558,
+          1.2261037331116686
+        ],
+        "slope": -10.254113049148472,
+        "power": 1
+      },
+      {
+        "step": 4.1666666666666665e-05,
+        "half_information_at_opposite_steps": [
+          1.227320192896265,
+          1.2274487137478372
+        ],
+        "slope": 1.5422502188666698,
+        "power": 2
+      },
+      {
+        "step": 1.388888888888889e-05,
+        "half_information_at_opposite_steps": [
+          1.2272987002835105,
+          1.2274703392272788
+        ],
+        "slope": 6.17900197565735,
+        "power": 3
+      }
+    ],
+    "profiles": {
+      "quadratic": {
+        "interface_velocities": [
+          -0.026953125,
+          -0.035026041666666674,
+          0.06627604166666667,
+          0.308203125
+        ],
+        "flat_calibration_prediction": -0.8968383642791318,
+        "cubic_velocity_expansion_using_scale_invariance": -0.8968359520994603,
+        "observed_slope": -0.8968137891286876
+      },
+      "zero_area_zero_boundary_scalar": {
+        "interface_velocities": [
+          -0.018831686292375888,
+          -0.004047495826842327,
+          -0.0032039893619597434,
+          0.03640523365565729
+        ],
+        "flat_calibration_prediction": 0.06444793382563876,
+        "cubic_velocity_expansion_using_scale_invariance": -0.008540275937619232,
+        "observed_slope": 0.0647254350696902
+      },
+      "axial": {
+        "interface_velocities": [
+          -0.02938562714811952,
+          -0.03583076607712954,
+          0.06473267711042321,
+          0.2857302546977678
+        ],
+        "flat_calibration_prediction": -0.9233288621201492,
+        "cubic_velocity_expansion_using_scale_invariance": -0.9221607927596301,
+        "observed_slope": -0.9233252623306321
+      },
+      "localized": {
+        "interface_velocities": [
+          -0.03228082510473505,
+          -0.03671289621216437,
+          0.06317947341974536,
+          0.2652690904446897
+        ],
+        "flat_calibration_prediction": -0.946945234108323,
+        "cubic_velocity_expansion_using_scale_invariance": -0.9462599028642774,
+        "observed_slope": -0.9469371112796665
+      }
+    },
+    "direct_null_area_run": {
+      "step": 0.002,
+      "half_information_at_opposite_steps": [
+        1.2272550518107577,
+        1.2275139535510364
+      ],
+      "slope": 0.0647254350696902
+    }
+  },
+  {
+    "radius": 1,
+    "cells_per_gap": 12,
+    "radius_over_gap": 6,
+    "flat_interface_slopes": [
+      -4.6328192678069415,
+      52.27156468149296,
+      -47.52915378659892,
+      5.639118205471708
+    ],
+    "flat_nats_per_area_spherical": 0.22873389656317902,
+    "scale_ward_residual": -3.233812918246315e-05,
+    "individual_flat_experiments": [
+      {
+        "step": 0.0003333333333333333,
+        "half_information_at_opposite_steps": [
+          2.8206522722773353,
+          2.824484745499041
+        ],
+        "slope": 5.748709832558818,
+        "power": 0
+      },
+      {
+        "step": 0.0001111111111111111,
+        "half_information_at_opposite_steps": [
+          2.8264045153927038,
+          2.8187395258317864
+        ],
+        "slope": -34.49245302412796,
+        "power": 1
+      },
+      {
+        "step": 3.7037037037037037e-05,
+        "half_information_at_opposite_steps": [
+          2.8224400690906144,
+          2.8226956080042047
+        ],
+        "slope": 3.4497753334692405,
+        "power": 2
+      },
+      {
+        "step": 1.2345679012345678e-05,
+        "half_information_at_opposite_steps": [
+          2.8222941321489747,
+          2.8228421000295625
+        ],
+        "slope": 22.192699163803955,
+        "power": 3
+      }
+    ],
+    "profiles": {
+      "quadratic": {
+        "interface_velocities": [
+          -0.04270833333333334,
+          -0.026581790123456787,
+          0.04047067901234562,
+          0.16770833333333332
+        ],
+        "flat_calibration_prediction": -2.169421783142093,
+        "cubic_velocity_expansion_using_scale_invariance": -2.16940884789042,
+        "observed_slope": -2.169375008491663
+      },
+      "zero_area_zero_boundary_scalar": {
+        "interface_velocities": [
+          -0.012998085627480211,
+          -0.001858111732936945,
+          -0.0016327308167886935,
+          -0.002659466455853042
+        ],
+        "flat_calibration_prediction": 0.02569664228116717,
+        "cubic_velocity_expansion_using_scale_invariance": -0.0072882953394416555,
+        "observed_slope": 0.02592180900928831
+      },
+      "axial": {
+        "interface_velocities": [
+          -0.04476032588253741,
+          -0.026987678480405224,
+          0.03984600861868147,
+          0.15973640550942278
+        ],
+        "flat_calibration_prediction": -2.196396280144561,
+        "cubic_velocity_expansion_using_scale_invariance": -2.195863396504887,
+        "observed_slope": -2.196443526930736
+      },
+      "localized": {
+        "interface_velocities": [
+          -0.04709985257786476,
+          -0.027426686683342794,
+          0.039207733297257116,
+          0.15209050462418158
+        ],
+        "flat_calibration_prediction": -2.2212847744374837,
+        "cubic_velocity_expansion_using_scale_invariance": -2.2209877398198437,
+        "observed_slope": -2.221338820969301
+      }
+    },
+    "direct_null_area_run": {
+      "step": 0.002,
+      "half_information_at_opposite_steps": [
+        2.8225163321252484,
+        2.8226200193612856
+      ],
+      "slope": 0.02592180900928831
+    }
+  }
+]

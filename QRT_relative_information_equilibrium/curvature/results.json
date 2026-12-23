@@ -1,0 +1,496 @@
+{
+  "units": "displacements in units of R; information in nats",
+  "direct_scalar_radial_covariance": [
+    {
+      "inner": 24,
+      "outer": 40,
+      "box": 384,
+      "lmax": 62,
+      "partial_inner": 0.021625895869536123,
+      "partial_outer": -0.013088674397387739,
+      "last_six_modes": 2.0352768428932855e-10,
+      "mask_information": [
+        {
+          "inner": 22,
+          "outer": 40,
+          "half_information": 0.08418184201166143
+        },
+        {
+          "inner": 23,
+          "outer": 40,
+          "half_information": 0.1002205394171027
+        },
+        {
+          "inner": 24,
+          "outer": 38,
+          "half_information": 0.1514266101577736
+        },
+        {
+          "inner": 24,
+          "outer": 39,
+          "half_information": 0.13411880301928802
+        },
+        {
+          "inner": 24,
+          "outer": 40,
+          "half_information": 0.11977922071541958
+        },
+        {
+          "inner": 24,
+          "outer": 41,
+          "half_information": 0.10775164572177129
+        },
+        {
+          "inner": 24,
+          "outer": 42,
+          "half_information": 0.09755344454629258
+        },
+        {
+          "inner": 25,
+          "outer": 40,
+          "half_information": 0.14387650084674888
+        },
+        {
+          "inner": 26,
+          "outer": 40,
+          "half_information": 0.17391878301439745
+        }
+      ],
+      "eta_sphere": 1.0451853827405255e-05,
+      "profiles": {
+        "quadratic": {
+          "gap_over_R": 0.49230769230769234,
+          "dimensionless_area_displacement": -0.39999999999999997,
+          "v_minus_over_R": -0.04284145046275219,
+          "v_plus_over_R": 0.16402488241541502,
+          "exact_displacement": -0.35960552268244567,
+          "expansion_through_second": -0.3596055226824457,
+          "boundary_scalar_times_R2": 24.0,
+          "boundary_ricnn_times_R2": 8.0,
+          "direct_covariance_displacement": -0.35999452932537535,
+          "direct_entropy_derivative_nats": -0.09988397333240774
+        },
+        "zero_area_zero_boundary_scalar": {
+          "gap_over_R": 0.49230769230769234,
+          "dimensionless_area_displacement": -1.730386667286865e-16,
+          "v_minus_over_R": -0.012722784259650408,
+          "v_plus_over_R": -0.0029939234711364227,
+          "exact_displacement": -0.02762010234206245,
+          "expansion_through_second": -0.02692965154503637,
+          "boundary_scalar_times_R2": 3.197442310920451e-14,
+          "boundary_ricnn_times_R2": 1.0666666666666806,
+          "direct_covariance_displacement": -0.02763839720629779,
+          "direct_entropy_derivative_nats": -0.00766854133777457
+        },
+        "axial": {
+          "gap_over_R": 0.49230769230769234,
+          "dimensionless_area_displacement": -0.4000000000000004,
+          "v_minus_over_R": -0.04486271676219995,
+          "v_plus_over_R": 0.15635314630600927,
+          "exact_displacement": -0.3529745070853953,
+          "expansion_through_second": -0.35260550545131947,
+          "boundary_scalar_times_R2": 18.289390211623008,
+          "boundary_ricnn_times_R2": 5.438489777135045,
+          "direct_covariance_displacement": -0.3533528881699696,
+          "direct_entropy_derivative_nats": -0.09804118558423512
+        },
+        "localized": {
+          "gap_over_R": 0.49230769230769234,
+          "dimensionless_area_displacement": -0.39999999999999925,
+          "v_minus_over_R": -0.04716441668703448,
+          "v_plus_over_R": 0.14898383293464984,
+          "exact_displacement": -0.34751642392023857,
+          "expansion_through_second": -0.34683749188067337,
+          "boundary_scalar_times_R2": 12.91390220292276,
+          "boundary_ricnn_times_R2": 3.059827161130181,
+          "direct_covariance_displacement": -0.34788527549236364,
+          "direct_entropy_derivative_nats": -0.09652414342277404
+        }
+      }
+    },
+    {
+      "inner": 36,
+      "outer": 60,
+      "box": 512,
+      "lmax": 75,
+      "partial_inner": 0.01426944983168847,
+      "partial_outer": -0.008611235506755263,
+      "last_six_modes": 6.537265243022894e-10,
+      "mask_information": [
+        {
+          "inner": 34,
+          "outer": 60,
+          "half_information": 0.09331116518990785
+        },
+        {
+          "inner": 35,
+          "outer": 60,
+          "half_information": 0.10496800949521644
+        },
+        {
+          "inner": 36,
+          "outer": 58,
+          "half_information": 0.13777735527885893
+        },
+        {
+          "inner": 36,
+          "outer": 59,
+          "half_information": 0.12744459043897524
+        },
+        {
+          "inner": 36,
+          "outer": 60,
+          "half_information": 0.11830138681934713
+        },
+        {
+          "inner": 36,
+          "outer": 61,
+          "half_information": 0.1101676127879117
+        },
+        {
+          "inner": 36,
+          "outer": 62,
+          "half_information": 0.1028963601514137
+        },
+        {
+          "inner": 37,
+          "outer": 60,
+          "half_information": 0.13362334605913548
+        },
+        {
+          "inner": 38,
+          "outer": 60,
+          "half_information": 0.15132045972099842
+        }
+      ],
+      "eta_sphere": 4.641921540652019e-06,
+      "profiles": {
+        "quadratic": {
+          "gap_over_R": 0.4948453608247423,
+          "dimensionless_area_displacement": -0.39999999999999997,
+          "v_minus_over_R": -0.042799995178996145,
+          "v_plus_over_R": 0.16523596074388094,
+          "exact_displacement": -0.35918801147837176,
+          "expansion_through_second": -0.35918801147837176,
+          "boundary_scalar_times_R2": 24.0,
+          "boundary_ricnn_times_R2": 8.0,
+          "direct_covariance_displacement": -0.35940988435034693,
+          "direct_entropy_derivative_nats": -0.09863048057345543
+        },
+        "zero_area_zero_boundary_scalar": {
+          "gap_over_R": 0.4948453608247423,
+          "dimensionless_area_displacement": -1.730386667286865e-16,
+          "v_minus_over_R": -0.012813913835189374,
+          "v_plus_over_R": -0.002887208656573662,
+          "exact_displacement": -0.02791077796100077,
+          "expansion_through_second": -0.02720799234775236,
+          "boundary_scalar_times_R2": 3.197442310920451e-14,
+          "boundary_ricnn_times_R2": 1.0666666666666806,
+          "direct_covariance_displacement": -0.027921364912556618,
+          "direct_entropy_derivative_nats": -0.007662275745615891
+        },
+        "axial": {
+          "gap_over_R": 0.4948453608247423,
+          "dimensionless_area_displacement": -0.4000000000000004,
+          "v_minus_over_R": -0.044831491603597444,
+          "v_plus_over_R": 0.15746602507005977,
+          "exact_displacement": -0.3524922982114511,
+          "expansion_through_second": -0.35211564312855836,
+          "boundary_scalar_times_R2": 18.289390211623008,
+          "boundary_ricnn_times_R2": 5.438489777135045,
+          "direct_covariance_displacement": -0.3527080509683182,
+          "direct_entropy_derivative_nats": -0.09679134070564817
+        },
+        "localized": {
+          "gap_over_R": 0.4948453608247423,
+          "dimensionless_area_displacement": -0.39999999999999925,
+          "v_minus_over_R": -0.04714576682403077,
+          "v_plus_over_R": 0.1500061667606534,
+          "exact_displacement": -0.3469809991507379,
+          "expansion_through_second": -0.34628801224260297,
+          "boundary_scalar_times_R2": 12.91390220292276,
+          "boundary_ricnn_times_R2": 3.059827161130181,
+          "direct_covariance_displacement": -0.34719126408078743,
+          "direct_entropy_derivative_nats": -0.0952774053198086
+        }
+      }
+    },
+    {
+      "inner": 48,
+      "outer": 64,
+      "box": 512,
+      "lmax": 105,
+      "partial_inner": 0.06125796719510923,
+      "partial_outer": -0.046077635432146644,
+      "last_six_modes": 9.725736362098392e-10,
+      "mask_information": [
+        {
+          "inner": 46,
+          "outer": 64,
+          "half_information": 0.3029214008251141
+        },
+        {
+          "inner": 47,
+          "outer": 64,
+          "half_information": 0.3490759373052885
+        },
+        {
+          "inner": 48,
+          "outer": 62,
+          "half_information": 0.5167269797737362
+        },
+        {
+          "inner": 48,
+          "outer": 63,
+          "half_information": 0.45535813459266605
+        },
+        {
+          "inner": 48,
+          "outer": 64,
+          "half_information": 0.40475551184577596
+        },
+        {
+          "inner": 48,
+          "outer": 65,
+          "half_information": 0.36250580527222276
+        },
+        {
+          "inner": 48,
+          "outer": 66,
+          "half_information": 0.32683997039594953
+        },
+        {
+          "inner": 49,
+          "outer": 64,
+          "half_information": 0.47266189978963297
+        },
+        {
+          "inner": 50,
+          "outer": 64,
+          "half_information": 0.5565134943585586
+        }
+      ],
+      "eta_sphere": 1.0690375388718593e-05,
+      "profiles": {
+        "quadratic": {
+          "gap_over_R": 0.2831858407079646,
+          "dimensionless_area_displacement": -0.39999999999999997,
+          "v_minus_over_R": -0.037534857535453506,
+          "v_plus_over_R": 0.077631967724192,
+          "exact_displacement": -0.3866342966037539,
+          "expansion_through_second": -0.38663429660375387,
+          "boundary_scalar_times_R2": 24.0,
+          "boundary_ricnn_times_R2": 8.0,
+          "direct_covariance_displacement": -0.3871065975377975,
+          "direct_entropy_derivative_nats": -0.3320169716714303
+        },
+        "zero_area_zero_boundary_scalar": {
+          "gap_over_R": 0.2831858407079646,
+          "dimensionless_area_displacement": -1.730386667286865e-16,
+          "v_minus_over_R": -0.005097638155184445,
+          "v_plus_over_R": -0.0038102516764084156,
+          "exact_displacement": -0.009000028418974284,
+          "expansion_through_second": -0.00891046893083093,
+          "boundary_scalar_times_R2": 3.197442310920451e-14,
+          "boundary_ricnn_times_R2": 1.0666666666666806,
+          "direct_covariance_displacement": -0.009005308010862228,
+          "direct_entropy_derivative_nats": -0.007723751322639263
+        },
+        "axial": {
+          "gap_over_R": 0.2831858407079646,
+          "dimensionless_area_displacement": -0.4000000000000004,
+          "v_minus_over_R": -0.03851399090810616,
+          "v_plus_over_R": 0.07557908581278269,
+          "exact_displacement": -0.3843586297183005,
+          "expansion_through_second": -0.3843181345862502,
+          "boundary_scalar_times_R2": 18.289390211623008,
+          "boundary_ricnn_times_R2": 5.438489777135045,
+          "direct_covariance_displacement": -0.3848265271929569,
+          "direct_entropy_derivative_nats": -0.33006138099974736
+        },
+        "localized": {
+          "gap_over_R": 0.2831858407079646,
+          "dimensionless_area_displacement": -0.39999999999999925,
+          "v_minus_over_R": -0.039592976486376906,
+          "v_plus_over_R": 0.07352581467135635,
+          "exact_displacement": -0.38248431218325585,
+          "expansion_through_second": -0.3824096172915529,
+          "boundary_scalar_times_R2": 12.91390220292276,
+          "boundary_ricnn_times_R2": 3.059827161130181,
+          "direct_covariance_displacement": -0.3829482140977285,
+          "direct_entropy_derivative_nats": -0.3284503729991213
+        }
+      }
+    }
+  ],
+  "continuum_gap_scan": {
+    "quadratic": [
+      {
+        "gap_over_R": 0.5,
+        "dimensionless_area_displacement": -0.39999999999999997,
+        "v_minus_over_R": -0.04270833333333329,
+        "v_plus_over_R": 0.16770833333333338,
+        "exact_displacement": -0.3583333333333333,
+        "expansion_through_second": -0.3583333333333333,
+        "boundary_scalar_times_R2": 24.0,
+        "boundary_ricnn_times_R2": 8.0
+      },
+      {
+        "gap_over_R": 0.25,
+        "dimensionless_area_displacement": -0.39999999999999997,
+        "v_minus_over_R": -0.03502604166666662,
+        "v_plus_over_R": 0.06627604166666673,
+        "exact_displacement": -0.38958333333333334,
+        "expansion_through_second": -0.3895833333333333,
+        "boundary_scalar_times_R2": 24.0,
+        "boundary_ricnn_times_R2": 8.0
+      },
+      {
+        "gap_over_R": 0.125,
+        "dimensionless_area_displacement": -0.39999999999999997,
+        "v_minus_over_R": -0.021175130208333285,
+        "v_plus_over_R": 0.028987630208333382,
+        "exact_displacement": -0.3973958333333333,
+        "expansion_through_second": -0.3973958333333333,
+        "boundary_scalar_times_R2": 24.0,
+        "boundary_ricnn_times_R2": 8.0
+      },
+      {
+        "gap_over_R": 0.0625,
+        "dimensionless_area_displacement": -0.39999999999999997,
+        "v_minus_over_R": -0.011533610026041613,
+        "v_plus_over_R": 0.01348673502604172,
+        "exact_displacement": -0.3993489583333333,
+        "expansion_through_second": -0.3993489583333333,
+        "boundary_scalar_times_R2": 24.0,
+        "boundary_ricnn_times_R2": 8.0
+      }
+    ],
+    "zero_area_zero_boundary_scalar": [
+      {
+        "gap_over_R": 0.5,
+        "dimensionless_area_displacement": -1.730386667286865e-16,
+        "v_minus_over_R": -0.012998085627480052,
+        "v_plus_over_R": -0.002659466455852882,
+        "exact_displacement": -0.028506014384920807,
+        "expansion_through_second": -0.027777777777777984,
+        "boundary_scalar_times_R2": 3.197442310920451e-14,
+        "boundary_ricnn_times_R2": 1.0666666666666806
+      },
+      {
+        "gap_over_R": 0.25,
+        "dimensionless_area_displacement": -1.730386667286865e-16,
+        "v_minus_over_R": -0.0040474958268421676,
+        "v_plus_over_R": -0.0032039893619595834,
+        "exact_displacement": -0.006999768453931212,
+        "expansion_through_second": -0.006944444444444626,
+        "boundary_scalar_times_R2": 3.197442310920451e-14,
+        "boundary_ricnn_times_R2": 1.0666666666666806
+      },
+      {
+        "gap_over_R": 0.125,
+        "dimensionless_area_displacement": -1.730386667286865e-16,
+        "v_minus_over_R": -0.0010537680013783899,
+        "v_plus_over_R": -0.0009623074507900698,
+        "exact_displacement": -0.0017397221307907905,
+        "expansion_through_second": -0.0017361111111112862,
+        "boundary_scalar_times_R2": 3.197442310920451e-14,
+        "boundary_ricnn_times_R2": 1.0666666666666806
+      },
+      {
+        "gap_over_R": 0.0625,
+        "dimensionless_area_displacement": -1.730386667286865e-16,
+        "v_minus_over_R": -0.0002638157208943858,
+        "v_plus_over_R": -0.0002528195828012887,
+        "exact_displacement": -0.0004342558613373902,
+        "expansion_through_second": -0.00043402777777795133,
+        "boundary_scalar_times_R2": 3.197442310920451e-14,
+        "boundary_ricnn_times_R2": 1.0666666666666806
+      }
+    ],
+    "axial": [
+      {
+        "gap_over_R": 0.5,
+        "dimensionless_area_displacement": -0.4000000000000004,
+        "v_minus_over_R": -0.0447603258825378,
+        "v_plus_over_R": 0.1597364055094224,
+        "exact_displacement": -0.3515054229704781,
+        "expansion_through_second": -0.35111285657515257,
+        "boundary_scalar_times_R2": 18.289390211623008,
+        "boundary_ricnn_times_R2": 5.438489777135045
+      },
+      {
+        "gap_over_R": 0.25,
+        "dimensionless_area_displacement": -0.4000000000000004,
+        "v_minus_over_R": -0.035830766077129934,
+        "v_plus_over_R": 0.06473267711042283,
+        "exact_displacement": -0.3878028172335646,
+        "expansion_through_second": -0.38777821414378844,
+        "boundary_scalar_times_R2": 18.289390211623008,
+        "boundary_ricnn_times_R2": 5.438489777135045
+      },
+      {
+        "gap_over_R": 0.125,
+        "dimensionless_area_displacement": -0.4000000000000004,
+        "v_minus_over_R": -0.021417546886498655,
+        "v_plus_over_R": 0.028652925833812123,
+        "exact_displacement": -0.39694609228882943,
+        "expansion_through_second": -0.39694455353594743,
+        "boundary_scalar_times_R2": 18.289390211623008,
+        "boundary_ricnn_times_R2": 5.438489777135045
+      },
+      {
+        "gap_over_R": 0.0625,
+        "dimensionless_area_displacement": -0.4000000000000004,
+        "v_minus_over_R": -0.011599673167743116,
+        "v_plus_over_R": 0.01340913724547407,
+        "exact_displacement": -0.3992362345726095,
+        "expansion_through_second": -0.39923613838398714,
+        "boundary_scalar_times_R2": 18.289390211623008,
+        "boundary_ricnn_times_R2": 5.438489777135045
+      }
+    ],
+    "localized": [
+      {
+        "gap_over_R": 0.5,
+        "dimensionless_area_displacement": -0.39999999999999925,
+        "v_minus_over_R": -0.047099852577864,
+        "v_plus_over_R": 0.15209050462418236,
+        "exact_displacement": -0.3458853883809335,
+        "expansion_through_second": -0.34516318437398563,
+        "boundary_scalar_times_R2": 12.91390220292276,
+        "boundary_ricnn_times_R2": 3.059827161130181
+      },
+      {
+        "gap_over_R": 0.25,
+        "dimensionless_area_displacement": -0.39999999999999925,
+        "v_minus_over_R": -0.03671289621216361,
+        "v_plus_over_R": 0.06317947341974613,
+        "exact_displacement": -0.38633618992384766,
+        "expansion_through_second": -0.3862907960934958,
+        "boundary_scalar_times_R2": 12.91390220292276,
+        "boundary_ricnn_times_R2": 3.059827161130181
+      },
+      {
+        "gap_over_R": 0.125,
+        "dimensionless_area_displacement": -0.39999999999999925,
+        "v_minus_over_R": -0.021677966021094265,
+        "v_plus_over_R": 0.02830837719707753,
+        "exact_displacement": -0.3965755401573827,
+        "expansion_through_second": -0.3965726990233734,
+        "boundary_scalar_times_R2": 12.91390220292276,
+        "boundary_ricnn_times_R2": 3.059827161130181
+      },
+      {
+        "gap_over_R": 0.0625,
+        "dimensionless_area_displacement": -0.39999999999999925,
+        "v_minus_over_R": -0.011669910994415186,
+        "v_plus_over_R": 0.013328375547209444,
+        "exact_displacement": -0.3991433523895969,
+        "expansion_through_second": -0.39914317475584277,
+        "boundary_scalar_times_R2": 12.91390220292276,
+        "boundary_ricnn_times_R2": 3.059827161130181
+      }
+    ]
+  }
+}

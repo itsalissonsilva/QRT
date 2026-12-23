@@ -1,0 +1,200 @@
+{
+  "pure_exchange": {
+    "dimensions": [
+      3,
+      2,
+      3
+    ],
+    "excited_level_degeneracy": 2,
+    "gap": 1.0,
+    "beta": 0.6931471805599453,
+    "differences": {
+      "matter": -0.69314718050828,
+      "half_excess": 0.6931471804971777,
+      "functional": -2.2204460492503128e-11
+    },
+    "samples": [
+      {
+        "matter": 1.0662180701235857,
+        "outer": 0.674837731665423,
+        "complete": 8.41690900262138e-16,
+        "half_excess": 0.6748377316654226,
+        "loss": 8.881784197001252e-16,
+        "functional": 1.7410558017890083,
+        "angle": -0.3,
+        "matter_energy": 0.7823212366975176,
+        "outer_energy": 0.2176787633024823,
+        "delta_functional": -0.3383857398908243,
+        "relative_entropy_sum": 0.33838573989082665
+      },
+      {
+        "matter": 1.0887076484485785,
+        "outer": 0.9510005619442506,
+        "complete": 2.1081116464942828e-15,
+        "half_excess": 0.9510005619442496,
+        "loss": 2.1094237467877974e-15,
+        "functional": 2.039708210392828,
+        "angle": -0.1,
+        "matter_energy": 0.5993346653975307,
+        "outer_energy": 0.4006653346024693,
+        "delta_functional": -0.039733331287004514,
+        "relative_entropy_sum": 0.0397333312870064
+      },
+      {
+        "matter": 1.0527802312952215,
+        "outer": 1.0250617370512864,
+        "complete": 6.888856611134234e-15,
+        "half_excess": 1.025061737051283,
+        "loss": 6.8833827526759706e-15,
+        "functional": 2.0778419683465046,
+        "angle": -0.02,
+        "matter_energy": 0.5199946670933171,
+        "outer_energy": 0.4800053329066829,
+        "delta_functional": -0.0015995733333280526,
+        "relative_entropy_sum": 0.0015995733333280526
+      },
+      {
+        "matter": 1.0397207708399179,
+        "outer": 1.0397207708399179,
+        "complete": 5.9110195982279135e-15,
+        "half_excess": 1.039720770839915,
+        "loss": 5.995204332975845e-15,
+        "functional": 2.0794415416798326,
+        "angle": 0.0,
+        "matter_energy": 0.5,
+        "outer_energy": 0.5,
+        "delta_functional": 0.0,
+        "relative_entropy_sum": 0.0
+      },
+      {
+        "matter": 1.0250617370512864,
+        "outer": 1.0527802312952215,
+        "complete": 3.4275429303553277e-15,
+        "half_excess": 1.0527802312952197,
+        "loss": 3.3306690738754696e-15,
+        "functional": 2.0778419683465064,
+        "angle": 0.02,
+        "matter_energy": 0.4800053329066829,
+        "outer_energy": 0.5199946670933171,
+        "delta_functional": -0.0015995733333262763,
+        "relative_entropy_sum": 0.0015995733333280526
+      },
+      {
+        "matter": 0.9510005619442506,
+        "outer": 1.0887076484485785,
+        "complete": 2.4801895894739314e-15,
+        "half_excess": 1.0887076484485771,
+        "loss": 2.4424906541753444e-15,
+        "functional": 2.0397082103928277,
+        "angle": 0.1,
+        "matter_energy": 0.4006653346024693,
+        "outer_energy": 0.5993346653975307,
+        "delta_functional": -0.03973333128700496,
+        "relative_entropy_sum": 0.0397333312870064
+      },
+      {
+        "matter": 0.674837731665423,
+        "outer": 1.0662180701235857,
+        "complete": 6.13024680760512e-15,
+        "half_excess": 1.0662180701235826,
+        "loss": 6.217248937900877e-15,
+        "functional": 1.7410558017890057,
+        "angle": 0.3,
+        "matter_energy": 0.2176787633024823,
+        "outer_energy": 0.7823212366975176,
+        "delta_functional": -0.338385739890827,
+        "relative_entropy_sum": 0.33838573989082665
+      }
+    ]
+  },
+  "thermal_dimer": {
+    "dimensions": [
+      2,
+      2,
+      2
+    ],
+    "beta": 2.0,
+    "gap": 1.0,
+    "singlet_population": 0.7112345942275804,
+    "dimer_partial_transpose_minimum": -0.21123459422758062,
+    "global_minimum_eigenvalue": 0.011473893382330144,
+    "differences": {
+      "matter": 2.0000000000575113,
+      "outer": 1.1102230246251565e-10,
+      "complete": -1.1102230246251565e-10,
+      "half_excess": 1.000000000139778,
+      "loss": -2.0000000000575113,
+      "functional": 3.0000000001972893
+    },
+    "samples": [
+      {
+        "matter": 0.34484560153118593,
+        "outer": 0.6931471805599453,
+        "complete": 1.2828091501468244,
+        "half_excess": 0.22416540625212622,
+        "loss": 0.9379635486156381,
+        "functional": 0.5690110077833122,
+        "t": -0.01,
+        "total_energy": 0.40796832779455305,
+        "matter_energy": 0.10920292202213348
+      },
+      {
+        "matter": 0.36332908132743236,
+        "outer": 0.6931471805599453,
+        "complete": 1.2836097364169143,
+        "half_excess": 0.2330068530152043,
+        "loss": 0.920280655089482,
+        "functional": 0.5963359343426367,
+        "t": -0.001,
+        "total_energy": 0.407968327794553,
+        "matter_energy": 0.11820292202213349
+      },
+      {
+        "matter": 0.3653338550872394,
+        "outer": 0.6931471805599453,
+        "complete": 1.2836176205452094,
+        "half_excess": 0.23400529783096036,
+        "loss": 0.9182837654579701,
+        "functional": 0.5993391529181997,
+        "t": 0.0,
+        "total_energy": 0.407968327794553,
+        "matter_energy": 0.11920292202213349
+      },
+      {
+        "matter": 0.36732910435701926,
+        "outer": 0.6931471805599452,
+        "complete": 1.2836097776406001,
+        "half_excess": 0.23500684391815474,
+        "loss": 0.9162806732835809,
+        "functional": 0.602335948275174,
+        "t": 0.001,
+        "total_energy": 0.4079683277945531,
+        "matter_energy": 0.1202029220221335
+      },
+      {
+        "matter": 0.3848686803014243,
+        "outer": 0.6931471805599452,
+        "complete": 1.2828505643754795,
+        "half_excess": 0.24415623852291768,
+        "loss": 0.897981884074055,
+        "functional": 0.629024918824342,
+        "t": 0.01,
+        "total_energy": 0.4079683277945531,
+        "matter_energy": 0.1292029220221335
+      }
+    ]
+  },
+  "relative_entropy_identity": {
+    "local_losses": [
+      0.02320843037462561,
+      0.020660143607247106
+    ],
+    "joint_loss": 0.955209167557034,
+    "matter_relative": 0.002347384551571574,
+    "delta_functional": 0.008892828683282283,
+    "linear_term": -0.44443008355272623,
+    "measured_remainder": 0.4533229122360085,
+    "identity_remainder": 0.45332291223600907,
+    "sufficient_channel_half_excess": -1.1102230246251565e-16
+  }
+}

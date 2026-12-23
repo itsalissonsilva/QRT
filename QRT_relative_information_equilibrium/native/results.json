@@ -1,0 +1,270 @@
+{
+  "native": [
+    {
+      "period": 16,
+      "beta": 2.0,
+      "radius": 2.6,
+      "gap": 1.0,
+      "central_stations": 15,
+      "shell_stations": [
+        14,
+        38
+      ],
+      "matter_ball_entropy": 10.39720770839918,
+      "matter_entropy_slope": 0,
+      "proper_volume": 73.62217663932562,
+      "proper_volume_slope": 0,
+      "area_slope": 0,
+      "energy_slope_per_station": -9.71445146547012e-17,
+      "number_slope_per_station": 0.0,
+      "selected_conserved_charge_slope_per_station": 1.3124999999999982,
+      "global_entropy_slope_per_station": -1.942890293094024e-16,
+      "flavor_polarization": -0.01518074818536615,
+      "max_two_station_tangent": 2.8055822938961214e-17,
+      "gains_by_angle_and_direction": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "dS_inner_outer_union": [
+        -0.054837039961779604,
+        -0.05997996296855718,
+        -0.29246836070589666
+      ],
+      "relational_functional_slope": 0.08882567888777994,
+      "finite_differences": [
+        {
+          "step": 0.004,
+          "E_minus": 2.399192932269358,
+          "E_zero": 2.3993263283056834,
+          "E_plus": 2.3999035067794807,
+          "central_slope": 0.08882181376534959,
+          "global_entropy_loss_per_site_plus": 8.667280769847352e-05
+        },
+        {
+          "step": 0.002,
+          "E_minus": 2.399204151230606,
+          "E_zero": 2.3993263283056834,
+          "E_plus": 2.3995594500812345,
+          "central_slope": 0.08882471265714287,
+          "global_entropy_loss_per_site_plus": 2.16738909002423e-05
+        }
+      ]
+    },
+    {
+      "period": 24,
+      "beta": 2.0,
+      "radius": 2.6,
+      "gap": 1.0,
+      "central_stations": 15,
+      "shell_stations": [
+        14,
+        38
+      ],
+      "matter_ball_entropy": 10.39720770839918,
+      "matter_entropy_slope": 0,
+      "proper_volume": 73.62217663932562,
+      "proper_volume_slope": 0,
+      "area_slope": 0,
+      "energy_slope_per_station": -1.5625361087317018e-16,
+      "number_slope_per_station": 0.0,
+      "selected_conserved_charge_slope_per_station": 1.312499999999999,
+      "global_entropy_slope_per_station": -3.1250722174634037e-16,
+      "flavor_polarization": -0.015180748185366808,
+      "max_two_station_tangent": 3.0542686994601084e-17,
+      "gains_by_angle_and_direction": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "dS_inner_outer_union": [
+        -0.054836949776139524,
+        -0.05998030279969896,
+        -0.29246939447668474
+      ],
+      "relational_functional_slope": 0.08882607095042314,
+      "finite_differences": [
+        {
+          "step": 0.004,
+          "E_minus": 2.399192909851223,
+          "E_zero": 2.3993263074197344,
+          "E_plus": 2.3999034874976672,
+          "central_slope": 0.08882220580552769,
+          "global_entropy_loss_per_site_plus": 8.665031122595329e-05
+        },
+        {
+          "step": 0.002,
+          "E_minus": 2.399204129569519,
+          "E_zero": 2.3993263074197344,
+          "E_plus": 2.3995594299883862,
+          "central_slope": 0.08882510471686089,
+          "global_entropy_loss_per_site_plus": 2.1671108141708407e-05
+        }
+      ]
+    },
+    {
+      "period": 24,
+      "beta": 3.0,
+      "radius": 2.6,
+      "gap": 1.0,
+      "central_stations": 15,
+      "shell_stations": [
+        14,
+        38
+      ],
+      "matter_ball_entropy": 10.39720770839918,
+      "matter_entropy_slope": 0,
+      "proper_volume": 73.62217663932562,
+      "proper_volume_slope": 0,
+      "area_slope": 0,
+      "energy_slope_per_station": -1.5625361087317018e-16,
+      "number_slope_per_station": 0.0,
+      "selected_conserved_charge_slope_per_station": 1.312499999999999,
+      "global_entropy_slope_per_station": -4.6876083261951055e-16,
+      "flavor_polarization": -0.015180555792517795,
+      "max_two_station_tangent": 3.0542686994601084e-17,
+      "gains_by_angle_and_direction": [
+        [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ]
+      ],
+      "dS_inner_outer_union": [
+        -0.13833865376457471,
+        -0.13341643197972586,
+        -0.7435853864138312
+      ],
+      "relational_functional_slope": 0.23591515033476532,
+      "finite_differences": [
+        {
+          "step": 0.004,
+          "E_minus": 4.086173196065857,
+          "E_zero": 4.086784563173616,
+          "E_plus": 4.088060513562269,
+          "central_slope": 0.2359146870514195,
+          "global_entropy_loss_per_site_plus": 0.0001848412631451984
+        },
+        {
+          "step": 0.002,
+          "E_minus": 4.086395803553913,
+          "E_zero": 4.086784563173616,
+          "E_plus": 4.087339463692018,
+          "central_slope": 0.2359150345263572,
+          "global_entropy_loss_per_site_plus": 4.627782847000651e-05
+        }
+      ]
+    }
+  ],
+  "exact_high_temperature": {
+    "scaled_inner_outer_union_weights": [
+      -14144,
+      -17408,
+      -73984
+    ],
+    "coefficient_numerator": 221,
+    "coefficient_denominator": 16384,
+    "coefficient": 0.01348876953125,
+    "direct_high_temperature_checks": [
+      {
+        "beta": 0.2,
+        "numeric_slope_over_beta_cubed": 0.013462880509075263
+      },
+      {
+        "beta": 0.1,
+        "numeric_slope_over_beta_cubed": 0.013482293431383779
+      },
+      {
+        "beta": 0.05,
+        "numeric_slope_over_beta_cubed": 0.01348715026884897
+      }
+    ]
+  },
+  "curved": [
+    {
+      "cells_per_gap": 8,
+      "step": 0.0125,
+      "R_over_gap": 4,
+      "scaled_planar_eta": 0.006316313018003639,
+      "measured_E_slope_per_angle": 0.0020608727528993154,
+      "eta_area_slope_per_angle": 0.002229024455404753,
+      "residual_slope": -0.00016815170250543757,
+      "conditional_matter_slope": 0.0,
+      "ratio": 0.9245626479791564,
+      "dimless_area_slope": 0.022056226166389272,
+      "dimless_area_from_lapse": 0.02205622616638938,
+      "relative_proper_volume_slope": 3.720168704340887e-18
+    },
+    {
+      "cells_per_gap": 12,
+      "step": 0.0125,
+      "R_over_gap": 4,
+      "scaled_planar_eta": 0.006351229836712634,
+      "measured_E_slope_per_angle": 0.002073299643696737,
+      "eta_area_slope_per_angle": 0.0022413465874120556,
+      "residual_slope": -0.00016804694371531839,
+      "conditional_matter_slope": 0.0,
+      "ratio": 0.9250241151194061,
+      "dimless_area_slope": 0.022056226166389272,
+      "dimless_area_from_lapse": 0.02205622616638938,
+      "relative_proper_volume_slope": 3.720168704340887e-18
+    },
+    {
+      "cells_per_gap": 12,
+      "step": 0.00625,
+      "R_over_gap": 4,
+      "scaled_planar_eta": 0.006351229836712634,
+      "measured_E_slope_per_angle": 0.0020732776493372026,
+      "eta_area_slope_per_angle": 0.002241346587412024,
+      "residual_slope": -0.00016806893807482133,
+      "conditional_matter_slope": 0.0,
+      "ratio": 0.9250143021080544,
+      "dimless_area_slope": 0.022056226166388963,
+      "dimless_area_from_lapse": 0.02205622616638938,
+      "relative_proper_volume_slope": 3.720168704340887e-18
+    }
+  ]
+}
