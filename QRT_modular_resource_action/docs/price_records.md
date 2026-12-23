@@ -1,0 +1,17 @@
+# When do initial prices determine later prices?
+
+Suppose a material instrument has mutually orthogonal joint record projectors $P_z$ that sum to the identity. Its calibrated edge price is the observable $Q=\sum_z q_z P_z$. The joint distribution $\mathrm{Tr}(\rho P_z)$ contains every classical statistic of the instrument, including correlations between measured edges. Let $\mathcal D$ denote the real span of the $P_z$. Under the modular generator of a fixed faithful reference, the later mean is $\mathrm{Tr}[\rho Q(s)]$ with $Q(s)=e^{isK}Qe^{-isK}$.
+
+**Criterion.** On the full finite-dimensional state space the initial joint record distribution determines the later mean for every preparation if and only if $Q(s)\in\mathcal D$. For the full later distribution, apply the same criterion to every spectral projector of $Q(s)$. This concerns physical *record observables*. A tensor spectral point is a function on resource classes and has no commutator with $K$ until a physical observable or a lift on preparations has been specified.
+
+If $Q(s)=\sum_z b_z P_z$, the later mean is the sum of the known initial probabilities weighted by $b_z$. Conversely, orthogonally project $Q(s)$ onto $\mathcal D$ in the trace inner product and call the residual $A$. It is Hermitian and traceless because the identity is in $\mathcal D$. For sufficiently small $\epsilon>0$, $\rho_\pm=I/d\pm\epsilon A$ are states with identical probabilities for every record. Their later means differ by $2\epsilon\,\mathrm{Tr}(A^2)$, strictly positive whenever the residual is nonzero. One may centre the perturbation around any faithful reference. Further fixed expectation constraints can be included by adjoining their operators to the real span before taking the residual. For a sector or restricted algebra the witness must itself be admissible there. [Physical, equal-energy witness in the tetrahedral model](microscopic.md)
+
+This test has an instructive consequence. If a continuous unitary group preserves the **whole finite sharp record algebra** at every time, its action there is trivial. Conjugation permutes its finitely many minimal record projectors. A continuous path of such permutations starting at the identity fixes each projector. A nontrivial autonomous continuous transformation of a spatial quantity must therefore use more information, a different accessible algebra, or a limiting family. A reduced stochastic description for a restricted set of preparations can still exist.
+
+There is a constructive test for the missing information. Define $\mathcal LQ=i[K,Q]$. Measuring $\langle Q\rangle$ and $\langle\mathcal LQ\rangle$ gives the initial value and slope of the price on any preparation. The smallest linear space of Hermitian observables that contains $Q$ and is invariant under $\mathcal L$ is
+
+$$
+\mathcal V_Q=\operatorname{span}_{\mathbb R}\{Q,\mathcal LQ,\mathcal L^2Q,\ldots\}.
+$$
+
+It is finite-dimensional here. One can compare its first observables to a small set of independently accessible matter or controller measurements and bound the resulting error on held-out preparations. In the tetrahedral global Gibbs system the exact first derivative is proportional to $Y_0+Y_1$, a directly specified controller coherence. A classical readout of both endpoint prices measures only $Z$. This identifies the physical information discarded by the original record. Regional evolution and its agreement on an overlapping cell require separate tests. [Measured slopes and overlap test](microscopic.md)

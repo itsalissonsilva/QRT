@@ -1,0 +1,800 @@
+{
+  "runs": [
+    {
+      "sites": 48,
+      "occupation_cutoff": 1e-12,
+      "probes": [
+        {
+          "direction": 1,
+          "center_fraction": 0.4,
+          "width_fraction": 0.09,
+          "clipped_packet_weight": 0.0024520859092356313,
+          "readings": [
+            {
+              "s": -0.12,
+              "delta_mean_log_odds": -0.7481137536163092,
+              "predicted": -0.7539822368615503,
+              "odds_scale": 0.4732583932939827,
+              "success": 0.0010513902896184782,
+              "attempts_per_Bell": 951.1215862216814,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.08,
+              "delta_mean_log_odds": -0.4991691573832686,
+              "predicted": -0.5026548245743669,
+              "odds_scale": 0.6070348006349577,
+              "success": 0.005897537792805411,
+              "attempts_per_Bell": 169.56228770927606,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.04,
+              "delta_mean_log_odds": -0.24973368687673525,
+              "predicted": -0.25132741228718347,
+              "odds_scale": 0.7790082155601167,
+              "success": 0.03445445617600153,
+              "attempts_per_Bell": 29.023821908311746,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.0,
+              "delta_mean_log_odds": -5.773159728050814e-15,
+              "predicted": 0.0,
+              "odds_scale": 0.9999999999999942,
+              "success": 0.1327255100596989,
+              "attempts_per_Bell": 7.534346634269537,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.04,
+              "delta_mean_log_odds": 0.24988976584265085,
+              "predicted": 0.25132741228718347,
+              "odds_scale": 1.2838838810290933,
+              "success": 0.3345041772903946,
+              "attempts_per_Bell": 2.9894992884703666,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.08,
+              "delta_mean_log_odds": 0.4998196491012781,
+              "predicted": 0.5026548245743669,
+              "odds_scale": 1.6484239491491257,
+              "success": 0.594861113567196,
+              "attempts_per_Bell": 1.6810646673528766,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.12,
+              "delta_mean_log_odds": 0.7496806067285379,
+              "predicted": 0.7539822368615503,
+              "odds_scale": 2.1163239690199567,
+              "success": 0.8125860739784043,
+              "attempts_per_Bell": 1.230638860329,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            }
+          ]
+        },
+        {
+          "direction": -1,
+          "center_fraction": 0.55,
+          "width_fraction": 0.1,
+          "clipped_packet_weight": 0.0012010840620289098,
+          "readings": [
+            {
+              "s": -0.12,
+              "delta_mean_log_odds": 0.7500200993380741,
+              "predicted": 0.7539822368615503,
+              "odds_scale": 2.1170425673393307,
+              "success": 0.9898593830709089,
+              "attempts_per_Bell": 1.0102445025046196,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.08,
+              "delta_mean_log_odds": 0.5002703746274813,
+              "predicted": 0.5026548245743669,
+              "odds_scale": 1.6491671033677189,
+              "success": 0.959510832092989,
+              "attempts_per_Bell": 1.042197718413133,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.04,
+              "delta_mean_log_odds": 0.25021902138961266,
+              "predicted": 0.25132741228718347,
+              "odds_scale": 1.2843066765186375,
+              "success": 0.8699732827183615,
+              "attempts_per_Bell": 1.1494605867381933,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.0,
+              "delta_mean_log_odds": 5.689893001203927e-15,
+              "predicted": -0.0,
+              "odds_scale": 1.0000000000000058,
+              "success": 0.6917809258838681,
+              "attempts_per_Bell": 1.4455443372080974,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.04,
+              "delta_mean_log_odds": -0.25028119597334636,
+              "predicted": -0.25132741228718347,
+              "odds_scale": 0.778581818214627,
+              "success": 0.45263338947074794,
+              "attempts_per_Bell": 2.2092934884217734,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.08,
+              "delta_mean_log_odds": -0.500529595858465,
+              "predicted": -0.5026548245743669,
+              "odds_scale": 0.606209528629569,
+              "success": 0.2335421806464135,
+              "attempts_per_Bell": 4.28188174501126,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.12,
+              "delta_mean_log_odds": -0.750644915268589,
+              "predicted": -0.7539822368615503,
+              "odds_scale": 0.4720620145500011,
+              "success": 0.09495387637690031,
+              "attempts_per_Bell": 10.531428922719291,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "s": -0.12,
+          "odds_product_ratio": 1.00190816395398,
+          "yield_product_ratio": 0.011334816132001463
+        },
+        {
+          "s": -0.08,
+          "odds_product_ratio": 1.0011018238065539,
+          "yield_product_ratio": 0.061630774904161724
+        },
+        {
+          "s": -0.04,
+          "odds_product_ratio": 1.0004854523067277,
+          "yield_product_ratio": 0.3264587614623213
+        },
+        {
+          "s": 0.0,
+          "odds_product_ratio": 1.0,
+          "yield_product_ratio": 1.0
+        },
+        {
+          "s": 0.04,
+          "odds_product_ratio": 0.9996086464680833,
+          "yield_product_ratio": 1.6490170528750798
+        },
+        {
+          "s": 0.08,
+          "odds_product_ratio": 0.9992903051953841,
+          "yield_product_ratio": 1.5130661816271613
+        },
+        {
+          "s": 0.12,
+          "odds_product_ratio": 0.9990361562560148,
+          "yield_product_ratio": 0.8403478395383828
+        }
+      ]
+    },
+    {
+      "sites": 96,
+      "occupation_cutoff": 1e-12,
+      "probes": [
+        {
+          "direction": 1,
+          "center_fraction": 0.4,
+          "width_fraction": 0.09,
+          "clipped_packet_weight": 0.0024382582512502944,
+          "readings": [
+            {
+              "s": -0.12,
+              "delta_mean_log_odds": -0.7514329037827334,
+              "predicted": -0.7539822368615503,
+              "odds_scale": 0.47169018162384935,
+              "success": 0.0011235074247853349,
+              "attempts_per_Bell": 890.0697742972789,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.08,
+              "delta_mean_log_odds": -0.5010646364308093,
+              "predicted": -0.5026548245743669,
+              "odds_scale": 0.6058852686902577,
+              "success": 0.005983008916987932,
+              "attempts_per_Bell": 167.13998155019246,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.04,
+              "delta_mean_log_odds": -0.25057032315912187,
+              "predicted": -0.25132741228718347,
+              "odds_scale": 0.778356741584085,
+              "success": 0.03458627270967894,
+              "attempts_per_Bell": 28.91320520121125,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.0,
+              "delta_mean_log_odds": 3.3306690738754696e-15,
+              "predicted": 0.0,
+              "odds_scale": 1.0000000000000033,
+              "success": 0.13312729221826775,
+              "attempts_per_Bell": 7.511607750276016,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.04,
+              "delta_mean_log_odds": 0.25060976859899364,
+              "predicted": 0.25132741228718347,
+              "odds_scale": 1.2848086138273915,
+              "success": 0.3354698146441303,
+              "attempts_per_Bell": 2.9808941262295385,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.08,
+              "delta_mean_log_odds": 0.5012292642111991,
+              "predicted": 0.5026548245743669,
+              "odds_scale": 1.6507492309465495,
+              "success": 0.5962250013516803,
+              "attempts_per_Bell": 1.6772191668127567,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.12,
+              "delta_mean_log_odds": 0.7518304869668924,
+              "predicted": 0.7539822368615503,
+              "odds_scale": 2.120878706414539,
+              "success": 0.8136720456207773,
+              "attempts_per_Bell": 1.2289963817511598,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            }
+          ]
+        },
+        {
+          "direction": -1,
+          "center_fraction": 0.55,
+          "width_fraction": 0.1,
+          "clipped_packet_weight": 0.0011875134069700766,
+          "readings": [
+            {
+              "s": -0.12,
+              "delta_mean_log_odds": 0.7524783380235969,
+              "predicted": 0.7539822368615503,
+              "odds_scale": 2.122253165099815,
+              "success": 0.9897420971047096,
+              "attempts_per_Bell": 1.0103642180375048,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.08,
+              "delta_mean_log_odds": 0.501717696139949,
+              "predicted": 0.5026548245743669,
+              "odds_scale": 1.651555706515479,
+              "success": 0.959463154060795,
+              "attempts_per_Bell": 1.0422495077248548,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.04,
+              "delta_mean_log_odds": 0.25088012115944675,
+              "predicted": 0.25132741228718347,
+              "odds_scale": 1.28515601208372,
+              "success": 0.8699497264226943,
+              "attempts_per_Bell": 1.1494917115637053,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.0,
+              "delta_mean_log_odds": -1.942890293094024e-15,
+              "predicted": -0.0,
+              "odds_scale": 0.999999999999998,
+              "success": 0.6915410920390135,
+              "attempts_per_Bell": 1.4460456674403734,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.04,
+              "delta_mean_log_odds": -0.25089577152738773,
+              "predicted": -0.25132741228718347,
+              "odds_scale": 0.7781034678686019,
+              "success": 0.45205674798360707,
+              "attempts_per_Bell": 2.2121116529296074,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.08,
+              "delta_mean_log_odds": -0.5017830224308277,
+              "predicted": -0.5026548245743669,
+              "odds_scale": 0.6054501655003456,
+              "success": 0.23291020433744555,
+              "attempts_per_Bell": 4.293500161766968,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.12,
+              "delta_mean_log_odds": -0.7526361440898166,
+              "predicted": -0.7539822368615503,
+              "odds_scale": 0.47112296630146744,
+              "success": 0.09465020450526358,
+              "attempts_per_Bell": 10.565217531509814,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "s": -0.12,
+          "odds_product_ratio": 1.0010459808977208,
+          "yield_product_ratio": 0.012078497102812336
+        },
+        {
+          "s": -0.08,
+          "odds_product_ratio": 1.0006532729990594,
+          "yield_product_ratio": 0.06235379077586542
+        },
+        {
+          "s": -0.04,
+          "odds_product_ratio": 1.0003098459926811,
+          "yield_product_ratio": 0.3268231619237679
+        },
+        {
+          "s": 0.0,
+          "odds_product_ratio": 1.0000000000000013,
+          "yield_product_ratio": 1.0
+        },
+        {
+          "s": 0.04,
+          "odds_product_ratio": 0.9997140379665447,
+          "yield_product_ratio": 1.6472568232433165
+        },
+        {
+          "s": 0.08,
+          "odds_product_ratio": 0.9994463950761565,
+          "yield_product_ratio": 1.5083898785948069
+        },
+        {
+          "s": 0.12,
+          "odds_product_ratio": 0.9991946673316368,
+          "yield_product_ratio": 0.8365383632930241
+        }
+      ]
+    },
+    {
+      "sites": 192,
+      "occupation_cutoff": 1e-12,
+      "probes": [
+        {
+          "direction": 1,
+          "center_fraction": 0.4,
+          "width_fraction": 0.09,
+          "clipped_packet_weight": 0.0023079512470638203,
+          "readings": [
+            {
+              "s": -0.12,
+              "delta_mean_log_odds": -0.752255786262664,
+              "predicted": -0.7539822368615503,
+              "odds_scale": 0.4713021956927417,
+              "success": 0.001140739684311796,
+              "attempts_per_Bell": 876.6241884565419,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.08,
+              "delta_mean_log_odds": -0.501531844220565,
+              "predicted": -0.5026548245743669,
+              "odds_scale": 0.6056022604899933,
+              "success": 0.0060013859015171644,
+              "attempts_per_Bell": 166.62817829248368,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.04,
+              "delta_mean_log_odds": -0.25077563641303385,
+              "predicted": -0.25132741228718347,
+              "odds_scale": 0.7781969510328863,
+              "success": 0.03461733965672908,
+              "attempts_per_Bell": 28.887257366283933,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.0,
+              "delta_mean_log_odds": 3.2751579226442118e-15,
+              "predicted": 0.0,
+              "odds_scale": 1.0000000000000033,
+              "success": 0.13322747784903832,
+              "attempts_per_Bell": 7.505959102018821,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.04,
+              "delta_mean_log_odds": 0.25078567930571083,
+              "predicted": 0.25132741228718347,
+              "odds_scale": 1.2850346452987413,
+              "success": 0.3357001419846105,
+              "attempts_per_Bell": 2.978848903929993,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.08,
+              "delta_mean_log_odds": 0.5015737602125719,
+              "predicted": 0.5026548245743669,
+              "odds_scale": 1.6513180054205208,
+              "success": 0.5965457823086218,
+              "attempts_per_Bell": 1.6763172746440642,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.12,
+              "delta_mean_log_odds": 0.7523570296827151,
+              "predicted": 0.7539822368615503,
+              "odds_scale": 2.1219957337040287,
+              "success": 0.8139377944344428,
+              "attempts_per_Bell": 1.2285951172654919,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            }
+          ]
+        },
+        {
+          "direction": -1,
+          "center_fraction": 0.55,
+          "width_fraction": 0.1,
+          "clipped_packet_weight": 0.0011165077664322767,
+          "readings": [
+            {
+              "s": -0.12,
+              "delta_mean_log_odds": 0.7530882968811179,
+              "predicted": 0.7539822368615503,
+              "odds_scale": 2.1235480470879917,
+              "success": 0.9897162813439561,
+              "attempts_per_Bell": 1.0103905723790656,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.08,
+              "delta_mean_log_odds": 0.5020754978652882,
+              "predicted": 0.5026548245743669,
+              "odds_scale": 1.6521467417271676,
+              "success": 0.9594552680063189,
+              "attempts_per_Bell": 1.0422580742903524,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": -0.04,
+              "delta_mean_log_odds": 0.2510431480279303,
+              "predicted": 0.25132741228718347,
+              "odds_scale": 1.285365544123095,
+              "success": 0.8699432301679139,
+              "attempts_per_Bell": 1.1495002953318953,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.0,
+              "delta_mean_log_odds": -1.6653345369377348e-15,
+              "predicted": -0.0,
+              "odds_scale": 0.9999999999999983,
+              "success": 0.6914813295801029,
+              "attempts_per_Bell": 1.4461706444152915,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.04,
+              "delta_mean_log_odds": -0.2510471011852464,
+              "predicted": -0.25132741228718347,
+              "odds_scale": 0.7779857266461249,
+              "success": 0.45192028786898664,
+              "attempts_per_Bell": 2.212779613669178,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.08,
+              "delta_mean_log_odds": -0.5020920016822701,
+              "predicted": -0.5026548245743669,
+              "odds_scale": 0.6052631228590594,
+              "success": 0.2327573685449249,
+              "attempts_per_Bell": 4.296319408710742,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            },
+            {
+              "s": 0.12,
+              "delta_mean_log_odds": -0.7531281770670378,
+              "predicted": -0.7539822368615503,
+              "odds_scale": 0.47089121528496763,
+              "success": 0.09456861850612192,
+              "attempts_per_Bell": 10.574332329231021,
+              "receiver_rank": 3,
+              "successful_Bell_rank": 2
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "s": -0.12,
+          "odds_product_ratio": 1.000832857251604,
+          "yield_product_ratio": 0.012255273284588987
+        },
+        {
+          "s": -0.08,
+          "odds_product_ratio": 1.0005438014511499,
+          "yield_product_ratio": 0.0625031666295227
+        },
+        {
+          "s": -0.04,
+          "odds_product_ratio": 1.0002675473993194,
+          "yield_product_ratio": 0.3268965502181897
+        },
+        {
+          "s": 0.0,
+          "odds_product_ratio": 1.0000000000000016,
+          "yield_product_ratio": 1.0
+        },
+        {
+          "s": 0.04,
+          "odds_product_ratio": 0.9997386122881866,
+          "yield_product_ratio": 1.6467933274854125
+        },
+        {
+          "s": 0.08,
+          "odds_product_ratio": 0.9994818927942175,
+          "yield_product_ratio": 1.507207176931654
+        },
+        {
+          "s": 0.12,
+          "odds_product_ratio": 0.9992291498734066,
+          "yield_product_ratio": 0.835533745965567
+        }
+      ]
+    }
+  ],
+  "cutoff_control": {
+    "sites": 192,
+    "occupation_cutoff": 1e-09,
+    "probes": [
+      {
+        "direction": 1,
+        "center_fraction": 0.4,
+        "width_fraction": 0.09,
+        "clipped_packet_weight": 0.015883849441456148,
+        "readings": [
+          {
+            "s": -0.12,
+            "delta_mean_log_odds": -0.741976148803035,
+            "predicted": -0.7539822368615503,
+            "odds_scale": 0.47617199841867175,
+            "success": 0.0007964651394816739,
+            "attempts_per_Bell": 1255.547732636212,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": -0.08,
+            "delta_mean_log_odds": -0.49468126942763996,
+            "predicted": -0.5026548245743669,
+            "odds_scale": 0.6097652271466794,
+            "success": 0.004318740116210016,
+            "attempts_per_Bell": 231.54901038073274,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": -0.04,
+            "delta_mean_log_odds": -0.247351192722916,
+            "predicted": -0.25132741228718347,
+            "odds_scale": 0.7808664107701087,
+            "success": 0.033965029843499986,
+            "attempts_per_Bell": 29.44204685253276,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.0,
+            "delta_mean_log_odds": 3.2751579226442118e-15,
+            "predicted": 0.0,
+            "odds_scale": 1.0000000000000033,
+            "success": 0.13322747784903832,
+            "attempts_per_Bell": 7.505959102018821,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.04,
+            "delta_mean_log_odds": 0.24736181503997687,
+            "predicted": 0.25132741228718347,
+            "odds_scale": 1.280642384639447,
+            "success": 0.32765512416125103,
+            "attempts_per_Bell": 3.051989504390792,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.08,
+            "delta_mean_log_odds": 0.4947255852249529,
+            "predicted": 0.5026548245743669,
+            "odds_scale": 1.6400481238637623,
+            "success": 0.5788479165154072,
+            "attempts_per_Bell": 1.7275694901346041,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.12,
+            "delta_mean_log_odds": 0.7420830837849355,
+            "predicted": 0.7539822368615503,
+            "odds_scale": 2.1003060743196214,
+            "success": 0.8010885075624765,
+            "attempts_per_Bell": 1.24830151794683,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          }
+        ]
+      },
+      {
+        "direction": -1,
+        "center_fraction": 0.55,
+        "width_fraction": 0.1,
+        "clipped_packet_weight": 0.009579595296261319,
+        "readings": [
+          {
+            "s": -0.12,
+            "delta_mean_log_odds": 0.7466946261807667,
+            "predicted": 0.7539822368615503,
+            "odds_scale": 2.1100140920888486,
+            "success": 0.9922498947380624,
+            "attempts_per_Bell": 1.0078106385327292,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": -0.08,
+            "delta_mean_log_odds": 0.4978147606779626,
+            "predicted": 0.5026548245743669,
+            "odds_scale": 1.645122353827798,
+            "success": 0.96115044198201,
+            "attempts_per_Bell": 1.0404198513792258,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": -0.04,
+            "delta_mean_log_odds": 0.24891331745669482,
+            "predicted": 0.25132741228718347,
+            "odds_scale": 1.2826308465470153,
+            "success": 0.8684519774596663,
+            "attempts_per_Bell": 1.1514741470508578,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.0,
+            "delta_mean_log_odds": -1.6653345369377348e-15,
+            "predicted": -0.0,
+            "odds_scale": 0.9999999999999983,
+            "success": 0.6914813295801029,
+            "attempts_per_Bell": 1.4461706444152915,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.04,
+            "delta_mean_log_odds": -0.2489174931833362,
+            "predicted": -0.25132741228718347,
+            "odds_scale": 0.7796442967001588,
+            "success": 0.45825280964695503,
+            "attempts_per_Bell": 2.182201568541206,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.08,
+            "delta_mean_log_odds": -0.4978321888897217,
+            "predicted": -0.5026548245743669,
+            "odds_scale": 0.6078469298124823,
+            "success": 0.239646938154237,
+            "attempts_per_Bell": 4.172805243004603,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          },
+          {
+            "s": 0.12,
+            "delta_mean_log_odds": -0.7467367111040252,
+            "predicted": -0.7539822368615503,
+            "odds_scale": 0.47391053913406433,
+            "success": 0.09431854635847642,
+            "attempts_per_Bell": 10.60236866034068,
+            "receiver_rank": 3,
+            "successful_Bell_rank": 2
+          }
+        ]
+      }
+    ],
+    "products": [
+      {
+        "s": -0.12,
+        "odds_product_ratio": 1.0047296269215062,
+        "yield_product_ratio": 0.008578543715765123
+      },
+      {
+        "s": -0.08,
+        "odds_product_ratio": 1.003138405765887,
+        "yield_product_ratio": 0.04505823504036204
+      },
+      {
+        "s": -0.04,
+        "odds_product_ratio": 1.0015633454861939,
+        "yield_product_ratio": 0.32018688883657537
+      },
+      {
+        "s": 0.0,
+        "odds_product_ratio": 1.0000000000000016,
+        "yield_product_ratio": 1.0
+      },
+      {
+        "s": 0.04,
+        "odds_product_ratio": 0.9984455312966359,
+        "yield_product_ratio": 1.6298507473825317
+      },
+      {
+        "s": 0.08,
+        "odds_product_ratio": 0.9968982168353097,
+        "yield_product_ratio": 1.5057819760065618
+      },
+      {
+        "s": 0.12,
+        "odds_product_ratio": 0.995357184027362,
+        "yield_product_ratio": 0.820168972240453
+      }
+    ]
+  }
+}

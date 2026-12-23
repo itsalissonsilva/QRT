@@ -1,0 +1,481 @@
+{
+  "scope": "Declared modular dilation benchmark. Each physical task is a specified batch of Bell tensors; its genuine log2 flattening rank equals the pair count. The counting schedule is supplied.",
+  "initial_displacements": [
+    "9/16",
+    "25/16"
+  ],
+  "cases": [
+    {
+      "powers": [
+        "one",
+        "one"
+      ],
+      "four_piece_join_ratio_plus": "1",
+      "four_piece_join_ratio_minus": "1",
+      "boosts": [
+        {
+          "lambda": "1/4",
+          "plus_price_ratio": "1/4",
+          "minus_price_ratio": "4",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 2,
+              "minus_Bell_pairs": 106,
+              "intensive_product": "212/289",
+              "product_error": "10753/73984"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 17,
+              "minus_Bell_pairs": 793,
+              "intensive_product": "13481/16129",
+              "product_error": "177889/4129024"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 140,
+              "minus_Bell_pairs": 6250,
+              "intensive_product": "7/8",
+              "product_error": "1/256"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 576,
+              "minus_Bell_pairs": 25600,
+              "intensive_product": "225/256",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "1",
+          "plus_price_ratio": "1",
+          "minus_price_ratio": "1",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 9,
+              "minus_Bell_pairs": 26,
+              "intensive_product": "234/289",
+              "product_error": "5121/73984"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 71,
+              "minus_Bell_pairs": 198,
+              "intensive_product": "14058/16129",
+              "product_error": "30177/4129024"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 562,
+              "minus_Bell_pairs": 1562,
+              "intensive_product": "219461/250000",
+              "product_error": "4249/4000000"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 2304,
+              "minus_Bell_pairs": 6400,
+              "intensive_product": "225/256",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "4",
+          "plus_price_ratio": "4",
+          "minus_price_ratio": "1/4",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 38,
+              "minus_Bell_pairs": 6,
+              "intensive_product": "228/289",
+              "product_error": "6657/73984"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 285,
+              "minus_Bell_pairs": 49,
+              "intensive_product": "13965/16129",
+              "product_error": "53985/4129024"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 2250,
+              "minus_Bell_pairs": 390,
+              "intensive_product": "351/400",
+              "product_error": "9/6400"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 9216,
+              "minus_Bell_pairs": 1600,
+              "intensive_product": "225/256",
+              "product_error": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "powers": [
+        "two",
+        "two"
+      ],
+      "four_piece_join_ratio_plus": "4",
+      "four_piece_join_ratio_minus": "4",
+      "boosts": [
+        {
+          "lambda": "1/4",
+          "plus_price_ratio": "1/16",
+          "minus_price_ratio": "16",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 0,
+              "minus_Bell_pairs": 664,
+              "intensive_product": "0",
+              "product_error": "50625/65536"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 2,
+              "minus_Bell_pairs": 4960,
+              "intensive_product": "9920/16129",
+              "product_error": "166413505/1057030144"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 19,
+              "minus_Bell_pairs": 39062,
+              "intensive_product": "371089/500000",
+              "product_error": "31025353/1024000000"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 81,
+              "minus_Bell_pairs": 160000,
+              "intensive_product": "50625/65536",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "1",
+          "plus_price_ratio": "1",
+          "minus_price_ratio": "1",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 5,
+              "minus_Bell_pairs": 41,
+              "intensive_product": "205/289",
+              "product_error": "1195745/18939904"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 40,
+              "minus_Bell_pairs": 310,
+              "intensive_product": "12400/16129",
+              "product_error": "3884225/1057030144"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 316,
+              "minus_Bell_pairs": 2441,
+              "intensive_product": "192839/250000",
+              "product_error": "1147081/1024000000"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 1296,
+              "minus_Bell_pairs": 10000,
+              "intensive_product": "50625/65536",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "4",
+          "plus_price_ratio": "16",
+          "minus_price_ratio": "1/16",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 86,
+              "minus_Bell_pairs": 2,
+              "intensive_product": "172/289",
+              "product_error": "3358433/18939904"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 642,
+              "minus_Bell_pairs": 19,
+              "intensive_product": "12198/16129",
+              "product_error": "17122497/1057030144"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 5062,
+              "minus_Bell_pairs": 152,
+              "intensive_product": "48089/62500",
+              "product_error": "3125449/1024000000"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 20736,
+              "minus_Bell_pairs": 625,
+              "intensive_product": "50625/65536",
+              "product_error": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "powers": [
+        "half",
+        "half"
+      ],
+      "four_piece_join_ratio_plus": "1/2",
+      "four_piece_join_ratio_minus": "1/2",
+      "boosts": [
+        {
+          "lambda": "1/4",
+          "plus_price_ratio": "1/2",
+          "minus_price_ratio": "2",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 6,
+              "minus_Bell_pairs": 42,
+              "intensive_product": "252/289",
+              "product_error": "303/4624"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 47,
+              "minus_Bell_pairs": 317,
+              "intensive_product": "14899/16129",
+              "product_error": "3551/258064"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 375,
+              "minus_Bell_pairs": 2500,
+              "intensive_product": "15/16",
+              "product_error": "0"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 1536,
+              "minus_Bell_pairs": 10240,
+              "intensive_product": "15/16",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "1",
+          "plus_price_ratio": "1",
+          "minus_price_ratio": "1",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 12,
+              "minus_Bell_pairs": 21,
+              "intensive_product": "252/289",
+              "product_error": "303/4624"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 95,
+              "minus_Bell_pairs": 158,
+              "intensive_product": "15010/16129",
+              "product_error": "1775/258064"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 750,
+              "minus_Bell_pairs": 1250,
+              "intensive_product": "15/16",
+              "product_error": "0"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 3072,
+              "minus_Bell_pairs": 5120,
+              "intensive_product": "15/16",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "4",
+          "plus_price_ratio": "2",
+          "minus_price_ratio": "1/2",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 25,
+              "minus_Bell_pairs": 10,
+              "intensive_product": "250/289",
+              "product_error": "335/4624"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 190,
+              "minus_Bell_pairs": 79,
+              "intensive_product": "15010/16129",
+              "product_error": "1775/258064"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 1500,
+              "minus_Bell_pairs": 625,
+              "intensive_product": "15/16",
+              "product_error": "0"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 6144,
+              "minus_Bell_pairs": 2560,
+              "intensive_product": "15/16",
+              "product_error": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "powers": [
+        "one",
+        "two"
+      ],
+      "four_piece_join_ratio_plus": "1",
+      "four_piece_join_ratio_minus": "4",
+      "boosts": [
+        {
+          "lambda": "1/4",
+          "plus_price_ratio": "1/4",
+          "minus_price_ratio": "16",
+          "product_ratio": "4",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 2,
+              "minus_Bell_pairs": 664,
+              "intensive_product": "1328/289",
+              "product_error": "265753/295936"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 17,
+              "minus_Bell_pairs": 4960,
+              "intensive_product": "84320/16129",
+              "product_error": "4381945/16516096"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 140,
+              "minus_Bell_pairs": 39062,
+              "intensive_product": "136717/25000",
+              "product_error": "78349/3200000"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 576,
+              "minus_Bell_pairs": 160000,
+              "intensive_product": "5625/1024",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "1",
+          "plus_price_ratio": "1",
+          "minus_price_ratio": "1",
+          "product_ratio": "1",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 9,
+              "minus_Bell_pairs": 41,
+              "intensive_product": "369/289",
+              "product_error": "114201/1183744"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 71,
+              "minus_Bell_pairs": 310,
+              "intensive_product": "22010/16129",
+              "product_error": "572665/66064384"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 562,
+              "minus_Bell_pairs": 2441,
+              "intensive_product": "685921/500000",
+              "product_error": "92737/64000000"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 2304,
+              "minus_Bell_pairs": 10000,
+              "intensive_product": "5625/4096",
+              "product_error": "0"
+            }
+          ]
+        },
+        {
+          "lambda": "4",
+          "plus_price_ratio": "4",
+          "minus_price_ratio": "1/16",
+          "product_ratio": "1/4",
+          "finite_batches": [
+            {
+              "N": 17,
+              "plus_Bell_pairs": 38,
+              "minus_Bell_pairs": 2,
+              "intensive_product": "76/289",
+              "product_error": "380441/4734976"
+            },
+            {
+              "N": 127,
+              "plus_Bell_pairs": 285,
+              "minus_Bell_pairs": 19,
+              "intensive_product": "5415/16129",
+              "product_error": "2006265/264257536"
+            },
+            {
+              "N": 1000,
+              "plus_Bell_pairs": 2250,
+              "minus_Bell_pairs": 152,
+              "intensive_product": "171/500",
+              "product_error": "2709/2048000"
+            },
+            {
+              "N": 4096,
+              "plus_Bell_pairs": 9216,
+              "minus_Bell_pairs": 625,
+              "intensive_product": "5625/16384",
+              "product_error": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "model_spec_sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5",
+  "cached_state_sha256": "f588ba8c6c09c564a15efb456b4a977545ebf0fdfa32b2181385e9ab5258a0b9",
+  "edge": [
+    0,
+    1
+  ],
+  "witness_energy": [
+    0.12999999999999998,
+    0.12999999999999998
+  ],
+  "witness_charge": 1,
+  "optimal_or_unrestricted_cost_assumed": false,
+  "regions": {
+    "R0": {
+      "dimension": 176,
+      "branch_eigenvalues": [
+        3.6369144085430674,
+        4.04026818568998,
+        4.443621962836892
+      ],
+      "reference_mean": 4.07120262237523,
+      "max_reference_mean_drift": 3.552713678800501e-15,
+      "modular_slopes": {
+        "plus_Y": -0.02257650477651162,
+        "minus_Y": 0.02257650477651162
+      },
+      "generator_outside_records_over_centered_price": 0.11198637425290481,
+      "generator_outside_controllers_over_centered_price": 0.0005526523841335446,
+      "times": [
+        {
+          "s": -1.0,
+          "equilibrium_mean": 4.071202622375227,
+          "plus_Y_mean": 3.862306800723838,
+          "minus_Y_mean": 3.8173936923171334,
+          "outside_record_algebra_over_centered_price": 0.11159592877360594,
+          "outside_controller_algebra_over_centered_price": 0.0029622447865821707,
+          "operator_change_over_centered_price": 0.11177060443575439
+        },
+        {
+          "s": -0.5,
+          "equilibrium_mean": 4.071202622375234,
+          "plus_Y_mean": 3.850181463230929,
+          "minus_Y_mean": 3.827632827962856,
+          "outside_record_algebra_over_centered_price": 0.055944215632033466,
+          "outside_controller_algebra_over_centered_price": 0.0008044720574467659,
+          "operator_change_over_centered_price": 0.05596613211906471
+        },
+        {
+          "s": -0.25,
+          "equilibrium_mean": 4.071202622375227,
+          "plus_Y_mean": 3.844312752589971,
+          "minus_Y_mean": 3.833027910335029,
+          "outside_record_algebra_over_centered_price": 0.027990466830263783,
+          "outside_controller_algebra_over_centered_price": 0.0002354839215548751,
+          "operator_change_over_centered_price": 0.02799320896849328
+        },
+        {
+          "s": 0.0,
+          "equilibrium_mean": 4.071202622375228,
+          "plus_Y_mean": 3.8385912971165226,
+          "minus_Y_mean": 3.8385912971165226,
+          "outside_record_algebra_over_centered_price": 1.1006506674559861e-13,
+          "outside_controller_algebra_over_centered_price": 1.0320623746229723e-13,
+          "operator_change_over_centered_price": 1.1019083470971625e-13
+        },
+        {
+          "s": 0.125,
+          "equilibrium_mean": 4.071202622375228,
+          "plus_Y_mean": 3.835789209121158,
+          "minus_Y_mean": 3.841432911408086,
+          "outside_record_algebra_over_centered_price": 0.013997530773564517,
+          "outside_controller_algebra_over_centered_price": 8.399933533635494e-05,
+          "operator_change_over_centered_price": 0.01399787362149812
+        },
+        {
+          "s": 0.25,
+          "equilibrium_mean": 4.071202622375227,
+          "plus_Y_mean": 3.833027910335029,
+          "minus_Y_mean": 3.844312752589971,
+          "outside_record_algebra_over_centered_price": 0.027990466830263783,
+          "outside_controller_algebra_over_centered_price": 0.0002354839215548751,
+          "operator_change_over_centered_price": 0.02799320896849328
+        },
+        {
+          "s": 0.5,
+          "equilibrium_mean": 4.071202622375234,
+          "plus_Y_mean": 3.827632827962856,
+          "minus_Y_mean": 3.850181463230929,
+          "outside_record_algebra_over_centered_price": 0.055944215632033466,
+          "outside_controller_algebra_over_centered_price": 0.0008044720574467659,
+          "operator_change_over_centered_price": 0.05596613211906471
+        },
+        {
+          "s": 1.0,
+          "equilibrium_mean": 4.071202622375227,
+          "plus_Y_mean": 3.8173936923171334,
+          "minus_Y_mean": 3.862306800723838,
+          "outside_record_algebra_over_centered_price": 0.11159592877360594,
+          "outside_controller_algebra_over_centered_price": 0.0029622447865821707,
+          "operator_change_over_centered_price": 0.11177060443575439
+        }
+      ]
+    },
+    "R1": {
+      "dimension": 176,
+      "branch_eigenvalues": [
+        3.6369144085430674,
+        4.04026818568998,
+        4.443621962836892
+      ],
+      "reference_mean": 4.071202622375225,
+      "max_reference_mean_drift": 4.440892098500626e-15,
+      "modular_slopes": {
+        "plus_Y": -0.022576501366623297,
+        "minus_Y": 0.022576501366623297
+      },
+      "generator_outside_records_over_centered_price": 0.11198637355676319,
+      "generator_outside_controllers_over_centered_price": 0.0005529158961039245,
+      "times": [
+        {
+          "s": -1.0,
+          "equilibrium_mean": 4.071202622375227,
+          "plus_Y_mean": 3.8623068068042334,
+          "minus_Y_mean": 3.817393686058788,
+          "outside_record_algebra_over_centered_price": 0.11159592988110748,
+          "outside_controller_algebra_over_centered_price": 0.002962407773178177,
+          "operator_change_over_centered_price": 0.11177060554847466
+        },
+        {
+          "s": -0.5,
+          "equilibrium_mean": 4.071202622375229,
+          "plus_Y_mean": 3.850181462876931,
+          "minus_Y_mean": 3.8276328282888072,
+          "outside_record_algebra_over_centered_price": 0.05594421549746655,
+          "outside_controller_algebra_over_centered_price": 0.0008045492874810957,
+          "operator_change_over_centered_price": 0.05596613198433957
+        },
+        {
+          "s": -0.25,
+          "equilibrium_mean": 4.0712026223752265,
+          "plus_Y_mean": 3.8443127519121947,
+          "minus_Y_mean": 3.8330279110092884,
+          "outside_record_algebra_over_centered_price": 0.027990466682514023,
+          "outside_controller_algebra_over_centered_price": 0.00023552973939187916,
+          "operator_change_over_centered_price": 0.02799320882070011
+        },
+        {
+          "s": 0.0,
+          "equilibrium_mean": 4.071202622375229,
+          "plus_Y_mean": 3.8385912971165217,
+          "minus_Y_mean": 3.8385912971165217,
+          "outside_record_algebra_over_centered_price": 8.359937021930119e-14,
+          "outside_controller_algebra_over_centered_price": 8.142806713425037e-14,
+          "operator_change_over_centered_price": 8.369224983857385e-14
+        },
+        {
+          "s": 0.125,
+          "equilibrium_mean": 4.0712026223752265,
+          "plus_Y_mean": 3.835789209524843,
+          "minus_Y_mean": 3.8414329110037864,
+          "outside_record_algebra_over_centered_price": 0.01399753068981969,
+          "outside_controller_algebra_over_centered_price": 8.402769598356143e-05,
+          "operator_change_over_centered_price": 0.013997873537747155
+        },
+        {
+          "s": 0.25,
+          "equilibrium_mean": 4.0712026223752265,
+          "plus_Y_mean": 3.8330279110092884,
+          "minus_Y_mean": 3.8443127519121947,
+          "outside_record_algebra_over_centered_price": 0.027990466682514023,
+          "outside_controller_algebra_over_centered_price": 0.00023552973939187916,
+          "operator_change_over_centered_price": 0.02799320882070011
+        },
+        {
+          "s": 0.5,
+          "equilibrium_mean": 4.071202622375229,
+          "plus_Y_mean": 3.8276328282888072,
+          "minus_Y_mean": 3.850181462876931,
+          "outside_record_algebra_over_centered_price": 0.05594421549746655,
+          "outside_controller_algebra_over_centered_price": 0.0008045492874810957,
+          "operator_change_over_centered_price": 0.05596613198433957
+        },
+        {
+          "s": 1.0,
+          "equilibrium_mean": 4.071202622375227,
+          "plus_Y_mean": 3.817393686058788,
+          "minus_Y_mean": 3.8623068068042334,
+          "outside_record_algebra_over_centered_price": 0.11159592988110748,
+          "outside_controller_algebra_over_centered_price": 0.002962407773178177,
+          "operator_change_over_centered_price": 0.11177060554847466
+        }
+      ]
+    }
+  },
+  "nearby_fixed_energy": {
+    "epsilon": 0.0001978789502239595,
+    "baseline_energy": -1.508430559625651,
+    "energies": [
+      -1.5084305596256495,
+      -1.5084305596256495
+    ],
+    "minimum_eigenvalues": [
+      6.117204942222214e-05,
+      6.117204942222214e-05
+    ],
+    "max_diagonal_change": 0.0,
+    "half_time_means": {
+      "R0": [
+        4.07119816047495,
+        4.0712070842755015
+      ],
+      "R1": [
+        4.071198160475086,
+        4.071207084275368
+      ],
+      "parent": [
+        4.071198164253155,
+        4.071207080497312
+      ]
+    }
+  },
+  "parent": {
+    "dimension": 512,
+    "branch_eigenvalues": [
+      3.6369144085430674,
+      4.04026818568998,
+      4.443621962836892
+    ],
+    "reference_mean": 4.07120262237523,
+    "max_reference_mean_drift": 2.6645352591003757e-15,
+    "modular_slopes": {
+      "plus_Y": -0.022587811520227357,
+      "minus_Y": 0.022587811520227357
+    },
+    "generator_outside_records_over_centered_price": 0.11200000000000039,
+    "generator_outside_controllers_over_centered_price": 5.147029040440642e-14,
+    "times": [
+      {
+        "s": -1.0,
+        "equilibrium_mean": 4.071202622375229,
+        "plus_Y_mean": 3.862214424820499,
+        "minus_Y_mean": 3.8174854600262234,
+        "outside_record_algebra_over_centered_price": 0.11157347802867335,
+        "outside_controller_algebra_over_centered_price": 0.0035888043408732434,
+        "operator_change_over_centered_price": 0.11174804791021174
+      },
+      {
+        "s": -0.5,
+        "equilibrium_mean": 4.071202622375231,
+        "plus_Y_mean": 3.8501719209850087,
+        "minus_Y_mean": 3.8276423791945984,
+        "outside_record_algebra_over_centered_price": 0.05594638314114145,
+        "outside_controller_algebra_over_centered_price": 0.0009508665075083774,
+        "operator_change_over_centered_price": 0.05596830217806745
+      },
+      {
+        "s": -0.25,
+        "equilibrium_mean": 4.071202622375227,
+        "plus_Y_mean": 3.844313606457529,
+        "minus_Y_mean": 3.833027056198797,
+        "outside_record_algebra_over_centered_price": 0.027993288005542166,
+        "outside_controller_algebra_over_centered_price": 0.00024128020655783246,
+        "operator_change_over_centered_price": 0.027996030973190405
+      },
+      {
+        "s": 0.0,
+        "equilibrium_mean": 4.071202622375228,
+        "plus_Y_mean": 3.8385912971165213,
+        "minus_Y_mean": 3.8385912971165213,
+        "outside_record_algebra_over_centered_price": 2.4608502748547723e-13,
+        "outside_controller_algebra_over_centered_price": 2.427430761971827e-13,
+        "operator_change_over_centered_price": 2.4614047576575046e-13
+      },
+      {
+        "s": 0.125,
+        "equilibrium_mean": 4.071202622375229,
+        "plus_Y_mean": 3.8357880443810224,
+        "minus_Y_mean": 3.841434075644986,
+        "outside_record_algebra_over_centered_price": 0.013999160687929182,
+        "outside_controller_algebra_over_centered_price": 6.054612222002435e-05,
+        "operator_change_over_centered_price": 0.013999503655650303
+      },
+      {
+        "s": 0.25,
+        "equilibrium_mean": 4.071202622375227,
+        "plus_Y_mean": 3.833027056198797,
+        "minus_Y_mean": 3.844313606457529,
+        "outside_record_algebra_over_centered_price": 0.027993288005542166,
+        "outside_controller_algebra_over_centered_price": 0.00024128020655783246,
+        "operator_change_over_centered_price": 0.027996030973190405
+      },
+      {
+        "s": 0.5,
+        "equilibrium_mean": 4.071202622375231,
+        "plus_Y_mean": 3.8276423791945984,
+        "minus_Y_mean": 3.8501719209850087,
+        "outside_record_algebra_over_centered_price": 0.05594638314114145,
+        "outside_controller_algebra_over_centered_price": 0.0009508665075083774,
+        "operator_change_over_centered_price": 0.05596830217806745
+      },
+      {
+        "s": 1.0,
+        "equilibrium_mean": 4.071202622375229,
+        "plus_Y_mean": 3.8174854600262234,
+        "minus_Y_mean": 3.862214424820499,
+        "outside_record_algebra_over_centered_price": 0.11157347802867335,
+        "outside_controller_algebra_over_centered_price": 0.0035888043408732434,
+        "operator_change_over_centered_price": 0.11174804791021174
+      }
+    ]
+  },
+  "parent_plus_Y_slope_from_hardware": -0.0225878115202271,
+  "parent_half_time_vs_physical_evolution_over_centered_price": 9.570679430574373e-13,
+  "half_time_regional_overlap_error_over_centered_parent_price": 0.0007011481888401474,
+  "half_time_parent_vs_region_over_centered_parent_price": {
+    "R0": 0.0009449794173595475,
+    "R1": 0.0009450106947124941
+  }
+}

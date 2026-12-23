@@ -1,0 +1,219 @@
+{
+  "model_spec_sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5",
+  "edge": [
+    0,
+    1
+  ],
+  "regions": {
+    "R0": {
+      "hardware_companion_coefficient": -0.0225878115202271,
+      "tangent_residual_over_exact_tangent": 0.004936811894113443,
+      "tangent_residual_over_centered_price": 0.0005528556643903799,
+      "tangent_outside_full_controller_algebra_over_exact_tangent": 0.004934996670983027,
+      "exact_tangent_over_centered_price": 0.11198637425290481,
+      "exact_second_derivative_over_centered_price": 0.024131830431031714,
+      "samples": [
+        {
+          "s": 0.05,
+          "error_over_centered_price": {
+            "stationary": 0.005599291628857078,
+            "hardware": 4.09600133813212e-05,
+            "regional_first": 3.0164454690643177e-05,
+            "regional_second": 2.0054634079156803e-07
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.007315213440611937,
+            "regional_first": 0.005387191218114909,
+            "regional_second": 3.5816377157069665e-05
+          }
+        },
+        {
+          "s": 0.1,
+          "error_over_centered_price": {
+            "stationary": 0.011198420762030464,
+            "hardware": 0.0001329400977786549,
+            "regional_first": 0.0001206538204433486,
+            "regional_second": 1.60393148928506e-06
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.011871325484518639,
+            "regional_first": 0.01077418173573539,
+            "regional_second": 0.0001432283643711062
+          }
+        },
+        {
+          "s": 0.25,
+          "error_over_centered_price": {
+            "stationary": 0.027993208968493288,
+            "hardware": 0.0007679760245188479,
+            "regional_first": 0.0007539119380237394,
+            "regional_second": 2.5013489588824044e-05
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.027434369006540647,
+            "regional_first": 0.026931958350051143,
+            "regional_second": 0.0008935556340459946
+          }
+        },
+        {
+          "s": 0.5,
+          "error_over_centered_price": {
+            "stationary": 0.055966132119064746,
+            "hardware": 0.00303179402624948,
+            "regional_first": 0.0030131833103528823,
+            "regional_second": 0.0001987497726732062
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.05417194134122958,
+            "regional_first": 0.053839406016883695,
+            "regional_second": 0.0035512508216643847
+          }
+        }
+      ]
+    },
+    "R1": {
+      "hardware_companion_coefficient": -0.0225878115202271,
+      "tangent_residual_over_exact_tangent": 0.004939164615214756,
+      "tangent_residual_over_centered_price": 0.0005531191336577861,
+      "tangent_outside_full_controller_algebra_over_exact_tangent": 0.004937349773396001,
+      "exact_tangent_over_centered_price": 0.11198637355676319,
+      "exact_second_derivative_over_centered_price": 0.024131737343719945,
+      "samples": [
+        {
+          "s": 0.05,
+          "error_over_centered_price": {
+            "stationary": 0.005599291594258814,
+            "hardware": 4.0968841756615845e-05,
+            "regional_first": 3.016433828806674e-05,
+            "regional_second": 2.0055901864627905e-07
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.007316790180854824,
+            "regional_first": 0.005387170462598428,
+            "regional_second": 3.5818641567429806e-05
+          }
+        },
+        {
+          "s": 0.1,
+          "error_over_centered_price": {
+            "stationary": 0.011198420694088027,
+            "hardware": 0.00013295074465815201,
+            "regional_first": 0.00012065335431230496,
+            "regional_second": 1.6040328229215757e-06
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.011872276304849003,
+            "regional_first": 0.010774140176391247,
+            "regional_second": 0.00014323741416219445
+          }
+        },
+        {
+          "s": 0.25,
+          "error_over_centered_price": {
+            "stationary": 0.02799320882070011,
+            "hardware": 0.0007679857424461209,
+            "regional_first": 0.0007539090020539272,
+            "regional_second": 2.5015063199772706e-05
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.027434716304413777,
+            "regional_first": 0.02693185361073843,
+            "regional_second": 0.0008936118527889108
+          }
+        },
+        {
+          "s": 0.5,
+          "error_over_centered_price": {
+            "stationary": 0.05596613198433954,
+            "hardware": 0.0030317969701749753,
+            "regional_first": 0.003013171250323688,
+            "regional_second": 0.00019876208610850502
+          },
+          "error_over_actual_change": {
+            "stationary": 1.0,
+            "hardware": 0.05417199407354672,
+            "regional_first": 0.053839190658501006,
+            "regional_second": 0.003551470846048869
+          }
+        }
+      ]
+    }
+  },
+  "parent": {
+    "hardware_companion_coefficient": -0.0225878115202271,
+    "tangent_residual_over_exact_tangent": 4.649671726488816e-13,
+    "tangent_residual_over_centered_price": 5.207632333667492e-14,
+    "tangent_outside_full_controller_algebra_over_exact_tangent": 4.595561643250557e-13,
+    "exact_tangent_over_centered_price": 0.11200000000000039,
+    "exact_second_derivative_over_centered_price": 0.026138026245300323,
+    "samples": [
+      {
+        "s": 0.05,
+        "error_over_centered_price": {
+          "stationary": 0.00559996823007455,
+          "hardware": 3.2671820404801344e-05,
+          "regional_first": 3.2671820404801405e-05,
+          "regional_second": 3.051103250615839e-07
+        },
+        "error_over_actual_change": {
+          "stationary": 1.0,
+          "hardware": 0.005834286742795753,
+          "regional_first": 0.005834286742795764,
+          "regional_second": 5.448429571849948e-05
+        }
+      },
+      {
+        "s": 0.1,
+        "error_over_centered_price": {
+          "stationary": 0.011199745858372875,
+          "hardware": 0.00013067874018006325,
+          "regional_first": 0.0001306787401800635,
+          "regional_second": 2.439636979332413e-06
+        },
+        "error_over_actual_change": {
+          "stationary": 1.0,
+          "hardware": 0.01166800942026452,
+          "regional_first": 0.011668009420264542,
+          "regional_second": 0.00021782967311785492
+        }
+      },
+      {
+        "s": 0.25,
+        "error_over_centered_price": {
+          "stationary": 0.02799603097319042,
+          "hardware": 0.0008163703688791765,
+          "regional_first": 0.0008163703688791781,
+          "regional_second": 3.7983522380318356e-05
+        },
+        "error_over_actual_change": {
+          "stationary": 1.0,
+          "hardware": 0.0291602180916627,
+          "regional_first": 0.029160218091662755,
+          "regional_second": 0.0013567466908681507
+        }
+      },
+      {
+        "s": 0.5,
+        "error_over_centered_price": {
+          "stationary": 0.055968302178067475,
+          "hardware": 0.003260279358701401,
+          "regional_first": 0.0032602793587014076,
+          "regional_second": 0.00030003732158503075
+        },
+        "error_over_actual_change": {
+          "stationary": 1.0,
+          "hardware": 0.05825224692949539,
+          "regional_first": 0.05825224692949551,
+          "regional_second": 0.005360843725979731
+        }
+      }
+    ]
+  }
+}

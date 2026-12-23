@@ -1,0 +1,49 @@
+# How modular flow acts on quantum resource prices
+
+The tetrahedral QRT model gives a direct result. Two preparations can agree on the energy and the probability of every classical record used to reconstruct the geometry, yet give different mean edge prices under the same regional modular flow. The endpoint controller coherence $Y_0+Y_1$, with its coefficient fixed by the hardware Hamiltonian, predicts the entire regional price derivative with a relative Hilbert–Schmidt error below 0.50%. The residual includes controller–matter correlations. This places the statistical state in the evolution of an actual operational edge price. A second experiment tests whether such a response identifies a Lorentzian interval. [Tetrahedral test](docs/microscopic.md) · [Derivative check](results/tetrahedral_tangent.json) · [Price-record criterion](docs/price_records.md)
+
+## Results
+
+| Question | Result |
+|---|---|
+| Which spectral prices are preserved? | Local reversible transformations preserve all ordinary tensor spectral prices on fixed parties. For a genuine resource-semiring symmetry $\phi_s$, the spectrally transported price satisfies $F_s(\phi_sT)=F(T)$ when $F_s=F\circ\phi_s^{-1}$. At fixed $F$ its stabilizer preserves the point's prices. Co-transporting the price convention makes the displayed equality an identity. Independent access and calibration give it physical content. [Finite-resource analysis](docs/finite_spectral_action.md) |
+| What if the physical modular unitary entangles the resource parties? | It may fail even to act on the equivalence classes of the resource theory. In a two-qubit Gibbs example a modular pulse interchanges a product state and a Bell pair, while another product state remains product. The output can still be priced in the original laboratories. [Explicit gate and conversion probabilities](docs/finite_spectral_action.md) |
+| How does the operational length in the existing QRT hardware respond? | The reference price distribution is stationary. Two opposite controller coherences with a common initial mean of 3.8385913 yield 3.8276328 and 3.8501815 at $s=0.5$. A second witness works arbitrarily close to the faithful equilibrium at its exact energy. Equal modular parameters in two overlapping cells also give distinguishable evolved observables for their initially shared edge. [Microscopic report](docs/microscopic.md) |
+| Does a geometric modular flow give a resource price the same boost weight? | In a two-flavour hopping chain, the two packet coordinates move approximately as predicted by the conformal interval generator. The measured delivery probabilities do not share this reciprocity. Each successful delivery still supplies one Bell pair of genuine bipartite log spectral price one. [Chain experiment](docs/chiral_delivery.md) |
+| What would an invariant product establish? | On two independently varied modular rays, invariance for all reciprocal dilations forces positive measurable prices to have a common power $p_\pm(a)=\kappa_\pm a^q$. Every such power preserves the product. Additivity of the price for joining consecutive segments forces $q=1$. Tensor multiplication establishes additivity for parallel resources. Serial composition of endpoint services is a separate physical test. [Proof and exact Bell-register controls](docs/null_scaling.md) |
+
+![Modular motion of the encoded packets and probability of delivering a Bell pair](results/modular_delivery.png)
+
+## Reading the proposed QRT architecture
+
+**The resource-to-space step.** A normalized spectral point is additive on coherent direct sums, multiplicative on tensor products and monotone under the chosen preorder. For nonzero resources its base-two logarithm prices parallel composition additively. Individual evaluations constrain conversion rates. Identifying them with the measured cost of a protocol requires a physical conversion theory and a calibration. For regional pair labels, the calibrated lengths $c_U\log_2 F_U(D_{ij}(2))$ yield a local simplicial metric where the Grams are positive and the faces agree. This part reconstructs intrinsic spatial geometry. [Manuscript definition and reconstruction](../QRT_manuscript_v2/sections/s3_geometry.tex)
+
+**The state-to-modular step.** The regional algebra and its faithful state determine a modular flow. Choosing the algebra of a physical region is substantive input. At fixed algebra, for normalized state variations about a faithful reference, the entanglement first law is the exact first-order identity $\delta S=\mathrm{Tr}(\delta\rho\,K_\sigma)$, with natural logarithms. It does not require a gravity postulate. The geometric modular Hamiltonian of a conformal vacuum ball uses additional structure. Global Gibbs time is proportional to physical time for that Hamiltonian; different regional generators need not agree on a shared observable. The tetrahedral overlap calculation tests this distinction directly. [Regional test](docs/microscopic.md) · [Conformal ball calculation](https://arxiv.org/abs/1102.0440)
+
+**The shared lapse.** In the flat round-ball first variation the fixed-volume area identity uses $w=(\ell^2-r^2)/(2\ell)$. The same $w$ weights the stress variation in the conformal-vacuum modular Hamiltonian. Its first appearance is a geometric identity for the reconstructed smooth metric where that limit exists. Its second appearance has a specific state and stress operator. The local gravitational conclusion also requires that both variations refer to the same physical perturbation, generalized entropy be stationary on the admissible fixed-volume domain, and the identity hold for a sufficient family of shrinking balls and timelike normals. Equating integrals on one ball gives one weighted constraint. [Manuscript equilibrium argument](../QRT_manuscript_v2/sections/s7_gravity.tex) · [Jacobson on entanglement equilibrium](https://arxiv.org/abs/1505.04753)
+
+**Higher curvature.** The previously obtained Ricci result selects $\alpha=3\beta_R$ within the specified generalized-volume ansatz. The Weyl result on a flat round ball uses the trace-free electric Weyl tensor to turn the surface variation into a lapse-weighted Bach contraction. In the stated conventions the conditional field equation contains $+4\gamma_C B^{(1)}_{\mu\nu}$. Neither identity identifies an operational regional algebra with a causal diamond or supplies a microscopic value of the gravitational coefficients. The present tests address that earlier question about the algebra and the resource measurements. [Ricci–Weyl derivation and conventions](../QRT_weak_field_prediction/docs/higher_curvature.md)
+
+## The next claim worth testing
+
+A positive-price fixed finite tensor cannot scale as $e^{2\pi s}$ for all real $s$ under order-semiring automorphisms. If $T$ has finite tensor rank $r$, then $1\preceq T\preceq\langle r\rangle$. All normalized spectral points and all such automorphisms respect these fixed integer resources, so its log price lies in $[0,\log_2 r]$ throughout the orbit. A binary shared edge has upper bound one in dimensionless spectral units. This permits bounded variations over finite windows and exact covariance of transported descriptions. The natural objects to test for unbounded reciprocal scaling are families of services attached to translated endpoints, with their units fixed in advance. [Proof and scope](docs/finite_spectral_action.md)
+
+For such a test, define endpoints by physical emission and arrival and measure each ray independently. Charge a specified resource for joining adjacent segments and compare $p_\pm(a+b)$ to $p_\pm(a)+p_\pm(b)$ for unequal segments. Establish that the **same** modular group acts on both displacements. Test each price against its predicted modular weight at several starting points and times. Finally compare the resulting signed product at equal physical time with the squared distance of independent spectral rods. This last comparison gives physical meaning to the units in $-dX^+dX^-$. One spatial direction and one time direction can be tested this way. Higher-dimensional Lorentzian geometry also requires compatible boosts in different directions and an operationally identified causal cone. [Conditions and finite controls](docs/null_scaling.md)
+
+The existing WP-M2 already established fixed-party modular rigidity, spectrum covariance, regional normalization and the ambiguity of transporting laboratories by definition. The additions here are the direct action on the archived tetrahedral price observable, the finite-tensor scaling bound, the two-ray product and composition test, and the comparison of interval transport with delivery and spectral price in the same chain calculation. These statements concern this research record. No historical priority claim or derivation of a gravitational field is implied. [Earlier modular-resource theorem](../WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2C_genuine_resource_modular_compatibility.md) · [Earlier regional atlas](../WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2F_compatible_spectral_atlases.md)
+
+## Reproducibility
+
+Run from this package directory inside the QRT workspace. The tetrahedral checks read the earlier frozen specification and cached equilibrium data. Outputs are local to this package. The chain uses NumPy, SciPy, threadpoolctl and mpmath, and the figure uses Matplotlib.
+
+~~~powershell
+python -B code/finite_flow.py
+python -B code/tetrahedral_prices.py
+python -B code/tetrahedral_tangent.py
+python -B code/null_price_controls.py
+python -B code/chiral_delivery.py
+python -B code/precision_check.py
+python -B code/plot_delivery.py
+~~~
+
+[Finite tensor data](results/finite_flow.json) · [Tetrahedral data](results/tetrahedral_prices.json) · [Two-ray controls](results/null_price_controls.json) · [Chain cutoff study](results/chiral_delivery.json) · [Unclipped 48-site comparison](results/precision_check.json)

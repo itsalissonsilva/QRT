@@ -1,0 +1,266 @@
+{
+  "reference_min_eigenvalue": 0.10923177257303593,
+  "reference_correlation_frobenius": 0.1114594350428022,
+  "phase_convention": "active exp(-is K), K = -ln(sigma), dimensionless coupling one",
+  "rank_numerical_tolerance": 1e-12,
+  "max_gate_error_frobenius": 1.8075516075027114e-15,
+  "max_success_probability_absolute_error": 1.5543122344752192e-15,
+  "max_squared_concurrence_sum_error": 1.1102230246251565e-15,
+  "samples": [
+    {
+      "s_over_pi": 0.0,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.9999999999999996,
+        "concurrence": 0.9999999999999997
+      },
+      "product_seed": {
+        "rank": 1,
+        "price_bits": 0.0,
+        "bell_success_probability": 2.5023402338326227e-34,
+        "concurrence": 2.237114317075735e-17
+      }
+    },
+    {
+      "s_over_pi": 0.25,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349102,
+        "concurrence": 0.9238795325112864
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.0761204674887132,
+        "concurrence": 0.3826834323650896
+      }
+    },
+    {
+      "s_over_pi": 0.5,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.2928932188134523,
+        "concurrence": 0.7071067811865472
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.2928932188134524,
+        "concurrence": 0.7071067811865472
+      }
+    },
+    {
+      "s_over_pi": 0.75,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.07612046748871316,
+        "concurrence": 0.38268343236508934
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349098,
+        "concurrence": 0.9238795325112865
+      }
+    },
+    {
+      "s_over_pi": 1.0,
+      "bell_seed": {
+        "rank": 1,
+        "price_bits": 0.0,
+        "bell_success_probability": 2.0004121746646685e-32,
+        "concurrence": 2.000206076715434e-16
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.9999999999999992,
+        "concurrence": 0.9999999999999997
+      }
+    },
+    {
+      "s_over_pi": 1.25,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.07612046748871301,
+        "concurrence": 0.38268343236508906
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349102,
+        "concurrence": 0.9238795325112866
+      }
+    },
+    {
+      "s_over_pi": 1.5,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.29289321881345265,
+        "concurrence": 0.7071067811865476
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.292893218813452,
+        "concurrence": 0.707106781186547
+      }
+    },
+    {
+      "s_over_pi": 1.75,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349102,
+        "concurrence": 0.9238795325112865
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.07612046748871316,
+        "concurrence": 0.3826834323650893
+      }
+    },
+    {
+      "s_over_pi": 2.0,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.9999999999999989,
+        "concurrence": 0.9999999999999996
+      },
+      "product_seed": {
+        "rank": 1,
+        "price_bits": 0.0,
+        "bell_success_probability": 5.426148231133422e-32,
+        "concurrence": 3.294282389575429e-16
+      }
+    },
+    {
+      "s_over_pi": 2.25,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349096,
+        "concurrence": 0.9238795325112863
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.07612046748871332,
+        "concurrence": 0.3826834323650899
+      }
+    },
+    {
+      "s_over_pi": 2.5,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.29289321881345315,
+        "concurrence": 0.7071067811865481
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.2928932188134517,
+        "concurrence": 0.7071067811865468
+      }
+    },
+    {
+      "s_over_pi": 2.75,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.07612046748871377,
+        "concurrence": 0.382683432365091
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349086,
+        "concurrence": 0.9238795325112856
+      }
+    },
+    {
+      "s_over_pi": 3.0,
+      "bell_seed": {
+        "rank": 1,
+        "price_bits": 0.0,
+        "bell_success_probability": 2.4503638205330455e-31,
+        "concurrence": 7.000519724324797e-16
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.9999999999999982,
+        "concurrence": 0.9999999999999998
+      }
+    },
+    {
+      "s_over_pi": 3.25,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.0761204674887137,
+        "concurrence": 0.3826834323650908
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349089,
+        "concurrence": 0.923879532511286
+      }
+    },
+    {
+      "s_over_pi": 3.5,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.2928932188134528,
+        "concurrence": 0.7071067811865478
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.29289321881345215,
+        "concurrence": 0.7071067811865469
+      }
+    },
+    {
+      "s_over_pi": 3.75,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.6173165676349106,
+        "concurrence": 0.9238795325112866
+      },
+      "product_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.07612046748871314,
+        "concurrence": 0.3826834323650895
+      }
+    },
+    {
+      "s_over_pi": 4.0,
+      "bell_seed": {
+        "rank": 2,
+        "price_bits": 1.0,
+        "bell_success_probability": 0.9999999999999986,
+        "concurrence": 0.9999999999999994
+      },
+      "product_seed": {
+        "rank": 1,
+        "price_bits": 0.0,
+        "bell_success_probability": 1.9126756688827143e-31,
+        "concurrence": 6.184942471652755e-16
+      }
+    }
+  ]
+}
