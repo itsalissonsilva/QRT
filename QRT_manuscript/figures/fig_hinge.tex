@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0,font=\small]
+% left: closed configuration around a hinge (cross-section)
+\begin{scope}
+\coordinate (O) at (0,0);
+\foreach \a in {0,72,144,216,288}{
+  \draw[thick] (O) -- (\a:1.6);
+}
+\foreach \a/\b in {0/72,72/144,144/216,216/288,288/360}{
+  \draw[thin] (\a:1.6) -- (\b:1.6);
+}
+\fill (O) circle (1.6pt);
+\node[below left] at (O) {$e$};
+\draw[gray] (0:0.55) arc[start angle=0,end angle=72,radius=0.55];
+\node at (36:0.82) {$\theta_{e\sigma}$};
+\node[align=center] at (0,-2.2) {flat: $\sum_\sigma\theta_{e\sigma}=2\pi$};
+\end{scope}
+% right: positive deficit
+\begin{scope}[shift={(5.2,0)}]
+\coordinate (O) at (0,0);
+\def\t{64}
+% five wedges of opening 64 deg starting at angle 90+ (deficit)/2
+\pgfmathsetmacro{\start}{90+0.5*(360-5*\t)}
+\foreach \k in {0,...,5}{
+  \draw[thick] (O) -- ({\start+\k*\t}:1.6);
+}
+\foreach \k in {0,...,4}{
+  \draw[thin] ({\start+\k*\t}:1.6) -- ({\start+(\k+1)*\t}:1.6);
+}
+\fill[red!12] (O) -- ({\start-(360-5*\t)}:1.6) arc[start angle={\start-(360-5*\t)},end angle=\start,radius=1.6] -- cycle;
+\draw[red!70!black,thick,-{Stealth[length=2mm]}] ({\start-(360-5*\t)}:1.05) arc[start angle={\start-(360-5*\t)},end angle=\start,radius=1.05];
+\node[red!60!black] at (90:1.95) {$\epsilon_e$};
+\fill (O) circle (1.6pt);
+\node[below left] at (O) {$e$};
+\node[align=center] at (0,-2.2) {curved: $\epsilon_e=2\pi-\sum_\sigma\theta_{e\sigma}>0$};
+\end{scope}
+\end{tikzpicture}

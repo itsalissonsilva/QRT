@@ -1,0 +1,19 @@
+\section{Intrinsic volumes and curvature}\label{app:curvature}
+
+\paragraph{Normal cones.} For a convex polytope $P\subset\mathbb R^d$, the parallel body $P+tB$ decomposes into pieces associated with the faces of $P$, each piece being the product of a face with the part of its normal cone of radius $t$. At a codimension-two face $h$ the normal cone is a planar wedge of opening $\pi-\theta_h$, where $\theta_h$ is the interior dihedral angle, and its radius-$t$ sector has area $\frac12(\pi-\theta_h)t^2$. Comparing with the coefficient $\kappa_2V_{d-2}t^2=\pi V_{d-2}t^2$ in~\eqref{eq:steiner} gives
+\[
+V_{d-2}(P)=\frac1{2\pi}\sum_h v_h(\pi-\theta_h).
+\]
+In a $(d-1)$-simplex, a $(d-2)$-face is a facet, whose normal cone within the simplex's hyperplane is a half-line, but in $\mathbb R^d$ it is a half-plane, of opening $\pi$; hence $V_{d-2}$ of a $(d-1)$-simplex is half of its boundary $(d-2)$-volume. On $h$ itself $V_{d-2}(h)=v_h$. In three dimensions these give $V_1(e)=l_e$, $V_1(f)=\frac12\mathrm{perimeter}(f)$ and $V_1(T)=\frac1{2\pi}\sum_el_e(\pi-\theta_e)$, the formulas used in Theorems~\ref{thm:tetra} and~\ref{thm:euler-link}. The ball fixes the normalization of Kubota's formula~\eqref{eq:mean-width}: $V_1(B_R)$ is the coefficient of $\kappa_2t^2$ in $\kappa_3(R+t)^3$, namely $4R$, while every width of $B_R$ equals $2R$, so $V_1=2\,\mathbb E_{\mathbf n}W_{\mathbf n}$. For a segment of length $r$, the projection onto a uniformly random direction has mean length $r/2$, consistent with $V_1=r$.
+
+\paragraph{Euler characteristic of links.} The proof of Theorem~\ref{thm:euler-link} counts, at a hinge $h$, the $t_h$ incident top simplices and $f_h$ incident facets. The link of $h$ is a graph whose vertices correspond to facets and whose edges correspond to top simplices, so $\chi(\mathrm{lk}\,h)=f_h-t_h$. Interior hinges of a manifold have circle links ($\chi=0$) and boundary hinges interval links ($\chi=1$), which gives~\eqref{eq:regge-3d}. Degenerate simplices and non-pure complexes are excluded and need separate treatment.
+
+\paragraph{Variations.} For a differentiable family of nondegenerate Euclidean simplices, the Schl\"afli identity $\sum_hv_h\,\dd\theta_{h\sigma}=0$ in each simplex \citep{RivinSchlenker2000} removes the angle variations, so
+\[
+\dd\big(2\pi\mathcal V_{d-2}\big)=\sum_{h\,\mathrm{int}}\epsilon_h\,\dd v_h+\sum_{h\subset\partial K}\psi_h\,\dd v_h .
+\]
+In three dimensions with fixed boundary metric, stationarity under independent interior edge lengths gives $\epsilon_e=0$, the vacuum Regge equations. Fixing the boundary and choosing an action are additional premises; they are not consequences of the resource structure.
+
+\paragraph{Continuum.} \citet{CheegerMullerSchrader1984} prove that, for piecewise flat approximations of a smooth Riemannian manifold with uniformly bounded fatness and vanishing mesh, the Lipschitz--Killing curvature measures converge weakly to their smooth counterparts. In three dimensions this gives $\Qcurv\to\frac12R\,\dd V$. The theorem concerns controlled geodesic triangulations, not arbitrary edge data. It also concerns values, and convergence of first variations along a physical family is an independent hypothesis (Section~\ref{sec:curvature}).
+
+\paragraph{Layer cake.} For $w_\ell=(\ell^2-r^2)_+/(2\ell)$ one has pointwise $w_\ell(x)=\ell^{-1}\int_0^\ell s\,1\{r(x)<s\}\,\dd s$. For a signed measure of finite total variation on $\{r<\ell\}$, Fubini's theorem applied to its positive and negative parts gives $\int w_\ell\,\dd\Qcurv=\ell^{-1}\int_0^\ell s\,\Qcurv(B_s)\,\dd s$. Another absolutely continuous radial weight replaces $s/\ell$ by $-w'(s)$. A nested family of regions without a calibrated radius does not determine the weight, because relabelling the radius by any increasing function preserves the nesting.

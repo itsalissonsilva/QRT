@@ -1,0 +1,148 @@
+\section{Geometry from asymptotic quantum resources}\label{sec:geometry}
+
+The physical idea of this section is that distance can be measured as the cost of establishing a quantum relationship. To share a random bit between two laboratories they must spend physical resources, such as uses of a channel. If every pair of laboratories has such a cost, and the costs behave consistently under composition, they may define a metric. The difficulty is to say what ``behave consistently'' means without presupposing geometry. Strassen's theory answers this by requiring the cost to be a monotone homomorphism of the resource structure.
+
+\subsection{Resources and their asymptotic comparison}
+
+Fix a finite set $V$ of parties (laboratories). A resource is a tensor $T\in\bigotimes_{i\in V}\mathbb C^{n_i}$, which can be read as an unnormalized multipartite pure state, one tensor factor per party. We write $T\preceq T'$ if $T$ can be obtained from $T'$ by local linear maps, one for each party; this is a restriction, the free operation of the theory. Two resources can be combined in two ways. The tensor product $T\otimes T'$ means having both resources at once. The direct sum $T\oplus T'$ means having a coherent block alternative between them, with each party holding a flag that records the block. Modulo mutual restriction these operations make the resources a commutative semiring $\cS$ with zero $0$ and unit $1$, the product tensor. The positive integer $q$ is identified with the shared diagonal tensor $\sum_{k=1}^q e_k\otimes\cdots\otimes e_k$, a perfectly correlated $q$-valued label held by all parties.
+
+Exact restriction is too rigid to define geometry, because large resources are rarely exactly convertible. What matters is the asymptotic rate: $T$ is asymptotically convertible to $T'$ if $T^{\otimes n}\preceq T'^{\otimes(n+o(n))}$. Strassen characterized this rate by a set of functions.
+
+\begin{definition}
+A \emph{genuine spectral point} of $\cS$ is a map $F:\cS\to\mathbb R_{\ge0}$ with
+\[
+\begin{gathered}
+F(0)=0,\qquad F(1)=1,\qquad F(T\oplus T')=F(T)+F(T'),\\
+F(T\otimes T')=F(T)\,F(T'),\qquad T\preceq T'\ \Rightarrow\ F(T)\le F(T').
+\end{gathered}
+\]
+The set $\Sp(\cS)$ of such points is the asymptotic spectrum.
+\end{definition}
+
+Strassen's spectral theorem states that $T$ is asymptotically convertible to $T'$ if and only if $F(T)\le F(T')$ for every $F\in\Sp(\cS)$ \citep{Strassen1988,WigdersonZuiddam2025}. Spectral points are therefore exactly the complete set of asymptotic resource monotones that respect both ways of combining resources. Examples include the flattening ranks across bipartitions and the quantum functionals of \citet{ChristandlVranaZuiddam2023}. The word \emph{genuine} emphasizes that additivity under $\oplus$ and multiplicativity under $\otimes$ are both required. Many natural candidate prices, such as geometric averages of flattening ranks over several cuts, are multiplicative but fail additivity (Appendix~\ref{app:spectral}).
+
+\subsection{Shared labels and their prices}
+
+The basic geometric probes are shared labels. For a nonempty $S\subseteq V$ and $q\ge1$, let $D_S(q)$ be the $q$-valued label shared by the parties in $S$, with trivial factors at the other parties. For any genuine point $F$ there is an exponent $p(S)\in[0,1]$ with
+\begin{equation}\label{eq:binary-label}
+F\big(D_S(q)\big)=q^{p(S)}\qquad\text{for all }q\ge1 .
+\end{equation}
+Indeed $q\mapsto F(D_S(q))$ is multiplicative and monotone, and comparing $q^n$ with adjacent powers of two forces a power law. Since $1\preceq D_S(q)\preceq D_V(q)=q$, the exponent lies in $[0,1]$, and a singleton label is free, $p(\{i\})=0$. The exponent $p(S)=\log_2F(D_S(2))$ is the dimensionless \emph{price} of a shared bit among $S$.
+
+A price becomes a length only after a physical calibration. On a region $U$ with genuine point $F_U$ and calibration $c_U>0$ we define the pair lengths
+\begin{equation}\label{eq:pair-length}
+\boxed{\;l_{ij}=c_U\log_2F_U\big(D_{ij}(2)\big).\;}
+\end{equation}
+The calibration $c_U$ converts the dimensionless price into a physical unit, for example the expected number of channel uses times a fixed length per use. It is not determined by the spectrum and must be justified by an independent operational procedure.
+
+\subsection{A three-party example}
+
+Consider three terminal laboratories connected to a central hub by arms. Arm $i$ transmits a qubit with probability $\eta_i$ and otherwise erases it with a heralding flag; every attempt is charged one unit, so the expected cost per transmitted qubit is $r_i=1/\eta_i$. Local operations and classical communication are free. The asymptotic cost of a shared $q$-label among the terminals in $S$, $|S|\ge2$, is then
+\begin{equation}\label{eq:star-price}
+\Big(\sum_{i\in S}r_i\Big)\log_2q .
+\end{equation}
+The lower bound follows because the label carries $\log_2q$ ebits across each terminal cut, while a heralded erasure use carries at most one ebit with probability $\eta_i$ \citep{BennettDiVincenzoSmolin1997}. The upper bound is attained by distributing heralded Bell pairs from the hub and teleporting a locally prepared label.
+
+This service has a genuine spectral completion. With weights $\theta_i=r_i/\sum_jr_j$ on the singleton cuts, the weighted quantum functional of \citet{ChristandlVranaZuiddam2023} and \citet{VranaZuiddam2026} is a genuine point whose shared-label values are $F(D_S(q))=q^{\sum_{i\in S}\theta_i}$ for $|S|\ge2$, with singleton labels free. With calibration $c=\xi\sum_jr_j$ for a fixed unit $\xi$, equation~\eqref{eq:pair-length} gives
+\begin{equation}\label{eq:triangle}
+l_{ij}=\xi(r_i+r_j),\qquad
+A=\xi^2\sqrt{s\,r_1r_2r_3},\qquad s=r_1+r_2+r_3 ,
+\end{equation}
+where $A$ is the area of the triangle with these sides, by Heron's formula. Changing the arm success probabilities changes a physical capability of the channels, and with it the triangle's shape and area, while the unit $\xi$ is held fixed. The example shows what the construction provides: lengths derived from a genuine resource monotone, a geometry that varies with the physical service, and an area that is a nonlinear function of the prices. It also shows what it does not provide: nothing here identifies these lengths with distances travelled by signals or with any spacetime metric.
+
+\subsection{The principal formulation: spectral metric reconstruction}
+
+The minimum geometric requirement of QRT is that genuine pair evaluations reconstruct a metric. Two questions arise: whether a proposed table of prices comes from a genuine point at all, and what geometry the pair lengths determine.
+
+The first question has an exact answer in terms of the resource order. Let $A_V\subseteq\cS$ be the subsemiring generated by the binary labels $D_S(2)$. A prescription $S\mapsto p(S)$ is realized by some genuine point if and only if it respects every order relation among polynomials in the labels.
+
+\begin{theorem}[Genuine fiber criterion]\label{thm:fiber}
+Let $p(S)$ be given for every nonempty $S\subseteq V$. There is a genuine point $F$ with $F(D_S(q))=q^{p(S)}$ for all $S$ and $q$ if and only if, for all polynomials $P,P'$ with nonnegative integer coefficients,
+\begin{equation}\label{eq:fiber}
+P\big(D(2)\big)\preceq P'\big(D(2)\big)\quad\Longrightarrow\quad P\big(2^{p}\big)\le P'\big(2^{p}\big).
+\end{equation}
+All such points agree on $A_V$.
+\end{theorem}
+
+The criterion is an application of Strassen's extension theorem in the form of \citet[Thm.~4.16]{WigdersonZuiddam2025}: condition~\eqref{eq:fiber} makes evaluation at $2^p$ a well-defined monotone homomorphism on $A_V$, which extends to all of $\cS$ (Appendix~\ref{app:spectral}). It is not a finite algorithm. Its role is to make precise that a price table is geometric only if it is consistent with all of the resource structure, not just with pairwise comparisons.
+
+The second question is answered by elementary Euclidean geometry once the lengths are given.
+
+\begin{proposition}[Metric reconstruction]\label{prop:reconstruction}
+Let $l_{ij}$, $0\le i<j\le m$, be the calibrated pair lengths \eqref{eq:pair-length} of $m+1$ parties, and define
+\begin{equation}\label{eq:gram}
+G_{ij}=\tfrac12\big(l_{0i}^2+l_{0j}^2-l_{ij}^2\big),\qquad 1\le i,j\le m .
+\end{equation}
+If $G$ is positive definite, the lengths are the edge lengths of a nondegenerate Euclidean $m$-simplex, unique up to isometry, with volume $\sqrt{\det G}/m!$. Its face areas, dihedral angles and intrinsic volumes are determined by $G$.
+\end{proposition}
+
+A Cholesky factorization of $G$ gives vertex vectors with the prescribed distances, and any two realizations differ by an isometry. The volume and angles are nonlinear functions of the lengths. Scaling every length by $t$ multiplies an $m$-volume by $t^m$, whereas a calibrated price scales linearly. Volumes and areas are therefore reconstructed geometric observables, not spectral points.
+
+Figure~\ref{fig:simplex} summarizes the construction. Its output is the reconstructed spatial metric $h_{\spec}$ on each simplex. This is the principal geometric formulation of QRT:
+\[
+\text{genuine quantum resource relationships}\;\longrightarrow\;\text{intrinsic metric geometry}\;\longrightarrow\;\text{curvature}.
+\]
+Genuine pair evaluations do not by themselves supply a physical spacetime metric. Their nondegeneracy, their compatibility between regions, their relevance to the propagation of matter, and their continuum interpretation must be established independently. In particular, constructing a spectral representation of an already given metric, which the existence results below make possible for any Euclidean configuration, is not a derivation of physical geometry.
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_simplex}
+\caption{Reconstruction of intrinsic simplex geometry. Each pair of laboratories $i,j$ is assigned the calibrated length $l_{ij}=c_U\log_2F_U(D_{ij}(2))$ of a shared bit under a genuine regional spectral point $F_U$. The Gram matrix $G_{ij}=\frac12(l_{0i}^2+l_{0j}^2-l_{ij}^2)$ determines the simplex up to isometry, and with it volumes, face areas $a_f$ and dihedral angles $\theta_e$. These are nonlinear functions of the prices.}
+\label{fig:simplex}
+\end{figure}
+
+\subsection{Regional spectral atlases}\label{sec:atlas}
+
+A curved space cannot be represented by a single Euclidean configuration, and there is no reason to expect one spectral point to price every resource in a large system. QRT therefore uses local spectral charts. Each region $U$ carries its own genuine point $F_U$ and calibration $c_U$, and overlapping regions must agree.
+
+Comparing a region $U$ with a larger region $V\supset U$ requires care. Padding a tensor on $U$ with trivial factors on $V\setminus U$ gives a map $\iota$ that preserves products and restrictions, but not direct sums: $\iota(1\oplus_U1)=D_U(2)$, whereas $\iota(1)\oplus_V\iota(1)=D_V(2)$. A genuine point on $V$ therefore does not restrict to a genuine point on $U$ by composition with $\iota$. It does after a power normalization. Set
+\begin{equation}\label{eq:normalization}
+e_{UV}=\log_2F_V\big(D_U(2)\big),\qquad
+F_U(T)=F_V(\iota T)^{1/e_{UV}},\qquad
+c_U=c_V\,e_{UV}.
+\end{equation}
+
+\begin{theorem}[Regional normalization]\label{thm:normalization}
+If $e_{UV}>0$, then $F_U$ is a genuine point on $U$, and $c_U\log_2F_U(T)=c_V\log_2F_V(\iota T)$ for every nonzero $T$ on $U$. For $W\subset U\subset V$ the exponents compose, $e_{WV}=e_{WU}\,e_{UV}$.
+\end{theorem}
+
+The proof, given in Appendix~\ref{app:spectral}, uses a type decomposition of $(A\oplus B)^{\otimes n}$ to restore additivity, following the normalization argument of \citet{EG2026}. Equation~\eqref{eq:normalization} has a direct physical reading. The rescaled point $F_U$ prices resources on $U$ in the currency of $U$. The calibration changes inversely, so that the physical length of every resource supported on $U$ is the same whether it is computed in $U$ or in $V$. On a connected family of overlapping charts, calibrations $c_U=c_Ve_{UV}$ exist if and only if the product of the factors $e_{UV}$ around every closed cycle of charts equals one. The remaining freedom is a single global unit. A nontrivial cycle product is an inconsistency of units, not a curvature.
+
+Three levels of agreement between charts must be distinguished. \emph{Metric gluing} requires only that the pair lengths of shared faces agree; the charts then define a piecewise flat length space, and its volume is additive. \emph{Spectral gluing} requires that the normalized points agree on every resource supported in the overlap, which is stronger. \emph{Global operational pricing} would require a single point for resources spread over many charts, and it fails in general. An example makes the difference concrete. In a connected strip of identical triangular cells built from shared communication buses, every local chart is genuine and adjacent charts agree on their full shared edges. Yet the global network costs of distributing Bell pairs between distant buses violate a four-point inequality that every genuine point must satisfy (Appendix~\ref{app:spectral}, equation~\eqref{eq:four-point}): for four buses in cyclic order the inequality requires $20\le16$. Local metric geometry and global resource prices are therefore different objects, and QRT requires only the former.
+
+\subsection{A stronger formulation: complete intrinsic-volume prices}\label{sec:strong}
+
+The pair data determine the geometry, but a genuine point also prices labels shared by three or more parties. In the strongest geometric situation these prices are themselves geometric: for a configuration of points $x_i\in\mathbb R^3$,
+\begin{equation}\label{eq:V1-prices}
+c\,\log_2F\big(D_S(2)\big)=V_1(\conv S)\qquad\text{for every }S\subseteq V,
+\end{equation}
+where $V_1$ is the first intrinsic volume in Steiner's normalization. For a segment it is the length, and for a planar polygon half the perimeter. \citet[Thm.~1.1]{EG2026} shows that every finite Euclidean configuration admits genuine points with exactly these prices. Conversely, if a whole Euclidean flat is embedded in a compatible spectral space, the prices are forced to be intrinsic volumes \citep[Thm.~5.3]{EG2026}.
+
+Kubota's projection formula explains why $V_1$ is the natural multipartite price. In three dimensions
+\begin{equation}\label{eq:mean-width}
+V_1(\conv S)=2\int_{S^2}W_{\mathbf n}(S)\,\frac{\dd\Omega}{4\pi},
+\end{equation}
+where $W_{\mathbf n}(S)$ is the width of $S$ in direction $\mathbf n$, the length of its projection onto the line spanned by $\mathbf n$ \citep{LotzTropp2020}. The first intrinsic volume is twice the mean projected span. This suggests an operational origin. If laboratories are arranged along a line with a quantum link between neighbours, the cost of a shared label among a subset is the accumulated link cost between its two extreme members, which is a one-dimensional width. Averaging such directional services over isotropically distributed directions would give~\eqref{eq:mean-width}. The one-dimensional statement is a theorem about ordered channels. A physical three-dimensional mechanism that implements the projections and a compulsory isotropic average is not known.
+
+Under~\eqref{eq:V1-prices}, the alternating sum of multipartite prices becomes a curvature functional (Section~\ref{sec:curvature}). This is mathematically important, but it is an additional property of a compatible spectral geometry, not a necessary physical postulate of the minimal theory.
+
+\subsection{Why the two formulations must be distinguished}\label{sec:tetra}
+
+The star service of equation~\eqref{eq:star-price} is consistent with~\eqref{eq:V1-prices} in two dimensions: the triangle~\eqref{eq:triangle} has half perimeter $\xi(r_1+r_2+r_3)$, which equals the price of the three-party label. In three dimensions it is not.
+
+\begin{theorem}[Tetrahedral obstruction]\label{thm:tetra}
+Let $r_0,\dots,r_3>0$ and $\xi>0$, and suppose that the lengths $l_{ij}=\xi(r_i+r_j)$ are the edges of a nondegenerate Euclidean tetrahedron $T$ with interior solid angles $\Omega_i$. Then the measured price of the four-party label exceeds the first intrinsic volume of $T$:
+\begin{equation}\label{eq:tetra}
+\boxed{\;\xi\sum_{i=0}^3r_i-V_1(T)=\frac{\xi}{2\pi}\sum_{i=0}^3r_i\,\Omega_i>0.\;}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The normal-cone form of Steiner's formula gives $V_1(T)=\frac1{2\pi}\sum_{i<j}l_{ij}(\pi-\theta_{ij})$, where $\theta_{ij}$ is the interior dihedral angle at edge $ij$. Substituting $l_{ij}=\xi(r_i+r_j)$ collects the terms by vertex:
+\[
+V_1(T)=\frac{\xi}{2\pi}\sum_ir_i\sum_{j\ne i}(\pi-\theta_{ij}).
+\]
+The solid angle at a trihedral vertex is the spherical excess $\Omega_i=\sum_{j\ne i}\theta_{ij}-\pi$, so $\sum_{j\ne i}(\pi-\theta_{ij})=2\pi-\Omega_i$. Substituting gives~\eqref{eq:tetra}, and each $\Omega_i$ is positive for a nondegenerate tetrahedron.
+\end{proof}
+
+The pair-reconstructed metric of such a service remains meaningful, and its volume, areas and curvature are well defined. What fails is the identification of the complete measured service with the direct intrinsic-volume valuation. The weaker metric formulation does not repair this obstruction, and the obstruction does not invalidate the weaker formulation. Rather, the obstruction shows which geometric requirement is necessary for the principal theory: genuine pair evaluations that reconstruct a metric. The direct valuation of multipartite prices is a further property that a particular resource system may or may not have.

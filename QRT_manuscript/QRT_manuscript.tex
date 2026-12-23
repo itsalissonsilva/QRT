@@ -1,0 +1,84 @@
+\documentclass[11pt]{article}
+\usepackage[hmargin=0.9in,vmargin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[authoryear,round]{natbib}
+\usepackage{booktabs,array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,decorations.pathreplacing,shapes.geometric}
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{2.2ex plus .5ex minus .2ex}{1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.8ex plus .4ex minus .2ex}{.7ex plus .2ex}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\emergencystretch=1.5em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{postulate}{Postulate}
+\renewcommand{\thepostulate}{\Alph{postulate}}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\spec}{\mathrm{spec}}
+\newcommand{\curv}{\mathrm{curv}}
+\newcommand{\geom}{\mathrm{geom}}
+\newcommand{\gen}{\mathrm{gen}}
+\newcommand{\Sspec}{\mathcal S_{\spec}}
+\newcommand{\Qcurv}{Q_{\curv}}
+\newcommand{\Ob}{\mathfrak O}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\cT}{\mathcal T}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\rG}{\mathrm G}
+\newcommand{\rM}{\mathrm M}
+
+\title{Quantum Relational Theory:\\ Resource Geometry, Modular Relativity and Gravitational Equilibrium}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Quantum Relational Theory proposes that spacetime is a geometric representation of physical quantum relationships, and that gravitation describes the equilibrium response of those relationships. We formulate this hypothesis as a conditional mathematical framework built on three established structures. Strassen's theory of asymptotic spectra supplies intrinsic geometry. Genuine spectral evaluations of shared-label resources, multiplied by a physical calibration, give lengths, and these lengths reconstruct simplicial metrics, volumes and Regge curvature. When a resource system also prices every multipartite label by the first intrinsic volume of its convex hull, the alternating sum of prices represents the Regge curvature functional directly. A strictly positive solid-angle defect shows that this stronger property is not implied by metric reconstruction. Tomita--Takesaki theory supplies the relativistic structure. Half-sided modular inclusions reconstruct positive translations from the relative position of algebras, and on a light ray operational localization agrees with modular localization exactly under an interval-completeness condition. Statistical mechanics supplies the equilibrium. Common charge potentials produce geometry--matter entropy compensation, and an independent charge--area relation produces an area first law. An exact theorem shows that conditional entropy cannot supply a nontrivial area response in interacting finite factors. On one common fixed-volume tangent, generalized-entropy stationarity is equivalent to $\delta\langle K_B\rangle=2\pi\eta\,\delta\Sspec[w_B]$, where $\Sspec$ is the spectral curvature weighted by the quadratic lapse of a causal diamond. Under explicit continuum, stress-response and normalization hypotheses, this relation implies the linearized Einstein equation. No model yet realizes all of these hypotheses together, and we isolate the physical links that remain to be explained.
+\end{abstract}
+
+\noindent\textit{Keywords:} Emergent spacetime, Asymptotic spectra of tensors, Tomita--Takesaki theory, Half-sided modular inclusions, Regge calculus, Entanglement equilibrium
+
+\input{sections/s1_introduction}
+\input{sections/s2_foundations}
+\input{sections/s3_resource_geometry}
+\input{sections/s4_curvature}
+\input{sections/s5_modular}
+\input{sections/s6_statistics}
+\input{sections/s7_equilibrium}
+\input{sections/s8_einstein}
+\input{sections/s9_realizations}
+\input{sections/s10_discussion}
+
+\appendix
+\input{appendices/a_spectral}
+\input{appendices/b_curvature}
+\input{appendices/c_modular}
+\input{appendices/d_statistics}
+\input{appendices/e_gravity}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,96 @@
+\section{Quantum relational statistical mechanics}\label{sec:statistics}
+
+Gravitational equilibrium is a statement about entropy, so the theory needs a statistical mechanics in which geometry is one of the things being counted. Three structures must be kept apart. Geometry is what the resource evaluations reconstruct. State counting is what a physical trace assigns to an ensemble. Entropy is a function of a state relative to that trace. None determines the others. Two normalized states $\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle$ with different $p$ have the same tensor class, so every spectral point and every reconstructed length agree on them, but their entanglement entropies differ. Conversely, a count of microstates does not fix the populations of an ensemble and therefore does not fix its entropy.
+
+\subsection{Physical references and the first law}
+
+The statistical block supplies a physical trace, charges $Q_a$ and the constraints that define an ensemble. On a finite-dimensional support a faithful reference state $\sigma$ has modular Hamiltonian $K_\sigma=-\log\sigma$, and for every traceless Hermitian perturbation $X$ supported there,
+\begin{equation}\label{eq:first-law}
+\dd S_\sigma(X)=\Tr\big(K_\sigma X\big).
+\end{equation}
+This is the entanglement first law. It holds for every state variation; it is a response identity, not an equilibrium condition. Equilibrium is the statement that a particular entropy is stationary on a particular set of variations, and that set is physical input: the variations that preserve the prepared or conserved charges.
+
+Suppose the system has geometric and matter sectors, reached by physical reduction maps $\Phi_\rG,\Phi_\rM$, with faithful reduced references and modular Hamiltonians $K_\rG,K_\rM$. Let $\cC$ be the real span of the identity and the constrained charges, and $\cT=\cC^\perp$ the tangent space of variations that keep them fixed.
+
+\begin{theorem}[Complete tangent criterion]\label{thm:tangent}
+The sum $S_\rG+S_\rM$ of reduced entropies is stationary on the full constraint tangent $\cT$ if and only if
+\begin{equation}\label{eq:tangent}
+\Phi_\rG^*(K_\rG)+\Phi_\rM^*(K_\rM)\in\cC .
+\end{equation}
+\end{theorem}
+
+By~\eqref{eq:first-law} the derivative of $S_\rG+S_\rM$ along $X$ is $\Tr\big((\Phi_\rG^*K_\rG+\Phi_\rM^*K_\rM)X\big)$, and a linear functional vanishes on $\cC^\perp$ exactly when its representative lies in $\cC$. The criterion is complete. If it fails, the component of the left side orthogonal to $\cC$ is itself an admissible perturbation along which the entropy sum changes. A small value of some correlation measure does not imply stationarity, and stationarity along one path does not imply it on the tangent.
+
+\subsection{Common potentials}
+
+The simplest mechanism that satisfies the criterion is a shared set of potentials.
+
+\begin{proposition}[Common potentials]\label{prop:common}
+Let the geometric and matter sectors be prepared in Gibbs states $\sigma_\rG\propto e^{-\sum_a\lambda_aQ_{\rG,a}}$ and $\sigma_\rM\propto e^{-\sum_a\lambda_aQ_{\rM,a}}$ with the same potentials $\lambda_a$, selected by the preparation independently of any area. Then
+\begin{equation}\label{eq:common}
+K_\rG+K_\rM=\sum_a\lambda_a\big(Q_{\rG,a}+Q_{\rM,a}\big)+c\,I ,
+\end{equation}
+so for all variations that fix the total charges $Q_{\rG,a}+Q_{\rM,a}$,
+\begin{equation}\label{eq:compensation}
+\delta S_\rG+\delta S_\rM=0,\qquad \delta S_\rG=\sum_a\lambda_a\,\delta\langle Q_{\rG,a}\rangle .
+\end{equation}
+\end{proposition}
+
+This is ordinary equilibrium with respect to exchange of conserved charges, written in modular language. Geometry and matter compensate each other's entropy because they exchange the same charges at the same potentials.
+
+\subsection{Charge and area}
+
+Compensation alone does not involve area. An area law requires a second, independent relation between a geometric charge and the reconstructed area. Suppose a physical charge $Q_\rG$ of the geometric sector satisfies, on the relevant tangent,
+\begin{equation}\label{eq:charge-area}
+\delta\langle Q_\rG\rangle=\kappa\,\delta A,\qquad \delta S_\rG=\lambda\,\delta\langle Q_\rG\rangle .
+\end{equation}
+Then
+\begin{equation}\label{eq:eta}
+\delta S_\rG=\lambda\,\delta Q_\rG=\eta\,\delta A,\qquad \eta=\lambda\kappa .
+\end{equation}
+The first relation must come from an independent definition of the charge, for example as a conserved assembly number, and an independent reconstruction of the area. It must not be obtained by defining a charge proportional to the desired area. The second is the potential relation of Proposition~\ref{prop:common}. When observables or comparison maps change with the geometry, both differentials must include those changes. The operator form of~\eqref{eq:charge-area} on a full tangent is $Q_\rG-\kappa\widehat A\in\cC$, with $\widehat A$ the differential representative of the area at the reference (Appendix~\ref{app:statistics}).
+
+\subsection{A constructive example: connected assembly}\label{sec:strip}
+
+A finite model realizes Proposition~\ref{prop:common} and equation~\eqref{eq:eta} together with genuine spectral geometry. Identical triangular cells are assembled into a connected strip by sharing quantum communication buses along their edges. Each cell carries a genuine three-party spectral point, and the normalized restrictions of neighbouring cells agree on their full shared edges, so the strip carries a genuine local spectral atlas. Every cell has the same reconstructed area $a=\sqrt3\,\xi^2$, and a strip of $N$ cells has area $A=Na$. The number $N_\rG$ of assembled cells is a conserved charge exchanged with a matter sector. The admissible microstates are counted by the physical trace, which with the legal interlocking of cells gives Fibonacci multiplicities rather than $2^N$.
+
+At a common-charge reference with potential $\lambda$, the actual populations give $K_\rG=\lambda N_\rG+c$, so the geometric entropy obeys
+\begin{equation}\label{eq:strip}
+\dd S_\rG=\lambda\,\dd N_\rG=\frac{\lambda}{\sqrt3\,\xi^2}\,\dd A,
+\qquad \dd S_\rG+\dd S_\rM=0 ,
+\end{equation}
+on the complete tangent of the declared preparation domain, and also in each of two overlapping regions once their seam constraints are imposed. The charge is physical, the area is reconstructed from genuine resource data, the entropy is computed from the physical trace, and none of these was defined from the desired slope.
+
+The limits of the example are part of its content. Its geometry changes by assembling or removing rigid cells, so only the size of the strip varies. Its intrinsic shape and curvature do not, it has no enclosed three-volume, and its entropy belongs to an accessible material interface rather than to a relativistic vacuum. It describes rigid constituent assembly, not a gravitational boundary with variable intrinsic curvature. It also exhibits the gap between local and global geometry noted in Section~\ref{sec:atlas}: its global network prices admit no single genuine point.
+
+\subsection{Which entropy?}\label{sec:prescription}
+
+A gravitational entropy must be prescribed by physics, not chosen to produce an area law. Two tempting choices fail in instructive ways.
+
+The first choice treats geometry and matter as independent tensor factors and uses the marginal entropy $S_\rG$. For any state of a tensor product,
+\begin{equation}\label{eq:marginal}
+S_\rG+S_\rM=S_{\rG\rM}+I(\rG:\rM).
+\end{equation}
+At an interacting joint Gibbs equilibrium the joint entropy is stationary at fixed energy, so
+\begin{equation}\label{eq:correlation}
+\delta(S_\rG+S_\rM)=\delta S_{\rG\rM}+\delta I(\rG:\rM)=\delta I(\rG:\rM),
+\end{equation}
+which is generally nonzero. Marginal compensation therefore fails exactly by the response of the correlations, and nothing in the physics says that the geometric and matter degrees of freedom form independent factors at all.
+
+The second choice removes the correlation term algebraically by using the conditional entropy $S(\rG|\rM)=S_{\rG\rM}-S_\rM$, so that $\delta S(\rG|\rM)+\delta S_\rM=\delta S_{\rG\rM}=0$ at fixed energy. Conditional entropy has an operational meaning in quantum state merging \citep{HorodeckiOppenheimWinter2007}. Compensation is now automatic, but an area law is not.
+
+\begin{theorem}[Interacting-factor obstruction]\label{thm:factor}
+Let $\cH=\cH_\rG\otimes\cH_\rM$ be finite dimensional with the ordinary trace, and let $\sigma=e^{-\beta H}/\Tr e^{-\beta H}$ be a faithful Gibbs state whose Hamiltonian has a nonzero genuine interaction, meaning a nonzero component with both partial traces vanishing. Let the area $A=A_\rG\otimes I$ and volume $V=V_\rG\otimes I$ be purely geometric observables, and let $\cT$ be the full tangent orthogonal to $I,H,V$. Then for a real constant $\eta$,
+\begin{equation}\label{eq:factor}
+\dd S(\rG|\rM)=\eta\,\dd A\ \text{on }\cT
+\quad\Longleftrightarrow\quad
+\sigma_\rM=\frac{I_\rM}{d_\rM}\ \ \text{and}\ \ \eta A_\rG\in\operatorname{span}_{\mathbb R}\{I_\rG,V_\rG\}.
+\end{equation}
+In particular, if $\eta\ne0$, the area cannot change on any fixed-volume variation.
+\end{theorem}
+
+\begin{proof}[Idea of proof]
+The first law gives $\dd S(\rG|\rM)(X)=\Tr\big(X(K_\sigma-I\otimes K_\rM)\big)$ with $K_\rM=-\log\sigma_\rM$. Since $K_\sigma=\beta H+\log Z$ lies in $\cC=\operatorname{span}\{I,H,V\}$, the area law holds on $\cT$ if and only if $I\otimes K_\rM+\eta A=aI+bH+cV$ for real $a,b,c$. The left side has no interaction component, so the nonzero interaction of $H$ forces $b=0$. The pure-matter component then forces $K_\rM$ to be scalar, and the pure-geometry component gives $\eta A_\rG\in\operatorname{span}\{I_\rG,V_\rG\}$. Appendix~\ref{app:statistics} gives the details and a quantitative lower bound on the defect.
+\end{proof}
+
+The theorem does not say that gravitational entropy or QRT is impossible. It says that within interacting finite factors, with purely geometric area and volume, a fixed faithful Gibbs reference and the full constrained tangent, no entropy prescription built from conditional entropy yields a nontrivial fixed-volume area response. The physical statistical structure must therefore come from something these hypotheses exclude. Possible sources include nonfactorizing physical algebras, boundary or matching constraints that change the tangent, additional conserved deformation charges, area and volume observables with interaction components, and moving comparison maps. Each is a possibility to be justified, not an established solution. In what follows we write $S_\geom$ for the geometric contribution to the generalized entropy and treat its physical prescription as an input.

@@ -1,0 +1,49 @@
+\section{Introduction}\label{sec:intro}
+
+General relativity describes gravitation through the geometry of spacetime, while quantum theory describes physical systems through observables, states and the operations that can be performed on them. A long line of work suggests that the first description may be derived from the second. The area dependence of black-hole entropy, the thermodynamic derivation of the Einstein equation \citep{Jacobson1995}, and its later formulation as an equilibrium condition for entanglement in small causal diamonds \citep{Jacobson2016,JacobsonVisser2019} all point to a picture in which geometry records how quantum degrees of freedom are related. This paper develops one version of that picture, which we call Quantum Relational Theory (QRT). Its organizing hypothesis is that spacetime is an emergent geometric representation of quantum relationships, and that gravitation describes the equilibrium response of those relationships.
+
+The word ``relationship'' is meant broadly. Two subsystems are related by the correlations of a state, but also by which observables can be accessed jointly, by which transformations can be composed, by how efficiently one resource can be converted into another, by whether an intervention at one place can influence a measurement at another, and by the statistical constraints that a physical ensemble obeys. These are different structures. A correlation does not by itself allow signalling. A conversion rate does not by itself fix a state. Neither fixes an arrow of time. QRT is therefore not an entanglement-only theory, nor a theory of a particular network, lattice or microscopic model. Tensor networks, spin networks, quantum walks and field theories may realize parts of the structure, but none is taken as fundamental.
+
+Three established mathematical structures each translate one kind of relationship into one ingredient of relativistic geometry. Each answers a different question.
+
+The first question is how a length can be defined without a background space. A natural answer is a cost: a quantity that measures how much of a physical resource is needed to establish a relationship between two parties. Strassen's theory of asymptotic spectra \citep{Strassen1988,WigdersonZuiddam2025} characterizes asymptotic convertibility of tensors by the set of monotone homomorphisms from the resource semiring to the nonnegative reals. A spectral point assigns to a shared random label of size $q$ the value $q^{p}$, and the exponent $p$ behaves like a price. Recent work has shown that Euclidean configurations can be represented exactly inside this spectrum, with prices equal to intrinsic volumes \citep{EG2026}. Asymptotic resource theory can therefore carry intrinsic geometry, including curvature.
+
+The second question is how relativistic structure can arise from quantum data. Tomita--Takesaki theory associates with every algebra of observables and every suitable state a modular operator $\Delta$ and a conjugation $J$. Bisognano and Wichmann showed that for the vacuum of a relativistic field theory, the modular flow of the algebra of a Rindler wedge is the group of Lorentz boosts preserving the wedge \citep{BisognanoWichmann1975,BisognanoWichmann1976}. For conformal theories the same holds for causal diamonds, whose modular flow is a conformal Killing flow \citep{HislopLongo1982,BrunettiGuidoLongo1993}. Conversely, the relative position of two algebras can reconstruct spacetime translations \citep{Borchers1992,Wiesbrock1993,ArakiZsido2005} and, for chiral theories, the full M\"obius group \citep{GuidoLongoWiesbrock1998}. Modular theory therefore connects state--algebra data to relativistic localization.
+
+The third question is why geometry should respond to matter at all. Jacobson's argument shows that if the entropy of a small causal diamond is stationary at fixed volume, with an area term and the vacuum modular Hamiltonian of the matter fields, then the Einstein equation follows \citep{Jacobson2016}. Equilibrium thus turns a statement about entropy into a statement about curvature.
+
+QRT combines these three structures:
+\[
+\begin{aligned}
+\text{Strassen theory}&:\quad\text{intrinsic resource geometry},\\
+\text{Tomita--Takesaki theory}&:\quad\text{relativistic modular structure},\\
+\text{Jacobson equilibrium}&:\quad\text{gravitational response}.
+\end{aligned}
+\]
+Figure~\ref{fig:pillars} shows how they fit together. None of them determines the whole theory.
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_pillars}
+\caption{The three pillars of QRT. Each translates one kind of physical relationship into one ingredient of gravitational geometry: resource relationships into an intrinsic metric and its curvature, operational relationships with a reference state into modular localization, and statistical relationships into an equilibrium condition. The dashed links are compatibility conditions. The central equation holds when all three refer to a common region, reference state and space of variations.}
+\label{fig:pillars}
+\end{figure} Resource geometry gives a Riemannian metric on a spatial region but no time, no causal cone and no dynamics. Modular theory gives relativistic symmetry and localization for suitable configurations, but it does not say which algebras a physical system singles out, and its natural output is conformal rather than metric. Equilibrium gives a field equation, but only after an entropy, an area density and a stress tensor have been supplied. The central physical question of QRT is whether one system of quantum relationships supports all three descriptions compatibly: whether the geometry measured by resource costs is the geometry seen by modular localization, and whether statistical equilibrium relates them in the way gravity requires. This question is not answered here. What can be answered is which mathematical relationships hold between the three descriptions once compatibility is assumed, which physical conditions make that compatibility a theorem, and where it fails.
+
+\paragraph{Contributions.} The paper makes four kinds of contribution. Its mathematical results are as follows:
+\begin{itemize}
+\item a principal geometric formulation in which genuine spectral evaluations of pair resources reconstruct simplicial metrics and curvature, together with the regional normalization law that glues local spectral charts;
+\item a stronger formulation in which multipartite prices equal first intrinsic volumes and the Regge functional becomes an alternating sum of prices;
+\item an exact solid-angle obstruction showing that the stronger formulation does not follow from the weaker one;
+\item operational and modular localization theorems, including an exact criterion for their agreement on a light ray and a metric compatibility theorem under a common symmetry;
+\item statistical mechanisms for entropy compensation and for an area first law, with an exact obstruction for conditional entropy in interacting finite factors;
+\item a weighted area--volume identity showing that the quadratic lapse of a causal diamond is singled out by the scalar-curvature adjoint.
+\end{itemize}
+The central result is the equation
+\begin{equation}\label{eq:central-intro}
+\delta\langle K_B\rangle=2\pi\eta\,\delta\Sspec[w_B],
+\end{equation}
+which expresses generalized-entropy equilibrium at fixed volume in terms of spectral curvature weighted by the modular lapse. Combined with a local stress response and the normalization $\eta=1/(4\hbar G)$, it implies the linearized Einstein equation. Every physical premise of this chain is stated explicitly, and we describe finite and continuum models that realize parts of it.
+
+The established ingredients retain their attribution: asymptotic spectra, the Euclidean spectral representation, modular theory and its reconstruction theorems, Regge calculus, the conformal modular Hamiltonian, and the entanglement-equilibrium derivation of the Einstein equation. What QRT contributes is the representation of the geometric side by genuine resource evaluations, the explicit compatibility conditions that connect the three structures, and the obstructions that show which shortcuts fail. The gravitational implication is conditional, and no complete microscopic theory of quantum gravity is claimed.
+
+\paragraph{Organization.} Section~\ref{sec:foundations} states the physical data and postulates. Sections~\ref{sec:geometry} and~\ref{sec:curvature} construct metric and curvature from resources. Section~\ref{sec:modular} treats operational causality and modular localization, and Section~\ref{sec:statistics} the statistical mechanics of geometry and matter. Sections~\ref{sec:equilibrium} and~\ref{sec:einstein} contain the central equation and its conditional Einstein implication. Section~\ref{sec:realizations} describes realizations and obstructions, and Section~\ref{sec:discussion} the open questions. Proofs that are long or standard are collected in the appendices.

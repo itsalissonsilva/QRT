@@ -1,0 +1,61 @@
+\section{The conditional Einstein implication}\label{sec:einstein}
+
+Equation~\eqref{eq:central} relates two scalars for one ball. To obtain a tensor field equation one needs the local form of the matter response, the relation between spatial and spacetime curvature, a normalization of $\eta$, and a family of balls rich enough to determine a tensor. The argument is that of \citet{Jacobson2016}, here with the curvature side supplied by the spectral functional. Its logical structure is shown in Figure~\ref{fig:chain}.
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_chain}
+\caption{Logical structure of the gravitational theorem. Boxes on the top row are established mathematical identities. Boxes on the second row are physical premises, each of which must hold on one common domain of variations. Theorem~\ref{thm:central} combines them into the central equation. The conditional Einstein implication of Theorem~\ref{thm:einstein} needs the additional local, geometric and normalization hypotheses on the bottom row.}
+\label{fig:chain}
+\end{figure}
+
+\subsection{Hypotheses}
+
+Work in a smooth four-dimensional Lorentzian geometry with signature $(-+++)$ and a locally flat reference. For every point in a neighbourhood, every unit timelike vector $u$ in an open set, and all sufficiently small radii $\ell$, consider the ball $B_\ell$ in the hypersurface orthogonal to $u$, with lapse $w_B$. Assume:
+\begin{enumerate}
+\item[(E1)] \emph{Central equation.} Theorem~\ref{thm:central} holds for each of these balls, for one common perturbation $\delta g_{ab}$ and one common stress perturbation $\delta\langle T_{ab}\rangle$.
+\item[(E2)] \emph{Local stress response.} The matter response is local to the required order,
+\begin{equation}\label{eq:stress}
+\delta\langle K_B\rangle=\frac{2\pi}{\hbar}\int_{B_\ell}w_B\,\delta\langle T_{uu}\rangle\,\dd V+o(\ell^4),\qquad T_{uu}=T_{ab}u^au^b ,
+\end{equation}
+as for a conformal vacuum \citep{CasiniHuertaMyers2011}. Relevant operators of low dimension can change this scaling and must be controlled separately.
+\item[(E3)] \emph{Gauss relation.} The ball has vanishing extrinsic curvature at the reference, and the background stress is subtracted, so that the linearized Gauss equation reads
+\begin{equation}\label{eq:gauss}
+\delta R^{(3)}=2\,\delta G_{uu},
+\end{equation}
+where $G_{ab}$ is the Einstein tensor. This follows from $R^{(3)}+K^2-K_{ij}K^{ij}=2G_{ab}u^au^b$, whose quadratic extrinsic terms have zero first variation at $K_{ij}=0$.
+\item[(E4)] \emph{Controlled errors.} The defects of the geometric, modular and equilibrium identities used are $o(\ell^4)$, uniformly in the normals used, and the continuum limit exists with the microscopic cutoff small compared with $\ell$.
+\item[(E5)] \emph{Continuity.} The perturbations $\delta G_{ab}$ and $\delta\langle T_{ab}\rangle$ are continuous at the centre.
+\end{enumerate}
+
+\subsection{Derivation}
+
+By~\eqref{eq:sspec}, the right side of the central equation is $2\pi\eta\,\delta\Sspec[w_B]=\frac\eta2\int_Bw_B\,\delta R^{(3)}\,\dd V$. Equating with~\eqref{eq:stress} and using~\eqref{eq:gauss},
+\begin{equation}\label{eq:weighted-einstein}
+\boxed{\;\int_{B_\ell}w_B\Big(\delta G_{uu}-\frac{2\pi}{\hbar\eta}\,\delta\langle T_{uu}\rangle\Big)\dd V=o(\ell^4).\;}
+\end{equation}
+The weight is positive with mass $\int_{B_\ell}w_B\,\dd^3x=4\pi\ell^4/15$, and its normalized second moment is $\ell^2\delta_{ij}/7$. Dividing~\eqref{eq:weighted-einstein} by the mass makes $w_B$ an approximate identity as $\ell\to0$, so by continuity the integrand vanishes at the centre:
+\[
+E_{ab}u^au^b=0,\qquad E_{ab}=\delta G_{ab}-\frac{2\pi}{\hbar\eta}\,\delta\langle T_{ab}\rangle .
+\]
+This holds for an open set of unit timelike $u$, hence by homogeneity on an open cone, and a quadratic form that vanishes on an open set vanishes identically. Therefore $E_{ab}=0$. Finally, with the gravitational normalization
+\begin{equation}\label{eq:eta-G}
+\eta=\frac1{4\hbar G},
+\end{equation}
+the coefficient is $2\pi/(\hbar\eta)=8\pi G$, and we obtain the following theorem.
+
+\begin{theorem}[Conditional Einstein implication]\label{thm:einstein}
+Under Theorem~\ref{thm:central} and hypotheses (E1)--(E5), with $\eta=1/(4\hbar G)$,
+\begin{equation}\label{eq:einstein}
+\boxed{\;\delta G_{\mu\nu}=8\pi G\,\delta\langle T_{\mu\nu}\rangle\;}
+\end{equation}
+at the centre, for the stated class of first-order variations.
+\end{theorem}
+
+\subsection{What the hypotheses do}
+
+Each hypothesis carries weight. A single radius is not enough: a fixed positive kernel has Fourier blind spots, and only the shrinking family with errors $o(\ell^4)$ turns~\eqref{eq:weighted-einstein} into a pointwise statement. A single timelike normal is not enough either: it determines only one contraction $E_{uu}$, and the tensor follows only if one common perturbation satisfies the identity for an open set of normals. Identities verified for different perturbations at different normals cannot be combined into one tensor equation. The Gauss relation in the form~\eqref{eq:gauss} needs a time-symmetric reference and a subtracted background stress; otherwise normal-variation terms such as $2T^{(0)}_{ab}u^a\delta u^b$ appear. The result is first order, so no nonlinear field equation follows. A cosmological term can appear as an integration constant in trace-free formulations, but not as an additional free term in~\eqref{eq:einstein} at a flat reference.
+
+The normalization~\eqref{eq:eta-G} deserves emphasis. Defining $G$ through the entropy density $\eta$ makes~\eqref{eq:einstein} hold with that $G$, but it does not predict that this $G$ equals the coupling measured by gravitational response, for example by the motion of test bodies. Couplings defined by an action, by an entropy density, by an equilibrium condition and by a measured response are distinct physical quantities until one model shows that they agree. Induced-gravity calculations show the issue concretely. For a scalar field with curvature coupling $\xi_R$ and a common proper-time regulator, the heat-kernel coefficients \citep{Vassilevich2003} give an induced coupling with $G_{\mathrm{ind}}^{-1}\propto1-6\xi_R$. The generalized-entropy area density, including the curvature contact term, matches it, $\eta=1/(4\hbar G_{\mathrm{ind}})$. The ordinary entanglement contribution alone does not: at conformal coupling $\xi_R=1/6$ the induced coupling and the generalized area density both vanish, while the entanglement term does not. A theory that predicts gravity must therefore derive $\eta$ and the response coupling from the same physics.
+
+The ingredients of this section are established: the equilibrium derivation of the linearized Einstein equation is due to \citet{Jacobson2016}, its relation to the first law of causal diamonds is developed by \citet{JacobsonVisser2019}, and the modular Hamiltonian~\eqref{eq:stress} is that of \citet{CasiniHuertaMyers2011}. QRT contributes the representation of the curvature side by the spectral functional $\Sspec$ reconstructed from resource evaluations, the identification of the lapse through the scalar-curvature adjoint, and the explicit common-domain conditions under which the three descriptions combine.

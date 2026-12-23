@@ -1,0 +1,27 @@
+\begin{tikzpicture}[font=\footnotesize,
+  math/.style={draw,rounded corners=2pt,fill=blue!6,align=center,inner sep=4pt,minimum height=1.15cm,text width=3.45cm},
+  phys/.style={draw,rounded corners=2pt,fill=orange!10,align=center,inner sep=4pt,minimum height=1.05cm,text width=3.45cm},
+  res/.style={draw,thick,rounded corners=2pt,fill=green!8,align=center,inner sep=5pt},
+  arr/.style={-{Stealth[length=2mm]},thick}]
+% row 1: mathematics
+\node[math] (m1) at (0,0) {pair reconstruction\\ $l_{ij}\to h_{\spec}\to\Qcurv$\\ (Sec.~\ref{sec:geometry}, \ref{sec:curvature})};
+\node[math] (m2) at (4.0,0) {weighted response\\ $\delta A|_V=-2\pi\,\delta\Sspec[w_B]$\\ (Thm.~\ref{thm:response})};
+\node[math] (m3) at (8.0,0) {modular first law\\ $\delta S_\rM=\delta\langle K_B\rangle$\\ (Sec.~\ref{sec:equilibrium})};
+\node[math] (m4) at (12.0,0) {charge--area law\\ $\delta S_\geom=\lambda\,\delta Q_\rG=\eta\,\delta A$\\ (Sec.~\ref{sec:statistics})};
+% row 2: physical premises
+\node[phys] (p1) at (0,-1.75) {resource geometry\\ (Postulate~\ref{post:geometry})};
+\node[phys] (p2) at (4.0,-1.75) {common region,\\ reference and tangent};
+\node[phys] (p3) at (8.0,-1.75) {modular localization\\ (Postulate~\ref{post:modular})};
+\node[phys] (p4) at (12.0,-1.75) {equilibrium $\delta S_\gen|_V=0$\\ (Postulate~\ref{post:equilibrium})};
+\foreach \a/\b in {m1/p1,m2/p2,m3/p3,m4/p4}{\draw[arr] (\a)--(\b);}
+% central equation
+\node[res] (c) at (6.0,-3.55) {central equation\quad $\delta\langle K_B\rangle=2\pi\eta\,\delta\Sspec[w_B]$\quad (Thm.~\ref{thm:central})};
+\foreach \p in {p1,p2,p3,p4}{\draw[arr] (\p.south)--(c.north -| \p.south);}
+% row 4: extra hypotheses
+\node[phys,text width=5.2cm] (e1) at (1.3,-5.3) {local stress response (E2), Gauss relation (E3),\\ $o(\ell^4)$ errors and open normals (E4--E5)};
+\node[phys,text width=3.6cm] (e2) at (10.8,-5.3) {normalization\\ $\eta=1/(4\hbar G)$};
+\node[res] (ein) at (6.0,-5.3) {$\delta G_{\mu\nu}=8\pi G\,\delta\langle T_{\mu\nu}\rangle$\\ (Thm.~\ref{thm:einstein})};
+\draw[arr] (c)--(ein);
+\draw[arr] (e1)--(ein);
+\draw[arr] (e2)--(ein);
+\end{tikzpicture}

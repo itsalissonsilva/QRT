@@ -1,0 +1,73 @@
+\section{Quantum relational foundations}\label{sec:foundations}
+
+Before constructing any geometry we fix what a physical system must supply. A state and a Hamiltonian are not enough. If $V$ is a unitary commuting with both a density matrix $\rho$ and a Hamiltonian $H$, then the subsystem decomposition $\cH_1\otimes\cH_2$ and its image under $V$ carry identical state and dynamical data, although in general they define different subsystems. The relevant subsystems, and therefore the relevant relationships, are fixed by which operations a physical observer can actually perform. This is the operational content that QRT takes as input.
+
+\subsection{Three blocks of relational data}
+
+We organize the input into three blocks,
+\begin{equation}\label{eq:blocks}
+\Ob=(\Ob_{\mathrm{op}},\,\Ob_{\mathrm{res}},\,\Ob_{\mathrm{stat}}),
+\end{equation}
+each answering a different physical question.
+
+The \emph{operational block} $\Ob_{\mathrm{op}}$ describes what can be done. It contains a set of physical processes with their rules of sequential and parallel composition, a family of regions or interfaces $R$, the algebra $\cA_R$ of observables accessible at each region, the embeddings $\iota_{RS}:\cA_R\to\cA_S$ that identify the same observable in a larger region, the admissible interventions and readouts, and a reference state $\omega$. Regions are labels of physical access, not subsets of a pre-existing manifold.
+
+The \emph{resource block} $\Ob_{\mathrm{res}}$ describes what can be converted into what. It contains a semiring $(\cS,\oplus,\otimes,\preceq)$ of resource objects, specified by the admissible resource transformations, and a physical calibration $c_U>0$ for each region $U$ that converts dimensionless prices into lengths. The calibration must be justified by an independent procedure, for example a measured cost of channel uses.
+
+The \emph{statistical block} $\Ob_{\mathrm{stat}}$ describes how states are counted. It contains a physical trace or counting measure, the conserved or prepared charges $Q_a$ and their potentials $\lambda_a$, the constraints defining an equilibrium ensemble, and the comparison maps that identify states and observables when the geometry varies.
+
+Several distinctions within these blocks will recur. Accessible observables and interventions (in $\Ob_{\mathrm{op}}$) differ from admissible resource transformations (in $\Ob_{\mathrm{res}}$): the first decide what can be measured or influenced, the second what counts as a free conversion. Reference states and regional algebras decide modular structure, whereas the physical trace and charges decide entropy. Geometric calibration fixes units of length, whereas statistical potentials fix units of entropy, and the two must not be confused. Finally, comparison maps are part of the data: when a region, an algebra or a measure changes, first variations of entropy and geometry include the change of the comparison, not only the change of the state.
+
+\subsection{Postulates}
+
+The theorems of this paper use four physical postulates. They are sufficient for the conditional results below. We do not claim that they form a uniquely minimal axiom system, and each theorem uses only the part it needs.
+
+\begin{postulate}[Relational access]\label{post:access}
+A specified quantum theory supplies the operational block: accessible observables, admissible interventions, composition and retention rules, comparison maps and compatible states. When entropy is used, it also supplies the statistical block: a physical trace, charges and constraints, defined independently of geometry.
+\end{postulate}
+
+\begin{postulate}[Resource geometry]\label{post:geometry}
+The physically relevant resources admit genuine asymptotic spectral points on each region, selected and calibrated by independent physical procedures. Their calibrated pair evaluations reconstruct nondegenerate local Euclidean simplices whose shared faces agree. Where curvature or volume is used, the resulting piecewise flat geometry admits the stated continuum limit, including convergence of first variations.
+\end{postulate}
+
+\begin{postulate}[Modular localization]\label{post:modular}
+Where relativistic consequences are used, the operational algebras and reference state of the relevant regions satisfy, in one representation, the standardness, inclusion, duality and symmetry conditions required by the modular theorems invoked. The resulting modular geometry is identified with the geometry of physical propagation by an independent argument.
+\end{postulate}
+
+\begin{postulate}[Generalized-entropy equilibrium]\label{post:equilibrium}
+For a specified local reference and its physically allowed variations, a physically defined generalized entropy is stationary at fixed, independently reconstructed volume. Its area coefficient $\eta$ is common to all regions in one phase and one calibration.
+\end{postulate}
+
+Postulates~\ref{post:geometry}, \ref{post:modular} and~\ref{post:equilibrium} correspond to the three pillars. Postulate~\ref{post:access} states that the pillars refer to physical rather than formal relationships. A further hypothesis appears only in the final step: identifying $\eta$ with $1/(4\hbar G)$ requires an independent physical determination of the gravitational coupling (Section~\ref{sec:einstein}).
+
+\subsection{Notation}
+
+We use one notation throughout (Table~\ref{tab:notation}). Entropies use natural logarithms with $k_B=1$, prices use base-two logarithms, and $\hbar$ is kept explicit in the gravitational normalization. The sector labels $\rG$ (geometry) and $\rM$ (matter) are upright to distinguish them from Newton's constant $G$.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{11.6cm}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$\Sp(\cS)$, $F$, $F_U$ & Asymptotic spectrum of a resource semiring; a genuine spectral point; a regional point on region $U$\\
+$D_S(q)$ & Shared $q$-valued label among the parties in $S$ (trivial factors elsewhere)\\
+$c_U$ & Physical length calibration of region $U$\\
+$l_{ij}$, $h_{\spec}$ & Calibrated pair length; reconstructed spatial metric\\
+$V_j$ & Intrinsic volumes in Steiner normalization ($V_1$ of a segment is its length)\\
+$\epsilon_h$, $\psi_h$ & Interior Regge deficit and boundary bending at a hinge $h$\\
+$\Qcurv$ & Signed curvature measure, $\dd\Qcurv\to\tfrac12R^{(3)}\dd V$\\
+$\Sspec[w]$ & Weighted spectral-curvature functional $\tfrac1{2\pi}\int w\,\dd\Qcurv$\\
+$\Delta$, $J$ & Modular operator and modular conjugation of an algebra and state\\
+$K_B$ & Regional first-law generator of the matter state in the ball $B$\\
+$w_B$ & Quadratic lapse $(\ell^2-r^2)/(2\ell)$ on a ball of radius $\ell$\\
+$Q_\rG$, $Q_{\rG,a}$, $Q_{\rM,a}$ & Physical geometric charge; charges of the geometric and matter sectors\\
+$S_\rG$, $S_\rM$, $S(\rG|\rM)$ & Entropies of the geometric and matter sectors; conditional entropy\\
+$S_\geom$ & Geometric contribution to the generalized entropy\\
+$\eta$ & Generalized entropy per unit area\\
+$A$, $V$ & Independently reconstructed boundary area and enclosed volume\\
+\bottomrule
+\end{tabular}
+\caption{Principal notation.}\label{tab:notation}
+\end{table}

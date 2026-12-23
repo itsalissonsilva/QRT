@@ -1,0 +1,19 @@
+\begin{tikzpicture}[font=\footnotesize,
+  pillar/.style={draw,rounded corners=2pt,fill=blue!5,align=center,text width=3.75cm,inner sep=5pt,minimum height=2.2cm},
+  data/.style={draw,rounded corners=2pt,fill=gray!8,align=center,text width=3.75cm,inner sep=4pt},
+  res/.style={draw,thick,rounded corners=2pt,fill=green!8,align=center,inner sep=5pt},
+  arr/.style={-{Stealth[length=2mm]},thick}]
+\node[data] (d1) at (0,2.1) {resource relationships\\ $(\cS,\oplus,\otimes,\preceq)$, calibration $c_U$};
+\node[data] (d2) at (5.25,2.1) {operational relationships\\ algebras $\cA_R$, state $\omega$};
+\node[data] (d3) at (10.5,2.1) {statistical relationships\\ trace, charges $Q_a$};
+\node[pillar] (p1) at (0,0) {\textbf{Strassen}\\[2pt] genuine spectral points\\[1pt] $l_{ij}=c_U\log_2F_U(D_{ij}(2))$\\[1pt] metric $h_{\spec}$\\[1pt] curvature $\Qcurv$};
+\node[pillar] (p2) at (5.25,0) {\textbf{Tomita--Takesaki}\\[2pt] $S=J\Delta^{1/2}$, inclusions\\[1pt] modular localization\\[1pt] lapse $w_B$, generator $K_B$};
+\node[pillar] (p3) at (10.5,0) {\textbf{Jacobson equilibrium}\\[2pt] $\delta S_\gen|_V=0$\\[1pt] $\delta S_\geom=\eta\,\delta A$};
+\foreach \i in {1,2,3}{\draw[arr] (d\i)--(p\i);}
+\node[res] (c) at (5.25,-2.35) {common region, reference and variations\quad$\Longrightarrow$\quad $\delta\langle K_B\rangle=2\pi\eta\,\delta\Sspec[w_B]$};
+\draw[arr] (p1.south)--(c.north -| p1.south);
+\draw[arr] (p2.south)--(c.north);
+\draw[arr] (p3.south)--(c.north -| p3.south);
+\draw[<->,dashed,thick,gray] (p1.east)--(p2.west) node[midway,above,font=\scriptsize,text=black,align=center] {Thm.\\ \ref{thm:compat}};
+\draw[<->,dashed,thick,gray] (p2.east)--(p3.west) node[midway,above,font=\scriptsize,text=black,align=center] {first\\ law};
+\end{tikzpicture}

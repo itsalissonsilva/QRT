@@ -1,0 +1,82 @@
+\section{Spectral curvature}\label{sec:curvature}
+
+Once a region carries an intrinsic metric, its curvature is determined. This section derives it from the reconstructed metric, explains when it has a direct resource interpretation, and introduces the weighted curvature functional that enters the gravitational argument. The content of the section is purely geometric and does not use any equilibrium hypothesis.
+
+\subsection{Piecewise flat geometry and Regge curvature}
+
+Glue nondegenerate Euclidean tetrahedra along matching faces to form a three-dimensional simplicial complex $K$. Each tetrahedron is flat, so all curvature is concentrated on the edges, which are the codimension-two \emph{hinges}. Around an interior edge $e$, the tetrahedra containing it meet with interior dihedral angles $\theta_{e\sigma}$. In flat space these angles add up to $2\pi$. The \emph{deficit angle}
+\begin{equation}\label{eq:deficit}
+\epsilon_e=2\pi-\sum_{\sigma\supset e}\theta_{e\sigma}
+\end{equation}
+measures the rotation acquired by a vector transported around the edge (Figure~\ref{fig:hinge}). It is positive for a cone-like positive curvature. At a boundary edge the corresponding quantity is the bending $\psi_e=\pi-\sum_{\sigma\supset e}\theta_{e\sigma}$, which measures how much the boundary turns at that edge. The total curvature of $K$ is then Regge's sum $\sum_{e\,\mathrm{int}}l_e\epsilon_e$ \citep{Regge1961}, and under controlled refinement it approximates the integral of the scalar curvature \citep{CheegerMullerSchrader1984}.
+
+\begin{figure}[t]
+\centering
+\input{figures/fig_hinge}
+\caption{Regge curvature around an interior hinge. Left: tetrahedra (shown in a cross-section transverse to the edge $e$) meet around $e$ with interior dihedral angles $\theta_{e\sigma}$. Right: if the angles do not add up to $2\pi$, the missing wedge is the deficit angle $\epsilon_e=2\pi-\sum_\sigma\theta_{e\sigma}$. The edge contributes $l_e\epsilon_e$ to the curvature, and the curvature measure $\Qcurv$ places weight $\epsilon_e$ per unit length along $e$.}
+\label{fig:hinge}
+\end{figure}
+
+\subsection{The intrinsic-volume identity}
+
+Curvature can also be expressed through intrinsic volumes. For a convex body $P$ in $\mathbb R^d$ the Steiner formula
+\begin{equation}\label{eq:steiner}
+\mathrm{Vol}_d(P+tB)=\sum_{j=0}^d\kappa_{d-j}V_j(P)\,t^{d-j}
+\end{equation}
+defines the intrinsic volumes $V_j$, where $B$ is the unit ball and $\kappa_k$ the volume of the unit $k$-ball. The coefficient $V_{d-2}$ is carried by the codimension-two faces: near a hinge $h$ of a simplex the outward normals fill a planar wedge of opening $\pi-\theta_h$, so that $V_{d-2}(\sigma)=\frac1{2\pi}\sum_h v_h(\pi-\theta_{h\sigma})$, where $v_h$ is the $(d-2)$-volume of $h$.
+
+For a finite pure simplicial $d$-complex $K$ with matching Euclidean simplices, define the alternating valuation
+\begin{equation}\label{eq:alternating}
+\mathcal V_{d-2}(K)=\sum_{k=d-2}^d(-1)^{d-k}\sum_{\sigma^k\in K}V_{d-2}(\sigma^k).
+\end{equation}
+
+\begin{theorem}[Intrinsic-volume curvature identity]\label{thm:euler-link}
+For every such complex,
+\begin{equation}\label{eq:euler-link}
+2\pi\,\mathcal V_{d-2}(K)=\sum_h v_h\Big[2\pi-\pi\,\chi(\mathrm{lk}\,h)-\sum_{\sigma\supset h}\theta_{h\sigma}\Big],
+\end{equation}
+where $\chi(\mathrm{lk}\,h)$ is the Euler characteristic of the link graph of the hinge $h$.
+\end{theorem}
+
+\begin{proof}
+Fix a hinge $h$ lying in $t_h$ top simplices and $f_h$ facets. The top simplices contribute $v_h(t_h\pi-\sum_\sigma\theta_{h\sigma})/(2\pi)$ to $\mathcal V_{d-2}$. A facet is a $(d-1)$-simplex in which $h$ is a face of codimension one; its $V_{d-2}$ is half its boundary volume, so each facet contributes $-v_h/2$. The hinge itself contributes $+v_h$. The link graph has $f_h$ vertices and $t_h$ edges, so $\chi(\mathrm{lk}\,h)=f_h-t_h$. Multiplying the sum by $2\pi$ gives $v_h(2\pi-\pi\chi-\sum\theta)$, and summing over hinges proves the identity.
+\end{proof}
+
+The identity uses only the intrinsic metrics of the simplices. It needs no orientation and no ambient Euclidean embedding. When $K$ is a manifold with boundary, interior hinges have circle links ($\chi=0$) and boundary hinges have interval links ($\chi=1$). In three dimensions the identity then reads
+\begin{equation}\label{eq:regge-3d}
+2\pi\Big(\sum_TV_1(T)-\sum_fV_1(f)+\sum_el_e\Big)
+=\sum_{e\in\mathrm{int}}l_e\epsilon_e+\sum_{e\subset\partial K}l_e\psi_e .
+\end{equation}
+After the independently measured boundary bending is subtracted, what remains is the interior Regge curvature,
+\begin{equation}\label{eq:regge-interior}
+\boxed{\;2\pi\Big(\sum_TV_1(T)-\sum_fV_1(f)+\sum_el_e\Big)-\sum_{e\subset\partial K}l_e\psi_e=\sum_{e\in\mathrm{int}}l_e\epsilon_e .\;}
+\end{equation}
+The Euler characteristic is essential. Two tetrahedra sharing only an edge have a link of two disjoint intervals, $\chi=2$, and treating that edge as an ordinary boundary edge would introduce a spurious term $\pi v_h$.
+
+\subsection{Two readings of the identity}
+
+Equation~\eqref{eq:regge-3d} can be read in two ways, corresponding to the two formulations of Section~\ref{sec:geometry}.
+
+In the \emph{principal formulation}, all intrinsic volumes on the left are computed from the metric reconstructed from pair evaluations. The identity is then a theorem about that metric, and the curvature it computes is a nonlinear geometric observable of genuine spectral data. No multipartite price needs to equal an intrinsic volume.
+
+In the \emph{stronger formulation}, every calibrated multipartite price of a tetrahedron, a face and an edge equals the corresponding $V_1$, as in~\eqref{eq:V1-prices}. The left side of~\eqref{eq:regge-3d} is then literally an alternating sum of measured resource prices, so curvature is measured by resource costs directly. This direct reading is special to three dimensions. For $d\ge4$ the relevant intrinsic volume $V_{d-2}$ has degree $d-2$ in the lengths, while prices are linear in them. Theorem~\ref{thm:tetra} shows that the direct reading can fail even when the metric reading holds.
+
+\subsection{The curvature measure and its weighted form}
+
+For the gravitational argument we need curvature as a measure that can be integrated against a weight. On a piecewise flat three-manifold define the signed measure
+\begin{equation}\label{eq:qcurv}
+\Qcurv=\sum_{e\in\mathrm{int}}\epsilon_e\,\mathcal H^1|_e ,
+\end{equation}
+which spreads the deficit of each interior edge uniformly along its length ($\mathcal H^1$ is the length measure). Its total mass is the Regge sum $\sum_{\mathrm{int}}l_e\epsilon_e$. Under a refinement in which the piecewise flat metrics converge to a smooth metric with uniformly bounded simplex shapes, the Lipschitz--Killing convergence theorem of \citet{CheegerMullerSchrader1984} gives weak convergence
+\begin{equation}\label{eq:qcurv-limit}
+\dd\Qcurv\;\longrightarrow\;\tfrac12R^{(3)}\,\dd V ,
+\end{equation}
+in the convention in which the scalar curvature of a round sphere is positive.
+
+For a continuous weight $w$ we define the \emph{weighted spectral-curvature functional}
+\begin{equation}\label{eq:sspec}
+\boxed{\;\Sspec[w]=\frac1{2\pi}\int_Bw\,\dd\Qcurv\;\longrightarrow\;\frac1{4\pi}\int_Bw\,R^{(3)}\,\dd V .\;}
+\end{equation}
+On the complex it is $\frac1{2\pi}\sum_{e}\epsilon_e\int_ew\,\dd s$. When a region cuts an edge, the measure is restricted to the part inside, and no artificial cutting boundary is counted as curvature.
+
+Three remarks fix its status. First, the convergence in~\eqref{eq:sspec} is a statement about values. The gravitational argument also differentiates $\Sspec$ with respect to the geometry, and value convergence does not justify exchanging a derivative with a refinement limit: $a\sin(t/a^2)$ tends to zero uniformly while its derivative at zero is $1/a$. Convergence of first variations along the physical family of geometries is therefore a separate hypothesis, contained in Postulate~\ref{post:geometry}. Second, the weight is not selected by the geometry. For radial weights the layer-cake identity $\Sspec[w_\ell]=\ell^{-1}\int_0^\ell s\,\Sspec^{\mathrm{int}}(B_s)\,\dd s$, valid for $w_\ell=(\ell^2-r^2)_+/(2\ell)$, shows how the quadratic weight averages the curvature of nested balls. Any other radial weight gives a different average. Third, despite its notation, $\Sspec[w]$ is a geometric functional with dimensions of area. It is not a thermodynamic entropy, an action or a spectral point, and nothing in this section identifies it with one.
