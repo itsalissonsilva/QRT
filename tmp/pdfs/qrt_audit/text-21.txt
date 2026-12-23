@@ -1,0 +1,52 @@
+    Equation (49) is a conditional representation of the entanglement-equilibrium principle (Jacobson
+2016), in which the curvature is supplied by resource evaluations and the matter response by modular
+data, not a new and independent gravitational law.  The theorem itself is an identity on a common
+domain, not a derivation of equilibrium.  Its assumptions are the compatibility conditions of the theory:
+assumption 1 relates intrinsic and modular geometry, assumption 2 relates entropy and geometry, and
+assumption 3 relates entropy and modular structure.  When they hold only approximately, the defect
+of  (49) is bounded by the sum of the individual defects measured in one norm on the same domain
+(Appendix     E), whereas defects computed in diﬀerent models cannot be added.  The physical origin of
+equilibrium is not addressed by the theorem and remains open.
+7.3     From equilibrium to the Einstein equation
+Equation  (49)  relates  two  numbers  for  one  ball,  and  a  tensor  ﬁeld  equation  follows  from  it  only
+under further local hypotheses, by the entanglement-equilibrium argument (Jacobson                          2016) with the
+curvature supplied by Cspec.
+    Work in a smooth four-dimensional Lorentzian geometry with signature (−+++) and a locally ﬂat
+reference.  For every point in a neighbourhood, every unit timelikeu in an open set, and all suﬃciently
+small ℓ, consider the ball Bℓ orthogonal to u with lapse wB, and assume:
+
+(E1)   Equation (49) holds for each of these balls, for one common metric perturbation δgab  and one
+       common stress perturbation δ⟨Tab⟩.
+
+(E2)   The matter response is local in the stress tensor,
+                                              ∫
+                              δ⟨KB⟩ = 2πℏ
+                                               BℓwBδ⟨Tuu⟩ dV  +o(ℓ4),   Tuu =Tabuaub,                       (50)
+       as for a conformal vacuum (Casini et al.          2011).  Relevant operators of low dimension can change
+       this scaling and must be controlled separately.
+
+(E3)   The  ball  has  vanishing  extrinsic  curvature  at  the  reference  and  the  background  stress  is  sub-
+       tracted, so that
+                                                         δR(3) = 2δGuu,                                                         (51)
+       fromR(3) +K2 −KijKij = 2Gabuaub, whose extrinsic terms have zero ﬁrst variation atKij = 0.
+
+(E4)   The defects of all identities used are o(ℓ4), uniformly in the normals used, and the continuum
+       limit exists with the microscopic cutoﬀ small compared with ℓ.
+
+(E5)   The perturbations δGab and δ⟨Tab⟩ are continuous at the centre.
+    By (28), 2πηδCspec[wB] =  η        ∫                                        50) and using (51),
+                                     2   BwBδR(3) dV .  Equating with (
+                                       ∫       (                       )
+                                                 δGuu − 2πℏη δ⟨Tuu⟩     dV  =o(ℓ4).                                      (52)
+                                        BℓwB
+
+The weight is positive with mass 4πℓ4/15 and normalized second momentℓ2δij/7, so after division by
+the mass it is an approximate identity as ℓ → 0, and continuity gives Eabuaub = 0 at the centre, with
+Eab  = δGab −  2πℏηδ⟨Tab⟩.  This holds on an open cone of timelike vectors, and a quadratic form that
+vanishes on an open set vanishes identically, so Eab = 0.  With the normalization
+
+                                                         η =    14ℏG,                                                                   (53)
+
+the coeﬃcient is 2π/(ℏη) = 8πG.
+
+                                                             21

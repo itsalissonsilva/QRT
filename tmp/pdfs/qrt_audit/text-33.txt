@@ -1,0 +1,58 @@
+Ted  Jacobson  and  Manus  R.  Visser.   Gravitational  thermodynamics  of  causal  diamonds  in  (A)dS.
+  SciPost Physics, 7:079, 2019.  doi:  10.21468/SciPostPhys.7.6.079.
+
+Martin  Lotz  and  Joel  A.  Tropp.   Sharp  phase  transitions  in  Euclidean  integral  geometry.   ACM
+  Technical Report 2020-01, California Institute of Technology, 2020.
+
+Pengzi Miao and Luen-Fai Tam.  On the volume functional of compact manifolds with boundary with
+  constant scalar curvature. Calculus of Variations and Partial Diﬀerential Equations, 36(2):141–171,
+  2009.  doi:  10.1007/s00526-008-0221-2.
+
+Ettore Minguzzi.  Lorentzian causality theory.  Living Reviews in Relativity, 22:3, 2019.  doi:  10.1007/
+  s41114-019-0019-x.
+
+Vincenzo Morinelli. The Bisognano–Wichmann property on nets of standard subspaces, some suﬃcient
+  conditions.  Annales Henri Poincaré, 19(3):937–958, 2018.  doi:  10.1007/s00023-017-0636-4.
+
+Michael Müger. Superselection structure of massive quantum ﬁeld theories in 1+1 dimensions. Reviews
+  in Mathematical Physics, 10(8):1147–1170, 1998.  doi:  10.1142/S0129055X98000380.
+
+OpenAI.      Euclidean   geometry   in   the   asymptotic   spectrum   of   tensors.      Preprint,   Novem-
+  ber      2026.                 URL     https://mathcommunity.github.io/oai-math-revised/papers/
+  Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.
+  pdf.
+
+Tullio  Regge.   General  relativity  without  coordinates.   Il  Nuovo  Cimento,  19:558–571,  1961.   doi:
+  10.1007/BF02733251.
+
+Igor Rivin and Jean-Marc Schlenker.  On the Schläﬂi diﬀerential formula.  arXiv:math/0001176, 2000.
+
+Volker Strassen.  The asymptotic spectrum of tensors.  Journal für die reine und angewandte Mathe-
+  matik, 384:102–152, 1988.  doi:  10.1515/crll.1988.384.102.
+
+Stephen  J.  Summers  and  Richard  K.  White.    On  deriving  space-time  from  quantum  observables
+  and  states.    Communications  in  Mathematical  Physics,  237(1):203–220,  2003.    doi:   10.1007/
+  s00220-003-0865-x.
+
+Dmitri V. Vassilevich. Heat kernel expansion:  user’s manual. Physics Reports, 388:279–360, 2003. doi:
+  10.1016/j.physrep.2003.09.002.
+
+Péter Vrana and Jeroen Zuiddam. The asymptotic spectrum of tensors is connected. arXiv:2611.34664,
+  2026.
+
+Hans-Werner Wiesbrock.  Half-sided modular inclusions of von Neumann algebras.  Communications
+  in Mathematical Physics, 157:83–92, 1993.  doi:  10.1007/BF02098019.
+
+Avi  Wigderson  and  Jeroen  Zuiddam.   Asymptotic  spectra:   Theory,  applications,  and  extensions.
+  Bulletin of the American Mathematical Society, 63(2):199–331, 2026.  doi:  10.1090/bull/1880.
+
+
+
+
+
+
+
+
+
+
+                                                             33

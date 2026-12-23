@@ -1,0 +1,47 @@
+    At a ﬂat reference ball in three dimensions, the terms in whichδw orδ(dV ) multiplyR = 0 vanish,∫
+so δCspec[wB] =   14π   BwBδR(3) dV  and Theorem             5.3 gives
+                                                    ∫
+                               δA − 2ℓδV  = −12                                                                          (34)
+                                                      BwBδR(3) dV  = −2πδCspec[wB].
+The ﬁrst equality is pure geometry, while the second uses the continuum and ﬁrst-variation hypotheses
+for the curvature measure.  At ﬁxed volume,
+                                                δA⏐⏐V  = −2πδCspec[wB],                                                        (35)
+so positive curvature inside the ball reduces its area at ﬁxed volume.  Flatness is essential:  a curved
+cylinder [0,π/k] ×Sn−1(r0) with k2 = (n − 2)/r20  and w = sin(kt)/k satisﬁes (32) with χ = 0 but is
+not a ball, and in one dimension DR∗ ≡ 0 (Appendix                   E). At a curved reference the omitted weight
+and volume terms must be restored by subtracting the reference curvature.
+6     Statistical structure of quantum relationships
+The geometry of a region changes when its relationships change, and so does its entropy.  To compare
+the two we need the statistical structure of the relational system.  Three things must be kept apart,
+namely the geometry that resource evaluations reconstruct, the counting that a physical trace assigns
+to  an  ensemble,  and  the  entropy  of  a  state  relative  to  that  trace.   None  of  them  determines  the
+others:  the states √p|00⟩ + √1 −p|11⟩ with diﬀerent p have the same tensor class, hence the same
+spectral data and the same reconstructed lengths, but diﬀerent entanglement entropies, and a count
+of microstates does not ﬁx the populations of an ensemble.
+6.1     Entropy and constrained response
+The physical trace, chargesQa and constraints of the relational system deﬁne its ensembles.  Entropies
+are von Neumann entropies with natural logarithms and Boltzmann’s constant set to one.  On a ﬁnite-
+dimensional support a faithful reference stateσ has modular HamiltonianKσ = − logσ, and for every
+traceless Hermitian perturbation X  supported there
+                                                 dSσ(X) = Tr (KσX).                                                         (36)
+This entanglement ﬁrst law holds for every variation, so it is a response identity, not an equilibrium
+condition.  Equilibrium is a statement about a particular entropy on a particular set of variations, and
+that set is physical:  the variations that preserve the prepared or conserved charges, together with the
+comparison maps that identify states when the region changes.  When the comparison moves, the ﬁrst
+variation includes the change of the comparison and not only the change of the state.
+    A  region’s  statistical  response  is  usually  described  through  two  physical  reductions  of  the  same
+state.  One captures the degrees of freedom whose conﬁguration determines the reconstructed geometry,
+and the other the remaining matter.  We write ΦG  and ΦM  for the reductions, with faithful reduced
+references  and  modular  Hamiltonians KG,KM,  and SG,SM  for  the  reduced  entropies,  with  upright
+labels that distinguish them from Newton’s constant G.  The two reductions are descriptions of one
+region speciﬁed by the physical system, and nothing requires them to be independent tensor factors.
+Let C be the real span of the identity and the constrained charges, and T  = C⊥ the tangent space of
+variations that keep them ﬁxed.
+Theorem 6.1  (Complete tangent criterion).                The sum SG +SM  is stationary on  the full constraint
+tangent T  if and only if
+                                               Φ∗G(KG) + Φ∗M(KM) ∈ C.                                                       (37)
+    By (36) the derivative of SG +SM  along X  is Tr ((Φ∗GKG + Φ∗MKM)X),  and a linear functional
+vanishes on C⊥  exactly when its representative lies in C.  If the criterion fails, the component of the
+left side orthogonal to C is itself an admissible perturbation along which the entropy sum changes.
+
+                                                             17

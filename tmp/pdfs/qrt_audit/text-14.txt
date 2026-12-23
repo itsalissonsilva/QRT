@@ -1,0 +1,53 @@
+where vh is the (d − 2)-volume of h.  For a ﬁnite pure simplicial d-complex with matching Euclidean
+simplices deﬁne
+                                                       d∑
+                                      Vd−2(K) =            (−1)d−k  ∑        Vd−2(σk).                                          (19)
+                                                    k=d−2             σk∈K
+Theorem 5.1 (Intrinsic-volume curvature identity).                 For every such complex,
+                                                           [                               ]
+                                  2π Vd−2(K) = ∑        vh   2π −πχ(lkh) − ∑          θhσ   ,                                     (20)
+                                                     h                            σ⊃h
+
+where χ(lkh) is the Euler characteristic of the link graph of the hinge h.
+
+Proof.   Leth lie inth top simplices andfh facets.  The top simplices contributevh(thπ −∑σθhσ)/(2π)
+to Vd−2.   In  a  facet, h  has  codimension  one  and Vd−2  is  half  the  boundary  volume,  so  each  facet
+contributes −vh/2.   The  hinge  contributes  +vh.   The  link  graph  has fh  vertices  and th  edges,  so
+χ(lkh) =fh −th.  Multiplying by 2π and summing over hinges proves the identity.
+
+    The identity uses only the intrinsic metrics of the simplices, with no orientation or ambient em-
+bedding.  For a manifold with boundary, interior hinges have circle links (χ = 0) and boundary hinges
+interval links (χ = 1), and in three dimensions
+                              ( ∑                                   )
+                           2π       V1(T ) − ∑     V1(f) + ∑      le   =  ∑    leϵe +  ∑      leψe.                            (21)
+                                 T              f              e          e∈int        e⊂∂K
+
+Subtracting the independently measured boundary bending leaves the interior Regge curvature,
+                              ( ∑                                   )
+                           2π       V1(T ) − ∑     V1(f) + ∑      le  −  ∑      leψe =  ∑     leϵe.                       (22)
+                                 T              f              e         e⊂∂K            e∈int
+
+The Euler characteristic matters:  two tetrahedra that share only an edge have a link of two disjoint
+intervals, χ  =  2,  and  treating  that  edge  as  an  ordinary  boundary  edge  would  add  a  spurious πvh.
+When all intrinsic volumes are computed from the metric reconstructed from pair evaluations, (22)
+expresses the curvature of the relational geometry as a nonlinear function of genuine resource data.
+5.3     Multipartite prices as intrinsic volumes
+A genuine point also prices labels shared by three or more parties, and in some resource systems these
+prices are themselves geometric.  For a conﬁguration xi ∈ R3 the strongest such property is
+
+                                c log2F(DS(2)) =V1(convS)       for every S ⊆V.                                  (23)
+
+Every ﬁnite Euclidean conﬁguration admits genuine points with exactly these prices (OpenAI                              2026,
+Thm. 1.1), and if a whole Euclidean ﬂat is embedded in a compatible spectral space, the prices are
+forced to have this form (OpenAI            2026, Thm. 5.3).  Kubota’s projection formula explains why V1  is
+the natural multipartite price:  in three dimensions
+                                                               ∫
+                                            V1(convS) = 2                     4π,                                                  (24)
+                                                                 S2Wn(S) dΩ
+where Wn(S) is the length of the projection of S  onto the direction n (Lotz and Tropp                           2020).  For
+laboratories on a line with quantum links between neighbours, the cost of a coherent shared label among
+a subset is the accumulated link cost between its two extreme members, a one-dimensional width, and
+averaging  such  directional  services  isotropically  would  give  (24).   The  one-dimensional  statement  is
+
+
+                                                              14

@@ -1,0 +1,53 @@
+operator  that  controls  how  area  and  volume  respond  to  deformations  (Theorem                    5.3),  an  equation
+studied in a related variational setting by           Miao and Tam        (2009).  As a result,  the modular lapse is
+exactly the weight with which curvature must be integrated to describe the ﬁrst-order deformation
+of  the  ball.  Both  facts  are  established  separately,  and  QRT  builds  on  their  coincidence:  the  state-
+dependent dynamics of the observables of a region and the geometric response of its intrinsic space
+are weighted in the same way.
+    Two further physical inputs are needed before the two responses can be compared.  The geometric
+part of the generalized entropy Sgen  of the region must respond to area, δSgeom  = ηδA, with η  the
+entropy per unit area.  The modular and resource descriptions must also refer to one physical geometry,
+with the same ball, units and lapse.  Under these conditions the statistical response of the region at
+ﬁxed volume V  can be written as one relational quantity,
+                                         δSgen⏐⏐V  =δ⟨KB⟩ − 2πηδCspec[wB],                                                 (2)
+
+
+which compares the modular response δ⟨KB⟩ of the matter in the ball with the curvature Cspec[wB]
+reconstructed from resource evaluations and weighted bywB.  Gravitational equilibrium is the vanish-
+ing of this response, and in this form it is a conditional representation of the entanglement-equilibrium
+principle (Jacobson      2016) in terms of relational data, not a new and independent gravitational law.
+1.4     Results and scope
+The paper establishes three principal results, each under hypotheses stated where it is proved.
+
+   1.  Genuine quantum resource evaluations determine an intrinsic geometry and its curvature, along
+       the  chain FU(Dij(2))  → hspec  → R(3)  from  prices  to  metric  to  curvature.   Calibrated  pair
+       evaluations of coherent shared labels reconstruct simplicial metrics, a regional normalization law
+       glues them into an intrinsic geometry, and its curvature follows from an exact intrinsic-volume
+       identity.  In  compatible  multipartite  resource  systems,  whose  prices  are  intrinsic  volumes,  the
+       identity expresses Regge curvature directly as a sum of prices (Sections                   3 and   5).
+
+   2.  The weight of modular localization is singled out by geometry:  on a ﬂat ball the lapse wB is the
+       unique solution of DR∗hw =  2ℓh with w = 0 and ∂νw = −1 on the boundary, and it governs the
+       ﬁrst-order deformation of the ball at ﬁxed volume (Section                 5).
+
+   3.  Under explicit physical assumptions, gravitational equilibrium is the vanishing of the relational
+       response  (2),  a  balance  between  the  modular  response  of  matter  and  resource-reconstructed
+       curvature.  With further local hypotheses it implies the linearized Einstein equation (Section                       7).
+
+In support of these results, Section         4 shows that operational inﬂuence deﬁnes causal order through a
+commutant condition, that operational and modular localization agree exactly on a light ray under an
+interval-completeness condition, and that a common symmetry forces resource and modular metrics
+to agree up to one constant.  Section        6  shows that common charge potentials and charge–area relations
+produce entropy compensation and area ﬁrst laws, while an exact obstruction shows that a statistical
+foundation needs more than an ordinary decomposition of geometry and matter into tensor factors.
+The  established  ingredients  retain  their  attribution:  asymptotic  spectra  and  their  Euclidean  repre-
+sentation,  modular  theory  and  its  reconstruction  theorems,  Regge  calculus,  the  conformal  modular
+Hamiltonian and the entanglement-equilibrium derivation of the Einstein equation.  The contribution
+of QRT is a common physical formulation, the representation of geometry through genuine resource
+evaluations, the explicit conditions under which the descriptions combine, and the exact results that
+show where they fail to combine.
+    The unity of the theory is its physical hypothesis, while what is established consists of exact math-
+ematical  relationships,  restricted  physical  realizations  and  a  conditional  gravitational  consequence.
+
+
+                                                               3

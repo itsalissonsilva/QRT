@@ -1,0 +1,48 @@
+6.2     Common potentials
+The simplest physical mechanism that satisﬁes the criterion is a set of potentials shared by the two
+descriptions, as the following proposition shows.
+Proposition  6.2  (Common  potentials).              If  the  two  descriptions  are  prepared  in  Gibbs  states σG ∝
+e−∑a λaQG,a  and σM ∝e−∑a λaQM,a  with the same potentials λa, selected by the preparation indepen-
+dently of any area, then                                                       ) +cI,                                           (38)
+                                      KG +KM = ∑λa(QG,a +QM,a
+                                                        a
+and every variation that ﬁxes the total charges satisﬁes
+
+                                    δSG +δSM = 0,   δSG = ∑                 λaδ⟨QG,a⟩.                                         (39)
+                                                                         a
+    This is equilibrium with respect to exchange of conserved charges, written in modular language.
+The geometric and matter descriptions compensate each other’s entropy because they exchange the
+same charges at the same potentials.
+6.3     Charge and area
+Compensation alone does not involve area, so an area response requires a second, independent relation
+between a geometric charge and the reconstructed area.  Suppose a physical charge QG  satisﬁes, on
+the relevant tangent,
+                                         δ⟨QG⟩ =κδA,   δSG =λδ⟨QG⟩.                                               (40)
+Then
+                                          δSG =λδQG =ηδA,   η =λκ.                                               (41)
+The  ﬁrst  relation  must  come  from  an  independent  deﬁnition  of  the  charge  and  an  independent  re-
+construction of the area, never from a charge deﬁned to be proportional to the desired area.  When
+observables or comparison maps change with the geometry, both diﬀerentials include those changes.
+On a full tangent the operator form of  (40) is QG −κ ˆA ∈ C, where  ˆA represents the area diﬀerential
+at the reference (Appendix        D).
+6.4     An example:  connected assembly
+A ﬁnite model realizes these relations together with genuine resource geometry.  Identical triangular
+cells are assembled into a connected strip by sharing quantum communication buses along their edges.
+Each cell carries a genuine three-party spectral point, neighbouring cells agree on the full resources
+of  their  shared  edges,  and  every  cell  has  the  same  reconstructed  area a  = √3ξ2,  so  a  strip  of N
+cells  has  area A  = Na.   The  number NG  of  assembled  cells  is  exchanged  with  the  number NM  of
+matter quanta, so NG  alone is not conserved and the conserved charge is the total NG +NM.  The
+admissible microstates are counted by the physical trace, which gives Fibonacci multiplicities for the
+legal interlocking of cells.  At a common-charge reference with potential λ, the actual populations give
+KG =λNG +c, so that
+
+                                 dSG =λ dNG =  λ√3ξ2 dA,        dSG + dSM = 0,                                    (42)
+
+on the complete tangent of the declared preparation domain, and in each of two overlapping regions
+once  their  seam  constraints  are  imposed.   The  charge  is  physical,  the  area  is  reconstructed  from
+genuine resource data, the entropy comes from the physical trace, and none of them was deﬁned from
+the desired slope.  The geometry changes only by assembling or removing rigid cells:  the size of the
+strip varies, but not its intrinsic shape or curvature, and there is no enclosed three-volume.  The model
+describes rigid constituent assembly, not a boundary with variable intrinsic curvature.
+
+                                                              18

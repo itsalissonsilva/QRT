@@ -1,0 +1,49 @@
+Theorem  7.2  (Conditional  Einstein  implication).               Under  Theorem       7.1,  hypotheses  (E1)–(E5)  and
+η = 1/(4ℏG),
+                                                   δGµν = 8πGδ⟨Tµν⟩                                                      (54)
+at the centre, for the stated class of ﬁrst-order variations.
+    Each  hypothesis  is  needed:  a  single  radius  does  not  suﬃce,  because  a  ﬁxed  kernel  has  Fourier
+blind spots, and a single timelike normal determines only one contraction of Eab.  Identities veriﬁed
+for diﬀerent perturbations at diﬀerent normals cannot be combined into a tensor equation.  The Gauss
+relation in the form (51) requires a time-symmetric reference and subtracted background stress.  The
+result is ﬁrst order and implies no nonlinear equation, and a cosmological term can enter only as an
+integration constant of trace-free formulations.
+    The normalization (53) deﬁnes G through the entropy density, and it does not predict that this
+G equals the coupling measured by the motion of bodies.  Couplings deﬁned by an action, an entropy
+density, an equilibrium condition and a measured response are distinct quantities until one model shows
+that they agree.  Induced gravity illustrates this, since for a scalar ﬁeld with curvature couplingξR and
+a common proper-time regulator the heat-kernel coeﬃcients (Vassilevich                      2003) give G−1ind ∝ 1 − 6ξR.
+The generalized area density including the curvature contact term matches it, η = 1/(4ℏGind), while
+the ordinary entanglement term alone does not:  at ξR = 1/6 the ﬁrst two vanish and the third does
+not.
+    The equilibrium derivation of the linearized Einstein equation is due to               Jacobson     (2016), its relation
+to  the  ﬁrst  law  of  causal  diamonds  is  developed  by        Jacobson  and  Visser       (2019),  and  the  modular
+Hamiltonian (50) is that of        Casini et al.   (2011).  Within QRT the curvature side is the reconstructed
+curvature of quantum relationships, and the shared lapse explains why it is weighted as the modular
+response requires.
+
+8     Physical realizations and limitations
+The hypotheses of the preceding sections are realized separately in several models, which are described
+here for what they show.  No property established in one model is transferred to another, none realizes
+the full gravitational result, and Table         1 summarizes which properties each model has.
+8.1     Localization on a line
+Right- and left-moving fermionic modes on a chain are shifted by one site per time step,  and local
+charge-preserving operations may exchange the two chiralities, and interventions and readouts deﬁne
+an  operational  order.   Only  light-ray  links  exist  directly,  so  the  relayed  order  is  ∆t ≥ |∆x|  on  a
+checkerboard  of  events,  and  operational  intervals  have  the  shape  of  causal  diamonds.   This  is  the
+lattice form of a general fact:  in any tensor product of two chiral nets, algebras of small diamonds at
+timelike separation commute, so direct inﬂuence is lightlike and timelike reachability needs relays.
+    With a supplied reference state, a product of chiral half-ﬁlled Fermi seas, the model has a controlled
+continuum limit.  Regional covariances converge strongly to the Hardy projection, and the actual ﬁnite-
+region modular automorphisms converge on ﬁxed smeared ﬁelds, uniformly for bounded modular time.
+The  proof  combines  a  spectral  argument  that  needs  no  uniform  gap  with  Araki’s  identiﬁcation  of
+the  modular  automorphisms  of  quasifree  states  (Araki            1971).   In  the  limit  the  operational  interval
+algebras coincide with the algebras reconstructed by twisted Haag duality (Baumgärtel et al.                           2002),
+and the modular ﬂow of each diamond acts through the conformal ﬁeld (12), with lapse wB.  For the
+gauge-invariant observables the identiﬁcation also holds with ordinary commutants of the separately
+neutral wedge algebras, because charge transport across the conformal point at inﬁnity is generated
+by neutral current operators, a step that uses standard properties of the U(1)-current net.  The same
+process supports a one-dimensional resource geometry:  Bell-pair sources and channel uses on the line
+have homogeneous costs that agree with measured arrival times after one calibration, as Theorem                            4.4
+
+                                                             22

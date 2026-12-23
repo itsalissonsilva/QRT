@@ -1,0 +1,52 @@
+7.1     One region, one comparison
+Take  a  small  causal  diamond  in  a  locally  ﬂat  region,  with  central  ball B  of  radius ℓ  and  lapse wB
+(Section   4).  All variations below act on one physical system and are compared with one reference state
+through one set of comparison maps.  The geometric and matter contributions to the entropy are two
+parts of the response of this single comparison, not entropies of independently existing subsystems.
+    The  matter  response  is  measured  by  the  regional  ﬁrst-law  generator KB,  the  operator  whose
+expectation gives the ﬁrst-order change of the matter entropy of B.  In a conformal vacuum it is
+                                                        ∫
+                                            KB = 2πℏ
+                                                          BwBT00 dV  + const                                                 (46)
+(Casini  et  al. 2011,  Eq.  (2.20)),  with  the  same  lapse  as  the  modular  ﬂow and  with ℏ  kept explicit.
+It should be distinguished from the full modular generator − log ∆ of the diamond’s algebra, which
+involves the region and its complement together, schematicallyKB−KB′, and annihilates the vacuum.
+For a continuum ﬁeld the regional density matrix does not exist, andKB enters only through regulated
+or relative-entropy ﬁrst variations:  the vanishing at ﬁrst order of the relative entropy of a perturbed
+state to the vacuum gives δSM =δ⟨KB⟩, with δ⟨KB⟩ the pairing with the ﬁxed reference generator.
+    The geometric response is measured by the area and volume of the reconstructed ball, which by (34)
+are tied to the weighted curvature Cspec[wB].
+7.2     The relational response
+The generalized entropy of the region is
+
+                                                   Sgen =Sgeom +SM,                                                           (47)
+
+where Sgeom is the physically deﬁned geometric contribution of Section                    6.5.
+Theorem 7.1 (Relational response).              Let X  be one space of physical variations at one common refer-
+ence state and region.  Assume that on X:
+   1.  The same geometry, units, lapse wB  and comparison maps enter  (34).
+
+   2.  The geometric entropy responds to area, δSgeom =ηδA, with constant η.
+
+   3.  The matter entropy obeys the ﬁrst law δSM =δ⟨KB⟩.
+
+Then at ﬁxed volume the generalized entropy responds as
+                                         δSgen⏐⏐V  =δ⟨KB⟩ − 2πηδCspec[wB].                                                (48)
+
+
+Consequently, generalized-entropy stationarity at ﬁxed volume on X  is equivalent to
+
+                                                δ⟨KB⟩ = 2πηδCspec[wB].                                                    (49)
+
+Proof.   By assumptions 2 and 3,δSgen =ηδA+δ⟨KB⟩.  By assumption 1 and (35),δA = −2πδCspec[wB]
+at ﬁxed volume.  Substituting gives (48), whose vanishing is (49).
+
+    Equation  (48)  is  the  organizing  expression  of  gravitation  in  QRT.  Its  ﬁrst  term  is  the  modular
+response  of  matter  in  the  region,  and  its  second  term  is  the  curvature  reconstructed  from  resource
+evaluations, weighted by the same lapse that deﬁnes the modular ﬂow, which is why the two can be
+compared at all.  Postulate        4 states that this common relational response vanishes, and (49) is that
+statement.  The equation needs only the curvature functional Cspec, so it holds whether that functional
+is computed from the reconstructed metric or, when multipartite prices are intrinsic volumes, directly
+as an alternating sum of prices.
+
+                                                              20

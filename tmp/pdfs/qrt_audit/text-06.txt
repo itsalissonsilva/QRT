@@ -1,0 +1,52 @@
+3.1     Resources and their asymptotic comparison
+The admissible preparation and conversion processes of a relational system deﬁne its resources.  Fix a
+ﬁnite set V  of parties (laboratories).  A resource is a tensor T ∈ ⨂i∈V Cni, which can be read as an
+unnormalized multipartite pure state with one factor per party.  We write T ≼T′ ifT  can be obtained
+from T′  by  local  linear  maps,  one  per  party,  and  this  restriction  is  the  free  operation.   Resources
+combine in two ways:  the tensor productT ⊗T′ means having both at once, and the direct sumT ⊕T′
+means a coherent alternative between them, with each party holding a ﬂag that records which one is
+present.  Modulo mutual restriction these operations make the resources a commutative semiring S
+with zero 0 and unit 1, the product tensor.  A positive integer q is identiﬁed with the diagonal tensor
+∑q
+  k=1ek ⊗ ··· ⊗ek,  an  unnormalized  GHZ-type  state  in  which  all  parties  hold  a  coherent q-valued
+label.  It is a coherent quantum resource, not a classically correlated random variable.
+    Exact convertibility is too rigid to deﬁne geometry, so the relevant notion is asymptotic.  We write
+T ≲T′, and say that T′ is asymptotically convertible into T , if T⊗n ≼T′⊗(n+o(n)), that is, if n copies
+of T  can  be  obtained  from n +o(n)  copies  of T′.   This  relation  is  characterized  completely  by  the
+family of functions deﬁned next.
+Deﬁnition 3.1.       A genuine spectral point of S is a map F  : S → R≥0 with
+
+                           F (0) = 0,   F (1) = 1,   F (T ⊕T′) =F (T ) +F (T′),
+                           F (T ⊗T′) =F (T )F (T′),   T ≼T′  ⇒ F (T ) ≤F (T′).
+
+The set Sp(S) of such points is the asymptotic spectrum.
+
+    Strassen’s spectral theorem states that T ≲ T′  if and only if F (T ) ≤ F (T′) for every F ∈ Sp(S)
+(Strassen   1988,  Wigderson and Zuiddam           2026).  Spectral points are thus a complete set of asymptotic
+resource monotones that respect both ways of combining resources.  Examples include ﬂattening ranks
+across bipartitions and the quantum functionals of             Christandl et al.    (2023).  The word genuine stresses
+that additivity under ⊕ and multiplicativity under ⊗ are both required.  Natural candidates such as
+geometric averages of ranks over several cuts are multiplicative but not additive (Appendix                        A).
+3.2     Shared labels and their prices
+The geometric probes are coherent shared labels, and for nonempty S ⊆V  we let
+
+                                                               q∑ ⨂
+                                                  DS(q) =              |k⟩i
+                                                              k=1 i∈S
+be the coherent q-valued label of the parties in S, with trivial factors elsewhere.  For two parties and
+q = 2 it is an unnormalized Bell pair, and for more parties a GHZ state.  Every genuine point satisﬁes
+
+                                         F(DS(q)) =qp(S)       for all q ≥ 1,                                                 (3)
+
+because q ↦→ F (DS(q))  is  multiplicative  and  monotone,  and  comparing qn  with  adjacent  powers  of
+two  forces  a  power  law.   Since  1 ≼ DS(q) ≼ q,  the  exponent  lies  in  [0, 1],  and  a  singleton  label  is
+free.  The exponent p(S) = log2F (DS(2)) is the dimensionless price of a coherently shared bit among
+S.  Because prices are measured in bits, logarithms of spectral values are taken to base two, while an
+unadorned log is natural.  On a region U  with genuine point FU  and physical calibration cU, the pair
+lengths are                                                        (Dij(2)).
+                                                lij =cU log2FU                                                            (4)
+The calibration converts a dimensionless price into a physical unit, for example an expected number
+of channel uses times a ﬁxed length per use.  It is not determined by the spectrum and must come
+from an independent operational procedure.
+
+                                                              6

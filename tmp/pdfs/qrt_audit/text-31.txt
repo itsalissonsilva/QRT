@@ -1,0 +1,51 @@
+Flat  ball.     For wB  =  (ℓ2 − r2)/(2ℓ)  in R3:   HesswB  =  −I/ℓ,  ∆wB  =  −3/ℓ, DR∗wB  =  2I/ℓ,
+wB|r=ℓ = 0, ∂rwB|r=ℓ = −1 and H = 2/ℓ.  Every defect term vanishes, giving (34).  In n dimensions
+the coeﬃcient is (n−1)/ℓ.  Around a reference of constant scalar curvatureR0, the weighted functional∫ w(R −R0) dV  together with the appropriate curved lapse.
+must be taken as   14π
+
+Curved cylinder.          On U  =  [0,π/k] ×Sn−1(r0)  with  metric  dt2 +r20dΩ2n−1, k2  =  (n − 2)/r20  and
+w  =  sin(kt)/k,  one  has  Rictt  =  0  and  Ric  on  the  sphere  equal  to  (n − 2)r−20 hT  = k2hT .   Since
+w′′ = −k2w, the adjoint gives DR∗w = 0.  At both ends w = 0 and the outward derivative is −1, and
+both boundary spheres are totally geodesic, so H  = 0 = χ.  All conditions of  (32) hold on a region
+with two boundary components.
+
+Combining  approximate  identities.                On  one  common  space X  of  variations,  abbreviate K′  =
+δ⟨KB⟩ and S′ =δCspec[wB], and deﬁne the defects
+
+                 estat =δSgeom +δSM,   epot =δSgeom −λδQG,   eQ =δQG −κδA,
+                               emod =δSM −K′,   ecurv =δA −  2ℓδV  + 2πS′,
+
+with η =λκ.  Direct expansion gives the exact identity
+
+                          estat −epot −λeQ −emod −ηecurv =K′ − 2πηS′ + 2ηℓ δV.
+
+On the ﬁxed-volume part of X  the last term vanishes, so in any dual norm ‖K′ − 2πηS′‖ ≤ ‖estat‖ +
+‖epot‖ +|λ|‖eQ‖ +‖emod‖ +|η|‖ecurv‖.  The estimate requires all defects to be deﬁned on the sameX.
+
+Kernel moments.           For wB  on a three-ball,
+                               ∫                             ∫
+                                                              BℓwBxixj d3x∫
+                                BℓwB d3x = 4πℓ415 ,              BℓwB d3x     = ℓ27 δij,
+so for a C4  function F , ( ∫ wBF)/( ∫ wB) = F (0) +  ℓ2                                                   52) therefore
+                                                                14∆F (0) +O(ℓ4).  Errors o(ℓ4) in (
+vanish after division by the mass, and the integrand vanishes at the centre.
+Normalization chain.           FromδCspec[wB] =   1       ∫ wBδR(3), the central equation reads  η         ∫ wBδR(3) =
+                                                       4π                  ∫ wBδTuu, so the coeﬃcient is 2π/(ℏη),2
+δ⟨KB⟩.  With (50) andδR(3) = 2δGuu this isη ∫ wBδGuu =  2πℏ
+which equals 8πG forη = 1/(4ℏG).  The kernel moments, the adjoint identity, this chain, the tetrahe-
+dral identity (25), the mean-width normalization and the curvature identity (21) on a complex with a
+nonzero interior deﬁcit were checked independently by a short symbolic and numerical computation.
+References
+Huzihiro  Araki.   On  quasifree  states  of  CAR  and  Bogoliubov  automorphisms.   Publications  of  the
+  Research Institute for Mathematical Sciences, 6:385–442, 1971.  doi:  10.2977/prims/1195193913.
+
+Huzihiro Araki and László Zsidó.  Extension of the structure theorem of Borchers and its application
+  to half-sided modular inclusions. Reviews in Mathematical Physics, 17:491–543, 2005. doi:  10.1142/
+  S0129055X05002388.
+
+Hellmut  Baumgärtel,  Matthias  Jurke,  and  Fernando  Lledó.   Twisted  duality  of  the  CAR-algebra.
+  Journal of Mathematical Physics, 43(8):4158–4179, 2002.  doi:  10.1063/1.1483376.
+
+
+
+                                                            31

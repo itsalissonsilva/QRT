@@ -1,0 +1,52 @@
+6.5    Correlations and nonfactorizing descriptions
+The physical entropy of a region must be prescribed by its physics,  not chosen to produce an area
+law.  The simplest choices show why the prescription must take correlations seriously, since if the two
+descriptions are taken to be tensor factors, then for any state
+
+                                            SG +SM =SGM +I(G : M),                                                    (43)
+
+and at an interacting joint Gibbs equilibrium, where the joint entropy is stationary at ﬁxed energy,
+
+                                              δ(SG +SM) =δI(G : M),                                                      (44)
+
+which is generally nonzero.  The conditional entropy S(G|M) =SGM −SM, which has an operational
+meaning in quantum state merging (Horodecki et al.              2007), removes this correlation term algebraically,
+so that δS(G|M) +δSM = 0 at ﬁxed energy, which makes compensation automatic but does not by
+itself produce an area response.
+
+Theorem  6.3  (Interacting  factors).          Let H  =  HG ⊗ HM  be  ﬁnite  dimensional  with  the  ordinary
+trace, and let σ =e−βH/ Tre−βH  be a faithful Gibbs state whose Hamiltonian has a nonzero genuine
+interaction, meaning a nonzero component with both partial traces vanishing.  Let the area A =AG ⊗I
+and volumeV  =VG⊗I be observables of the ﬁrst factor alone, and let T  be the full tangent orthogonal
+to I,H,V .  Then for a real constant η,
+
+                  dS(G|M) =η dA on T    ⇐⇒  σM = IMdM   and ηAG ∈ spanR{IG,VG}.                 (45)
+
+In particular, if η ⁄= 0, the area cannot change on any ﬁxed-volume variation.
+
+Idea of proof.   The ﬁrst law gives dS(G|M)(X) = Tr (X(Kσ −I ⊗KM)) with KM = − logσM.  Since
+Kσ =βH+logZ lies in span{I,H,V }, the area law holds on T  if and only ifI⊗KM+ηA =aI+bH+cV .
+The left side has no interaction component, so b = 0.  The pure-matter component forces KM  to be
+scalar, and the pure-geometry component gives ηAG ∈ span{IG,VG}.  Appendix                           D  gives the details
+and a quantitative bound on the defect.
+
+    The theorem concerns a deﬁnite class:  full interacting tensor factors, area and volume carried by
+one  factor,  a  ﬁxed  faithful  Gibbs  reference,  and  the  full  constrained  tangent.  Within  that  class  no
+entropy built from conditional entropy gives a nontrivial area response at ﬁxed volume.  The lesson
+is not that gravitational entropy is impossible, but that it is unlikely to come from a description in
+which  geometry  and  matter  are  independent  factors  with  geometry  carried  by  one  of  them.   More
+general relational descriptions remain open:  nonfactorizing physical algebras, boundary and matching
+constraints that change the tangent, additional conserved deformation charges, and area and volume
+observables with interaction components.  In what follows we writeSgeom for the geometric contribution
+to  the  generalized  entropy.   It  is  physically  deﬁned  by  the  system  and  may  include  boundary  and
+correlation terms, and mechanisms such as (41) show how it can respond to area.
+7     Gravitational equilibrium
+How does the geometry of physical quantum relationships change when those relationships are per-
+turbed?  Consider a small region whose observables have the modular description of Section                        4, whose
+intrinsic geometry is reconstructed as in Section           3, and whose entropy is deﬁned as in Section             6.  An
+admissible perturbation of the region’s relationships changes its state, its matter entropy and its re-
+constructed geometry at once.  Gravitation, in QRT, is the statement that these changes are balanced,
+and this section makes the balance precise.
+
+
+                                                             19

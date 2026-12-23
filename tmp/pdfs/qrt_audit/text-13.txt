@@ -1,0 +1,51 @@
+product vector to a product vector,  then H  would be a sum of local terms and ρ = ρA ⊗ρB  (Ap-
+pendix   C).  For  a  correlated  thermal  state  such  as ρ ∝ eβZ⊗Z  the  modular  ﬂow  maps |++⟩  to  an
+entangled vector for generict, so a genuine spectral point, the ﬂattening rank, changes along the ﬂow.
+Physical covariance must therefore relate regional charts that move with the symmetry, which is the
+form stated in Postulate       3.
+5     Curvature and geometric deformation
+The  intrinsic  geometry  of  Section      3  assigns  shapes  to  groups  of  laboratories.   How  these  shapes  ﬁt
+together across a region is its curvature, and how the geometry of a region responds when the rela-
+tionships change is its deformation.  This section derives both from the reconstructed metric, without
+any equilibrium hypothesis, and shows that the deformation of a ball is governed by the same lapse
+wB  that appeared in its modular ﬂow.
+5.1     Regge curvature
+Glue  nondegenerate  Euclidean  tetrahedra  along  matching  faces  into  a  three-dimensional  simplicial
+complex K.  Each tetrahedron is ﬂat, so curvature is concentrated on the edges, the codimension-two
+hinges.  Around an interior edgee the tetrahedra meet with interior dihedral anglesθeσ, which add up
+to 2π in ﬂat space.  The deﬁcit angle
+                                                    ϵe = 2π − ∑       θeσ                                                             (17)
+                                                                 σ⊃e
+is the rotation acquired by a vector carried around the edge (Figure                3).  At a boundary edge the corre-
+sponding bending is ψe =π − ∑σ⊃eθeσ.  The total curvature is Regge’s sum ∑∫ R dV ,  under controlled reﬁnemente intleϵe (Regge1961),
+which approximates half the integral of the scalar curvature,   12
+(Cheeger et al.    1984) (see (27) below).
+
+                                                                             ϵe
+
+
+
+                                           θeσ
+                                     e                                      e
+
+
+
+
+                             ﬂat: ∑σθeσ = 2π                 curved: ϵe = 2π − ∑σθeσ > 0
+
+Figure  3:   Regge  curvature  around  an  interior  hinge.   Left:   tetrahedra,  shown  in  a  cross-section
+transverse  to  the  edge e,  meet  around e  with  interior  dihedral  angles θeσ.   Right:  if  the  angles  do
+not add up to 2π, the missing wedge is the deﬁcit angle ϵe = 2π − ∑σθeσ.  The edge contributes leϵe
+to the curvature, and the curvature measure Qcurv places weight ϵe per unit length along e.
+
+5.2     The intrinsic-volume identity
+Curvature can also be expressed through intrinsic volumes Vj, which for a convex body P ⊂ Rd  are
+deﬁned by the Steiner formula
+
+                                                               d∑
+                                         Vold(P +tB) =            κd−jVj(P )td−j                                               (18)
+                                                              j=0
+where B  is the unit ball and κk  the volume of the unit k-ball.  Near a codimension-two face h of a∑
+simplex the outward normals ﬁll a planar wedge of opening π −θh, so Vd−2(σ) =   12π                          hvh(π −θhσ),
+
+                                                             13

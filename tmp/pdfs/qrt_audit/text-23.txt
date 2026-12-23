@@ -1,0 +1,49 @@
+leads one to expect for a translation-covariant price selection, whereas inhomogeneous tariﬀs on the
+same process fail.
+    The inputs of the model are explicit, and the reference state was chosen rather than selected by the
+dynamics, since the half-ﬁlled state of the original chain restricts to a maximally mixed state on the
+reachable sublattice and has trivial modular ﬂow.  The wiring, the clock and the chiral factorization
+are supplied, and with one spatial dimension DR∗ ≡ 0, so there is no curvature response.  The model
+shows that operational intervals and modular diamonds can coincide in a microscopic system, not that
+they do so in general.
+8.2     Connected assembly
+The connected strip of Section         6.4  realizes the statistical structure together with genuine local resource
+geometry:  a physical assembly charge, a reconstructed area proportional to it, a modular Hamiltonian
+linear in the charge, and therefore an exact area ﬁrst law with matter compensation, globally and in
+overlapping regions.  Its geometry varies only by assembly of rigid cells,  it has no enclosed volume,
+and its entropy belongs to a material interface.  It realizes (41) and Proposition                        6.2, but neither the
+weighted curvature response nor a relativistic modular stress.  Its global network prices also admit no
+single genuine point, although each local chart is genuine (Section                    3.5).
+8.3     Variable three-dimensional geometry
+Controller  qubits  modulate  the  success  probabilities  of  the  hopping  arms  through  which  fermionic
+matter moves, and the same arms implement a heralded communication service among laboratories
+shared  by  tetrahedral  cells.   The  service  prices  are  genuine:  a  quantum  functional  completes  them
+on  each  cell,  and  neighbouring  cells  agree  on  every  resource  supported  on  their  shared  faces.   In
+every recorded controller conﬁguration the pair prices give positive-deﬁnite three-dimensional Gram
+matrices,  so  reconstructed  volumes,  boundary  areas  and  Regge  curvatures  vary  with  the  controller
+state at ﬁxed cell and particle number.  Regional states are restrictions of the actual interacting Gibbs
+state, so their ﬁrst laws hold exactly.  The model has two limitations, and the ﬁrst is that its four-party
+prices obey Theorem         5.2, exceeding the intrinsic volumes of their own pair-reconstructed tetrahedra,
+so curvature is available only through metric reconstruction.  The second is that, with the marginal
+controller entropy as the geometric entropy, the full preparation domain contains a direction that ﬁxes
+energy, area, volume and curvature while changing that entropy, so no constant η gives an area law.
+This failure of the marginal entropy is established directly in the model and is a diﬀerent result from
+Theorem     6.3, which concerns conditional entropy in an interacting tensor product, although both show
+that a geometric entropy carried by one factor does not produce an area response.
+
+        Model                                           Resource     Modular          Area ﬁrst law         Weighted
+                                                 metric            localization                              curvature
+        Fermionic shift on a line              line only              yes (1+1)                  no                 no (n = 1)
+        Connected assembly strip           yes (local)                  no                       yes                 no (rigid)
+        Variable tetrahedral cells                  yes                  ﬁnite data          no              geometry only
+                                                                       only
+        Conformal ball benchmark           supplied                   yes                  supplied          yes (identity)
+
+Table 1:   Properties realized by each model.  “Supplied” means taken as input rather than derived.  No
+model realizes all four.
+
+9     Discussion
+Quantum Relational Theory shifts the starting point of the description of spacetime and matter from
+a  background  manifold  populated  by  independently  localized  systems  to  the  physical  relationships
+
+                                                                23

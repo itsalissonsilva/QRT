@@ -1,0 +1,57 @@
+Charles  H.  Bennett,  David  P.  DiVincenzo,  and  John  A.  Smolin.   Capacities  of  quantum  erasure
+  channels.  Physical Review Letters, 78(16):3217–3220, 1997.  doi:  10.1103/PhysRevLett.78.3217.
+
+Joseph J. Bisognano and Eyvind H. Wichmann. On the duality condition for a Hermitian scalar ﬁeld.
+  Journal of Mathematical Physics, 16:985–1007, 1975.  doi:  10.1063/1.522605.
+
+Joseph J. Bisognano and Eyvind H. Wichmann. On the duality condition for quantum ﬁelds.  Journal
+  of Mathematical Physics, 17:303–321, 1976.  doi:  10.1063/1.522898.
+
+Hans-Jürgen Borchers.  The CPT-theorem in two-dimensional theories of local observables.  Commu-
+  nications in Mathematical Physics, 143:315–332, 1992.  doi:  10.1007/BF02099011.
+
+Hans-Jürgen Borchers.  On the use of modular groups in quantum ﬁeld theory.  Annales de l’Institut
+  Henri Poincaré, Physique Théorique, 63(4):331–382, 1995.
+
+Ola  Bratteli  and  Derek  W.  Robinson.    Operator  Algebras  and  Quantum  Statistical  Mechanics  1.
+  Springer, Berlin, second edition, 1987.  doi:  10.1007/978-3-662-02520-8.
+
+Romeo  Brunetti,  Daniele  Guido,  and  Roberto  Longo.   Modular  structure  and  duality  in  conformal
+  quantum ﬁeld theory.  Communications in Mathematical Physics, 156:201–219, 1993.  doi:  10.1007/
+  BF02096738.
+
+Detlev Buchholz and Hanns Schulz-Mirbach. Haag duality in conformal quantum ﬁeld theory. Reviews
+  in Mathematical Physics, 2(1):105–125, 1990.  doi:  10.1142/S0129055X90000053.
+
+Detlev Buchholz,  Olaf Dreyer,  Martin Florig,  and Stephen J. Summers.  Geometric modular action
+  and  spacetime  symmetry  groups.   Reviews  in  Mathematical  Physics,  12(4):475–560,  2000.   doi:
+  10.1142/S0129055X00000174.
+
+Horacio Casini, Marina Huerta, and Robert C. Myers.  Towards a derivation of holographic entangle-
+  ment entropy.  Journal of High Energy Physics, 2011(5):036, 2011.  doi:  10.1007/JHEP05(2011)036.
+
+Jeﬀ Cheeger, Werner Müller, and Robert Schrader.  On the curvature of piecewise ﬂat spaces.  Com-
+  munications in Mathematical Physics, 92(3):405–454, 1984.  doi:  10.1007/BF01210729.
+
+Matthias Christandl, Péter Vrana, and Jeroen Zuiddam. Universal points in the asymptotic spectrum
+  of tensors. Journal of the American Mathematical Society, 36(1):31–79, 2023. doi: 10.1090/jams/996.
+
+Daniele  Guido,  Roberto  Longo,  and  Hans-Werner  Wiesbrock.    Extensions  of  conformal  nets  and
+  superselection  structures.   Communications  in  Mathematical  Physics,  192(1):217–244,  1998.   doi:
+  10.1007/s002200050297.
+
+Peter  D.  Hislop  and  Roberto  Longo.   Modular  structure  of  the  local  algebras  associated  with  the
+  free  massless  scalar  ﬁeld  theory.   Communications  in  Mathematical  Physics,  84:71–85,  1982.  doi:
+  10.1007/BF01208372.
+
+Michał  Horodecki,  Jonathan  Oppenheim,  and  Andreas  Winter.   Quantum  state  merging  and  nega-
+  tive information.  Communications in  Mathematical Physics, 269(1):107–136, 2007.  doi:  10.1007/
+  s00220-006-0118-x.
+
+Ted Jacobson. Thermodynamics of spacetime: The Einstein equation of state. Physical Review Letters,
+  75:1260–1263, 1995.  doi:  10.1103/PhysRevLett.75.1260.
+
+Ted Jacobson.  Entanglement equilibrium and the Einstein equation.   Physical  Review  Letters,  116:
+  201101, 2016.  doi:  10.1103/PhysRevLett.116.201101.
+
+                                                             32

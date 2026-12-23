@@ -1,0 +1,50 @@
+takes as its basic object a quantum relational system:  a physical system together with its accessible
+observables,  admissible  processes,  states  and  constraints  (Section              2).   Networks,  lattices  and  ﬁeld
+theories may represent such a system, but none is taken as fundamental.
+1.2     From relationships to geometry
+The simplest geometric property of a relationship is its cost, and a distance between two laboratories
+can  be  deﬁned  as  the  physical  cost  of  establishing  a  relationship  between  them,  for  instance  the
+number of quantum channel uses needed to prepare a coherently shared bit, a Bell pair or, for several
+laboratories, a GHZ state.  For such costs to be geometric they must behave consistently when resources
+are combined in parallel and as alternatives.  Strassen’s theory of asymptotic spectra (Strassen                         1988,
+Wigderson and Zuiddam           2026) characterizes asymptotic convertibility of quantum resources by the
+monotone homomorphisms of the resource structure, and these supply exactly such consistent costs.
+Euclidean  conﬁgurations  can  be  represented  inside  this  spectrum  (OpenAI                  2026),  so  resource  costs
+can carry metric geometry.  Once pairs of laboratories have lengths,  the relationships among larger
+groups determine shapes,  and the way shapes ﬁt together across a region determines its curvature,
+as  in  Regge’s  description  of  piecewise  ﬂat  geometry  (Regge           1961),  so  that  curvature  describes  how
+relationships are organized over a region.
+    Relationships  also  determine  which  interventions  can  change  which  accessible  observables,  and
+this  deﬁnes  a  causal  order  and,  in  favourable  cases,  light  cones.  Finer  information  comes  from  the
+observables  themselves,  because  the  algebra  of  observables  accessible  in  a  region,  together  with  a
+reference state, has a canonical state-dependent dynamics, its modular ﬂow (Bratteli and Robinson
+1987).   For  the  vacuum  of  a  relativistic  ﬁeld  the  modular  ﬂow  of  a  wedge  is  the  group  of  Lorentz
+boosts (Bisognano and Wichmann              1975,  1976), and for a causal diamond in a conformal theory it is a
+conformal Killing ﬂow (Hislop and Longo             1982,   Brunetti et al.   1993).  Conversely, the relative position
+of accessible algebras can reconstruct spacetime translations (Borchers                    1992,  Wiesbrock      1993,  Araki
+and Zsidó    2005,   Guido et al.    1998).  The organization of observables in a region can therefore carry
+relativistic localization.
+    Finally, relationships can be varied, and a perturbation of the state or of the geometry of a region
+changes its entropy, and stationarity of a suitably deﬁned generalized entropy at ﬁxed volume leads
+to the Einstein equation (Jacobson           2016).
+    These are diﬀerent properties of the same relationships, studied with diﬀerent mathematical tools,
+and QRT is concerned with how they connect.  The costs of relationships ﬁx a metric, the metric ﬁxes a
+curvature, and that curvature turns out to be weighted by the same function that weights the modular
+ﬂow of a region.  The modular ﬂow in turn reconstructs translations and light cones from the relative
+position of accessible algebras, and a common symmetry ties the resource metric to the modular one
+up to a single constant.  The entropy of a region responds to both, to its matter through the modular
+Hamiltonian and to its geometry through its area, and gravitational equilibrium is the condition that
+the two responses balance.  The sections below establish each of these connections together with the
+physical conditions under which it holds.
+1.3     A common lapse
+One mathematical fact connects the modular and geometric descriptions directly, and it organizes much
+of this paper.  Consider a small causal diamond whose central ball B  has radius ℓ.  In a conformal
+vacuum the modular ﬂow of the diamond crosses the ball with the quadratic lapse
+
+                                                     wB(r) = ℓ2 −r22ℓ                                                                   (1)
+
+(Hislop and Longo       1982,   Casini et al.   2011), and the same function is singled out by geometry alone:
+on a ﬂat ball it is the unique solution of the boundary problem for the adjoint of the scalar-curvature
+
+
+                                                               2

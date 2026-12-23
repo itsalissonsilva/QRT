@@ -1,0 +1,54 @@
+a theorem about ordered channels, while a physical three-dimensional mechanism implementing the
+projections and a compulsory isotropic average is not known.
+    When (23) holds, the left side of  (21) is literally an alternating sum of measured resource prices,
+so curvature is measured directly by resource costs.  This direct spectral representation of the Regge
+functional is special to three dimensions, because for d ≥ 4 the intrinsic volumeVd−2 has degreed − 2
+in the lengths while prices are linear, and even in three dimensions it is not automatic.  The star service
+of Section   3 satisﬁes (23) on triangles, whose half perimeterξ(r1 +r2 +r3) equals the three-party price,
+but not on tetrahedra.
+
+Theorem  5.2  (Tetrahedral  defect).             Let r0,...,r3 >  0  and ξ >  0,  and  suppose  the  lengths lij  =
+ξ(ri +rj) are the edges of a nondegenerate Euclidean tetrahedronT  with interior solid angles Ωi.  Then
+
+
+                                             3∑                        3∑
+                                          ξ     ri −V1(T ) = ξ2π          ri Ωi> 0.                                         (25)
+                                            i=0                       i=0
+Proof.   The normal-cone formula gives V1(T ) =   1             ∑
+                                                        ∑    2π    i<jlij(π −θij).  Substituting lij =ξ(ri +rj) and
+collecting terms by vertex gives V1(T ) =   ξ2π            iri ∑j⁄=i(π −θij).  The solid angle at a trihedral vertex
+is the spherical excess Ωi = ∑j⁄=iθij −π, so ∑j⁄=i(π −θij) = 2π − Ωi, which proves (25).
+
+    The  measured  four-party  price  of  such  a  service  exceeds  the  intrinsic  volume  of  its  own  pair-
+reconstructed tetrahedron, while the pair-reconstructed metric, its volume and its curvature remain
+well  deﬁned.   This  is  why  the  geometry  of  relationships  is  based  on  pair  evaluations  and  metric
+reconstruction, with (23) as an additional property that particular compatible resource systems may
+possess.
+5.4     Weighted curvature
+To describe how curvature responds to changes of the relationships we need it as a measure.  On a
+piecewise ﬂat three-manifold deﬁne
+                                                   Qcurv =  ∑       ϵe H1|e,                                                          (26)
+                                                              e∈int
+which spreads each interior deﬁcit uniformly along  its edge.  Its limit is not  controlled by bounded
+simplex shapes alone, because the convergence theorem of                   Cheeger et al.     (1984) applies to piecewise
+ﬂat approximations of a ﬁxed smooth Riemannian metric, such as geodesic or secant triangulations
+whose  edge  lengths  are  the  distances  of  that  metric,  with  mesh  tending  to  zero  and  fatness  of  the
+simplices bounded below uniformly.  For such a reﬁnement the curvature measures converge weakly,
+
+                                                  dQcurv  −→   12R(3) dV,                                                         (27)
+
+with the scalar curvature of a round sphere positive.  For a continuous weight w deﬁne
+                                                   ∫                          ∫
+                                 Cspec[w] =   12π                         4π                                                (28)
+                                                     Bw dQcurv  −→    1         BwR(3) dV,
+which on the complex is   1       ∑
+                               2π    eϵe ∫ew ds, with the measure restricted when a region cuts an edge.  The
+convergence in (28) concerns values, whereas the gravitational argument also diﬀerentiates Cspec, and
+value  convergence  does  not  justify  exchanging  a  derivative  with  a  reﬁnement  limit,  as  the  example
+a sin(t/a2)  →  0  with  derivative  1/a  at  zero  shows.   Convergence  of  ﬁrst  variations  is  a  separate
+hypothesis contained in Postulate           2.  The weighted curvature Cspec[w] is a geometric functional with
+dimensions of area, neither an entropy nor an action.
+
+
+
+                                                               15

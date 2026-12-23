@@ -1,0 +1,53 @@
+kn = ⌊n log2q⌋.  From 2kn ≤ qn < 2kn+1  and monotonicity, 2ekn ≤ a(q)n ≤ 2e(kn+1), and taking nth
+roots gives a(q) = qe.  Since 1 ≼ DS(q) ≼ DV (q) = q, 0 ≤ e ≤ 1, and a singleton label is a product
+tensor, so e = 0 there.  This proves (3).
+
+Proof of Theorem          3.2.    If a genuine point exists, (7) follows from its axioms.  Conversely, if two
+polynomials  represent  the  same  element  of AV ,  both  inequalities P  ≼ P′  and P′ ≼ P  hold,  so  (7)
+makes evaluation at 2p  independent of the representation.  Evaluation preserves sums, products and
+the unit,  and (7) makes it monotone for the order inherited from S.  The subsemiring AV  contains
+the integers and inherits 1 ≼ a ≼ r, so its inclusion into S  is an order embedding of semirings with
+a Strassen preorder.  The extension theorem (Wigderson and Zuiddam                      2026, Thm. 4.16) extends the
+evaluation to a genuine point on S, and the binary-label argument gives allq.  Any extension evaluates
+a polynomial in the labels by the same polynomial in 2p, so all extensions agree on AV .
+
+Cut  averages  are  not  genuine.              The  geometric  mean  of  ﬂattening  ranks  over  several  cuts  is
+multiplicative  but  not  additive.   For  two  cuts  with  equal  weights  and  ranks  (a1,a2)  =  (2, 1)  and
+(b1,b2)  =  (1, 2)  for  two  tensors,  the  geometric  mean  gives  √3 · 3  =  3  on  their  direct  sum  but
+√2 + √2  =  2√2  on  the  sum  of  the  separate  values.   In  general  the  defect  is  a  weighted  sum  of
+
+Kullback–Leibler divergences between Bernoulli distributions, and it vanishes only when the rank ra-
+tios agree on all cuts.  Failure of such a formula does not mean that the corresponding price ﬁber is
+empty.  Over C, for weights µ on pairwise noncrossing cuts, the upper quantum functional of                          Vrana
+and Zuiddam     (2026, Thm. 1.9) is a genuine point withF (DS(q)) =qpµ(S),pµ(S) = ∑bµb1{b splits S}.
+The star service of Section      3  uses singleton cuts, which are noncrossing.
+
+A necessary four-point condition.                 OpenAI     (2026, Cor. 3.4, Thm. 4.3) show that the wire dis-
+tances d(i,j) =c log2F (Dij(2)) of any genuine point extend, without changing prices, to a complete
+geodesic CAT(0) space.  In such a space every four points obey
+
+                     d(A,C)2 +d(B,D)2 ≤d(A,B)2 +d(B,C)2 +d(C,D)2 +d(D,A)2.                     (55)
+
+This follows from the CAT(0) inequality for the midpoint m of AC:  applied with B  and with D, it
+bounds the four side squares below by d(A,C)2 + 2d(B,m)2 + 2d(D,m)2, and (x +y)2 ≤ 2x2 + 2y2
+boundsd(B,D)2 by the last two terms.  A crossing square with sides 1/2 and diagonals 1 violates (55),
+so no genuine point has those prices.  In the connected strip of Section             6.4, the cost of distributing Bell
+pairs between buses is their graph distance, by a routing upper bound and a nested-cut lower bound.
+For four buses with costs 2 for all pairs except one pair at cost 4, the cyclic order that places the long
+pair as a diagonal requires 42 + 22 ≤ 4 · 22, that is 20 ≤ 16.  No global genuine point realizes these
+network prices, even though every local chart is genuine.
+
+Proof of Theorem          3.4.    Write G(T ) =FV (ιT ) and e =eUV > 0.  The binary-label argument gives
+G(DU(q)) =qe.  For nonzeroA,B onU, expand (A⊕UB)⊗n by the numberj ofA factors.  Each type((n)) ⊗A⊗j ⊗B⊗(n−j), whose G-value is (n)eG(A)jG(B)n−j.  Every
+block is locally equivalent to DU         j                                                  j
+block is a restriction of the whole, and conversely the ordinary sum of the blocks is a restriction of their
+direct sum onV .  IfMn is the largest block value, thenMn ≤G(A⊕UB)n ≤ (n+1)Mn.  Taking 1/(ne)-
+th powers and comparing with the binomial expansion of (G(A)1/e +G(B)1/e)n givesG(A⊕UB)1/e =
+G(A)1/e +G(B)1/e, since the polynomial factors disappear in the limit.  Multiplicativity, normalization
+and monotonicity of G1/e are immediate.  The calibration identity cU log2FU  =cV log2FV ◦ι follows
+fromcU =cVe.  ForW ⊂U ⊂V  the second exponent iseWV/eUV , which proves composition.  Ife = 0
+thenG(T ) = 1 for every nonzeroT , since 1 ≼T ≼DU(rankT ), and no normalization is possible.  This
+is the normalization argument of         OpenAI     (2026) in physical units.
+
+
+                                                            25

@@ -1,0 +1,309 @@
+\begin{thebibliography}{45}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aharony et~al.(2008)Aharony, Bergman, Jafferis, and
+  Maldacena]{AharonyEtAl2008}
+Ofer Aharony, Oren Bergman, Daniel~Louis Jafferis, and Juan Maldacena.
+\newblock {N=6} superconformal {Chern--Simons}-matter theories, {M2}-branes and
+  their gravity duals, 2008.
+\newblock \href{https://arxiv.org/abs/0806.1218}{arXiv:0806.1218}.
+
+\bibitem[Araki(1971)]{Araki1971}
+Huzihiro Araki.
+\newblock On quasifree states of {CAR} and {B}ogoliubov automorphisms.
+\newblock \emph{Publications of the Research Institute for Mathematical
+  Sciences}, 6:\penalty0 385--442, 1971.
+\newblock \doi{10.2977/prims/1195193913}.
+
+\bibitem[Araki and Zsid{\'o}(2005)]{ArakiZsido2005}
+Huzihiro Araki and L{\'a}szl{\'o} Zsid{\'o}.
+\newblock Extension of the structure theorem of {B}orchers and its application
+  to half-sided modular inclusions.
+\newblock \emph{Reviews in Mathematical Physics}, 17:\penalty0 491--543, 2005.
+\newblock \doi{10.1142/S0129055X05002388}.
+
+\bibitem[Baumg{\"a}rtel et~al.(2002)Baumg{\"a}rtel, Jurke, and
+  Lled{\'o}]{BaumgaertelJurkeLledo2002}
+Hellmut Baumg{\"a}rtel, Matthias Jurke, and Fernando Lled{\'o}.
+\newblock Twisted duality of the {CAR}-algebra.
+\newblock \emph{Journal of Mathematical Physics}, 43\penalty0 (8):\penalty0
+  4158--4179, 2002.
+\newblock \doi{10.1063/1.1483376}.
+
+\bibitem[Bennett et~al.(1997)Bennett, DiVincenzo, and
+  Smolin]{BennettDiVincenzoSmolin1997}
+Charles~H. Bennett, David~P. DiVincenzo, and John~A. Smolin.
+\newblock Capacities of quantum erasure channels.
+\newblock \emph{Physical Review Letters}, 78\penalty0 (16):\penalty0
+  3217--3220, 1997.
+\newblock \doi{10.1103/PhysRevLett.78.3217}.
+
+\bibitem[Bisognano and Wichmann(1975)]{BisognanoWichmann1975}
+Joseph~J. Bisognano and Eyvind~H. Wichmann.
+\newblock On the duality condition for a {H}ermitian scalar field.
+\newblock \emph{Journal of Mathematical Physics}, 16:\penalty0 985--1007, 1975.
+\newblock \doi{10.1063/1.522605}.
+
+\bibitem[Bisognano and Wichmann(1976)]{BisognanoWichmann1976}
+Joseph~J. Bisognano and Eyvind~H. Wichmann.
+\newblock On the duality condition for quantum fields.
+\newblock \emph{Journal of Mathematical Physics}, 17:\penalty0 303--321, 1976.
+\newblock \doi{10.1063/1.522898}.
+
+\bibitem[Borchers(1992)]{Borchers1992}
+Hans-J{\"u}rgen Borchers.
+\newblock The {CPT}-theorem in two-dimensional theories of local observables.
+\newblock \emph{Communications in Mathematical Physics}, 143:\penalty0
+  315--332, 1992.
+\newblock \doi{10.1007/BF02099011}.
+
+\bibitem[Borchers(1995)]{Borchers1995}
+Hans-J{\"u}rgen Borchers.
+\newblock On the use of modular groups in quantum field theory.
+\newblock \emph{Annales de l'Institut Henri Poincar{\'e}, Physique
+  Th{\'e}orique}, 63\penalty0 (4):\penalty0 331--382, 1995.
+
+\bibitem[Bratteli and Robinson(1987)]{BratteliRobinson1987}
+Ola Bratteli and Derek~W. Robinson.
+\newblock \emph{Operator Algebras and Quantum Statistical Mechanics 1}.
+\newblock Springer, Berlin, second edition, 1987.
+\newblock \doi{10.1007/978-3-662-02520-8}.
+
+\bibitem[Brunetti et~al.(1993)Brunetti, Guido, and
+  Longo]{BrunettiGuidoLongo1993}
+Romeo Brunetti, Daniele Guido, and Roberto Longo.
+\newblock Modular structure and duality in conformal quantum field theory.
+\newblock \emph{Communications in Mathematical Physics}, 156:\penalty0
+  201--219, 1993.
+\newblock \doi{10.1007/BF02096738}.
+
+\bibitem[Buchholz and Schulz-Mirbach(1990)]{BuchholzSchulzMirbach1990}
+Detlev Buchholz and Hanns Schulz-Mirbach.
+\newblock Haag duality in conformal quantum field theory.
+\newblock \emph{Reviews in Mathematical Physics}, 2\penalty0 (1):\penalty0
+  105--125, 1990.
+\newblock \doi{10.1142/S0129055X90000053}.
+
+\bibitem[Buchholz et~al.(2000)Buchholz, Dreyer, Florig, and
+  Summers]{BuchholzDreyerFlorigSummers2000}
+Detlev Buchholz, Olaf Dreyer, Martin Florig, and Stephen~J. Summers.
+\newblock Geometric modular action and spacetime symmetry groups.
+\newblock \emph{Reviews in Mathematical Physics}, 12\penalty0 (4):\penalty0
+  475--560, 2000.
+\newblock \doi{10.1142/S0129055X00000174}.
+
+\bibitem[Bueno et~al.(2017)Bueno, Min, Speranza, and Visser]{BuenoEtAl2017}
+Pablo Bueno, Vincent~S. Min, Antony~J. Speranza, and Manus~R. Visser.
+\newblock Entanglement equilibrium for higher order gravity, 2017.
+\newblock \href{https://arxiv.org/abs/1612.04374}{arXiv:1612.04374}.
+
+\bibitem[Casini et~al.(2011)Casini, Huerta, and Myers]{CasiniHuertaMyers2011}
+Horacio Casini, Marina Huerta, and Robert~C. Myers.
+\newblock Towards a derivation of holographic entanglement entropy.
+\newblock \emph{Journal of High Energy Physics}, 2011\penalty0 (5):\penalty0
+  036, 2011.
+\newblock \doi{10.1007/JHEP05(2011)036}.
+
+\bibitem[Casini et~al.(2017)Casini, Teste, and Torroba]{CasiniTesteTorroba2017}
+Horacio Casini, Eduardo Teste, and Gonzalo Torroba.
+\newblock Modular {Hamiltonians} on the null plane and the {Markov} property of
+  the vacuum state, 2017.
+\newblock \href{https://arxiv.org/abs/1703.10656}{arXiv:1703.10656}.
+
+\bibitem[Cheeger et~al.(1984)Cheeger, M{\"u}ller, and
+  Schrader]{CheegerMullerSchrader1984}
+Jeff Cheeger, Werner M{\"u}ller, and Robert Schrader.
+\newblock On the curvature of piecewise flat spaces.
+\newblock \emph{Communications in Mathematical Physics}, 92\penalty0
+  (3):\penalty0 405--454, 1984.
+\newblock \doi{10.1007/BF01210729}.
+
+\bibitem[Christandl et~al.(2023)Christandl, Vrana, and
+  Zuiddam]{ChristandlVranaZuiddam2023}
+Matthias Christandl, P{\'e}ter Vrana, and Jeroen Zuiddam.
+\newblock Universal points in the asymptotic spectrum of tensors.
+\newblock \emph{Journal of the American Mathematical Society}, 36\penalty0
+  (1):\penalty0 31--79, 2023.
+\newblock \doi{10.1090/jams/996}.
+
+\bibitem[Guido et~al.(1998)Guido, Longo, and
+  Wiesbrock]{GuidoLongoWiesbrock1998}
+Daniele Guido, Roberto Longo, and Hans-Werner Wiesbrock.
+\newblock Extensions of conformal nets and superselection structures.
+\newblock \emph{Communications in Mathematical Physics}, 192\penalty0
+  (1):\penalty0 217--244, 1998.
+\newblock \doi{10.1007/s002200050297}.
+
+\bibitem[Hislop and Longo(1982)]{HislopLongo1982}
+Peter~D. Hislop and Roberto Longo.
+\newblock Modular structure of the local algebras associated with the free
+  massless scalar field theory.
+\newblock \emph{Communications in Mathematical Physics}, 84:\penalty0 71--85,
+  1982.
+\newblock \doi{10.1007/BF01208372}.
+
+\bibitem[Horodecki et~al.(2007)Horodecki, Oppenheim, and
+  Winter]{HorodeckiOppenheimWinter2007}
+Micha{\l} Horodecki, Jonathan Oppenheim, and Andreas Winter.
+\newblock Quantum state merging and negative information.
+\newblock \emph{Communications in Mathematical Physics}, 269\penalty0
+  (1):\penalty0 107--136, 2007.
+\newblock \doi{10.1007/s00220-006-0118-x}.
+
+\bibitem[Huerta(2012)]{Huerta2012}
+Marina Huerta.
+\newblock Numerical determination of the entanglement entropy for free fields
+  in the cylinder, 2012.
+\newblock \href{https://arxiv.org/abs/1112.1277}{arXiv:1112.1277}.
+
+\bibitem[Jacobson(1995)]{Jacobson1995}
+Ted Jacobson.
+\newblock Thermodynamics of spacetime: The {E}instein equation of state.
+\newblock \emph{Physical Review Letters}, 75:\penalty0 1260--1263, 1995.
+\newblock \doi{10.1103/PhysRevLett.75.1260}.
+
+\bibitem[Jacobson(2016)]{Jacobson2016}
+Ted Jacobson.
+\newblock Entanglement equilibrium and the {E}instein equation.
+\newblock \emph{Physical Review Letters}, 116:\penalty0 201101, 2016.
+\newblock \doi{10.1103/PhysRevLett.116.201101}.
+
+\bibitem[Jacobson and Visser(2019)]{JacobsonVisser2019}
+Ted Jacobson and Manus~R. Visser.
+\newblock Gravitational thermodynamics of causal diamonds in {(A)dS}.
+\newblock \emph{SciPost Physics}, 7:\penalty0 079, 2019.
+\newblock \doi{10.21468/SciPostPhys.7.6.079}.
+
+\bibitem[Jensen et~al.(2023)Jensen, Sorce, and
+  Speranza]{JensenSorceSperanza2023}
+Kristan Jensen, Jonathan Sorce, and Antony Speranza.
+\newblock Generalized entropy for general subregions in quantum gravity, 2023.
+\newblock \href{https://arxiv.org/abs/2306.01837}{arXiv:2306.01837}.
+
+\bibitem[Lotz and Tropp(2020)]{LotzTropp2020}
+Martin Lotz and Joel~A. Tropp.
+\newblock Sharp phase transitions in {E}uclidean integral geometry.
+\newblock ACM Technical Report 2020-01, California Institute of Technology,
+  2020.
+
+\bibitem[Miao and Tam(2009)]{MiaoTam2008}
+Pengzi Miao and Luen-Fai Tam.
+\newblock On the volume functional of compact manifolds with boundary with
+  constant scalar curvature.
+\newblock \emph{Calculus of Variations and Partial Differential Equations},
+  36\penalty0 (2):\penalty0 141--171, 2009.
+\newblock \doi{10.1007/s00526-008-0221-2}.
+
+\bibitem[Minguzzi(2019)]{Minguzzi2019}
+Ettore Minguzzi.
+\newblock Lorentzian causality theory.
+\newblock \emph{Living Reviews in Relativity}, 22:\penalty0 3, 2019.
+\newblock \doi{10.1007/s41114-019-0019-x}.
+
+\bibitem[Morinelli(2018)]{Morinelli2018}
+Vincenzo Morinelli.
+\newblock The {B}isognano--{W}ichmann property on nets of standard subspaces,
+  some sufficient conditions.
+\newblock \emph{Annales Henri Poincar{\'e}}, 19\penalty0 (3):\penalty0
+  937--958, 2018.
+\newblock \doi{10.1007/s00023-017-0636-4}.
+
+\bibitem[M{\"u}ger(1998)]{Muger1998}
+Michael M{\"u}ger.
+\newblock Superselection structure of massive quantum field theories in 1+1
+  dimensions.
+\newblock \emph{Reviews in Mathematical Physics}, 10\penalty0 (8):\penalty0
+  1147--1170, 1998.
+\newblock \doi{10.1142/S0129055X98000380}.
+
+\bibitem[{OpenAI}(2026)]{EG2026}
+{OpenAI}.
+\newblock Euclidean geometry in the asymptotic spectrum of tensors.
+\newblock Preprint, November 2026.
+\newblock URL
+  \url{https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}.
+
+\bibitem[Ramgoolam(2001)]{Ramgoolam2001}
+Sanjaye Ramgoolam.
+\newblock On spherical harmonics for fuzzy spheres in diverse dimensions, 2001.
+\newblock \href{https://arxiv.org/abs/hep-th/0105006}{arXiv:hep-th/0105006}.
+
+\bibitem[Regge(1961)]{Regge1961}
+Tullio Regge.
+\newblock General relativity without coordinates.
+\newblock \emph{Il Nuovo Cimento}, 19:\penalty0 558--571, 1961.
+\newblock \doi{10.1007/BF02733251}.
+
+\bibitem[Rivin and Schlenker(2000)]{RivinSchlenker2000}
+Igor Rivin and Jean-Marc Schlenker.
+\newblock On the {S}chl{\"a}fli differential formula.
+\newblock arXiv:math/0001176, 2000.
+
+\bibitem[Solodukhin(2008)]{Solodukhin2008}
+Sergey~N. Solodukhin.
+\newblock Entanglement entropy, conformal invariance and extrinsic geometry,
+  2008.
+\newblock \href{https://arxiv.org/abs/0802.3117}{arXiv:0802.3117}.
+
+\bibitem[Sperling and Steinacker(2019)]{SperlingSteinacker2019}
+Marcus Sperling and Harold~C. Steinacker.
+\newblock Covariant cosmological quantum space-time, higher-spin and gravity in
+  the {IKKT} matrix model, 2019.
+\newblock \href{https://arxiv.org/abs/1901.03522}{arXiv:1901.03522}.
+
+\bibitem[Starobinsky(1980)]{Starobinsky1980}
+A.~A. Starobinsky.
+\newblock A new type of isotropic cosmological models without singularity.
+\newblock \emph{Physics Letters B}, 91:\penalty0 99--102, 1980.
+\newblock \doi{10.1016/0370-2693(80)90670-X}.
+
+\bibitem[Steinacker(2023)]{Steinacker2023}
+Harold~C. Steinacker.
+\newblock One-loop effective action and emergent gravity on quantum spaces in
+  the {IKKT} matrix model, 2023.
+\newblock \href{https://arxiv.org/abs/2303.08012}{arXiv:2303.08012}.
+
+\bibitem[Strassen(1988)]{Strassen1988}
+Volker Strassen.
+\newblock The asymptotic spectrum of tensors.
+\newblock \emph{Journal f{\"u}r die reine und angewandte Mathematik},
+  384:\penalty0 102--152, 1988.
+\newblock \doi{10.1515/crll.1988.384.102}.
+
+\bibitem[Summers and White(2003)]{SummersWhite2003}
+Stephen~J. Summers and Richard~K. White.
+\newblock On deriving space-time from quantum observables and states.
+\newblock \emph{Communications in Mathematical Physics}, 237\penalty0
+  (1):\penalty0 203--220, 2003.
+\newblock \doi{10.1007/s00220-003-0865-x}.
+
+\bibitem[Vassilevich(2003)]{Vassilevich2003}
+Dmitri~V. Vassilevich.
+\newblock Heat kernel expansion: user's manual.
+\newblock \emph{Physics Reports}, 388:\penalty0 279--360, 2003.
+\newblock \doi{10.1016/j.physrep.2003.09.002}.
+
+\bibitem[Vrana and Zuiddam(2026)]{VranaZuiddam2026}
+P{\'e}ter Vrana and Jeroen Zuiddam.
+\newblock The asymptotic spectrum of tensors is connected.
+\newblock arXiv:2611.34664, 2026.
+
+\bibitem[Wiesbrock(1993)]{Wiesbrock1993}
+Hans-Werner Wiesbrock.
+\newblock Half-sided modular inclusions of von {N}eumann algebras.
+\newblock \emph{Communications in Mathematical Physics}, 157:\penalty0 83--92,
+  1993.
+\newblock \doi{10.1007/BF02098019}.
+
+\bibitem[Wigderson and Zuiddam(2026)]{WigdersonZuiddam2025}
+Avi Wigderson and Jeroen Zuiddam.
+\newblock Asymptotic spectra: Theory, applications, and extensions.
+\newblock \emph{Bulletin of the American Mathematical Society}, 63\penalty0
+  (2):\penalty0 199--331, 2026.
+\newblock \doi{10.1090/bull/1880}.
+
+\end{thebibliography}

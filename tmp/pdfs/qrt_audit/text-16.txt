@@ -1,0 +1,52 @@
+5.5    Deformation of a ball and the modular lapse
+How  does  the  geometry  of  a  ball  respond  to  a  change  of  the  relationships  it  contains?   Let U  be
+a  smooth  bounded  domain  in  a  Riemannian n-manifold, n ≥  2,  with  outward  normal ν  and  mean
+curvatureH.  A deformation consists of a metric variationγ and an independent normal displacement
+f  of the boundary, under which
+                                    ∫               ∫                         ∫           ∫
+                           δA = 12                                          2
+                                      ∂U tr∂Uγ +      ∂UHf,   δV  = 1           U trγ +    ∂Uf.                             (29)
+The scalar curvature changes by DRh[γ] = ∇i∇jγij − ∆ trγ − Ricijγij, whose formal adjoint is
+
+                                         DR∗hw = Hessw −h ∆w −w Ric.                                                (30)
+
+Theorem 5.3 (Weighted geometric response).                 For a ﬁxed function w and a constant χ, the identity
+                                                               ∫
+                                         δA −χδV  = −12
+                                                                UwDRh[γ] dV                                                 (31)
+holds for every metric variation γ  and boundary displacement f  if and only if
+
+                            DR∗hw =χh,   w|∂U = 0,   ∂νw = −1,   H =χ.                              (32)
+
+If U ⊂ Rn is bounded and connected, these conditions hold if and only if U  is a ball of some radius ℓ,
+w =wB  and χ = (n − 1)/ℓ.
+
+Proof.  Integrating wDRh[γ] by parts twice gives
+          ∫                  ∫                  ∫    {                                                          }
+                                                       w[(divγ)(ν) −∂ν trγ] −γ(ν,∇w) + (∂νw) trγ                 .
+           UwDRh[γ] =         Uγ :DR∗hw +        ∂U
+Ifw = 0 on the boundary then ∇w = (∂νw)ν there and the boundary integrand reduces to (∂νw) tr∂Uγ.
+With∂νw = −1 andDR∗hw =χh, comparison with (29) leaves only ∫∂U(H−χ)f, which vanishes when
+H  = χ.  Conversely,  compactly supported γ  force the interior equation,  and independent boundary
+data of γ  and f  force the boundary conditions.  In ﬂat space the trace of DR∗w  = χI  gives ∆w  =
+−nχ/(n−1), hence Hessw = −χI/(n−1) andw =C−χ|x−x0|2/(2(n−1)).  Its zero set is one sphere,
+each compact component of∂U is open and closed in it, and connectedness makesU the enclosed ball.
+The condition ∂νw = −1 ﬁxes χ = (n − 1)/ℓ and w =wB.
+
+    The weight singled out by this purely geometric problem is the modular lapse (13) of Section                          4.
+On a ﬂat ball in three dimensions it satisﬁes
+                                DR∗hwB = 2                   ⏐⏐∂B = 0,   ∂νwB = −1.                                    (33)
+                                              ℓh,   wB
+
+Its two deﬁning boundary properties have the same content in both settings: wB vanishes on the edge
+of the ball, and its normal derivative there is −1, which for the modular ﬂow is the KMS normalization
+and for the geometry is the condition that makes boundary terms reproduce the area variation.  The
+state-dependent  dynamics  of  the  observables  of  a  diamond  and  the  ﬁrst-order  deformation  of  its
+central ball are therefore weighted in the same way.  The modular lapse is established in the causal-
+diamond literature (Hislop and Longo            1982,  Casini et al.   2011,  Jacobson and Visser       2019), while the
+adjoint  equation  appears  in  the  variational  geometry  of         Miao  and  Tam     (2009)  and  the  ﬂat  rigidity
+statement  is  an  elementary  case  of  overdetermined  boundary  problems.   QRT  does  not  derive  the
+physical  applicability  of  the  lapse  but  uses  the  coincidence  to  connect  the  modular  and  geometric
+descriptions of the same region.
+
+                                                            16

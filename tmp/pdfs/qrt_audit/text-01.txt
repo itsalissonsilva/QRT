@@ -1,0 +1,48 @@
+                                      Quantum Relational Theory:
+                          The Geometry of Quantum Relationships
+
+                                                         A. M. Silva
+           Instituto de Física, Universidade de São Paulo, Rua do Matão, 1371, Cidade Universitária,
+                                             05508-090, São Paulo, SP, Brazil
+
+
+
+                                                           Abstract
+           Quantum Relational Theory investigates the geometric and dynamical content of quantum re-
+       lationships between objects.  Its central hypothesis is that spacetime represents the organization of
+       these relationships, while gravitation describes their equilibrium response.  We show that genuine
+       asymptotic spectral evaluations of coherent shared-label resources reconstruct intrinsic simplicial
+       metrics,  that  regional  evaluations  glue  into  an  intrinsic  geometry,  and  that  its  curvature  follows
+       from an exact intrinsic-volume identity, which becomes a direct sum of prices in compatible mul-
+       tipartite resource systems.  The modular ﬂow of a  conformal causal diamond  and the  ﬁrst-order
+       deformation of its central ball are weighted by the same quadratic lapse wB, which the adjoint of
+       the  scalar-curvature  operator  singles  out.   Under  explicit  assumptions  the  statistical  response  of
+       a ball at ﬁxed volume becomes the relational response δSgen|V  = δ⟨KB⟩ − 2πηδCspec[wB], which
+       compares  the  modular  response  of  matter  with  resource-reconstructed  curvature.   Gravitational
+       equilibrium is its vanishing, a conditional representation of entanglement equilibrium, which under
+       local hypotheses implies the linearized Einstein equation.
+
+Keywords:  Emergent spacetime, Quantum relationships, Asymptotic spectra of tensors, Modular the-
+ory, Regge calculus, Entanglement equilibrium
+1     Quantum Relational Theory
+General  relativity  describes  gravitation  through  the  geometry  of  spacetime,  while  quantum  theory
+describes  physical  systems  through  observables,  states  and  the  operations  that  can  be  performed
+on  them.   A  long  line  of  work  suggests  that  the  ﬁrst  description  may  be  derived  from  the  second.
+The area dependence of black-hole entropy,  the thermodynamic derivation of the Einstein equation
+(Jacobson    1995), and its later formulation as an equilibrium condition for entanglement in small causal
+diamonds (Jacobson        2016,   Jacobson and Visser        2019) all point to a picture in which geometry records
+how quantum degrees of freedom are related.  This paper develops that picture into a theory, Quantum
+Relational Theory (QRT). Its organizing hypothesis is that spacetime is the geometric representation
+of physical quantum relationships,  and that gravitation describes the equilibrium response of those
+relationships.
+1.1     Quantum relationships
+A quantum relationship is more than entanglement, because two subsystems are related not only by the
+correlations of a state but also by which observables can be accessed in each, by which interventions
+in  one  can  aﬀect  the  other,  by  which  transformations  can  be  composed,  by  the  resources  needed
+to  convert  one  conﬁguration  into  another,  and  by  the  constraints  that  a  physical  ensemble  obeys.
+These  properties  are  physical,  since  they  depend  on  what  can  actually  be  prepared,  measured  and
+transformed, and they are distinct from one another:  a correlation does not by itself allow signalling,
+a conversion rate does not by itself ﬁx a state, and none of them ﬁxes an arrow of time.  QRT therefore
+
+
+                                                                1

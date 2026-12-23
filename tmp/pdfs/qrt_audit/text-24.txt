@@ -1,0 +1,51 @@
+through which quantum systems are organized.  Its guiding question is what geometric and dynamical
+information these relationships contain, and the results of this paper give a partial and precise answer.
+    The  costs  of  establishing  relationships,  measured  by  genuine  asymptotic  spectral  points  and  a
+physical calibration, determine an intrinsic metric, and regional evaluations glue into a local geometry
+whose  curvature  follows  from  an  exact  identity.   In  resource  systems  whose  multipartite  prices  are
+intrinsic  volumes,  the  curvature  is  a  direct  sum  of  prices.   The  accessible  observables  of  a  region
+and  its  reference  state  have  a  modular  organization,  which  on  a  light  ray  reproduces  relativistic
+localization exactly when the operationally generated algebras are interval complete, and a common
+symmetry forces the modular and intrinsic metrics to agree.  The same quadratic lapse that weights
+the  modular  ﬂow  of  a  causal  diamond  weights  the  ﬁrst-order  deformation  of  its  central  ball.   As
+a  result,  the  statistical  response  of  the  region  can  be  written  as  one  relational  quantity, δ⟨KB⟩ −
+2πηδCspec[wB], whose vanishing is the condition of gravitational equilibrium and which, under explicit
+local hypotheses, implies the linearized Einstein equation.  These are exact mathematical relationships,
+and several of them are realized in concrete physical models.
+    On  this  view  geometry  is  not  an  independent  entity  assigned  to  quantum  systems  but  a  repre-
+sentation of their relationships, and gravitational dynamics is the condition that those relationships
+respond to perturbations in equilibrium.  The weighted lapse is the clearest sign that the descriptions
+belong together:  the state-dependent dynamics of a region’s observables and the deformation of its
+intrinsic space are measured with the same weight.
+    What is not established is that one quantum relational system has all of these properties at once.
+The models that realize resource geometry, modular localization and statistical equilibrium are diﬀer-
+ent models.  Three physical problems remain, and the ﬁrst is selection:  which physical principle selects
+the resource prices that deﬁne intrinsic geometry, and identiﬁes that geometry with the one that gov-
+erns the propagation of matter.  The second is localization in more than one spatial dimension:  how
+accessible algebras acquire the relations among their modular data that make relativistic covariance,
+rather  than  an  orthant  of  independent  translations,  emerge.   The  third  is  the  statistical  structure
+of  equilibrium:  which  boundary,  deformation  and  correlation  structures  give  a  region  a  generalized
+entropy that responds to area and is stationary.  All three concern how local relationships compose
+into larger ones, how regional charts, regional algebras and regional entropies are glued across bound-
+aries.  In every case examined here, literally sharing an interface was weaker than the compatibility
+required.  A principle of relational composition that constrains resource transport, observable algebras
+and statistical deformation together could answer all three, but no such principle has been established.
+    Quantum Relational Theory therefore oﬀers a precise formulation of the idea that spacetime is the
+geometry of quantum relationships and gravitation their equilibrium response.  The results developed
+here  characterize  when  such  relationships  admit  intrinsic  geometry,  relativistic  localization  and  a
+gravitational equilibrium description.  The remaining problem is to establish the physical conditions
+under which these properties arise together from one quantum relational system.
+
+A      Genuine spectral points and regional normalization
+Resource semiring.            Fix a party set V , |V | ≥ 2.  The preorder of local restriction is compatible
+with ⊕ and ⊗, integers are ordered as usual, a ≼ a ⊕b, and every nonzero a satisﬁes 1 ≼ a ≼ r for
+some  integer r  (tensor  rank  gives  the  upper  bound,  a  nonzero  coeﬃcient  and  local  functionals  the
+lower bound).  These are the hypotheses of Strassen’s spectral and extension theorems (Strassen                           1988,
+Wigderson and Zuiddam          2026).  Ordinary restriction forgets success probabilities: √p|00⟩+√1 −p|11⟩
+and |00⟩ + |11⟩ are mutually restrictable, while their entanglement entropies diﬀer, so spectral data
+cannot recover state entropies.
+
+Binary  labels.        Let a(q)  = F (DS(q)).   Then a(qq′)  = a(q)a(q′)  because  shared  labels  multiply,
+and a  is  nondecreasing  because  a  larger  label  restricts  to  a  smaller  one.   Put e  =  log2a(2)  and
+
+                                                              24

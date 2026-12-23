@@ -1,0 +1,52 @@
+                                2
+
+                                                                                             θe
+                              3                  lij =cU log2FU(Dij(2))(l20i +l20j −l2ij)l02
+                                                  Gij =  12
+                      0                 1
+                      laboratories and                                                      l01
+                shared-bit resources Dij(2)                                  Euclidean simplex:  volume,
+                                                                                   areas af, angles θe
+
+Figure 1:   Reconstruction of intrinsic simplex geometry.  Each pair of laboratories i,j  is assigned the
+calibrated length lij =cU log2FU(Dij(2)) of a coherently shared bit under a genuine regional spectral
+point FU.  The Gram matrix Gij =  12(l20i +l20j −l2ij) determines the simplex up to isometry, and with
+it volumes, face areas af  and dihedral angles θe, which are nonlinear functions of the prices.
+
+
+    A  Cholesky  factorization  of G  gives  vertex  vectors  with  the  prescribed  distances,  and  any  two
+realizations diﬀer by an isometry.  Volumes and angles are nonlinear functions of the lengths: scaling all
+lengths byt multiplies anm-volume bytm, while a calibrated price scales linearly, so areas and volumes
+are reconstructed geometric observables, not spectral points.  Figure                  1  summarizes the construction,
+whose output is the intrinsic spatial metric hspec of each simplex.
+    Reconstruction gives an intrinsic geometry of relationships, but whether this geometry is the one
+that  governs  the  propagation  of  matter,  and  how  it  behaves  in  a  continuum,  are  further  physical
+questions.  Since every Euclidean conﬁguration admits a spectral representation (Section                         5), writing
+an already given metric in spectral form is not a derivation of physical geometry, because the prices
+must come from the physical processes of the system.
+3.5     Regional geometry
+A curved space is not one Euclidean conﬁguration, and one spectral point need not price every resource
+of a large system.  Each region U  therefore carries its own genuine point FU  and calibration cU, and
+overlapping regions must agree.  Comparing U  with a larger region V  needs care, because padding a
+tensor on U  with trivial factors on V \U  gives a map ι that preserves products and restrictions but
+not direct sums,  since ι(1 ⊕U 1) = DU(2) while ι(1) ⊕V ι(1) = DV (2).  A point on V  restricts to a
+genuine point on U  only after a power normalization,
+                    eUV  = log2FV     (DU(2)),   FU(T ) =FV (ιT )1/eUV,   cU =cV eUV.                     (9)
+
+Theorem  3.4  (Regional  normalization).               If eUV >  0,  then FU   is  a  genuine  point  on U,  and
+cU log2FU(T ) =cV log2FV (ιT ) for every nonzero T  on U.  For W ⊂U ⊂V  the exponents compose,
+eWV  =eWUeUV .
+
+    The proof (Appendix        A) restores additivity with a type decomposition of (A⊕B)⊗n, following the
+normalization argument of        OpenAI     (2026).  The rescaled point prices resources onU in the currency of
+U, and the calibration changes inversely, so that every resource supported on U has the same physical
+length whether computed in U  or in V .  On a connected family of overlapping regions, calibrations
+withcU =cVeUV  exist exactly when the product of factors around every closed cycle of regions is one,
+leaving a single global unit.
+    Regions can agree at three levels of increasing strength, the weakest being agreement of the pair
+lengths on shared faces, which is enough to glue the local simplices into a piecewise ﬂat length space
+with additive volume.  Agreement of the normalized points on every resource in an overlap is stronger.
+A single spectral point for resources spread over many regions is stronger still, and it generally fails:
+a connected strip of cells built from shared communication buses has genuine local charts that agree
+
+                                                              8

@@ -1,0 +1,49 @@
+{
+  "kernel_mass": {
+    "pass": true,
+    "M": "4*pi*ell**4/15"
+  },
+  "kernel_second_moment": {
+    "pass": true,
+    "ratio": "ell**2/7"
+  },
+  "adjoint_DRstar_equals_2_over_l": {
+    "pass": true
+  },
+  "boundary_w_zero_and_dnu_minus_one": {
+    "pass": true
+  },
+  "einstein_coefficient": {
+    "pass": true,
+    "coef": "2*pi/(eta*hbar)"
+  },
+  "central_to_curvature_factor": {
+    "pass": true
+  },
+  "tetrahedral_discrepancy_trial0": {
+    "pass": true,
+    "lhs": 0.4029019917710963,
+    "rhs": 0.40290199177109554
+  },
+  "tetrahedral_discrepancy_trial1": {
+    "pass": true,
+    "lhs": 0.3742205273586734,
+    "rhs": 0.37422052735867345
+  },
+  "tetrahedral_discrepancy_trial2": {
+    "pass": true,
+    "lhs": 0.3488709709372304,
+    "rhs": 0.34887097093723074
+  },
+  "mean_width_normalization": {
+    "pass": true,
+    "V1": 3.9199382518729817,
+    "two_mean_width": 3.919999001756847
+  },
+  "intrinsic_volume_regge_identity": {
+    "pass": true,
+    "lhs": 19.82315308981823,
+    "rhs": 19.823153089818224,
+    "interior_deficit": 0.018322192844505203
+  }
+}

@@ -1,0 +1,52 @@
+No single microscopic system has yet been shown to realize all the required properties, and the grav-
+itational result is conditional on them.  Section           8  describes the realizations, and Section          9  the open
+problem.
+2     Physical structure of quantum relationships
+The relationships that QRT studies are ﬁxed by what can physically be done, not by a state and a
+Hamiltonian alone.  If V  is a unitary commuting with a density matrix ρ and a Hamiltonian H, then
+a subsystem decomposition H1 ⊗ H2 and its image underV  carry identical state and dynamical data,
+yet in general they deﬁne diﬀerent subsystems and diﬀerent relationships.  What distinguishes them
+is which operations an observer can actually perform, so the basic object of the theory must include
+that operational information.
+2.1     Quantum relational systems
+Deﬁnition 2.1.       A quantum relational system Q consists of the following data.
+
+   1.  A family R of regions, which label physical access and are ordered by inclusion.
+
+   2.  For each regionR, the algebra AR of observables accessible inR, and embeddingsιRS : AR → AS
+       for R ⊆S.
+
+   3.  A set P of admissible processes (preparations, interventions, readouts and transformations), with
+       rules for sequential and parallel composition.
+
+   4.  The physical states of the system, including reference states ω.
+
+   5.  The physical constraints and measures:  conserved or prepared charges Qa, a physical trace or
+       counting measure, and comparison maps that identify observables and states when a region or
+       conﬁguration changes.
+
+    Regions are not subsets of a given manifold but the places where the system can be accessed, and
+any geometry they acquire is part of what the theory must derive.
+    It helps to separate four notions that are easily run together, beginning with a quantum system,
+which is a physically accessible collection of observables and states.  A quantum relationship is the
+set  of  physical  possibilities  that  connect  conﬁgurations  of  the  system:  which  can  be  converted  into
+which, how they compose, which can inﬂuence which, and what can be accessed jointly.  A relational
+geometry is a geometric representation of some of those possibilities, such as the metric reconstructed
+from conversion costs in Section         3 or the causal order of Section        4.  The gravitational response is the
+constrained  statistical  and  geometric  variation  of  that  representation  (Section             7).   Relationships  in
+this sense are not correlations between objects already situated in space.  Their physical properties are
+what may give rise to a spatial description, and this is the distinctive claim of QRT.
+    Several further structures are determined by Q once the relevant physical choices are declared.  The
+resource preorder is determined by the admissible preparation and conversion processes.  A resource
+T  precedes T′  if a free process converts T′  into T , and which processes are free, and how resources
+are  combined,  is  physical  information  contained  in P.   The  causal  order  is  determined  by  which
+interventions  in P  can  change  which  accessible  observables.   The  modular  objects  of  a  region  are
+determined  by  its  accessible  algebra AR  and  the  reference  state ω.   Statistical  quantities  such  as
+entropies and their responses are determined by the states, the physical measure, the constraints and
+the comparison maps.
+    These  structures  belong  to  one  system  and  refer  to  the  same  relationships,  but  none  of  them
+determines the others.  Two states with the same tensor class have identical resource data and diﬀerent
+entanglement entropies, one algebra in two reference states has diﬀerent modular ﬂows, and one process
+
+
+                                                              4

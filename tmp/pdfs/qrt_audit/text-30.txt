@@ -1,0 +1,50 @@
+Proof of Theorem         6.3.   Decompose the Hermitian operators orthogonally as
+
+               RI ⊕ (Herm0(HG) ⊗I) ⊕ (I ⊗ Herm0(HM)) ⊕ (Herm0(HG) ⊗ Herm0(HM)),
+
+where Herm0 denotes traceless Hermitian operators.  The last component ofH is its genuine interaction
+
+                               Hint =H − TrMHdM   ⊗I −I ⊗ TrGHdG    +  TrHdGdMI,
+
+assumed nonzero.  SinceS(G|M) =SGM−SM, the ﬁrst law gives dS(G|M)(X) = Tr (X(Kσ −I ⊗KM))
+with  no  product  assumption.   Because Kσ  = βH + logZ  lies  in C  =  span{I,H,V },  the  identity
+dS(G|M) =η dA on T  = C⊥ holds if and only ifI ⊗KM +ηA =aI +bH +cV  for some reala,b,c.  The
+left side andI,V  have no interaction component, sobHint = 0 andb = 0.  The pure-matter component
+then givesKM ∝I, that isσM =I/dM, and the pure-geometry component givesηAG ∈ span{IG,VG}.
+The converse follows by reversing these steps.  If η ⁄= 0 then AG = a′I +c′VG, so dA = 0 whenever
+dV  = 0.
+    The size of the defect can be estimated as follows.  With D0 = span{I,V },h = ΠD⊥0H =hloc +Hint
+and b = ΠD⊥0 (I ⊗KM +ηA), the residual rη of I ⊗KM +ηA orthogonal to C obeys
+
+                                                           [                              ]
+                           ‖rη‖22  ≥        ‖Hint‖22‖hloc‖22 + ‖Hint‖22dG ‖K0M‖22 +η2dM ‖A⊥G‖22,
+
+where K0M  is  the  traceless  part  of KM  and A⊥G  the  component  of AG  orthogonal  to IG  and VG.
+The  bound  depends  on  dimension  and  norm  and  does  not  survive  as  the  interaction  vanishes.   At
+zero interaction a product Gibbs reference can support a nontrivial energy-exchange area law, so the
+hypothesis Hint ⁄= 0 is essential.  Nonfaithful references, moving comparisons, nonfactor algebras and
+type III algebras lie outside the theorem.
+
+Same partition function, diﬀerent entropy.                 A scalar weightdw on a one-dimensional space and
+the operatorwId have the same partition functionZ1 =dw, but replica moments (dw)n anddwn, and
+entropies 0 and logd.  The ordinary partition function alone does not identify a physical replica trace,
+and an action saddle need not be an entropy extremum.
+E     Weighted response and Einstein normalization
+Green identity.        For smooth w and γ on a smooth bounded domain U  with outward normal ν,
+   ∫                      ∫                      ∫    {                                                       }
+                                                       w[(divγ)(ν) −∂ν trγ] −γ(ν,∇w) + (∂νw) trγ               dA.
+    UwDRh[γ] dV  =         U⟨DR∗hw,γ⟩ dV  +       ∂U
+It follows from integrating ∇i∇jγij once to producew(divγ)(ν) and −∇w·divγ, integrating the latter
+again to produce Hessw :γ and −γ(ν,∇w), and integrating −w∆ trγ twice.  With w = 0 on ∂U  and
+a constant χ,
+                   ∫                   ∫                             ∫                                ∫
+ δA −χδV  + 12                       2                             2
+                    UwDRh[γ] = 1         Uγ : (DR∗hw −χh) + 1         ∂U(∂νw + 1)(trγ −γνν) +          ∂U(H −χ)f.
+For necessity in Theorem      5.3:  compactly supportedγ give the interior equation.  Variations vanishing
+on the boundary, with prescribed normal derivative of their tangential trace, force w = 0.  Arbitrary
+boundary values of the tangential trace then force ∂νw = −1, and arbitrary f  force H =χ.  If only a
+restricted class of variations is physical, only the annihilation of that class by the defect follows, not the
+pointwise equations.  When the other boundary conditions hold smoothly, Hessw|T∂U = (∂νw) II = −II
+together with Hessw = −χh/(n − 1) gives II =χhT/(n − 1), so H =χ is then automatic.
+
+                                                          30

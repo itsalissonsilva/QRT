@@ -1,0 +1,50 @@
+Scale cocycle and metric gluing.                On a connected graph of charts, calibrations with cU =cVeUV
+exist if and only if the product of the factors around every oriented cycle is one:  necessity telescopes,
+and for suﬃciency one ﬁxes a calibration on one chart and transports it along paths.  When shared
+faces carry equal pair lengths, face identiﬁcations are isometries, and the inﬁmum of chartwise path
+lengths deﬁnes a length metric on the glued complex.  Lower-dimensional seams have zero volume, so
+volume is additive.  A single normalized point gives lengths at most cV , because log2F (Dij(2)) ≤ 1,
+so an unbounded geometry needs calibrations that grow along a coﬁnal family of regions.
+B      Intrinsic volumes and curvature
+Normal cones.          For a convex polytope P ⊂ Rd, the parallel body P +tB  decomposes into pieces
+associated with the faces ofP , each piece being the product of a face with the part of its normal cone
+of radius t.  At a codimension-two face h the normal cone is a planar wedge of opening π −θh, where
+θh  is  the  interior  dihedral  angle,  and  its  radius-t  sector  has  area   12(π −θh)t2.  Comparing  with  the
+coeﬃcient κ2Vd−2t2 =πVd−2t2 in (18) gives
+                                                              ∑
+                                            Vd−2(P ) =   12π       vh(π −θh).
+                                                                h
+In  a  (d − 1)-simplex,  a  (d − 2)-face  is  a  facet,  whose  normal  cone  within  the  simplex’s  hyperplane
+is a half-line,  but in Rd  it is a half-plane,  of opening π.  Hence Vd−2  of a  (d − 1)-simplex is half of
+its boundary  (d − 2)-volume.  On h itself Vd−2(h) = vh.  In three dimensions these give V1(e) = le,∑
+V1(f) =  12perimeter(f) andV1(T ) =   12π          ele(π −θe), the formulas used in Theorems             5.2 and   5.1.  The
+ball ﬁxes the normalization of Kubota’s formula (24): V1(BR) is the coeﬃcient of κ2t2 in κ3(R +t)3,
+namely  4R,  while  every  width  of BR  equals  2R,  so V1  =  2 EnWn.   For  a  segment  of  length r,  the
+projection onto a uniformly random direction has mean length r/2, consistent with V1 =r.
+
+Euler characteristic of links.             The proof of Theorem        5.1  counts, at a hinge h, the th incident top
+simplices  and fh  incident  facets.   The  link  of h  is  a  graph  whose  vertices  correspond  to  facets  and
+whose edges correspond to top simplices, soχ(lkh) =fh −th.  Interior hinges of a manifold have circle
+links (χ = 0) and boundary hinges interval links (χ = 1), which gives (21).  Degenerate simplices and
+non-pure complexes are excluded and need separate treatment.
+
+Variations.       For a diﬀerentiable family of nondegenerate Euclidean simplices,  the Schläﬂi identity
+∑                                       Rivin and Schlenker       2000) removes the angle variations, so
+  hvh dθhσ = 0 in each simplex (
+                                      d(2πVd−2) = ∑         ϵh dvh +  ∑      ψh dvh.
+
+                                                       h int           h⊂∂K
+In three dimensions with ﬁxed boundary metric, stationarity under independent interior edge lengths
+givesϵe = 0, the vacuum Regge equations.  Fixing the boundary and choosing an action are additional
+premises, not consequences of the resource structure.
+
+Continuum.         Cheeger et al.     (1984) prove that, for piecewise ﬂat approximations of a smooth Rie-
+mannian manifold with uniformly bounded fatness and vanishing mesh, the Lipschitz–Killing curvature
+measures converge weakly to their smooth counterparts. In three dimensions this givesQcurv →  12R dV .
+The  theorem  concerns  controlled  geodesic  triangulations,  not  arbitrary  edge  data.   It  also  concerns
+values, and convergence of ﬁrst variations along a physical family is an independent hypothesis (Sec-
+tion 5).
+
+
+
+                                                             26

@@ -1,0 +1,49 @@
+The  orthant.        If d  ≥  3  nontrivial  half-sided  pairs  are  tensored,  each  translation  generator  has
+spectrum  [0,∞),  because  dilation  covariance  moves  any  nonzero  spectral  value  through  all  positive
+values and the spectrum is closed.  The joint spectrum of the commuting generators is the orthant
+Rd+, a cone with ﬂat boundary faces.  Conversely, if a translation space carries a clock τ, a rest vector
+e  in  the  interior  of  a  closed  reachability  cone C,  and  a  positive  quadratic  form h  on  kerτ,  and  a
+common symmetry ﬁxes e and τ, preserves C  and h, and acts transitively on the h-unit sphere, then
+C  = {te +x  : t ≥  0, h(x,x) ≤ c2t2}  is  a  Lorentz  cone,  under  premises  that  go  beyond  spectral
+compatibility.
+
+Fixed-party modular preservation.                  Let HA ⊗HB be ﬁnite dimensional with dim HA, dim HB ≥
+2, and let H =H∗.  If eitH  maps every product vector to a product vector for every t, diﬀerentiating
+at a ⊗b gives [(1 −aa∗) ⊗ (1 −bb∗)]H(a ⊗b) = 0.  Testing this on suitable basis vectors shows that
+the oﬀ-diagonal blocks of H  are scalar in each factor and that the diagonal remainder is a sum of a
+row and a column, so H  = HA ⊗ 1 + 1 ⊗HB.  For H  = logρ with faithful ρ this gives ρ = ρA ⊗ρB.(  eiβt   e−iβt)
+For ρ ∝ eβZ⊗Z  the ﬂow maps |++⟩ to a vector with coeﬃcient matrix  12                      e−iβt   eiβt   up to a phase,
+whose determinant  i2 sin(2βt) is nonzero for generic t.  The ﬂattening rank, a genuine spectral point,
+jumps from one to two.
+D      Statistical proofs
+First law and stability.           Let σ > 0 on a ﬁnite-dimensional support and X  traceless Hermitian on
+it.  Diﬀerentiating Trf(σ +tX) withf(s) = −s logs gives dSσ(X) = − Tr ((logσ +I)X) = Tr(KσX).
+Every such X  is a two-sided tangent, since σ +tX > 0 for |t|‖X‖<λmin(σ).  The second derivative,
+                                                ∫ ∞
+                           d2Sσ(X,X) = −
+                                                  0    Tr [X(σ +s)−1X(σ +s)−1] ds< 0,
+shows  that  a  stationary  faithful  state  is  a  strict  local  maximum  of  the  joint  entropy  on  an  aﬃne
+constraint  set.   This  concerns  the  joint  entropy  only,  since  a  sum  of  reduced  entropies  has  its  own
+gradient and Hessian.
+
+Complete tangent criterion.               With B = Φ∗G(KG) + Φ∗M(KM), the derivative of SG +SM along X
+is Tr(BX).  In the real Hilbert space of supported Hermitian matrices, a functional vanishes on C⊥ if
+and only if its representative lies in (C⊥)⊥ = C, which is Theorem               6.1.  IfB /∈ C, the projectionR ofB
+onto C⊥ is an admissible direction along which the entropy sum increases at rate ‖R‖.  For arbitrary
+supported  states  the  marginal  sum  diﬀers  from  the  joint  modular  Hamiltonian  by  the  correlation
+operator Lσ  = logσ − (logσG ⊗I +I ⊗ logσM), whose mean is the mutual information.  At a joint
+constrained equilibrium, marginal compensation is equivalent to Lσ ∈ C.
+
+Charge sectors.         If HQ = ⨁q HG,q⊗HM,Q−q with sector dimensionsgq andmq, andσ is the uniform
+state on HQ, the reduced states are block scalar and B restricted to sector q equals log (D2/(gqmq)),
+with D = ∑qgqmq.  Normalization-only compensation therefore holds if and only if gqmq  is indepen-
+dent of q.  With general budgets, the criterion is log(gqmq) =c + ∑aµaca(q).
+
+Common  potentials  and  the  charge–area  criterion.                         For σG  ∝ e−∑a λaQG,a  and σM  ∝
+e−∑a λaQM,a, taking logarithms gives (38), and every tangent that ﬁxes the total charges annihilates
+its right side, giving (39).  The charges need not commute, since the statement concerns expectation
+constraints.  If an independently deﬁned area observable  ˆA is the diﬀerential representative of the area
+at the reference, then d⟨QG⟩ =κ dA on the full tangent if and only ifQG −κ ˆA ∈ C.  When comparison
+maps move, dSR = Tr (KR[Φ0( ˙ρ) +  ˙Φ0(σ)]), and both diﬀerentials include the second term.
+
+                                                             29
