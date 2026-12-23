@@ -1,0 +1,16 @@
+  [path3] Bell(1,2): T_min = 0.409   (280s)
+  [path3] Bell(0,1): T_min = 0.409   (297s)
+  [path3] Bell(0,2): T_min = 0.578   (456s)
+  [path4] Bell(0,1): T_min = 0.409   (492s)
+  [path4] Bell(2,3): T_min = 0.409   (511s)
+  [path3] GHZ(0,1,2): T_min = 0.597   (550s)
+  [triangle_centre] Bell(A,B): T_min = 0.275   (641s)
+  [path4] Bell(0,1)xBell(2,3): T_min = 0.475   (689s)
+  [triangle_centre] Bell(A,D): T_min = 0.252   (421s)
+  [triangle_centre] GHZ(A,B,C,D): T_min = 0.306   (376s)
+  [triangle_centre] GHZ(A,B,C): T_min = 0.353   (561s)
+additivity: T(E01 x E23) vs T(E01)+T(E23): 0.475 vs 0.819
+triangle law: T(GHZ3) vs (T01+T12+T02)/2: 0.597 vs 0.698
+spectral bounds for GHZ3: diam <= T(GHZ3) <= half perimeter: 0.578 vs 0.597
+triangle inequality: T02 vs T01+T12: 0.578 vs 0.819
+interior site: T(GHZ_ABCD) vs T(GHZ_ABC): 0.306 vs 0.353

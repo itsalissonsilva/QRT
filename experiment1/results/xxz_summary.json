@@ -1,0 +1,207 @@
+{
+  "ring (lattice control)": {
+    "d_J": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.38095238095238093,
+      "neg_mass(closure)": 0.24242424242424238,
+      "pr_dim(closure)": 2.7777777777777777
+    },
+    "d_I(I0=2)": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 0.03886551345894911,
+      "pr_dim(closure)": 2.914122966614735
+    },
+    "tau": {
+      "triangle_viol": 0.2777777777777778,
+      "cat0_viol(closure)": 0.38095238095238093,
+      "neg_mass(closure)": 0.240849808593911,
+      "pr_dim(closure)": 2.7636352539755507
+    },
+    "spearman": {
+      "d_J~d_I(I0=2)": 0.9773454947324315,
+      "d_J~tau": 0.9773454947324315,
+      "d_I(I0=2)~tau": 0.9533596837944663
+    },
+    "causal_residual(d_J,tau)": 0.1033725622034265,
+    "causal_residual(d_I,tau)": 0.2772845356132567
+  },
+  "grid 5x2 (lattice control)": {
+    "d_J": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.23809523809523808,
+      "neg_mass(closure)": 0.17525984722057458,
+      "pr_dim(closure)": 1.9906545919841439
+    },
+    "d_I(I0=2)": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.01904761904761905,
+      "neg_mass(closure)": 0.021543447950837673,
+      "pr_dim(closure)": 1.8905275638752126
+    },
+    "tau": {
+      "triangle_viol": 0.26666666666666666,
+      "cat0_viol(closure)": 0.2619047619047619,
+      "neg_mass(closure)": 0.17308188021787776,
+      "pr_dim(closure)": 1.9797561797576357
+    },
+    "hidden": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 3.502417571952588e-16,
+      "pr_dim(closure)": 1.2461538461538462
+    },
+    "spearman": {
+      "d_J~d_I(I0=2)": 0.9527231406496236,
+      "d_J~tau": 0.9658189913802026,
+      "d_J~hidden": 0.9834699358669274,
+      "d_I(I0=2)~tau": 0.9757575757575757,
+      "d_I(I0=2)~hidden": 0.9756126924679993,
+      "tau~hidden": 0.9820523802070619
+    },
+    "causal_residual(d_J,tau)": 0.16108051416148567,
+    "causal_residual(d_I,tau)": 0.2638292794029415
+  },
+  "fully connected": {
+    "d_J": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": -0.0,
+      "pr_dim(closure)": 9.000000000000002
+    },
+    "d_I(I0=2)": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": -0.0,
+      "pr_dim(closure)": 8.828298206989722
+    },
+    "tau": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 2.270468552382222e-17,
+      "pr_dim(closure)": 8.972561298155574
+    },
+    "spearman": {
+      "d_I(I0=2)~tau": 0.0051383399209486156
+    },
+    "causal_residual(d_J,tau)": null,
+    "causal_residual(d_I,tau)": 0.023496831261660498
+  },
+  "random 3-regular": {
+    "d_J": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.3333333333333333,
+      "neg_mass(closure)": 0.23578757932916317,
+      "pr_dim(closure)": 3.539558094562005
+    },
+    "d_I(I0=2)": {
+      "triangle_viol": 0.09444444444444444,
+      "cat0_viol(closure)": 0.26666666666666666,
+      "neg_mass(closure)": 0.15434792687455423,
+      "pr_dim(closure)": 2.4004076081144516
+    },
+    "tau": {
+      "triangle_viol": 0.19166666666666668,
+      "cat0_viol(closure)": 0.38095238095238093,
+      "neg_mass(closure)": 0.23428703788832386,
+      "pr_dim(closure)": 3.520317523112411
+    },
+    "spearman": {
+      "d_J~d_I(I0=2)": 0.6160047266060169,
+      "d_J~tau": 0.9298518731114401,
+      "d_I(I0=2)~tau": 0.617391304347826
+    },
+    "causal_residual(d_J,tau)": 0.14795891290599747,
+    "causal_residual(d_I,tau)": 0.3683543114553591
+  },
+  "random weighted (lognormal)": {
+    "d_J": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.11428571428571428,
+      "neg_mass(closure)": 0.06987984049120229,
+      "pr_dim(closure)": 1.6139747555147868
+    },
+    "d_I(I0=2)": {
+      "triangle_viol": 0.1,
+      "cat0_viol(closure)": 0.03333333333333333,
+      "neg_mass(closure)": 0.047613875583539335,
+      "pr_dim(closure)": 2.61473620768808
+    },
+    "tau": {
+      "triangle_viol": 0.18055555555555555,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 0.03185707782902053,
+      "pr_dim(closure)": 1.327152950443799
+    },
+    "spearman": {
+      "d_J~d_I(I0=2)": 0.2845849802371541,
+      "d_J~tau": 0.9706192358366271,
+      "d_I(I0=2)~tau": 0.3450592885375494
+    },
+    "causal_residual(d_J,tau)": 0.16410376908194177,
+    "causal_residual(d_I,tau)": 0.5474386888691926
+  },
+  "hierarchical (N=8)": {
+    "d_J": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 5.537789904427171e-17,
+      "pr_dim(closure)": 1.7041893188359445
+    },
+    "d_I(I0=2)": {
+      "triangle_viol": 0.07142857142857142,
+      "cat0_viol(closure)": 0.04285714285714286,
+      "neg_mass(closure)": 5.504907303973015e-06,
+      "pr_dim(closure)": 2.6488090701244906
+    },
+    "tau": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.07142857142857142,
+      "neg_mass(closure)": 0.021225668425523578,
+      "pr_dim(closure)": 1.464640966503913
+    },
+    "spearman": {
+      "d_J~d_I(I0=2)": 0.6510485837070971,
+      "d_J~tau": 0.8877935232369505,
+      "d_I(I0=2)~tau": 0.5785440613026819
+    },
+    "causal_residual(d_J,tau)": 0.08324810578248198,
+    "causal_residual(d_I,tau)": 0.30697145927435004
+  },
+  "random geometric 2D (hidden)": {
+    "d_J": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 0.030605406278637844,
+      "pr_dim(closure)": 1.7099071334386329
+    },
+    "d_I(I0=2)": {
+      "triangle_viol": 0.14166666666666666,
+      "cat0_viol(closure)": 0.047619047619047616,
+      "neg_mass(closure)": 0.009000267095650674,
+      "pr_dim(closure)": 1.2345942448717158
+    },
+    "tau": {
+      "triangle_viol": 0.18888888888888888,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 0.02247071334582372,
+      "pr_dim(closure)": 1.2870388298317814
+    },
+    "hidden": {
+      "triangle_viol": 0.0,
+      "cat0_viol(closure)": 0.0,
+      "neg_mass(closure)": 1.7417321277591982e-16,
+      "pr_dim(closure)": 1.8787250859517808
+    },
+    "spearman": {
+      "d_J~d_I(I0=2)": 0.7598155467720684,
+      "d_J~tau": 0.9508563899868246,
+      "d_J~hidden": 0.9050065876152833,
+      "d_I(I0=2)~tau": 0.7865612648221342,
+      "d_I(I0=2)~hidden": 0.7127799736495388,
+      "tau~hidden": 0.9383399209486165
+    },
+    "causal_residual(d_J,tau)": 0.17991082386350346,
+    "causal_residual(d_I,tau)": 0.41168530812462717
+  }
+}

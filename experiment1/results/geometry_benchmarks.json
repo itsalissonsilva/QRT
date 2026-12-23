@@ -1,0 +1,214 @@
+{
+  "A1_planar": {
+    "k=4,convex=True": {
+      "n": 217,
+      "frac_proven_violation(eps_lo>1e-9)": 0.0,
+      "eps_lo_median": 0.0,
+      "eps_lo_max": 3.852889158246657e-16,
+      "eps_hi_median": 0.0,
+      "eps_hi_max": 3.272571395107816e-16
+    },
+    "k=4,convex=False": {
+      "n": 83,
+      "frac_proven_violation(eps_lo>1e-9)": 1.0,
+      "eps_lo_median": 0.0027809547294540818,
+      "eps_lo_max": 0.030530148611747698,
+      "eps_hi_median": 0.0027809547294540818,
+      "eps_hi_max": 0.030530148611747444
+    },
+    "k=5,convex=True": {
+      "n": 103,
+      "frac_proven_violation(eps_lo>1e-9)": 0.0,
+      "eps_lo_median": 0.0,
+      "eps_lo_max": 4.208503834902145e-16,
+      "eps_hi_median": 0.0,
+      "eps_hi_max": 2.805669223268097e-16
+    },
+    "k=5,convex=False": {
+      "n": 197,
+      "frac_proven_violation(eps_lo>1e-9)": 1.0,
+      "eps_lo_median": 0.005986909258182406,
+      "eps_lo_max": 0.051616325623455375,
+      "eps_hi_median": 0.005986909258182406,
+      "eps_hi_max": 0.051616325623455146
+    },
+    "k=6,convex=True": {
+      "n": 35,
+      "frac_proven_violation(eps_lo>1e-9)": 0.0,
+      "eps_lo_median": 0.0,
+      "eps_lo_max": 2.3484654367372567e-16,
+      "eps_hi_median": 0.0,
+      "eps_hi_max": 2.0784577372643676e-16
+    },
+    "k=6,convex=False": {
+      "n": 265,
+      "frac_proven_violation(eps_lo>1e-9)": 1.0,
+      "eps_lo_median": 0.01659053072472874,
+      "eps_lo_max": 0.0924592885328025,
+      "eps_hi_median": 0.01659053072472874,
+      "eps_hi_max": 0.0924592885328025
+    },
+    "k=7,convex=True": {
+      "n": 2,
+      "frac_proven_violation(eps_lo>1e-9)": 0.0,
+      "eps_lo_median": 1.7142354931036348e-16,
+      "eps_lo_max": 3.4284709862072697e-16,
+      "eps_hi_median": 0.0,
+      "eps_hi_max": 0.0
+    },
+    "k=7,convex=False": {
+      "n": 118,
+      "frac_proven_violation(eps_lo>1e-9)": 1.0,
+      "eps_lo_median": 0.023018456777269124,
+      "eps_lo_max": 0.09617886558607332,
+      "eps_hi_median": 0.023018456777269124,
+      "eps_hi_max": 0.09617886558607332
+    },
+    "k=8,convex=False": {
+      "n": 120,
+      "frac_proven_violation(eps_lo>1e-9)": 1.0,
+      "eps_lo_median": 0.0402098180618962,
+      "eps_lo_max": 0.15553160129165025,
+      "eps_hi_median": 0.040209818061896135,
+      "eps_hi_max": 0.15553160129165025
+    }
+  },
+  "A2_four_points_square": {
+    "n": 4000,
+    "fraction_nonconvex": 0.306,
+    "Sylvester_prediction": 0.3055555555555556,
+    "increment_equals_half_detour_fraction": 1.0,
+    "eps_median_nonconvex": 0.002668433387918825,
+    "eps_mean_all_quadruples": 0.0017778416974667092
+  },
+  "A3_gaussian_clouds": {
+    "d=2,k=4": {
+      "frac_proven_violation": 0.32,
+      "eps_lo_median": 5.593112277031713e-17,
+      "eps_hi_median": 0.0,
+      "frac_cutLP_gt_W": 0.32
+    },
+    "d=2,k=5": {
+      "frac_proven_violation": 0.7933333333333333,
+      "eps_lo_median": 0.0036056936794701066,
+      "eps_hi_median": 0.0036056936794701066,
+      "frac_cutLP_gt_W": 0.7933333333333333
+    },
+    "d=2,k=6": {
+      "frac_proven_violation": 0.94,
+      "eps_lo_median": 0.017970744838907607,
+      "eps_hi_median": 0.01797074483890752,
+      "frac_cutLP_gt_W": 0.94
+    },
+    "d=3,k=4": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.006542736653838317,
+      "eps_hi_median": 0.006542736653838241,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=3,k=5": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.03791943662772772,
+      "eps_hi_median": 0.03791943662772772,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=3,k=6": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.06988432175319176,
+      "eps_hi_median": 0.06988432175319176,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=4,k=4": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.020872231559090806,
+      "eps_hi_median": 0.020872231559090713,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=4,k=5": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.05882017127537432,
+      "eps_hi_median": 0.05882017127537432,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=4,k=6": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.10213637604594802,
+      "eps_hi_median": 0.102136376045948,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=6,k=4": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.03215137859718345,
+      "eps_hi_median": 0.032151378597183373,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=6,k=5": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.0836381179115471,
+      "eps_hi_median": 0.0836381179115471,
+      "frac_cutLP_gt_W": 1.0
+    },
+    "d=6,k=6": {
+      "frac_proven_violation": 1.0,
+      "eps_lo_median": 0.15255795408837283,
+      "eps_hi_median": 0.1525579540883727,
+      "frac_cutLP_gt_W": 1.0
+    }
+  },
+  "A4_regular_simplex": {
+    "2": {
+      "W": 0.9999999999999999,
+      "cutLP": 0.9999999999999999,
+      "TSP_half": 0.9999999999999999,
+      "ratio_Pnet_over_W": 1.0
+    },
+    "3": {
+      "W": 1.5,
+      "cutLP": 1.4999999999999998,
+      "TSP_half": 1.4999999999999998,
+      "ratio_Pnet_over_W": 0.9999999999999999
+    },
+    "4": {
+      "W": 1.8245203439081776,
+      "cutLP": 1.9999999999999998,
+      "TSP_half": 1.9999999999999998,
+      "ratio_Pnet_over_W": 1.0961785143573348
+    },
+    "5": {
+      "W": 2.0603730700465017,
+      "cutLP": 2.4999999999999996,
+      "TSP_half": 2.4999999999999996,
+      "ratio_Pnet_over_W": 1.2133724888685211
+    },
+    "6": {
+      "W": 2.2453514911660823,
+      "cutLP": 2.9999999999999996,
+      "TSP_half": 2.9999999999999996,
+      "ratio_Pnet_over_W": 1.3360937081801854
+    },
+    "7": {
+      "W": 2.3963023676145703,
+      "cutLP": 3.4999999999999987,
+      "TSP_half": 3.4999999999999996,
+      "ratio_Pnet_over_W": 1.4605836255481057
+    },
+    "8": {
+      "W": 2.522456195090655,
+      "cutLP": 3.999999999999999,
+      "TSP_half": 3.9999999999999996,
+      "ratio_Pnet_over_W": 1.585755981723299
+    },
+    "9": {
+      "W": 2.631566815597723,
+      "cutLP": 4.499999999999999,
+      "TSP_half": 4.499999999999999,
+      "ratio_Pnet_over_W": 1.7100078832609418
+    },
+    "10": {
+      "W": 2.7262534495110935,
+      "cutLP": 4.999999999999998,
+      "TSP_half": 4.999999999999999,
+      "ratio_Pnet_over_W": 1.8340187706673647
+    }
+  }
+}

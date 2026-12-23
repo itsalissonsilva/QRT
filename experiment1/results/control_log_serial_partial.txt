@@ -1,0 +1,5 @@
+path of 3 qubits
+  [path3] Bell(0,1): T_min = 0.409   (134s)
+  [path3] Bell(1,2): T_min = 0.409   (128s)
+  [path3] Bell(0,2): T_min = 0.578   (244s)
+  [path3] GHZ(0,1,2): T_min = 0.597   (297s)

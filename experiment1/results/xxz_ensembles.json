@@ -1,0 +1,755 @@
+{
+  "ring (lattice control)": {
+    "N": 10,
+    "E0": -15.2781452636386,
+    "gap": 1.0693308502653114,
+    "mean_S1": 0.9998748064721312,
+    "I_range": [
+      0.09644506821554821,
+      0.6519471260838636
+    ],
+    "d_J": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.38095238095238093,
+        "test_fraction": 0.12698412698412698,
+        "worst_rel": 0.9230769230769231,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.38095238095238093,
+        "test_fraction": 0.12698412698412698,
+        "worst_rel": 0.9230769230769231,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.24242424242424238,
+      "pr_dimension": 2.7777777777777777,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.47619047619047616,
+        "frac_law_holds(eps<1e-6)": 1.0,
+        "eps_median": 1.1102230246251568e-16,
+        "eps_max": 7.105427357601007e-16
+      }
+    },
+    "d_I": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.19444444444444445,
+        "worst_rel": 0.9992996620459325
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.16666666666666666,
+        "test_fraction": 0.05555555555555555,
+        "worst_rel": 0.10615589133912917,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 1.4648152581465346e-16,
+      "pr_dimension": 1.0000000000000004,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 1.0,
+        "frac_law_holds(eps<1e-6)": 1.0,
+        "eps_median": 0.0,
+        "eps_max": 8.394755065647918e-16
+      }
+    },
+    "tau": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.2777777777777778,
+        "worst_rel": 0.48486047389409453
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.6666666666666666,
+        "test_fraction": 0.2222222222222222,
+        "worst_rel": 1.1624154771380475,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.38095238095238093,
+        "test_fraction": 0.12698412698412698,
+        "worst_rel": 0.9175066667027663,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.240849808593911,
+      "pr_dimension": 2.7636352539755507,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.3333333333333333,
+        "frac_law_holds(eps<1e-6)": 1.0,
+        "eps_median": 0.0,
+        "eps_max": 5.734859430993941e-16
+      }
+    },
+    "spearman": {
+      "d_J~d_I": 0.9773454947324315,
+      "d_J~tau": 0.9773454947324315,
+      "d_I~tau": 0.9533596837944663
+    },
+    "causal_residual(d_J,tau)": 0.1033725622034265,
+    "causal_residual(d_I,tau)": 0.17998253014043716,
+    "seconds": 135.31985569000244
+  },
+  "grid 5x2 (lattice control)": {
+    "N": 10,
+    "E0": -18.54546159955678,
+    "gap": 1.6638662015846428,
+    "mean_S1": 0.9998114211212545,
+    "I_range": [
+      0.04311588736372274,
+      0.9330899755172923
+    ],
+    "d_J": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.23809523809523808,
+        "test_fraction": 0.07936507936507936,
+        "worst_rel": 1.0,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.23809523809523808,
+        "test_fraction": 0.07936507936507936,
+        "worst_rel": 1.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.17525984722057458,
+      "pr_dimension": 1.9906545919841439,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.47619047619047616,
+        "frac_law_holds(eps<1e-6)": 1.0,
+        "eps_median": 1.1102230246251568e-16,
+        "eps_max": 7.105427357601007e-16
+      }
+    },
+    "d_I": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.1388888888888889,
+        "worst_rel": 0.48435634074719375
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.12380952380952381,
+        "test_fraction": 0.04126984126984127,
+        "worst_rel": 1.6919754550075976,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.12380952380952381,
+        "test_fraction": 0.04126984126984127,
+        "worst_rel": 0.5032746255745162,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.06484779909516153,
+      "pr_dimension": 1.4280936137687148,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.19523809523809524,
+        "frac_law_holds(eps<1e-6)": 1.0,
+        "eps_median": 0.0,
+        "eps_max": 6.564780663254995e-16
+      }
+    },
+    "tau": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.26666666666666666,
+        "worst_rel": 0.4885395657592703
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.6714285714285714,
+        "test_fraction": 0.22380952380952382,
+        "worst_rel": 4.047692365144877,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.2619047619047619,
+        "test_fraction": 0.0873015873015873,
+        "worst_rel": 0.9874380686375877,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.17308188021787776,
+      "pr_dimension": 1.9797561797576357,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.19047619047619047,
+        "frac_law_holds(eps<1e-6)": 1.0,
+        "eps_median": 0.0,
+        "eps_max": 2.832365254277534e-16
+      }
+    },
+    "hidden": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 3.502417571952588e-16,
+      "pr_dimension": 1.2461538461538462,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 1.0,
+        "frac_law_holds(eps<1e-6)": 1.0,
+        "eps_median": 0.0,
+        "eps_max": 7.755088441044285e-16
+      }
+    },
+    "spearman": {
+      "d_J~d_I": 0.9527231406496236,
+      "d_J~tau": 0.9658189913802026,
+      "d_J~hidden Euclidean": 0.9834699358669274,
+      "d_I~tau": 0.9757575757575757,
+      "d_I~hidden Euclidean": 0.9756126924679993,
+      "tau~hidden Euclidean": 0.9820523802070619
+    },
+    "causal_residual(d_J,tau)": 0.16108051416148567,
+    "causal_residual(d_I,tau)": 0.18106606511757597,
+    "seconds": 117.58109927177429
+  },
+  "fully connected": {
+    "N": 10,
+    "E0": -12.511442656051223,
+    "gap": 0.0038429136034157096,
+    "mean_S1": 0.9962582203999849,
+    "I_range": [
+      0.3617041175403317,
+      0.4185934709671175
+    ],
+    "d_J": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": -0.0,
+      "pr_dimension": 9.000000000000002,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 1.0,
+        "frac_law_holds(eps<1e-6)": 0.0,
+        "eps_median": 0.09617851435733442,
+        "eps_max": 0.09617851435733442
+      }
+    },
+    "d_I": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.21666666666666667,
+        "worst_rel": 0.8214507938658235
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.7142857142857143,
+        "test_fraction": 0.23809523809523808,
+        "worst_rel": 22.95009574441159,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.22380952380952382,
+        "test_fraction": 0.0746031746031746,
+        "worst_rel": 0.5576297047040562,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.14279299954147634,
+      "pr_dimension": 2.537216773439474,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.3142857142857143,
+        "frac_law_holds(eps<1e-6)": 0.13636363636363635,
+        "eps_median": 0.034347277969820796,
+        "eps_max": 0.06958054734809108
+      }
+    },
+    "tau": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 2.270468552382222e-17,
+      "pr_dimension": 8.972561298155574,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 1.0,
+        "frac_law_holds(eps<1e-6)": 0.0,
+        "eps_median": 0.09332835286541644,
+        "eps_max": 0.09608298488601585
+      }
+    },
+    "spearman": {
+      "d_J~d_I": NaN,
+      "d_J~tau": NaN,
+      "d_I~tau": 0.0051383399209486156
+    },
+    "causal_residual(d_J,tau)": 0.010342764803930687,
+    "causal_residual(d_I,tau)": 0.6303022630774491,
+    "seconds": 122.3501398563385
+  },
+  "random 3-regular": {
+    "N": 10,
+    "E0": -18.040592603853316,
+    "gap": 1.563772973610078,
+    "mean_S1": 0.9994046789953573,
+    "I_range": [
+      0.0048943260347393824,
+      1.0225920975718945
+    ],
+    "d_J": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.3333333333333333,
+        "test_fraction": 0.1111111111111111,
+        "worst_rel": 1.0,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.3333333333333333,
+        "test_fraction": 0.1111111111111111,
+        "worst_rel": 1.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.23578757932916317,
+      "pr_dimension": 3.539558094562005,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.17142857142857143,
+        "frac_law_holds(eps<1e-6)": 0.6666666666666666,
+        "eps_median": 2.9605947323337516e-16,
+        "eps_max": 0.09617851435733442
+      }
+    },
+    "d_I": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.17222222222222222,
+        "worst_rel": 0.4024414172775031
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.5523809523809524,
+        "test_fraction": 0.18412698412698414,
+        "worst_rel": 4.203563125434009,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.18571428571428572,
+        "test_fraction": 0.06190476190476191,
+        "worst_rel": 0.7093546994325235,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.14679308906586713,
+      "pr_dimension": 2.6075955804941096,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.2523809523809524,
+        "frac_law_holds(eps<1e-6)": 0.24528301886792453,
+        "eps_median": 0.0023465525056006785,
+        "eps_max": 0.06318745086753172
+      }
+    },
+    "tau": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.19166666666666668,
+        "worst_rel": 0.4859399894882158
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.5619047619047619,
+        "test_fraction": 0.1873015873015873,
+        "worst_rel": 3.9198978621280958,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.38095238095238093,
+        "test_fraction": 0.12698412698412698,
+        "worst_rel": 0.987480886603255,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.23428703788832386,
+      "pr_dimension": 3.520317523112411,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.11904761904761904,
+        "frac_law_holds(eps<1e-6)": 0.4,
+        "eps_median": 0.003129363436698628,
+        "eps_max": 0.09388000825239154
+      }
+    },
+    "spearman": {
+      "d_J~d_I": 0.6160047266060169,
+      "d_J~tau": 0.9298518731114401,
+      "d_I~tau": 0.617391304347826
+    },
+    "causal_residual(d_J,tau)": 0.14795891290599747,
+    "causal_residual(d_I,tau)": 0.4045753847992352,
+    "seconds": 124.78810548782349
+  },
+  "random weighted (lognormal)": {
+    "N": 10,
+    "E0": -59.635929013821695,
+    "gap": 0.07897993061632036,
+    "mean_S1": 0.9982255994833544,
+    "I_range": [
+      0.0007107246968629521,
+      1.6340547367009561
+    ],
+    "d_J": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.11428571428571428,
+        "test_fraction": 0.0380952380952381,
+        "worst_rel": 0.2926062581008577,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.11428571428571428,
+        "test_fraction": 0.0380952380952381,
+        "worst_rel": 0.2926062581008577,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.06987984049120229,
+      "pr_dimension": 1.6139747555147868,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.24285714285714285,
+        "frac_law_holds(eps<1e-6)": 0.5882352941176471,
+        "eps_median": 2.8571241925310444e-16,
+        "eps_max": 0.04643909475251195
+      }
+    },
+    "d_I": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.125,
+        "worst_rel": 0.4616775369667812
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.3523809523809524,
+        "test_fraction": 0.11746031746031746,
+        "worst_rel": 1.6093669279837282,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.01904761904761905,
+        "test_fraction": 0.006349206349206349,
+        "worst_rel": 0.19212646707678083,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.058273017324988304,
+      "pr_dimension": 3.264662291573731,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.38571428571428573,
+        "frac_law_holds(eps<1e-6)": 0.037037037037037035,
+        "eps_median": 0.04417639565320618,
+        "eps_max": 0.07896852196934023
+      }
+    },
+    "tau": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.18055555555555555,
+        "worst_rel": 0.5938436748343744
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.34285714285714286,
+        "test_fraction": 0.11428571428571428,
+        "worst_rel": 1.1345754852422991,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.03185707782902053,
+      "pr_dimension": 1.327152950443799,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.4,
+        "frac_law_holds(eps<1e-6)": 0.8690476190476191,
+        "eps_median": 0.0,
+        "eps_max": 0.007803408859941673
+      }
+    },
+    "spearman": {
+      "d_J~d_I": 0.2845849802371541,
+      "d_J~tau": 0.9706192358366271,
+      "d_I~tau": 0.3450592885375494
+    },
+    "causal_residual(d_J,tau)": 0.16410376908194177,
+    "causal_residual(d_I,tau)": 0.5551897332309981,
+    "seconds": 152.86899948120117
+  },
+  "hierarchical (N=8)": {
+    "N": 8,
+    "E0": -10.002694058083073,
+    "gap": 2.9194596867580005,
+    "mean_S1": 0.999514445654447,
+    "I_range": [
+      4.083000604282461e-11,
+      1.999987271200282
+    ],
+    "d_J": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 70
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 70
+      },
+      "euclid_neg_mass": 5.537789904427171e-17,
+      "pr_dimension": 1.7041893188359445,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 1.0,
+        "frac_law_holds(eps<1e-6)": 0.0,
+        "eps_median": 0.027859210142180676,
+        "eps_max": 0.0398913509625239
+      }
+    },
+    "d_I": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.07142857142857142,
+        "worst_rel": 1.547410947921887e-05
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.08571428571428572,
+        "test_fraction": 0.02857142857142857,
+        "worst_rel": 4.157726737208378e-05,
+        "n_quads": 70
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.15714285714285714,
+        "test_fraction": 0.05238095238095238,
+        "worst_rel": 0.05416655744582677,
+        "n_quads": 70
+      },
+      "euclid_neg_mass": 0.037241564607357426,
+      "pr_dimension": 2.4654800947286404,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.8142857142857143,
+        "frac_law_holds(eps<1e-6)": 0.47368421052631576,
+        "eps_median": 1.3440072483030817e-06,
+        "eps_max": 0.07729274641992233
+      }
+    },
+    "tau": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.07142857142857142,
+        "test_fraction": 0.023809523809523808,
+        "worst_rel": 0.07158162192882678,
+        "n_quads": 70
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.07142857142857142,
+        "test_fraction": 0.023809523809523808,
+        "worst_rel": 0.07158162192882678,
+        "n_quads": 70
+      },
+      "euclid_neg_mass": 0.021225668425523578,
+      "pr_dimension": 1.464640966503913,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.8857142857142857,
+        "frac_law_holds(eps<1e-6)": 0.0,
+        "eps_median": 0.013891371511930112,
+        "eps_max": 0.02281228950028212
+      }
+    },
+    "spearman": {
+      "d_J~d_I": 0.6510485837070971,
+      "d_J~tau": 0.8877935232369505,
+      "d_I~tau": 0.5785440613026819
+    },
+    "causal_residual(d_J,tau)": 0.08324810578248198,
+    "causal_residual(d_I,tau)": 0.3069714807510004,
+    "seconds": 9.69152545928955
+  },
+  "random geometric 2D (hidden)": {
+    "N": 10,
+    "E0": -4.3682994532077695,
+    "gap": 0.33604222902030045,
+    "mean_S1": 0.9986001188264915,
+    "I_range": [
+      8.766613013300173e-08,
+      1.9904566959207113
+    ],
+    "d_J": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.030605406278637844,
+      "pr_dimension": 1.7099071334386329,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.35714285714285715,
+        "frac_law_holds(eps<1e-6)": 0.4,
+        "eps_median": 0.004680980453012605,
+        "eps_max": 0.0305647614145312
+      }
+    },
+    "d_I": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.14444444444444443,
+        "worst_rel": 0.30874275780260707
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.34285714285714286,
+        "test_fraction": 0.11428571428571428,
+        "worst_rel": 0.6187996053768337,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0380952380952381,
+        "test_fraction": 0.012698412698412698,
+        "worst_rel": 0.49081913707774727,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.05327629553071811,
+      "pr_dimension": 2.0303260771984926,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.26666666666666666,
+        "frac_law_holds(eps<1e-6)": 0.2857142857142857,
+        "eps_median": 0.004845058473886419,
+        "eps_max": 0.016147773748069544
+      }
+    },
+    "tau": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.18888888888888888,
+        "worst_rel": 0.6290348634716713
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.3619047619047619,
+        "test_fraction": 0.12063492063492064,
+        "worst_rel": 0.8763332367070129,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 0.02247071334582372,
+      "pr_dimension": 1.2870388298317814,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 0.38571428571428573,
+        "frac_law_holds(eps<1e-6)": 0.2962962962962963,
+        "eps_median": 0.004865031388344184,
+        "eps_max": 0.027470471677523773
+      }
+    },
+    "hidden": {
+      "finite": true,
+      "triangle": {
+        "fraction": 0.0,
+        "worst_rel": 0.0
+      },
+      "cat0_raw": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "cat0_closure": {
+        "quad_fraction": 0.0,
+        "test_fraction": 0.0,
+        "worst_rel": 0.0,
+        "n_quads": 210
+      },
+      "euclid_neg_mass": 1.7417321277591982e-16,
+      "pr_dimension": 1.8787250859517808,
+      "meanwidth_test": {
+        "frac_euclidean_quadruples": 1.0,
+        "frac_law_holds(eps<1e-6)": 0.6523809523809524,
+        "eps_median": 1.7723373718764248e-16,
+        "eps_max": 0.03763961736422524
+      }
+    },
+    "spearman": {
+      "d_J~d_I": 0.7598155467720684,
+      "d_J~tau": 0.9508563899868246,
+      "d_J~hidden Euclidean": 0.9050065876152833,
+      "d_I~tau": 0.7865612648221342,
+      "d_I~hidden Euclidean": 0.7127799736495388,
+      "tau~hidden Euclidean": 0.9383399209486165
+    },
+    "causal_residual(d_J,tau)": 0.17991082386350346,
+    "causal_residual(d_I,tau)": 0.41179334541591034,
+    "seconds": 138.0228316783905
+  }
+}

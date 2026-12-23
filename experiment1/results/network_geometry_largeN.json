@@ -1,0 +1,124 @@
+{
+  "ring N=400": {
+    "hausdorff_dim": 1.006185746355227,
+    "spectral_dim_median(2<s<50)": 1.0291373865388014,
+    "cat0": {
+      "quad_fraction": 0.20185,
+      "test_fraction": 0.06728333333333333,
+      "worst_rel": 0.9566302340669761,
+      "n_quads": 20000
+    },
+    "euclid_neg_mass": 0.24999531247070303,
+    "pr_dimension": 2.9998500074996275,
+    "meanwidth_test": {
+      "frac_euclidean_quadruples": 0.5186666666666667,
+      "frac_law_holds(eps<1e-6)": 1.0,
+      "eps_median": 0.0
+    }
+  },
+  "grid 20x20": {
+    "hausdorff_dim": 1.633863390848526,
+    "spectral_dim_median(2<s<50)": 1.8768131633333276,
+    "cat0": {
+      "quad_fraction": 0.17265,
+      "test_fraction": 0.05755,
+      "worst_rel": 0.8275862068965518,
+      "n_quads": 20000
+    },
+    "euclid_neg_mass": 0.2295222859013614,
+    "pr_dimension": 3.3183879116908592,
+    "meanwidth_test": {
+      "frac_euclidean_quadruples": 0.23333333333333334,
+      "frac_law_holds(eps<1e-6)": 0.5857142857142857,
+      "eps_median": 1.7763568394002508e-16
+    },
+    "corr(d_J, hidden distance)": 0.9761042812222707
+  },
+  "random geometric 2D N=400": {
+    "hausdorff_dim": 1.6317680132976904,
+    "spectral_dim_median(2<s<50)": 1.4279297919888485,
+    "cat0": {
+      "quad_fraction": 0.0416,
+      "test_fraction": 0.013866666666666666,
+      "worst_rel": 0.4576651964854477,
+      "n_quads": 20000
+    },
+    "euclid_neg_mass": 0.1294656487649371,
+    "pr_dimension": 2.978016151838808,
+    "meanwidth_test": {
+      "frac_euclidean_quadruples": 0.5006666666666667,
+      "frac_law_holds(eps<1e-6)": 0.02529960053262317,
+      "eps_median": 0.005969982504912264
+    },
+    "corr(d_J, hidden distance)": 0.9779451339893523
+  },
+  "random geometric 3D N=512": {
+    "hausdorff_dim": 2.0519554374319156,
+    "spectral_dim_median(2<s<50)": 1.865442728037852,
+    "cat0": {
+      "quad_fraction": 0.05,
+      "test_fraction": 0.016666666666666666,
+      "worst_rel": 0.43295047484219995,
+      "n_quads": 20000
+    },
+    "euclid_neg_mass": 0.24059592897506069,
+    "pr_dimension": 6.730515617195774,
+    "meanwidth_test": {
+      "frac_euclidean_quadruples": 0.7053333333333334,
+      "frac_law_holds(eps<1e-6)": 0.002835538752362949,
+      "eps_median": 0.016506727431128194
+    },
+    "corr(d_J, hidden distance)": 0.9338045321961727
+  },
+  "random 3-regular N=400": {
+    "hausdorff_dim": 1.8291840508779105,
+    "spectral_dim_median(2<s<50)": 2.6407014807395335,
+    "cat0": {
+      "quad_fraction": 0.05975,
+      "test_fraction": 0.019916666666666666,
+      "worst_rel": 1.0,
+      "n_quads": 20000
+    },
+    "euclid_neg_mass": 0.3790714529665011,
+    "pr_dimension": 39.12647964654524,
+    "meanwidth_test": {
+      "frac_euclidean_quadruples": 0.7626666666666667,
+      "frac_law_holds(eps<1e-6)": 0.007867132867132868,
+      "eps_median": 0.03604645804078718
+    }
+  },
+  "hierarchical N=512": {
+    "hausdorff_dim": 1.0336237393761432,
+    "spectral_dim_median(2<s<50)": 2.211082320720145,
+    "cat0": {
+      "quad_fraction": 0.0,
+      "test_fraction": 0.0,
+      "worst_rel": 0.0,
+      "n_quads": 20000
+    },
+    "euclid_neg_mass": 7.53111916231865e-18,
+    "pr_dimension": 1.7222221523616628,
+    "meanwidth_test": {
+      "frac_euclidean_quadruples": 1.0,
+      "frac_law_holds(eps<1e-6)": 0.0,
+      "eps_median": 0.014881147967975633
+    }
+  },
+  "random weighted complete N=400": {
+    "hausdorff_dim": 2.635660436387868,
+    "spectral_dim_median(2<s<50)": 0.6360738174766922,
+    "cat0": {
+      "quad_fraction": 0.02005,
+      "test_fraction": 0.006683333333333334,
+      "worst_rel": 0.6416997292368147,
+      "n_quads": 20000
+    },
+    "euclid_neg_mass": 0.3934812551582668,
+    "pr_dimension": 89.7319134513613,
+    "meanwidth_test": {
+      "frac_euclidean_quadruples": 0.9206666666666666,
+      "frac_law_holds(eps<1e-6)": 0.0,
+      "eps_median": 0.045183394058682894
+    }
+  }
+}
