@@ -1,0 +1,69 @@
+{
+  "mass": 1.0,
+  "shell_mass": 1.2,
+  "material_transverse_cutoff": 4.0,
+  "axial_size": 20.0,
+  "transverse_nodes": 14,
+  "frequency_order": [
+    0.0,
+    1.2
+  ],
+  "ordinary_tau": [
+    -0.011961022063793408,
+    -0.012608045242204413
+  ],
+  "eta_full_accepted_band": [
+    0.0375766590450388,
+    0.03960934230903713
+  ],
+  "predicted_entropy_derivatives": [
+    -0.0751533180900776,
+    -0.07921868461807426
+  ],
+  "slab": [
+    {
+      "axial_sites": 48,
+      "measured_entropy_derivatives": [
+        -0.08219515882781377,
+        -0.08817968583594088
+      ],
+      "ratio_to_independent_stress": [
+        1.0936996651205197,
+        1.1131172684963027
+      ]
+    },
+    {
+      "axial_sites": 96,
+      "measured_entropy_derivatives": [
+        -0.08891169998505102,
+        -0.09370872640725442
+      ],
+      "ratio_to_independent_stress": [
+        1.183070850956745,
+        1.182911921083251
+      ]
+    },
+    {
+      "axial_sites": 192,
+      "measured_entropy_derivatives": [
+        -0.08347631131780155,
+        -0.08773939116088435
+      ],
+      "ratio_to_independent_stress": [
+        1.1107468497631487,
+        1.1075593035139344
+      ]
+    },
+    {
+      "axial_sites": 384,
+      "measured_entropy_derivatives": [
+        -0.07853089788549941,
+        -0.08264453659372935
+      ],
+      "ratio_to_independent_stress": [
+        1.044942523913229,
+        1.043245504418202
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "charging": 12.0,
+    "mean_total_doublons": 0.07913491092123838,
+    "local_flat_rate_squared": 0.31217986754211824,
+    "eta_spin_formula": 0.17779009761127024,
+    "tests": [
+      {
+        "source": "spin_exchange",
+        "completion": 0.060371339096754184,
+        "eta_area": 0.06061675017281494,
+        "defect": -0.00024541107606075585
+      },
+      {
+        "source": "charge_bias",
+        "completion": -0.007077730831417384,
+        "eta_area": -0.0010185614464290242,
+        "defect": -0.0060591693849883594
+      }
+    ]
+  },
+  {
+    "charging": 24.0,
+    "mean_total_doublons": 0.021984712357827056,
+    "local_flat_rate_squared": 0.24687192206524208,
+    "eta_spin_formula": 0.15698567344126635,
+    "tests": [
+      {
+        "source": "spin_exchange",
+        "completion": 0.0795481636728379,
+        "eta_area": 0.07745955970160197,
+        "defect": 0.0020886039712359333
+      },
+      {
+        "source": "charge_bias",
+        "completion": -0.0018733810636106796,
+        "eta_area": -0.0005602490056873564,
+        "defect": -0.001313132057923323
+      }
+    ]
+  },
+  {
+    "charging": 48.0,
+    "mean_total_doublons": 0.005623900777679814,
+    "local_flat_rate_squared": 0.20697622028400953,
+    "eta_spin_formula": 0.13289140414214598,
+    "tests": [
+      {
+        "source": "spin_exchange",
+        "completion": 0.08363288523938195,
+        "eta_area": 0.08271896506153249,
+        "defect": 0.000913920177849456
+      },
+      {
+        "source": "charge_bias",
+        "completion": -0.0004110643828103555,
+        "eta_area": -0.00018799591620577162,
+        "defect": -0.0002230684666045839
+      }
+    ]
+  },
+  {
+    "charging": 96.0,
+    "mean_total_doublons": 0.0014100652288345028,
+    "local_flat_rate_squared": 0.18622589899894906,
+    "eta_spin_formula": 0.1181108483503879,
+    "tests": [
+      {
+        "source": "spin_exchange",
+        "completion": 0.08389295374250372,
+        "eta_area": 0.08359504799554511,
+        "defect": 0.00029790574695860716
+      },
+      {
+        "source": "charge_bias",
+        "completion": -8.702264603366316e-05,
+        "eta_area": -5.269215229252448e-05,
+        "defect": -3.4330493741138684e-05
+      }
+    ]
+  },
+  {
+    "charging": 192.0,
+    "mean_total_doublons": 0.0003522745101368637,
+    "local_flat_rate_squared": 0.1758375982058439,
+    "eta_spin_formula": 0.11030546089930403,
+    "tests": [
+      {
+        "source": "spin_exchange",
+        "completion": 0.08359289665277325,
+        "eta_area": 0.0835037596636138,
+        "defect": 8.913698915945234e-05
+      },
+      {
+        "source": "charge_bias",
+        "completion": -1.887092537788959e-05,
+        "eta_area": -1.3823609919057101e-05,
+        "defect": -5.04731545883249e-06
+      }
+    ]
+  }
+]

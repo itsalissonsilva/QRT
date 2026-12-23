@@ -1,0 +1,119 @@
+{
+  "reference": {
+    "mass": 1.0,
+    "epsilon": 0.18,
+    "cone_entropy_per_material_area": 0.3580416358592927,
+    "entropy_mass_derivative": -0.07651428610406653,
+    "ordinary_tau_zero": -0.012177626850609706,
+    "fixed_receiver_eta_zero": 0.03825714305203326,
+    "raw_moving_receiver_eta_zero": -0.35804163585922977
+  },
+  "spectral": [
+    {
+      "shell_mass": 0.2,
+      "ordinary_tau_difference": -1.6935327736343035e-05,
+      "analytic_difference": -1.6935327736343062e-05,
+      "eta_fixed_material": 0.03831034695323589
+    },
+    {
+      "shell_mass": 0.6,
+      "ordinary_tau_difference": -0.00015605432872955422,
+      "analytic_difference": -0.00015605432872955457,
+      "eta_fixed_material": 0.03874740218473092
+    },
+    {
+      "shell_mass": 1.2,
+      "ordinary_tau_difference": -0.0006830020219343717,
+      "analytic_difference": -0.0006830020219343734,
+      "eta_fixed_material": 0.04040285718652926
+    },
+    {
+      "shell_mass": 1.8,
+      "ordinary_tau_difference": -0.0019080335640551437,
+      "analytic_difference": -0.0019080335640551474,
+      "eta_fixed_material": 0.04425140727967165
+    }
+  ],
+  "slab": [
+    {
+      "axial_sites": 32,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 1,
+      "dirac_copies": 1,
+      "covariance_derivative_difference": -0.004657176030315737,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.0852275136384002
+    },
+    {
+      "axial_sites": 64,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 1,
+      "dirac_copies": 1,
+      "covariance_derivative_difference": -0.00480943874399611,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.1207081751189978
+    },
+    {
+      "axial_sites": 128,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 1,
+      "dirac_copies": 1,
+      "covariance_derivative_difference": -0.004707281870009132,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.0969033093298808
+    },
+    {
+      "axial_sites": 256,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 1,
+      "dirac_copies": 1,
+      "covariance_derivative_difference": -0.004559693050195698,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.0625117709975624
+    },
+    {
+      "axial_sites": 32,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 0,
+      "dirac_copies": 2,
+      "covariance_derivative_difference": -0.006511053501174029,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.5172229600620546
+    },
+    {
+      "axial_sites": 64,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 0,
+      "dirac_copies": 2,
+      "covariance_derivative_difference": -0.005377332991500386,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.253040399242988
+    },
+    {
+      "axial_sites": 128,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 0,
+      "dirac_copies": 2,
+      "covariance_derivative_difference": -0.0046944618087715224,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.0939159446498647
+    },
+    {
+      "axial_sites": 256,
+      "axial_size": 16.0,
+      "shell_mass": 1.2,
+      "axial_wilson": 0,
+      "dirac_copies": 2,
+      "covariance_derivative_difference": -0.004424051401732532,
+      "continuum_from_ordinary_stress": -0.004291428268992005,
+      "ratio": 1.030904194228016
+    }
+  ]
+}

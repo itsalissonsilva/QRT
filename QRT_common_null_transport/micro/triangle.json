@@ -1,0 +1,1679 @@
+{
+  "local_gaps": [
+    0.0,
+    2.6907248094147542,
+    3.2453624047073344,
+    3.245362404707395,
+    4.245362404707402
+  ],
+  "smallest_full_cell_gap": 0.6104272474176275,
+  "port_algebra_error": 0.0,
+  "reference": {
+    "w": 0.16551763418878468,
+    "mean_singlet": 0.08275881709439234,
+    "squared_rate": 0.16551763418878468,
+    "area0": 2.616112198645477,
+    "eta": 0.1023516817299301,
+    "rho_face_eigenvalues": [
+      0.04137940854719454,
+      0.041379408547194615,
+      0.04137940854719771,
+      0.041379408547197724,
+      0.20862059145280495,
+      0.20862059145280504,
+      0.20862059145280526,
+      0.20862059145280545
+    ]
+  },
+  "profiles": [
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.04841406673034927,
+      "delta_area": -0.4730168172040194,
+      "eta_delta_area": -0.048414066727370315
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.004045031301550877,
+      "delta_area": -0.0395209070247482,
+      "eta_delta_area": -0.004045031297475186
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.0007271053571671901,
+      "delta_area": -0.007103990318224617,
+      "eta_delta_area": -0.0007271053560634308
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.0002040943036237371,
+      "delta_area": -0.00199404932565983,
+      "eta_delta_area": -0.00020409430193371668
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 1.0704582586043174,
+      "delta_area": 10.458628862486385,
+      "eta_delta_area": 1.0704582526646673
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.07820536670677136,
+      "delta_area": -0.7640848238343877,
+      "eta_delta_area": -0.07820536670376696
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -2.6156539350944195e-17,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -5.791281915237558e-19,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.006452908690246581,
+      "delta_area": -0.06304643540566701,
+      "eta_delta_area": -0.006452908690847426
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.006065240774874539,
+      "delta_area": -0.05925882868851317,
+      "eta_delta_area": -0.0060652407736151515
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.0009497327532768721,
+      "delta_area": -0.009279112367366338,
+      "eta_delta_area": -0.0009497327557609377
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.000193604486798323,
+      "delta_area": -0.0018915613742009894,
+      "eta_delta_area": -0.00019360448774484888
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.21490046075857516,
+      "delta_area": 2.0996280383100974,
+      "eta_delta_area": 0.21490046072835256
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.0032676336521948648,
+      "delta_area": -0.03192554923758806,
+      "eta_delta_area": -0.0032676336546188255
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.002528483206292779,
+      "delta_area": -0.024703875511900005,
+      "eta_delta_area": -0.0025284832038898033
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 6.924910628835933e-05,
+      "delta_area": 0.0006765800142360944,
+      "eta_delta_area": 6.92491022819243e-05
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.03805506900484046,
+      "delta_area": 0.37180697066707674,
+      "eta_delta_area": 0.0380550687266861
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.0980053603027911,
+      "delta_area": 0.9575354174562455,
+      "eta_delta_area": 0.09800536029261739
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.01818043973739306,
+      "delta_area": -0.1776271716713573,
+      "eta_delta_area": -0.018180439741494418
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.0005003102893587825,
+      "delta_area": -0.004888149174320233,
+      "eta_delta_area": -0.0005003102885384451
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.02754405854745141,
+      "delta_area": 0.269111929362964,
+      "eta_delta_area": 0.027544058543885523
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.009289411467312485,
+      "delta_area": 0.09075973459449214,
+      "eta_delta_area": 0.009289411469108387
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.0019701317532493726,
+      "delta_area": -0.019248650529046785,
+      "eta_delta_area": -0.0019701317526796473
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.0010700171034959559,
+      "delta_area": -0.010454318699615328,
+      "eta_delta_area": -0.0010700171002462847
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.13084567968866392,
+      "delta_area": -1.2783930606441452,
+      "eta_delta_area": -0.13084567966880079
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.04023798424273916,
+      "delta_area": 0.39313456858813817,
+      "eta_delta_area": 0.040237984241166494
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.00852451477988717,
+      "delta_area": 0.08328651407429888,
+      "eta_delta_area": 0.008524514780927982
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.004587652754844531,
+      "delta_area": -0.04482244628789544,
+      "eta_delta_area": -0.004587652756815561
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.46653265954210515,
+      "delta_area": -4.5581337778877185,
+      "eta_delta_area": -0.4665326577168077
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.13260651583767738,
+      "delta_area": -1.295596843320368,
+      "eta_delta_area": -0.13260651575782842
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.07920937704343413,
+      "delta_area": 0.7738942409130088,
+      "eta_delta_area": 0.07920937703855413
+    },
+    {
+      "source": "one_exchange",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.007268918827483177,
+      "delta_area": -0.07101904631046096,
+      "eta_delta_area": -0.007268918824731467
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.016232264011094635,
+      "delta_area": -0.15859303663656732,
+      "eta_delta_area": -0.016232264010409083
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.005375423593386691,
+      "delta_area": -0.052519152615726476,
+      "eta_delta_area": -0.0053754235932504625
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.007947844404691937,
+      "delta_area": 0.07765230890521835,
+      "eta_delta_area": 0.007947844406661126
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.0016631359030383056,
+      "delta_area": 0.016249228873554955,
+      "eta_delta_area": 0.0016631359020228874
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.0719206184138897,
+      "delta_area": 0.70268135504703,
+      "eta_delta_area": 0.07192061840932963
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.05153822585046754,
+      "delta_area": -0.5035405865050357,
+      "eta_delta_area": -0.051538225848065757
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.00747081410424817,
+      "delta_area": -0.07299161066676163,
+      "eta_delta_area": -0.007470814103919358
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.021628744839453116,
+      "delta_area": 0.21131792340423058,
+      "eta_delta_area": 0.021628744840099558
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.25690326090297366,
+      "delta_area": 2.510005269840132,
+      "eta_delta_area": 0.25690326051912454
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.1560752526993962,
+      "delta_area": 1.5248919208454834,
+      "eta_delta_area": 0.1560752525549187
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.16563788430655446,
+      "delta_area": -1.6183210817199976,
+      "eta_delta_area": -0.16563788429304138
+    },
+    {
+      "source": "one_exchange",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.044811534191590605,
+      "delta_area": 0.43781922709484883,
+      "eta_delta_area": 0.044811534186855954
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.00023929856443021403,
+      "delta_area": 0.0023380032687647656,
+      "eta_delta_area": 0.00023929856644814751
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.005001939326860699,
+      "delta_area": 0.048870123525723834,
+      "eta_delta_area": 0.005001939329207256
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.00787746168812012,
+      "delta_area": -0.07696465320616852,
+      "eta_delta_area": -0.007877461689412205
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.0016668564212515163,
+      "delta_area": -0.0162855791963068,
+      "eta_delta_area": -0.0016668564186879643
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.027411391100814652,
+      "delta_area": -0.26781573729817154,
+      "eta_delta_area": -0.027411391106209024
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.010902455836166978,
+      "delta_area": 0.10651955739682249,
+      "eta_delta_area": 0.010902455836692597
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.02397274116337056,
+      "delta_area": 0.23421931871769883,
+      "eta_delta_area": 0.023972741164394972
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.05064251917455752,
+      "delta_area": -0.49478932162561046,
+      "eta_delta_area": -0.0506425191703925
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.11445951786304212,
+      "delta_area": 1.1182964059663902,
+      "eta_delta_area": 0.11445951782319667
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.19889869351317377,
+      "delta_area": -1.9432870093871732,
+      "eta_delta_area": -0.19889869349470365
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.16600681855106547,
+      "delta_area": 1.6219256559479864,
+      "eta_delta_area": 0.16600681852719643
+    },
+    {
+      "source": "one_exchange",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.04390346874741356,
+      "delta_area": -0.42894721423714083,
+      "eta_delta_area": -0.04390346875053998
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.0023939207618557928,
+      "delta_area": -0.023389168801735135,
+      "eta_delta_area": -0.0023939207611228053
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.035670697333450935,
+      "delta_area": -0.34851110142231073,
+      "eta_delta_area": -0.03567069733212374
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.0005258540692015148,
+      "delta_area": 0.00513771791776918,
+      "eta_delta_area": 0.0005258540691376703
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.003406556817646598,
+      "delta_area": 0.03328286121151436,
+      "eta_delta_area": 0.0034065568177823534
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.0,
+      "delta_area": 0.0,
+      "eta_delta_area": 0.0
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.05865402503007145,
+      "delta_area": -0.5730636179035464,
+      "eta_delta_area": -0.05865402503066606
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.8028436939531333,
+      "delta_area": 7.843971653764824,
+      "eta_delta_area": 0.8028436902047308
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.010166697671878604,
+      "delta_area": 0.09933102713688412,
+      "eta_delta_area": 0.010166697675421414
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.0,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.06882072270195022,
+      "delta_area": 0.6723946449738172,
+      "eta_delta_area": 0.06882072269926948
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.0037131657582718906,
+      "delta_area": -0.03627850267973187,
+      "eta_delta_area": -0.003713165759914333
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.004003916694801375,
+      "delta_area": -0.03911920771759725,
+      "eta_delta_area": -0.004003916697838539
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.0007884813007335537,
+      "delta_area": 0.0077036477197367495,
+      "eta_delta_area": 0.0007884812995699976
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.005192208516790295,
+      "delta_area": 0.05072909819991977,
+      "eta_delta_area": 0.005192208513404558
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.0002256600176087771,
+      "delta_area": -0.002204751448076081,
+      "eta_delta_area": -0.00022566001850708557
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.16340041079044945,
+      "delta_area": 1.5964604392015855,
+      "eta_delta_area": 0.1634004107675851
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.0004247923747853748,
+      "delta_area": 0.00415032136436011,
+      "eta_delta_area": 0.00042479237136191524
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.0029274544436478107,
+      "delta_area": 0.028601918355963814,
+      "eta_delta_area": 0.0029274544444350538
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.08950280719598659,
+      "delta_area": 0.8744634741431055,
+      "eta_delta_area": 0.0895028071899441
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.04454008872254449,
+      "delta_area": 0.435167137702308,
+      "eta_delta_area": 0.0445400883774313
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.012740696839359855,
+      "delta_area": -0.12447960444639249,
+      "eta_delta_area": -0.012740696856164756
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.31,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.08661994978346169,
+      "delta_area": -0.8462972792333544,
+      "eta_delta_area": -0.08661994977299807
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.00870077454334281,
+      "delta_area": 0.08500861342630726,
+      "eta_delta_area": 0.008700774545712064
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.022391759853446585,
+      "delta_area": 0.21877275950821226,
+      "eta_delta_area": 0.02239175985236308
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.0012076234907503584,
+      "delta_area": -0.011798765486847882,
+      "eta_delta_area": -0.0012076234899159382
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.0089771949188557,
+      "delta_area": -0.08770930548518406,
+      "eta_delta_area": -0.008977194919772771
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.022676915175752876,
+      "delta_area": 0.2215587940446184,
+      "eta_delta_area": 0.022676915172521916
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.10563583277278282,
+      "delta_area": -1.0320869278768185,
+      "eta_delta_area": -0.10563583275966945
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.005230937951555419,
+      "delta_area": -0.051107493947988296,
+      "eta_delta_area": -0.005230937954578827
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.03885016569974082,
+      "delta_area": -0.3795752550717068,
+      "eta_delta_area": -0.038850165699656374
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.16915913867645221,
+      "delta_area": -1.652724564804586,
+      "eta_delta_area": -0.16915913864411622
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.4196037464547755,
+      "delta_area": -4.099627261122674,
+      "eta_delta_area": -0.4196037446417729
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.017238847058892837,
+      "delta_area": 0.16842759076318714,
+      "eta_delta_area": 0.017238847164332646
+    },
+    {
+      "source": "signed_pair",
+      "time": 0.83,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.11124204481651838,
+      "delta_area": 1.086860937249412,
+      "eta_delta_area": 0.11124204473404535
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.011025670771167586,
+      "delta_area": -0.10772339629205872,
+      "eta_delta_area": -0.011025670772151927
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.019168301084448953,
+      "delta_area": -0.1872788092716071,
+      "eta_delta_area": -0.01916830108132781
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.0006988050671400334,
+      "delta_area": 0.0068274898512576945,
+      "eta_delta_area": 0.0006988050682702554
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.005977724689457565,
+      "delta_area": 0.058403775959892094,
+      "eta_delta_area": 0.005977724688873019
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.032079352976113196,
+      "delta_area": -0.31342282251767273,
+      "eta_delta_area": -0.03207935297722521
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.060514780222144335,
+      "delta_area": 0.5912436337074389,
+      "eta_delta_area": 0.060514780222071164
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.006699969360560067,
+      "delta_area": 0.06546027622178485,
+      "eta_delta_area": 0.006699969357805435
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.061575197377997215,
+      "delta_area": 0.6016041586676124,
+      "eta_delta_area": 0.06157519737534983
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.26281777771427506,
+      "delta_area": 2.5677914935018364,
+      "eta_delta_area": 0.2628177776917218
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.33843878386699067,
+      "delta_area": 3.3066265022307912,
+      "eta_delta_area": 0.33843878335607797
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.020289782850914956,
+      "delta_area": -0.19823595234225164,
+      "eta_delta_area": -0.020289783101563732
+    },
+    {
+      "source": "signed_pair",
+      "time": 1.45,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.10373757173174106,
+      "delta_area": -1.0135404696964834,
+      "eta_delta_area": -0.10373757157477834
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": 0.010683620780690763,
+      "delta_area": 0.10438148743130425,
+      "eta_delta_area": 0.010683620780065552
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": 0.007111640208868699,
+      "delta_area": 0.0694823972358094,
+      "eta_delta_area": 0.007111640207712139
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.000650252112491774,
+      "delta_area": -0.006353116088764209,
+      "eta_delta_area": -0.0006502521159104927
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 0,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.005651848923574722,
+      "delta_area": -0.05521989311363384,
+      "eta_delta_area": -0.00565184892512741
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.012919170346634836,
+      "delta_area": -0.12622333238621053,
+      "eta_delta_area": -0.0129191703432846
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.04165455554937213,
+      "delta_area": -0.4069748034019049,
+      "eta_delta_area": -0.04165455554989264
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": -0.001417319258701916,
+      "delta_area": -0.013847542457146032,
+      "eta_delta_area": -0.0014173192583155048
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 1,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": -0.047576050516744905,
+      "delta_area": -0.4648292017406241,
+      "eta_delta_area": -0.047576050515333826
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "completion": -0.29526002045980904,
+      "delta_area": -2.8847598340431264,
+      "eta_delta_area": -0.29526002040126803
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "completion": -0.0602413619276771,
+      "delta_area": -0.5885722721088449,
+      "eta_delta_area": -0.06024136186994631
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        1,
+        0,
+        1
+      ],
+      "completion": 0.025856830156709393,
+      "delta_area": 0.25262731119246595,
+      "eta_delta_area": 0.025856830151459283
+    },
+    {
+      "source": "signed_pair",
+      "time": 2.2,
+      "derivative_order": 2,
+      "position": [
+        1,
+        1,
+        2
+      ],
+      "completion": 0.14210324873100422,
+      "delta_area": 1.3883821574522945,
+      "eta_delta_area": 0.14210324869907096
+    }
+  ],
+  "max_absolute_profile_error": 5.939650105091232e-09,
+  "pair": [
+    {
+      "bias": -0.08,
+      "source_energy_slack": 3.487400697775776e-05,
+      "union_completion": -3.6662154859783698,
+      "left_pure_completion": -1.8320329871191365,
+      "right_pure_completion": -1.8341843241971971,
+      "mutual_information": 1.8253379638899503e-06,
+      "area_sum": 5.269373341437311
+    },
+    {
+      "bias": -0.04,
+      "source_energy_slack": 8.81620272924524e-06,
+      "union_completion": -3.6681003299825443,
+      "left_pure_completion": -1.833511289999858,
+      "right_pure_completion": -1.834589504737991,
+      "mutual_information": 4.647553044634378e-07,
+      "area_sum": 5.250850315681262
+    },
+    {
+      "bias": -0.02,
+      "source_energy_slack": 2.216425396150189e-06,
+      "union_completion": -3.669049431861895,
+      "left_pure_completion": -1.834254904873423,
+      "right_pure_completion": -1.8347946442502456,
+      "mutual_information": 1.1726177362447743e-07,
+      "area_sum": 5.241550276358334
+    },
+    {
+      "bias": -0.002,
+      "source_energy_slack": 2.2276565383049473e-08,
+      "union_completion": -3.6699074615806064,
+      "left_pure_completion": -1.8349267161063334,
+      "right_pure_completion": -1.8349807466566561,
+      "mutual_information": 1.1823830803336932e-09,
+      "area_sum": 5.233158151389006
+    },
+    {
+      "bias": 0.0,
+      "source_energy_slack": 0.0,
+      "union_completion": -3.6700030235829892,
+      "left_pure_completion": -1.8350015117914888,
+      "right_pure_completion": -1.8350015117914888,
+      "mutual_information": -1.1546319456101628e-14,
+      "area_sum": 5.232224397290926
+    },
+    {
+      "bias": 0.002,
+      "source_energy_slack": 2.2301645345738814e-08,
+      "union_completion": -3.6700986307604317,
+      "left_pure_completion": -1.835076337520389,
+      "right_pure_completion": -1.8350222944246126,
+      "mutual_information": 1.184569775602995e-09,
+      "area_sum": 5.231290383595798
+    },
+    {
+      "bias": 0.02,
+      "source_energy_slack": 2.241505819815904e-06,
+      "union_completion": -3.670961132826066,
+      "left_pure_completion": -1.8357511230848087,
+      "right_pure_completion": -1.8352101291907423,
+      "mutual_information": 1.1944948496989127e-07,
+      "area_sum": 5.222872558274467
+    },
+    {
+      "bias": 0.04,
+      "source_energy_slack": 9.016857294512472e-06,
+      "union_completion": -3.6719237874623056,
+      "left_pure_completion": -1.8365037510938687,
+      "right_pure_completion": -1.8354205186272454,
+      "mutual_information": 4.822588084429924e-07,
+      "area_sum": 5.213494636148906
+    },
+    {
+      "bias": 0.08,
+      "source_energy_slack": 3.6479601221036193e-05,
+      "union_completion": -3.6738628453578177,
+      "left_pure_completion": -1.838018106662263,
+      "right_pure_completion": -1.8358467041193496,
+      "mutual_information": 1.9654237948252273e-06,
+      "area_sum": 5.194660034842367
+    }
+  ],
+  "pair_check": {
+    "completion_slope": -0.047792294956328085,
+    "area_prediction": -0.047792293678947495,
+    "mutual_information_slope": 5.466738173254271e-10
+  }
+}

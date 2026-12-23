@@ -1,0 +1,66 @@
+{
+  "records": 12,
+  "numeric_entries": 10875,
+  "results": [
+    {
+      "path": "measure/aperture.json",
+      "numeric_entries": 33,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "measure/determinant.json",
+      "numeric_entries": 87,
+      "max_abs_difference": 2.220446049250313e-16
+    },
+    {
+      "path": "partner/exchange_screen.json",
+      "numeric_entries": 1775,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "measure/proper_aperture.json",
+      "numeric_entries": 68,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "release/released.json",
+      "numeric_entries": 1523,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "partner/trimer_clock.json",
+      "numeric_entries": 1256,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "micro/triangle.json",
+      "numeric_entries": 1047,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "micro/charge_check.json",
+      "numeric_entries": 50,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "selection/remote.json",
+      "numeric_entries": 4766,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "null/weights.json",
+      "numeric_entries": 35,
+      "max_abs_difference": 3.197442310920451e-12
+    },
+    {
+      "path": "partner/angles.json",
+      "numeric_entries": 127,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "measure/audit_remote.json",
+      "numeric_entries": 108,
+      "max_abs_difference": 0.0
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "mass": 1.0,
+  "transverse_cutoff": 4.0,
+  "proper_axial_length": 10.0,
+  "strain_step": 0.0001,
+  "orientations": [
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.36,
+      0.48,
+      0.8
+    ],
+    [
+      0.0,
+      0.8,
+      -0.6
+    ]
+  ],
+  "co_rotated_accepted_pressure": [
+    0.03748944069552338,
+    0.037489440695523374,
+    0.037489440695523374
+  ],
+  "rows": [
+    {
+      "cells": 24,
+      "axial_cutoff": 7.5398223686155035,
+      "vacuum_entropy_density": 2.4780349449954113,
+      "state_entropy_derivative": -0.13369011232278183,
+      "receiver_entropy_derivative": 5.089760001830701,
+      "total_entropy_derivative": 4.95606989020736,
+      "raw_eta": -2.47803494510368,
+      "matched_state_eta": 0.06684505616139091,
+      "motion_eta": -2.5448800009153505,
+      "accepted_bulk_pressure_eta": 0.032878641794810155,
+      "full_axial_pressure_eta": 0.0375766590450388,
+      "finite_bank_prediction_with_measured_motion": -2.51200135912054,
+      "change_rule_error": 6.994405055138486e-10
+    },
+    {
+      "cells": 48,
+      "axial_cutoff": 15.079644737231007,
+      "vacuum_entropy_density": 3.2717184825283807,
+      "state_entropy_derivative": -0.09918662774888176,
+      "receiver_entropy_derivative": 6.642623593133834,
+      "total_entropy_derivative": 6.543436964574489,
+      "raw_eta": -3.2717184822872447,
+      "matched_state_eta": 0.04959331387444088,
+      "motion_eta": -3.321311796566917,
+      "accepted_bulk_pressure_eta": 0.03624230501275274,
+      "full_axial_pressure_eta": 0.0375766590450388,
+      "finite_bank_prediction_with_measured_motion": -3.285069491554164,
+      "change_rule_error": 8.104628079763643e-10
+    },
+    {
+      "cells": 96,
+      "axial_cutoff": 30.159289474462014,
+      "vacuum_entropy_density": 3.942642302398025,
+      "state_entropy_derivative": -0.08337783541145782,
+      "receiver_entropy_derivative": 7.968662439006291,
+      "total_entropy_derivative": 7.885284606581333,
+      "raw_eta": -3.9426423032906666,
+      "matched_state_eta": 0.04168891770572891,
+      "motion_eta": -3.9843312195031455,
+      "accepted_bulk_pressure_eta": 0.03723097366334305,
+      "full_axial_pressure_eta": 0.0375766590450388,
+      "finite_bank_prediction_with_measured_motion": -3.9471002458398026,
+      "change_rule_error": 2.986499936241671e-09
+    },
+    {
+      "cells": 192,
+      "axial_cutoff": 60.31857894892403,
+      "vacuum_entropy_density": 4.558772192813522,
+      "state_entropy_derivative": -0.07774152955608571,
+      "receiver_entropy_derivative": 9.1952859156752,
+      "total_entropy_derivative": 9.11754438500445,
+      "raw_eta": -4.558772192502225,
+      "matched_state_eta": 0.038870764778042854,
+      "motion_eta": -4.5976429578376,
+      "accepted_bulk_pressure_eta": 0.03748944069551147,
+      "full_axial_pressure_eta": 0.0375766590450388,
+      "finite_bank_prediction_with_measured_motion": -4.560153517142089,
+      "change_rule_error": 1.1146639167236572e-09
+    }
+  ]
+}
