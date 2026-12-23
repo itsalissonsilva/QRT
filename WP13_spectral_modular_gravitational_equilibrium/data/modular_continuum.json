@@ -1,0 +1,598 @@
+{
+  "model": "Supplied chiral U(1) current standard pair, not a chain-derived continuum.",
+  "checks_passed": 14,
+  "rows": [
+    {
+      "n": 64,
+      "rapidity_radius": 5.0,
+      "rapidity_step": 0.15625,
+      "physical_momentum_range": [
+        0.006737946999085467,
+        126.94450214932196
+      ],
+      "relation_rows": [
+        {
+          "t": -0.12,
+          "s": 0.2,
+          "covariance_defect": 0.005033533655406929,
+          "wrong_sign_defect": 0.6822470075721224,
+          "cocycle_defect": 0.006279775056724837,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02266182072527296
+        },
+        {
+          "t": -0.12,
+          "s": 0.45,
+          "covariance_defect": 0.012837424298195815,
+          "wrong_sign_defect": 1.3891324298577292,
+          "cocycle_defect": 0.006279775056724837,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02387739125120819
+        },
+        {
+          "t": -0.06,
+          "s": 0.2,
+          "covariance_defect": 0.008141032596993121,
+          "wrong_sign_defect": 0.32436741816680786,
+          "cocycle_defect": 0.01764942004147745,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02266182072527296
+        },
+        {
+          "t": -0.06,
+          "s": 0.45,
+          "covariance_defect": 0.015027560059875074,
+          "wrong_sign_defect": 0.7142070694172564,
+          "cocycle_defect": 0.01764942004147745,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02387739125120819
+        },
+        {
+          "t": 0.06,
+          "s": 0.2,
+          "covariance_defect": 0.0067207343551264195,
+          "wrong_sign_defect": 0.3243625458520391,
+          "cocycle_defect": 0.04235046469731055,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02266182072527296
+        },
+        {
+          "t": 0.06,
+          "s": 0.45,
+          "covariance_defect": 0.008694970521850108,
+          "wrong_sign_defect": 0.7142469147433648,
+          "cocycle_defect": 0.04235046469731055,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02387739125120819
+        },
+        {
+          "t": 0.12,
+          "s": 0.2,
+          "covariance_defect": 0.0034167791029061567,
+          "wrong_sign_defect": 0.6822336659793161,
+          "cocycle_defect": 0.033083042114604826,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02266182072527296
+        },
+        {
+          "t": 0.12,
+          "s": 0.45,
+          "covariance_defect": 0.004256679390187252,
+          "wrong_sign_defect": 1.3891799932487379,
+          "cocycle_defect": 0.033083042114604826,
+          "derived_generator_defect": 0.4700833211505499,
+          "derived_translation_defect": 0.02387739125120819
+        }
+      ],
+      "cocycle_commutator_defect": 0.04130347985883501,
+      "derived_generator_hermiticity_error": 3.161292631070865e-14,
+      "derived_generator_trace": 0.0,
+      "derived_generator_min_eigenvalue": -36.24654661909241,
+      "derived_generator_max_eigenvalue": 28.68818948019317,
+      "packet_positive_expectations": [
+        0.6238861632509118,
+        1.26715008076563,
+        2.0547800281029995
+      ],
+      "localization_witnesses": [
+        {
+          "t": -0.12,
+          "exact_transformed_support": [
+            4.250894440669254,
+            8.501788881338507
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 0.008553873420771265,
+          "flow_vector_error": 0.29143452554555205
+        },
+        {
+          "t": -0.06,
+          "exact_transformed_support": [
+            2.9157827219013606,
+            5.831565443802721
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 0.01234309062044964,
+          "flow_vector_error": 0.5386185799354266
+        },
+        {
+          "t": 0.0,
+          "exact_transformed_support": [
+            2.0,
+            4.0
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 0.028239279192296792,
+          "flow_vector_error": 2.0664078011777858e-16
+        },
+        {
+          "t": 0.2,
+          "exact_transformed_support": [
+            0.5692190866720586,
+            1.1384381733441171
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.0537504779041738,
+          "flow_vector_error": 0.07439079967549683
+        },
+        {
+          "t": 0.25,
+          "exact_transformed_support": [
+            0.41575915270152386,
+            0.8315183054030477
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.3467953508629686,
+          "flow_vector_error": 0.09282982702525015
+        }
+      ],
+      "opposite_chiral_covariance_defect": 0.007149202275124127,
+      "tensor_translation_commutator": 1.1834548897497996e-16,
+      "scope": "Galerkin approximation to supplied continuum modular generators; no finite HSMI asserted."
+    },
+    {
+      "n": 128,
+      "rapidity_radius": 5.5,
+      "rapidity_step": 0.0859375,
+      "physical_momentum_range": [
+        0.004086771438464067,
+        224.54193890439274
+      ],
+      "relation_rows": [
+        {
+          "t": -0.12,
+          "s": 0.2,
+          "covariance_defect": 0.0017498303567765523,
+          "wrong_sign_defect": 0.6824660801422439,
+          "cocycle_defect": 0.001871220127508218,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004403044292412845
+        },
+        {
+          "t": -0.12,
+          "s": 0.45,
+          "covariance_defect": 0.0029235648046342976,
+          "wrong_sign_defect": 1.3892670298657335,
+          "cocycle_defect": 0.001871220127508218,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004281313935058923
+        },
+        {
+          "t": -0.06,
+          "s": 0.2,
+          "covariance_defect": 0.001987818399341756,
+          "wrong_sign_defect": 0.3244903918960292,
+          "cocycle_defect": 0.003425797749674034,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004403044292412845
+        },
+        {
+          "t": -0.06,
+          "s": 0.45,
+          "covariance_defect": 0.0033159408822274433,
+          "wrong_sign_defect": 0.7144870684571515,
+          "cocycle_defect": 0.003425797749674034,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004281313935058923
+        },
+        {
+          "t": 0.06,
+          "s": 0.2,
+          "covariance_defect": 0.0013425524125244995,
+          "wrong_sign_defect": 0.3244880358365731,
+          "cocycle_defect": 0.005541764544608028,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004403044292412845
+        },
+        {
+          "t": 0.06,
+          "s": 0.45,
+          "covariance_defect": 0.002071243185741463,
+          "wrong_sign_defect": 0.7144880381592524,
+          "cocycle_defect": 0.005541764544608028,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004281313935058923
+        },
+        {
+          "t": 0.12,
+          "s": 0.2,
+          "covariance_defect": 0.0008016833134587972,
+          "wrong_sign_defect": 0.6824634555175465,
+          "cocycle_defect": 0.005163270953248839,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004403044292412845
+        },
+        {
+          "t": 0.12,
+          "s": 0.45,
+          "covariance_defect": 0.0011752581919941883,
+          "wrong_sign_defect": 1.3892688603219512,
+          "cocycle_defect": 0.005163270953248839,
+          "derived_generator_defect": 0.10485649978963045,
+          "derived_translation_defect": 0.004281313935058923
+        }
+      ],
+      "cocycle_commutator_defect": 0.005628657490263768,
+      "derived_generator_hermiticity_error": 9.780213491297871e-14,
+      "derived_generator_trace": 5.542233338928781e-13,
+      "derived_generator_min_eigenvalue": -68.76240092044655,
+      "derived_generator_max_eigenvalue": 53.196965896065485,
+      "packet_positive_expectations": [
+        0.6263175403406422,
+        1.2669270922041065,
+        2.062812667794936
+      ],
+      "localization_witnesses": [
+        {
+          "t": -0.12,
+          "exact_transformed_support": [
+            4.250894440669254,
+            8.501788881338507
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 7.001857011967327e-05,
+          "flow_vector_error": 0.019447899635345253
+        },
+        {
+          "t": -0.06,
+          "exact_transformed_support": [
+            2.9157827219013606,
+            5.831565443802721
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 0.00017643696531468257,
+          "flow_vector_error": 0.027822529771407433
+        },
+        {
+          "t": 0.0,
+          "exact_transformed_support": [
+            2.0,
+            4.0
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 3.5769490847473075e-05,
+          "flow_vector_error": 2.7234353381682506e-16
+        },
+        {
+          "t": 0.2,
+          "exact_transformed_support": [
+            0.5692190866720586,
+            1.1384381733441171
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.0596138866149427,
+          "flow_vector_error": 0.027491453781266145
+        },
+        {
+          "t": 0.25,
+          "exact_transformed_support": [
+            0.41575915270152386,
+            0.8315183054030477
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.3295045989687113,
+          "flow_vector_error": 0.02277330703753803
+        }
+      ],
+      "opposite_chiral_covariance_defect": 0.001353287704666223,
+      "tensor_translation_commutator": 1.0106299317389921e-16,
+      "scope": "Galerkin approximation to supplied continuum modular generators; no finite HSMI asserted."
+    },
+    {
+      "n": 256,
+      "rapidity_radius": 6.0,
+      "rapidity_step": 0.046875,
+      "physical_momentum_range": [
+        0.0024787521766663585,
+        384.95444399467493
+      ],
+      "relation_rows": [
+        {
+          "t": -0.12,
+          "s": 0.2,
+          "covariance_defect": 6.21878801765218e-05,
+          "wrong_sign_defect": 0.6824269023910826,
+          "cocycle_defect": 6.56268551471248e-05,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.0002832862998651579
+        },
+        {
+          "t": -0.12,
+          "s": 0.45,
+          "covariance_defect": 9.89995640298275e-05,
+          "wrong_sign_defect": 1.3892243555416244,
+          "cocycle_defect": 6.56268551471248e-05,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.00043989250854043155
+        },
+        {
+          "t": -0.06,
+          "s": 0.2,
+          "covariance_defect": 2.5445375220410174e-05,
+          "wrong_sign_defect": 0.32446843938963627,
+          "cocycle_defect": 4.1044154164325195e-05,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.0002832862998651579
+        },
+        {
+          "t": -0.06,
+          "s": 0.45,
+          "covariance_defect": 4.054442265913635e-05,
+          "wrong_sign_defect": 0.7144513936455397,
+          "cocycle_defect": 4.1044154164325195e-05,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.00043989250854043155
+        },
+        {
+          "t": 0.06,
+          "s": 0.2,
+          "covariance_defect": 1.8028281829351598e-05,
+          "wrong_sign_defect": 0.3244684409485173,
+          "cocycle_defect": 5.8129425984637144e-05,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.0002832862998651579
+        },
+        {
+          "t": 0.06,
+          "s": 0.45,
+          "covariance_defect": 2.6424324049278167e-05,
+          "wrong_sign_defect": 0.7144513975333525,
+          "cocycle_defect": 5.8129425984637144e-05,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.00043989250854043155
+        },
+        {
+          "t": 0.12,
+          "s": 0.2,
+          "covariance_defect": 3.127245919939907e-05,
+          "wrong_sign_defect": 0.682426908811222,
+          "cocycle_defect": 0.00013625087596670665,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.0002832862998651579
+        },
+        {
+          "t": 0.12,
+          "s": 0.45,
+          "covariance_defect": 4.356830330416385e-05,
+          "wrong_sign_defect": 1.3892243650995115,
+          "cocycle_defect": 0.00013625087596670665,
+          "derived_generator_defect": 0.011951486687671127,
+          "derived_translation_defect": 0.00043989250854043155
+        }
+      ],
+      "cocycle_commutator_defect": 6.749428449686942e-05,
+      "derived_generator_hermiticity_error": 2.8078107708019395e-13,
+      "derived_generator_trace": 1.1368683772161603e-12,
+      "derived_generator_min_eigenvalue": -129.12914783080888,
+      "derived_generator_max_eigenvalue": 103.91949348922064,
+      "packet_positive_expectations": [
+        0.6263762302345599,
+        1.2669490196125923,
+        2.0630869945174646
+      ],
+      "localization_witnesses": [
+        {
+          "t": -0.12,
+          "exact_transformed_support": [
+            4.250894440669254,
+            8.501788881338507
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 5.326951311619636e-07,
+          "flow_vector_error": 0.0010730368855010192
+        },
+        {
+          "t": -0.06,
+          "exact_transformed_support": [
+            2.9157827219013606,
+            5.831565443802721
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 2.795893404277513e-07,
+          "flow_vector_error": 0.0006063490699121162
+        },
+        {
+          "t": 0.0,
+          "exact_transformed_support": [
+            2.0,
+            4.0
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 3.864341549877914e-09,
+          "flow_vector_error": 2.725104312866398e-16
+        },
+        {
+          "t": 0.2,
+          "exact_transformed_support": [
+            0.5692190866720586,
+            1.1384381733441171
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.0597165651308142,
+          "flow_vector_error": 0.0005876003138476272
+        },
+        {
+          "t": 0.25,
+          "exact_transformed_support": [
+            0.41575915270152386,
+            0.8315183054030477
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.3295544803802084,
+          "flow_vector_error": 0.0006756477987756504
+        }
+      ],
+      "opposite_chiral_covariance_defect": 0.00019736164536703256,
+      "tensor_translation_commutator": 9.857401360696612e-17,
+      "scope": "Galerkin approximation to supplied continuum modular generators; no finite HSMI asserted."
+    },
+    {
+      "n": 512,
+      "rapidity_radius": 6.5,
+      "rapidity_step": 0.025390625,
+      "physical_momentum_range": [
+        0.0015034391929775724,
+        648.4658711494981
+      ],
+      "relation_rows": [
+        {
+          "t": -0.12,
+          "s": 0.2,
+          "covariance_defect": 1.2452187195029018e-05,
+          "wrong_sign_defect": 0.6824273938961253,
+          "cocycle_defect": 1.622991092385921e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 3.3617668978767124e-05
+        },
+        {
+          "t": -0.12,
+          "s": 0.45,
+          "covariance_defect": 2.8271647673213053e-05,
+          "wrong_sign_defect": 1.3892248107212577,
+          "cocycle_defect": 1.622991092385921e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 4.5075251131282976e-05
+        },
+        {
+          "t": -0.06,
+          "s": 0.2,
+          "covariance_defect": 4.99188109214725e-06,
+          "wrong_sign_defect": 0.3244686986954686,
+          "cocycle_defect": 1.3181338725445507e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 3.3617668978767124e-05
+        },
+        {
+          "t": -0.06,
+          "s": 0.45,
+          "covariance_defect": 1.0774714492011158e-05,
+          "wrong_sign_defect": 0.7144518992054573,
+          "cocycle_defect": 1.3181338725445507e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 4.5075251131282976e-05
+        },
+        {
+          "t": 0.06,
+          "s": 0.2,
+          "covariance_defect": 2.8243767337025344e-06,
+          "wrong_sign_defect": 0.324468698650368,
+          "cocycle_defect": 2.522724554587087e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 3.3617668978767124e-05
+        },
+        {
+          "t": 0.06,
+          "s": 0.45,
+          "covariance_defect": 5.227341952906749e-06,
+          "wrong_sign_defect": 0.7144518991688693,
+          "cocycle_defect": 2.522724554587087e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 4.5075251131282976e-05
+        },
+        {
+          "t": 0.12,
+          "s": 0.2,
+          "covariance_defect": 3.970942593345247e-06,
+          "wrong_sign_defect": 0.6824273938663099,
+          "cocycle_defect": 5.140343459900854e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 3.3617668978767124e-05
+        },
+        {
+          "t": 0.12,
+          "s": 0.45,
+          "covariance_defect": 6.819355751796727e-06,
+          "wrong_sign_defect": 1.3892248109416843,
+          "cocycle_defect": 5.140343459900854e-05,
+          "derived_generator_defect": 0.002396851036755982,
+          "derived_translation_defect": 4.5075251131282976e-05
+        }
+      ],
+      "cocycle_commutator_defect": 3.3329803899513315e-05,
+      "derived_generator_hermiticity_error": 7.022354448347073e-13,
+      "derived_generator_trace": -5.4569682106375694e-12,
+      "derived_generator_min_eigenvalue": -242.19279357470816,
+      "derived_generator_max_eigenvalue": 205.2575220456708,
+      "packet_positive_expectations": [
+        0.626376018507269,
+        1.266948927328518,
+        2.063092627073882
+      ],
+      "localization_witnesses": [
+        {
+          "t": -0.12,
+          "exact_transformed_support": [
+            4.250894440669254,
+            8.501788881338507
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 2.042119632249262e-09,
+          "flow_vector_error": 0.0006551062109838717
+        },
+        {
+          "t": -0.06,
+          "exact_transformed_support": [
+            2.9157827219013606,
+            5.831565443802721
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 9.903637979147284e-10,
+          "flow_vector_error": 0.00037046978528687194
+        },
+        {
+          "t": 0.0,
+          "exact_transformed_support": [
+            2.0,
+            4.0
+          ],
+          "expected_halfside_preservation": true,
+          "weyl_commutator_witness": 4.781386484659089e-10,
+          "flow_vector_error": 2.968016552357724e-16
+        },
+        {
+          "t": 0.2,
+          "exact_transformed_support": [
+            0.5692190866720586,
+            1.1384381733441171
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.0597164482152719,
+          "flow_vector_error": 0.0003348457954734828
+        },
+        {
+          "t": 0.25,
+          "exact_transformed_support": [
+            0.41575915270152386,
+            0.8315183054030477
+          ],
+          "expected_halfside_preservation": false,
+          "weyl_commutator_witness": 1.3295543330557138,
+          "flow_vector_error": 0.0003416439448885962
+        }
+      ],
+      "opposite_chiral_covariance_defect": 1.0513462539102293e-05,
+      "tensor_translation_commutator": 9.487639801458035e-17,
+      "scope": "Galerkin approximation to supplied continuum modular generators; no finite HSMI asserted."
+    }
+  ]
+}

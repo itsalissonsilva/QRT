@@ -1,0 +1,40 @@
+{
+  "programs": [
+    {
+      "script": "operational_energy_calibration.py",
+      "exit_code": 0,
+      "seconds": 2.047529299998132
+    },
+    {
+      "script": "spectral_modular_tomography.py",
+      "exit_code": 0,
+      "seconds": 1.7130875000002561
+    },
+    {
+      "script": "modular_continuum.py",
+      "exit_code": 0,
+      "seconds": 2.709294800006319
+    },
+    {
+      "script": "equilibrium_domains.py",
+      "exit_code": 0,
+      "seconds": 3.5795473999969545
+    },
+    {
+      "script": "modular_weight_experiment.py",
+      "exit_code": 0,
+      "seconds": 21.973090100000263
+    },
+    {
+      "script": "curvature_compatibility.py",
+      "exit_code": 0,
+      "seconds": 5.603081399996881
+    },
+    {
+      "script": "make_figures.py",
+      "exit_code": 0,
+      "seconds": 6.018461900006514
+    }
+  ],
+  "complete": true
+}

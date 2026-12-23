@@ -1,0 +1,5 @@
+grid 64 cocycle 0.04235046469731055
+grid 128 cocycle 0.005541764544608028
+grid 256 cocycle 0.00013625087596670665
+grid 512 cocycle 5.140343459900854e-05
+14 checks passed; wrote only WP13 modular data.

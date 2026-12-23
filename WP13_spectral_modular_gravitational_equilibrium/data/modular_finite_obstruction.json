@@ -1,0 +1,30 @@
+[
+  {
+    "state": "product",
+    "t": -0.2,
+    "leakage": 6.938893903907228e-17,
+    "N_cyclic_rank": 4,
+    "ambient_GNS_dimension": 16
+  },
+  {
+    "state": "product",
+    "t": 0.2,
+    "leakage": 6.938893903907228e-17,
+    "N_cyclic_rank": 4,
+    "ambient_GNS_dimension": 16
+  },
+  {
+    "state": "correlated",
+    "t": -0.2,
+    "leakage": 0.23731250147332544,
+    "N_cyclic_rank": 4,
+    "ambient_GNS_dimension": 16
+  },
+  {
+    "state": "correlated",
+    "t": 0.2,
+    "leakage": 0.23731250147332544,
+    "N_cyclic_rank": 4,
+    "ambient_GNS_dimension": 16
+  }
+]

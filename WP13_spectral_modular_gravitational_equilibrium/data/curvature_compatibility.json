@@ -1,0 +1,155 @@
+{
+  "flat_adjoint": "Matrix([[2/L, 0, 0], [0, 2/L, 0], [0, 0, 2/L]])",
+  "linearized_curvature": "50*b*x**2/3 + 50*b*y**2/3 + 50*b*z**2/3 + 6",
+  "radial_area_response": "-20*pi*L**6*b/21 - 4*pi*L**4/5",
+  "arbitrary_fitted_weight_residual": "4*pi*L**4*(1575*L**2*a0*b + 1125*L**2*a2*b + 875*L**2*a4*b - 225*L**2*b + 945*a0 + 567*a2 + 405*a4 - 189)/945",
+  "moment_blind_direction": [
+    "5/21",
+    "-10/9",
+    "1"
+  ],
+  "weighted_ball_mass": "4*pi*L**4/15",
+  "normalized_second_moment": "L**2/14",
+  "fixed_radius_plane_wave_blind_wavenumber": 5.76345919689455,
+  "space_forms": [
+    {
+      "sign": 1,
+      "weight": "(-cos(L*q) + cos(q*r))/(q*sin(L*q))",
+      "adjoint_coefficient": "2*q*cos(L*q)/sin(L*q)"
+    },
+    {
+      "sign": -1,
+      "weight": "-(-cosh(L*q) + cosh(q*r))/(q*sinh(L*q))",
+      "adjoint_coefficient": "2*q*cosh(L*q)/sinh(L*q)"
+    }
+  ],
+  "geometric_controls": [
+    {
+      "state": "vacuum",
+      "sites": 27,
+      "lattice": 24,
+      "b_radius2": 0.0,
+      "supplied_geometric_area_response": -30.149033857710844,
+      "area_weight_residual": 0.43340730747678724,
+      "residual_over_abs_area": 0.014375495729722697
+    },
+    {
+      "state": "vacuum",
+      "sites": 27,
+      "lattice": 24,
+      "b_radius2": 1.0,
+      "supplied_geometric_area_response": -66.04074083117614,
+      "area_weight_residual": 11.634161154763024,
+      "residual_over_abs_area": 0.17616642406395955
+    },
+    {
+      "state": "thermal_beta2",
+      "sites": 27,
+      "lattice": 24,
+      "b_radius2": 0.0,
+      "supplied_geometric_area_response": -30.149033857710844,
+      "area_weight_residual": -10.70073379302933,
+      "residual_over_abs_area": -0.3549279172106053
+    },
+    {
+      "state": "thermal_beta2",
+      "sites": 27,
+      "lattice": 24,
+      "b_radius2": 1.0,
+      "supplied_geometric_area_response": -66.04074083117614,
+      "area_weight_residual": -16.45732495871218,
+      "residual_over_abs_area": -0.2491995812218857
+    },
+    {
+      "state": "vacuum",
+      "sites": 57,
+      "lattice": 24,
+      "b_radius2": 0.0,
+      "supplied_geometric_area_response": -81.64974915769463,
+      "area_weight_residual": -14.10624169354563,
+      "residual_over_abs_area": -0.17276527900044708
+    },
+    {
+      "state": "vacuum",
+      "sites": 57,
+      "lattice": 24,
+      "b_radius2": 0.9999999999999999,
+      "supplied_geometric_area_response": -178.85183148828344,
+      "area_weight_residual": -34.493491078581904,
+      "residual_over_abs_area": -0.1928607092896422
+    },
+    {
+      "state": "thermal_beta2",
+      "sites": 57,
+      "lattice": 24,
+      "b_radius2": 0.0,
+      "supplied_geometric_area_response": -81.64974915769463,
+      "area_weight_residual": -41.09184504534664,
+      "residual_over_abs_area": -0.503269703449838
+    },
+    {
+      "state": "thermal_beta2",
+      "sites": 57,
+      "lattice": 24,
+      "b_radius2": 0.9999999999999999,
+      "supplied_geometric_area_response": -178.85183148828344,
+      "area_weight_residual": -74.03166841705925,
+      "residual_over_abs_area": -0.4139273710591499
+    },
+    {
+      "state": "vacuum",
+      "sites": 123,
+      "lattice": 24,
+      "b_radius2": 0.0,
+      "supplied_geometric_area_response": -227.68191167502067,
+      "area_weight_residual": -81.47236699697544,
+      "residual_over_abs_area": -0.35783416608546464
+    },
+    {
+      "state": "vacuum",
+      "sites": 123,
+      "lattice": 24,
+      "b_radius2": 1.0,
+      "supplied_geometric_area_response": -498.73180652623574,
+      "area_weight_residual": -280.6155821068981,
+      "residual_over_abs_area": -0.5626582833395775
+    },
+    {
+      "state": "thermal_beta2",
+      "sites": 123,
+      "lattice": 24,
+      "b_radius2": 0.0,
+      "supplied_geometric_area_response": -227.68191167502067,
+      "area_weight_residual": -138.49069823215228,
+      "residual_over_abs_area": -0.608263946895463
+    },
+    {
+      "state": "thermal_beta2",
+      "sites": 123,
+      "lattice": 24,
+      "b_radius2": 1.0,
+      "supplied_geometric_area_response": -498.73180652623574,
+      "area_weight_residual": -278.80922480328474,
+      "residual_over_abs_area": -0.5590363821895487
+    },
+    {
+      "state": "vacuum_box_control",
+      "sites": 57,
+      "lattice": 32,
+      "b_radius2": 0.0,
+      "supplied_geometric_area_response": -81.64974915769463,
+      "area_weight_residual": -14.10335069856941,
+      "residual_over_abs_area": -0.1727298717272338
+    },
+    {
+      "state": "vacuum_box_control",
+      "sites": 57,
+      "lattice": 32,
+      "b_radius2": 0.9999999999999999,
+      "supplied_geometric_area_response": -178.85183148828344,
+      "area_weight_residual": -34.436297603296836,
+      "residual_over_abs_area": -0.19254092796669378
+    }
+  ],
+  "status": "exact identities; exported lattice lapse tested on supplied continuum perturbations, not microscopic curved geometry"
+}

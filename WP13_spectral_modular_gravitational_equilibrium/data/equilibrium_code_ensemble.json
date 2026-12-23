@@ -1,0 +1,84 @@
+{
+  "logical_dimension": 32,
+  "physical_A_dimension": 80,
+  "physical_B_dimension": 5,
+  "edges": [
+    2,
+    3
+  ],
+  "sector_probabilities": [
+    0.4,
+    0.6
+  ],
+  "isometry_error": 1.2560739669470201e-15,
+  "partial_trace_error": 8.595273853514282e-17,
+  "physical_entropy": 2.796254934986403,
+  "logical_entropy": 1.8598286895615563,
+  "centre_entropy": 0.6730116670092565,
+  "conditional_logical_entropy": 1.1868170225523007,
+  "edge_entropy": 0.936426245424844,
+  "decomposition_error": 2.886579864025407e-15,
+  "compressed_modular_error": 1.6536059696028136e-11,
+  "relative_entropy_physical": 4.167956906857849e-09,
+  "relative_entropy_logical": 4.167957440991727e-09,
+  "relative_entropy_equality_error": 5.34133877797266e-16,
+  "fixed_sector_entropy_derivative": 1.893627672218272,
+  "entropy_derivative_fd": 1.893624418130539,
+  "number_derivative": 2.7204053414696172e-14,
+  "energy_derivative": -1.1657341758564144e-15,
+  "positive_interval": [
+    -0.000205482809880334,
+    7.08413591321912e-05
+  ],
+  "step": 1.4168271826438239e-06,
+  "BKM_logical": 4147.8964253277645,
+  "BKM_physical": 4147.89642531725,
+  "independent_Gibbs_control": {
+    "beta": 0.8,
+    "number_multiplier": 0.2,
+    "tangent_dimension": 137,
+    "algebra_dimension": 140,
+    "maximal_stationarity_component": 6.217248937900877e-15,
+    "BKM_min_eigenvalue": 8.220776628626655,
+    "BKM_max_eigenvalue": 356.3000217270702,
+    "entropy_deficit": 1.3312109850005527e-06,
+    "relative_entropy": 1.3312109846771547e-06,
+    "deficit_identity_error": 3.233980262946391e-16,
+    "second_derivative_fd": -50.21940397398405,
+    "second_derivative_exact": -50.2186800451077,
+    "step": 0.00023025160552715977
+  },
+  "centre_only_control": {
+    "reference_p": [
+      0.5,
+      0.5
+    ],
+    "direction_dp": [
+      1.0,
+      -1.0
+    ],
+    "entropy_derivative": -0.40546510810816444,
+    "energy_derivative": 0.0,
+    "number_derivative": 0.0,
+    "volume_derivative": 0.0,
+    "edge_dimension_area_ratios": [
+      0.6931471805599453,
+      0.5493061443340549
+    ],
+    "interpretation": "Fixed edge dimensions do not define a common area density for assigned areas 1,2."
+  },
+  "manufactured_area_ensemble": [
+    {
+      "eta": 0.2,
+      "p0": 0.45016600268752216,
+      "residual": -3.608224830031759e-16,
+      "status": "Area reward inserted in ensemble; residual zero for arbitrary chosen eta, no evidence for gravity."
+    },
+    {
+      "eta": 0.9,
+      "p0": 0.28905049737499605,
+      "residual": -1.1102230246251565e-16,
+      "status": "Area reward inserted in ensemble; residual zero for arbitrary chosen eta, no evidence for gravity."
+    }
+  ]
+}

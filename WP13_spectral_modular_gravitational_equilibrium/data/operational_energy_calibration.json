@@ -1,0 +1,182 @@
+{
+  "method": "ideal process tomography of exp(-it h); principal logarithm below branch cut",
+  "supplied_units": {
+    "lattice_spacing": 1.0,
+    "hbar": 1.0,
+    "clock_time": 0.07
+  },
+  "modular_data_used": false,
+  "state_data_used": false,
+  "tomography_max_frobenius_error": 9.214554805955743e-15,
+  "rows": [
+    {
+      "dimension": 1,
+      "momentum_step": 0.2,
+      "direction": [
+        1
+      ],
+      "phase_reconstructed_velocity": 1.9866933079506115,
+      "continuum_velocity": 2.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.2,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 0.9983341664682817,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.2,
+      "direction": [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 1.0016575274806079,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.2,
+      "direction": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "phase_reconstructed_velocity": 1.002766797045195,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 1,
+      "momentum_step": 0.1,
+      "direction": [
+        1
+      ],
+      "phase_reconstructed_velocity": 1.9966683329365646,
+      "continuum_velocity": 2.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.1,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 0.9995833854135635,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.1,
+      "direction": [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 1.0004160941805356,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.1,
+      "direction": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "phase_reconstructed_velocity": 1.0006937563794265,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 1,
+      "momentum_step": 0.05,
+      "direction": [
+        1
+      ],
+      "phase_reconstructed_velocity": 1.9991667708271348,
+      "continuum_velocity": 2.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.05,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 0.9998958365884942,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.05,
+      "direction": [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 1.0001041308661098,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.05,
+      "direction": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "phase_reconstructed_velocity": 1.0001735680792785,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 1,
+      "momentum_step": 0.025,
+      "direction": [
+        1
+      ],
+      "phase_reconstructed_velocity": 1.9997916731769796,
+      "continuum_velocity": 2.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.025,
+      "direction": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 0.999973958536734,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.025,
+      "direction": [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      "phase_reconstructed_velocity": 1.000026039428812,
+      "continuum_velocity": 1.0
+    },
+    {
+      "dimension": 3,
+      "momentum_step": 0.025,
+      "direction": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "phase_reconstructed_velocity": 1.0000434000878602,
+      "continuum_velocity": 1.0
+    }
+  ],
+  "scope": "dispersion / causal-cone calibration only, no volume-density or Strassen-fiber selection"
+}

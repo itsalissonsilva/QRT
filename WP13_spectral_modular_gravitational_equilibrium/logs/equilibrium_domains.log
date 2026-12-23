@@ -1,0 +1,8 @@
+{
+  "files": [
+    "equilibrium_gaussian_domains.json",
+    "equilibrium_overlap_control.json",
+    "equilibrium_code_ensemble.json"
+  ],
+  "status": "All assertions passed"
+}

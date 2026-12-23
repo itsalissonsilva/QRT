@@ -1,0 +1,178 @@
+{
+  "rows": [
+    {
+      "sites": 2,
+      "covariance_min_eigenvalue": 0.1816901138162093,
+      "vacuum_entropy": 0.9478932674675549,
+      "modular_norm": 2.1283044857221136,
+      "constrained_gradient_norm": 0.0,
+      "relative_gradient": 0.0,
+      "constraint_fit_coefficients": [
+        0.0,
+        1.5049385342838542
+      ],
+      "fixed_volume": 2.0,
+      "eta_demo": 1.0,
+      "geometric_response": 0.0,
+      "gibbs_beta_same_energy": 1.504938534283854,
+      "gibbs_gradient_norm": 0.0,
+      "gibbs_entropy": 0.9478932674675556,
+      "vacuum_to_gibbs_relative_entropy": -8.037381418429156e-17,
+      "maximum_entropy_gap": 7.771561172376096e-16,
+      "covariance_difference": 3.925231146709438e-16,
+      "scope": "Small-block accidental Gibbs reference; not a generic counterexample."
+    },
+    {
+      "sites": 3,
+      "covariance_min_eigenvalue": 0.049841841921446924,
+      "vacuum_entropy": 1.0892457664920443,
+      "modular_norm": 4.168781435659256,
+      "constrained_gradient_norm": 0.0,
+      "relative_gradient": 0.0,
+      "constraint_fit_coefficients": [
+        0.0,
+        2.084390717829628
+      ],
+      "fixed_volume": 3.0,
+      "eta_demo": 1.0,
+      "geometric_response": 0.0,
+      "gibbs_beta_same_energy": 2.084390717829635,
+      "gibbs_gradient_norm": 6.365332464165514e-15,
+      "gibbs_entropy": 1.0892457664920443,
+      "vacuum_to_gibbs_relative_entropy": -2.4331107683829204e-16,
+      "maximum_entropy_gap": 0.0,
+      "covariance_difference": 6.452187808885401e-16,
+      "scope": "Small-block accidental Gibbs reference; not a generic counterexample."
+    },
+    {
+      "sites": 4,
+      "covariance_min_eigenvalue": 0.011335832564481845,
+      "vacuum_entropy": 1.1868170225523005,
+      "modular_norm": 6.560007441888545,
+      "constrained_gradient_norm": 0.9468138361094753,
+      "relative_gradient": 0.14433121372144347,
+      "constraint_fit_coefficients": [
+        -3.1086244689504383e-15,
+        2.6500704769680103
+      ],
+      "fixed_volume": 4.0,
+      "eta_demo": 1.0,
+      "geometric_response": 0.0,
+      "gibbs_beta_same_energy": 2.261531462018256,
+      "gibbs_gradient_norm": 3.9511259451328796e-15,
+      "gibbs_entropy": 1.2303278670694917,
+      "vacuum_to_gibbs_relative_entropy": 0.043510844517191234,
+      "maximum_entropy_gap": 0.04351084451719123,
+      "covariance_difference": 0.1041338221854795,
+      "positive_interval": [
+        -0.050421182333175864,
+        0.4744231426389814
+      ],
+      "finite_difference_step": 0.0001,
+      "entropy_derivative": 0.9468138361094767,
+      "entropy_derivative_fd": 0.9468141612378744,
+      "number_derivative": 0.0,
+      "energy_derivative": 4.440892098500626e-16,
+      "gaussian_BKM": 14.49049368634681,
+      "relative_entropy_identity_error": 4.751583783553504e-16
+    },
+    {
+      "sites": 6,
+      "covariance_min_eigenvalue": 0.00045556528230787885,
+      "vacuum_entropy": 1.3228162893446302,
+      "modular_norm": 12.271067182571281,
+      "constrained_gradient_norm": 2.9638171484675673,
+      "relative_gradient": 0.24152888288942842,
+      "constraint_fit_coefficients": [
+        -1.1701750679549147e-13,
+        3.7655660624881815
+      ],
+      "fixed_volume": 6.0,
+      "eta_demo": 1.0,
+      "geometric_response": 0.0,
+      "gibbs_beta_same_energy": 2.7260614732592217,
+      "gibbs_gradient_norm": 4.665036891004993e-14,
+      "gibbs_entropy": 1.448262269163638,
+      "vacuum_to_gibbs_relative_entropy": 0.12544597981900987,
+      "maximum_entropy_gap": 0.12544597981900774,
+      "covariance_difference": 0.15610608673240953,
+      "positive_interval": [
+        -0.0012660496123952929,
+        0.07657038226475203
+      ],
+      "finite_difference_step": 2.5320992247905858e-05,
+      "entropy_derivative": 2.9638171484675664,
+      "entropy_derivative_fd": 2.963865300556485,
+      "number_derivative": -5.048709793414476e-29,
+      "energy_derivative": -3.885780586188048e-16,
+      "gaussian_BKM": 585.4017648042958,
+      "relative_entropy_identity_error": 1.7722165423540714e-15
+    },
+    {
+      "sites": 8,
+      "covariance_min_eigenvalue": 1.614547158381977e-05,
+      "vacuum_entropy": 1.418942460023906,
+      "modular_norm": 19.038687099673478,
+      "constrained_gradient_norm": 5.489927259358601,
+      "relative_gradient": 0.2883563992946108,
+      "constraint_fit_coefficients": [
+        -2.451122638191805e-12,
+        4.872168079775929
+      ],
+      "fixed_volume": 8.0,
+      "eta_demo": 1.0,
+      "geometric_response": 0.0,
+      "gibbs_beta_same_energy": 3.0876924219635784,
+      "gibbs_gradient_norm": 2.1055039113353394e-13,
+      "gibbs_entropy": 1.635233355038372,
+      "vacuum_to_gibbs_relative_entropy": 0.21629089501446172,
+      "maximum_entropy_gap": 0.21629089501446597,
+      "covariance_difference": 0.19728421007809557,
+      "positive_interval": [
+        -4.112138001817165e-05,
+        0.017182571875097565
+      ],
+      "finite_difference_step": 8.224276003634331e-07,
+      "entropy_derivative": 5.489927259358614,
+      "entropy_derivative_fd": 5.489979638647013,
+      "number_derivative": -1.0097419586828951e-28,
+      "energy_derivative": 2.4424906541753444e-15,
+      "gaussian_BKM": 19148.408557841947,
+      "relative_entropy_identity_error": 1.274074560249686e-15
+    },
+    {
+      "sites": 10,
+      "covariance_min_eigenvalue": 5.435536764872043e-07,
+      "vacuum_entropy": 1.493424238190719,
+      "modular_norm": 26.716741390882845,
+      "constrained_gradient_norm": 8.43951354415178,
+      "relative_gradient": 0.3158885816453568,
+      "constraint_fit_coefficients": [
+        4.086095906075115e-11,
+        5.9747565347207585
+      ],
+      "fixed_volume": 10.0,
+      "eta_demo": 1.0,
+      "geometric_response": 0.0,
+      "gibbs_beta_same_energy": 3.396840084644707,
+      "gibbs_gradient_norm": 4.2515678805976574e-13,
+      "gibbs_entropy": 1.8020883062156698,
+      "vacuum_to_gibbs_relative_entropy": 0.3086640680248215,
+      "maximum_entropy_gap": 0.30866406802495083,
+      "covariance_difference": 0.2316669757138325,
+      "positive_interval": [
+        -1.380530385084329e-06,
+        0.009240866806334467
+      ],
+      "finite_difference_step": 2.7610607701686582e-08,
+      "entropy_derivative": 8.43951354415178,
+      "entropy_derivative_fd": 8.43956586949351,
+      "number_derivative": 9.693522803355793e-27,
+      "energy_derivative": 1.1102230246251565e-16,
+      "gaussian_BKM": 570841.05010483,
+      "relative_entropy_identity_error": 1.1201015672174613e-14
+    }
+  ],
+  "tangent_space": "All Hermitian covariance variations; no anomalous pairing. E and N fixed.",
+  "restriction": "Local open-chain energy is fixed, not the total energy of the pure infinite vacuum."
+}

@@ -1,0 +1,43 @@
+{
+  "regions": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "positive_interval": [
+    -0.0032506704108599825,
+    0.014351533438883065
+  ],
+  "step": 3.2506704108599825e-05,
+  "overlap_covariance_error": 0.0,
+  "number_derivative": 5.9164567891575885e-31,
+  "energy_derivative": -8.326672684688674e-16,
+  "region_entropy_derivatives": [
+    4.213235445498178,
+    -3.3186762001873618
+  ],
+  "interpretation": "One faithful six-site Gaussian family gives compatible overlapping marginals and nonzero regional entropy slope.",
+  "global_Gibbs_control": {
+    "beta": 1.4,
+    "positive_interval": [
+      -0.23234901444174527,
+      0.22283976914740206
+    ],
+    "step": 0.0022283976914740204,
+    "total_entropy_derivative": 0.0,
+    "regional_entropy_derivative": 2.078291004284094,
+    "regional_entropy_derivative_fd": 2.0783034366995037,
+    "number_derivative": -1.9721522630525295e-31,
+    "total_energy_derivative": 5.551115123125783e-17,
+    "interpretation": "Total E,N constrained Gibbs maximum does not maximize each regional entropy."
+  }
+}

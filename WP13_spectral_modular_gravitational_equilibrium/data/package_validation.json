@@ -1,0 +1,268 @@
+{
+  "all_passed": true,
+  "count": 59,
+  "checks": {
+    "artifact_WP13A_minimal_spectral_modular_foundations.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13B_physical_spectral_realization.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13C_operational_modular_reconstruction.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13D_emergent_relativistic_modular_geometry.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13E_modularly_weighted_spectral_curvature.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13F_microscopic_entanglement_equilibrium.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13G_spectral_modular_einstein_equilibrium.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13H_common_physical_model_and_tests.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13I_induced_gravity_and_consistency.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13_final_synthesis.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_README.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13_theorem_dependency_ledger.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13_literature_verification_ledger.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13_research_log.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13_negative_controls.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_manuscript_operational_modular_reconstruction.md": {
+      "passed": true,
+      "detail": null
+    },
+    "artifact_WP13_REQUEST.md": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_spectral_sources": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_spectral_baseline": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_modular_sources": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_modular_baseline": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_equilibrium_sources": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_equilibrium_baseline": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_root_sources": {
+      "passed": true,
+      "detail": null
+    },
+    "ledger_root_baseline": {
+      "passed": true,
+      "detail": null
+    },
+    "spectral_assertions": {
+      "passed": true,
+      "detail": 126
+    },
+    "modular_assertions": {
+      "passed": true,
+      "detail": 14
+    },
+    "continuum_covariance_defect": {
+      "passed": true,
+      "detail": [
+        0.015027560059875074,
+        0.0033159408822274433,
+        9.89995640298275e-05,
+        2.8271647673213053e-05
+      ]
+    },
+    "continuum_cocycle_defect": {
+      "passed": true,
+      "detail": [
+        0.04235046469731055,
+        0.005541764544608028,
+        0.00013625087596670665,
+        5.140343459900854e-05
+      ]
+    },
+    "continuum_derived_translation_defect": {
+      "passed": true,
+      "detail": [
+        0.02387739125120819,
+        0.004403044292412845,
+        0.00043989250854043155,
+        4.5075251131282976e-05
+      ]
+    },
+    "qec_isometry_error": {
+      "passed": true,
+      "detail": 1.2560739669470201e-15
+    },
+    "qec_decomposition_error": {
+      "passed": true,
+      "detail": 2.886579864025407e-15
+    },
+    "qec_relative_entropy_equality_error": {
+      "passed": true,
+      "detail": 5.34133877797266e-16
+    },
+    "qec_modular_identity": {
+      "passed": true,
+      "detail": 1.6536059696028136e-11
+    },
+    "qec_nonstationarity_retained": {
+      "passed": true,
+      "detail": 1.893627672218272
+    },
+    "qec_fd_derivative": {
+      "passed": true,
+      "detail": null
+    },
+    "gaussian_small_block_exception": {
+      "passed": true,
+      "detail": null
+    },
+    "gaussian_failure_retained": {
+      "passed": true,
+      "detail": null
+    },
+    "no_covariance_clipping": {
+      "passed": true,
+      "detail": null
+    },
+    "all_reconstruction_designs_full_rank": {
+      "passed": true,
+      "detail": null
+    },
+    "all_reference_covariances_faithful": {
+      "passed": true,
+      "detail": null
+    },
+    "all_equilibrium_failures_retained": {
+      "passed": true,
+      "detail": null
+    },
+    "number_energy_constraints": {
+      "passed": true,
+      "detail": null
+    },
+    "independent_geometric_counts": {
+      "passed": true,
+      "detail": null
+    },
+    "chain_heldout_convergence": {
+      "passed": true,
+      "detail": null
+    },
+    "chain_full_matrix_failure_retained": {
+      "passed": true,
+      "detail": null
+    },
+    "3d_adjoint_failure_retained": {
+      "passed": true,
+      "detail": null
+    },
+    "good_fit_nonidentifiable_geometry_control": {
+      "passed": true,
+      "detail": null
+    },
+    "graph_spectral_obstruction": {
+      "passed": true,
+      "detail": null
+    },
+    "curvature_control_count": {
+      "passed": true,
+      "detail": null
+    },
+    "fixed_radius_blind_mode": {
+      "passed": true,
+      "detail": null
+    },
+    "energy_independent_of_modular_state": {
+      "passed": true,
+      "detail": null
+    },
+    "process_tomography_accuracy": {
+      "passed": true,
+      "detail": null
+    },
+    "all_requested_questions_answered": {
+      "passed": true,
+      "detail": null
+    },
+    "figure_png": {
+      "passed": true,
+      "detail": null
+    },
+    "figure_pdf": {
+      "passed": true,
+      "detail": null
+    },
+    "local_markdown_links": {
+      "passed": true,
+      "detail": []
+    },
+    "finite_serialized_numbers": {
+      "passed": true,
+      "detail": []
+    },
+    "preserved_WP12_manifest": {
+      "passed": true,
+      "detail": {
+        "files": 56,
+        "changed": []
+      }
+    }
+  },
+  "versions": {
+    "python": "3.14.3",
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  }
+}
