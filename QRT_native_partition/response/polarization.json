@@ -1,0 +1,214 @@
+{
+  "length": 128,
+  "energy_unit": "t J",
+  "rod_per_occupation": 0.08147694403804655,
+  "independent_matrix_check": {
+    "dense": [
+      0.01650726802418982,
+      -1.6263032587282567e-19,
+      0.00045512546038054837
+    ],
+    "momentum": [
+      0.0165072680241898,
+      -2.5478751053409354e-18,
+      0.0004551254603805475
+    ]
+  },
+  "rows": [
+    {
+      "transfer": [
+        1,
+        0,
+        0
+      ],
+      "k_norm": 0.04908738521234052,
+      "number_number": 0.00017972599888940984,
+      "number_energy": -2.7994830242348133e-21,
+      "energy_energy": 6.339810329238082e-08,
+      "j_per_density_source": -1.4643525153694462e-05,
+      "residue_from_energy_source": 8.669141709152337e-18
+    },
+    {
+      "transfer": [
+        2,
+        0,
+        0
+      ],
+      "k_norm": 0.09817477042468103,
+      "number_number": 0.0006233615180680463,
+      "number_energy": 1.5459947487479267e-20,
+      "energy_energy": 9.563741668040587e-07,
+      "j_per_density_source": -5.078959152310195e-05,
+      "residue_from_energy_source": -1.2694473638691004e-17
+    },
+    {
+      "transfer": [
+        4,
+        0,
+        0
+      ],
+      "k_norm": 0.19634954084936207,
+      "number_number": 0.0020461890026991243,
+      "number_energy": 7.150922111793225e-20,
+      "energy_energy": 1.2062440117172422e-05,
+      "j_per_density_source": -0.00016671722686418283,
+      "residue_from_energy_source": -1.8621788465228698e-17
+    },
+    {
+      "transfer": [
+        8,
+        0,
+        0
+      ],
+      "k_norm": 0.39269908169872414,
+      "number_number": 0.006350812788821347,
+      "number_energy": 1.1177526181306552e-19,
+      "energy_energy": 0.00013609876169283264,
+      "j_per_density_source": -0.0005174448181909072,
+      "residue_from_energy_source": -1.0319199886377595e-17
+    },
+    {
+      "transfer": [
+        16,
+        0,
+        0
+      ],
+      "k_norm": 0.7853981633974483,
+      "number_number": 0.017952410936434397,
+      "number_energy": 8.491505296224361e-20,
+      "energy_energy": 0.0012404872963274118,
+      "j_per_density_source": -0.0014627075812158803,
+      "residue_from_energy_source": -3.4403835146868715e-18
+    },
+    {
+      "transfer": [
+        0,
+        1,
+        0
+      ],
+      "k_norm": 0.04908738521234052,
+      "number_number": 0.0001797259988894099,
+      "number_energy": -2.7778792921062052e-21,
+      "energy_energy": 6.339810329238082e-08,
+      "j_per_density_source": -1.4643525153694467e-05,
+      "residue_from_energy_source": 8.602241565930122e-18
+    },
+    {
+      "transfer": [
+        0,
+        2,
+        0
+      ],
+      "k_norm": 0.09817477042468103,
+      "number_number": 0.0006233615180680458,
+      "number_energy": 1.573132088953348e-20,
+      "energy_energy": 9.563741668040578e-07,
+      "j_per_density_source": -5.0789591523101915e-05,
+      "residue_from_energy_source": -1.2917303793929842e-17
+    },
+    {
+      "transfer": [
+        0,
+        4,
+        0
+      ],
+      "k_norm": 0.19634954084936207,
+      "number_number": 0.0020461890026991256,
+      "number_energy": 7.643148859989976e-20,
+      "energy_energy": 1.2062440117172423e-05,
+      "j_per_density_source": -0.00016671722686418294,
+      "residue_from_energy_source": -1.9903601109605083e-17
+    },
+    {
+      "transfer": [
+        0,
+        8,
+        0
+      ],
+      "k_norm": 0.39269908169872414,
+      "number_number": 0.006350812788821348,
+      "number_energy": 1.3430766169901e-19,
+      "energy_energy": 0.0001360987616928327,
+      "j_per_density_source": -0.0005174448181909072,
+      "residue_from_energy_source": -1.2399412757913657e-17
+    },
+    {
+      "transfer": [
+        0,
+        16,
+        0
+      ],
+      "k_norm": 0.7853981633974483,
+      "number_number": 0.017952410936434418,
+      "number_energy": 4.2859867131067597e-19,
+      "energy_energy": 0.001240487296327412,
+      "j_per_density_source": -0.001462707581215882,
+      "residue_from_energy_source": -1.7364928263656424e-17
+    },
+    {
+      "transfer": [
+        1,
+        1,
+        0
+      ],
+      "k_norm": 0.06942004590872447,
+      "number_number": 0.00033952585694575267,
+      "number_energy": -7.159558394376162e-21,
+      "energy_energy": 2.496176617911266e-07,
+      "j_per_density_source": -2.766352924583889e-05,
+      "residue_from_energy_source": 1.1261998092320945e-17
+    },
+    {
+      "transfer": [
+        2,
+        2,
+        0
+      ],
+      "k_norm": 0.13884009181744894,
+      "number_number": 0.0011383262668087576,
+      "number_energy": 4.002975138327867e-20,
+      "energy_energy": 3.4035045803676447e-06,
+      "j_per_density_source": -9.274734553781559e-05,
+      "residue_from_energy_source": -1.8472304090995942e-17
+    },
+    {
+      "transfer": [
+        4,
+        4,
+        0
+      ],
+      "k_norm": 0.2776801836348979,
+      "number_number": 0.003658111891707336,
+      "number_energy": 1.5470924432701787e-19,
+      "energy_energy": 4.0982489981727936e-05,
+      "j_per_density_source": -0.0002980517778855512,
+      "residue_from_energy_source": -2.3716054009092072e-17
+    },
+    {
+      "transfer": [
+        8,
+        8,
+        0
+      ],
+      "k_norm": 0.5553603672697958,
+      "number_number": 0.011094352963487056,
+      "number_energy": 2.7740329022578336e-19,
+      "energy_energy": 0.00043907113609847995,
+      "j_per_density_source": -0.0009039339755443708,
+      "residue_from_energy_source": -1.5876735814776525e-17
+    },
+    {
+      "transfer": [
+        16,
+        16,
+        0
+      ],
+      "k_norm": 1.1107207345395915,
+      "number_number": 0.03081982732414387,
+      "number_energy": 1.1265538198482195e-18,
+      "energy_energy": 0.0037435713432598453,
+      "j_per_density_source": -0.002511105346151528,
+      "residue_from_energy_source": -3.024895113060055e-17
+    }
+  ]
+}

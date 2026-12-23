@@ -1,0 +1,240 @@
+{
+  "length": 12,
+  "t": 0.001,
+  "addition_energy_in_hopping_units": 752.2707897385446,
+  "eta": 0.5355417210774549,
+  "status": "Leading projected theory. High-band virtual contacts excluded.",
+  "sources": [
+    {
+      "source": [
+        5,
+        6,
+        6
+      ],
+      "peak_rod_slope_bare": 1.717043788322776,
+      "peak_occupation_slope_stress": 6.288372600415926e-18,
+      "regions": [
+        {
+          "center": [
+            5,
+            6,
+            6
+          ],
+          "radius": 2.2,
+          "modular_stress": -0.0977649702041766,
+          "modular_charge": 2.2898349882893854e-16,
+          "modular_bare": -0.09776497020399688,
+          "completion_bare": 0.09776497020399688,
+          "area_bare": -51.19587321050977,
+          "minus_half_weighted_curvature": -51.19587321050972,
+          "eta_area_bare": -27.417526051219568,
+          "signed_defect_bare": -27.515291021423565,
+          "bounded_modular": -0.09776497020417638,
+          "bounded_completion": 0.09776497020417638,
+          "bounded_area": -0.0680551124792485,
+          "bounded_curvature": -0.06805511247924846,
+          "bounded_eta_area": -0.036446352065256524,
+          "bounded_defect": -0.1342113222694329
+        },
+        {
+          "center": [
+            7,
+            5,
+            6
+          ],
+          "radius": 2.7,
+          "modular_stress": -0.038944826223437416,
+          "modular_charge": 8.81239525796218e-16,
+          "modular_bare": -0.038944826222770956,
+          "completion_bare": 0.038944826222770956,
+          "area_bare": -12.817011827188505,
+          "minus_half_weighted_curvature": -12.817011827188496,
+          "eta_area_bare": -6.864044573002627,
+          "signed_defect_bare": -6.902989399225398,
+          "bounded_modular": -0.038944826223436535,
+          "bounded_completion": 0.038944826223436535,
+          "bounded_area": -0.01703776353145804,
+          "bounded_curvature": -0.017037763531458014,
+          "bounded_eta_area": -0.009124433204947735,
+          "bounded_defect": -0.04806925942838427
+        },
+        {
+          "center": [
+            6,
+            7,
+            6
+          ],
+          "radius": 3.15,
+          "modular_stress": -0.15964656050430626,
+          "modular_charge": 3.4555691641457997e-15,
+          "modular_bare": -0.159646560501713,
+          "completion_bare": 0.159646560501713,
+          "area_bare": -55.468300588216664,
+          "minus_half_weighted_curvature": -55.468300588216586,
+          "eta_area_bare": -29.705589162255155,
+          "signed_defect_bare": -29.865235722756868,
+          "bounded_modular": -0.15964656050430281,
+          "bounded_completion": 0.15964656050430281,
+          "bounded_area": -0.0737344867630643,
+          "bounded_curvature": -0.07373448676306422,
+          "bounded_eta_area": -0.03948789394385427,
+          "bounded_defect": -0.19913445444815708
+        }
+      ]
+    },
+    {
+      "source": [
+        7,
+        7,
+        6
+      ],
+      "peak_rod_slope_bare": 1.7170437883227772,
+      "peak_occupation_slope_stress": 7.806255641895632e-18,
+      "regions": [
+        {
+          "center": [
+            5,
+            6,
+            6
+          ],
+          "radius": 2.2,
+          "modular_stress": -0.008903331537380236,
+          "modular_charge": 0.0,
+          "modular_bare": -0.008903331537378989,
+          "completion_bare": 0.008903331537378989,
+          "area_bare": -5.316640054094641,
+          "minus_half_weighted_curvature": -5.316640054094642,
+          "eta_area_bare": -2.847282564919177,
+          "signed_defect_bare": -2.856185896456556,
+          "bounded_modular": -0.008903331537380236,
+          "bounded_completion": 0.008903331537380236,
+          "bounded_area": -0.007067455132669001,
+          "bounded_curvature": -0.007067455132669003,
+          "bounded_eta_area": -0.003784917085387249,
+          "bounded_defect": -0.012688248622767486
+        },
+        {
+          "center": [
+            7,
+            5,
+            6
+          ],
+          "radius": 2.7,
+          "modular_stress": -0.06310119489491935,
+          "modular_charge": 6.106226635438361e-16,
+          "modular_bare": -0.06310119489445043,
+          "completion_bare": 0.06310119489445043,
+          "area_bare": -20.09546619764941,
+          "minus_half_weighted_curvature": -20.095466197649397,
+          "eta_area_bare": -10.761960553342984,
+          "signed_defect_bare": -10.825061748237435,
+          "bounded_modular": -0.06310119489491874,
+          "bounded_completion": 0.06310119489491874,
+          "bounded_area": -0.026713075227384142,
+          "bounded_curvature": -0.02671307522738411,
+          "bounded_eta_area": -0.014305966282544828,
+          "bounded_defect": -0.07740716117746356
+        },
+        {
+          "center": [
+            6,
+            7,
+            6
+          ],
+          "radius": 3.15,
+          "modular_stress": -0.20836136414557488,
+          "modular_charge": 2.3592239273284576e-15,
+          "modular_bare": -0.20836136414381912,
+          "completion_bare": 0.20836136414381912,
+          "area_bare": -70.59533541695436,
+          "minus_half_weighted_curvature": -70.59533541695426,
+          "eta_area_bare": -37.80674742923594,
+          "signed_defect_bare": -38.01510879337976,
+          "bounded_modular": -0.20836136414557252,
+          "bounded_completion": 0.20836136414557252,
+          "bounded_area": -0.09384298364354958,
+          "bounded_curvature": -0.09384298364354944,
+          "bounded_eta_area": -0.05025683297150999,
+          "bounded_defect": -0.2586181971170825
+        }
+      ]
+    },
+    {
+      "source": [
+        9,
+        6,
+        7
+      ],
+      "peak_rod_slope_bare": 1.7170437883227778,
+      "peak_occupation_slope_stress": 8.023096076392733e-18,
+      "regions": [
+        {
+          "center": [
+            5,
+            6,
+            6
+          ],
+          "radius": 2.2,
+          "modular_stress": 0.005424195701927155,
+          "modular_charge": -1.0842021724855044e-16,
+          "modular_bare": 0.005424195701844603,
+          "completion_bare": -0.005424195701844603,
+          "area_bare": 4.283836296019603,
+          "minus_half_weighted_curvature": 4.283836296019596,
+          "eta_area_bare": 2.2941730627844077,
+          "signed_defect_bare": 2.2995972584862523,
+          "bounded_modular": 0.005424195701927047,
+          "bounded_completion": -0.005424195701927047,
+          "bounded_area": 0.0056945402565856265,
+          "bounded_curvature": 0.005694540256585615,
+          "bounded_eta_area": 0.003049663889756718,
+          "bounded_defect": 0.008473859591683765
+        },
+        {
+          "center": [
+            7,
+            5,
+            6
+          ],
+          "radius": 2.7,
+          "modular_stress": -0.01982941062029374,
+          "modular_charge": 1.1709383462843448e-16,
+          "modular_bare": -0.019829410620205934,
+          "completion_bare": 0.019829410620205934,
+          "area_bare": -7.244971986049261,
+          "minus_half_weighted_curvature": -7.244971986049257,
+          "eta_area_bare": -3.879984766566768,
+          "signed_defect_bare": -3.899814177186974,
+          "bounded_modular": -0.01982941062029362,
+          "bounded_completion": 0.01982941062029362,
+          "bounded_area": -0.009630803275729072,
+          "bounded_curvature": -0.009630803275729053,
+          "bounded_eta_area": -0.005157696961642338,
+          "bounded_defect": -0.02498710758193596
+        },
+        {
+          "center": [
+            6,
+            7,
+            6
+          ],
+          "radius": 3.15,
+          "modular_stress": 0.01826985185212106,
+          "modular_charge": 5.429684479807406e-16,
+          "modular_bare": 0.01826985185252994,
+          "completion_bare": -0.01826985185252994,
+          "area_bare": 6.092938389961175,
+          "minus_half_weighted_curvature": 6.092938389961167,
+          "eta_area_bare": 3.2630227117787047,
+          "signed_defect_bare": 3.2812925636312347,
+          "bounded_modular": 0.018269851852121606,
+          "bounded_completion": -0.018269851852121606,
+          "bounded_area": 0.008099395155405146,
+          "bounded_curvature": 0.008099395155405142,
+          "bounded_eta_area": 0.004337564021212072,
+          "bounded_defect": 0.02260741587333368
+        }
+      ]
+    }
+  ]
+}

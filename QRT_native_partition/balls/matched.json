@@ -1,0 +1,143 @@
+{
+  "beta": 1.0,
+  "hopping": 0.05,
+  "size_scale": 12,
+  "decoder_checks": {
+    "cloud_overlap": 0.9810951862848093,
+    "unitarity_error": 5.477995825442882e-16,
+    "cloud_decode_error": 1.0594488999422677e-15,
+    "dark_commutator_error": 3.898529348180075e-14
+  },
+  "zero_hopping_data_difference": 1.1102230246251565e-16,
+  "t2_step_halving_error": 1.4238546675038322e-08,
+  "two_site_modular_offdiag_over_t_at_002": {
+    "bare": -1.1544681809770365,
+    "decoded": -0.8031960816079396
+  },
+  "decoded_linked": {
+    "ref": {
+      "h": -0.22446915550682758,
+      "e": -0.23297737532493082,
+      "a": 0.01388167407767362,
+      "m": 0.057197632813560384,
+      "oneS": 0.04822773232740959,
+      "twoS": -0.03927070604509142
+    },
+    "self": {
+      "h": 0.06002667805575628,
+      "e": 0.06597369806027782,
+      "a": -0.010869222772797615,
+      "m": 0.018389205890973852,
+      "oneS": 0.06263825768738675,
+      "twoS": 0.09157236690369648
+    },
+    "other": {
+      "h": 0.05926662060709479,
+      "e": 0.06169777857209702,
+      "a": -0.004226976956225772,
+      "m": 0.009789532803374586,
+      "oneS": 0.008254309572251078,
+      "twoS": 0.09157236690485876
+    },
+    "beta": {
+      "h": -0.03907478451154606,
+      "e": -0.042413030612280474,
+      "a": 0.00970133137738269,
+      "m": 0.13710228260384086,
+      "oneS": 0.16076226214506326,
+      "twoS": 0.057796377020598776
+    }
+  },
+  "results": [
+    {
+      "ball": 1,
+      "source": 1,
+      "modular_decoded": -0.14191231128925522,
+      "modular_bare": -0.14140008278492774,
+      "completion_decoded": 0.14191231128925522,
+      "eta_area": 0.0003561190592139177,
+      "defect_decoded": -0.1415561922300413,
+      "retained_energy_with_lapse": -11.226491309587423
+    },
+    {
+      "ball": 1,
+      "source": 2,
+      "modular_decoded": -0.06536006488608949,
+      "modular_bare": -0.06512065963518193,
+      "completion_decoded": 0.06536006488608949,
+      "eta_area": -3.3733371466025015e-06,
+      "defect_decoded": -0.06536343822323609,
+      "retained_energy_with_lapse": -2.4404040399218645
+    },
+    {
+      "ball": 1,
+      "source": 3,
+      "modular_decoded": -0.0634439045752224,
+      "modular_bare": -0.0632116161840922,
+      "completion_decoded": 0.0634439045752224,
+      "eta_area": -7.334218961300542e-06,
+      "defect_decoded": -0.06345123879418371,
+      "retained_energy_with_lapse": -2.34490656741542
+    },
+    {
+      "ball": 2,
+      "source": 1,
+      "modular_decoded": -0.1288369830058798,
+      "modular_bare": -0.12837612413217656,
+      "completion_decoded": 0.1288369830058798,
+      "eta_area": 0.0002799459914233559,
+      "defect_decoded": -0.12855703701445645,
+      "retained_energy_with_lapse": -7.540312128702929
+    },
+    {
+      "ball": 2,
+      "source": 2,
+      "modular_decoded": -0.10667326877107,
+      "modular_bare": -0.10629206226941301,
+      "completion_decoded": 0.10667326877107,
+      "eta_area": 0.0001552363096833884,
+      "defect_decoded": -0.10651803246138661,
+      "retained_energy_with_lapse": -5.111444916224125
+    },
+    {
+      "ball": 2,
+      "source": 3,
+      "modular_decoded": -0.01463848839620661,
+      "modular_bare": -0.014577325897550848,
+      "completion_decoded": 0.01463848839620661,
+      "eta_area": -3.8015593275174004e-05,
+      "defect_decoded": -0.014676503989481785,
+      "retained_energy_with_lapse": -0.35032065141913477
+    },
+    {
+      "ball": 3,
+      "source": 1,
+      "modular_decoded": -0.12799447078374887,
+      "modular_bare": -0.1275304517176091,
+      "completion_decoded": 0.12799447078374887,
+      "eta_area": 0.00023554977768808585,
+      "defect_decoded": -0.1277589210060608,
+      "retained_energy_with_lapse": -8.070241341753857
+    },
+    {
+      "ball": 3,
+      "source": 2,
+      "modular_decoded": -0.009239712717392967,
+      "modular_bare": -0.00919053812585879,
+      "completion_decoded": 0.009239712717392967,
+      "eta_area": -3.480934060962245e-05,
+      "defect_decoded": -0.00927452205800259,
+      "retained_energy_with_lapse": -0.18909688785231096
+    },
+    {
+      "ball": 3,
+      "source": 3,
+      "modular_decoded": -0.13407289616647236,
+      "modular_bare": -0.13358670319573285,
+      "completion_decoded": 0.13407289616647236,
+      "eta_area": 0.00027592602718622334,
+      "defect_decoded": -0.13379697013928613,
+      "retained_energy_with_lapse": -9.238222834610236
+    }
+  ]
+}

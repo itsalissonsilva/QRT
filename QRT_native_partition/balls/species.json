@@ -1,0 +1,124 @@
+{
+  "beta": 1.0,
+  "hopping": 0.0,
+  "chemical_potentials": [
+    0.0,
+    0.0
+  ],
+  "systems": [
+    {
+      "gaps": [
+        0.7,
+        0.7
+      ],
+      "p_spatial": 0.2285143915050465,
+      "p_temporal": 0.20771712221998234,
+      "mean_retained_energy": 0.4938593256318343,
+      "p_flavors": [
+        0.303120849102542,
+        0.3031208491025421
+      ],
+      "restriction_to_empty_second_flavor_error": 0.0,
+      "spin_rotation_commutator_norm": 0.0,
+      "rows": [
+        {
+          "source": "flavor1",
+          "spatial_latch_slope": -0.006248411365835968,
+          "reverse_source_energy": -0.006248411365835982,
+          "total_retained_energy_slope": -0.15037655728196825,
+          "flavor_energy_slopes": [
+            -0.15004057093105852,
+            -0.00033598635090972134
+          ],
+          "total_native_energy_slope": -0.153046139277767,
+          "temporal_latch_slope": -0.0036364514344652535,
+          "j_slope": 0.0035272154263474888,
+          "j_per_total_retained_energy": -0.023455886277098853,
+          "j_per_unsubtracted_proper_density": -0.024300365898960927,
+          "direct_finite_difference_max_matrix_error": 1.216245854029907e-11
+        },
+        {
+          "source": "flavor2",
+          "spatial_latch_slope": -0.0062484113658359715,
+          "reverse_source_energy": -0.006248411365835982,
+          "total_retained_energy_slope": -0.15037655728196833,
+          "flavor_energy_slopes": [
+            -0.0003359863509097287,
+            -0.1500405709310586
+          ],
+          "total_native_energy_slope": -0.1530461392777671,
+          "temporal_latch_slope": -0.0036364514344652795,
+          "j_slope": 0.0035272154263474905,
+          "j_per_total_retained_energy": -0.023455886277098853,
+          "j_per_unsubtracted_proper_density": -0.024300365898960927,
+          "direct_finite_difference_max_matrix_error": 1.2145126918050586e-11
+        },
+        {
+          "source": "rotated_flavor",
+          "spatial_latch_slope": -0.006248411365835972,
+          "reverse_source_energy": -0.006248411365835978,
+          "total_retained_energy_slope": -0.1503765572819683,
+          "flavor_energy_slopes": [
+            -0.07518827864098414,
+            -0.07518827864098418
+          ],
+          "total_native_energy_slope": -0.1530461392777671,
+          "temporal_latch_slope": -0.003636451434465276,
+          "j_slope": 0.0035272154263474914,
+          "j_per_total_retained_energy": -0.023455886277098863,
+          "j_per_unsubtracted_proper_density": -0.024300365898960938,
+          "direct_finite_difference_max_matrix_error": 6.281625827136983e-12
+        }
+      ]
+    },
+    {
+      "gaps": [
+        0.7,
+        1.4
+      ],
+      "p_spatial": 0.23741530526945603,
+      "p_temporal": 0.20748721621145477,
+      "mean_retained_energy": 0.5130524968045512,
+      "p_flavors": [
+        0.3023729053579657,
+        0.17253321732465587
+      ],
+      "restriction_to_empty_second_flavor_error": 0.0,
+      "spin_rotation_commutator_norm": 1.6468606498426026,
+      "rows": [
+        {
+          "source": "flavor1",
+          "spatial_latch_slope": -0.0064235147696400825,
+          "reverse_source_energy": -0.006423514769640079,
+          "total_retained_energy_slope": -0.15089428315825673,
+          "flavor_energy_slopes": [
+            -0.1511534949153351,
+            0.0002592117570784022
+          ],
+          "total_native_energy_slope": -0.1536082621757081,
+          "temporal_latch_slope": -0.0036044260457465758,
+          "j_slope": 0.003644372261284205,
+          "j_per_total_retained_energy": -0.024151824608636872,
+          "j_per_unsubtracted_proper_density": -0.025084294677443345,
+          "direct_finite_difference_max_matrix_error": 1.4377677867716265e-11
+        },
+        {
+          "source": "flavor2",
+          "spatial_latch_slope": 0.004691760985742081,
+          "reverse_source_energy": 0.004691760985742081,
+          "total_retained_energy_slope": -0.34700024248357386,
+          "flavor_energy_slopes": [
+            0.00025921175707838574,
+            -0.34725945424065224
+          ],
+          "total_native_energy_slope": -0.34344703243658214,
+          "temporal_latch_slope": 0.004720434100922471,
+          "j_slope": -0.002661864136100045,
+          "j_per_total_retained_energy": 0.007671072841472297,
+          "j_per_unsubtracted_proper_density": 0.007581557474078801,
+          "direct_finite_difference_max_matrix_error": 3.6015510886111546e-11
+        }
+      ]
+    }
+  ]
+}
