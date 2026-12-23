@@ -1,0 +1,85 @@
+{
+  "archive": "P32_T32_R4_A+0.3.npz",
+  "archive_sha256": "670977b7fda5e003f6f792404e7894382440d6b1139123d2a0562ce18a21ac6f",
+  "P": 32,
+  "R": 4.0,
+  "hopping_amplitude": 0.3,
+  "sites": 137,
+  "trace_lapse_lambda": 0.5,
+  "mean_boundary_slope": 0.9518600512696389,
+  "archived_kernel_relative_check": 0.0,
+  "vacuum_entropy": 81.25936697873759,
+  "occupation_range": [
+    2.424427082339941e-07,
+    0.9999997575572923
+  ],
+  "packet": {
+    "global_seed_negative_band_weight": 0.37243210501482243,
+    "particle_probability_in_ball": 0.9816465444090094,
+    "hole_probability_in_ball": 0.9690734516819275
+  },
+  "directions": {
+    "localized_particle_hole": {
+      "dS": 16.869954790709876,
+      "fixed_lapse_matter_energy": 14.841415417589891,
+      "residual": 2.028539373119947,
+      "unit_slope_lapse_matter_energy": 15.592014180859533,
+      "unit_slope_residual": 1.2779406098503054,
+      "entropy_richardson": 16.869944059909095,
+      "one_body_modular_derivative_fro": 188811.99220882243,
+      "projected_modular_derivative_fro": 39092.59326943448,
+      "reference_relative_entropy_hessian": 64611.53405354645,
+      "steps": [
+        {
+          "parameter": 5.3769202989420266e-08,
+          "entropy_change": 9.069906354852719e-07,
+          "relative_entropy": 9.338500160400897e-11,
+          "one_body_modular_change_fro": 0.010105362949845445
+        },
+        {
+          "parameter": 1.0753840597884053e-07,
+          "entropy_change": 1.8137956487862539e-06,
+          "relative_entropy": 3.723937710423868e-10,
+          "one_body_modular_change_fro": 0.02011810246394259
+        },
+        {
+          "parameter": 0.01,
+          "entropy_change": 0.1015200514383281,
+          "relative_entropy": 0.06717949646877014,
+          "one_body_modular_change_fro": 8.58344986042266
+        }
+      ]
+    },
+    "interior_energy_current": {
+      "dS": 7.105427357601002e-15,
+      "fixed_lapse_matter_energy": -1.1789905381008734,
+      "residual": 1.17899053810088,
+      "unit_slope_lapse_matter_energy": -1.2386175221118656,
+      "unit_slope_residual": 1.2386175221118703,
+      "entropy_richardson": -1.637801005927031e-08,
+      "one_body_modular_derivative_fro": 17.26817029663712,
+      "projected_modular_derivative_fro": 1.6969827411685878,
+      "reference_relative_entropy_hessian": 8.19270134502754,
+      "steps": [
+        {
+          "parameter": 0.0002,
+          "entropy_change": -2.2026824808563106e-12,
+          "relative_entropy": 1.638544125107859e-07,
+          "one_body_modular_change_fro": 0.0034536340366814753
+        },
+        {
+          "parameter": 0.0004,
+          "entropy_change": -2.2595258997171186e-12,
+          "relative_entropy": 6.554178730697104e-07,
+          "one_body_modular_change_fro": 0.006907268114908575
+        },
+        {
+          "parameter": 0.01,
+          "entropy_change": -1.8616219676914625e-12,
+          "relative_entropy": 0.0004096614694781373,
+          "one_body_modular_change_fro": 0.1726816635037224
+        }
+      ]
+    }
+  }
+}

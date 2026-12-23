@@ -1,0 +1,144 @@
+{
+  "lattice_period": 24,
+  "region_sites": 27,
+  "absolute_q": 0.45,
+  "quadrature_order": "all X, then all P, in archived dimensionless oscillator units",
+  "first_site": [
+    0,
+    0,
+    0
+  ],
+  "second_site": [
+    -2,
+    0,
+    0
+  ],
+  "snapshots": {
+    "one": {
+      "time": 1.0,
+      "plus": {
+        "frobenius_norm": 20.412322807243434,
+        "fraction_of_norm": {
+          "separated_sites": 0.030114136062256408,
+          "all_xp_and_px": 0.08020479966947805,
+          "separated_xp_and_px": 0.021179542324406265,
+          "separated_xx_and_pp": 0.021407666330190582,
+          "outside_native_scalar_support": 0.08936097848220978
+        },
+        "witness_rows_xp_columns_xp": [
+          [
+            -0.008644415580525377,
+            -0.013129976433138221
+          ],
+          [
+            -0.01234776943203611,
+            0.013054090013792609
+          ]
+        ]
+      },
+      "minus": {
+        "frobenius_norm": 20.67574729192111,
+        "fraction_of_norm": {
+          "separated_sites": 0.030171711143072426,
+          "all_xp_and_px": 0.08147361020736668,
+          "separated_xp_and_px": 0.020872820933926787,
+          "separated_xx_and_pp": 0.02178663580182192,
+          "outside_native_scalar_support": 0.09039230409191851
+        },
+        "witness_rows_xp_columns_xp": [
+          [
+            -0.01580984684497548,
+            -0.010357123385602024
+          ],
+          [
+            -0.011685117837349856,
+            0.012426580703272993
+          ]
+        ]
+      },
+      "plus_minus_difference": {
+        "frobenius_norm": 1.3239142288896957,
+        "fraction_of_norm": {
+          "separated_sites": 0.05603446998038852,
+          "all_xp_and_px": 0.19329720568973044,
+          "separated_xp_and_px": 0.028180930959021327,
+          "separated_xx_and_pp": 0.04843239573122452,
+          "outside_native_scalar_support": 0.19948465570835588
+        },
+        "witness_rows_xp_columns_xp": [
+          [
+            0.007165431264450104,
+            -0.0027728530475361977
+          ],
+          [
+            -0.0006626515946862536,
+            0.0006275093105196153
+          ]
+        ]
+      }
+    },
+    "crossing": {
+      "time": 1.5707963267948966,
+      "plus": {
+        "frobenius_norm": 14.282724461420417,
+        "fraction_of_norm": {
+          "separated_sites": 0.08213794829178611,
+          "all_xp_and_px": 0.29710962897128457,
+          "separated_xp_and_px": 0.0592348546937326,
+          "separated_xx_and_pp": 0.05690232454826878,
+          "outside_native_scalar_support": 0.3048990247357602
+        },
+        "witness_rows_xp_columns_xp": [
+          [
+            -0.02263012093778992,
+            0.022284398937572468
+          ],
+          [
+            0.019165045050346084,
+            0.011340904134967616
+          ]
+        ]
+      },
+      "minus": {
+        "frobenius_norm": 14.434387126570593,
+        "fraction_of_norm": {
+          "separated_sites": 0.08304854640404447,
+          "all_xp_and_px": 0.30503444439856076,
+          "separated_xp_and_px": 0.06070238539216443,
+          "separated_xx_and_pp": 0.05667699240014303,
+          "outside_native_scalar_support": 0.31311190755663
+        },
+        "witness_rows_xp_columns_xp": [
+          [
+            -0.031015234374423373,
+            0.02398660288344074
+          ],
+          [
+            0.027210231911481836,
+            0.005454020338738182
+          ]
+        ]
+      },
+      "plus_minus_difference": {
+        "frobenius_norm": 0.9915218652140287,
+        "fraction_of_norm": {
+          "separated_sites": 0.12854600510092204,
+          "all_xp_and_px": 0.8361054114046507,
+          "separated_xp_and_px": 0.0761574902105938,
+          "separated_xx_and_pp": 0.10355728903476369,
+          "outside_native_scalar_support": 0.8679708647447696
+        },
+        "witness_rows_xp_columns_xp": [
+          [
+            0.008385113436633455,
+            -0.001702203945868272
+          ],
+          [
+            -0.008045186861135752,
+            0.005886883796229434
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "P": 32,
+  "amplitude": 0.3,
+  "proper_radius": 4.0,
+  "points": 137,
+  "operator_dimension": 548,
+  "regenerated_rod_membership_and_order_equal": true,
+  "archive_sha256": "670977b7fda5e003f6f792404e7894382440d6b1139123d2a0562ce18a21ac6f",
+  "negative_band_gap": 0.09314758599778049,
+  "direct_projection_seconds": 15.068486300006043,
+  "covariance_difference": {
+    "max_abs": 7.771561172376096e-16,
+    "relative_fro": 1.270718900274802e-15
+  },
+  "native_h_difference": {
+    "max_abs": 0.0,
+    "relative_fro": 0.0
+  },
+  "occupation_range": [
+    2.4244270726309666e-07,
+    0.9999997575572926
+  ],
+  "archive_clip": 1e-12,
+  "regularization": {
+    "1e-10": {
+      "difference_to_archived_K": {
+        "max_abs": 5.143951042896333e-09,
+        "relative_fro": 8.026013540521363e-11
+      },
+      "clipped_modes": 0,
+      "recovered_C_max_abs": 4.027093065227636e-15
+    },
+    "1e-12": {
+      "difference_to_archived_K": {
+        "max_abs": 5.143951042896333e-09,
+        "relative_fro": 8.026013540521363e-11
+      },
+      "clipped_modes": 0,
+      "recovered_C_max_abs": 4.027093065227636e-15
+    },
+    "1e-14": {
+      "difference_to_archived_K": {
+        "max_abs": 5.143951042896333e-09,
+        "relative_fro": 8.026013540521363e-11
+      },
+      "clipped_modes": 0,
+      "recovered_C_max_abs": 4.027093065227636e-15
+    }
+  }
+}

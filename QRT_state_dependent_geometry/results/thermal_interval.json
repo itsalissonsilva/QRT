@@ -1,0 +1,151 @@
+{
+  "model": "spinless nearest-neighbour hopping -1/2, half-filling, Fermi velocity 1",
+  "quadrature_points": 65536,
+  "primary": [
+    {
+      "n": 32,
+      "beta_over_length": 0.75,
+      "clip": 1e-13,
+      "entropy_change": 0.6910841223236299,
+      "entropy_change_cft": 0.6876670245944877,
+      "relative_entropy": 0.28935409141933854,
+      "relative_entropy_cft": 0.2871087187229796,
+      "probe_dk_norm": 7.97891691587417,
+      "prediction_norm": 7.926264587573451,
+      "relative_modular_difference": 0.006656527060345574,
+      "relative_entropy_change_error": 0.004969116748265279
+    },
+    {
+      "n": 64,
+      "beta_over_length": 0.75,
+      "clip": 1e-13,
+      "entropy_change": 0.6885020899519008,
+      "entropy_change_cft": 0.6876670245944877,
+      "relative_entropy": 0.2876539457362587,
+      "relative_entropy_cft": 0.2871087187229796,
+      "probe_dk_norm": 8.02217214354204,
+      "prediction_norm": 8.010463125505936,
+      "relative_modular_difference": 0.001471697614494605,
+      "relative_entropy_change_error": 0.0012143455008701842
+    },
+    {
+      "n": 128,
+      "beta_over_length": 0.75,
+      "clip": 1e-13,
+      "entropy_change": 0.687874665968653,
+      "entropy_change_cft": 0.6876670245944877,
+      "relative_entropy": 0.2872422653528244,
+      "relative_entropy_cft": 0.2871087187229796,
+      "probe_dk_norm": 8.0330261115187,
+      "prediction_norm": 8.03164272776728,
+      "relative_modular_difference": 0.00024718084452433,
+      "relative_entropy_change_error": 0.00030195045965419887
+    },
+    {
+      "n": 256,
+      "beta_over_length": 0.75,
+      "clip": 1e-13,
+      "entropy_change": 0.687718865665321,
+      "entropy_change_cft": 0.6876670245944877,
+      "relative_entropy": 0.2871401639800182,
+      "relative_entropy_cft": 0.2871087187229796,
+      "probe_dk_norm": 8.03578525417472,
+      "prediction_norm": 8.036945783958556,
+      "relative_modular_difference": 0.00023725819873992907,
+      "relative_entropy_change_error": 7.538687908414943e-05
+    },
+    {
+      "n": 32,
+      "beta_over_length": 1.25,
+      "clip": 1e-13,
+      "entropy_change": 0.29773723192529067,
+      "entropy_change_cft": 0.29731918903250876,
+      "relative_entropy": 0.05370306138460523,
+      "relative_entropy_cft": 0.05360007856177951,
+      "probe_dk_norm": 4.750405228382403,
+      "prediction_norm": 4.741719560755746,
+      "relative_modular_difference": 0.0018883602739956206,
+      "relative_entropy_change_error": 0.0014060407407348041
+    },
+    {
+      "n": 64,
+      "beta_over_length": 1.25,
+      "clip": 1e-13,
+      "entropy_change": 0.2974227111834402,
+      "entropy_change_cft": 0.29731918903250876,
+      "relative_entropy": 0.053625505771898396,
+      "relative_entropy_cft": 0.05360007856177951,
+      "probe_dk_norm": 4.793136656135888,
+      "prediction_norm": 4.792494919279076,
+      "relative_modular_difference": 0.00043373038898565517,
+      "relative_entropy_change_error": 0.0003481852324040968
+    },
+    {
+      "n": 128,
+      "beta_over_length": 1.25,
+      "clip": 1e-13,
+      "entropy_change": 0.2973450092004981,
+      "entropy_change_cft": 0.29731918903250876,
+      "relative_entropy": 0.05360640959952134,
+      "relative_entropy_cft": 0.05360007856177951,
+      "probe_dk_norm": 4.803880364704026,
+      "prediction_norm": 4.805267614318479,
+      "relative_modular_difference": 0.00045078801049187027,
+      "relative_entropy_change_error": 8.684326118801877e-05
+    },
+    {
+      "n": 256,
+      "beta_over_length": 1.25,
+      "clip": 1e-13,
+      "entropy_change": 0.2973256403224336,
+      "entropy_change_cft": 0.29731918903250876,
+      "relative_entropy": 0.053601653666661864,
+      "relative_entropy_cft": 0.05360007856177951,
+      "probe_dk_norm": 4.806613005283373,
+      "prediction_norm": 4.808465736356393,
+      "relative_modular_difference": 0.0005060283973503522,
+      "relative_entropy_change_error": 2.1698195618702343e-05
+    }
+  ],
+  "regulator": [
+    {
+      "n": 256,
+      "beta_over_length": 0.75,
+      "clip": 1e-10,
+      "entropy_change": 0.687718865665321,
+      "entropy_change_cft": 0.6876670245944877,
+      "relative_entropy": 0.2870951723762164,
+      "relative_entropy_cft": 0.2871087187229796,
+      "probe_dk_norm": 7.991697155540746,
+      "prediction_norm": 8.036945783958556,
+      "relative_modular_difference": 0.006383546170117919,
+      "relative_entropy_change_error": 7.538687908414943e-05
+    },
+    {
+      "n": 256,
+      "beta_over_length": 0.75,
+      "clip": 1e-12,
+      "entropy_change": 0.687718865665321,
+      "entropy_change_cft": 0.6876670245944877,
+      "relative_entropy": 0.28713591098190494,
+      "relative_entropy_cft": 0.2871087187229796,
+      "probe_dk_norm": 8.031656420465593,
+      "prediction_norm": 8.036945783958556,
+      "relative_modular_difference": 0.0008373390787534042,
+      "relative_entropy_change_error": 7.538687908414943e-05
+    },
+    {
+      "n": 256,
+      "beta_over_length": 0.75,
+      "clip": 1e-14,
+      "entropy_change": 0.687718865665321,
+      "entropy_change_cft": 0.6876670245944877,
+      "relative_entropy": 0.28714175768451655,
+      "relative_entropy_cft": 0.2871087187229796,
+      "probe_dk_norm": 8.037179663771479,
+      "prediction_norm": 8.036945783958556,
+      "relative_modular_difference": 6.794360975008522e-05,
+      "relative_entropy_change_error": 7.538687908414943e-05
+    }
+  ]
+}

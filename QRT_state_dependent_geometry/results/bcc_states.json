@@ -1,0 +1,476 @@
+[
+  {
+    "period": 24,
+    "J": 1.3,
+    "radius": 3.0,
+    "sites": 59,
+    "beta": 4.615384615384615,
+    "flat_report": "QRT_curved_modular_ball/results/P24_T24_R3_A+0.json",
+    "spinor_dimension": 236,
+    "covariance_fourier_check": 2.220446049250313e-16,
+    "global_one_particle_gap": 0.16977514461320029,
+    "regional_occupation_range": [
+      4.6387919173612525e-06,
+      0.9999953612080819
+    ],
+    "vacuum_entropy": 42.817546778473826,
+    "vacuum_logZ": 531.9448103836681,
+    "packet": {
+      "global_seed_negative_band_weight": 0.31386076075055147,
+      "particle_probability_in_ball": 0.9850659371158783,
+      "hole_probability_in_ball": 0.9673522535225128
+    },
+    "directions": {
+      "thermal_occupations": {
+        "first_law_entropy_derivative": 12.747014241555709,
+        "geometric_energy_derivative": 10.54943166217337,
+        "residual_energy_derivative": 2.1975825793823267,
+        "richardson_entropy_derivative": 12.747012030157352,
+        "dC_fro": 0.24228213985647332,
+        "dk_fro": 2912.9728336722064,
+        "dk_compressed_fro": 487.4610346744209,
+        "logZ_derivative": -5055.3863333212885,
+        "normalized_generator_expectation_derivative": -9.094947017729282e-13,
+        "relative_entropy_second_derivative": 115.47388626399965,
+        "population_energy_derivative_range_on_full_stars": [
+          0.047891634001998515,
+          0.04789163400199874
+        ],
+        "number_of_full_stars": 15,
+        "doses": [
+          {
+            "dose": 9.542194996212304e-06,
+            "entropy_delta": 0.00012162924888059479,
+            "fixed_reference_energy_delta": 0.00012163449549591324,
+            "geometric_modular_energy_delta": 0.0001006647340051242,
+            "residual_modular_energy_delta": 2.096976149078904e-05,
+            "relative_entropy": 5.246615318455351e-09,
+            "one_body_modular_delta_fro": 0.027621737336019074,
+            "compressed_modular_delta_fro": 0.004624927800972571,
+            "modular_time_point05_action_change_rms": 0.000135441893026396,
+            "compressed_kernel_derivative_relative_error": 0.005894066802503947,
+            "normalization_logZ_delta": -0.04804113784064157
+          },
+          {
+            "dose": 1.9084389992424607e-05,
+            "entropy_delta": 0.00024324804670072808,
+            "fixed_reference_energy_delta": 0.00024326899102187062,
+            "geometric_modular_energy_delta": 0.00020132946803663482,
+            "residual_modular_energy_delta": 4.19395229852358e-05,
+            "relative_entropy": 2.0944321142538948e-08,
+            "one_body_modular_delta_fro": 0.0549008551033951,
+            "compressed_modular_delta_fro": 0.009197744478016912,
+            "modular_time_point05_action_change_rms": 0.0002691867535178293,
+            "compressed_kernel_derivative_relative_error": 0.011686681531457854,
+            "normalization_logZ_delta": -0.09569208036805321
+          },
+          {
+            "dose": 0.01,
+            "entropy_delta": 0.1244457430820276,
+            "fixed_reference_energy_delta": 0.12747014241554241,
+            "geometric_modular_energy_delta": 0.1054943166217206,
+            "residual_modular_energy_delta": 0.021975825793821818,
+            "relative_entropy": 0.00302439933351481,
+            "one_body_modular_delta_fro": 6.984021444580918,
+            "compressed_modular_delta_fro": 1.452611055949347,
+            "modular_time_point05_action_change_rms": 0.033031252190626345,
+            "compressed_kernel_derivative_relative_error": 0.7481027124794091,
+            "normalization_logZ_delta": -19.663281588907807
+          },
+          {
+            "dose": 0.1,
+            "entropy_delta": 1.1614516457239716,
+            "fixed_reference_energy_delta": 1.2747014241555779,
+            "geometric_modular_energy_delta": 1.054943166217342,
+            "residual_modular_energy_delta": 0.21975825793823578,
+            "relative_entropy": 0.11324977843160622,
+            "one_body_modular_delta_fro": 17.75587894763019,
+            "compressed_modular_delta_fro": 4.829047057799321,
+            "modular_time_point05_action_change_rms": 0.08704927547818772,
+            "compressed_kernel_derivative_relative_error": 0.929884054773727,
+            "normalization_logZ_delta": -65.03812755899668
+          }
+        ]
+      },
+      "localized_particle_hole": {
+        "first_law_entropy_derivative": 14.284049661715251,
+        "geometric_energy_derivative": 12.882109030398727,
+        "residual_energy_derivative": 1.401940631316514,
+        "richardson_entropy_derivative": 14.28402419310446,
+        "dC_fro": 1.3802717688423596,
+        "dk_fro": 25008.855290170894,
+        "dk_compressed_fro": 5977.978915969919,
+        "logZ_derivative": -9437.569706316293,
+        "normalized_generator_expectation_derivative": 0.0,
+        "relative_entropy_second_derivative": 9202.963867830162,
+        "population_energy_derivative_range_on_full_stars": [
+          0.0017897829889487406,
+          0.2783116835195826
+        ],
+        "number_of_full_stars": 15,
+        "doses": [
+          {
+            "dose": 7.887709671239009e-07,
+            "entropy_delta": 1.1263990955967529e-05,
+            "fixed_reference_energy_delta": 1.1266843667594787e-05,
+            "geometric_modular_energy_delta": 1.016103359964426e-05,
+            "residual_modular_energy_delta": 1.1058100679505275e-06,
+            "relative_entropy": 2.8527116272580627e-09,
+            "one_body_modular_delta_fro": 0.019536157795573435,
+            "compressed_modular_delta_fro": 0.00468569071297747,
+            "modular_time_point05_action_change_rms": 0.00011431096008992588,
+            "compressed_kernel_derivative_relative_error": 0.006961949627983915,
+            "normalization_logZ_delta": -0.0074165044625260634
+          },
+          {
+            "dose": 1.5775419342478018e-06,
+            "entropy_delta": 2.2522316669437714e-05,
+            "fixed_reference_energy_delta": 2.2533687329213055e-05,
+            "geometric_modular_energy_delta": 2.0322067194476687e-05,
+            "residual_modular_energy_delta": 2.2116201347363678e-06,
+            "relative_entropy": 1.137065977534091e-08,
+            "one_body_modular_delta_fro": 0.03870195406392006,
+            "compressed_modular_delta_fro": 0.009313655172699543,
+            "modular_time_point05_action_change_rms": 0.00022678518649822747,
+            "compressed_kernel_derivative_relative_error": 0.013756730465328998,
+            "normalization_logZ_delta": -0.014778397828763445
+          },
+          {
+            "dose": 0.01,
+            "entropy_delta": 0.09915648973147029,
+            "fixed_reference_energy_delta": 0.14284049661715292,
+            "geometric_modular_energy_delta": 0.1288210903039877,
+            "residual_modular_energy_delta": 0.014019406313165228,
+            "relative_entropy": 0.043684006885682636,
+            "one_body_modular_delta_fro": 6.0417401617104485,
+            "compressed_modular_delta_fro": 3.5417572416001106,
+            "modular_time_point05_action_change_rms": 0.05637909477366559,
+            "compressed_kernel_derivative_relative_error": 0.9470642940417237,
+            "normalization_logZ_delta": -4.547878789556421
+          },
+          {
+            "dose": 0.1,
+            "entropy_delta": 0.6071485439386777,
+            "fixed_reference_energy_delta": 1.4284049661715255,
+            "geometric_modular_energy_delta": 1.2882109030398743,
+            "residual_modular_energy_delta": 0.14019406313165117,
+            "relative_entropy": 0.8212564222328478,
+            "one_body_modular_delta_fro": 8.936338454280467,
+            "compressed_modular_delta_fro": 5.91289874489849,
+            "modular_time_point05_action_change_rms": 0.0895177825173209,
+            "compressed_kernel_derivative_relative_error": 0.9911430046768224,
+            "normalization_logZ_delta": -6.745678425500955
+          }
+        ]
+      },
+      "interior_energy_current": {
+        "first_law_entropy_derivative": 7.771561172376096e-16,
+        "geometric_energy_derivative": -0.16031899352624718,
+        "residual_energy_derivative": 0.1603189935262464,
+        "richardson_entropy_derivative": -3.552713678800501e-11,
+        "dC_fro": 0.4490526904674874,
+        "dk_fro": 9.022243771671238,
+        "dk_compressed_fro": 1.067562607026401,
+        "logZ_derivative": 2.5261108723183965e-12,
+        "normalized_generator_expectation_derivative": 0.0,
+        "relative_entropy_second_derivative": 2.7039764738005267,
+        "population_energy_derivative_range_on_full_stars": [
+          -0.01567661771977226,
+          -0.008873570602006152
+        ],
+        "number_of_full_stars": 15,
+        "doses": [
+          {
+            "dose": 0.0002,
+            "entropy_delta": -3.552713678800501e-14,
+            "fixed_reference_energy_delta": 5.4079573804044706e-08,
+            "geometric_modular_energy_delta": -3.2015560407947225e-05,
+            "residual_modular_energy_delta": 3.206963998175127e-05,
+            "relative_entropy": 5.4079609331181494e-08,
+            "one_body_modular_delta_fro": 0.001804448753865152,
+            "compressed_modular_delta_fro": 0.00021350108232186108,
+            "modular_time_point05_action_change_rms": 7.85863685357711e-06,
+            "compressed_kernel_derivative_relative_error": 5.492053943209319e-05,
+            "normalization_logZ_delta": 4.376943252282217e-10
+          },
+          {
+            "dose": 0.0004,
+            "entropy_delta": -1.2789769243681803e-13,
+            "fixed_reference_energy_delta": 2.1631846889872612e-07,
+            "geometric_modular_energy_delta": -6.393464398371079e-05,
+            "residual_modular_energy_delta": 6.415096245260951e-05,
+            "relative_entropy": 2.1631859679641856e-07,
+            "one_body_modular_delta_fro": 0.0036088975066727712,
+            "compressed_modular_delta_fro": 0.00042697924568371113,
+            "modular_time_point05_action_change_rms": 1.571726308744885e-05,
+            "compressed_kernel_derivative_relative_error": 0.00010993295000396387,
+            "normalization_logZ_delta": 6.616573955398053e-10
+          },
+          {
+            "dose": 0.01,
+            "entropy_delta": 5.684341886080802e-14,
+            "fixed_reference_energy_delta": 0.00013520372947062233,
+            "geometric_modular_energy_delta": -0.001482588764021471,
+            "residual_modular_energy_delta": 0.0016177924934920934,
+            "relative_entropy": 0.00013520372941377892,
+            "one_body_modular_delta_fro": 0.09022241584079942,
+            "compressed_modular_delta_fro": 0.01064698342354152,
+            "modular_time_point05_action_change_rms": 0.0003929187797742124,
+            "compressed_kernel_derivative_relative_error": 0.0027502685690712373,
+            "normalization_logZ_delta": 3.3310243452433497e-11
+          },
+          {
+            "dose": 0.1,
+            "entropy_delta": -2.842170943040401e-14,
+            "fixed_reference_energy_delta": 0.013524391765108265,
+            "geometric_modular_energy_delta": -0.003967160827358401,
+            "residual_modular_energy_delta": 0.017491552592466666,
+            "relative_entropy": 0.013524391765136687,
+            "one_body_modular_delta_fro": 0.9022025026535261,
+            "compressed_modular_delta_fro": 0.10388103220844223,
+            "modular_time_point05_action_change_rms": 0.003927906484447228,
+            "compressed_kernel_derivative_relative_error": 0.027620326142405716,
+            "normalization_logZ_delta": 8.781171345617622e-10
+          }
+        ]
+      }
+    }
+  },
+  {
+    "period": 32,
+    "J": 1.3,
+    "radius": 4.0,
+    "sites": 169,
+    "beta": 6.153846153846153,
+    "flat_report": "QRT_curved_modular_ball/results/P32_T32_R4_A+0.json",
+    "spinor_dimension": 676,
+    "covariance_fourier_check": 1.1102230246251565e-16,
+    "global_one_particle_gap": 0.12746071750326163,
+    "regional_occupation_range": [
+      8.216022859186223e-09,
+      0.9999999917839775
+    ],
+    "vacuum_entropy": 87.05335468370032,
+    "vacuum_logZ": 2084.4587589458447,
+    "packet": {
+      "global_seed_negative_band_weight": 0.3717284482574478,
+      "particle_probability_in_ball": 0.9875045848111987,
+      "hole_probability_in_ball": 0.9788810516732387
+    },
+    "directions": {
+      "thermal_occupations": {
+        "first_law_entropy_derivative": 15.05518885687442,
+        "geometric_energy_derivative": 9.867702684399642,
+        "residual_energy_derivative": 5.18748617247472,
+        "richardson_entropy_derivative": 15.055186996320066,
+        "dC_fro": 0.15624741011810275,
+        "dk_fro": 227306.41281840013,
+        "dk_compressed_fro": 7800.148372865111,
+        "logZ_derivative": -414290.9190690174,
+        "normalized_generator_expectation_derivative": 0.0,
+        "relative_entropy_second_derivative": 2221.6838650344093,
+        "population_energy_derivative_range_on_full_stars": [
+          0.01374174310897464,
+          0.013741743108974878
+        ],
+        "number_of_full_stars": 65,
+        "doses": [
+          {
+            "dose": 1.1904246243848332e-07,
+            "entropy_delta": 1.7921908863627323e-06,
+            "fixed_reference_energy_delta": 1.7922067894283902e-06,
+            "geometric_modular_energy_delta": 1.17467565015996e-06,
+            "residual_modular_energy_delta": 6.175311392684302e-07,
+            "relative_entropy": 1.5903065657954578e-11,
+            "one_body_modular_delta_fro": 0.0268938605038528,
+            "compressed_modular_delta_fro": 0.0009241780964031812,
+            "modular_time_point05_action_change_rms": 5.700081078819593e-05,
+            "compressed_kernel_derivative_relative_error": 0.004857005863181,
+            "normalization_logZ_delta": -0.04912010620228102
+          },
+          {
+            "dose": 2.3808492487696663e-07,
+            "entropy_delta": 3.5843504804233817e-06,
+            "fixed_reference_energy_delta": 3.584413492578207e-06,
+            "geometric_modular_energy_delta": 2.3493512428961916e-06,
+            "residual_modular_energy_delta": 1.2350622496820153e-06,
+            "relative_entropy": 6.301215482521752e-11,
+            "one_body_modular_delta_fro": 0.05346239743950602,
+            "compressed_modular_delta_fro": 0.0018397390034833505,
+            "modular_time_point05_action_change_rms": 0.0001133490098332451,
+            "compressed_kernel_derivative_relative_error": 0.009646265106384356,
+            "normalization_logZ_delta": -0.09784908818619442
+          },
+          {
+            "dose": 0.01,
+            "entropy_delta": 0.14251850213645412,
+            "fixed_reference_energy_delta": 0.15055188856872237,
+            "geometric_modular_energy_delta": 0.09867702684398323,
+            "residual_modular_energy_delta": 0.05187486172473914,
+            "relative_entropy": 0.008033386432268252,
+            "one_body_modular_delta_fro": 31.86386263304994,
+            "compressed_modular_delta_fro": 3.4826739757814877,
+            "modular_time_point05_action_change_rms": 0.08516267381671062,
+            "compressed_kernel_derivative_relative_error": 0.9735239493504955,
+            "normalization_logZ_delta": -159.12209584736456
+          },
+          {
+            "dose": 0.1,
+            "entropy_delta": 1.306901171775479,
+            "fixed_reference_energy_delta": 1.5055188856874961,
+            "geometric_modular_energy_delta": 0.9867702684399986,
+            "residual_modular_energy_delta": 0.5187486172474975,
+            "relative_entropy": 0.1986177139120171,
+            "one_body_modular_delta_fro": 53.846726704775826,
+            "compressed_modular_delta_fro": 7.662716653425353,
+            "modular_time_point05_action_change_rms": 0.15728604059876453,
+            "compressed_kernel_derivative_relative_error": 0.9936241354795143,
+            "normalization_logZ_delta": -344.8874159259649
+          }
+        ]
+      },
+      "localized_particle_hole": {
+        "first_law_entropy_derivative": 18.491783045002038,
+        "geometric_energy_derivative": 16.06397528283695,
+        "residual_energy_derivative": 2.4278077621650995,
+        "richardson_entropy_derivative": 18.49172099670307,
+        "dC_fro": 1.3902681893406992,
+        "dk_fro": 1658922.278991139,
+        "dk_compressed_fro": 148126.1095620954,
+        "logZ_derivative": -852564.9108148346,
+        "normalized_generator_expectation_derivative": 0.0,
+        "relative_entropy_second_derivative": 243764.62460573937,
+        "population_energy_derivative_range_on_full_stars": [
+          6.597309400589485e-08,
+          0.15163273576237
+        ],
+        "number_of_full_stars": 65,
+        "doses": [
+          {
+            "dose": 1.1468380433782759e-08,
+            "entropy_delta": 2.1205438827109901e-07,
+            "fixed_reference_energy_delta": 2.1207080295906826e-07,
+            "geometric_modular_energy_delta": 1.8422778050473788e-07,
+            "residual_modular_energy_delta": 2.7843022454330388e-08,
+            "relative_entropy": 1.6414687969250042e-11,
+            "one_body_modular_delta_fro": 0.018841677682156662,
+            "compressed_modular_delta_fro": 0.0016924060116418212,
+            "modular_time_point05_action_change_rms": 6.044485133823105e-05,
+            "compressed_kernel_derivative_relative_error": 0.0042660010955639,
+            "normalization_logZ_delta": -0.00973009243443812
+          },
+          {
+            "dose": 2.2936760867565517e-08,
+            "entropy_delta": 4.2407737055327743e-07,
+            "fixed_reference_energy_delta": 4.241416036559776e-07,
+            "geometric_modular_energy_delta": 3.68455558913904e-07,
+            "residual_modular_energy_delta": 5.568604474207359e-08,
+            "relative_entropy": 6.423310270016862e-11,
+            "one_body_modular_delta_fro": 0.03732596060129387,
+            "compressed_modular_delta_fro": 0.0033723175002517538,
+            "modular_time_point05_action_change_rms": 0.00012011057532765081,
+            "compressed_kernel_derivative_relative_error": 0.008448926452464775,
+            "normalization_logZ_delta": -0.019366356658792938
+          },
+          {
+            "dose": 0.01,
+            "entropy_delta": 0.10403969734562679,
+            "fixed_reference_energy_delta": 0.18491783045002402,
+            "geometric_modular_energy_delta": 0.1606397528283725,
+            "residual_modular_energy_delta": 0.024278077621651517,
+            "relative_entropy": 0.08087813310439723,
+            "one_body_modular_delta_fro": 10.274463385099677,
+            "compressed_modular_delta_fro": 5.752274459956108,
+            "modular_time_point05_action_change_rms": 0.09240584325956389,
+            "compressed_kernel_derivative_relative_error": 0.9962751129231411,
+            "normalization_logZ_delta": -9.040902759952132
+          },
+          {
+            "dose": 0.1,
+            "entropy_delta": 0.621988541324356,
+            "fixed_reference_energy_delta": 1.849178304500202,
+            "geometric_modular_energy_delta": 1.6063975282836935,
+            "residual_modular_energy_delta": 0.2427807762165084,
+            "relative_entropy": 1.227189763175846,
+            "one_body_modular_delta_fro": 13.00829579642905,
+            "compressed_modular_delta_fro": 8.155578051669664,
+            "modular_time_point05_action_change_rms": 0.12469410294769423,
+            "compressed_kernel_derivative_relative_error": 0.9994737954369982,
+            "normalization_logZ_delta": -11.248071955398245
+          }
+        ]
+      },
+      "interior_energy_current": {
+        "first_law_entropy_derivative": -2.6645352591003757e-15,
+        "geometric_energy_derivative": -2.2642616330674743,
+        "residual_energy_derivative": 2.264261633067452,
+        "richardson_entropy_derivative": -1.4921397450962104e-08,
+        "dC_fro": 0.8138781290988375,
+        "dk_fro": 23.998174374395653,
+        "dk_compressed_fro": 1.9532121009133978,
+        "logZ_derivative": 3.554007539538396e-09,
+        "normalized_generator_expectation_derivative": -4.1359030627651384e-25,
+        "relative_entropy_second_derivative": 10.684333403418183,
+        "population_energy_derivative_range_on_full_stars": [
+          -0.007995668391178878,
+          -5.78386327774235e-07
+        ],
+        "number_of_full_stars": 65,
+        "doses": [
+          {
+            "dose": 0.0002,
+            "entropy_delta": -2.1884716261411086e-12,
+            "fixed_reference_energy_delta": 2.136849426195419e-07,
+            "geometric_modular_energy_delta": -0.00045269121831756825,
+            "residual_modular_energy_delta": 0.0004529049032601878,
+            "relative_entropy": 2.1368713109116803e-07,
+            "one_body_modular_delta_fro": 0.004799634945159446,
+            "compressed_modular_delta_fro": 0.0003906263937458879,
+            "modular_time_point05_action_change_rms": 1.1204596412489894e-05,
+            "compressed_kernel_derivative_relative_error": 6.835350772547526e-05,
+            "normalization_logZ_delta": 6.380105332937092e-10
+          },
+          {
+            "dose": 0.0004,
+            "entropy_delta": -2.7853275241795927e-12,
+            "fixed_reference_energy_delta": 8.547461529666723e-07,
+            "geometric_modular_energy_delta": -0.0009050602150034229,
+            "residual_modular_energy_delta": 0.0009059149611563896,
+            "relative_entropy": 8.547489382941965e-07,
+            "one_body_modular_delta_fro": 0.009599269564592627,
+            "compressed_modular_delta_fro": 0.0007812185880979064,
+            "modular_time_point05_action_change_rms": 2.240914529646687e-05,
+            "compressed_kernel_derivative_relative_error": 9.042840770727493e-05,
+            "normalization_logZ_delta": -1.1458723747637123e-08
+          },
+          {
+            "dose": 0.01,
+            "entropy_delta": -2.5437429940211587e-12,
+            "fixed_reference_energy_delta": 0.0005342457400759962,
+            "geometric_modular_energy_delta": -0.022239797023260933,
+            "residual_modular_energy_delta": 0.02277404276333693,
+            "relative_entropy": 0.0005342457426197392,
+            "one_body_modular_delta_fro": 0.2399816669782673,
+            "compressed_modular_delta_fro": 0.01949074280517309,
+            "modular_time_point05_action_change_rms": 0.0005601745565471792,
+            "compressed_kernel_derivative_relative_error": 0.002183752670400841,
+            "normalization_logZ_delta": 2.745309757301584e-09
+          },
+          {
+            "dose": 0.1,
+            "entropy_delta": -2.4726887204451486e-12,
+            "fixed_reference_energy_delta": 0.053449032439896516,
+            "geometric_modular_energy_delta": -0.18610390062708224,
+            "residual_modular_energy_delta": 0.23955293306697875,
+            "relative_entropy": 0.053449032442369204,
+            "one_body_modular_delta_fro": 2.399740740090762,
+            "compressed_modular_delta_fro": 0.19116110629275987,
+            "modular_time_point05_action_change_rms": 0.00559651703214485,
+            "compressed_kernel_derivative_relative_error": 0.02196006999668205,
+            "normalization_logZ_delta": 4.2743977246573195e-08
+          }
+        ]
+      }
+    }
+  }
+]
