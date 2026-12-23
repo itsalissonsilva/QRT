@@ -1,0 +1,334 @@
+{
+  "M": 1.0,
+  "kappa": 0.25,
+  "gamma": 0.5,
+  "onsite_variance": 0.38442225535123653,
+  "link_variance": 0.6936689730454658,
+  "bare_single_fermion_pole_weight": 0.9083681201823164,
+  "scalar_speed": 1.0,
+  "massless_density_threshold_speed": 1.0,
+  "wave_packets": [
+    {
+      "momentum": 0.16,
+      "speed": 0.9896131384499727
+    },
+    {
+      "momentum": 0.08,
+      "speed": 0.9973984319918296
+    },
+    {
+      "momentum": 0.04,
+      "speed": 0.9993493036576944
+    },
+    {
+      "momentum": 0.02,
+      "speed": 0.9998373060152165
+    }
+  ],
+  "clocks": [
+    {
+      "kind": "neutral_pair",
+      "mass_or_transverse_momentum": 0.16,
+      "rest": {
+        "speed": 2.5413235999284446e-16,
+        "rate": 0.0006333574337724955,
+        "visibility": 0.9999999999998855
+      },
+      "moving": {
+        "speed": 0.5736241031118029,
+        "rate": 0.000497116938595765,
+        "visibility": 0.9999999959356208
+      },
+      "measured_ratio": 0.7848916142576317,
+      "from_flat_metric": 0.8191186655968594
+    },
+    {
+      "kind": "neutral_pair",
+      "mass_or_transverse_momentum": 0.08,
+      "rest": {
+        "speed": -5.644989383483973e-16,
+        "rate": 0.00031916705783569866,
+        "visibility": 0.9999999999998924
+      },
+      "moving": {
+        "speed": 0.5933714877481043,
+        "rate": 0.0002541282389720022,
+        "visibility": 0.9999999964076196
+      },
+      "measured_ratio": 0.796223271584697,
+      "from_flat_metric": 0.8049287406519917
+    },
+    {
+      "kind": "neutral_pair",
+      "mass_or_transverse_momentum": 0.04,
+      "rest": {
+        "speed": -7.617618026644099e-16,
+        "rate": 0.00015989529404319812,
+        "visibility": 0.9999999999998943
+      },
+      "moving": {
+        "speed": 0.5983383356009416,
+        "rate": 0.00012776568415059466,
+        "visibility": 0.9999999965222959
+      },
+      "measured_ratio": 0.7990584395565566,
+      "from_flat_metric": 0.8012435560741159
+    },
+    {
+      "kind": "neutral_pair",
+      "mass_or_transverse_momentum": 0.02,
+      "rest": {
+        "speed": -2.9767857858649866e-16,
+        "rate": 7.998664025423512e-05,
+        "visibility": 0.9999999999998949
+      },
+      "moving": {
+        "speed": 0.5995818046847261,
+        "rate": 6.397070489330245e-05,
+        "visibility": 0.999999996550751
+      },
+      "measured_ratio": 0.7997673697754212,
+      "from_flat_metric": 0.8003134757649698
+    },
+    {
+      "kind": "diagnostic_mass",
+      "mass_or_transverse_momentum": 0.16,
+      "rest": {
+        "speed": 1.0216856044795356e-16,
+        "rate": 0.0003199942405157812,
+        "visibility": 0.9999999999995801
+      },
+      "moving": {
+        "speed": 0.6345787947020286,
+        "rate": 0.00025824414893980437,
+        "visibility": 0.9999999970277195
+      },
+      "measured_ratio": 0.8070274906309399,
+      "from_flat_metric": 0.7728581715389445
+    },
+    {
+      "kind": "diagnostic_mass",
+      "mass_or_transverse_momentum": 0.08,
+      "rest": {
+        "speed": -2.7442735027704073e-17,
+        "rate": 0.00015999712024346145,
+        "visibility": 0.9999999999995801
+      },
+      "moving": {
+        "speed": 0.6184742504179739,
+        "rate": 0.00012854022844651942,
+        "visibility": 0.9999999967907373
+      },
+      "measured_ratio": 0.8033908876042563,
+      "from_flat_metric": 0.7858050658846158
+    },
+    {
+      "kind": "diagnostic_mass",
+      "mass_or_transverse_momentum": 0.04,
+      "rest": {
+        "speed": -3.43203599276548e-16,
+        "rate": 7.99985601183722e-05,
+        "visibility": 0.9999999999995802
+      },
+      "moving": {
+        "speed": 0.6095283732562456,
+        "rate": 6.413240081280001e-05,
+        "visibility": 0.9999999966745646
+      },
+      "measured_ratio": 0.8016694390237104,
+      "from_flat_metric": 0.7927642538583554
+    },
+    {
+      "kind": "diagnostic_mass",
+      "mass_or_transverse_momentum": 0.02,
+      "rest": {
+        "speed": 1.2840081099394987e-17,
+        "rate": 3.999928005837629e-05,
+        "visibility": 0.9999999999995801
+      },
+      "moving": {
+        "speed": 0.6048314144470225,
+        "rate": 3.2032773187754484e-05,
+        "visibility": 0.9999999966172192
+      },
+      "measured_ratio": 0.8008337435325031,
+      "from_flat_metric": 0.7963535396405381
+    }
+  ],
+  "material_ball_sites": 65,
+  "modular_parameter": 0.18,
+  "clip_control": 0.0,
+  "strains": [
+    {
+      "winding": 0.0,
+      "keep_flavor_probability": 0.8534611618736394,
+      "absolute_keep_gain": 0.9238296173394959,
+      "all_flavors_probability": 1.0,
+      "relative_gain": 1.0,
+      "relative_rod_price": 1.0,
+      "rod_modular_center_over_actual": 1.0,
+      "spectral_price_gram_diagonal": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "threshold_trials_accepted": 281569,
+      "threshold_native_pair_splits": 23267,
+      "sampled_relative_cut_price": 1.0,
+      "charge_pole_momentum_shift": 0.0,
+      "clock_ratio_from_projected_rod_at_v_0p6": 0.8,
+      "joint_charge_modular_correlation": 0.9260467348650017,
+      "flat_calibrated_clock_rescaling_trial": 0.9260467348650017
+    },
+    {
+      "winding": 0.4,
+      "keep_flavor_probability": 0.8255592890967481,
+      "absolute_keep_gain": 0.9086029325820758,
+      "all_flavors_probability": 0.9999999999999993,
+      "relative_gain": 0.9835178646888694,
+      "relative_rod_price": 1.0167583486816933,
+      "rod_modular_center_over_actual": 1.0167583486816933,
+      "spectral_price_gram_diagonal": [
+        1.0337975396139238,
+        1.0337975396139238,
+        1.0337975396139238
+      ],
+      "threshold_trials_accepted": 281569,
+      "threshold_native_pair_splits": 23683,
+      "sampled_relative_cut_price": 1.0178794000085958,
+      "charge_pole_momentum_shift": 0.2,
+      "clock_ratio_from_projected_rod_at_v_0p6": 0.7923590636441206,
+      "joint_charge_modular_correlation": 0.9260467348650017,
+      "flat_calibrated_clock_rescaling_trial": 0.9242691465935983
+    },
+    {
+      "winding": 0.7853981633974483,
+      "keep_flavor_probability": 0.7499347844469263,
+      "absolute_keep_gain": 0.8659877507487772,
+      "all_flavors_probability": 1.0,
+      "relative_gain": 0.9373890320194591,
+      "relative_rod_price": 1.066792938515245,
+      "rod_modular_center_over_actual": 1.066792938515245,
+      "spectral_price_gram_diagonal": [
+        1.1380471736659914,
+        1.1380471736659914,
+        1.1380471736659914
+      ],
+      "threshold_trials_accepted": 281569,
+      "threshold_native_pair_splits": 24844,
+      "sampled_relative_cut_price": 1.067778398590278,
+      "charge_pole_momentum_shift": 0.39269908169872414,
+      "clock_ratio_from_projected_rod_at_v_0p6": 0.7683117970461231,
+      "joint_charge_modular_correlation": 0.9260467348650017,
+      "flat_calibrated_clock_rescaling_trial": 0.9190284433476521
+    },
+    {
+      "winding": 0.8,
+      "keep_flavor_probability": 0.746258762971009,
+      "absolute_keep_gain": 0.8638626991432198,
+      "all_flavors_probability": 1.0,
+      "relative_gain": 0.9350887684582221,
+      "relative_rod_price": 1.0694171866151316,
+      "rod_modular_center_over_actual": 1.0694171866151316,
+      "spectral_price_gram_diagonal": [
+        1.1436531190278232,
+        1.1436531190278232,
+        1.1436531190278232
+      ],
+      "threshold_trials_accepted": 281569,
+      "threshold_native_pair_splits": 24901,
+      "sampled_relative_cut_price": 1.0702282202260713,
+      "charge_pole_momentum_shift": 0.4,
+      "clock_ratio_from_projected_rod_at_v_0p6": 0.7669973123486051,
+      "joint_charge_modular_correlation": 0.9260467348650017,
+      "flat_calibrated_clock_rescaling_trial": 0.9187567369845615
+    },
+    {
+      "winding": 1.2,
+      "keep_flavor_probability": 0.6280793929112476,
+      "absolute_keep_gain": 0.7925146010713289,
+      "all_flavors_probability": 0.9999999999999996,
+      "relative_gain": 0.8578579709900013,
+      "relative_rod_price": 1.1656941286515778,
+      "rod_modular_center_over_actual": 1.1656941286515778,
+      "spectral_price_gram_diagonal": [
+        1.3588428015727614,
+        1.3588428015727614,
+        1.3588428015727614
+      ],
+      "threshold_trials_accepted": 281569,
+      "threshold_native_pair_splits": 27162,
+      "sampled_relative_cut_price": 1.1674044784458675,
+      "charge_pole_momentum_shift": 0.6,
+      "clock_ratio_from_projected_rod_at_v_0p6": 0.7147143425409945,
+      "joint_charge_modular_correlation": 0.9260467348650017,
+      "flat_calibrated_clock_rescaling_trial": 0.9090630383274269
+    },
+    {
+      "winding": 1.5707963267948966,
+      "keep_flavor_probability": 0.4999999999999996,
+      "absolute_keep_gain": 0.7071067811865472,
+      "all_flavors_probability": 0.9999999999999996,
+      "relative_gain": 0.7654082180466559,
+      "relative_rod_price": 1.3064923741634615,
+      "rod_modular_center_over_actual": 1.3064923741634615,
+      "spectral_price_gram_diagonal": [
+        1.7069223237472784,
+        1.7069223237472784,
+        1.7069223237472784
+      ],
+      "threshold_trials_accepted": 281569,
+      "threshold_native_pair_splits": 30431,
+      "sampled_relative_cut_price": 1.3079038982249538,
+      "charge_pole_momentum_shift": 0.7853981633974483,
+      "clock_ratio_from_projected_rod_at_v_0p6": 0.6208928759866551,
+      "joint_charge_modular_correlation": 0.9260467348650017,
+      "flat_calibrated_clock_rescaling_trial": 0.896125840076338
+    }
+  ],
+  "two_station_physical_matter": {
+    "two_spinor_components": [
+      0,
+      3
+    ],
+    "exact_connected_density_correlation": -0.010839534836501298,
+    "gaussian_guess_from_physical_covariance": -0.009113737039609838,
+    "modular_comparisons": [
+      {
+        "gamma": 0.0,
+        "winding": 0.0,
+        "normalized_charge_modular_correlation": 0.9730234666648504
+      },
+      {
+        "gamma": 0.5,
+        "winding": 0.0,
+        "normalized_charge_modular_correlation": 0.9788384169528159
+      },
+      {
+        "gamma": 0.5,
+        "winding": 0.4,
+        "normalized_charge_modular_correlation": 0.9788384169528159
+      },
+      {
+        "gamma": 0.5,
+        "winding": 0.7853981633974483,
+        "normalized_charge_modular_correlation": 0.9788384169528161
+      },
+      {
+        "gamma": 0.5,
+        "winding": 0.8,
+        "normalized_charge_modular_correlation": 0.9788384169528159
+      },
+      {
+        "gamma": 0.5,
+        "winding": 1.2,
+        "normalized_charge_modular_correlation": 0.9788384169528161
+      },
+      {
+        "gamma": 0.5,
+        "winding": 1.5707963267948966,
+        "normalized_charge_modular_correlation": 0.9788384169528159
+      }
+    ]
+  }
+}

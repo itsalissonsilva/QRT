@@ -1,0 +1,300 @@
+{
+  "model": {
+    "spring": 0.25,
+    "mass": 1.0,
+    "gamma": 0.5,
+    "two_Wilson_flavors": true,
+    "c_acoustic": 1.0
+  },
+  "slabs": [
+    {
+      "gap": 4,
+      "scaled_scalar_half_MI": 0.0021938733871634843,
+      "scaled_classical_position_half_MI": 0.0009654023818612955,
+      "scaled_momentum_witness": 1.4595137323753214e-07,
+      "scaled_one_Wilson_half_MI": 0.008174518583697868,
+      "scaled_ground_lower": 0.0012284710053021889,
+      "scaled_ground_upper": 0.01854291055455922
+    },
+    {
+      "gap": 8,
+      "scaled_scalar_half_MI": 0.0022536208186289385,
+      "scaled_classical_position_half_MI": 0.00112321293731013,
+      "scaled_momentum_witness": 1.301935682250761e-07,
+      "scaled_one_Wilson_half_MI": 0.006153110338138375,
+      "scaled_ground_lower": 0.0011304078813188085,
+      "scaled_ground_upper": 0.014559841494905688
+    },
+    {
+      "gap": 10,
+      "scaled_scalar_half_MI": 0.0022606065379060154,
+      "scaled_classical_position_half_MI": 0.0011566517354558077,
+      "scaled_momentum_witness": 1.283633755186863e-07,
+      "scaled_one_Wilson_half_MI": 0.006180472214921255,
+      "scaled_ground_lower": 0.0011039548024502077,
+      "scaled_ground_upper": 0.014621550967748524
+    },
+    {
+      "gap": 12,
+      "scaled_scalar_half_MI": 0.002264376402013172,
+      "scaled_classical_position_half_MI": 0.0011791968580244336,
+      "scaled_momentum_witness": 1.2737001457276975e-07,
+      "scaled_one_Wilson_half_MI": 0.006229284505722593,
+      "scaled_ground_lower": 0.0010851795439887385,
+      "scaled_ground_upper": 0.014722945413458359
+    },
+    {
+      "gap": 16,
+      "scaled_scalar_half_MI": 0.0022681067322764697,
+      "scaled_classical_position_half_MI": 0.0012076090270535657,
+      "scaled_momentum_witness": 1.2638119039274067e-07,
+      "scaled_one_Wilson_half_MI": 0.006291377522049588,
+      "scaled_ground_lower": 0.001060497705222904,
+      "scaled_ground_upper": 0.014850861776375646
+    },
+    {
+      "gap": 20,
+      "scaled_scalar_half_MI": 0.002269827150472321,
+      "scaled_classical_position_half_MI": 0.001224754530388475,
+      "scaled_momentum_witness": 1.2592252864186266e-07,
+      "scaled_one_Wilson_half_MI": 0.0063221521760881885,
+      "scaled_ground_lower": 0.001045072620083846,
+      "scaled_ground_upper": 0.014914131502648698
+    },
+    {
+      "gap": 24,
+      "scaled_scalar_half_MI": 0.0022707600305387006,
+      "scaled_classical_position_half_MI": 0.001236216632788842,
+      "scaled_momentum_witness": 1.2567293815058957e-07,
+      "scaled_one_Wilson_half_MI": 0.006339154467016156,
+      "scaled_ground_lower": 0.0010345433977498586,
+      "scaled_ground_upper": 0.014949068964571013
+    },
+    {
+      "gap": 32,
+      "scaled_scalar_half_MI": 0.0022716863096038284,
+      "scaled_classical_position_half_MI": 0.0012505719161065695,
+      "scaled_momentum_witness": 1.2542433553283594e-07,
+      "scaled_one_Wilson_half_MI": 0.006356243290107319,
+      "scaled_ground_lower": 0.001021114393497259,
+      "scaled_ground_upper": 0.014984172889818468
+    },
+    {
+      "gap": 48,
+      "scaled_scalar_half_MI": 0.0022723463173133303,
+      "scaled_classical_position_half_MI": 0.0012649491745132314,
+      "scaled_momentum_witness": 1.2524640939516097e-07,
+      "scaled_one_Wilson_half_MI": 0.006368560670714435,
+      "scaled_ground_lower": 0.001007397142800099,
+      "scaled_ground_upper": 0.0150094676587422
+    }
+  ],
+  "refined_16": {
+    "period": 192,
+    "orders": [
+      8,
+      35,
+      22
+    ],
+    "quantum": 0.0022691002470600265,
+    "position": 0.0012084630095468088,
+    "momentum_witness": 1.2638190480320815e-07
+  },
+  "variance_q": 0.38442225269839786,
+  "variance_delta_q": 0.6936689730454656,
+  "readouts": [
+    {
+      "spacing_x": 2,
+      "bond_difference_covariance": -0.007241739972340622,
+      "readings": [
+        {
+          "strain": 0.0,
+          "squared_gain": 0.8534611618736392,
+          "rms_gain": 0.9238296173394958,
+          "equal_orientation_intensity_covariance": 3.2759793609536097e-06
+        },
+        {
+          "strain": 0.7853981633974483,
+          "squared_gain": 0.7499347844469263,
+          "rms_gain": 0.8659877507487772,
+          "equal_orientation_intensity_covariance": -0.00045073860630987373
+        },
+        {
+          "strain": 1.5707963267948966,
+          "squared_gain": 0.5,
+          "rms_gain": 0.7071067811865476,
+          "equal_orientation_intensity_covariance": -0.0009047531919807009
+        }
+      ]
+    },
+    {
+      "spacing_x": 4,
+      "bond_difference_covariance": -0.0006283875852347923,
+      "readings": [
+        {
+          "strain": 0.0,
+          "squared_gain": 0.8534611618736392,
+          "rms_gain": 0.9238296173394958,
+          "equal_orientation_intensity_covariance": 2.466656145697893e-08
+        },
+        {
+          "strain": 0.7853981633974483,
+          "squared_gain": 0.7499347844469263,
+          "rms_gain": 0.8659877507487772,
+          "equal_orientation_intensity_covariance": -3.924140573042365e-05
+        },
+        {
+          "strain": 1.5707963267948966,
+          "squared_gain": 0.5,
+          "rms_gain": 0.7071067811865476,
+          "equal_orientation_intensity_covariance": -7.850747802230427e-05
+        }
+      ]
+    },
+    {
+      "spacing_x": 8,
+      "bond_difference_covariance": -4.5913124351728424e-05,
+      "readings": [
+        {
+          "strain": 0.0,
+          "squared_gain": 0.8534611618736392,
+          "rms_gain": 0.9238296173394958,
+          "equal_orientation_intensity_covariance": 1.3168220804058754e-10
+        },
+        {
+          "strain": 0.7853981633974483,
+          "squared_gain": 0.7499347844469263,
+          "rms_gain": 0.8659877507487772,
+          "equal_orientation_intensity_covariance": -2.86800750225935e-06
+        },
+        {
+          "strain": 1.5707963267948966,
+          "squared_gain": 0.5,
+          "rms_gain": 0.7071067811865476,
+          "equal_orientation_intensity_covariance": -5.736146686726739e-06
+        }
+      ]
+    },
+    {
+      "spacing_x": 16,
+      "bond_difference_covariance": -3.028957780384922e-06,
+      "readings": [
+        {
+          "strain": 0.0,
+          "squared_gain": 0.8534611618736392,
+          "rms_gain": 0.9238296173394958,
+          "equal_orientation_intensity_covariance": 5.731124534050507e-13
+        },
+        {
+          "strain": 0.7853981633974483,
+          "squared_gain": 0.7499347844469263,
+          "rms_gain": 0.8659877507487772,
+          "equal_orientation_intensity_covariance": -1.8921082002204244e-07
+        },
+        {
+          "strain": 1.5707963267948966,
+          "squared_gain": 0.5,
+          "rms_gain": 0.7071067811865476,
+          "equal_orientation_intensity_covariance": -3.784222131565382e-07
+        }
+      ]
+    },
+    {
+      "spacing_x": 32,
+      "bond_difference_covariance": -1.922306384601405e-07,
+      "readings": [
+        {
+          "strain": 0.0,
+          "squared_gain": 0.8534611618736392,
+          "rms_gain": 0.9238296173394958,
+          "equal_orientation_intensity_covariance": 2.308333862114571e-15
+        },
+        {
+          "strain": 0.7853981633974483,
+          "squared_gain": 0.7499347844469263,
+          "rms_gain": 0.8659877507487772,
+          "equal_orientation_intensity_covariance": -1.2008146353459528e-08
+        },
+        {
+          "strain": 1.5707963267948966,
+          "squared_gain": 0.5,
+          "rms_gain": 0.7071067811865476,
+          "equal_orientation_intensity_covariance": -2.4016295015252912e-08
+        }
+      ]
+    }
+  ],
+  "exact_stationary_mixed_scan": [
+    {
+      "proper_gap": 10,
+      "normalized_rod": 0.8,
+      "strain": 2.1051091081757614,
+      "true_ground_proper_bounds": [
+        1.1304078813188085e-05,
+        0.00014559841494905687
+      ],
+      "mixed_state_proper_density": 2.2536208186289384e-05,
+      "mixed_state_over_flat": 0.996909803117022
+    },
+    {
+      "proper_gap": 10,
+      "normalized_rod": 1.0,
+      "strain": 1.5707963267948963,
+      "true_ground_proper_bounds": [
+        1.1039548024502078e-05,
+        0.00014621550967748524
+      ],
+      "mixed_state_proper_density": 2.2606065379060154e-05,
+      "mixed_state_over_flat": 1.0
+    },
+    {
+      "proper_gap": 10,
+      "normalized_rod": 1.2,
+      "strain": 0.898970169629081,
+      "true_ground_proper_bounds": [
+        1.0851795439887386e-05,
+        0.00014722945413458359
+      ],
+      "mixed_state_proper_density": 2.264376402013172e-05,
+      "mixed_state_over_flat": 1.0016676339044162
+    },
+    {
+      "proper_gap": 20,
+      "normalized_rod": 0.8,
+      "strain": 2.1051091081757614,
+      "true_ground_proper_bounds": [
+        2.65124426305726e-06,
+        3.7127154440939115e-05
+      ],
+      "mixed_state_proper_density": 5.6702668306911746e-06,
+      "mixed_state_over_flat": 0.9992420488073317
+    },
+    {
+      "proper_gap": 20,
+      "normalized_rod": 1.0,
+      "strain": 1.5707963267948963,
+      "true_ground_proper_bounds": [
+        2.612681550209615e-06,
+        3.7285328756621745e-05
+      ],
+      "mixed_state_proper_density": 5.674567876180802e-06,
+      "mixed_state_over_flat": 1.0
+    },
+    {
+      "proper_gap": 20,
+      "normalized_rod": 1.2,
+      "strain": 0.898970169629081,
+      "true_ground_proper_bounds": [
+        2.5863584943746464e-06,
+        3.737267241142753e-05
+      ],
+      "mixed_state_proper_density": 5.676900076346751e-06,
+      "mixed_state_over_flat": 1.0004109916766946
+    }
+  ],
+  "channel_test": {
+    "lower": 0.434287186211394,
+    "exact": 0.7038354268799996,
+    "upper": 1.3237803161061794
+  }
+}

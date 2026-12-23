@@ -1,0 +1,291 @@
+{
+  "partial_waves": [
+    {
+      "inner_sites": 12,
+      "outer_sites": 20,
+      "radial_site_count": 144,
+      "l_max": 46,
+      "infinite_s_wave": true,
+      "radius": 16.5,
+      "gap": 8,
+      "gap_fraction": 0.48484848484848486,
+      "flat_half_MI": 0.12433084411827951,
+      "last_six_wave_maximum": 1.5301846508636308e-10,
+      "flat_eta": 4.1723858172304086e-05,
+      "predicted": -0.11419634393234994,
+      "actual": -0.10358179258956365,
+      "ratio": 0.9070499897170582,
+      "continuum_ratio": 0.9020508111417203
+    },
+    {
+      "inner_sites": 24,
+      "outer_sites": 40,
+      "radial_site_count": 192,
+      "l_max": 50,
+      "infinite_s_wave": true,
+      "radius": 32.5,
+      "gap": 16,
+      "gap_fraction": 0.49230769230769234,
+      "flat_half_MI": 0.11966004133052102,
+      "last_six_wave_maximum": 2.1391452845187509e-10,
+      "flat_eta": 1.042856173695254e-05,
+      "predicted": -0.11073655013827387,
+      "actual": -0.09986338052107654,
+      "ratio": 0.9018104717582381,
+      "continuum_ratio": 0.8990138067061144
+    },
+    {
+      "inner_sites": 36,
+      "outer_sites": 60,
+      "radial_site_count": 288,
+      "l_max": 50,
+      "infinite_s_wave": true,
+      "radius": 48.5,
+      "gap": 24,
+      "gap_fraction": 0.4948453608247423,
+      "flat_half_MI": 0.1181891727340897,
+      "last_six_wave_maximum": 1.1085530340904093e-09,
+      "flat_eta": 4.6320577732592794e-06,
+      "predicted": -0.10953610548792549,
+      "actual": -0.09861108638714765,
+      "ratio": 0.9002610230470341,
+      "continuum_ratio": 0.8979700286959295
+    },
+    {
+      "inner_sites": 8,
+      "outer_sites": 24,
+      "radial_site_count": 144,
+      "l_max": 32,
+      "infinite_s_wave": true,
+      "radius": 16.5,
+      "gap": 16,
+      "gap_fraction": 0.9696969696969697,
+      "flat_half_MI": 0.019654993824706823,
+      "last_six_wave_maximum": 1.7211527342242405e-11,
+      "flat_eta": 9.394039078784161e-06,
+      "predicted": -0.025711067109964996,
+      "actual": -0.01564853519354876,
+      "ratio": 0.6086303274236238,
+      "continuum_ratio": 0.6082032445668809
+    },
+    {
+      "inner_sites": 16,
+      "outer_sites": 48,
+      "radial_site_count": 192,
+      "l_max": 35,
+      "infinite_s_wave": true,
+      "radius": 32.5,
+      "gap": 32,
+      "gap_fraction": 0.9846153846153847,
+      "flat_half_MI": 0.018669088955372524,
+      "last_six_wave_maximum": 1.2331521220820818e-10,
+      "flat_eta": 2.328454650263835e-06,
+      "predicted": -0.024724889359382187,
+      "actual": -0.014796151405342808,
+      "ratio": 0.5984314506033659,
+      "continuum_ratio": 0.5960552268244577
+    },
+    {
+      "inner_sites": 24,
+      "outer_sites": 72,
+      "radial_site_count": 288,
+      "l_max": 35,
+      "infinite_s_wave": true,
+      "radius": 48.5,
+      "gap": 48,
+      "gap_fraction": 0.9896907216494846,
+      "flat_half_MI": 0.018353190316403964,
+      "last_six_wave_maximum": 4.834996431002381e-10,
+      "flat_eta": 1.032950414034989e-06,
+      "predicted": -0.02442658771846876,
+      "actual": -0.014514815984791346,
+      "ratio": 0.5942220072686126,
+      "continuum_ratio": 0.5918801147837177
+    },
+    {
+      "inner_sites": 16,
+      "outer_sites": 48,
+      "radial_site_count": 384,
+      "l_max": 45,
+      "infinite_s_wave": true,
+      "radius": 32.5,
+      "gap": 32,
+      "gap_fraction": 0.9846153846153847,
+      "flat_half_MI": 0.018698138633880784,
+      "last_six_wave_maximum": 7.010043934219112e-11,
+      "flat_eta": 2.336622035467239e-06,
+      "predicted": -0.02481161541843888,
+      "actual": -0.014792667250863468,
+      "ratio": 0.5961992801109686,
+      "continuum_ratio": 0.5960552268244577
+    },
+    {
+      "inner_sites": 24,
+      "outer_sites": 40,
+      "radial_site_count": 384,
+      "l_max": 62,
+      "infinite_s_wave": true,
+      "radius": 32.5,
+      "gap": 16,
+      "gap_fraction": 0.49230769230769234,
+      "flat_half_MI": 0.11977922071541958,
+      "last_six_wave_maximum": 2.0352768428932855e-10,
+      "flat_eta": 1.0451853827405256e-05,
+      "predicted": -0.11098387913792901,
+      "actual": -0.09988397333240775,
+      "ratio": 0.8999863233134384,
+      "continuum_ratio": 0.8990138067061144
+    }
+  ],
+  "hyperbolic_geometry": [
+    {
+      "gradient": 0.0,
+      "radii": [
+        0.8999999999999115,
+        1.0999999999999115
+      ],
+      "center_shift": 0.0,
+      "area": 12.566370614356948,
+      "volume": 4.1887902047852785,
+      "effective_flat_radius": 0.9999999999999115
+    },
+    {
+      "gradient": 0.001,
+      "radii": [
+        0.9000000548332342,
+        1.1000001551665626
+      ],
+      "center_shift": 0.00020000002032283248,
+      "area": 12.566373127630856,
+      "volume": 4.188790204785278,
+      "effective_flat_radius": 1.0000000983332313
+    },
+    {
+      "gradient": 0.01,
+      "radii": [
+        0.9000054832267405,
+        1.100015516511743
+      ],
+      "center_shift": 0.0020000203330816646,
+      "area": 12.566621939615038,
+      "volume": 4.188790204785278,
+      "effective_flat_radius": 1.0000098331958862
+    },
+    {
+      "gradient": 0.2,
+      "radii": [
+        0.9021764418727526,
+        1.1061820914863523
+      ],
+      "center_shift": 0.04016181590118739,
+      "area": 12.666559230685845,
+      "volume": 4.188790204784764,
+      "effective_flat_radius": 1.0039115355191521
+    },
+    {
+      "gradient": 0.0,
+      "radii": [
+        0.7499999999999115,
+        1.2499999999999116
+      ],
+      "center_shift": 0.0,
+      "area": 12.566370614356948,
+      "volume": 4.1887902047852785,
+      "effective_flat_radius": 0.9999999999999115
+    },
+    {
+      "gradient": 0.001,
+      "radii": [
+        0.7500000036457395,
+        1.250000258854063
+      ],
+      "center_shift": 0.0005000000553589956,
+      "area": 12.566373127630856,
+      "volume": 4.188790204785278,
+      "effective_flat_radius": 1.0000000895832304
+    },
+    {
+      "gradient": 0.01,
+      "radii": [
+        0.7500003645298073,
+        1.2500258852643469
+      ],
+      "center_shift": 0.005000055207715626,
+      "area": 12.566621939615038,
+      "volume": 4.188790204785278,
+      "effective_flat_radius": 1.0000089581878764
+    },
+    {
+      "gradient": 0.2,
+      "radii": [
+        0.750137377367944,
+        1.2603300203286467
+      ],
+      "center_shift": 0.1004396840947197,
+      "area": 12.666559230685845,
+      "volume": 4.188790204784764,
+      "effective_flat_radius": 1.0035602619124098
+    },
+    {
+      "gradient": 0.0,
+      "radii": [
+        0.5999999999999115,
+        1.3999999999999115
+      ],
+      "center_shift": 0.0,
+      "area": 12.566370614356948,
+      "volume": 4.1887902047852785,
+      "effective_flat_radius": 0.9999999999999115
+    },
+    {
+      "gradient": 0.001,
+      "radii": [
+        0.5999999693332448,
+        1.400000390666569
+      ],
+      "center_shift": 0.0008000001012753444,
+      "area": 12.566373127630856,
+      "volume": 4.188790204785278,
+      "effective_flat_radius": 1.000000073333229
+    },
+    {
+      "gradient": 0.01,
+      "radii": [
+        0.5999969333340109,
+        1.4000390665757205
+      ],
+      "center_shift": 0.00800010133246154,
+      "area": 12.566621939615038,
+      "volume": 4.188790204785278,
+      "effective_flat_radius": 1.000007333175845
+    },
+    {
+      "gradient": 0.2,
+      "radii": [
+        0.5987734871385585,
+        1.4156123312640656
+      ],
+      "center_shift": 0.16080795478381926,
+      "area": 12.666559230685845,
+      "volume": 4.188790204784764,
+      "effective_flat_radius": 1.0029083530053227
+    }
+  ],
+  "finite_s_wave_control": {
+    "inner_sites": 16,
+    "outer_sites": 48,
+    "radial_site_count": 192,
+    "l_max": 35,
+    "infinite_s_wave": false,
+    "radius": 32.5,
+    "gap": 32,
+    "gap_fraction": 0.9846153846153847,
+    "flat_half_MI": 0.017313881798984597,
+    "last_six_wave_maximum": 1.2331521220820818e-10,
+    "flat_eta": 2.1331511647261275e-06,
+    "predicted": -0.02265104305497838,
+    "actual": -0.01485009635763753,
+    "ratio": 0.655603202095088,
+    "continuum_ratio": 0.5960552268244577
+  }
+}

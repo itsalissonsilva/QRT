@@ -1,0 +1,47 @@
+{
+  "entire_site_fermion_modes": 8,
+  "slab_Wilson_copies": 2,
+  "cuts": [
+    {
+      "material_separation": 2,
+      "quadrature_order": 80,
+      "oscillator_MI": 0.009141035615715526,
+      "unperturbed_fermion_MI": 0.04968929264429356,
+      "physical_matter_MI": 0.0414275328411442,
+      "physical_full_MI": 0.058830328260009085,
+      "half_excess": 0.008701397709432346,
+      "variance_q_difference": 0.729877672907158
+    },
+    {
+      "material_separation": 4,
+      "quadrature_order": 80,
+      "oscillator_MI": 0.0009464597406131925,
+      "unperturbed_fermion_MI": 0.0012948650957129715,
+      "physical_matter_MI": 0.0010715553581315262,
+      "physical_full_MI": 0.002241324836326164,
+      "half_excess": 0.0005848847390974576,
+      "variance_q_difference": 0.7572583810912707
+    },
+    {
+      "material_separation": 8,
+      "quadrature_order": 80,
+      "oscillator_MI": 7.12804477448481e-05,
+      "unperturbed_fermion_MI": 6.114580079596976e-06,
+      "physical_matter_MI": 5.049234472309649e-06,
+      "physical_full_MI": 7.739502782444507e-05,
+      "half_excess": 3.6172896676234245e-05,
+      "variance_q_difference": 0.7657582198583461
+    }
+  ],
+  "check_higher_order": {
+    "material_separation": 4,
+    "quadrature_order": 104,
+    "oscillator_MI": 0.0009464593643235819,
+    "unperturbed_fermion_MI": 0.0012948650957067542,
+    "physical_matter_MI": 0.0010715553581341908,
+    "physical_full_MI": 0.002241324460030336,
+    "half_excess": 0.0005848845509479617,
+    "variance_q_difference": 0.7572583810912537
+  },
+  "zero_dressing_fock_entropy_minus_gaussian": -4.440892098500626e-15
+}

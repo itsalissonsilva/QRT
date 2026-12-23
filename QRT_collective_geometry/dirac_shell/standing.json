@@ -1,0 +1,611 @@
+{
+  "stationary_profiles": [
+    {
+      "period": 32,
+      "harmonic": 1,
+      "q": 0.19634954084936207,
+      "flat_flavor_polarization": -0.015180273585526545,
+      "flat_rms": 1.0000000000000002,
+      "gain_cosine_slope": 0.028888718120049575,
+      "uniform_gain_slope": 0.23400828004649787,
+      "largest_commutator": 2.220717083251841e-16,
+      "largest_gain_residual": 1.0061396160665481e-16,
+      "sampled_bonds": [
+        {
+          "midpoint_x": 0.5,
+          "gain_tangent": 0.028749611046211678
+        },
+        {
+          "midpoint_x": 1.5,
+          "gain_tangent": 0.02764477961667338
+        },
+        {
+          "midpoint_x": 2.5,
+          "gain_tangent": 0.025477574809837353
+        },
+        {
+          "midpoint_x": 3.5,
+          "gain_tangent": 0.02233128109104784
+        },
+        {
+          "midpoint_x": 4.5,
+          "gain_tangent": 0.01832680876345604
+        },
+        {
+          "midpoint_x": 5.5,
+          "gain_tangent": 0.013618047452877423
+        },
+        {
+          "midpoint_x": 6.5,
+          "gain_tangent": 0.00838595221577369
+        },
+        {
+          "midpoint_x": 7.5,
+          "gain_tangent": 0.002831589537913978
+        },
+        {
+          "midpoint_x": 8.5,
+          "gain_tangent": -0.0028315895379140833
+        },
+        {
+          "midpoint_x": 9.5,
+          "gain_tangent": -0.008385952215773814
+        },
+        {
+          "midpoint_x": 10.5,
+          "gain_tangent": -0.013618047452877523
+        },
+        {
+          "midpoint_x": 11.5,
+          "gain_tangent": -0.018326808763456135
+        },
+        {
+          "midpoint_x": 12.5,
+          "gain_tangent": -0.022331281091047938
+        },
+        {
+          "midpoint_x": 13.5,
+          "gain_tangent": -0.025477574809837422
+        },
+        {
+          "midpoint_x": 14.5,
+          "gain_tangent": -0.027644779616673425
+        },
+        {
+          "midpoint_x": 15.5,
+          "gain_tangent": -0.02874961104621169
+        }
+      ],
+      "material_radius": 8.0,
+      "uniform_rotation_per_unit_texture": -0.095556155909831,
+      "fractional_area_slope": 0.007939605077474723
+    },
+    {
+      "period": 64,
+      "harmonic": 1,
+      "q": 0.09817477042468103,
+      "flat_flavor_polarization": -0.015180273586905577,
+      "flat_rms": 1.0,
+      "gain_cosine_slope": 0.014572503840464695,
+      "uniform_gain_slope": 0.23400828000397547,
+      "largest_commutator": 2.2210558292432945e-16,
+      "largest_gain_residual": 4.9439619065339e-17,
+      "sampled_bonds": [
+        {
+          "midpoint_x": 0.5,
+          "gain_tangent": 0.014554950621388563
+        },
+        {
+          "midpoint_x": 1.5,
+          "gain_tangent": 0.01441477849035924
+        },
+        {
+          "midpoint_x": 2.5,
+          "gain_tangent": 0.014135784162548284
+        },
+        {
+          "midpoint_x": 3.5,
+          "gain_tangent": 0.013720654505846322
+        },
+        {
+          "midpoint_x": 4.5,
+          "gain_tangent": 0.013173387445780357
+        },
+        {
+          "midpoint_x": 5.5,
+          "gain_tangent": 0.01249925346330542
+        },
+        {
+          "midpoint_x": 6.5,
+          "gain_tangent": 0.011704744837191885
+        },
+        {
+          "midpoint_x": 7.5,
+          "gain_tangent": 0.010797513119831799
+        },
+        {
+          "midpoint_x": 8.5,
+          "gain_tangent": 0.009786295448606633
+        },
+        {
+          "midpoint_x": 9.5,
+          "gain_tangent": 0.008680830402478131
+        },
+        {
+          "midpoint_x": 10.5,
+          "gain_tangent": 0.007491764214149163
+        },
+        {
+          "midpoint_x": 11.5,
+          "gain_tangent": 0.006230548241023023
+        },
+        {
+          "midpoint_x": 12.5,
+          "gain_tangent": 0.0049093286823717365
+        },
+        {
+          "midpoint_x": 13.5,
+          "gain_tangent": 0.0035408296047971625
+        },
+        {
+          "midpoint_x": 14.5,
+          "gain_tangent": 0.0021382304025140153
+        },
+        {
+          "midpoint_x": 15.5,
+          "gain_tangent": 0.0007150388725789946
+        },
+        {
+          "midpoint_x": 16.5,
+          "gain_tangent": -0.0007150388725789721
+        },
+        {
+          "midpoint_x": 17.5,
+          "gain_tangent": -0.002138230402513992
+        },
+        {
+          "midpoint_x": 18.5,
+          "gain_tangent": -0.0035408296047971417
+        },
+        {
+          "midpoint_x": 19.5,
+          "gain_tangent": -0.004909328682371724
+        },
+        {
+          "midpoint_x": 20.5,
+          "gain_tangent": -0.006230548241022993
+        },
+        {
+          "midpoint_x": 21.5,
+          "gain_tangent": -0.007491764214149153
+        },
+        {
+          "midpoint_x": 22.5,
+          "gain_tangent": -0.008680830402478095
+        },
+        {
+          "midpoint_x": 23.5,
+          "gain_tangent": -0.009786295448606618
+        },
+        {
+          "midpoint_x": 24.5,
+          "gain_tangent": -0.010797513119831782
+        },
+        {
+          "midpoint_x": 25.5,
+          "gain_tangent": -0.011704744837191859
+        },
+        {
+          "midpoint_x": 26.5,
+          "gain_tangent": -0.012499253463305441
+        },
+        {
+          "midpoint_x": 27.5,
+          "gain_tangent": -0.013173387445780343
+        },
+        {
+          "midpoint_x": 28.5,
+          "gain_tangent": -0.013720654505846305
+        },
+        {
+          "midpoint_x": 29.5,
+          "gain_tangent": -0.014135784162548291
+        },
+        {
+          "midpoint_x": 30.5,
+          "gain_tangent": -0.014414778490359234
+        },
+        {
+          "midpoint_x": 31.5,
+          "gain_tangent": -0.014554950621388563
+        }
+      ],
+      "material_radius": 16.0,
+      "uniform_rotation_per_unit_texture": -0.04820194663683126,
+      "fractional_area_slope": 0.004005021095171904
+    },
+    {
+      "period": 64,
+      "harmonic": 3,
+      "q": 0.2945243112740431,
+      "flat_flavor_polarization": -0.015180273586905577,
+      "flat_rms": 1.0,
+      "gain_cosine_slope": 0.014248630634678737,
+      "uniform_gain_slope": 0.23400828000397547,
+      "largest_commutator": 2.2210558292432945e-16,
+      "largest_gain_residual": 5.204170427930421e-17,
+      "sampled_bonds": [
+        {
+          "midpoint_x": 0.5,
+          "gain_tangent": 0.014094410722988775
+        },
+        {
+          "midpoint_x": 1.5,
+          "gain_tangent": 0.012880609535420274
+        },
+        {
+          "midpoint_x": 2.5,
+          "gain_tangent": 0.010557538903532353
+        },
+        {
+          "midpoint_x": 3.5,
+          "gain_tangent": 0.007325260110283938
+        },
+        {
+          "midpoint_x": 4.5,
+          "gain_tangent": 0.003462134834989396
+        },
+        {
+          "midpoint_x": 5.5,
+          "gain_tangent": -0.0006991471675940949
+        },
+        {
+          "midpoint_x": 6.5,
+          "gain_tangent": -0.00480021908555682
+        },
+        {
+          "midpoint_x": 7.5,
+          "gain_tangent": -0.008487899359047703
+        },
+        {
+          "midpoint_x": 8.5,
+          "gain_tangent": -0.011444607439059812
+        },
+        {
+          "midpoint_x": 9.5,
+          "gain_tangent": -0.013415713611066749
+        },
+        {
+          "midpoint_x": 10.5,
+          "gain_tangent": -0.014231467535062945
+        },
+        {
+          "midpoint_x": 11.5,
+          "gain_tangent": -0.013821617030863582
+        },
+        {
+          "midpoint_x": 12.5,
+          "gain_tangent": -0.012221458148690283
+        },
+        {
+          "midpoint_x": 13.5,
+          "gain_tangent": -0.009568795497026073
+        },
+        {
+          "midpoint_x": 14.5,
+          "gain_tangent": -0.006092074602263672
+        },
+        {
+          "midpoint_x": 15.5,
+          "gain_tangent": -0.002090708333365619
+        },
+        {
+          "midpoint_x": 16.5,
+          "gain_tangent": 0.002090708333365643
+        },
+        {
+          "midpoint_x": 17.5,
+          "gain_tangent": 0.006092074602263694
+        },
+        {
+          "midpoint_x": 18.5,
+          "gain_tangent": 0.00956879549702609
+        },
+        {
+          "midpoint_x": 19.5,
+          "gain_tangent": 0.012221458148690292
+        },
+        {
+          "midpoint_x": 20.5,
+          "gain_tangent": 0.013821617030863589
+        },
+        {
+          "midpoint_x": 21.5,
+          "gain_tangent": 0.014231467535062936
+        },
+        {
+          "midpoint_x": 22.5,
+          "gain_tangent": 0.01341571361106673
+        },
+        {
+          "midpoint_x": 23.5,
+          "gain_tangent": 0.011444607439059756
+        },
+        {
+          "midpoint_x": 24.5,
+          "gain_tangent": 0.00848789935904766
+        },
+        {
+          "midpoint_x": 25.5,
+          "gain_tangent": 0.004800219085556792
+        },
+        {
+          "midpoint_x": 26.5,
+          "gain_tangent": 0.0006991471675940977
+        },
+        {
+          "midpoint_x": 27.5,
+          "gain_tangent": -0.0034621348349893623
+        },
+        {
+          "midpoint_x": 28.5,
+          "gain_tangent": -0.007325260110283897
+        },
+        {
+          "midpoint_x": 29.5,
+          "gain_tangent": -0.010557538903532311
+        },
+        {
+          "midpoint_x": 30.5,
+          "gain_tangent": -0.0128806095354203
+        },
+        {
+          "midpoint_x": 31.5,
+          "gain_tangent": -0.014094410722988771
+        }
+      ],
+      "material_radius": 5.333333333333333,
+      "uniform_rotation_per_unit_texture": -0.04713066066200481,
+      "fractional_area_slope": 0.003916009691535702
+    },
+    {
+      "period": 96,
+      "harmonic": 3,
+      "q": 0.19634954084936207,
+      "flat_flavor_polarization": -0.015180273586979806,
+      "flat_rms": 1.0,
+      "gain_cosine_slope": 0.009626932576790417,
+      "uniform_gain_slope": 0.2340082800016741,
+      "largest_commutator": 2.2215299868541707e-16,
+      "largest_gain_residual": 9.454242944073599e-17,
+      "sampled_bonds": [
+        {
+          "midpoint_x": 0.5,
+          "gain_tangent": 0.009580576265124839
+        },
+        {
+          "midpoint_x": 1.5,
+          "gain_tangent": 0.009212400092105158
+        },
+        {
+          "midpoint_x": 2.5,
+          "gain_tangent": 0.008490196549919369
+        },
+        {
+          "midpoint_x": 3.5,
+          "gain_tangent": 0.007441719515677257
+        },
+        {
+          "midpoint_x": 4.5,
+          "gain_tangent": 0.00610726137381205
+        },
+        {
+          "midpoint_x": 5.5,
+          "gain_tangent": 0.004538104602342885
+        },
+        {
+          "midpoint_x": 6.5,
+          "gain_tangent": 0.00279455101600406
+        },
+        {
+          "midpoint_x": 7.5,
+          "gain_tangent": 0.0009436044013224714
+        },
+        {
+          "midpoint_x": 8.5,
+          "gain_tangent": -0.0009436044013225057
+        },
+        {
+          "midpoint_x": 9.5,
+          "gain_tangent": -0.0027945510160041023
+        },
+        {
+          "midpoint_x": 10.5,
+          "gain_tangent": -0.00453810460234292
+        },
+        {
+          "midpoint_x": 11.5,
+          "gain_tangent": -0.006107261373812078
+        },
+        {
+          "midpoint_x": 12.5,
+          "gain_tangent": -0.007441719515677289
+        },
+        {
+          "midpoint_x": 13.5,
+          "gain_tangent": -0.008490196549919385
+        },
+        {
+          "midpoint_x": 14.5,
+          "gain_tangent": -0.009212400092105166
+        },
+        {
+          "midpoint_x": 15.5,
+          "gain_tangent": -0.009580576265124843
+        },
+        {
+          "midpoint_x": 16.5,
+          "gain_tangent": -0.009580576265124837
+        },
+        {
+          "midpoint_x": 17.5,
+          "gain_tangent": -0.009212400092105144
+        },
+        {
+          "midpoint_x": 18.5,
+          "gain_tangent": -0.008490196549919353
+        },
+        {
+          "midpoint_x": 19.5,
+          "gain_tangent": -0.00744171951567723
+        },
+        {
+          "midpoint_x": 20.5,
+          "gain_tangent": -0.006107261373812036
+        },
+        {
+          "midpoint_x": 21.5,
+          "gain_tangent": -0.00453810460234284
+        },
+        {
+          "midpoint_x": 22.5,
+          "gain_tangent": -0.0027945510160040238
+        },
+        {
+          "midpoint_x": 23.5,
+          "gain_tangent": -0.0009436044013224641
+        },
+        {
+          "midpoint_x": 24.5,
+          "gain_tangent": 0.0009436044013225744
+        },
+        {
+          "midpoint_x": 25.5,
+          "gain_tangent": 0.0027945510160041617
+        },
+        {
+          "midpoint_x": 26.5,
+          "gain_tangent": 0.0045381046023429406
+        },
+        {
+          "midpoint_x": 27.5,
+          "gain_tangent": 0.006107261373812081
+        },
+        {
+          "midpoint_x": 28.5,
+          "gain_tangent": 0.007441719515677321
+        },
+        {
+          "midpoint_x": 29.5,
+          "gain_tangent": 0.008490196549919417
+        },
+        {
+          "midpoint_x": 30.5,
+          "gain_tangent": 0.009212400092105172
+        },
+        {
+          "midpoint_x": 31.5,
+          "gain_tangent": 0.009580576265124839
+        },
+        {
+          "midpoint_x": 32.5,
+          "gain_tangent": 0.009580576265124827
+        },
+        {
+          "midpoint_x": 33.5,
+          "gain_tangent": 0.00921240009210513
+        },
+        {
+          "midpoint_x": 34.5,
+          "gain_tangent": 0.008490196549919348
+        },
+        {
+          "midpoint_x": 35.5,
+          "gain_tangent": 0.007441719515677222
+        },
+        {
+          "midpoint_x": 36.5,
+          "gain_tangent": 0.006107261373811982
+        },
+        {
+          "midpoint_x": 37.5,
+          "gain_tangent": 0.004538104602342812
+        },
+        {
+          "midpoint_x": 38.5,
+          "gain_tangent": 0.002794551016004024
+        },
+        {
+          "midpoint_x": 39.5,
+          "gain_tangent": 0.0009436044013224027
+        },
+        {
+          "midpoint_x": 40.5,
+          "gain_tangent": -0.0009436044013225728
+        },
+        {
+          "midpoint_x": 41.5,
+          "gain_tangent": -0.002794551016004173
+        },
+        {
+          "midpoint_x": 42.5,
+          "gain_tangent": -0.004538104602342911
+        },
+        {
+          "midpoint_x": 43.5,
+          "gain_tangent": -0.0061072613738121125
+        },
+        {
+          "midpoint_x": 44.5,
+          "gain_tangent": -0.007441719515677349
+        },
+        {
+          "midpoint_x": 45.5,
+          "gain_tangent": -0.008490196549919405
+        },
+        {
+          "midpoint_x": 46.5,
+          "gain_tangent": -0.009212400092105184
+        },
+        {
+          "midpoint_x": 47.5,
+          "gain_tangent": -0.00958057626512486
+        }
+      ],
+      "material_radius": 8.0,
+      "uniform_rotation_per_unit_texture": -0.031843319132217864,
+      "fractional_area_slope": 0.0026458094280806684
+    }
+  ],
+  "fixed_mask_verification": {
+    "stations": 15,
+    "states": [
+      {
+        "theta": -0.04,
+        "material_ball_entropy": 15.81677533495203,
+        "rms": 0.9962646477695783
+      },
+      {
+        "theta": 0.0,
+        "material_ball_entropy": 15.747465563682157,
+        "rms": 1.0
+      },
+      {
+        "theta": 0.04,
+        "material_ball_entropy": 15.81677533495203,
+        "rms": 1.0037355788628954
+      }
+    ],
+    "numerical_gain_slope": 0.09338663866646363,
+    "analytic_gain_slope": 0.09348084287349807
+  },
+  "zeta": 1.5707963267948966,
+  "four_edge_gain_slopes": [
+    0.028888718120049575,
+    0.028888718120049575,
+    0.028888718120049575,
+    0.028888718120049575
+  ],
+  "ball_average_cosine": 0.7740368263967876,
+  "surface_average_cosine": 0.6366197723675814
+}
