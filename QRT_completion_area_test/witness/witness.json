@@ -1,0 +1,255 @@
+{
+  "projected_cube": {
+    "L": 8,
+    "cosine_mode": 1,
+    "charge_rod": 0.0023841106556002226,
+    "energy_rod": -4.5711122237121254e-20,
+    "compensating_charge": 1.9173238511285897e-17,
+    "max_remaining_closure": 2.866845809736792e-18,
+    "stress_susceptibility": 0.0004551254603805488,
+    "balls": [
+      {
+        "center": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "radius": 1.6,
+        "sites": 19,
+        "covariance_gap": 0.012165803679592524,
+        "energy_modular": -0.015442382859608906,
+        "charge_modular": -6.071532165918825e-17,
+        "compensated_modular": -0.015442382859608906
+      },
+      {
+        "center": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "radius": 2.2,
+        "sites": 33,
+        "covariance_gap": 0.00023462874034374526,
+        "energy_modular": -0.029489413713541215,
+        "charge_modular": 4.822531263215524e-16,
+        "compensated_modular": -0.029489413713541215
+      },
+      {
+        "center": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "radius": 2.7,
+        "sites": 81,
+        "covariance_gap": 0.00011985776626088906,
+        "energy_modular": -0.11802215633360393,
+        "charge_modular": 2.4841240175987878e-15,
+        "compensated_modular": -0.11802215633360393
+      },
+      {
+        "center": [
+          4.5,
+          4.0,
+          4.0
+        ],
+        "radius": 0.6,
+        "sites": 2,
+        "covariance_gap": 0.30084252332238115,
+        "energy_modular": -0.005779297698671235,
+        "charge_modular": -1.3877787807814457e-17,
+        "compensated_modular": -0.005779297698671235
+      }
+    ],
+    "energy_only_fixed_volume": [
+      {
+        "radius": 1.6,
+        "area_coefficients_per_t": [
+          0.013270746879574497,
+          0.12639094357855382
+        ],
+        "modular_limits": [
+          -0.015442382859608906,
+          -0.13413981882019393
+        ],
+        "energy_source_mix": -0.10499760903617697,
+        "modular_along_stationary_area": -0.0013580226069425695
+      },
+      {
+        "radius": 2.2,
+        "area_coefficients_per_t": [
+          0.04273592595131728,
+          0.2795683601944281
+        ],
+        "modular_limits": [
+          -0.029489413713541215,
+          -0.23945316185692558
+        ],
+        "energy_source_mix": -0.1528639575722955,
+        "modular_along_stationary_area": 0.00711434426110787,
+        "direct_entropy_finite_difference": 0.007114343780756371
+      },
+      {
+        "radius": 2.7,
+        "area_coefficients_per_t": [
+          0.08641387575372136,
+          0.34522154186224585
+        ],
+        "modular_limits": [
+          -0.11802215633360393,
+          -0.5109798551301641
+        ],
+        "energy_source_mix": -0.25031426279940316,
+        "modular_along_stationary_area": 0.009883389408648927
+      }
+    ]
+  },
+  "larger_cube": {
+    "L": 12,
+    "cosine_mode": 1,
+    "charge_rod": 0.0013480512101641364,
+    "energy_rod": 2.9845964830135336e-20,
+    "compensating_charge": -2.214008236860775e-17,
+    "max_remaining_closure": 2.6996898191395557e-18,
+    "stress_susceptibility": 0.0002037805637703167,
+    "balls": [
+      {
+        "center": [
+          6.0,
+          6.0,
+          6.0
+        ],
+        "radius": 2.4000000000000004,
+        "sites": 57,
+        "covariance_gap": 0.00020516855467107633,
+        "energy_modular": -0.018744314141559144,
+        "charge_modular": -7.441963711940502e-16,
+        "compensated_modular": -0.018744314141559144
+      },
+      {
+        "center": [
+          6.0,
+          6.0,
+          6.0
+        ],
+        "radius": 3.3000000000000003,
+        "sites": 147,
+        "covariance_gap": 1.329027173757602e-06,
+        "energy_modular": -0.0721653186599684,
+        "charge_modular": 3.7643499428696714e-15,
+        "compensated_modular": -0.0721653186599684
+      },
+      {
+        "center": [
+          6.0,
+          6.0,
+          6.0
+        ],
+        "radius": 4.050000000000001,
+        "sites": 257,
+        "covariance_gap": 6.838768752608475e-10,
+        "energy_modular": -0.1662166738417476,
+        "charge_modular": 1.0699774399824946e-14,
+        "compensated_modular": -0.1662166738417476
+      },
+      {
+        "center": [
+          6.5,
+          6.0,
+          6.0
+        ],
+        "radius": 0.6,
+        "sites": 2,
+        "covariance_gap": 0.30100338666627224,
+        "energy_modular": -0.003194269457581515,
+        "charge_modular": 4.553649124439119e-18,
+        "compensated_modular": -0.003194269457581515
+      }
+    ],
+    "energy_only_fixed_volume": [
+      {
+        "radius": 2.4000000000000004,
+        "area_coefficients_per_t": [
+          0.013572358081349892,
+          0.14044794773275954
+        ],
+        "modular_limits": [
+          -0.018744314141559144,
+          -0.18456542972378076
+        ],
+        "energy_source_mix": -0.09663621505652042,
+        "modular_along_stationary_area": -0.0009086095827727583
+      },
+      {
+        "radius": 3.3000000000000003,
+        "area_coefficients_per_t": [
+          0.04370720768113456,
+          0.3106615183699194
+        ],
+        "modular_limits": [
+          -0.0721653186599684,
+          -0.5075668029517261
+        ],
+        "energy_source_mix": -0.14069076823699264,
+        "modular_along_stationary_area": -0.0007553552210957937
+      },
+      {
+        "radius": 4.050000000000001,
+        "area_coefficients_per_t": [
+          0.08837784908187413,
+          0.3836165447847681
+        ],
+        "modular_limits": [
+          -0.1662166738417476,
+          -0.7905867680511822
+        ],
+        "energy_source_mix": -0.2303807025097403,
+        "modular_along_stationary_area": 0.01591926117678888
+      }
+    ]
+  },
+  "finite_hopping_ring": [
+    {
+      "t": 0.0125,
+      "ground_gap": 0.038443714650659766,
+      "charge_weight": 0.013766305607470096,
+      "charge_closure": 0.025513487116553837,
+      "energy_closure": -0.00035122646075873114,
+      "max_remaining_closure": 7.665478766061967e-16,
+      "modular_intervals": [
+        -1.1102230246251565e-12,
+        -2.3729340714595537e-06,
+        -1.1102230246251565e-12
+      ],
+      "entropy_step_check": 1.1102230246251565e-12
+    },
+    {
+      "t": 0.025,
+      "ground_gap": 0.0768722575090719,
+      "charge_weight": 0.029952714608309325,
+      "charge_closure": 0.0255074143216392,
+      "energy_closure": -0.0007640163015719609,
+      "max_remaining_closure": 4.144599973551072e-16,
+      "modular_intervals": [
+        0.0,
+        -1.0029416186441154e-05,
+        0.0
+      ],
+      "entropy_step_check": 4.9960036108132044e-12
+    },
+    {
+      "t": 0.05,
+      "ground_gap": 0.15362134546543404,
+      "charge_weight": 0.06804048372657422,
+      "charge_closure": 0.0255273696732493,
+      "energy_closure": -0.0017368945808349631,
+      "max_remaining_closure": 7.580606064747086e-17,
+      "modular_intervals": [
+        0.0,
+        -4.36440616979894e-05,
+        -1.1102230246251565e-12
+      ],
+      "entropy_step_check": 3.0531133177191805e-12
+    }
+  ]
+}

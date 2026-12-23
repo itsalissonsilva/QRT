@@ -1,0 +1,118 @@
+{
+  "hopping": 1,
+  "definition": "positive real static susceptibility per site",
+  "dense_check": {
+    "length": 8,
+    "source_step": 2e-05,
+    "measured_shear": 0.600597143262326,
+    "predicted_shear": 0.6005971432783983,
+    "measured_entropy_difference_slope": -0.5064769978357919,
+    "predicted_entropy_difference_slope": -0.506476997913965
+  },
+  "cubic_runs": [
+    {
+      "length": 64,
+      "shear_uniform": 0.6275779954937745,
+      "shear_at_first_k": 0.6268316400755158,
+      "max_energy_shear": 1.105377996166862e-19,
+      "slabs": [
+        {
+          "radius": 4,
+          "separation": 12,
+          "shear_response": 5.076649469022321e-06,
+          "rescaled_shear": 0.001299622264069714,
+          "largest_local_control": 7.689876838749532e-18,
+          "directional_completion_difference_slope": 4.276483667820059e-06
+        },
+        {
+          "radius": 6,
+          "separation": 18,
+          "shear_response": 1.0918019204639473e-06,
+          "rescaled_shear": 0.0014149752889212757,
+          "largest_local_control": 2.483696966371841e-18,
+          "directional_completion_difference_slope": 9.197154756989421e-07
+        }
+      ]
+    },
+    {
+      "length": 96,
+      "shear_uniform": 0.6275756584069792,
+      "shear_at_first_k": 0.6272433260760445,
+      "max_energy_shear": 1.0779278543576947e-19,
+      "slabs": [
+        {
+          "radius": 6,
+          "separation": 18,
+          "shear_response": 9.522375339888486e-07,
+          "rescaled_shear": 0.0012340998440495477,
+          "largest_local_control": 1.587539279515146e-17,
+          "directional_completion_difference_slope": 8.02148682872766e-07
+        },
+        {
+          "radius": 8,
+          "separation": 24,
+          "shear_response": 3.222633120673247e-07,
+          "rescaled_shear": 0.001319990526227762,
+          "largest_local_control": 1.6278696487898512e-17,
+          "directional_completion_difference_slope": 2.714691262275395e-07
+        }
+      ]
+    },
+    {
+      "length": 128,
+      "shear_uniform": 0.627575266352522,
+      "shear_at_first_k": 0.6273881909669138,
+      "max_energy_shear": 7.189192139820874e-20,
+      "slabs": [
+        {
+          "radius": 6,
+          "separation": 18,
+          "shear_response": 9.200865659880384e-07,
+          "rescaled_shear": 0.0011924321895204978,
+          "largest_local_control": 1.4903373425948314e-17,
+          "directional_completion_difference_slope": 7.750652365112168e-07
+        },
+        {
+          "radius": 8,
+          "separation": 24,
+          "shear_response": 2.9636706955858356e-07,
+          "rescaled_shear": 0.0012139195169119583,
+          "largest_local_control": 7.997720030210454e-18,
+          "directional_completion_difference_slope": 2.4965456659492853e-07
+        }
+      ]
+    },
+    {
+      "length": 160,
+      "shear_uniform": 0.6275751593356738,
+      "shear_at_first_k": 0.6274553865219121,
+      "max_energy_shear": 7.50267903359969e-20,
+      "slabs": [
+        {
+          "radius": 6,
+          "separation": 18,
+          "shear_response": 9.107302241307632e-07,
+          "rescaled_shear": 0.001180306370473469,
+          "largest_local_control": 1.0560267083770383e-17,
+          "directional_completion_difference_slope": 7.671836086715694e-07
+        },
+        {
+          "radius": 8,
+          "separation": 24,
+          "shear_response": 2.8766222832017084e-07,
+          "rescaled_shear": 0.0011782644871994197,
+          "largest_local_control": 2.888216025644082e-17,
+          "directional_completion_difference_slope": 2.423217551737767e-07
+        },
+        {
+          "radius": 10,
+          "separation": 30,
+          "shear_response": 1.207906723794695e-07,
+          "rescaled_shear": 0.001207906723794695,
+          "largest_local_control": 4.4944353455548615e-18,
+          "directional_completion_difference_slope": 1.0175200237632748e-07
+        }
+      ]
+    }
+  ]
+}
