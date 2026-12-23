@@ -1,0 +1,13 @@
+{
+  "initial_files": "Source code only",
+  "outputs": [
+    "composite/bubble.json",
+    "entropy/vacuum.json",
+    "matrix/brane.json",
+    "pulses.json"
+  ],
+  "figure_regenerated": true,
+  "tagged_matter_pulse_readouts": 1134,
+  "matrix_control_readouts": 360,
+  "source_packet_dependency": "QRT_interacting_vacuum_pulse_test/pulses/packets.py"
+}

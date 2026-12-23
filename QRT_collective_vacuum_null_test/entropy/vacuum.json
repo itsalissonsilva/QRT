@@ -1,0 +1,144 @@
+{
+  "matter_mass": 1.0,
+  "bath_mass": 2.0,
+  "bath_count": 1048576,
+  "pv_mass": 512.0,
+  "working_pv_order": 3,
+  "collar_proper_width": 1.0,
+  "species_cones": [
+    {
+      "mass": 2.0,
+      "pv_order": 3,
+      "proper_time_moment": 131027.63854992659,
+      "replica_q1_area_per_species": 868.9040148697098,
+      "euclidean_q_squared": [
+        0.4,
+        0.2,
+        0.1,
+        0.05
+      ],
+      "delta_bubble_over_q_squared": [
+        -69.14498222999542,
+        -69.14508333735324,
+        -69.1451339190295,
+        -69.14515921690077
+      ],
+      "pole_Mpl_squared": 138.29036903892157,
+      "ratio_eta_to_2pi_Mpl_squared": 0.9999999999999023
+    },
+    {
+      "mass": 2.0,
+      "pv_order": 4,
+      "proper_time_moment": 87338.9718527425,
+      "replica_q1_area_per_species": 579.1845456218293,
+      "euclidean_q_squared": [
+        0.4,
+        0.2,
+        0.1,
+        0.05
+      ],
+      "delta_bubble_over_q_squared": [
+        -46.08984644547751,
+        -46.08994403490144,
+        -46.08999285761032,
+        -46.090017275997795
+      ],
+      "pole_Mpl_squared": 92.18008339814793,
+      "ratio_eta_to_2pi_Mpl_squared": 0.9999999999999954
+    },
+    {
+      "mass": 1.0,
+      "pv_order": 3,
+      "proper_time_moment": 131059.52334884256,
+      "replica_q1_area_per_species": 869.115457509584,
+      "euclidean_q_squared": [
+        0.4,
+        0.2,
+        0.1,
+        0.05
+      ],
+      "delta_bubble_over_q_squared": [
+        -69.16177947865194,
+        -69.16189488844068,
+        -69.16195270220811,
+        -69.16198163682435
+      ],
+      "pole_Mpl_squared": 138.32402117985788,
+      "ratio_eta_to_2pi_Mpl_squared": 1.0000000000026499
+    },
+    {
+      "mass": 1.0,
+      "pv_order": 4,
+      "proper_time_moment": 87369.35668026857,
+      "replica_q1_area_per_species": 579.3860412674868,
+      "euclidean_q_squared": [
+        0.4,
+        0.2,
+        0.1,
+        0.05
+      ],
+      "delta_bubble_over_q_squared": [
+        -46.10585213772633,
+        -46.105964029460424,
+        -46.10602008420007,
+        -46.106048139302324
+      ],
+      "pole_Mpl_squared": 92.21215242578573,
+      "ratio_eta_to_2pi_Mpl_squared": 1.0000000000041174
+    }
+  ],
+  "species_split_vacuum": [
+    {
+      "mass": 2.0,
+      "collar_width": 1,
+      "interval_cells": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "raw": [
+        0.00012538003128952037,
+        0.00012515985542981497,
+        0.00012510484432632813,
+        0.00012509109173641032
+      ],
+      "extrapolated": [
+        0.00012508646347657984,
+        0.0001250865072918325,
+        0.00012508650753977104
+      ],
+      "eta_physical_gaussian": 0.00012508650753977104,
+      "tail_join_7_change_at_128": -2.0967541288288705e-11
+    },
+    {
+      "mass": 1.0,
+      "collar_width": 1,
+      "interval_cells": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "raw": [
+        0.0007138684841048028,
+        0.0007134385033506225,
+        0.0007133310398504699,
+        0.0007133041800596496
+      ],
+      "extrapolated": [
+        0.0007132951764325625,
+        0.0007132952186837523,
+        0.0007132952267960428
+      ],
+      "eta_physical_gaussian": 0.0007132952267960428,
+      "tail_join_7_change_at_128": -2.0967541179868487e-11
+    }
+  ],
+  "eta_cone_leading_N": 911111896.2960209,
+  "pole_Mpl_squared_leading_N": 145007962.00535622,
+  "eta_collar_leading_N": 131.16270973002295,
+  "eta_collar_over_eta_cone_leading_N": 1.439589475927643e-07,
+  "eta_cone_gaussian_with_light": 911112765.4114784,
+  "eta_collar_gaussian_with_light": 131.16342302524976
+}
