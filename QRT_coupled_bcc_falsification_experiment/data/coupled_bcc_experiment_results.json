@@ -1,0 +1,305 @@
+{
+  "all_passed": true,
+  "num_experiments": 4,
+  "num_passed": 4,
+  "runtime_seconds": 428.51,
+  "main_lattice_connectivity": {
+    "L": 32,
+    "num_sites": 8192,
+    "num_undirected_edges": 32768,
+    "num_connected_components": 1,
+    "component_sizes": [
+      8192
+    ],
+    "min_degree": 8,
+    "max_degree": 8
+  },
+  "experiments": [
+    {
+      "name": "E1: Single-Component Connected BCC Area Law & Peschel First Law (L=10)",
+      "connectivity": {
+        "L": 10,
+        "num_sites": 250,
+        "num_undirected_edges": 1000,
+        "num_connected_components": 1,
+        "component_sizes": [
+          250
+        ],
+        "min_degree": 8,
+        "max_degree": 8
+      },
+      "hermiticity_error": 0.0,
+      "boundary_condition": "antiperiodic_x (lifts k=0 zero modes for unique ground state)",
+      "spectral_gap_around_zero": 1.239937862712919,
+      "num_occupied_dirac_sea_modes": 500,
+      "area_fit_R2": 0.9938757181720772,
+      "area_fit_slope_per_cut_link": 0.2458679278744146,
+      "volume_fit_R2": 0.9138035656482967,
+      "peschel_dS_over_eps": 0.07623352757946122,
+      "peschel_dK_over_eps": 0.07623383954799254,
+      "peschel_first_law_rel_error": 4.0922578891903594e-06,
+      "samples": [
+        {
+          "label": "box_2x2x2",
+          "n_sites": 2,
+          "n_cut_links": 14,
+          "S_ent": 3.4208968082292985
+        },
+        {
+          "label": "box_3x3x3",
+          "n_sites": 9,
+          "n_cut_links": 56,
+          "S_ent": 13.364033109798047
+        },
+        {
+          "label": "box_4x4x4",
+          "n_sites": 16,
+          "n_cut_links": 74,
+          "S_ent": 18.83742310486386
+        },
+        {
+          "label": "box_5x5x5",
+          "n_sites": 35,
+          "n_cut_links": 152,
+          "S_ent": 37.20524646127168
+        },
+        {
+          "label": "sheet_1x6x6",
+          "n_sites": 9,
+          "n_cut_links": 72,
+          "S_ent": 16.570007500389675
+        },
+        {
+          "label": "sheet_1x8x8",
+          "n_sites": 16,
+          "n_cut_links": 128,
+          "S_ent": 29.36813545207534
+        },
+        {
+          "label": "slab_2x4x4",
+          "n_sites": 8,
+          "n_cut_links": 46,
+          "S_ent": 11.555147944567416
+        },
+        {
+          "label": "slab_2x6x6",
+          "n_sites": 18,
+          "n_cut_links": 94,
+          "S_ent": 23.748119152529313
+        },
+        {
+          "label": "slab_2x8x8",
+          "n_sites": 32,
+          "n_cut_links": 158,
+          "S_ent": 39.93854411272942
+        },
+        {
+          "label": "slab_3x5x6",
+          "n_sites": 24,
+          "n_cut_links": 112,
+          "S_ent": 27.87310013483509
+        },
+        {
+          "label": "rod_2x2x8",
+          "n_sites": 8,
+          "n_cut_links": 50,
+          "S_ent": 12.44195627047477
+        },
+        {
+          "label": "rod_3x3x8",
+          "n_sites": 20,
+          "n_cut_links": 104,
+          "S_ent": 25.479281249135706
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "E2: Live Coupled Matter-Link Dynamics ([H, J_e] != 0) on L=32 Connected BCC",
+      "bond_hamiltonian_identity_error": 1.734723475976807e-17,
+      "inhomogeneous_hermiticity_error": 1.411962612463446e-17,
+      "initial_packet_bond_sum": 2.0530561330625314,
+      "initial_packet_negative_bond_count": 10352,
+      "initial_packet_total_bonds": 32768,
+      "ehrenfest_unitary_closed_gamma0": {
+        "M_L": 0.2,
+        "K_L": 10.0,
+        "gamma_L": 0.0,
+        "dt": 0.012,
+        "n_steps": 140,
+        "duration": 1.68,
+        "E_initial": 82.12224532250121,
+        "E_final": 82.12224413639176,
+        "energy_drop_E0_minus_Efinal": 1.1861094577625408e-06,
+        "bath_dissipation_integral": 0.0,
+        "energy_balance_error": 1.1861094577625408e-06,
+        "wavefunction_norm_error": 4.4049763836540023e-10,
+        "mean_sum_delta_J": -8.632151063267214,
+        "final_sum_delta_J": -1.7383439631077082,
+        "final_min_delta_J_single_link": -0.02785437663700996,
+        "peak_negative_delta_J_single_link": -0.14204632850962928,
+        "oscillation_turning_points": 3
+      },
+      "ehrenfest_overdamped_bath": {
+        "M_L": 0.2,
+        "K_L": 10.0,
+        "gamma_L": 12.0,
+        "dt": 0.012,
+        "n_steps": 140,
+        "duration": 1.68,
+        "E_initial": 82.12224532250121,
+        "E_final": 81.12851506292625,
+        "energy_drop_E0_minus_Efinal": 0.99373025957496,
+        "bath_dissipation_integral": 0.9935108487442926,
+        "energy_balance_error": 0.00021941083066734368,
+        "wavefunction_norm_error": 5.596015872910698e-10,
+        "mean_sum_delta_J": -3.7821656737871163,
+        "final_sum_delta_J": -6.18038881613389,
+        "final_min_delta_J_single_link": -0.038728796231534246,
+        "peak_negative_delta_J_single_link": -0.03977754235951336,
+        "oscillation_turning_points": 0
+      },
+      "overdamped_pole_and_hysteresis_spectroscopy": [
+        {
+          "omega": 0.5,
+          "chi_measured_real": 0.08005739041515343,
+          "chi_measured_imag": 0.04008209862674603,
+          "chi_exact_2nd_rel_err": 3.68221515719965e-05,
+          "chi_onsager_1st_rel_err": 0.0011199243425934128,
+          "hysteresis_loop_area": -2.1816420795691207,
+          "bath_dissipation_per_cycle": 2.1815523642414876,
+          "hysteresis_vs_dissipation_err": 8.971532763313306e-05
+        },
+        {
+          "omega": 1.0,
+          "chi_measured_real": 0.049995238572470034,
+          "chi_measured_imag": 0.050250645482622036,
+          "chi_exact_2nd_rel_err": 5.830838003772821e-05,
+          "chi_onsager_1st_rel_err": 0.0035453019378031865,
+          "hysteresis_loop_area": -2.7351093497209087,
+          "bath_dissipation_per_cycle": 2.7349968716752313,
+          "hysteresis_vs_dissipation_err": 0.00011247804567737774
+        },
+        {
+          "omega": 2.0,
+          "chi_measured_real": 0.01975459451471742,
+          "chi_measured_imag": 0.04031885132642048,
+          "chi_exact_2nd_rel_err": 4.313174833947179e-05,
+          "chi_onsager_1st_rel_err": 0.00899694449707445,
+          "hysteresis_loop_area": -2.19452839746834,
+          "bath_dissipation_per_cycle": 2.1943555496583382,
+          "hysteresis_vs_dissipation_err": 0.00017284781000181937
+        }
+      ],
+      "unitary_closed_cycle_control_gamma0": {
+        "omega": 2.0,
+        "chi_measured_real": 0.1250010544411149,
+        "chi_measured_imag": 9.321347815394177e-08,
+        "chi_exact_2nd_rel_err": 8.468425373502956e-06,
+        "chi_onsager_1st_rel_err": 0.25001054441288656,
+        "hysteresis_loop_area": -5.072765797012949e-06,
+        "bath_dissipation_per_cycle": 0.0,
+        "hysteresis_vs_dissipation_err": 5.072765797012949e-06
+      },
+      "honest_verdict": "E2(a) genuinely evolves matter and links together via semiclassical Ehrenfest dynamics ([H, J_e] = -i hbar Pi_e / M_L != 0): positive total matter energy guarantees negative aggregate link shift (sum delta J_e < 0) even though individual edges can locally strengthen. E2(b) holds a fixed spatial bond profile and drives damped oscillators; its measured pole and hysteresis-dissipation identity verify the prescribed oscillator/bath dynamics rather than an emergent collective damping rate from unitary matter-link coupling. Purely unitary closed links (gamma_L = 0) conserve energy, oscillate inertially, and show zero steady-state hysteresis.",
+      "passed": true
+    },
+    {
+      "name": "E3: Direct Propagated Fermion Travel-Time Delay (Live Co-Evolving Quench & Static Well)",
+      "flat_probe": {
+        "x_start": 7.0,
+        "x_target": 25.0,
+        "x_final_reached": 25.0258908082825,
+        "t_arrival": 7.490463564267247,
+        "mean_velocity": 2.403055544635153,
+        "norm_error": 7.651196232139057e-08
+      },
+      "e2_quench_frozen_snapshot": {
+        "snapshot_sum_delta_J": -6.18038881613389,
+        "snapshot_min_delta_J": -0.038728796231534246,
+        "probe": {
+          "x_start": 7.0,
+          "x_target": 25.0,
+          "x_final_reached": 25.023818467049715,
+          "t_arrival": 7.511304098242708,
+          "mean_velocity": 2.396388132416467,
+          "norm_error": 7.671338464465549e-08
+        },
+        "delay_dt": 0.02084053397546093,
+        "fractional_delay_percent": 0.2782275595716037
+      },
+      "e2_quench_live_coevolving": {
+        "probe": {
+          "dt": 0.012,
+          "x_start": 7.0,
+          "x_target": 25.0,
+          "t_arrival": 7.494914086534263,
+          "probe_norm_error": 5.980423378737498e-09,
+          "source_norm_error": 3.053454489254648e-09,
+          "final_sum_delta_J": -8.060027309801928
+        },
+        "delay_dt": 0.0044505222670157,
+        "fractional_delay_percent": 0.05941584561263494
+      },
+      "static_6packet_15pct_well_benchmark": {
+        "peak_negative_delta_J_over_J0": -0.1499514805009027,
+        "max_delta_J_over_J0": 1.6670963497514545e-05,
+        "min_tube_averaged_J_over_J0": 0.9059261540116352,
+        "probe": {
+          "x_start": 7.0,
+          "x_target": 25.0,
+          "x_final_reached": 25.01963104960283,
+          "t_arrival": 7.753080043197423,
+          "mean_velocity": 2.3216579604119083,
+          "norm_error": 7.891290498829306e-08
+        },
+        "delay_dt": 0.2626164789301759,
+        "eikonal_predicted_delay_dt": 0.25657982957829173,
+        "measured_over_eikonal_ratio": 1.0235273729887726,
+        "fractional_delay_percent": 3.506011032254001
+      },
+      "honest_verdict": "Establishes a reproducible semiclassical matter-induced fermion propagation delay on the connected BCC graph under ALL THREE preparations: live co-evolving E2(a) source+links (+0.059%), frozen E2(a) final snapshot (+0.278%), and static fixed-source 15%-well benchmark (+3.51%). Delay amplitude depends directly on source preparation; interpreting this as gravitational Shapiro delay remains open without an independently derived spacetime metric and field equation.",
+      "passed": true
+    },
+    {
+      "name": "E4: Direction-Dependent Anisotropy & Metric-Coincidence Falsification Test (L=32)",
+      "dirac_wavepacket_axial_200": {
+        "k1_magnitude": 0.19634954084936207,
+        "measured_wavepacket_speed": 3.979163654208243,
+        "analytic_crest_speed_E_over_k": 3.979163659034363,
+        "ir_continuum_speed_4J": 4.0,
+        "travel_distance_measured": 5.968745481312362,
+        "norm_error": 4.626077299008102e-12
+      },
+      "dirac_wavepacket_diagonal_111": {
+        "k1_magnitude": 0.3400873807939158,
+        "measured_wavepacket_speed": 3.8375166764466346,
+        "analytic_crest_speed_E_over_k": 3.837516712673194,
+        "ir_continuum_speed_4J": 4.0,
+        "travel_distance_measured": 5.75627501466995,
+        "norm_error": 1.0051781629272227e-10
+      },
+      "dirac_wavepacket_isotropy_ratio_v_axial_over_v_diag": 1.0369111041604038,
+      "ir_limit_k0p05_dirac_isotropy_ratio": 1.0016696379527938,
+      "bfs_shortest_path_diagonal_888": {
+        "hops": 8,
+        "euclidean_distance": 13.856406460551018,
+        "calibrated_graph_cost": 3.4641016151377544,
+        "dirac_wavepacket_time": 3.6107742659717683,
+        "graph_cost_over_dirac_time": 0.9593791691116587
+      },
+      "bfs_shortest_path_axial_1400": {
+        "hops": 14,
+        "euclidean_distance": 14.0,
+        "calibrated_graph_cost": 6.06217782649107,
+        "dirac_wavepacket_time": 3.518327270906293,
+        "graph_cost_over_dirac_time": 1.723028405180028
+      },
+      "graph_shortest_path_anisotropy_ratio": 1.7320508075688772,
+      "exact_sqrt3": 1.7320508075688772,
+      "naive_additive_shortest_path_metric_falsified": true,
+      "honest_verdict": "FALSIFIED (naive additive shortest-path link cost on fixed BCC): On the exact same connected graph, additive shortest-path hop cost exhibits an exact sqrt(3) = 1.7321 axial excess persisting at arbitrarily large distances, whereas the infrared Dirac cone approaches isotropy (analytic matched-|k|=0.05 group-speed ratio 1.0017; finite-L=32 two-mode interference crests measure [E(k_1)-E(0)]/|k_1| at distinct |k_1| = 0.19635 vs 0.34009 to 8 digits). Common-metric coincidence on a fixed crystal requires a coherent/continuum channel protocol or a statistically isotropic graph.",
+      "passed": true
+    }
+  ]
+}
