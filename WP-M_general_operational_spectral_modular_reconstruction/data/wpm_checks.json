@@ -1,0 +1,90 @@
+{
+  "checks": {
+    "C1_gauge_restriction_commutant": {
+      "pass": true,
+      "omega_invariance_error": 7.901512135990542e-17,
+      "dim_H0": 9,
+      "dim_commutant_on_H0": 9,
+      "dim_FprimeG_on_H0": 9,
+      "omega_cyclic_rank": 9,
+      "dim_full_commutant_of_FG": 75,
+      "dim_FprimeG_full": 9
+    },
+    "C2_fermion_relative_commutants": {
+      "pass": true,
+      "dim_MG": 6,
+      "dim_NGprime_cap_MG": 4,
+      "dim_Nprime_cap_M_G": 2,
+      "dim_twisted_cap_M_G": 2,
+      "parity_n1_in_ordinary_after_fixed_points": true,
+      "parity_n1_in_fixed_points_of_commutant": false,
+      "parities_coincide_on_even_sector": true
+    },
+    "C3_split_transporter_not_neutral_generated": {
+      "pass": true,
+      "dim_generated_by_separately_neutral": 4,
+      "dim_neutral_part_of_join": 6,
+      "transporter_residual": 1.0,
+      "product_gauge_moves_transporter": 0.8699310682224605
+    },
+    "C4_chiral_to_diamond_generator": {
+      "pass": true,
+      "zeta_t": "(ell**2 - t**2 - x**2)/(2*ell)",
+      "zeta_x": "-t*x/ell",
+      "lapse": "(ell**2 - x**2)/(2*ell)",
+      "central_slice_solution": "[0]"
+    },
+    "C5_curvature_adjoint_identity_flat": {
+      "pass": true,
+      "n=2": {
+        "DRstar_equals_(n-1)/l_delta": true,
+        "boundary_ok": true
+      },
+      "n=3": {
+        "DRstar_equals_(n-1)/l_delta": true,
+        "boundary_ok": true
+      }
+    },
+    "C6_spectral_metric_controls": {
+      "pass": true,
+      "snowflake_gram_min_eigenvalue": -1.0834517493547232e-16,
+      "snowflake_refined_segment_lengths": [
+        1.0,
+        2.0,
+        4.0,
+        8.0,
+        16.0
+      ],
+      "linear_refined_segment_lengths": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "inhomogeneous_unit_steps": [
+        1.252441295442369,
+        1.0203479326053357
+      ]
+    },
+    "C7_relay_closure_equals_causal_order": {
+      "pass": true,
+      "grid": 6,
+      "closure_equals_causal": true,
+      "direct_timelike_links": 0
+    },
+    "C8_finite_dim_no_proper_common_standard_inclusion": {
+      "pass": true,
+      "cyclic_rank_N": 2,
+      "cyclic_rank_M": 4,
+      "dim_H": 4
+    }
+  },
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.4.2",
+    "sympy": "1.14.0",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "all_pass": true
+}
