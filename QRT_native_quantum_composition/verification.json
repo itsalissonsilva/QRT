@@ -1,0 +1,30 @@
+{
+  "numerical_entries": 2244,
+  "records": [
+    {
+      "file": "planar_ports.json",
+      "numbers": 1467,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "file": "resource/exchange.json",
+      "numbers": 102,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "file": "regions/seam.json",
+      "numbers": 89,
+      "max_absolute_difference": 4.0338103413084525e-09
+    },
+    {
+      "file": "tensor/dirac.json",
+      "numbers": 562,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "file": "tensor/ball.json",
+      "numbers": 24,
+      "max_absolute_difference": 5.3290705182007514e-11
+    }
+  ]
+}

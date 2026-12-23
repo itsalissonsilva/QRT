@@ -1,0 +1,2090 @@
+{
+  "success": 0.25,
+  "reference_length": 4.0,
+  "eta_square": 0.017165817010439215,
+  "eta_triangle": 0.02973206721551081,
+  "ratio": 1.7320508075688772,
+  "source_bond_vectors": [
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      -1
+    ]
+  ],
+  "controls": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.55,
+      -0.14,
+      0.91,
+      0.23,
+      -0.3,
+      0.48
+    ]
+  ],
+  "singular_values": [
+    11.313708535224187,
+    11.31370853521726,
+    8.000000025625944,
+    8.000000025620935,
+    8.000000025610374,
+    5.656854267614287
+  ],
+  "pure_shear_gram": [
+    [
+      1.1102230246251564e-11,
+      -7.850299928088334e-12,
+      -8.000000025615089
+    ],
+    [
+      -9.476346269835219e-12,
+      0.0,
+      9.476346269835219e-12
+    ],
+    [
+      -8.000000025622471,
+      1.6258839764163447e-12,
+      -1.1102230246251564e-11
+    ]
+  ],
+  "regions": [
+    {
+      "family": "square",
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "size": 1,
+      "reference_area": 15.999999999999998,
+      "edges": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundary": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -4.000000006387783,
+          "completion_density": -0.1373265361134801,
+          "boundary_density": -0.06866326804175688,
+          "interior_completion_density": -0.06866326807172324,
+          "own_prediction": -0.06866326815140837,
+          "square_calibration_prediction": -0.06866326815140837
+        },
+        {
+          "area_slope_density": -4.000000006387783,
+          "completion_density": -0.1373265361134801,
+          "boundary_density": -0.06866326804175688,
+          "interior_completion_density": -0.06866326807172324,
+          "own_prediction": -0.06866326815140837,
+          "square_calibration_prediction": -0.06866326815140837
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.614531393253857e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.650412865377189e-10,
+          "square_calibration_prediction": 1.650412865377189e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -1.639999996888575,
+          "completion_density": -0.05630387979876917,
+          "boundary_density": -0.02815193989712032,
+          "interior_completion_density": -0.02815193990164885,
+          "own_prediction": -0.02815193984371016,
+          "square_calibration_prediction": -0.02815193984371016
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "size": 4,
+      "reference_area": 255.99999999999997,
+      "edges": [
+        20,
+        20,
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundary": [
+        8,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -4.000000006387783,
+          "completion_density": -0.08582908507040467,
+          "boundary_density": -0.01716581701043922,
+          "interior_completion_density": -0.06866326805996545,
+          "own_prediction": -0.06866326815140837,
+          "square_calibration_prediction": -0.06866326815140837
+        },
+        {
+          "area_slope_density": -4.000000006387783,
+          "completion_density": -0.08582908507040467,
+          "boundary_density": -0.01716581701043922,
+          "interior_completion_density": -0.06866326805996545,
+          "own_prediction": -0.06866326815140837,
+          "square_calibration_prediction": -0.06866326815140837
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.614531393253857e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.650412865377189e-10,
+          "square_calibration_prediction": 1.650412865377189e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -1.639999996888575,
+          "completion_density": -0.035189924874057255,
+          "boundary_density": -0.00703798497428008,
+          "interior_completion_density": -0.028151939899777174,
+          "own_prediction": -0.02815193984371016,
+          "square_calibration_prediction": -0.02815193984371016
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "size": 12,
+      "reference_area": 2303.9999999999995,
+      "edges": [
+        156,
+        156,
+        0,
+        0,
+        0,
+        0
+      ],
+      "boundary": [
+        24,
+        24,
+        0,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -4.000000006391484,
+          "completion_density": -0.07438520706121783,
+          "boundary_density": -0.00572193900347974,
+          "interior_completion_density": -0.06866326805773809,
+          "own_prediction": -0.0686632681514719,
+          "square_calibration_prediction": -0.0686632681514719
+        },
+        {
+          "area_slope_density": -4.000000006391484,
+          "completion_density": -0.07438520706121783,
+          "boundary_density": -0.00572193900347974,
+          "interior_completion_density": -0.06866326805773809,
+          "own_prediction": -0.0686632681514719,
+          "square_calibration_prediction": -0.0686632681514719
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.62193288008469e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6516833910626217e-10,
+          "square_calibration_prediction": 1.6516833910626217e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -1.639999996891659,
+          "completion_density": -0.03049793489109634,
+          "boundary_density": -0.0023459949914266935,
+          "interior_completion_density": -0.028151939899669645,
+          "own_prediction": -0.0281519398437631,
+          "square_calibration_prediction": -0.0281519398437631
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size": 1,
+      "reference_area": 15.999999999999998,
+      "edges": [
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "boundary": [
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.1373265361134801,
+          "boundary_density": -0.06866326804175688,
+          "interior_completion_density": -0.06866326807172324,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.1373265361134801,
+          "boundary_density": -0.06866326804175688,
+          "interior_completion_density": -0.06866326807172324,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -4.560000006637033,
+          "completion_density": -0.1565522511584594,
+          "boundary_density": -0.07827612556760284,
+          "interior_completion_density": -0.07827612559085655,
+          "own_prediction": -0.07827612568153292,
+          "square_calibration_prediction": -0.07827612568153292
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size": 4,
+      "reference_area": 255.99999999999997,
+      "edges": [
+        0,
+        0,
+        20,
+        20,
+        0,
+        0
+      ],
+      "boundary": [
+        0,
+        0,
+        8,
+        8,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.08582908507040467,
+          "boundary_density": -0.01716581701043922,
+          "interior_completion_density": -0.06866326805996545,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.08582908507040467,
+          "boundary_density": -0.01716581701043922,
+          "interior_completion_density": -0.06866326805996545,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -4.560000006637033,
+          "completion_density": -0.09784515697316977,
+          "boundary_density": -0.01956903139190071,
+          "interior_completion_density": -0.07827612558126906,
+          "own_prediction": -0.07827612568153292,
+          "square_calibration_prediction": -0.07827612568153292
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "size": 12,
+      "reference_area": 2303.9999999999995,
+      "edges": [
+        0,
+        0,
+        156,
+        156,
+        0,
+        0
+      ],
+      "boundary": [
+        0,
+        0,
+        24,
+        24,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": -4.000000006411221,
+          "completion_density": -0.07438520706121783,
+          "boundary_density": -0.00572193900347974,
+          "interior_completion_density": -0.06866326805773809,
+          "own_prediction": -0.0686632681518107,
+          "square_calibration_prediction": -0.0686632681518107
+        },
+        {
+          "area_slope_density": -4.000000006411221,
+          "completion_density": -0.07438520706121783,
+          "boundary_density": -0.00572193900347974,
+          "interior_completion_density": -0.06866326805773809,
+          "own_prediction": -0.0686632681518107,
+          "square_calibration_prediction": -0.0686632681518107
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -4.560000006629632,
+          "completion_density": -0.08479913604395349,
+          "boundary_density": -0.006523010463966903,
+          "interior_completion_density": -0.07827612557998659,
+          "own_prediction": -0.07827612568140586,
+          "square_calibration_prediction": -0.07827612568140586
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "size": 1,
+      "reference_area": 15.999999999999998,
+      "edges": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "boundary": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "responses": [
+        {
+          "area_slope_density": 9.614531393253857e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.650412865377189e-10,
+          "square_calibration_prediction": 1.650412865377189e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.1373265361134801,
+          "boundary_density": -0.06866326804175688,
+          "interior_completion_density": -0.06866326807172324,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.1373265361134801,
+          "boundary_density": -0.06866326804175688,
+          "interior_completion_density": -0.06866326807172324,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -0.719999996778853,
+          "completion_density": -0.024718776497900666,
+          "boundary_density": -0.012359388247516236,
+          "interior_completion_density": -0.012359388250384431,
+          "own_prediction": -0.012359388192222613,
+          "square_calibration_prediction": -0.012359388192222613
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "size": 4,
+      "reference_area": 255.99999999999997,
+      "edges": [
+        0,
+        0,
+        0,
+        0,
+        20,
+        20
+      ],
+      "boundary": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        8
+      ],
+      "responses": [
+        {
+          "area_slope_density": 9.614531393253857e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.650412865377189e-10,
+          "square_calibration_prediction": 1.650412865377189e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.08582908507040467,
+          "boundary_density": -0.01716581701043922,
+          "interior_completion_density": -0.06866326805996545,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": -4.000000006409987,
+          "completion_density": -0.08582908507040467,
+          "boundary_density": -0.01716581701043922,
+          "interior_completion_density": -0.06866326805996545,
+          "own_prediction": -0.06866326815178952,
+          "square_calibration_prediction": -0.06866326815178952
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -0.719999996778853,
+          "completion_density": -0.015449235311187916,
+          "boundary_density": -0.003089847061879059,
+          "interior_completion_density": -0.012359388249308857,
+          "own_prediction": -0.012359388192222613,
+          "square_calibration_prediction": -0.012359388192222613
+        }
+      ]
+    },
+    {
+      "family": "square",
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "size": 12,
+      "reference_area": 2303.9999999999995,
+      "edges": [
+        0,
+        0,
+        0,
+        0,
+        156,
+        156
+      ],
+      "boundary": [
+        0,
+        0,
+        0,
+        0,
+        24,
+        24
+      ],
+      "responses": [
+        {
+          "area_slope_density": 9.62193288008469e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6516833910626217e-10,
+          "square_calibration_prediction": 1.6516833910626217e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": 9.592326932761354e-09,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 1.6466012883208908e-10,
+          "square_calibration_prediction": 1.6466012883208908e-10
+        },
+        {
+          "area_slope_density": -4.000000006411221,
+          "completion_density": -0.07438520706121783,
+          "boundary_density": -0.00572193900347974,
+          "interior_completion_density": -0.06866326805773809,
+          "own_prediction": -0.0686632681518107,
+          "square_calibration_prediction": -0.0686632681518107
+        },
+        {
+          "area_slope_density": -4.000000006411221,
+          "completion_density": -0.07438520706121783,
+          "boundary_density": -0.00572193900347974,
+          "interior_completion_density": -0.06866326805773809,
+          "own_prediction": -0.0686632681518107,
+          "square_calibration_prediction": -0.0686632681518107
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -0.719999996778853,
+          "completion_density": -0.013389337269773292,
+          "boundary_density": -0.0010299490206263531,
+          "interior_completion_density": -0.012359388249146938,
+          "own_prediction": -0.012359388192222613,
+          "square_calibration_prediction": -0.012359388192222613
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        0.5773502691896258,
+        -0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "size": 1,
+      "reference_area": 13.856406460551018,
+      "edges": [
+        2,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "boundary": [
+        2,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661926277,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243375391,
+          "square_calibration_prediction": -0.045775511946465244
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661932687,
+          "completion_density": -0.07928551259119537,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259119537,
+          "own_prediction": -0.0792855124339445,
+          "square_calibration_prediction": -0.04577551194657528
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -5.173333339454016,
+          "completion_density": -0.2695707427882707,
+          "boundary_density": -0.11575684835905543,
+          "interior_completion_density": -0.15381389442921528,
+          "own_prediction": -0.15381389457688982,
+          "square_calibration_prediction": -0.08880449343907207
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        0.5773502691896258,
+        -0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "size": 4,
+      "reference_area": 221.70250336881628,
+      "edges": [
+        20,
+        0,
+        20,
+        0,
+        0,
+        16
+      ],
+      "boundary": [
+        8,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661926277,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243375391,
+          "square_calibration_prediction": -0.045775511946465244
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661932687,
+          "completion_density": -0.07928551259199661,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259199661,
+          "own_prediction": -0.0792855124339445,
+          "square_calibration_prediction": -0.04577551194657528
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -5.173333339454016,
+          "completion_density": -0.18275310650676876,
+          "boundary_density": -0.02893921208976386,
+          "interior_completion_density": -0.1538138944170049,
+          "own_prediction": -0.15381389457688982,
+          "square_calibration_prediction": -0.08880449343907207
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        0.5773502691896258,
+        -0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "size": 12,
+      "reference_area": 1995.3225303193465,
+      "edges": [
+        156,
+        0,
+        156,
+        0,
+        0,
+        144
+      ],
+      "boundary": [
+        24,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619248534,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243371158,
+          "square_calibration_prediction": -0.045775511946440806
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661930551,
+          "completion_density": -0.07928551259315395,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259315395,
+          "own_prediction": -0.07928551243388099,
+          "square_calibration_prediction": -0.045775511946538616
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": -5.173333339459003,
+          "completion_density": -0.1634602984434116,
+          "boundary_density": -0.009646404029921287,
+          "interior_completion_density": -0.1538138944134903,
+          "own_prediction": -0.15381389457703806,
+          "square_calibration_prediction": -0.08880449343915765
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        -0.5773502691896258,
+        0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "size": 1,
+      "reference_area": 13.856406460551018,
+      "edges": [
+        2,
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      "boundary": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.07928551259119537,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259119537,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 2.6666666619070476,
+          "completion_density": 0.15857102518559568,
+          "boundary_density": 0.0792855125746955,
+          "interior_completion_density": 0.07928551261090018,
+          "own_prediction": 0.07928551243318219,
+          "square_calibration_prediction": 0.045775511946135154
+        },
+        {
+          "area_slope_density": -1.280000000251386,
+          "completion_density": -0.09989974585090058,
+          "boundary_density": -0.0618426998082625,
+          "interior_completion_density": -0.038057046042638085,
+          "own_prediction": -0.03805704604332807,
+          "square_calibration_prediction": -0.02197224577767744
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        -0.5773502691896258,
+        0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "size": 4,
+      "reference_area": 221.70250336881628,
+      "edges": [
+        20,
+        0,
+        0,
+        20,
+        16,
+        0
+      ],
+      "boundary": [
+        8,
+        0,
+        0,
+        8,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.07928551259199661,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259199661,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 2.6666666619070476,
+          "completion_density": 0.09910689073939483,
+          "boundary_density": 0.019821378143673875,
+          "interior_completion_density": 0.07928551259572095,
+          "own_prediction": 0.07928551243318219,
+          "square_calibration_prediction": 0.045775511946135154
+        },
+        {
+          "area_slope_density": -1.280000000251386,
+          "completion_density": -0.053517720992526815,
+          "boundary_density": -0.015460674952065625,
+          "interior_completion_density": -0.03805704604046119,
+          "own_prediction": -0.03805704604332807,
+          "square_calibration_prediction": -0.02197224577767744
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        -0.5773502691896258,
+        0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "size": 12,
+      "reference_area": 1995.3225303193465,
+      "edges": [
+        156,
+        0,
+        0,
+        156,
+        144,
+        0
+      ],
+      "boundary": [
+        24,
+        0,
+        0,
+        24,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.07928551259315395,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259315395,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": 2.6666666619020623,
+          "completion_density": 0.08589263864175253,
+          "boundary_density": 0.006607126047891292,
+          "interior_completion_density": 0.07928551259386124,
+          "own_prediction": 0.07928551243303396,
+          "square_calibration_prediction": 0.04577551194604958
+        },
+        {
+          "area_slope_density": -1.2800000002520984,
+          "completion_density": -0.04321060435635336,
+          "boundary_density": -0.005153558317355209,
+          "interior_completion_density": -0.038057046038998156,
+          "own_prediction": -0.038057046043349245,
+          "square_calibration_prediction": -0.02197224577768967
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        -0.5773502691896258,
+        -0.5773502691896258,
+        0.5773502691896258
+      ],
+      "size": 1,
+      "reference_area": 13.856406460551018,
+      "edges": [
+        0,
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      "boundary": [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -2.5639502485114186e-11,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": -7.623154112596715e-13,
+          "square_calibration_prediction": -4.401230078981716e-13
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.07928551259119537,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259119537,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -1.2533333270754614,
+          "completion_density": -0.09831403561987673,
+          "boundary_density": -0.06104984468251554,
+          "interior_completion_density": -0.037264190937361184,
+          "own_prediction": -0.037264190724047415,
+          "square_calibration_prediction": -0.021514490545662332
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        -0.5773502691896258,
+        -0.5773502691896258,
+        0.5773502691896258
+      ],
+      "size": 4,
+      "reference_area": 221.70250336881628,
+      "edges": [
+        0,
+        20,
+        20,
+        0,
+        16,
+        0
+      ],
+      "boundary": [
+        0,
+        8,
+        8,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -2.5639502485114186e-11,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": -7.623154112596715e-13,
+          "square_calibration_prediction": -4.401230078981716e-13
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.07928551259199661,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259199661,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": -1.2533333270754614,
+          "completion_density": -0.05252665209693505,
+          "boundary_density": -0.015262461170628886,
+          "interior_completion_density": -0.037264190926306166,
+          "own_prediction": -0.037264190724047415,
+          "square_calibration_prediction": -0.021514490545662332
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        -0.5773502691896258,
+        -0.5773502691896258,
+        0.5773502691896258
+      ],
+      "size": 12,
+      "reference_area": 1995.3225303193465,
+      "edges": [
+        0,
+        156,
+        156,
+        0,
+        144,
+        0
+      ],
+      "boundary": [
+        0,
+        24,
+        24,
+        0,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": -2.848833609457132e-11,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": -8.470171236218572e-13,
+          "square_calibration_prediction": -4.890255643313018e-13
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.07928551259315395,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259315395,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": -1.2533333270726128,
+          "completion_density": -0.042351677981972154,
+          "boundary_density": -0.005087487056876295,
+          "interior_completion_density": -0.03726419092509586,
+          "own_prediction": -0.03726419072396272,
+          "square_calibration_prediction": -0.021514490545613434
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "size": 1,
+      "reference_area": 13.856406460551018,
+      "edges": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        1
+      ],
+      "boundary": [
+        0,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661926277,
+          "completion_density": -0.15857102518559568,
+          "boundary_density": -0.0792855125746955,
+          "interior_completion_density": -0.07928551261090018,
+          "own_prediction": -0.07928551243375391,
+          "square_calibration_prediction": -0.045775511946465244
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661932687,
+          "completion_density": -0.07928551259119537,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259119537,
+          "own_prediction": -0.0792855124339445,
+          "square_calibration_prediction": -0.04577551194657528
+        },
+        {
+          "area_slope_density": 2.6666666619070476,
+          "completion_density": 0.15857102518559568,
+          "boundary_density": 0.0792855125746955,
+          "interior_completion_density": 0.07928551261090018,
+          "own_prediction": 0.07928551243318219,
+          "square_calibration_prediction": 0.045775511946135154
+        },
+        {
+          "area_slope_density": -1.520000000075377,
+          "completion_density": -0.05232843830323423,
+          "boundary_density": -0.007135696131722595,
+          "interior_completion_density": -0.04519274217151163,
+          "own_prediction": -0.04519274216981755,
+          "square_calibration_prediction": -0.026092041857161515
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "size": 4,
+      "reference_area": 221.70250336881628,
+      "edges": [
+        0,
+        20,
+        0,
+        20,
+        0,
+        16
+      ],
+      "boundary": [
+        0,
+        8,
+        0,
+        8,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619070476,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243318219,
+          "square_calibration_prediction": -0.045775511946135154
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661926277,
+          "completion_density": -0.09910689073939483,
+          "boundary_density": -0.019821378143673875,
+          "interior_completion_density": -0.07928551259572095,
+          "own_prediction": -0.07928551243375391,
+          "square_calibration_prediction": -0.045775511946465244
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661932687,
+          "completion_density": -0.07928551259199661,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259199661,
+          "own_prediction": -0.0792855124339445,
+          "square_calibration_prediction": -0.04577551194657528
+        },
+        {
+          "area_slope_density": 2.6666666619070476,
+          "completion_density": 0.09910689073939483,
+          "boundary_density": 0.019821378143673875,
+          "interior_completion_density": 0.07928551259572095,
+          "own_prediction": 0.07928551243318219,
+          "square_calibration_prediction": 0.045775511946135154
+        },
+        {
+          "area_slope_density": -1.520000000075377,
+          "completion_density": -0.04697666620342068,
+          "boundary_density": -0.0017839240329306488,
+          "interior_completion_density": -0.04519274217049003,
+          "own_prediction": -0.04519274216981755,
+          "square_calibration_prediction": -0.026092041857161515
+        }
+      ]
+    },
+    {
+      "family": "triangle",
+      "normal": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "size": 12,
+      "reference_area": 1995.3225303193465,
+      "edges": [
+        0,
+        156,
+        0,
+        156,
+        0,
+        144
+      ],
+      "boundary": [
+        0,
+        24,
+        0,
+        24,
+        0,
+        0
+      ],
+      "responses": [
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619020623,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243303396,
+          "square_calibration_prediction": -0.04577551194604958
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.6666666619248534,
+          "completion_density": -0.08589263864175253,
+          "boundary_density": -0.006607126047891292,
+          "interior_completion_density": -0.07928551259386124,
+          "own_prediction": -0.07928551243371158,
+          "square_calibration_prediction": -0.045775511946440806
+        },
+        {
+          "area_slope_density": 0.0,
+          "completion_density": 0.0,
+          "boundary_density": -0.0,
+          "interior_completion_density": 0.0,
+          "own_prediction": 0.0,
+          "square_calibration_prediction": 0.0
+        },
+        {
+          "area_slope_density": -2.666666661930551,
+          "completion_density": -0.07928551259315395,
+          "boundary_density": -0.0,
+          "interior_completion_density": -0.07928551259315395,
+          "own_prediction": -0.07928551243388099,
+          "square_calibration_prediction": -0.045775511946538616
+        },
+        {
+          "area_slope_density": 2.6666666619020623,
+          "completion_density": 0.08589263864175253,
+          "boundary_density": 0.006607126047891292,
+          "interior_completion_density": 0.07928551259386124,
+          "own_prediction": 0.07928551243303396,
+          "square_calibration_prediction": 0.04577551194604958
+        },
+        {
+          "area_slope_density": -1.5200000000789384,
+          "completion_density": -0.04578738351368297,
+          "boundary_density": -0.0005946413443102163,
+          "interior_completion_density": -0.04519274216937275,
+          "own_prediction": -0.04519274216992344,
+          "square_calibration_prediction": -0.02609204185722265
+        }
+      ]
+    }
+  ],
+  "path_records": [
+    {
+      "overlap": 0.0,
+      "completion_slope": 0.0,
+      "analytic": 0.0,
+      "port_price_slope": 0.0
+    },
+    {
+      "overlap": 0.2,
+      "completion_slope": 0.16695566623647906,
+      "analytic": 0.16695566623263677,
+      "port_price_slope": 0.0
+    },
+    {
+      "overlap": 0.6,
+      "completion_slope": 0.5678457245639201,
+      "analytic": 0.5678457245324413,
+      "port_price_slope": 0.0
+    },
+    {
+      "overlap": 0.8,
+      "completion_slope": 0.8934181868591738,
+      "analytic": 0.8934181867101935,
+      "port_price_slope": 0.0
+    }
+  ]
+}

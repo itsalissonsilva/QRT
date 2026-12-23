@@ -1,0 +1,32 @@
+[
+  {
+    "period": 10,
+    "number_of_stations": 15,
+    "smallest_cut_eigenvalue": 0.0008250058704683872,
+    "largest_cut_eigenvalue": 0.9991749941295325,
+    "delta_modular": -0.46644596566290036,
+    "delta_entropy": -0.4664459617442773,
+    "finite_difference_step": 0.0002,
+    "area_variation": 0.0
+  },
+  {
+    "period": 14,
+    "number_of_stations": 15,
+    "smallest_cut_eigenvalue": 0.0008260992356803209,
+    "largest_cut_eigenvalue": 0.9991739007643196,
+    "delta_modular": -0.46641957365450304,
+    "delta_entropy": -0.46641956968684894,
+    "finite_difference_step": 0.0002,
+    "area_variation": 0.0
+  },
+  {
+    "period": 18,
+    "number_of_stations": 15,
+    "smallest_cut_eigenvalue": 0.0008263617583080036,
+    "largest_cut_eigenvalue": 0.9991736382416919,
+    "delta_modular": -0.466412802348008,
+    "delta_entropy": -0.4664127984055355,
+    "finite_difference_step": 0.0002,
+    "area_variation": 0.0
+  }
+]

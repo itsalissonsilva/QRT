@@ -1,0 +1,149 @@
+{
+  "correlated_seams": [
+    {
+      "patch_mutual_information": 0.21011710713813292,
+      "matter_mutual_information": 0.21011710713813292,
+      "joining_loss": 0.0,
+      "two_sequential_qubit_rates": [
+        0.0,
+        0.0
+      ],
+      "reversed_qubit_rates": [
+        0.0,
+        0.0
+      ],
+      "angle": 0.0,
+      "log_score_susceptibility": 0.3330145382328846,
+      "relative_tangent_bound": 1.1154498789268368,
+      "joining_derivative": 0.0,
+      "derivative_upper_bound": 0.0,
+      "frobenius_state_derivative": 0.16328598235145755,
+      "frobenius_matter_derivative": 0.0
+    },
+    {
+      "patch_mutual_information": 0.21017290770072972,
+      "matter_mutual_information": 0.21011710713813292,
+      "joining_loss": 5.580056259679722e-05,
+      "two_sequential_qubit_rates": [
+        4.0251597468446595e-05,
+        -3.2034265038149176e-16
+      ],
+      "reversed_qubit_rates": [
+        0.0,
+        4.025159746892711e-05
+      ],
+      "angle": 0.03,
+      "log_score_susceptibility": 0.33301453823128935,
+      "relative_tangent_bound": 1.1154498789352554,
+      "joining_derivative": 0.0037188428447798567,
+      "derivative_upper_bound": 0.008621461265056772,
+      "frobenius_state_derivative": 0.16328598235094272,
+      "frobenius_matter_derivative": 4.177785008233512e-12
+    },
+    {
+      "patch_mutual_information": 0.21256276236442462,
+      "matter_mutual_information": 0.21011710713813292,
+      "joining_loss": 0.0024456552262916986,
+      "two_sequential_qubit_rates": [
+        0.0017641673333477648,
+        3.2034265038149176e-16
+      ],
+      "reversed_qubit_rates": [
+        0.0,
+        0.001764167333347925
+      ],
+      "angle": 0.2,
+      "log_score_susceptibility": 0.33301453823125715,
+      "relative_tangent_bound": 1.1154498789271072,
+      "joining_derivative": 0.024107298801645523,
+      "derivative_upper_bound": 0.05707674643342561,
+      "frobenius_state_derivative": 0.16328598235099442,
+      "frobenius_matter_derivative": 4.857225732735059e-14
+    },
+    {
+      "patch_mutual_information": 0.22695416200052865,
+      "matter_mutual_information": 0.21011710713813292,
+      "joining_loss": 0.01683705486239573,
+      "two_sequential_qubit_rates": [
+        0.012145367776576382,
+        6.406853007629835e-16
+      ],
+      "reversed_qubit_rates": [
+        0.0,
+        0.012145367776576543
+      ],
+      "angle": 0.55,
+      "log_score_susceptibility": 0.3330145382260593,
+      "relative_tangent_bound": 1.1154498789313674,
+      "joining_derivative": 0.05457991878454748,
+      "derivative_upper_bound": 0.14975959468544964,
+      "frobenius_state_derivative": 0.1632859823498785,
+      "frobenius_matter_derivative": 6.734749727832106e-13
+    }
+  ],
+  "three_quantum_patches": {
+    "joining_loss": 0.4086629790996934,
+    "rates_qubits": [
+      [
+        0.015353922128345122,
+        0.056695605592319044,
+        0.22273849895035314
+      ],
+      [
+        0.014996567227832935,
+        0.05844899420545873,
+        0.22134246523772627
+      ],
+      [
+        0.013604925072649853,
+        0.059840636360642456,
+        0.22134246523772627
+      ]
+    ],
+    "susceptibility": 0.4613239538856009,
+    "seam_curvature": 0.2561583904590393,
+    "finite_difference_curvature": 0.25615838779765215
+  },
+  "same_channel_subdivision": [
+    {
+      "subdivisions": 1,
+      "error": 0.0,
+      "slope_singular_values": [
+        0.4954180204072148,
+        0.4954180203794592
+      ]
+    },
+    {
+      "subdivisions": 2,
+      "error": 7.850462293418876e-17,
+      "slope_singular_values": [
+        0.49541802040509747,
+        0.4954180203812214
+      ]
+    },
+    {
+      "subdivisions": 8,
+      "error": 1.5700924586837752e-16,
+      "slope_singular_values": [
+        0.4954180204439781,
+        0.49541802037894483
+      ]
+    },
+    {
+      "subdivisions": 64,
+      "error": 5.900916318210353e-16,
+      "slope_singular_values": [
+        0.49541802051579503,
+        0.4954180202964558
+      ]
+    },
+    {
+      "subdivisions": 512,
+      "error": 1.1778964011900896e-14,
+      "slope_singular_values": [
+        0.49541802108541116,
+        0.49541801933338137
+      ]
+    }
+  ]
+}

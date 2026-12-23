@@ -1,0 +1,150 @@
+{
+  "three_level": {
+    "reference": [
+      0.55,
+      0.3,
+      0.15
+    ],
+    "reference_outcomes": [
+      0.25000000000000006,
+      0.3,
+      0.44999999999999996
+    ],
+    "score": [
+      0.1295259635287582,
+      -0.510825623765991,
+      -1.897119984885881
+    ],
+    "nonflat_filter_completion": -0.13838246931594406,
+    "filter_resource_price_change": 0.0,
+    "modular_operator_error": 2.220446049250313e-16,
+    "transfers": [
+      {
+        "tangent": [
+          1.0,
+          -1.0,
+          0.0
+        ],
+        "completion": 0.6061358035703157,
+        "score_slope": 0.6061358035703157,
+        "yield_slope": -0.40721806118819426
+      },
+      {
+        "tangent": [
+          0.0,
+          1.0,
+          -1.0
+        ],
+        "completion": 0.6931471805599452,
+        "score_slope": 0.693147180559945,
+        "yield_slope": -0.2027325540540823
+      }
+    ],
+    "fixed_instrument_yield_null": [
+      0.26643830669800966,
+      -0.8016187131505677,
+      0.535180406452558
+    ],
+    "yield_null_slope": 0.0,
+    "yield_null_completion": -0.20946099269120377
+  },
+  "correlated_exchange": {
+    "theta": 0.53,
+    "data": [
+      {
+        "sites": 8,
+        "completion_density": -0.5048016462620066,
+        "yield_slope_density": 0.22254295561237097,
+        "signed_density_residual": -0.28225869064963566,
+        "fisher_density_bound": 5.08414257129743,
+        "total_pure_fisher": 88,
+        "signed_completion_join_density": -0.06315185009384416,
+        "conditional_mutual_information_slope_density": -0.07954353996495733,
+        "numerical_yield_slope_density": 0.22254295555662607
+      },
+      {
+        "sites": 16,
+        "completion_density": -0.715948403269374,
+        "yield_slope_density": 0.48824454023443165,
+        "signed_density_residual": -0.2277038630349424,
+        "fisher_density_bound": 4.651283017532509,
+        "total_pure_fisher": 184,
+        "signed_completion_join_density": -0.03444873007688376,
+        "conditional_mutual_information_slope_density": -0.03617659320874367,
+        "numerical_yield_slope_density": 0.48824454013107754
+      },
+      {
+        "sites": 32,
+        "completion_density": -0.8200956667623129,
+        "yield_slope_density": 0.6656639227230907,
+        "signed_density_residual": -0.15443174403922222,
+        "fisher_density_bound": 4.084783601439073,
+        "total_pure_fisher": 376,
+        "signed_completion_join_density": -0.01441412421076771,
+        "conditional_mutual_information_slope_density": -0.014963082215240453,
+        "numerical_yield_slope_density": 0.6656639224972283
+      },
+      {
+        "sites": 64,
+        "completion_density": -0.8718054357492988,
+        "yield_slope_density": 0.7898967172647885,
+        "signed_density_residual": -0.08190871848451031,
+        "fisher_density_bound": 3.469844315493471,
+        "total_pure_fisher": 760,
+        "signed_completion_join_density": -0.0029620668767481595,
+        "conditional_mutual_information_slope_density": -0.0031157378382862255,
+        "numerical_yield_slope_density": 0.7898967167019322
+      },
+      {
+        "sites": 128,
+        "completion_density": -0.8991172522770561,
+        "yield_slope_density": 0.8608292557858058,
+        "signed_density_residual": -0.038287996491250254,
+        "fisher_density_bound": 2.8712884339272375,
+        "total_pure_fisher": 1528,
+        "signed_completion_join_density": 0.0015623140870018037,
+        "conditional_mutual_information_slope_density": 0.0015236473319897303,
+        "numerical_yield_slope_density": 0.8608292546286034
+      },
+      {
+        "sites": 256,
+        "completion_density": -0.9168619524047485,
+        "yield_slope_density": 0.8968361612542772,
+        "signed_density_residual": -0.020025791150471317,
+        "fisher_density_bound": 2.3279065114350534,
+        "total_pure_fisher": 3064,
+        "signed_completion_join_density": -0.0002016316698270071,
+        "conditional_mutual_information_slope_density": -0.0002112569068708492,
+        "numerical_yield_slope_density": 0.8968361588923557
+      },
+      {
+        "sites": 512,
+        "completion_density": -0.9244305207292904,
+        "yield_slope_density": 0.9147987474078205,
+        "signed_density_residual": -0.009631773321469916,
+        "fisher_density_bound": 1.8572497562804329,
+        "total_pure_fisher": 6136,
+        "signed_completion_join_density": 0.0002357457191199952,
+        "conditional_mutual_information_slope_density": 0.00023334452050449705,
+        "numerical_yield_slope_density": 0.9147987427848836
+      }
+    ]
+  },
+  "explicit_six_cell_check": [
+    {
+      "sites": 3,
+      "entropy_error": 0.0,
+      "yield_error": 2.7755575615628914e-17
+    },
+    {
+      "sites": 4,
+      "entropy_error": 4.440892098500626e-16,
+      "yield_error": 5.551115123125783e-17
+    },
+    {
+      "sites": 6,
+      "entropy_error": 8.881784197001252e-16,
+      "yield_error": 4.440892098500626e-16
+    }
+  ]
+}
