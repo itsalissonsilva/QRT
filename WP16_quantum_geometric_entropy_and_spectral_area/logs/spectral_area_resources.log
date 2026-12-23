@@ -1,0 +1,1 @@
+{"passed": true, "checks": 254, "outputs": ["spectral_instrument.json", "spectral_geometry.json", "spectral_reliability.json", "spectral_counting.json", "spectral_stability.json", "spectral_validation.json"]}

@@ -1,0 +1,99 @@
+{
+  "reliable_rows": [
+    {
+      "target_bell_pairs": 200,
+      "eta": 0.5,
+      "slack": 0.02,
+      "attempts": 408,
+      "exact_failure_probability": 0.3279817114590459,
+      "hoeffding_failure_bound": 0.9245655083284784
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 0.5,
+      "slack": 0.1,
+      "attempts": 441,
+      "exact_failure_probability": 0.022688830809429773,
+      "hoeffding_failure_bound": 0.14868940310943365
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 0.5,
+      "slack": 0.25,
+      "attempts": 500,
+      "exact_failure_probability": 2.9257782599031468e-06,
+      "hoeffding_failure_bound": 4.5399929762484854e-05
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 0.75,
+      "slack": 0.02,
+      "attempts": 272,
+      "exact_failure_probability": 0.26204005441251643,
+      "hoeffding_failure_bound": 0.8890097654027757
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 0.75,
+      "slack": 0.1,
+      "attempts": 294,
+      "exact_failure_probability": 0.002884299085399167,
+      "hoeffding_failure_bound": 0.05733502775455596
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 0.75,
+      "slack": 0.25,
+      "attempts": 334,
+      "exact_failure_probability": 4.543571175834067e-10,
+      "hoeffding_failure_bound": 2.332959345698472e-07
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 1.0,
+      "slack": 0.02,
+      "attempts": 204,
+      "exact_failure_probability": 0.0,
+      "hoeffding_failure_bound": 0.8548213791906976
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 1.0,
+      "slack": 0.1,
+      "attempts": 221,
+      "exact_failure_probability": 0.0,
+      "hoeffding_failure_bound": 0.018482143555277594
+    },
+    {
+      "target_bell_pairs": 200,
+      "eta": 1.0,
+      "slack": 0.25,
+      "attempts": 250,
+      "exact_failure_probability": 0.0,
+      "hoeffding_failure_bound": 2.061153622438558e-09
+    }
+  ],
+  "asymptotic_cost": "1/eta attempted qubit uses per reliable Bell pair",
+  "exact_retry_expected_cost": [
+    {
+      "eta": 0.5,
+      "expected_attempts": 2.0
+    },
+    {
+      "eta": 0.75,
+      "expected_attempts": 1.3333333333333333
+    },
+    {
+      "eta": 1.0,
+      "expected_attempts": 1.0
+    }
+  ],
+  "free_nonzero_postselection": {
+    "one_copy_success_probabilities": [
+      0.5,
+      0.75,
+      1.0
+    ],
+    "branch_resource_identical": true
+  }
+}

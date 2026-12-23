@@ -1,0 +1,102 @@
+{
+  "description": "Finite diagnostics; theorem proofs are in WP16A.",
+  "named_check_count": 20,
+  "checks": {
+    "matched_sector_extension": true,
+    "extension_normalized": true,
+    "center_entropy_is_additional": true,
+    "untraced_coherence_not_shannon": true,
+    "dephased_entropy_is_shannon": true,
+    "ordinary_filter_0.2_0.5": true,
+    "invertible_filter_0.2_0.5": true,
+    "physical_filter_probability_0.2_0.5": true,
+    "ordinary_filter_0.5_0.8": true,
+    "invertible_filter_0.5_0.8": true,
+    "physical_filter_probability_0.5_0.8": true,
+    "ordinary_filter_0.35_0.61": true,
+    "invertible_filter_0.35_0.61": true,
+    "physical_filter_probability_0.35_0.61": true,
+    "same_full_ordinary_orbit_different_entropy": true,
+    "same_rank_not_same_entropy": true,
+    "count_bound_saturated_only_uniform": true,
+    "spectator_entropy_is_physical": true,
+    "C0_does_not_bound_C1": true,
+    "sector_weight_first_variation": true
+  },
+  "extension_entropy": 1.5999714209268676,
+  "extension_first_variation": {
+    "direct_matrix": 0.28768207249729727,
+    "formula": 0.28768207245178107
+  },
+  "filters": [
+    {
+      "source_p": 0.2,
+      "target_p": 0.5,
+      "success_probability": 0.39999999999999997,
+      "entropy_before": 0.5004024235381879,
+      "entropy_after": 0.6931471805599453
+    },
+    {
+      "source_p": 0.5,
+      "target_p": 0.8,
+      "success_probability": 0.6250000000000001,
+      "entropy_before": 0.6931471805599453,
+      "entropy_after": 0.5004024235381879
+    },
+    {
+      "source_p": 0.35,
+      "target_p": 0.61,
+      "success_probability": 0.5737704918032788,
+      "entropy_before": 0.6474466390346325,
+      "entropy_after": 0.6687480868518094
+    }
+  ],
+  "rank_entropy": [
+    {
+      "p": 0.1,
+      "rank": 2,
+      "support_entropy": 0.6931471805599453,
+      "entropy": 0.3250829733914482
+    },
+    {
+      "p": 0.25,
+      "rank": 2,
+      "support_entropy": 0.6931471805599453,
+      "entropy": 0.5623351446188083
+    },
+    {
+      "p": 0.5,
+      "rank": 2,
+      "support_entropy": 0.6931471805599453,
+      "entropy": 0.6931471805599453
+    },
+    {
+      "p": 0.8,
+      "rank": 2,
+      "support_entropy": 0.6931471805599453,
+      "entropy": 0.5004024235381879
+    }
+  ],
+  "C0_vs_C1": [
+    {
+      "N": 10,
+      "uniform_remainder_over_N_bound": 0.31622776601683794,
+      "derivative_remainder_over_N_at_zero": 3.1622776601683795
+    },
+    {
+      "N": 100,
+      "uniform_remainder_over_N_bound": 0.1,
+      "derivative_remainder_over_N_at_zero": 10.0
+    },
+    {
+      "N": 1000,
+      "uniform_remainder_over_N_bound": 0.03162277660168379,
+      "derivative_remainder_over_N_at_zero": 31.622776601683793
+    },
+    {
+      "N": 10000,
+      "uniform_remainder_over_N_bound": 0.01,
+      "derivative_remainder_over_N_at_zero": 100.0
+    }
+  ]
+}

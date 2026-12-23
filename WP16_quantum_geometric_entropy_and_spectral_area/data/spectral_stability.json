@@ -1,0 +1,46 @@
+{
+  "seed": 1603,
+  "rows": [
+    {
+      "relative_gram_norm": 0.03,
+      "area_ratio": 1.0196451932224089
+    },
+    {
+      "relative_gram_norm": 0.029999999999999992,
+      "area_ratio": 1.0265119119751196
+    },
+    {
+      "relative_gram_norm": 0.03,
+      "area_ratio": 1.0003405251175712
+    },
+    {
+      "relative_gram_norm": 0.029999999999999995,
+      "area_ratio": 0.9930309433657503
+    },
+    {
+      "relative_gram_norm": 0.029999999999999995,
+      "area_ratio": 1.0042919381973323
+    },
+    {
+      "relative_gram_norm": 0.030000000000000002,
+      "area_ratio": 0.9868505182333988
+    },
+    {
+      "relative_gram_norm": 0.030000000000000002,
+      "area_ratio": 1.0046732045757538
+    },
+    {
+      "relative_gram_norm": 0.03,
+      "area_ratio": 1.0014713277270406
+    },
+    {
+      "relative_gram_norm": 0.030000000000000002,
+      "area_ratio": 0.9834781649396034
+    },
+    {
+      "relative_gram_norm": 0.029999999999999992,
+      "area_ratio": 0.9940827932656456
+    }
+  ],
+  "scope": "Relative Gram error; degeneration requires separate eigenvalue control"
+}

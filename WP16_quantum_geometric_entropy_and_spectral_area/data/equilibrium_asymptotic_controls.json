@@ -1,0 +1,61 @@
+{
+  "bounded_mutual_information_uncontrolled_derivative": [
+    {
+      "N": 10,
+      "MI_at_zero": 0.04570054152531282,
+      "MI_over_N": 0.0045700541525312815,
+      "dMI_dx": 3.0951960420311178,
+      "dMI_dx_over_N": 0.30951960420311175
+    },
+    {
+      "N": 30,
+      "MI_at_zero": 0.04570054152531282,
+      "MI_over_N": 0.001523351384177094,
+      "dMI_dx": 27.856764378280058,
+      "dMI_dx_over_N": 0.9285588126093353
+    },
+    {
+      "N": 100,
+      "MI_at_zero": 0.04570054152531282,
+      "MI_over_N": 0.0004570054152531282,
+      "dMI_dx": 309.5196042031117,
+      "dMI_dx_over_N": 3.0951960420311173
+    },
+    {
+      "N": 300,
+      "MI_at_zero": 0.04570054152531282,
+      "MI_over_N": 0.0001523351384177094,
+      "dMI_dx": 2785.676437828006,
+      "dMI_dx_over_N": 9.285588126093353
+    }
+  ],
+  "count_probability_control": {
+    "dimensions": [
+      2,
+      4,
+      8
+    ],
+    "independent_example_areas": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "count_slope": 0.6931471805599453,
+    "microstate_uniform_probabilities": [
+      0.14285714285714285,
+      0.2857142857142857,
+      0.5714285714285714
+    ],
+    "microstate_uniform_modular_eigenvalues": [
+      2.639057329615259,
+      2.639057329615259,
+      2.6390573296152584
+    ],
+    "sector_uniform_modular_eigenvalues": [
+      1.791759469228055,
+      2.4849066497880004,
+      3.1780538303479453
+    ],
+    "scope": "Algebraic control, not a derived spectral-area law."
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "checks": [
+    {
+      "name": "constant_products_unequal_dimensions modular sum",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "constant_products_unequal_dimensions full stationarity",
+      "error": 3.76822190084106e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "affine_log_products modular sum",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "affine_log_products noncommuting constraints stationarity",
+      "error": 8.426000324584083e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "nonaffine_control modular sum",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "WP15_unequal_count_control modular sum",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "conditional block identity False",
+      "error": 2.275957200481571e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "MI decomposition False",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "conditional block identity True",
+      "error": 9.325873406851315e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "MI decomposition True",
+      "error": 1.1102230246251565e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "physical bare Gibbs reference",
+      "error": 2.0816681711721685e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "resonant bare energy conserved",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "reference stationary under exchange",
+      "error": 1.734723475976807e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "independent pair charge conserved 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "independent pair charge conserved 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "independent pair charge conserved 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "independent pair charge conserved 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "finite temperature full tangent compensation",
+      "error": 3.4994229736184934e-13,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "independent area gradient 0",
+      "error": 5.3548054879115625e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "independent area gradient 1",
+      "error": 2.322715353386684e-10,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "independent area gradient 2",
+      "error": 7.640010846188261e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path KG first law [ 1.  0. -1.]",
+      "error": 1.5762990912548958e-10,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path energy constraint [ 1.  0. -1.]",
+      "error": 1.2296386131538384e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 1.  0. -1.]",
+      "error": 1.301070362558221e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 1.  0. -1.]",
+      "error": 1.1438239244654369e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 1.  0. -1.]",
+      "error": 7.860379014346108e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 1.  0. -1.]",
+      "error": 9.35085342490538e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 1.,  0., -1.]), -0.02)",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 1.,  0., -1.]), -0.02)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 1.,  0., -1.]), -0.01)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 1.,  0., -1.]), -0.01)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 1.,  0., -1.]), 0.0)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 1.,  0., -1.]), 0.0)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 1.,  0., -1.]), 0.01)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 1.,  0., -1.]), 0.01)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 1.,  0., -1.]), 0.02)",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 1.,  0., -1.]), 0.02)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "entropy derivative [ 1.  0. -1.]",
+      "error": 2.4300568224333574e-09,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "path KG first law [ 0.  1. -1.]",
+      "error": 8.898592973594077e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path energy constraint [ 0.  1. -1.]",
+      "error": 5.285727411319385e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 0.  1. -1.]",
+      "error": 1.5937695607703972e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 0.  1. -1.]",
+      "error": 1.7645662708787313e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 0.  1. -1.]",
+      "error": 1.01099129068416e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "path pair constraint [ 0.  1. -1.]",
+      "error": 7.440104088374255e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 0.,  1., -1.]), -0.02)",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 0.,  1., -1.]), -0.02)",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 0.,  1., -1.]), -0.01)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 0.,  1., -1.]), -0.01)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 0.,  1., -1.]), 0.0)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 0.,  1., -1.]), 0.0)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 0.,  1., -1.]), 0.01)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 0.,  1., -1.]), 0.01)",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact perimeter (array([ 0.,  1., -1.]), 0.02)",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "exact energy (array([ 0.,  1., -1.]), 0.02)",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "entropy derivative [ 0.  1. -1.]",
+      "error": 1.72665115538706e-09,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "zero pair-union flux 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "zero pair-union flux 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "zero pair-union flux 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "interacting Gibbs admissible derivative",
+      "error": 7.448228700468462e-09,
+      "tolerance": 2e-06,
+      "passed": true
+    },
+    {
+      "name": "interacting global entropy first law",
+      "error": 7.91740841575314e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "correlation-operator expectation is MI",
+      "error": 1.6237011735142914e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "rational path ratio enclosure 1",
+      "error": 0,
+      "tolerance": 0,
+      "passed": true,
+      "arithmetic": "exact rational comparisons"
+    },
+    {
+      "name": "rational path ratio enclosure 2",
+      "error": 0,
+      "tolerance": 0,
+      "passed": true,
+      "arithmetic": "exact rational comparisons"
+    },
+    {
+      "name": "rational path ratios strictly separated",
+      "error": 0,
+      "tolerance": 0,
+      "passed": true,
+      "arithmetic": "exact rational comparisons"
+    },
+    {
+      "name": "bounded MI derivative control 10",
+      "error": 6.216760439770042e-11,
+      "tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "name": "bounded MI derivative control 30",
+      "error": 5.595062191332545e-10,
+      "tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "name": "bounded MI derivative control 100",
+      "error": 6.2166805037122685e-09,
+      "tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "name": "bounded MI derivative control 300",
+      "error": 5.5950749811017886e-08,
+      "tolerance": 2e-05,
+      "passed": true
+    },
+    {
+      "name": "exact count area law",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform microstates cancel modular area",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform sector weights retain modular area",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

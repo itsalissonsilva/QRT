@@ -1,0 +1,1023 @@
+{
+  "check_count": 254,
+  "passed": true,
+  "checks": [
+    {
+      "name": "controlled Stinespring isometry",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=0.7 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.0 phase=2.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=0.7 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.2 phase=2.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=0.7 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.5 phase=2.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=0.7 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=0.8 phase=2.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=0.7 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=0 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=0 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=1 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=1 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=2 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=2 coherent",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=3 diagonal",
+      "passed": true
+    },
+    {
+      "name": "channel p=1.0 phase=2.0 probe=3 coherent",
+      "passed": true
+    },
+    {
+      "name": "Heron-Gram agreement [0, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "positive Gram [0, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "V1 equals independently counted full service [0, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 1) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 1) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 1) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0, 0, 0] S=(0, 1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "Heron-Gram agreement [1, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "positive Gram [1, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "V1 equals independently counted full service [1, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 1) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 1) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 1) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [1, 0, 0] S=(0, 1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "Heron-Gram agreement [0.5, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "positive Gram [0.5, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "V1 equals independently counted full service [0.5, 0, 0]",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 1) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 1) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 1) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.5, 0, 0] S=(0, 1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "Heron-Gram agreement [0.2, 0.4, 0.7]",
+      "passed": true
+    },
+    {
+      "name": "positive Gram [0.2, 0.4, 0.7]",
+      "passed": true
+    },
+    {
+      "name": "V1 equals independently counted full service [0.2, 0.4, 0.7]",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 1) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 1) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 1) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.2, 0.4, 0.7] S=(0, 1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "area gradient [0.2, 0.4, 0.7] i=0",
+      "passed": true
+    },
+    {
+      "name": "area gradient [0.2, 0.4, 0.7] i=1",
+      "passed": true
+    },
+    {
+      "name": "area gradient [0.2, 0.4, 0.7] i=2",
+      "passed": true
+    },
+    {
+      "name": "Heron-Gram agreement [0.8, 0.1, 0.3]",
+      "passed": true
+    },
+    {
+      "name": "positive Gram [0.8, 0.1, 0.3]",
+      "passed": true
+    },
+    {
+      "name": "V1 equals independently counted full service [0.8, 0.1, 0.3]",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 1) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 1) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 1) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 1, 2) q=2",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 1, 2) q=3",
+      "passed": true
+    },
+    {
+      "name": "genuine generator/service agreement [0.8, 0.1, 0.3] S=(0, 1, 2) q=5",
+      "passed": true
+    },
+    {
+      "name": "area gradient [0.8, 0.1, 0.3] i=0",
+      "passed": true
+    },
+    {
+      "name": "area gradient [0.8, 0.1, 0.3] i=1",
+      "passed": true
+    },
+    {
+      "name": "area gradient [0.8, 0.1, 0.3] i=2",
+      "passed": true
+    },
+    {
+      "name": "three area prescriptions differ",
+      "passed": true
+    },
+    {
+      "name": "changed side ratios exclude mere scale",
+      "passed": true
+    },
+    {
+      "name": "overlap normalized restriction retains physical length",
+      "passed": true
+    },
+    {
+      "name": "rank geometric mean is not additive",
+      "passed": true
+    },
+    {
+      "name": "four-leaf completion is not Euclidean full-subset completion",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=0.5 slack=0.02",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=0.5 slack=0.1",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=0.5 slack=0.25",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=0.75 slack=0.02",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=0.75 slack=0.1",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=0.75 slack=0.25",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=1.0 slack=0.02",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=1.0 slack=0.1",
+      "passed": true
+    },
+    {
+      "name": "Hoeffding success bound eta=1.0 slack=0.25",
+      "passed": true
+    },
+    {
+      "name": "independent boundary count differs at fixed geometry N=1",
+      "passed": true
+    },
+    {
+      "name": "independent boundary count differs at fixed geometry N=4",
+      "passed": true
+    },
+    {
+      "name": "independent boundary count differs at fixed geometry N=10",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=2 eps=0.5",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=2 eps=0.5",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=2 eps=0.1",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=2 eps=0.1",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=2 eps=0.001",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=2 eps=0.001",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=8 eps=0.5",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=8 eps=0.5",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=8 eps=0.1",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=8 eps=0.1",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=8 eps=0.001",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=8 eps=0.001",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=128 eps=0.5",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=128 eps=0.5",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=128 eps=0.1",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=128 eps=0.1",
+      "passed": true
+    },
+    {
+      "name": "entropy capacity and exact deficit d=128 eps=0.001",
+      "passed": true
+    },
+    {
+      "name": "physical filter d=128 eps=0.001",
+      "passed": true
+    },
+    {
+      "name": "maximal mixed state saturates capacity",
+      "passed": true
+    },
+    {
+      "name": "iid typical rank upper N=50",
+      "passed": true
+    },
+    {
+      "name": "iid typical rank lower N=50",
+      "passed": true
+    },
+    {
+      "name": "iid typical rank upper N=200",
+      "passed": true
+    },
+    {
+      "name": "iid typical rank lower N=200",
+      "passed": true
+    },
+    {
+      "name": "iid typical rank upper N=1000",
+      "passed": true
+    },
+    {
+      "name": "iid typical rank lower N=1000",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 0",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 1",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 2",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 3",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 4",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 5",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 6",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 7",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 8",
+      "passed": true
+    },
+    {
+      "name": "area determinant stability 9",
+      "passed": true
+    }
+  ],
+  "scope": "Finite analytic controls; not a numerical proof of spectral extension"
+}

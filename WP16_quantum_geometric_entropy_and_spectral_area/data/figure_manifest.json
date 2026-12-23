@@ -1,0 +1,22 @@
+{
+  "figure": "figures/wp16_results",
+  "sources": [
+    {
+      "path": "data/spectral_geometry.json",
+      "sha256": "b554e72cb6da7b3c1219dd0c3106f0dc27ad30a9b7591770ddd52934ba72f9cb"
+    },
+    {
+      "path": "data/counting_statistics.json",
+      "sha256": "f5e81e86f49093c695211589d0014b8ba74a52a54e8ad49f068d6040d9641767"
+    },
+    {
+      "path": "data/equilibrium_thermal_spectral_hub.json",
+      "sha256": "758414fd882e96d28ffa2368987953788fb46a3feabe89773c2f61cd9f70cb3d"
+    }
+  ],
+  "scope": "Panel A and C use the same hub model. Panel B is its distinct disjoint-patch statistical realization. No connected boundary or gravity claim.",
+  "outputs": [
+    "figures/wp16_results.png",
+    "figures/wp16_results.pdf"
+  ]
+}

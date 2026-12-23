@@ -1,0 +1,105 @@
+{
+  "dimensions": {
+    "controller": 2,
+    "input_signal": 2,
+    "output": 3,
+    "environment": 3
+  },
+  "branch_transmissions": [
+    1.0,
+    0.5
+  ],
+  "rows": [
+    {
+      "p": 0.0,
+      "phase": 0.0,
+      "eta": 1.0,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.0,
+      "phase": 0.7,
+      "eta": 1.0,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.0,
+      "phase": 2.0,
+      "eta": 1.0,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.2,
+      "phase": 0.0,
+      "eta": 0.9,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.2,
+      "phase": 0.7,
+      "eta": 0.9,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.2,
+      "phase": 2.0,
+      "eta": 0.9,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.5,
+      "phase": 0.0,
+      "eta": 0.75,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.5,
+      "phase": 0.7,
+      "eta": 0.75,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.5,
+      "phase": 2.0,
+      "eta": 0.75,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.8,
+      "phase": 0.0,
+      "eta": 0.6,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.8,
+      "phase": 0.7,
+      "eta": 0.6,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 0.8,
+      "phase": 2.0,
+      "eta": 0.6,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 1.0,
+      "phase": 0.0,
+      "eta": 0.5,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 1.0,
+      "phase": 0.7,
+      "eta": 0.5,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    },
+    {
+      "p": 1.0,
+      "phase": 2.0,
+      "eta": 0.5,
+      "coherent_and_diagonal_reduced_channels_equal": true
+    }
+  ],
+  "scope": "Controller and environment discarded; fresh independent controller per attempt"
+}

@@ -1,0 +1,178 @@
+{
+  "boundary_counts": [
+    {
+      "d": 2,
+      "patches": 1,
+      "physical_count": 2,
+      "log_count": 0.6931471805599453,
+      "same_area": 2.886593180791943
+    },
+    {
+      "d": 2,
+      "patches": 4,
+      "physical_count": 16,
+      "log_count": 2.772588722239781,
+      "same_area": 2.886593180791943
+    },
+    {
+      "d": 2,
+      "patches": 10,
+      "physical_count": 1024,
+      "log_count": 6.931471805599453,
+      "same_area": 2.886593180791943
+    },
+    {
+      "d": 5,
+      "patches": 1,
+      "physical_count": 5,
+      "log_count": 1.6094379124341003,
+      "same_area": 2.886593180791943
+    },
+    {
+      "d": 5,
+      "patches": 4,
+      "physical_count": 625,
+      "log_count": 6.437751649736401,
+      "same_area": 2.886593180791943
+    },
+    {
+      "d": 5,
+      "patches": 10,
+      "physical_count": 9765625,
+      "log_count": 16.094379124341003,
+      "same_area": 2.886593180791943
+    }
+  ],
+  "equal_rank_controls": [
+    {
+      "d": 2,
+      "epsilon": 0.5,
+      "entropy": 0.6931471805599453,
+      "log_rank": 0.6931471805599453,
+      "deficit": 0.0,
+      "exact_filter_success": 1.0,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 2,
+      "epsilon": 0.1,
+      "entropy": 0.3250829733914482,
+      "log_rank": 0.6931471805599453,
+      "deficit": 0.3680642071684971,
+      "exact_filter_success": 0.2,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 2,
+      "epsilon": 0.001,
+      "entropy": 0.007907255112232087,
+      "log_rank": 0.6931471805599453,
+      "deficit": 0.6852399254477132,
+      "exact_filter_success": 0.002,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 8,
+      "epsilon": 0.5,
+      "entropy": 1.6661022550876021,
+      "log_rank": 2.0794415416798357,
+      "deficit": 0.41333928659223385,
+      "exact_filter_success": 0.5714285714285713,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 8,
+      "epsilon": 0.1,
+      "entropy": 0.5196739882969796,
+      "log_rank": 2.0794415416798357,
+      "deficit": 1.5597675533828566,
+      "exact_filter_success": 0.11428571428571431,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 8,
+      "epsilon": 0.001,
+      "entropy": 0.009853165261287402,
+      "log_rank": 2.0794415416798357,
+      "deficit": 2.0695883764185483,
+      "exact_filter_success": 0.0011428571428571432,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 128,
+      "epsilon": 0.5,
+      "entropy": 3.115240723789241,
+      "log_rank": 4.852030263919617,
+      "deficit": 1.736789540130376,
+      "exact_filter_success": 0.5039370078740157,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 128,
+      "epsilon": 0.1,
+      "entropy": 0.8095016820373075,
+      "log_rank": 4.852030263919617,
+      "deficit": 4.042528581882313,
+      "exact_filter_success": 0.10078740157480316,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    },
+    {
+      "d": 128,
+      "epsilon": 0.001,
+      "entropy": 0.01275144219869068,
+      "log_rank": 4.852030263919617,
+      "deficit": 4.83927882172093,
+      "exact_filter_success": 0.0010078740157480318,
+      "ordinary_bipartite_tensor_class": "full Schmidt rank d"
+    }
+  ],
+  "iid_typical_subspaces": [
+    {
+      "n": 50,
+      "p": 0.2,
+      "delta": 0.15,
+      "entropy": 0.5004024235381879,
+      "typical_mass": 0.9507005621577428,
+      "log_typical_rank": 28.943594021345298,
+      "per_copy_log_typical_rank": 0.578871880426906
+    },
+    {
+      "n": 200,
+      "p": 0.2,
+      "delta": 0.15,
+      "entropy": 0.5004024235381879,
+      "typical_mass": 0.9998300810851116,
+      "log_typical_rank": 120.77354570213603,
+      "per_copy_log_typical_rank": 0.6038677285106802
+    },
+    {
+      "n": 1000,
+      "p": 0.2,
+      "delta": 0.15,
+      "entropy": 0.5004024235381879,
+      "typical_mass": 1.0000000000006413,
+      "log_typical_rank": 614.4756928901695,
+      "per_copy_log_typical_rank": 0.6144756928901696
+    }
+  ],
+  "fixed_count_variable_area": [
+    {
+      "d": 2,
+      "area": 1.7320508075688772,
+      "p": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "d": 2,
+      "area": 2.8284271247461903,
+      "p": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

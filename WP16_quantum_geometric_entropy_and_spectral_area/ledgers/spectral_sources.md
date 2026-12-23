@@ -1,0 +1,20 @@
+# WP16 B/C — Primary-source verification
+
+28 November 2026. Sources were opened through the web tool during WP16. Scopes below describe what was actually inspected, distinguishing theorem passages from abstracts. No secondary search result is used as mathematical authority. Exact URLs are provided instead of internal search identifiers.
+
+| Primary source | Inspected scope | What is imported | What is not imported |
+|---|---|---|---|
+| [Wigderson–Zuiddam, *Asymptotic spectra: theory, applications and extensions*](https://www.math.ias.edu/~avi/PUBLICATIONS/Wigderson_Zuiddam_Final_2025.pdf) | PDF title/contents, theorem 4.16 statement at PDF p.55 and nearby order-embedding definition; proof opening recovered by find | Surjectivity of spectral restriction along an order-embedding semiring homomorphism | No finite feasibility algorithm; no physical selection or counting principle |
+| [Vrana–Zuiddam, *The asymptotic spectrum of tensors is connected*, v1](https://arxiv.org/html/2611.34664v1) | HTML contents, §1.3–1.4 theorem 1.8/1.9 passages and §6.1–6.2 noncrossing definition/caveats | Complex noncrossing upper quantum functional is a genuine point; singleton special case | No arbitrary crossing-cut theorem or equality to weighted rank means on sums |
+| [Bennett–DiVincenzo–Smolin, *Capacities of Quantum Erasure Channels*](https://arxiv.org/pdf/quant-ph/9701015) | PDF pp.1–2, channel definition, equation (2), heralded Bell-pair argument and converse paragraph | Two-way assisted qubit erasure capacity 1−ε | No unassisted-capacity substitution; no universally free memory or classical channel |
+| [Jensen–Vrana, *The asymptotic spectrum of LOCC transformations*, v3](https://arxiv.org/html/1807.05130) | Introduction equations (1)–(4), semiring definitions, theorem 2.16 statement, theorem 3.1 scalar parameter, theorem 4.1, §5 scope and theorem 5.4 | Probability-retaining unnormalized-pure-state spectrum; bipartite α∈[0,1] functions and exact conversion rates | No full multipartite classification; no replacement of exact output by approximate output |
+| [Bennett–Bernstein–Popescu–Schumacher, *Concentrating Partial Entanglement by Local Operations*](https://arxiv.org/abs/quant-ph/9511030) | Primary arXiv abstract and publication metadata; primary journal abstract also returned by search | Singlet concentration yield approaches entropy of entanglement | No claim of fresh full-paper proof audit |
+| [Tomamichel–Colbeck–Renner, *A Fully Quantum Asymptotic Equipartition Property*](https://arxiv.org/abs/0811.1221) | Primary abstract and version/journal metadata | Existence of quantum conditional AEP with quantum side information | No finite smooth-entropy constant copied or asserted from unread proofs |
+
+## Original derivations and inherited mathematics
+
+The controlled channel formula, hub cut/teleportation cost application, genuine triangle calibration, explicit area derivatives, three averaging prescriptions, four-leaf mismatch, local-spectator underdetermination theorem, elementary iid typical-rank bounds, exact entropy-capacity deficit and geometric stability bounds are derived in B/C. Established ingredients are credited where used; no historical priority is claimed for these elementary consequences or their combination.
+
+The polynomial extension criterion, normalized subregion restriction and positive graded-coefficient obstruction were already proved in WP-S2 and retained through WP12–15. They are not advertised as new WP16 mathematical theorems. The present report rereads the operative sources and applies them to an actual variable channel. The full Euclidean geometric-spectrum theorem is not needed as an additional existence assumption for the three-party construction, because the explicit singleton completion already supplies all its nontrivial generators.
+
+The numerical channel and counting calculations use standard NumPy/SciPy APIs locally; no changing external API behavior is part of a scientific claim. Program settings, comparisons and exact scope are saved in the data and reconstruction ledger.

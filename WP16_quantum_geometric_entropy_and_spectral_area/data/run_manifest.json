@@ -1,0 +1,168 @@
+{
+  "started_utc": "2026-11-28T17:23:02.223760+00:00",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8"
+  },
+  "prior_snapshot_sha256": "d1081bfbc5915248cde1e19e37667de2ae786c0519608be4fabac88b9d3bb484",
+  "programs": [
+    {
+      "program": "entropy_fiber_obstruction.py",
+      "returncode": 0,
+      "source_sha256": "b916c3852d1bc6d9ac1f7dd282072a595e0568e698bfe432b7394b139a32d46c",
+      "elapsed_seconds": 0.5619692999898689,
+      "log": "logs/entropy_fiber_obstruction.log",
+      "log_sha256": "260b6a753b2948542c3a67c7b78dd8f2f6c2806afb5f7f0105379497737f2812",
+      "outputs": [
+        {
+          "path": "data/entropy_controls.json",
+          "sha256": "8a523f7783955a9d66e80a67c500b03e85e2bceffac8a5c11aa650c2d44d6ac6",
+          "size_bytes": 2938
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "spectral_area_resources.py",
+      "returncode": 0,
+      "source_sha256": "9466cca1ff5e4adecf77cc6f06ac3be87a686979e88777f3350aa4229d21f04b",
+      "elapsed_seconds": 3.2962070999928983,
+      "log": "logs/spectral_area_resources.log",
+      "log_sha256": "7d7a42c60982fead12206697bf5a6e00c10535734206d6e8474b5ea3987466c1",
+      "outputs": [
+        {
+          "path": "data/spectral_instrument.json",
+          "sha256": "12ceaa705107b26e60072deacabf089f85f405e562dad988ce01bf945aeda311",
+          "size_bytes": 2265
+        },
+        {
+          "path": "data/spectral_geometry.json",
+          "sha256": "b554e72cb6da7b3c1219dd0c3106f0dc27ad30a9b7591770ddd52934ba72f9cb",
+          "size_bytes": 19876
+        },
+        {
+          "path": "data/spectral_reliability.json",
+          "sha256": "6f032aa25ff2dd7f4324b17e66c5ef3d3b941e08ae308646ee13130c01f03810",
+          "size_bytes": 2504
+        },
+        {
+          "path": "data/spectral_counting.json",
+          "sha256": "d57374ffd0419eb5d3410573e3041c6ab36ce2752b2824104bd63432e79ce6bf",
+          "size_bytes": 4607
+        },
+        {
+          "path": "data/spectral_stability.json",
+          "sha256": "eb6de90f9f22161dfa87771b30bfbaaaa666d4ca9fc1133f39b5130cc02de8ef",
+          "size_bytes": 1138
+        },
+        {
+          "path": "data/spectral_validation.json",
+          "sha256": "1c0a1c28e91407e71d085a1db1a71d17df666befb021955354c65653db0f13b8",
+          "size_bytes": 25607
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "boundary_counting.py",
+      "returncode": 0,
+      "source_sha256": "e64d486b031b9071d34ca971aaa819fc45213045435d2ba8dfa7d8d7d2be8fcc",
+      "elapsed_seconds": 2.4120207999949344,
+      "log": "logs/boundary_counting.log",
+      "log_sha256": "5dca8278325782ee88ae0fdcfec596aa18a429ab7118de07f39b5ee7abb6c460",
+      "outputs": [
+        {
+          "path": "data/counting_statistics.json",
+          "sha256": "f5e81e86f49093c695211589d0014b8ba74a52a54e8ad49f068d6040d9641767",
+          "size_bytes": 9164
+        },
+        {
+          "path": "data/counting_replica.json",
+          "sha256": "3e2181a5a92a0e11c14d5d9a653513187a4e2a0b0768eced4faf5dc7733066d8",
+          "size_bytes": 1339
+        },
+        {
+          "path": "data/counting_validation.json",
+          "sha256": "fb85f7b0e696cc04ccf0033b7df63816757872f012ec03d4da175470f7ad5319",
+          "size_bytes": 2093
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "general_sector_equilibrium.py",
+      "returncode": 0,
+      "source_sha256": "63d14835576e40906d2f7c2bc82dfced5adf2b9ffd64a26280a90cba315d010e",
+      "elapsed_seconds": 1.8602667000086512,
+      "log": "logs/general_sector_equilibrium.log",
+      "log_sha256": "20d77e2a3842b0475792498581ecde1833232369656b7582b69536f98fd80e66",
+      "outputs": [
+        {
+          "path": "data/equilibrium_general_sectors.json",
+          "sha256": "3479c38124cfb919a157ec41d016a42fd0571d42fbc755f05a696371ca75736a",
+          "size_bytes": 2379
+        },
+        {
+          "path": "data/equilibrium_thermal_spectral_hub.json",
+          "sha256": "758414fd882e96d28ffa2368987953788fb46a3feabe89773c2f61cd9f70cb3d",
+          "size_bytes": 16021
+        },
+        {
+          "path": "data/equilibrium_asymptotic_controls.json",
+          "sha256": "edbbaf2f57ebaa3252deb1be9c1567e4ec541d662303e5ad649d81cc638388e3",
+          "size_bytes": 1536
+        },
+        {
+          "path": "data/equilibrium_validation.json",
+          "sha256": "32cee6fd08eeb35486ece73f4638dde7fbc812d57503f8c6178f7faad09c9624",
+          "size_bytes": 10978
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "make_figures.py",
+      "returncode": 0,
+      "source_sha256": "42c349e5098b71eb9a38fe623e0fd02f7c11480e3644957e4de5c5a4f62d1eaa",
+      "elapsed_seconds": 4.223305299994536,
+      "log": "logs/make_figures.log",
+      "log_sha256": "edec6ca45e6f4a37ae34db8514bf31256e4041617ec2fa8014b8f40b78deb963",
+      "outputs": [
+        {
+          "path": "data/figure_manifest.json",
+          "sha256": "616c5cd2f71bcc71f5912511bf8ef9d8a7b499fd5e5633b505a4916a33fa0695",
+          "size_bytes": 759
+        },
+        {
+          "path": "figures/wp16_results.png",
+          "sha256": "6f38b2913eeeec3ac3e52e6d535ac1cb98e378f45af0a76820ebe0dec5b1a9cc",
+          "size_bytes": 211188
+        },
+        {
+          "path": "figures/wp16_results.pdf",
+          "sha256": "0838ea366b0abc26b9d89ec639ad4a152200123f088c9f313b8d3bd449cc37f0",
+          "size_bytes": 20165
+        }
+      ],
+      "missing_outputs": []
+    }
+  ],
+  "execution_order": [
+    "entropy_fiber_obstruction.py",
+    "spectral_area_resources.py",
+    "boundary_counting.py",
+    "general_sector_equilibrium.py",
+    "make_figures.py"
+  ],
+  "audit_status": "completed",
+  "counting_policy": "Read only four declared named-check datasets; repeated cases are executions, not independent theorems.",
+  "all_programs_succeeded": true,
+  "programs_finished_utc": "2026-11-28T17:23:14.999405+00:00",
+  "audit_returncode": 0,
+  "package_complete": true,
+  "all_passed": true,
+  "finished_utc": "2026-11-28T17:23:16.539497+00:00"
+}

@@ -1,0 +1,62 @@
+{
+  "same_Z1_different_replicas": {
+    "m": 3,
+    "w": 0.7,
+    "powers": [
+      1,
+      2,
+      3
+    ],
+    "scalar_Z": [
+      2.0999999999999996,
+      4.409999999999998,
+      9.260999999999996
+    ],
+    "physical_degeneracy_Z": [
+      2.0999999999999996,
+      1.4699999999999998,
+      1.0289999999999997
+    ],
+    "scalar_entropy": 0.0,
+    "physical_degeneracy_entropy": 1.0986122886681098
+  },
+  "spectator": {
+    "base_entropy": 0.6108643020548935,
+    "scalar_entropy": 0.6108643020548935,
+    "physical_spectator_entropy": 1.709476590723003
+  },
+  "center_cancellation": {
+    "dimensions": [
+      2.0,
+      8.0
+    ],
+    "probabilities": [
+      0.2,
+      0.8
+    ],
+    "modular_block_values": [
+      2.3025850929940455,
+      2.3025850929940455
+    ]
+  },
+  "scalar_remainder_counterexample": [
+    {
+      "L": 10,
+      "uniform_remainder_bound": 1,
+      "relative_remainder_bound": 0.1,
+      "remainder_derivative_at_zero": 100
+    },
+    {
+      "L": 100,
+      "uniform_remainder_bound": 1,
+      "relative_remainder_bound": 0.01,
+      "remainder_derivative_at_zero": 10000
+    },
+    {
+      "L": 1000,
+      "uniform_remainder_bound": 1,
+      "relative_remainder_bound": 0.001,
+      "remainder_derivative_at_zero": 1000000
+    }
+  ]
+}

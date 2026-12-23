@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "integrity_and_scientific_checks_passed": true,
+  "errors": [],
+  "pending": [],
+  "named_scientific_checks": [
+    {
+      "file": "data/entropy_controls.json",
+      "case_executions": 20,
+      "distinct_case_names": 20,
+      "repeated_names": {},
+      "all_passed": true
+    },
+    {
+      "file": "data/spectral_validation.json",
+      "case_executions": 254,
+      "distinct_case_names": 254,
+      "repeated_names": {},
+      "all_passed": true
+    },
+    {
+      "file": "data/counting_validation.json",
+      "case_executions": 25,
+      "distinct_case_names": 25,
+      "repeated_names": {},
+      "all_passed": true
+    },
+    {
+      "file": "data/equilibrium_validation.json",
+      "case_executions": 71,
+      "distinct_case_names": 65,
+      "repeated_names": {
+        "path pair constraint [ 1.  0. -1.]": 4,
+        "path pair constraint [ 0.  1. -1.]": 4
+      },
+      "all_passed": true
+    }
+  ],
+  "file_manifest_entries": 59
+}

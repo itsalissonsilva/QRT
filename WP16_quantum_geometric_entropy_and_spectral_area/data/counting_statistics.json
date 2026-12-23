@@ -1,0 +1,277 @@
+{
+  "scope": "one disjoint ordered-patch realization plus analytic counting controls",
+  "ordered_lattice": [
+    {
+      "areas": [
+        1,
+        2
+      ],
+      "multiplicities": [
+        1,
+        1
+      ],
+      "eta": 0.48121182505960336,
+      "tilted_mean": 1.3819660112501053,
+      "rows": [
+        {
+          "n": 10,
+          "count": "89",
+          "entropy": 4.48863636973214,
+          "asymptotic_residual": 2.5250293552880887e-05,
+          "backward_slope": 0.48130318449966847
+        },
+        {
+          "n": 20,
+          "count": "10946",
+          "entropy": 9.300729371703863,
+          "asymptotic_residual": 1.6692424664732641e-09,
+          "backward_slope": 0.4812118310989746
+        },
+        {
+          "n": 50,
+          "count": "20365011074",
+          "entropy": 23.737084121822726,
+          "asymptotic_residual": 5.2735593669694936e-15,
+          "backward_slope": 0.4812118250596029
+        },
+        {
+          "n": 100,
+          "count": "573147844013817084101",
+          "entropy": 47.7976753748029,
+          "asymptotic_residual": 1.2378986724570495e-14,
+          "backward_slope": 0.4812118250596029
+        },
+        {
+          "n": 200,
+          "count": "453973694165307953197296969697410619233826",
+          "entropy": 95.91885788076324,
+          "asymptotic_residual": 1.9484414082171497e-14,
+          "backward_slope": 0.4812118250596029
+        }
+      ]
+    },
+    {
+      "areas": [
+        1,
+        2
+      ],
+      "multiplicities": [
+        2,
+        1
+      ],
+      "eta": 0.881373587019543,
+      "tilted_mean": 1.17157287525381,
+      "rows": [
+        {
+          "n": 10,
+          "count": "5741",
+          "entropy": 8.655388690167637,
+          "asymptotic_residual": 3.79258227600765e-09,
+          "backward_slope": 0.8813736129169101
+        },
+        {
+          "n": 20,
+          "count": "38613965",
+          "entropy": 17.469124556570485,
+          "asymptotic_residual": 2.7755575615628914e-17,
+          "backward_slope": 0.8813735870195423
+        },
+        {
+          "n": 50,
+          "count": "11749380235262596085",
+          "entropy": 43.910332167156774,
+          "asymptotic_residual": 2.7755575615628914e-17,
+          "backward_slope": 0.8813735870195387
+        },
+        {
+          "n": 100,
+          "count": "161733217200188571081311986634082331709",
+          "entropy": 87.97901151813393,
+          "asymptotic_residual": 7.13318293321663e-15,
+          "backward_slope": 0.8813735870195387
+        },
+        {
+          "n": 200,
+          "count": "30645573943232956180057972969833245887630954508753693529117371074705767728665",
+          "entropy": 176.11637022008824,
+          "asymptotic_residual": 2.1344037648418634e-14,
+          "backward_slope": 0.8813735870195671
+        }
+      ]
+    }
+  ],
+  "statistics": {
+    "fixed_composition": [
+      {
+        "N": 20,
+        "area_with_labels_1_2": 30.0,
+        "log_count": 12.126791314602455,
+        "minus_half_log_residual": -0.012494807174727285
+      },
+      {
+        "N": 80,
+        "area_with_labels_1_2": 120.0,
+        "log_count": 53.031844856178914,
+        "minus_half_log_residual": -0.0031249186350450486
+      },
+      {
+        "N": 320,
+        "area_with_labels_1_2": 480.0,
+        "log_count": 218.69636467991245,
+        "minus_half_log_residual": -0.0007812487284297731
+      },
+      {
+        "N": 1280,
+        "area_with_labels_1_2": 1920.0,
+        "log_count": 883.4250967731482,
+        "minus_half_log_residual": -0.00019531248028670234
+      }
+    ],
+    "finite_boson_modes": [
+      {
+        "area": 10,
+        "boson_two_modes": 11,
+        "ordered_two_colors": "1024"
+      },
+      {
+        "area": 20,
+        "boson_two_modes": 21,
+        "ordered_two_colors": "1048576"
+      },
+      {
+        "area": 80,
+        "boson_two_modes": 81,
+        "ordered_two_colors": "1208925819614629174706176"
+      },
+      {
+        "area": 320,
+        "boson_two_modes": 321,
+        "ordered_two_colors": "2135987035920910082395021706169552114602704522356652769947041607822219725780640550022962086936576"
+      }
+    ],
+    "spin_half_gauge_projection": [
+      {
+        "punctures": 8,
+        "unconstrained_log": 5.545177444479562,
+        "U1_zero_weight_log": 4.248495242049359,
+        "SU2_singlet_log": 2.6390573296152584,
+        "SU2_asymptotic_residual": -0.25431363025976816,
+        "forward_pair_slope": 0.549306144334055
+      },
+      {
+        "punctures": 32,
+        "unconstrained_log": 22.18070977791825,
+        "U1_zero_weight_log": 20.214239243953692,
+        "SU2_singlet_log": 17.381025899897477,
+        "SU2_asymptotic_residual": -0.06843585173639966,
+        "forward_pair_slope": 0.649641492065129
+      },
+      {
+        "punctures": 128,
+        "unconstrained_log": 88.722839111673,
+        "U1_zero_weight_log": 86.06907952193522,
+        "SU2_singlet_log": 81.89469225203959,
+        "SU2_asymptotic_residual": -0.017457291669202846,
+        "forward_pair_slope": 0.6816524214475947
+      },
+      {
+        "punctures": 512,
+        "unconstrained_log": 354.891356446692,
+        "U1_zero_weight_log": 351.54591450058797,
+        "SU2_singlet_log": 345.99683841569276,
+        "SU2_asymptotic_residual": -0.004386921355148843,
+        "forward_pair_slope": 0.6902317204045403
+      },
+      {
+        "punctures": 2048,
+        "unconstrained_log": 1419.565425786768,
+        "U1_zero_weight_log": 1415.527202870736,
+        "SU2_singlet_log": 1408.5947549791633,
+        "SU2_asymptotic_residual": -0.001098156280704643,
+        "forward_pair_slope": 0.6924156515341338
+      }
+    ]
+  },
+  "nonlattice_smoothing": {
+    "areas": [
+      1.7320508075688772,
+      2.8284271247461903
+    ],
+    "multiplicities": [
+      1,
+      2
+    ],
+    "eta": 0.4579677846207997,
+    "tilted_mean": 2.33244380705564,
+    "kernel": "(1-(y/4)^2)^3 for |y|<4, zero otherwise",
+    "predicted_scaled_count": 1.8835379937896466,
+    "rows": [
+      {
+        "A": 20,
+        "atom_count": 36,
+        "scaled_smoothed_count": 1.8837077024938342,
+        "relative_count_error": 9.010102517037488e-05,
+        "entropy_derivative": 0.4554001263118594,
+        "derivative_error": -0.0025676583089402905,
+        "shell_von_neumann_entropy": 10.308322772961509,
+        "shell_von_neumann_derivative": 0.442845929546849,
+        "mean_area": 20.788162913716473,
+        "mean_area_derivative": 0.9914001366455459,
+        "shell_entropy_per_mean_area_derivative": 0.44668737997680863
+      },
+      {
+        "A": 40,
+        "atom_count": 69,
+        "scaled_smoothed_count": 1.8835180261768918,
+        "relative_count_error": -1.0601120243203255e-05,
+        "entropy_derivative": 0.4570108712759488,
+        "derivative_error": -0.0009569133448508738,
+        "shell_von_neumann_entropy": 19.468368599068047,
+        "shell_von_neumann_derivative": 0.4534687101823487,
+        "mean_area": 40.787982917984095,
+        "mean_area_derivative": 0.9972602612405601,
+        "shell_entropy_per_mean_area_derivative": 0.4547145091475399
+      },
+      {
+        "A": 80,
+        "atom_count": 135,
+        "scaled_smoothed_count": 1.8834380456294328,
+        "relative_count_error": -5.306405315064211e-05,
+        "entropy_derivative": 0.45809735310876903,
+        "derivative_error": 0.00012956848796935594,
+        "shell_von_neumann_entropy": 37.78726261420687,
+        "shell_von_neumann_derivative": 0.46113825681981946,
+        "mean_area": 80.78790132887724,
+        "mean_area_derivative": 1.0006678154703077,
+        "shell_entropy_per_mean_area_derivative": 0.46083050707800305
+      },
+      {
+        "A": 160,
+        "atom_count": 263,
+        "scaled_smoothed_count": 1.883581681921643,
+        "relative_count_error": 2.3194717675201204e-05,
+        "entropy_derivative": 0.4579551401063718,
+        "derivative_error": -1.264451442789527e-05,
+        "shell_von_neumann_entropy": 74.42508982755038,
+        "shell_von_neumann_derivative": 0.4565730105843071,
+        "mean_area": 160.78812458663538,
+        "mean_area_derivative": 0.9998545401495323,
+        "shell_entropy_per_mean_area_derivative": 0.45663943328799084
+      },
+      {
+        "A": 320,
+        "atom_count": 526,
+        "scaled_smoothed_count": 1.883541967925124,
+        "relative_count_error": 2.109931145799493e-06,
+        "entropy_derivative": 0.4579925441654094,
+        "derivative_error": 2.475954460973151e-05,
+        "shell_von_neumann_entropy": 147.69981013418771,
+        "shell_von_neumann_derivative": 0.45814529289920325,
+        "mean_area": 320.7880618673389,
+        "mean_area_derivative": 1.0000587416514262,
+        "shell_entropy_per_mean_area_derivative": 0.4581183822688801
+      }
+    ],
+    "scope": "disjoint ordered physical patches; fixed resolution; no connected boundary or gravitational tangent theorem"
+  }
+}

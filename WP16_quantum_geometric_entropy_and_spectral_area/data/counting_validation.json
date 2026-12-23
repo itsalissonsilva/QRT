@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "assertion_count": 25,
+  "checks": [
+    {
+      "name": "ordered_recurrence_(1, 1)",
+      "passed": true
+    },
+    {
+      "name": "ordered_asymptotic_(1, 1)",
+      "passed": true
+    },
+    {
+      "name": "ordered_slope_(1, 1)",
+      "passed": true
+    },
+    {
+      "name": "ordered_recurrence_(2, 1)",
+      "passed": true
+    },
+    {
+      "name": "ordered_asymptotic_(2, 1)",
+      "passed": true
+    },
+    {
+      "name": "ordered_slope_(2, 1)",
+      "passed": true
+    },
+    {
+      "name": "arithmetic_span_zero_odd",
+      "passed": true
+    },
+    {
+      "name": "arithmetic_span_even_exact",
+      "passed": true
+    },
+    {
+      "name": "fixed_composition_log_correction",
+      "passed": true
+    },
+    {
+      "name": "boson_weak_composition",
+      "passed": true
+    },
+    {
+      "name": "SU2_multiplicity_4",
+      "passed": true
+    },
+    {
+      "name": "SU2_multiplicity_16",
+      "passed": true
+    },
+    {
+      "name": "SU2_multiplicity_64",
+      "passed": true
+    },
+    {
+      "name": "SU2_multiplicity_256",
+      "passed": true
+    },
+    {
+      "name": "SU2_multiplicity_1024",
+      "passed": true
+    },
+    {
+      "name": "SU2_three_halves_log",
+      "passed": true
+    },
+    {
+      "name": "nonlattice_smoothed_count_diagnostic",
+      "passed": true
+    },
+    {
+      "name": "nonlattice_smoothed_derivative_diagnostic",
+      "passed": true
+    },
+    {
+      "name": "physical_smooth_shell_entropy_derivative",
+      "passed": true
+    },
+    {
+      "name": "same_Z1",
+      "passed": true
+    },
+    {
+      "name": "different_Z2",
+      "passed": true
+    },
+    {
+      "name": "scalar_weight_entropy_invariance",
+      "passed": true
+    },
+    {
+      "name": "physical_spectator_entropy",
+      "passed": true
+    },
+    {
+      "name": "microstate_uniform_population_cancellation",
+      "passed": true
+    },
+    {
+      "name": "uniform_microstate_entropy",
+      "passed": true
+    }
+  ]
+}

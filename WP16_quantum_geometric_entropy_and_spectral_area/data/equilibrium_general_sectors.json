@@ -1,0 +1,115 @@
+{
+  "uniform_shells": [
+    {
+      "name": "constant_products_unequal_dimensions",
+      "g": [
+        1,
+        2,
+        3
+      ],
+      "m": [
+        6,
+        3,
+        2
+      ],
+      "dimension": 18,
+      "products": [
+        6,
+        6,
+        6
+      ],
+      "unconstrained_HS_residual": 3.76822190084106e-15,
+      "Q_and_offdiagonal_constraint_residual": 2.6645352591003757e-15,
+      "charge_commutator_norm": 2.8284271247461903
+    },
+    {
+      "name": "affine_log_products",
+      "g": [
+        1,
+        2,
+        4
+      ],
+      "m": [
+        2,
+        2,
+        2
+      ],
+      "dimension": 14,
+      "products": [
+        2,
+        4,
+        8
+      ],
+      "unconstrained_HS_residual": 1.889200765393605,
+      "Q_and_offdiagonal_constraint_residual": 8.426000324584083e-15,
+      "charge_commutator_norm": 2.8284271247461903
+    },
+    {
+      "name": "nonaffine_control",
+      "g": [
+        1,
+        2,
+        3
+      ],
+      "m": [
+        2,
+        3,
+        4
+      ],
+      "dimension": 20,
+      "products": [
+        2,
+        6,
+        12
+      ],
+      "unconstrained_HS_residual": 2.51123129585372,
+      "Q_and_offdiagonal_constraint_residual": 0.36265901769366327,
+      "charge_commutator_norm": 2.8284271247461903
+    },
+    {
+      "name": "WP15_unequal_count_control",
+      "g": [
+        4,
+        12
+      ],
+      "m": [
+        2,
+        1
+      ],
+      "dimension": 20,
+      "products": [
+        8,
+        12
+      ],
+      "unconstrained_HS_residual": 0.8883295439684484,
+      "Q_and_offdiagonal_constraint_residual": 9.315293853352738e-15,
+      "charge_commutator_norm": 1.4142135623730951
+    }
+  ],
+  "nonuniform_blocks": [
+    {
+      "correlated": false,
+      "sector_probabilities": [
+        0.31,
+        0.69
+      ],
+      "within_sector_mutual_information": [
+        2.1083578948025077e-16,
+        -5.937560018336659e-16
+      ],
+      "total_mutual_information": 0.619100664425587
+    },
+    {
+      "correlated": true,
+      "sector_probabilities": [
+        0.31,
+        0.69
+      ],
+      "within_sector_mutual_information": [
+        0.2460892240360778,
+        0.22939789894160964
+      ],
+      "total_mutual_information": 0.853672874146483
+    }
+  ]
+}

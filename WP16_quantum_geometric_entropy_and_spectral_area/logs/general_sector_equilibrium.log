@@ -1,0 +1,24 @@
+{
+  "checks": 71,
+  "all_passed": true,
+  "thermal_equilibrium_residual": 1.9801307116238073e-12,
+  "area_quotient": {
+    "best_eta_diagnostic_only": 14.580585099651625,
+    "absolute_HS_residual": 0.28899361852617894,
+    "relative_HS_residual": 0.09585304660739612,
+    "norm_projected_KG": 3.0149653949953836,
+    "norm_projected_area_gradient": 0.20582733506657755,
+    "interpretation": "No scalar eta matches all allowed first variations."
+  },
+  "path_slopes": [
+    [
+      -1.5647260018027955,
+      -0.10608204337912319
+    ],
+    [
+      -0.9110054449754332,
+      -0.0530002395172815
+    ]
+  ],
+  "interacting_Gibbs_residual": 1.0572666129374042
+}
