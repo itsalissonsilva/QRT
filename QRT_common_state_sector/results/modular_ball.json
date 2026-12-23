@@ -1,0 +1,972 @@
+[
+  {
+    "grid": 24,
+    "period": 24,
+    "coordinate_box": 8,
+    "coordinate_spacing": 0.3333333333333333,
+    "fixed_proper_radius": 1.03,
+    "probe_comoving_support_radius": 0.721,
+    "rows": [
+      {
+        "J": 0.75,
+        "scale_factor": 1.3333333333333333,
+        "sites": 15,
+        "dimension": 60,
+        "comoving_radius": 0.7725,
+        "entropy": 15.725035647978597,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.22637126109056985
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.22637126109056985
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.22637126109056985
+          }
+        ],
+        "smallest_occupation": 0.0008267255910027704,
+        "rod_gram": [
+          [
+            1.777777777777777,
+            -6.167905692361959e-18,
+            6.167905692361959e-18
+          ],
+          [
+            -6.167905692361959e-18,
+            1.777777777777777,
+            6.167905692361959e-18
+          ],
+          [
+            6.167905692361959e-18,
+            6.167905692361959e-18,
+            1.777777777777777
+          ]
+        ],
+        "measured_norm": 15.797274560135845,
+        "predicted_norm": 12.498134690176018
+      },
+      {
+        "J": 1.0,
+        "scale_factor": 1.0,
+        "sites": 27,
+        "dimension": 108,
+        "comoving_radius": 1.03,
+        "entropy": 27.344390561832235,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.210558072287774
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.210558072287774
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.210558072287774
+          }
+        ],
+        "smallest_occupation": 0.00028964558306388883,
+        "rod_gram": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "measured_norm": 18.444770055746883,
+        "predicted_norm": 20.087900828690394
+      },
+      {
+        "J": 1.25,
+        "scale_factor": 0.8,
+        "sites": 59,
+        "dimension": 236,
+        "comoving_radius": 1.2875,
+        "entropy": 42.8175467784738,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.14087174419533638
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.14087174419533638
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.14087174419533638
+          }
+        ],
+        "smallest_occupation": 4.638791918163923e-06,
+        "rod_gram": [
+          [
+            0.64,
+            6.994405055138486e-17,
+            -4.218847493575595e-17
+          ],
+          [
+            6.994405055138486e-17,
+            0.64,
+            -4.218847493575595e-17
+          ],
+          [
+            -4.218847493575595e-17,
+            -4.218847493575595e-17,
+            0.64
+          ]
+        ],
+        "measured_norm": 30.978795941948007,
+        "predicted_norm": 27.25141243545731
+      }
+    ],
+    "pairs": [
+      {
+        "J_from": 0.75,
+        "J_to": 1.0,
+        "norm_delta_k": 3.173521288156276,
+        "norm_delta_prediction": 7.987123138232305,
+        "cosine": 0.8870916163255205,
+        "relative_error_by_cutoff": [
+          1.693818989475474,
+          1.693818989475474,
+          1.693818989475474
+        ]
+      },
+      {
+        "J_from": 1.0,
+        "J_to": 1.25,
+        "norm_delta_k": 13.115818628906663,
+        "norm_delta_prediction": 7.2798410248938445,
+        "cosine": 0.999028109212143,
+        "relative_error_by_cutoff": [
+          0.44616787147754855,
+          0.44616787147754855,
+          0.44616787147754855
+        ]
+      },
+      {
+        "J_from": 0.75,
+        "J_to": 1.25,
+        "norm_delta_k": 15.966004558938003,
+        "norm_delta_prediction": 15.264122400874276,
+        "cosine": 0.997090584322182,
+        "relative_error_by_cutoff": [
+          0.08657714755975697,
+          0.08657714755975697,
+          0.08657714755975697
+        ]
+      }
+    ],
+    "fixed_comoving_native_weighted_max_difference": 8.881784197001252e-16,
+    "fixed_comoving_reference_entropy": 27.344390561832235
+  },
+  {
+    "grid": 32,
+    "period": 32,
+    "coordinate_box": 8,
+    "coordinate_spacing": 0.25,
+    "fixed_proper_radius": 1.03,
+    "probe_comoving_support_radius": 0.721,
+    "rows": [
+      {
+        "J": 0.75,
+        "scale_factor": 1.3333333333333333,
+        "sites": 27,
+        "dimension": 108,
+        "comoving_radius": 0.7725,
+        "entropy": 27.344308506446925,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.19842576730456293
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.19842576730456293
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.19842576730456293
+          }
+        ],
+        "smallest_occupation": 0.00028957657619427463,
+        "rod_gram": [
+          [
+            1.777777777777777,
+            -6.167905692361959e-18,
+            6.167905692361959e-18
+          ],
+          [
+            -6.167905692361959e-18,
+            1.777777777777777,
+            6.167905692361959e-18
+          ],
+          [
+            6.167905692361959e-18,
+            6.167905692361959e-18,
+            1.777777777777777
+          ]
+        ],
+        "measured_norm": 14.362133389175614,
+        "predicted_norm": 16.351447239811627
+      },
+      {
+        "J": 1.0,
+        "scale_factor": 1.0,
+        "sites": 65,
+        "dimension": 260,
+        "comoving_radius": 1.03,
+        "entropy": 44.83273504687952,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.08095424002641943
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.08095424002641943
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.08095424002641943
+          }
+        ],
+        "smallest_occupation": 2.5566893866881464e-06,
+        "rod_gram": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "measured_norm": 26.606729554961827,
+        "predicted_norm": 24.91459530899123
+      },
+      {
+        "J": 1.25,
+        "scale_factor": 0.8,
+        "sites": 137,
+        "dimension": 548,
+        "comoving_radius": 1.2875,
+        "entropy": 81.1488834559517,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07169920619102066
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07169920619102066
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07169920619102066
+          }
+        ],
+        "smallest_occupation": 2.36445505279745e-07,
+        "rod_gram": [
+          [
+            0.64,
+            6.994405055138486e-17,
+            -4.218847493575595e-17
+          ],
+          [
+            6.994405055138486e-17,
+            0.64,
+            -4.218847493575595e-17
+          ],
+          [
+            -4.218847493575595e-17,
+            -4.218847493575595e-17,
+            0.64
+          ]
+        ],
+        "measured_norm": 34.630025077636056,
+        "predicted_norm": 32.964368621312275
+      }
+    ],
+    "pairs": [
+      {
+        "J_from": 0.75,
+        "J_to": 1.0,
+        "norm_delta_k": 12.528637965053965,
+        "norm_delta_prediction": 8.61814873523355,
+        "cosine": 0.9986746818366607,
+        "relative_error_by_cutoff": [
+          0.31503131896074993,
+          0.31503131896074993,
+          0.31503131896074993
+        ]
+      },
+      {
+        "J_from": 1.0,
+        "J_to": 1.25,
+        "norm_delta_k": 8.216574596452363,
+        "norm_delta_prediction": 8.067072736428592,
+        "cosine": 0.9774521992462502,
+        "relative_error_by_cutoff": [
+          0.21120166595308904,
+          0.21120166595308904,
+          0.21120166595308904
+        ]
+      },
+      {
+        "J_from": 0.75,
+        "J_to": 1.25,
+        "norm_delta_k": 20.581847234044446,
+        "norm_delta_prediction": 16.684679908334434,
+        "cosine": 0.9979111739379747,
+        "relative_error_by_cutoff": [
+          0.1980907293580751,
+          0.1980907293580751,
+          0.1980907293580751
+        ]
+      }
+    ],
+    "fixed_comoving_native_weighted_max_difference": 1.7763568394002505e-15,
+    "fixed_comoving_reference_entropy": 44.83273504687952
+  },
+  {
+    "grid": 40,
+    "period": 40,
+    "coordinate_box": 8,
+    "coordinate_spacing": 0.2,
+    "fixed_proper_radius": 1.03,
+    "probe_comoving_support_radius": 0.721,
+    "rows": [
+      {
+        "J": 0.75,
+        "scale_factor": 1.3333333333333333,
+        "sites": 59,
+        "dimension": 236,
+        "comoving_radius": 0.7725,
+        "entropy": 42.817215905901335,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.1098839351544817
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.1098839351544817
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.1098839351544817
+          }
+        ],
+        "smallest_occupation": 4.626808667253701e-06,
+        "rod_gram": [
+          [
+            1.777777777777777,
+            -6.167905692361959e-18,
+            6.167905692361959e-18
+          ],
+          [
+            -6.167905692361959e-18,
+            1.777777777777777,
+            6.167905692361959e-18
+          ],
+          [
+            6.167905692361959e-18,
+            6.167905692361959e-18,
+            1.777777777777777
+          ]
+        ],
+        "measured_norm": 22.504586797213456,
+        "predicted_norm": 20.134546277545365
+      },
+      {
+        "J": 1.0,
+        "scale_factor": 1.0,
+        "sites": 137,
+        "dimension": 548,
+        "comoving_radius": 1.03,
+        "entropy": 81.14865691879503,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.06425193296459643
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.06425193296459643
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.06425193296459643
+          }
+        ],
+        "smallest_occupation": 2.3636806672624098e-07,
+        "rod_gram": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "measured_norm": 31.576421836587468,
+        "predicted_norm": 29.658610925194022
+      },
+      {
+        "J": 1.25,
+        "scale_factor": 0.8,
+        "sites": 283,
+        "dimension": 1132,
+        "comoving_radius": 1.2875,
+        "entropy": 128.538403260934,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07500930922300747
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07500930922300747
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07500930922300747
+          }
+        ],
+        "smallest_occupation": 3.904115873016431e-10,
+        "rod_gram": [
+          [
+            0.64,
+            6.994405055138486e-17,
+            -4.218847493575595e-17
+          ],
+          [
+            6.994405055138486e-17,
+            0.64,
+            -4.218847493575595e-17
+          ],
+          [
+            -4.218847493575595e-17,
+            -4.218847493575595e-17,
+            0.64
+          ]
+        ],
+        "measured_norm": 41.76953962063047,
+        "predicted_norm": 38.70242776649765
+      }
+    ],
+    "pairs": [
+      {
+        "J_from": 0.75,
+        "J_to": 1.0,
+        "norm_delta_k": 9.165413854340317,
+        "norm_delta_prediction": 9.529546444145685,
+        "cosine": 0.9888096743968904,
+        "relative_error_by_cutoff": [
+          0.1576331310809498,
+          0.1576331310809498,
+          0.1576331310809498
+        ]
+      },
+      {
+        "J_from": 1.0,
+        "J_to": 1.25,
+        "norm_delta_k": 10.2780104858054,
+        "norm_delta_prediction": 9.045604376822201,
+        "cosine": 0.9940339775167217,
+        "relative_error_by_cutoff": [
+          0.15773082623743584,
+          0.15773082623743584,
+          0.15773082623743584
+        ]
+      },
+      {
+        "J_from": 0.75,
+        "J_to": 1.25,
+        "norm_delta_k": 19.30981964173056,
+        "norm_delta_prediction": 18.575087225037365,
+        "cosine": 0.9986448333406163,
+        "relative_error_by_cutoff": [
+          0.06367875621861077,
+          0.06367875621861077,
+          0.06367875621861077
+        ]
+      }
+    ],
+    "fixed_comoving_native_weighted_max_difference": 2.6645352591003757e-15,
+    "fixed_comoving_reference_entropy": 81.14865691879503
+  },
+  {
+    "grid": 48,
+    "period": 48,
+    "coordinate_box": 8,
+    "coordinate_spacing": 0.16666666666666666,
+    "fixed_proper_radius": 1.03,
+    "probe_comoving_support_radius": 0.721,
+    "rows": [
+      {
+        "J": 0.75,
+        "scale_factor": 1.3333333333333333,
+        "sites": 113,
+        "dimension": 452,
+        "comoving_radius": 0.7725,
+        "entropy": 70.45535226984856,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.04700348320581839
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.04700348320581839
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.04700348320581839
+          }
+        ],
+        "smallest_occupation": 2.9875409558732156e-07,
+        "rod_gram": [
+          [
+            1.777777777777777,
+            -6.167905692361959e-18,
+            6.167905692361959e-18
+          ],
+          [
+            -6.167905692361959e-18,
+            1.777777777777777,
+            6.167905692361959e-18
+          ],
+          [
+            6.167905692361959e-18,
+            6.167905692361959e-18,
+            1.777777777777777
+          ]
+        ],
+        "measured_norm": 23.642694653095944,
+        "predicted_norm": 22.599782251053092
+      },
+      {
+        "J": 1.0,
+        "scale_factor": 1.0,
+        "sites": 259,
+        "dimension": 1036,
+        "comoving_radius": 1.03,
+        "entropy": 123.96676813251536,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07067901890129243
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07067901890129243
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.07067901890129243
+          }
+        ],
+        "smallest_occupation": 5.72401432789744e-10,
+        "rod_gram": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "measured_norm": 35.42617765107731,
+        "predicted_norm": 32.940976159274555
+      },
+      {
+        "J": 1.25,
+        "scale_factor": 0.8,
+        "sites": 531,
+        "dimension": 2124,
+        "comoving_radius": 1.2875,
+        "entropy": 195.563888415798,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 40,
+            "clipped_probe_weight": 0.04816023760728733,
+            "projected_relative_error": 0.09638778581819363
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 4,
+            "clipped_probe_weight": 0.0013120832047183405,
+            "projected_relative_error": 0.09832534217895751
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.09832823591682419
+          }
+        ],
+        "smallest_occupation": 9.514698221432004e-13,
+        "rod_gram": [
+          [
+            0.64,
+            6.994405055138486e-17,
+            -4.218847493575595e-17
+          ],
+          [
+            6.994405055138486e-17,
+            0.64,
+            -4.218847493575595e-17
+          ],
+          [
+            -4.218847493575595e-17,
+            -4.218847493575595e-17,
+            0.64
+          ]
+        ],
+        "measured_norm": 47.42411621925086,
+        "predicted_norm": 42.80151744728564
+      }
+    ],
+    "pairs": [
+      {
+        "J_from": 0.75,
+        "J_to": 1.0,
+        "norm_delta_k": 11.8124286260316,
+        "norm_delta_prediction": 10.343269145940042,
+        "cosine": 0.9985049449693353,
+        "relative_error_by_cutoff": [
+          0.13448836388276528,
+          0.13448836388276528,
+          0.13448836388276528
+        ]
+      },
+      {
+        "J_from": 1.0,
+        "J_to": 1.25,
+        "norm_delta_k": 12.001615969113116,
+        "norm_delta_prediction": 9.861225195875768,
+        "cosine": 0.9995382861703366,
+        "relative_error_by_cutoff": [
+          0.17353692508502544,
+          0.18045655581872513,
+          0.1804662593807516
+        ]
+      },
+      {
+        "J_from": 0.75,
+        "J_to": 1.25,
+        "norm_delta_k": 23.808370447327345,
+        "norm_delta_prediction": 20.204469025229628,
+        "cosine": 0.9992456614526273,
+        "relative_error_by_cutoff": [
+          0.1523310623999975,
+          0.1555427423961981,
+          0.15554564757877853
+        ]
+      }
+    ],
+    "fixed_comoving_native_weighted_max_difference": 3.552713678800501e-15,
+    "fixed_comoving_reference_entropy": 123.96676813251536
+  },
+  {
+    "grid": 32,
+    "period": 64,
+    "coordinate_box": 16,
+    "coordinate_spacing": 0.25,
+    "fixed_proper_radius": 1.03,
+    "probe_comoving_support_radius": 0.721,
+    "rows": [
+      {
+        "J": 0.75,
+        "scale_factor": 1.3333333333333333,
+        "sites": 27,
+        "dimension": 108,
+        "comoving_radius": 0.7725,
+        "entropy": 27.344268570834764,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.19841800954682265
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.19841800954682265
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.19841800954682265
+          }
+        ],
+        "smallest_occupation": 0.00028953856154285144,
+        "rod_gram": [
+          [
+            1.777777777777777,
+            -6.167905692361959e-18,
+            6.167905692361959e-18
+          ],
+          [
+            -6.167905692361959e-18,
+            1.777777777777777,
+            6.167905692361959e-18
+          ],
+          [
+            6.167905692361959e-18,
+            6.167905692361959e-18,
+            1.777777777777777
+          ]
+        ],
+        "measured_norm": 14.362349205373844,
+        "predicted_norm": 16.351447239811627
+      },
+      {
+        "J": 1.0,
+        "scale_factor": 1.0,
+        "sites": 65,
+        "dimension": 260,
+        "comoving_radius": 1.03,
+        "entropy": 44.832594022080826,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.08107649948036348
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.08107649948036348
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.08107649948036348
+          }
+        ],
+        "smallest_occupation": 2.5519629050272587e-06,
+        "rod_gram": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "measured_norm": 26.610010269650733,
+        "predicted_norm": 24.91459530899123
+      },
+      {
+        "J": 1.25,
+        "scale_factor": 0.8,
+        "sites": 137,
+        "dimension": 548,
+        "comoving_radius": 1.2875,
+        "entropy": 81.14850935146428,
+        "cutoffs": [
+          {
+            "cutoff": 1e-10,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.0717807976148186
+          },
+          {
+            "cutoff": 1e-12,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.0717807976148186
+          },
+          {
+            "cutoff": 1e-14,
+            "clipped": 0,
+            "clipped_probe_weight": 0.0,
+            "projected_relative_error": 0.0717807976148186
+          }
+        ],
+        "smallest_occupation": 2.3620474190036297e-07,
+        "rod_gram": [
+          [
+            0.64,
+            6.994405055138486e-17,
+            -4.218847493575595e-17
+          ],
+          [
+            6.994405055138486e-17,
+            0.64,
+            -4.218847493575595e-17
+          ],
+          [
+            -4.218847493575595e-17,
+            -4.218847493575595e-17,
+            0.64
+          ]
+        ],
+        "measured_norm": 34.634149590593914,
+        "predicted_norm": 32.964368621312275
+      }
+    ],
+    "pairs": [
+      {
+        "J_from": 0.75,
+        "J_to": 1.0,
+        "norm_delta_k": 12.531477805865151,
+        "norm_delta_prediction": 8.61814873523355,
+        "cosine": 0.9986765468230575,
+        "relative_error_by_cutoff": [
+          0.31518104037672295,
+          0.31518104037672295,
+          0.31518104037672295
+        ]
+      },
+      {
+        "J_from": 1.0,
+        "J_to": 1.25,
+        "norm_delta_k": 8.217206135961682,
+        "norm_delta_prediction": 8.067072736428592,
+        "cosine": 0.9774788447928312,
+        "relative_error_by_cutoff": [
+          0.21107623050696295,
+          0.21107623050696295,
+          0.21107623050696295
+        ]
+      },
+      {
+        "J_from": 0.75,
+        "J_to": 1.25,
+        "norm_delta_k": 20.585327090098748,
+        "norm_delta_prediction": 16.684679908334434,
+        "cosine": 0.9979219917121147,
+        "relative_error_by_cutoff": [
+          0.19817604090749374,
+          0.19817604090749374,
+          0.19817604090749374
+        ]
+      }
+    ],
+    "fixed_comoving_native_weighted_max_difference": 1.7763568394002505e-15,
+    "fixed_comoving_reference_entropy": 44.832594022080826
+  }
+]

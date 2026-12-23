@@ -1,0 +1,37 @@
+{
+  "max_embedding_error": 7.63699103956128e-11,
+  "slices": [
+    {
+      "slope": 0.12,
+      "proper_radius": 1.0,
+      "euclidean_center": 0.06007203456888827,
+      "euclidean_radius": 1.0024017285925757,
+      "sample_points": 1393,
+      "max_lapse_difference": 8.715250743307479e-15,
+      "max_relative_tensor_residual": 6.498235727969387e-16,
+      "eigenvalue": 2.0095907966209117
+    },
+    {
+      "slope": 0.10392304845413262,
+      "proper_radius": 0.5,
+      "euclidean_center": 0.012993304155572252,
+      "euclidean_radius": 0.5002250303769528,
+      "sample_points": 1393,
+      "max_lapse_difference": 2.3328561304936102e-14,
+      "max_relative_tensor_residual": 7.05089320214925e-16,
+      "eigenvalue": 4.003599352166584
+    },
+    {
+      "slope": -0.12,
+      "proper_radius": 1.0,
+      "euclidean_center": -0.06007203456888827,
+      "euclidean_radius": 1.0024017285925757,
+      "sample_points": 1393,
+      "max_lapse_difference": 8.715250743307479e-15,
+      "max_relative_tensor_residual": 6.498235727969387e-16,
+      "eigenvalue": 2.0095907966209117
+    }
+  ],
+  "evolved_ball_max_initial_abs_x": 1.8222152735282722,
+  "affine_slab_half_width": 2.0833333333333335
+}

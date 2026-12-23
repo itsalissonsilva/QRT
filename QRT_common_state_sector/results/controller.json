@@ -1,0 +1,405 @@
+{
+  "clock": {
+    "levels": 3,
+    "phase_count": 32,
+    "endpoint_dimension": 96,
+    "evolution_ticks": 8,
+    "carrier_input": "equal coherent superposition of the two extreme eigenvectors of one massless native Wilson edge",
+    "runs": {
+      "phase_0_level_1": {
+        "initial_endpoint_max_error_to_I_over_D": 6.938940745393813e-18,
+        "final_endpoint_max_error_to_I_over_D": 9.194036574954575e-17,
+        "clock_carrier_factorization_vector_error": 4.818211239624488e-15,
+        "final_carrier_purity": 1.0000000000000175,
+        "integrated_discrete_J": 1.8211983740658904,
+        "bond_entanglement_nats": 4.564348191467836
+      },
+      "phase_8_level_1": {
+        "initial_endpoint_max_error_to_I_over_D": 6.938940745393813e-18,
+        "final_endpoint_max_error_to_I_over_D": 9.887924109531719e-17,
+        "clock_carrier_factorization_vector_error": 4.899429113769647e-15,
+        "final_carrier_purity": 1.0000000000000187,
+        "integrated_discrete_J": 1.320394279523903,
+        "bond_entanglement_nats": 4.564348191467836
+      },
+      "phase_16_level_1": {
+        "initial_endpoint_max_error_to_I_over_D": 6.938940745393813e-18,
+        "final_endpoint_max_error_to_I_over_D": 9.020562925025121e-17,
+        "clock_carrier_factorization_vector_error": 4.855778262045088e-15,
+        "final_carrier_purity": 1.0000000000000173,
+        "integrated_discrete_J": 1.3203942795239028,
+        "bond_entanglement_nats": 4.564348191467836
+      },
+      "phase_0_level_0": {
+        "initial_endpoint_max_error_to_I_over_D": 6.938940745393813e-18,
+        "final_endpoint_max_error_to_I_over_D": 9.194035349465215e-17,
+        "clock_carrier_factorization_vector_error": 4.659837953297124e-15,
+        "final_carrier_purity": 1.0000000000000178,
+        "integrated_discrete_J": 1.5707963267948966,
+        "bond_entanglement_nats": 4.564348191467836
+      }
+    },
+    "mixture": {
+      "phase_labels": [
+        0,
+        16
+      ],
+      "probabilities": [
+        0.5,
+        0.5
+      ],
+      "time": 1.5707963267948966,
+      "carrier_purity": 0.9896814509815421,
+      "trace_distance_to_mean_speed_unitary": 0.005186170877606089,
+      "initial_snapshot_mean_J": 1.0,
+      "initial_snapshot_rms_J": 1.0307764064044151,
+      "dynamical_group_delay_variance": 0.06270118527750501
+    }
+  },
+  "meter": {
+    "phase_offset_in_ticks": 0.0,
+    "drive_attempts": 240000,
+    "bounded_radial_readouts": 225266,
+    "seed": 20261202,
+    "threshold_half_width": 9.0,
+    "calibrated_projection_constant": 0.7571238258179551,
+    "chart": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -1.0,
+        1.0
+      ]
+    ],
+    "runs": {
+      "phase_0_level_1": {
+        "microscopic_gain": 1.25,
+        "spin_averaged_pulse_gains": [
+          1.2499999999935207,
+          1.2499999999935127,
+          1.2499999999935667,
+          1.2499999999935614
+        ],
+        "price_gram": [
+          [
+            0.6400000000066147,
+            -7.238654077972017e-16,
+            -3.3395508623335115e-15
+          ],
+          [
+            -7.238654077972017e-16,
+            0.6400000000066145,
+            2.416067345764946e-14
+          ],
+          [
+            -3.3395508623335115e-15,
+            2.416067345764946e-14,
+            0.6400000000066146
+          ]
+        ],
+        "worst_gram_abs_error": 6.614708780716683e-12,
+        "pair_price_from_threshold_trials": 1.3963767656064343,
+        "pair_price_trial_se": 0.011777747322026395,
+        "pair_price_prediction": 1.3856406460551018,
+        "pair_price_from_integrated_thresholds": 1.3828321961022976,
+        "conditional_pair_bill_from_trials": 0.33663240382658255,
+        "conditional_pair_bill_from_integrated_thresholds": 0.335023940613051,
+        "chart_admission_fraction": 0.17447817247165573
+      },
+      "phase_8_level_1": {
+        "microscopic_gain": 1.0,
+        "spin_averaged_pulse_gains": [
+          0.9999999999978678,
+          0.9999999999978509,
+          0.9999999999979,
+          0.9999999999979107
+        ],
+        "price_gram": [
+          [
+            1.0000000000042357,
+            -1.376676550424926e-14,
+            -3.1086244700575758e-15
+          ],
+          [
+            -1.376676550424926e-14,
+            1.0000000000042355,
+            4.596323321838726e-14
+          ],
+          [
+            -3.1086244700575758e-15,
+            4.596323321838726e-14,
+            1.0000000000042355
+          ]
+        ],
+        "worst_gram_abs_error": 4.235722883549897e-12,
+        "pair_price_from_threshold_trials": 1.7348379769509914,
+        "pair_price_trial_se": 0.013028096700046786,
+        "pair_price_prediction": 1.7320508075688772,
+        "pair_price_from_integrated_thresholds": 1.7285402451225989,
+        "conditional_pair_bill_from_trials": 0.3362860825269532,
+        "conditional_pair_bill_from_integrated_thresholds": 0.3350239406130508,
+        "chart_admission_fraction": 0.21699235570392336
+      },
+      "phase_16_level_1": {
+        "microscopic_gain": 0.75,
+        "spin_averaged_pulse_gains": [
+          0.7499999999994795,
+          0.7499999999994658,
+          0.7499999999995209,
+          0.749999999999523
+        ],
+        "price_gram": [
+          [
+            1.777777777780161,
+            -1.865791471920707e-14,
+            -1.3834612468158566e-14
+          ],
+          [
+            -1.865791471920707e-14,
+            1.777777777780161,
+            1.1682013381315577e-13
+          ],
+          [
+            -1.3834612468158566e-14,
+            1.1682013381315577e-13,
+            1.7777777777801609
+          ]
+        ],
+        "worst_gram_abs_error": 2.383426789265286e-12,
+        "pair_price_from_threshold_trials": 2.3061165977829488,
+        "pair_price_trial_se": 0.014824814465496357,
+        "pair_price_prediction": 2.309401076758503,
+        "pair_price_from_integrated_thresholds": 2.3047203268268097,
+        "conditional_pair_bill_from_trials": 0.33566831036760525,
+        "conditional_pair_bill_from_integrated_thresholds": 0.3350239406130528,
+        "chart_admission_fraction": 0.2889783633570978
+      },
+      "phase_0_level_0": {
+        "microscopic_gain": 1.0,
+        "spin_averaged_pulse_gains": [
+          0.9999999999978678,
+          0.9999999999978509,
+          0.9999999999979,
+          0.9999999999979107
+        ],
+        "price_gram": [
+          [
+            1.0000000000042357,
+            -1.376676550424926e-14,
+            -3.1086244700575758e-15
+          ],
+          [
+            -1.376676550424926e-14,
+            1.0000000000042355,
+            4.596323321838726e-14
+          ],
+          [
+            -3.1086244700575758e-15,
+            4.596323321838726e-14,
+            1.0000000000042355
+          ]
+        ],
+        "worst_gram_abs_error": 4.235722883549897e-12,
+        "pair_price_from_threshold_trials": 1.7348379769509914,
+        "pair_price_trial_se": 0.013028096700046786,
+        "pair_price_prediction": 1.7320508075688772,
+        "pair_price_from_integrated_thresholds": 1.7285402451225989,
+        "conditional_pair_bill_from_trials": 0.3362860825269532,
+        "conditional_pair_bill_from_integrated_thresholds": 0.3350239406130508,
+        "chart_admission_fraction": 0.21699235570392336
+      }
+    }
+  },
+  "actual_tick_meter": {
+    "phase_offset_in_ticks": 0.5,
+    "drive_attempts": 240000,
+    "bounded_radial_readouts": 225266,
+    "seed": 20261202,
+    "threshold_half_width": 9.0,
+    "calibrated_projection_constant": 0.7571238258179551,
+    "chart": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -1.0,
+        1.0
+      ]
+    ],
+    "runs": {
+      "phase_0_level_1": {
+        "microscopic_gain": 1.2487961816680493,
+        "spin_averaged_pulse_gains": [
+          1.2487961816616233,
+          1.248796181661586,
+          1.2487961816616477,
+          1.2487961816616504
+        ],
+        "price_gram": [
+          [
+            0.6412344930185171,
+            -1.0398008524272206e-14,
+            -8.988797195800116e-15
+          ],
+          [
+            -1.0398008524272206e-14,
+            0.6412344930185172,
+            2.2939497322768063e-14
+          ],
+          [
+            -8.988797195800116e-15,
+            2.2939497322768063e-14,
+            0.6412344930185173
+          ]
+        ],
+        "worst_gram_abs_error": 6.5957239669955925e-12,
+        "pair_price_from_threshold_trials": 1.3976432247695572,
+        "pair_price_trial_se": 0.011782753656596591,
+        "pair_price_prediction": 1.3869763801290074,
+        "pair_price_from_integrated_thresholds": 1.384165222878051,
+        "conditional_pair_bill_from_trials": 0.3366550575793782,
+        "conditional_pair_bill_from_integrated_thresholds": 0.3350239406130482,
+        "chart_admission_fraction": 0.17462466595047632
+      },
+      "phase_8_level_1": {
+        "microscopic_gain": 0.9754957149176099,
+        "spin_averaged_pulse_gains": [
+          0.9754957149157267,
+          0.9754957149157275,
+          0.9754957149157658,
+          0.9754957149157643
+        ],
+        "price_gram": [
+          [
+            1.0508706628323892,
+            1.2396743118180085e-15,
+            -3.4870703091772236e-16
+          ],
+          [
+            1.2396743118180085e-15,
+            1.0508706628323892,
+            4.085643806482029e-14
+          ],
+          [
+            -3.4870703091772236e-16,
+            4.085643806482029e-14,
+            1.0508706628323892
+          ]
+        ],
+        "worst_gram_abs_error": 4.015676680069191e-12,
+        "pair_price_from_threshold_trials": 1.7802194302962238,
+        "pair_price_trial_se": 0.013183802556724805,
+        "pair_price_prediction": 1.775559626845891,
+        "pair_price_from_integrated_thresholds": 1.7719608796725865,
+        "conditional_pair_bill_from_trials": 0.3367740132170024,
+        "conditional_pair_bill_from_integrated_thresholds": 0.33502394061305196,
+        "chart_admission_fraction": 0.2223460264753669
+      },
+      "phase_16_level_1": {
+        "microscopic_gain": 0.7512038183319507,
+        "spin_averaged_pulse_gains": [
+          0.7512038183314331,
+          0.7512038183314256,
+          0.7512038183314648,
+          0.7512038183314597
+        ],
+        "price_gram": [
+          [
+            1.7720844981821127,
+            -3.037802927981287e-15,
+            -1.4796103417298614e-14
+          ],
+          [
+            -3.037802927981287e-15,
+            1.7720844981821127,
+            7.751882299175164e-14
+          ],
+          [
+            -1.4796103417298614e-14,
+            7.751882299175164e-14,
+            1.7720844981821127
+          ]
+        ],
+        "worst_gram_abs_error": 2.382760655450511e-12,
+        "pair_price_from_threshold_trials": 2.302950449875142,
+        "pair_price_trial_se": 0.014815726621486287,
+        "pair_price_prediction": 2.3057002178382144,
+        "pair_price_from_integrated_thresholds": 2.301026968896842,
+        "conditional_pair_bill_from_trials": 0.33577484727714774,
+        "conditional_pair_bill_from_integrated_thresholds": 0.33502394061305124,
+        "chart_admission_fraction": 0.2884900517610292
+      },
+      "phase_0_level_0": {
+        "microscopic_gain": 1.0,
+        "spin_averaged_pulse_gains": [
+          0.9999999999978678,
+          0.9999999999978509,
+          0.9999999999979,
+          0.9999999999979107
+        ],
+        "price_gram": [
+          [
+            1.0000000000042357,
+            -1.376676550424926e-14,
+            -3.1086244700575758e-15
+          ],
+          [
+            -1.376676550424926e-14,
+            1.0000000000042355,
+            4.596323321838726e-14
+          ],
+          [
+            -3.1086244700575758e-15,
+            4.596323321838726e-14,
+            1.0000000000042355
+          ]
+        ],
+        "worst_gram_abs_error": 4.235722883549897e-12,
+        "pair_price_from_threshold_trials": 1.7348379769509914,
+        "pair_price_trial_se": 0.013028096700046786,
+        "pair_price_prediction": 1.7320508075688772,
+        "pair_price_from_integrated_thresholds": 1.7285402451225989,
+        "conditional_pair_bill_from_trials": 0.3362860825269532,
+        "conditional_pair_bill_from_integrated_thresholds": 0.3350239406130508,
+        "chart_admission_fraction": 0.21699235570392336
+      }
+    }
+  }
+}

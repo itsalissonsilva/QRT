@@ -1,0 +1,1165 @@
+{
+  "four_component_current_max_error": 2.2337853788911843e-11,
+  "clock": [
+    {
+      "spacing": 0.008,
+      "ticks_per_period": 1024,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7635421986853841,
+      "rate_rod_prediction": 0.7349474417702996,
+      "rate_fixed_unit_rods": 0.6040770288851119,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.824598531616803,
+        -0.4102450397407509,
+        0.824598531616803
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.040539431982356565,
+      "relative_clock_error": 0.038907213346041525,
+      "fringe_visibility": 0.9999999800166828,
+      "max_negative_band_fraction": 1.6604472469791562e-06,
+      "max_norm_error": 8.881784197001252e-15
+    },
+    {
+      "spacing": 0.002,
+      "ticks_per_period": 1024,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7567024494477655,
+      "rate_rod_prediction": 0.7486016889072333,
+      "rate_fixed_unit_rods": 0.6269299513216143,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.8058538786160634,
+        -0.4027979183497867,
+        0.8058538786160635
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.013018466136417776,
+      "relative_clock_error": 0.01082118923930997,
+      "fringe_visibility": 0.9999999784785849,
+      "max_negative_band_fraction": 1.7734480854509289e-06,
+      "max_norm_error": 9.43689570931383e-15
+    },
+    {
+      "spacing": 0.0005,
+      "ticks_per_period": 1024,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7551988841721264,
+      "rate_rod_prediction": 0.7533757351479186,
+      "rate_fixed_unit_rods": 0.6348634557251258,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7992404841397804,
+        -0.39961217815288114,
+        0.7992404841397804
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.003138134332190639,
+      "relative_clock_error": 0.002419973114544227,
+      "fringe_visibility": 0.9999999781138912,
+      "max_negative_band_fraction": 1.8038103861670605e-06,
+      "max_norm_error": 7.66053886991358e-15
+    },
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 1024,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7548362989642186,
+      "rate_rod_prediction": 0.7546488554841743,
+      "rate_fixed_unit_rods": 0.6369713761402234,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7974659410795861,
+        -0.39873246658182554,
+        0.7974659410795861
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.00047883075442552804,
+      "relative_clock_error": 0.0002483850319021652,
+      "fringe_visibility": 0.9999999780242541,
+      "max_negative_band_fraction": 1.8113623659040574e-06,
+      "max_norm_error": 7.771561172376096e-15
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 1024,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7547166290272723,
+      "rate_rod_prediction": 0.7550801550854436,
+      "rate_fixed_unit_rods": 0.6376847201156103,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7968636466326258,
+        -0.39843182331631166,
+        0.7968636466326259
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.00042444316576123464,
+      "relative_clock_error": -0.00048144035533570495,
+      "fringe_visibility": 0.9999999779945175,
+      "max_negative_band_fraction": 1.8138741696425386e-06,
+      "max_norm_error": 7.327471962526033e-15
+    },
+    {
+      "spacing": 0.008,
+      "ticks_per_period": 1024,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.8506339222032357,
+      "rate_rod_prediction": 0.825558984909158,
+      "rate_fixed_unit_rods": 0.8756595603908203,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.4985576660080435,
+        -0.24805640765571388,
+        0.49855766600804347
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.04054804546322692,
+      "relative_clock_error": 0.030373283741605528,
+      "fringe_visibility": 0.9999999857869472,
+      "max_negative_band_fraction": 6.766902224823863e-06,
+      "max_norm_error": 7.771561172376096e-15
+    },
+    {
+      "spacing": 0.002,
+      "ticks_per_period": 1024,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.8466701898174925,
+      "rate_rod_prediction": 0.8399115770956691,
+      "rate_fixed_unit_rods": 0.8853881013545928,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.479291692331871,
+        -0.23956941881133414,
+        0.4792916923318709
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.0120149178590012,
+      "relative_clock_error": 0.008046814576831984,
+      "fringe_visibility": 0.9999999820806058,
+      "max_negative_band_fraction": 7.188802454645735e-06,
+      "max_norm_error": 1.0436096431476471e-14
+    },
+    {
+      "spacing": 0.0005,
+      "ticks_per_period": 1024,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.8458383789037397,
+      "rate_rod_prediction": 0.8442853381662352,
+      "rate_fixed_unit_rods": 0.8883822448221975,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.4732597637301867,
+        -0.23662511107536385,
+        0.47325976373018674
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.00299069778863219,
+      "relative_clock_error": 0.0018394737742073453,
+      "fringe_visibility": 0.9999999811275003,
+      "max_negative_band_fraction": 7.29568282235683e-06,
+      "max_norm_error": 7.993605777301127e-15
+    },
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 1024,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.8456407044309051,
+      "rate_rod_prediction": 0.8454231674534298,
+      "rate_fixed_unit_rods": 0.8891629182386784,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.471675766335285,
+        -0.2358375851107233,
+        0.471675766335285
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.0006161892888872495,
+      "relative_clock_error": 0.0002573113511077363,
+      "fringe_visibility": 0.9999999808928283,
+      "max_negative_band_fraction": 7.322431301566638e-06,
+      "max_norm_error": 8.770761894538737e-15
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 1024,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.8455757338665196,
+      "rate_rod_prediction": 0.845806268516651,
+      "rate_fixed_unit_rods": 0.8894259213196413,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.47114101571557643,
+        -0.23557050785779216,
+        0.4711410157155765
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.00018583735244482685,
+      "relative_clock_error": -0.00027256200233138905,
+      "fringe_visibility": 0.9999999808150767,
+      "max_negative_band_fraction": 7.331348423609554e-06,
+      "max_norm_error": 7.993605777301127e-15
+    }
+  ],
+  "null": [
+    {
+      "spacing": 0.008,
+      "phase": 0.0,
+      "width": 0.3,
+      "optical_time": 1.8207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        1.1998466810239357,
+        -0.5967983556098865,
+        1.1998466810296289
+      ],
+      "predicted": [
+        1.2138642178632646,
+        -0.6069321089316323,
+        1.2138642178632646
+      ],
+      "fractional_endpoint_error": 0.012227492832674833,
+      "homogeneous_unit_rod_endpoint_error": 0.22795107411393778
+    },
+    {
+      "spacing": 0.002,
+      "phase": 0.0,
+      "width": 0.3,
+      "optical_time": 1.8207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        1.2124243165607584,
+        -0.6060159590421873,
+        1.2124243165573705
+      ],
+      "predicted": [
+        1.2138642178632646,
+        -0.6069321089316323,
+        1.2138642178632646
+      ],
+      "fractional_endpoint_error": 0.001226346285964901,
+      "homogeneous_unit_rod_endpoint_error": 0.24777481734653928
+    },
+    {
+      "spacing": 0.0005,
+      "phase": 0.0,
+      "width": 0.3,
+      "optical_time": 1.8207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        1.213212486712894,
+        -0.6065939774293065,
+        1.2132124867160112
+      ],
+      "predicted": [
+        1.2138642178632646,
+        -0.6069321089316323,
+        1.2138642178632646
+      ],
+      "fractional_endpoint_error": 0.0005391890704921459,
+      "homogeneous_unit_rod_endpoint_error": 0.24901831490266893
+    },
+    {
+      "spacing": 0.000125,
+      "phase": 0.0,
+      "width": 0.3,
+      "optical_time": 1.8207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        1.213261755439149,
+        -0.6066301110769199,
+        1.2132617554387795
+      ],
+      "predicted": [
+        1.2138642178632646,
+        -0.6069321089316323,
+        1.2138642178632646
+      ],
+      "fractional_endpoint_error": 0.0004964583131254739,
+      "homogeneous_unit_rod_endpoint_error": 0.24909605081707778
+    },
+    {
+      "spacing": 0.0,
+      "phase": 0.0,
+      "width": 0.3,
+      "optical_time": 1.8207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        1.2132650400514078,
+        -0.6066325200189125,
+        1.213265040051343
+      ],
+      "predicted": [
+        1.2138642178632646,
+        -0.6069321089316323,
+        1.2138642178632646
+      ],
+      "fractional_endpoint_error": 0.0004936118921517702,
+      "homogeneous_unit_rod_endpoint_error": 0.2491012332799082
+    },
+    {
+      "spacing": 0.008,
+      "phase": 1.5707963267948966,
+      "width": 0.3,
+      "optical_time": 1.3207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        0.8703621892196984,
+        -0.43291424773457177,
+        0.8703621892235123
+      ],
+      "predicted": [
+        0.880530884529931,
+        -0.4402654422649655,
+        0.880530884529931
+      ],
+      "fractional_endpoint_error": 0.0122279943827836,
+      "homogeneous_unit_rod_endpoint_error": 0.26601724395895876
+    },
+    {
+      "spacing": 0.002,
+      "phase": 1.5707963267948966,
+      "width": 0.3,
+      "optical_time": 1.3207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        0.879485936922186,
+        -0.43960064661245435,
+        0.8794859369202195
+      ],
+      "predicted": [
+        0.880530884529931,
+        -0.4402654422649655,
+        0.880530884529931
+      ],
+      "fractional_endpoint_error": 0.0012268562188564927,
+      "homogeneous_unit_rod_endpoint_error": 0.2516148978078211
+    },
+    {
+      "spacing": 0.0005,
+      "phase": 1.5707963267948966,
+      "width": 0.3,
+      "optical_time": 1.3207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        0.8800576712198575,
+        -0.4400199379749053,
+        0.8800576712228463
+      ],
+      "predicted": [
+        0.880530884529931,
+        -0.4402654422649655,
+        0.880530884529931
+      ],
+      "fractional_endpoint_error": 0.0005397010795563141,
+      "homogeneous_unit_rod_endpoint_error": 0.2507127859818017
+    },
+    {
+      "spacing": 0.000125,
+      "phase": 1.5707963267948966,
+      "width": 0.3,
+      "optical_time": 1.3207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        0.880093410483589,
+        -0.44004614912178525,
+        0.880093410484088
+      ],
+      "predicted": [
+        0.880530884529931,
+        -0.4402654422649655,
+        0.880530884529931
+      ],
+      "fractional_endpoint_error": 0.0004969703796158159,
+      "homogeneous_unit_rod_endpoint_error": 0.2506563964430651
+    },
+    {
+      "spacing": 0.0,
+      "phase": 1.5707963267948966,
+      "width": 0.3,
+      "optical_time": 1.3207963267948966,
+      "ticks_per_period": 1024,
+      "momentum_difference_step": 0.0001,
+      "displacement": [
+        0.880095793121878,
+        -0.4400478965547081,
+        0.8800957931218196
+      ],
+      "predicted": [
+        0.880530884529931,
+        -0.4402654422649655,
+        0.880530884529931
+      ],
+      "fractional_endpoint_error": 0.0004941239621547758,
+      "homogeneous_unit_rod_endpoint_error": 0.25065263711419533
+    }
+  ],
+  "time_controls": [
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 256,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7548373831834132,
+      "rate_rod_prediction": 0.754649938310037,
+      "rate_fixed_unit_rods": 0.6369724754003704,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7974665211236418,
+        -0.3987327566034863,
+        0.7974665211236419
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.0004797008199595248,
+      "relative_clock_error": 0.000248386521830124,
+      "fringe_visibility": 0.9999999780256059,
+      "max_negative_band_fraction": 1.991448273379737e-06,
+      "max_norm_error": 4.107825191113079e-15
+    },
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 512,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7548365100466339,
+      "rate_rod_prediction": 0.7546490663145947,
+      "rate_fixed_unit_rods": 0.6369715852560409,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7974660650840613,
+        -0.3987325285839844,
+        0.7974660650840613
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.00047901676102052434,
+      "relative_clock_error": 0.0002483852964325628,
+      "fringe_visibility": 0.999999978024563,
+      "max_negative_band_fraction": 1.844682099172369e-06,
+      "max_norm_error": 5.329070518200751e-15
+    },
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 2048,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.7548362466330618,
+      "rate_rod_prediction": 0.7546488031941839,
+      "rate_fixed_unit_rods": 0.6369713246427642,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.797465909496278,
+        -0.39873245079019176,
+        0.7974659094962777
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.00047878337949324655,
+      "relative_clock_error": 0.0002483849945624783,
+      "fringe_visibility": 0.9999999780241714,
+      "max_negative_band_fraction": 1.8030793989698938e-06,
+      "max_norm_error": 1.3211653993039363e-14
+    },
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 256,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.8456433575689123,
+      "rate_rod_prediction": 0.8454254269742193,
+      "rate_fixed_unit_rods": 0.8891671660169134,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.47167043096850075,
+        -0.23583491743066543,
+        0.4716704309685007
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.00060818624066396,
+      "relative_clock_error": 0.00025777624819367517,
+      "fringe_visibility": 0.9999999813662123,
+      "max_negative_band_fraction": 6.9505962294984355e-06,
+      "max_norm_error": 5.440092820663267e-15
+    },
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 512,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.8456412356982589,
+      "rate_rod_prediction": 0.8454236167084789,
+      "rate_fixed_unit_rods": 0.8891637643042137,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.4716747054885068,
+        -0.23583705468799707,
+        0.47167470548850676
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.0006145980191064823,
+      "relative_clock_error": 0.00025740822172348743,
+      "fringe_visibility": 0.9999999809873682,
+      "max_negative_band_fraction": 7.2167874151753585e-06,
+      "max_norm_error": 7.105427357601002e-15
+    },
+    {
+      "spacing": 0.000125,
+      "ticks_per_period": 2048,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.3,
+      "quadrature_order": 5,
+      "rate_measured": 0.845640571571399,
+      "rate_rod_prediction": 0.8454230553334295,
+      "rate_fixed_unit_rods": 0.8891627069783232,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.4716760310884276,
+        -0.2358377174871293,
+        0.47167603108842754
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.000616586418504782,
+      "relative_clock_error": 0.0002572868537205064,
+      "fringe_visibility": 0.9999999808692063,
+      "max_negative_band_fraction": 7.333082001517179e-06,
+      "max_norm_error": 1.3211653993039363e-14
+    }
+  ],
+  "width_controls": [
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.0,
+      "quadrature_order": 5,
+      "rate_measured": 0.7548528676302784,
+      "rate_rod_prediction": 0.7548547121453554,
+      "rate_fixed_unit_rods": 0.6373004377757915,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7971784080969584,
+        -0.3985892040484792,
+        0.7971784080969584
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 4.769903073803538e-05,
+      "relative_clock_error": -2.443536547325209e-06,
+      "fringe_visibility": 0.9999999871604085,
+      "max_negative_band_fraction": 1.8176998934360533e-06,
+      "max_norm_error": 5.773159728050814e-15
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.15,
+      "quadrature_order": 5,
+      "rate_measured": 0.7548187961069098,
+      "rate_rod_prediction": 0.7549110960262649,
+      "rate_fixed_unit_rods": 0.6373965729631886,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7970996800896646,
+        -0.39854984004483235,
+        0.7970996800896646
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 7.039298020265299e-05,
+      "relative_clock_error": -0.00012226594607089858,
+      "fringe_visibility": 0.9999999848669624,
+      "max_negative_band_fraction": 1.8143308687218244e-06,
+      "max_norm_error": 1.1546319456101628e-14
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 0.0,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.9,
+      "quadrature_order": 5,
+      "rate_measured": 0.7536260306902256,
+      "rate_rod_prediction": 0.7568695604270393,
+      "rate_fixed_unit_rods": 0.6407291944602728,
+      "rate_continuum_ray": 0.7548774632013839,
+      "displacement": [
+        0.7943564708857732,
+        -0.39717823542908054,
+        0.7943564708857733
+      ],
+      "displacement_geodesic": [
+        0.797146608743133,
+        -0.3985733043715665,
+        0.797146608743133
+      ],
+      "endpoint_error_norm": 0.004185206790641679,
+      "relative_clock_error": -0.00428545406818015,
+      "fringe_visibility": 0.9999999054685186,
+      "max_negative_band_fraction": 1.7743568380824276e-06,
+      "max_norm_error": 1.2212453270876722e-14
+    }
+  ],
+  "quadrature_control": {
+    "spacing": 0.000125,
+    "ticks_per_period": 1024,
+    "phase": 0.0,
+    "amplitude": 0.25,
+    "mass": 18.0,
+    "split": 0.012,
+    "momentum": [
+      9.0,
+      -4.5,
+      9.0
+    ],
+    "sigma_p": 0.3,
+    "quadrature_order": 7,
+    "rate_measured": 0.7548362989642419,
+    "rate_rod_prediction": 0.7546488554842012,
+    "rate_fixed_unit_rods": 0.6369713761402506,
+    "rate_continuum_ray": 0.7548774632013839,
+    "displacement": [
+      0.7974659410795474,
+      -0.39873246658180816,
+      0.7974659410795475
+    ],
+    "displacement_geodesic": [
+      0.797146608743133,
+      -0.3985733043715665,
+      0.797146608743133
+    ],
+    "endpoint_error_norm": 0.0004788307543681462,
+    "relative_clock_error": 0.00024838503189728023,
+    "fringe_visibility": 0.9999999780242532,
+    "max_negative_band_fraction": 1.8113623647158358e-06,
+    "max_norm_error": 9.547918011776346e-15
+  },
+  "split_control": {
+    "spacing": 0.000125,
+    "ticks_per_period": 1024,
+    "phase": 0.0,
+    "amplitude": 0.25,
+    "mass": 18.0,
+    "split": 0.006,
+    "momentum": [
+      9.0,
+      -4.5,
+      9.0
+    ],
+    "sigma_p": 0.3,
+    "quadrature_order": 5,
+    "rate_measured": 0.7548363066163924,
+    "rate_rod_prediction": 0.7546488649775352,
+    "rate_fixed_unit_rods": 0.6369713914694526,
+    "rate_continuum_ray": 0.7548774632013839,
+    "displacement": [
+      0.7974659278338584,
+      -0.39873245995897,
+      0.7974659278338583
+    ],
+    "displacement_geodesic": [
+      0.797146608743133,
+      -0.3985733043715665,
+      0.797146608743133
+    ],
+    "endpoint_error_norm": 0.00047881088584639844,
+    "relative_clock_error": 0.0002483825889842972,
+    "fringe_visibility": 0.9999999945060634,
+    "max_negative_band_fraction": 1.8106791908040092e-06,
+    "max_norm_error": 8.326672684688674e-15
+  },
+  "static": {
+    "spacing": 0.000125,
+    "ticks_per_period": 1024,
+    "phase": 0.0,
+    "amplitude": 0.0,
+    "mass": 18.0,
+    "split": 0.012,
+    "momentum": [
+      9.0,
+      -4.5,
+      9.0
+    ],
+    "sigma_p": 0.3,
+    "quadrature_order": 5,
+    "rate_measured": 0.7999550936329428,
+    "rate_rod_prediction": 0.7997433255147542,
+    "rate_fixed_unit_rods": 0.7997433255147542,
+    "rate_continuum_ray": 0.8000000000000002,
+    "displacement": [
+      0.6286768445830576,
+      -0.31433802500347474,
+      0.6286768445830577
+    ],
+    "displacement_geodesic": [
+      0.6283185307179586,
+      -0.3141592653589793,
+      0.6283185307179586
+    ],
+    "endpoint_error_norm": 0.0005373384988483223,
+    "relative_clock_error": 0.0002647951054199904,
+    "fringe_visibility": 0.999999979959039,
+    "max_negative_band_fraction": 8.71634753456471e-15,
+    "max_norm_error": 5.972999872483342e-14
+  },
+  "rest": {
+    "spacing": 0.000125,
+    "ticks_per_period": 1024,
+    "phase": 0.0,
+    "amplitude": 0.25,
+    "mass": 18.0,
+    "split": 0.012,
+    "momentum": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sigma_p": 0.0,
+    "quadrature_order": 5,
+    "rate_measured": 1.0000000000000886,
+    "rate_rod_prediction": 0.9999999999999973,
+    "rate_fixed_unit_rods": 0.9999999999999973,
+    "rate_continuum_ray": 1.0,
+    "displacement": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "displacement_geodesic": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "endpoint_error_norm": 0.0,
+    "relative_clock_error": 9.126033262418787e-14,
+    "fringe_visibility": 1.0000000000000016,
+    "max_negative_band_fraction": 1.0103029524088925e-14,
+    "max_norm_error": 2.353672812205332e-14
+  },
+  "adiabatic_controls": [
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 2.25,
+      "split": 0.012,
+      "momentum": [
+        1.125,
+        -0.5625,
+        1.125
+      ],
+      "sigma_p": 0.0,
+      "quadrature_order": 5,
+      "rate_measured": 0.8446625041380832,
+      "rate_rod_prediction": 0.8449810986036947,
+      "rate_fixed_unit_rods": 0.8883773352863161,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.4720848301354918,
+        -0.2360424150677459,
+        0.4720848301354918
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.0012298842774268737,
+      "relative_clock_error": -0.0003770433044455457,
+      "fringe_visibility": 0.9999990961864875,
+      "max_negative_band_fraction": 0.0004806416553770898,
+      "max_norm_error": 5.329070518200751e-15
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 4.5,
+      "split": 0.012,
+      "momentum": [
+        2.25,
+        -1.125,
+        2.25
+      ],
+      "sigma_p": 0.0,
+      "quadrature_order": 5,
+      "rate_measured": 0.8454299754058252,
+      "rate_rod_prediction": 0.845508583129578,
+      "rate_fixed_unit_rods": 0.8891067343839104,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.471513133262781,
+        -0.2357565666313905,
+        0.471513133262781
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 0.0003723389683606693,
+      "relative_clock_error": -9.297093527049771e-05,
+      "fringe_visibility": 0.9999997783275922,
+      "max_negative_band_fraction": 0.00012009906242671509,
+      "max_norm_error": 5.329070518200751e-15
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 9.0,
+      "split": 0.012,
+      "momentum": [
+        4.5,
+        -2.25,
+        4.5
+      ],
+      "sigma_p": 0.0,
+      "quadrature_order": 5,
+      "rate_measured": 0.8456560469395313,
+      "rate_rod_prediction": 0.8456751776842997,
+      "rate_fixed_unit_rods": 0.8893090091860667,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.47131497179801995,
+        -0.23565748589900998,
+        0.47131497179801995
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 7.509677121911307e-05,
+      "relative_clock_error": -2.262185916435122e-05,
+      "fringe_visibility": 0.9999999443906055,
+      "max_negative_band_fraction": 2.939461234652274e-05,
+      "max_norm_error": 9.769962616701378e-15
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 18.0,
+      "split": 0.012,
+      "momentum": [
+        9.0,
+        -4.5,
+        9.0
+      ],
+      "sigma_p": 0.0,
+      "quadrature_order": 5,
+      "rate_measured": 0.8457006473694281,
+      "rate_rod_prediction": 0.8457054512307927,
+      "rate_fixed_unit_rods": 0.8893536873774313,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.4712817231998432,
+        -0.2356408615999216,
+        0.4712817231998432
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 2.5223873953955644e-05,
+      "relative_clock_error": -5.6803008158246016e-06,
+      "fringe_visibility": 0.9999999854467871,
+      "max_negative_band_fraction": 7.355782938145428e-06,
+      "max_norm_error": 5.10702591327572e-15
+    },
+    {
+      "spacing": 0.0,
+      "ticks_per_period": 2048,
+      "phase": 1.5707963267948966,
+      "amplitude": 0.25,
+      "mass": 36.0,
+      "split": 0.012,
+      "momentum": [
+        18.0,
+        -9.0,
+        18.0
+      ],
+      "sigma_p": 0.0,
+      "quadrature_order": 5,
+      "rate_measured": 0.8457164126030399,
+      "rate_rod_prediction": 0.8457176031196291,
+      "rate_fixed_unit_rods": 0.8893672817935576,
+      "rate_continuum_ray": 0.845719610192621,
+      "displacement": [
+        0.4712669382578981,
+        -0.23563346912894906,
+        0.4712669382578981
+      ],
+      "displacement_geodesic": [
+        0.4712649072838739,
+        -0.23563245364193694,
+        0.4712649072838739
+      ],
+      "endpoint_error_norm": 3.046461036354531e-06,
+      "relative_clock_error": -1.4076999045320449e-06,
+      "fringe_visibility": 0.9999999967823766,
+      "max_negative_band_fraction": 1.83610130843892e-06,
+      "max_norm_error": 6.217248937900877e-15
+    }
+  ]
+}
