@@ -1,0 +1,261 @@
+{
+  "excluded_self": "data/artifact_manifest.json",
+  "file_count": 51,
+  "files": [
+    {
+      "path": "code/audit_integrity.py",
+      "bytes": 12688,
+      "sha256": "392a054174377fee53a0f197e5fb203dea72eab6adab09125572cd664197066f"
+    },
+    {
+      "path": "code/run_checks.py",
+      "bytes": 7383,
+      "sha256": "9df36f17d7b7753dcde7e64c439ed3fe96b8bc0840aac55b4dffb6ad49db9f0b"
+    },
+    {
+      "path": "data/check_results.json",
+      "bytes": 6871,
+      "sha256": "df13cd874e268bd660f6408e2237d4bb7a2fd3a041b4854f93e7e2d7d8a378d4"
+    },
+    {
+      "path": "data/final_integrity.json",
+      "bytes": 10709,
+      "sha256": "968c25faff8bf223f27a140304a1876c418253bff84d8f7ed78d1d7f02fd1e41"
+    },
+    {
+      "path": "data/prior_package_manifest.json",
+      "bytes": 180347,
+      "sha256": "363e7d681e02c6a31554326fc32ae407c4001527a35754c073d228fc08b3c915"
+    },
+    {
+      "path": "ledgers/audit_reading_log.md",
+      "bytes": 9781,
+      "sha256": "3af4b591b94dae223268b0270106b892d67daef920bcef739efa04a70fcfe91f"
+    },
+    {
+      "path": "ledgers/audit_source_checks.md",
+      "bytes": 11754,
+      "sha256": "6e8c6bfa08f8fc99e5e748e1529700fc46630fe9461b83e83e2a7d2583ee0a78"
+    },
+    {
+      "path": "ledgers/baseline_completion_log.md",
+      "bytes": 16777,
+      "sha256": "81ff6bbc50a72ef6af6799401717560350026bb6b052e5cf1e06eb5addec207b"
+    },
+    {
+      "path": "ledgers/cone_reading_log.md",
+      "bytes": 3096,
+      "sha256": "84296bd187f218cf15f7aa3a6c21497efe26d1c0562befab2e258107ec34218b"
+    },
+    {
+      "path": "ledgers/cone_sources.md",
+      "bytes": 5892,
+      "sha256": "6d32091596c22de6e25a5f02421d0d2afe0c6357f24b0f07c145c675cf402055"
+    },
+    {
+      "path": "ledgers/genuine_resource_symmetry_ledger.md",
+      "bytes": 3075,
+      "sha256": "af266b3140451e24108b00839891fa758763f101a7d5d93572d6d7be9cbc9b95"
+    },
+    {
+      "path": "ledgers/geometry_input_dependency_ledger.md",
+      "bytes": 3541,
+      "sha256": "fae386d5ea530b4f0b870a401e6fbdf5e54a82e5f4b3622d7da195154ce3d512"
+    },
+    {
+      "path": "ledgers/modular_configuration_ledger.md",
+      "bytes": 5615,
+      "sha256": "37117d479ca81b8b41d492214d2e6a677328b533a6e83f43dff9780a0ce4a1b9"
+    },
+    {
+      "path": "ledgers/modular_reading_log.md",
+      "bytes": 4977,
+      "sha256": "13bf0aa3e38a50ab8c6ca6b2bf821db5f898eb62ae8226b33e9f1fa4b31925d5"
+    },
+    {
+      "path": "ledgers/modular_sources.md",
+      "bytes": 10572,
+      "sha256": "559fc1f52b972f1e9192143ea9e890039200d3bce151b95ee1f05ce19cccd428"
+    },
+    {
+      "path": "ledgers/negative_control_ledger.md",
+      "bytes": 7857,
+      "sha256": "f1e8805b92d6198a37e85e5e737442baa99a3d448cb7ca7209665f152957cd9b"
+    },
+    {
+      "path": "ledgers/physical_assumption_and_emergence_ledger.md",
+      "bytes": 3470,
+      "sha256": "512e7cebbaef92eeac4c0b8095eeea74c3900ab49a7ec2fdaad51495aca8bb49"
+    },
+    {
+      "path": "ledgers/primary_source_verification_ledger.md",
+      "bytes": 5851,
+      "sha256": "7cc0b4d0a3b8e8d2102db795153fa92116e9d22fe725d88a4cf3b100d05c57a2"
+    },
+    {
+      "path": "ledgers/resource_reading_log.md",
+      "bytes": 2468,
+      "sha256": "2a4ac6e5442bf6306f0f6fb115b22eb1e9e09d6f08676f9a5451a6211b500efc"
+    },
+    {
+      "path": "ledgers/spectral_atlas_consistency_ledger.md",
+      "bytes": 2386,
+      "sha256": "ead68e0785a943477a321d431bcd8a998a42debc28434507001eab3b65159327"
+    },
+    {
+      "path": "ledgers/theorem_dependency_graph.md",
+      "bytes": 3077,
+      "sha256": "3ad5e9b339ac36709d39cbaa49c229325b63e7f6157803083023b6e762d40b41"
+    },
+    {
+      "path": "ledgers/translation_cone_classification.md",
+      "bytes": 6793,
+      "sha256": "8dbb60a6e41665c9e0935c8ea22eb079466590da115e0bcf6e28220142e9360b"
+    },
+    {
+      "path": "paper/Asymptotic_Resource_Constraints_on_Modular_Symmetry.md",
+      "bytes": 13845,
+      "sha256": "50e4c98313fd5db51ee86f35583731396612a6d623011e151ee7cafaba943b84"
+    },
+    {
+      "path": "proofs/atlas_proofs.md",
+      "bytes": 10118,
+      "sha256": "60e579539957f22157fc231f0bca7c7f68b28bcdda4d897c3979503882408b15"
+    },
+    {
+      "path": "proofs/audit_proofs.md",
+      "bytes": 28346,
+      "sha256": "766a3773d30a1fc2336ee21fdf29481e6ec0c9e8ef9f4701aeed74e716a49bd1"
+    },
+    {
+      "path": "proofs/cone_and_space_proofs.md",
+      "bytes": 19523,
+      "sha256": "8c537e97c3505f54110cbced69c824d3e7fa2e872105860f699c4b0462a42a7f"
+    },
+    {
+      "path": "proofs/modular_proofs.md",
+      "bytes": 18810,
+      "sha256": "69d3b0fe0ce75e779e476d4ed54c6e984bef22bfc3415bd9f4775b1faa8f66f6"
+    },
+    {
+      "path": "proofs/resource_proofs.md",
+      "bytes": 12978,
+      "sha256": "fa42d9ff60dabcf411bd7cfe284d5179522ebd711d04f6b2e07813077667c4ad"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6653,
+      "sha256": "d6bdfc53dd4841e3a671088f3473a9347e9230bb106d01309717d2d79c414dc0"
+    },
+    {
+      "path": "sources/wiesbrock_192.ps",
+      "bytes": 166016,
+      "sha256": "c33d35f8dbdf77fd0dae9172fe0f11249feb6a6ec5823221ded7624133ca9a6f"
+    },
+    {
+      "path": "sources/wiesbrock_192_rawtext.txt",
+      "bytes": 16972,
+      "sha256": "4b8b89d57cf65ca56e376f891eb85110003b30f4c255b20bfec4e66a4c205bae"
+    },
+    {
+      "path": "sources/wiesbrock_193.ps",
+      "bytes": 247051,
+      "sha256": "fbec9ebc76c7969480409eb68fb6785e7c69980c6755b77689df22d42ca5bba4"
+    },
+    {
+      "path": "sources/wiesbrock_193_rawtext.txt",
+      "bytes": 41085,
+      "sha256": "b7d89ff711402b52be2d4350f64f04e4787d180e05799d66ef144a52866e8959"
+    },
+    {
+      "path": "WP17_integration_report.md",
+      "bytes": 1485,
+      "sha256": "9f69dd36c21a562ff898802c08f0fafa54cca11df79e7e2af1541131d116163d"
+    },
+    {
+      "path": "WPM2_final_integrity_audit.md",
+      "bytes": 3214,
+      "sha256": "fe6a113cc354284fc729327b55cd18160ce90dc10b0d372ce0dbd4672aa34601"
+    },
+    {
+      "path": "WPM2_final_synthesis.md",
+      "bytes": 19465,
+      "sha256": "7c59b8abb6686ccfa3eee31a17d758ebc177152d28a9d0682a98389e9747ec8c"
+    },
+    {
+      "path": "WPM2_prior_package_preservation_manifest.md",
+      "bytes": 2011,
+      "sha256": "e67ea8400941f6bb7a3e9a61efcbf9520c37c9fa9446d25c157cdc6ef472e882"
+    },
+    {
+      "path": "WPM2_proofs.md",
+      "bytes": 1558,
+      "sha256": "47e33cbe011150301fabae3afa7b355ebe9fdd3606a691232e5d7645f431fa73"
+    },
+    {
+      "path": "WPM2_REQUEST.md",
+      "bytes": 67561,
+      "sha256": "3fbc0c743f8322e6231a2c160d24ce6b871edf34ad98b7f484728461f864514d"
+    },
+    {
+      "path": "WPM2_research_log.md",
+      "bytes": 9832,
+      "sha256": "8ff2bffb62645feb1f371f0d7545374159860f734cce84aabe7d6ddebfa3ca21"
+    },
+    {
+      "path": "WPM2_WPM_technical_audit.md",
+      "bytes": 25875,
+      "sha256": "f8959229e7f87abe9545e149a5edf058e66fd9375cf861e457a5e6e09bba30c4"
+    },
+    {
+      "path": "WPM2A_algebra_first_foundations.md",
+      "bytes": 7571,
+      "sha256": "8096110be901e6c513216e9d3bbe9088f96484f251b307c07d9be5a8390c99ba"
+    },
+    {
+      "path": "WPM2B_modular_symmetry_group_reconstruction.md",
+      "bytes": 11989,
+      "sha256": "42f0b8ff235764afea01a5bbf01fa88f50ad05d00105790eac825c13d48ae9db"
+    },
+    {
+      "path": "WPM2C_genuine_resource_modular_compatibility.md",
+      "bytes": 7088,
+      "sha256": "85e874dc835dae72880c0c76a643456c335c0b2ab7385ab1c502f2ceba3e3a54"
+    },
+    {
+      "path": "WPM2D_translation_cones_and_lorentzian_symmetry.md",
+      "bytes": 13529,
+      "sha256": "9b77560367629e4ce3271a304dc09023ec9e7c69b003a5db2a9e902e57cdfb34"
+    },
+    {
+      "path": "WPM2E_spacetime_and_homogeneous_space_reconstruction.md",
+      "bytes": 11388,
+      "sha256": "d91e2b33fdac9e2267905b73b3c7f5eb22b3742fe72d1d2bacecea9143721edc"
+    },
+    {
+      "path": "WPM2F_compatible_spectral_atlases.md",
+      "bytes": 5388,
+      "sha256": "7940f1d1bc0acdad42c3d0d6e5830ec8fd5d53c67ac1a65def22dc6b60799587"
+    },
+    {
+      "path": "WPM2G_physical_selection_of_modular_configurations.md",
+      "bytes": 8975,
+      "sha256": "dcfbeacb664262c2df3a78d37e0cc2a21a0da3bb1231bfe8fb2ccd0ebb43cce0"
+    },
+    {
+      "path": "WPM2H_general_physical_causal_diamonds.md",
+      "bytes": 8217,
+      "sha256": "698c8f7baa8787a719e606bbbaa484b45a81f6c5e637ab850e6bfc39841aedc7"
+    },
+    {
+      "path": "WPM2I_substrate_independent_realizations.md",
+      "bytes": 5036,
+      "sha256": "d3447341ee420aae661d4deea99465012e64c6a693b288e735400ca3a53f3e02"
+    },
+    {
+      "path": "WPM2J_interface_with_WP17.md",
+      "bytes": 3691,
+      "sha256": "f7a4830ee0ee32b63061fe0665c4cde979017d6f40da853988193faaea581729"
+    }
+  ]
+}

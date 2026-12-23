@@ -1,0 +1,314 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.4.2",
+  "tolerance": 2e-11,
+  "script_sha256": "9df36f17d7b7753dcde7e64c439ed3fe96b8bc0840aac55b4dffb6ad49db9f0b",
+  "checks": [
+    {
+      "name": "faithful_correlated_reference",
+      "passed": true,
+      "evidence": {
+        "min_eigenvalue": 0.09890805572070913,
+        "correlation": 0.6043677771171636,
+        "product_defect": 0.3021838885585818
+      }
+    },
+    {
+      "name": "spectral_rank_at_theta_0.000000",
+      "passed": true,
+      "evidence": {
+        "theta": 0.0,
+        "rank": 1,
+        "determinant_modulus": 0.0
+      }
+    },
+    {
+      "name": "spectral_rank_at_theta_0.100000",
+      "passed": true,
+      "evidence": {
+        "theta": 0.1,
+        "rank": 2,
+        "determinant_modulus": 0.09933466539753058
+      }
+    },
+    {
+      "name": "spectral_rank_at_theta_0.785398",
+      "passed": true,
+      "evidence": {
+        "theta": 0.7853981633974483,
+        "rank": 2,
+        "determinant_modulus": 0.4999999999999997
+      }
+    },
+    {
+      "name": "spectral_rank_at_theta_1.570796",
+      "passed": true,
+      "evidence": {
+        "theta": 1.5707963267948966,
+        "rank": 1,
+        "determinant_modulus": 1.3668035872266411e-16
+      }
+    },
+    {
+      "name": "spectral_rank_at_theta_3.141593",
+      "passed": true,
+      "evidence": {
+        "theta": 3.141592653589793,
+        "rank": 1,
+        "determinant_modulus": 3.236828524569472e-16
+      }
+    },
+    {
+      "name": "standard_modular_reference_fixed",
+      "passed": true,
+      "evidence": {
+        "hs_error": 9.614813431917819e-17
+      }
+    },
+    {
+      "name": "product_reference_and_tangent_test",
+      "passed": true,
+      "evidence": {
+        "local_leakage": 1.779931110609903e-16,
+        "interacting_leakage": 0.9999999999999998
+      }
+    },
+    {
+      "name": "rank_semiring_and_conjugation",
+      "passed": true,
+      "evidence": {
+        "sum_rank": 3,
+        "product_rank": 2
+      }
+    },
+    {
+      "name": "regional_scale_pair_01",
+      "passed": true,
+      "evidence": {
+        "e": "1/2",
+        "physical_price": "3"
+      }
+    },
+    {
+      "name": "regional_scale_pair_02",
+      "passed": true,
+      "evidence": {
+        "e": "2/3",
+        "physical_price": "4"
+      }
+    },
+    {
+      "name": "regional_scale_pair_12",
+      "passed": true,
+      "evidence": {
+        "e": "5/6",
+        "physical_price": "5"
+      }
+    },
+    {
+      "name": "scale_cycle_obstruction",
+      "passed": true,
+      "evidence": {
+        "inconsistent_cycle": "6/5"
+      }
+    },
+    {
+      "name": "scale_cocycle",
+      "passed": true,
+      "evidence": {
+        "nested": "1/2"
+      }
+    },
+    {
+      "name": "unbounded_distance_requires_growing_scales",
+      "passed": true,
+      "evidence": {
+        "regions": [
+          {
+            "regional_diameter": 1,
+            "normalized_diameter": 1,
+            "scale": 1
+          },
+          {
+            "regional_diameter": 10,
+            "normalized_diameter": 1,
+            "scale": 10
+          },
+          {
+            "regional_diameter": 100,
+            "normalized_diameter": 1,
+            "scale": 100
+          },
+          {
+            "regional_diameter": 1000,
+            "normalized_diameter": 1,
+            "scale": 1000
+          }
+        ]
+      }
+    },
+    {
+      "name": "snowflake_not_length",
+      "passed": true,
+      "evidence": {
+        "refinement": [
+          {
+            "pieces": 1,
+            "segment_length": 1.0
+          },
+          {
+            "pieces": 4,
+            "segment_length": 2.0
+          },
+          {
+            "pieces": 16,
+            "segment_length": 4.0
+          },
+          {
+            "pieces": 64,
+            "segment_length": 8.0
+          },
+          {
+            "pieces": 256,
+            "segment_length": 16.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "finite_overlap_spurious_centre_causality",
+      "passed": true,
+      "evidence": {
+        "p": [
+          0.0,
+          0.0
+        ],
+        "q": [
+          -0.1,
+          0.3
+        ],
+        "half_width": 0.1
+      }
+    },
+    {
+      "name": "relay_error_must_be_aggregate",
+      "passed": true,
+      "evidence": {
+        "schedules": [
+          {
+            "links": 10,
+            "per_link_backward_error": 0.1,
+            "total_backward_error": 1.0
+          },
+          {
+            "links": 100,
+            "per_link_backward_error": 0.01,
+            "total_backward_error": 1.0
+          },
+          {
+            "links": 1000,
+            "per_link_backward_error": 0.001,
+            "total_backward_error": 1.0
+          },
+          {
+            "links": 10000,
+            "per_link_backward_error": 0.0001,
+            "total_backward_error": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "psd_cone_boundary_segment",
+      "passed": true,
+      "evidence": {
+        "midpoint_eigenvalues": [
+          0.0,
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "name": "pairwise_schedules_not_global",
+      "passed": true,
+      "evidence": {
+        "pairwise_feasible": [
+          true,
+          true,
+          true
+        ],
+        "globally_feasible": false
+      }
+    }
+  ],
+  "passed": 20,
+  "failed": 0,
+  "modular_witness": [
+    {
+      "theta": 0.0,
+      "schmidt_singular_values": [
+        0.9999999999999999,
+        7.850462293418876e-17
+      ]
+    },
+    {
+      "theta": 0.1,
+      "schmidt_singular_values": [
+        0.9950041652780256,
+        0.09983341664682813
+      ]
+    },
+    {
+      "theta": 0.7853981633974483,
+      "schmidt_singular_values": [
+        0.7071067811865475,
+        0.7071067811865475
+      ]
+    },
+    {
+      "theta": 1.5707963267948966,
+      "schmidt_singular_values": [
+        0.9999999999999999,
+        2.0014830212433607e-16
+      ]
+    },
+    {
+      "theta": 3.141592653589793,
+      "schmidt_singular_values": [
+        0.9999999999999997,
+        4.002966042486722e-16
+      ]
+    }
+  ],
+  "regional_generator_transport": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "e": "1/2",
+      "lambda_u": "3",
+      "price": "3"
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "e": "2/3",
+      "lambda_u": "4",
+      "price": "4"
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "e": "5/6",
+      "lambda_u": "5",
+      "price": "5"
+    }
+  ],
+  "scope": "Finite exact/analytic witnesses; no full-spectrum oracle or continuum proof."
+}
