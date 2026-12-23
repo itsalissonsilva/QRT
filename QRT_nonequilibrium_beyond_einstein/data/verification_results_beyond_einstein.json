@@ -1,0 +1,142 @@
+{
+  "all_passed": true,
+  "num_suites": 5,
+  "num_passed": 5,
+  "suites": [
+    {
+      "name": "Suite N1: Onsager Relaxation of DR-QCA Links (Hysteresis, Second Law & UV Softening)",
+      "pulse_params": {
+        "A_0": 1.0,
+        "t0": 5.0,
+        "sigma_t": 1.0
+      },
+      "regimes": {
+        "einstein_equilibrium_tau=0": {
+          "tau_rel": 0.0,
+          "total_entropy_produced": 0.0,
+          "min_entropy_production_rate": 0.0,
+          "hysteresis_loop_area_oint_q_dm": -6.9440135607758136e-12,
+          "peak_time_lag_t_peak_minus_t0": 0.0,
+          "peak_curvature_q_peak": 1.0,
+          "peak_redshift_delta_J_rad_over_J0": -0.07740831197061987
+        },
+        "weak_noneq_tau=0.05": {
+          "tau_rel": 0.05,
+          "total_entropy_produced": 0.044219803625899286,
+          "min_entropy_production_rate": 8.087039548018369e-52,
+          "hysteresis_loop_area_oint_q_dm": -0.04418257741532067,
+          "peak_time_lag_t_peak_minus_t0": 0.04999999999999982,
+          "peak_curvature_q_peak": 0.9987548746212117,
+          "peak_redshift_delta_J_rad_over_J0": -0.07731192891685609
+        },
+        "moderate_noneq_tau=1.0": {
+          "tau_rel": 1.0,
+          "total_entropy_produced": 0.4291622318944247,
+          "min_entropy_production_rate": 1.3887943864964021e-11,
+          "hysteresis_loop_area_oint_q_dm": -0.4291584835307538,
+          "peak_time_lag_t_peak_minus_t0": 0.6950000000000003,
+          "peak_curvature_q_peak": 0.7841418926348939,
+          "peak_redshift_delta_J_rad_over_J0": -0.06069910025431417
+        },
+        "strong_UV_damping_tau=5.0": {
+          "tau_rel": 5.0,
+          "total_entropy_produced": 0.25122066687084477,
+          "min_entropy_production_rate": 2.777588772992804e-12,
+          "hysteresis_loop_area_oint_q_dm": -0.25282538152927053,
+          "peak_time_lag_t_peak_minus_t0": 1.4649999999999999,
+          "peak_curvature_q_peak": 0.342279441251416,
+          "peak_redshift_delta_J_rad_over_J0": -0.026495273769519066
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite N2: Corrected Finsler Criterion (Loewner Incomparability + Nested Control)",
+      "nested_nonproportional_control_defect": 1.4210854715202004e-14,
+      "cases": {
+        "delta=0.0": {
+          "delta_irrev": 0.0,
+          "is_loewner_incomparable": false,
+          "finsler_parallelogram_violation": 8.881784197001252e-16,
+          "irreversibility_length_gap_u": 0.0
+        },
+        "delta=0.05": {
+          "delta_irrev": 0.05,
+          "is_loewner_incomparable": true,
+          "finsler_parallelogram_violation": 0.10000000000000142,
+          "irreversibility_length_gap_u": 0.02469507659595993
+        },
+        "delta=0.25": {
+          "delta_irrev": 0.25,
+          "is_loewner_incomparable": true,
+          "finsler_parallelogram_violation": 0.5000000000000009,
+          "irreversibility_length_gap_u": 0.1180339887498949
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite N3: Exact Second-Order Non-Equilibrium Gravity = Type II_1 Quantum Fisher Information",
+      "commuting": {
+        "minus_d2S_II_numeric": 0.8502462733872562,
+        "FQ_exact": 0.8502462538911876,
+        "rel_error": 2.292990831673521e-08
+      },
+      "noncommuting": {
+        "minus_d2S_II_numeric": 3.2843100683521698,
+        "FQ_type_II1_exact_formula": 3.2843099906498057,
+        "FQ_bare_matter_BKM": 4.999772167442017,
+        "rel_error": 2.365865716687979e-08
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite N4: Corrected 4D Wald Entropy -> Exact Metric Starobinsky R + beta R^2 Gravity",
+      "beta": 0.16,
+      "exact_starobinsky_scalaron_mass_1_over_sqrt_6beta": 1.0206207261596576,
+      "general_curved_plus_lapse": {
+        "green_err": 2.2737367544323206e-13,
+        "delta_K_B": -126.97533790642615,
+        "eta_delta_A": -0.7535614878454446,
+        "einstein_only_residual": 127.7288993942716,
+        "starobinsky_4d_wald_residual": 8.526512829121202e-14
+      },
+      "auditor_lapse_only_flat_spatial_test": {
+        "green_err": 2.2737367544323206e-13,
+        "delta_K_B": -127.030927266434,
+        "eta_delta_A": -0.0,
+        "einstein_only_residual": 127.030927266434,
+        "starobinsky_4d_wald_residual": 7.105427357601002e-14
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite N5: Four-Axis Beyond-Einstein Phase Diagram & Exact Einstein-Hilbert Corner (0,0,0,0)",
+      "axes": {
+        "axis_1_dynamical_relaxation_tau_rel": {
+          "at_equilibrium_0": -6.9440135607758136e-12,
+          "away_from_equilibrium": -0.4291584835307538,
+          "new_physics": "Viscous/relaxational gravity, hysteresis, arrow of time (dS_prod/dt >= 0), UV spike softening"
+        },
+        "axis_2_resource_irreversibility_delta": {
+          "at_equilibrium_0": 8.881784197001252e-16,
+          "away_from_equilibrium": 0.5000000000000009,
+          "new_physics": "Non-Riemannian Finsler geometry for Loewner-incomparable spectra (nested forms stay Euclidean)"
+        },
+        "axis_3_finite_amplitude_quantum_fisher_eps2_FQ": {
+          "at_equilibrium_0": 0.0,
+          "away_from_equilibrium": 3.2843099906498057,
+          "new_physics": "Exact second-order finite-trace cutoff entropy Hessian F_lift(X) = sum |X_jl|^2/max(p_j,p_l)"
+        },
+        "axis_4_nonmarkovian_gluing_alpha_over_eta": {
+          "at_equilibrium_0": 0.0,
+          "away_from_equilibrium": 127.030927266434,
+          "new_physics": "Exact 4D Wald entropy -> metric Starobinsky R + beta R^2 gravity, scalaron m_s = 1/sqrt(6 beta) = 1.02062"
+        }
+      },
+      "einstein_hilbert_recovered_at_0_0_0_0": true,
+      "all_4_beyond_einstein_signatures_active": true,
+      "passed": true
+    }
+  ]
+}
