@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{booktabs,array,graphicx,enumitem}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\usepackage[capitalise,nameinlink]{cleveref}
+\setlength{\emergencystretch}{2.5em}
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\KK}{\mathcal K}
+\newcommand{\B}{\mathcal B}
+\newcommand{\D}{\mathcal D}
+\newcommand{\E}{\mathcal E}
+\newcommand{\I}{\mathcal I}
+\newcommand{\Dt}{\widetilde D}
+\newcommand{\Db}{\bar D}
+\newcommand{\Qt}{\widetilde Q}
+\newcommand{\Qb}{\bar Q}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\cg}{\chi_{\rm gen}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\bI}{{\bar I}}
+\newcommand{\bJ}{{\bar J}}
+
+\title{Quantum Information Flow, Asymptotic Spectra\\ and Operational Cut Geometry}
+\author{[Authors withheld in this draft]}
+\date{Draft, 28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We relate the influence structure of quantum processes to the asymptotic spectra of tensors and, through them, to integral geometry.
+
+For a unitary process with input interfaces $I$ and output interfaces $J$, the Petz R\'enyi divergence of the erasure dichotomy, which compares the process with the same process after the inputs $I$ are replaced by noise, satisfies an exact identity: $\Db_\alpha=\log(d_Ie_J/d)+S_{2-\alpha}$. Here $S_{2-\alpha}$ is a R\'enyi entropy of the process's own Choi tensor across a directed cut. Consequently the interval $\alpha\in[1,2]$ reproduces the Jensen--Vrana spectral points of that tensor. The endpoint $\alpha=2$ is Strassen's flattening rank, and $\alpha=0$ gives the averaged-commutator measure of operator spreading.
+
+Multipartite influence decomposes into positive operator-support weights that Möbius inversion recovers. Pairwise influence does not compose for general channels.
+
+Arrival times of spectral influence define a measured wall space. The family of multipartite valuations of all subsets determines its measure, which pairwise distances do not. For isotropic propagation in the far field it reproduces the Euclidean mean-width prices, and in that regime operationally interior interfaces add nothing to the price.
+
+Finally, for any measure on cuts of a simplicial complex, the alternating sum of cut valuations equals the average Euler characteristic of the cut sections. When the cut valuations realise simplex mean widths, this is Regge curvature.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Asymptotic spectral theory assigns to tensors a compact space of monotone semiring homomorphisms that governs asymptotic convertibility~\cite{strassen1988,cvz2023}. The same idea applies to pure states under LOCC, where Jensen and Vrana found the spectrum $f_\beta(\psi)=\sum_k\lambda_k^\beta$, $\beta\in[0,1]$~\cite{jensenvrana2020}. It also applies to pairs of states (dichotomies), whose spectral points include sandwiched R\'enyi quantities~\cite{pvw2020}. A recent preprint showed that the tensor spectrum carries Euclidean geometry~\cite{eg2026}. Compatible spectral prices of tensors placed in a real Hilbert space assign a binary wire its length and a label shared by sites $S$ the mean width $W(S)$ of their convex hull. In earlier work~\cite{wp8} we characterised operational influence in quantum processes by the asymptotic spectrum of an \emph{erasure dichotomy}: the Choi state of a process paired with that of the same process after an input has been replaced by noise.
+
+This paper asks whether the multipartite information structure of quantum processes determines geometric valuations of the kind that appear in the Euclidean spectral theorem, and how far the chain
+\[
+\text{processes}\ \to\ \text{influence spectra}\ \to\ \text{operational cuts}\ \to\ \text{valuations}\ \to\ \text{discrete curvature}
+\]
+can be made exact. Our answer has four parts.
+
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item \emph{An exact correspondence between operational and preparation spectra} (\cref{sec:petz}). For a unitary process, the Petz R\'enyi influence family of an erasure dichotomy equals, order by order, the R\'enyi spectrum of the process's Choi tensor across a directed cut. Its segment $\alpha\in[1,2]$ is the Jensen--Vrana family, its endpoint $\alpha=2$ is Strassen's flattening rank, and its endpoint $\alpha=0$ is the averaged commutator. The Petz family is not, however, a family of spectral points of the dichotomy semiring; the sandwiched family is.
+\item \emph{Multipartite influence} (\cref{sec:multi}). Influence decomposes into positive weights on subsets of inputs, recoverable by Möbius inversion. Pairwise influence composes along chains for unitary processes, but not for channels, as secret sharing shows.
+\item \emph{Operational cut geometry} (\cref{sec:cuts}). Arrival times of spectral influence define walls, and the counting measure on sources and times defines a measured wall space. The multipartite valuations of all subsets determine the wall measure, whereas pairwise distances do not. For isotropic propagation in the far field, distances and multipartite valuations from this one measure reproduce the Euclidean length and mean width. Operationally interior interfaces, characterised by an arrival-time betweenness, add nothing to the price. Anisotropic and all-to-all dynamics are correctly identified as non-Euclidean.
+\item \emph{Curvature from cut sections} (\cref{sec:curvature}). For any measure on vertex bipartitions of a simplicial complex, the alternating sum of cut valuations equals the average Euler characteristic of the corresponding combinatorial sections. If the valuations realise simplex mean widths, this average is the Regge curvature functional, including boundary terms. Such realisations exist for flat complexes and for the curved complexes we test. The operational wall measure supplies them in the flat isotropic regime; a dynamical derivation in curved regimes is not obtained. The four-dimensional analogue requires double cuts and affine data beyond cut-split spectra.
+\end{enumerate}
+
+The ingredients have antecedents that we use explicitly:
+\begin{itemize}[leftmargin=*]
+\item conditional R\'enyi duality~\cite{tomamichel2014};
+\item the averaged commutator and the R\'enyi-2 entropy of Choi states~\cite{hosur2016,montanaro2010};
+\item cut metrics and measured walls~\cite{dezalaurent1997,cherix2004};
+\item Crofton formulas and valuations~\cite{santalo1976,klainrota1997,schneider2014};
+\item critical-point curvature of polyhedra~\cite{banchoff1967};
+\item Regge calculus~\cite{regge1961,cms1984}.
+\end{itemize}
+The contribution is the exact connections between them and the resulting operational account of which geometric structure is, and which is not, determined by quantum information flow.
+
+\section{Processes, interfaces and erasure dichotomies}\label{sec:setup}
+
+A process is a channel $\Phi:\B(\HH_{\rm in})\to\B(\HH_{\rm out})$ with tensor decompositions $\HH_{\rm in}=\bigotimes_k\HH_k$ and $\HH_{\rm out}=\bigotimes_l\KK_l$ into interfaces. For sets $I$ of inputs and $J$ of outputs write $d=\dim\HH_{\rm in}$, $d_I=\prod_{k\in I}\dim\HH_k$ and $e_J=\prod_{l\in J}\dim\KK_l$. Let $\Phi_J=\Tr_\bJ\circ\Phi$, and let $\D_I(\rho)=\tfrac{1}{d_I}\mathbb 1_I\otimes\Tr_I\rho$ be erasure of the inputs $I$. With the reference $R=\bigotimes_kR_k$ and $J(\Psi)=(\id_R\otimes\Psi)(\ket\Omega\langle\Omega|)$ the normalised Choi state, the \emph{erasure dichotomy} of $I\to J$ is
+\begin{equation}\label{eq:dich}
+\big(J_{IJ},\ \sigma_{IJ}\big)=\Big(J(\Phi_J),\ \tfrac{1}{d_I}\mathbb 1_{R_I}\otimes\Tr_{R_I}J(\Phi_J)\Big).
+\end{equation}
+Input $I$ has no influence on $J$, meaning that no ancilla-assisted intervention on $I$ with any background changes the statistics of $J$, if and only if $J_{IJ}=\sigma_{IJ}$, equivalently $[\B(\HH_I),\Phi_J^*(O)]=0$ for all $O$~\cite{beckman2001,eggeling2002,wp8}. The support condition $\sigma_{IJ}\ge d_I^{-2}J_{IJ}$ holds because erasure is a unitary 1-design average that includes the identity. Hence every divergence below is finite, and every Petz and sandwiched influence is bounded by $2\log d_I$.
+
+For unitary $W$, the Choi state is the reduction of the pure Choi vector $\ket W=(\mathbb 1\otimes W)\ket\Omega$, a tensor with parties $R_1,\dots,R_n,\KK_1,\dots,\KK_n$. The relevant bipartition is the \emph{directed cut}
+\begin{equation}
+C_{IJ}=\big(R_\bI\cup\KK_J\ \big|\ R_I\cup\KK_\bJ\big).
+\end{equation}
+Write $\tau_{IJ}=\Tr_{R_I}J_{IJ}$ for the reduced state on $R_\bI\KK_J$. Its nonzero spectrum is the normalised Schmidt spectrum $\{\lambda_k\}$ of $\ket W$ across $C_{IJ}$.
+
+\section{The operational--preparation spectral correspondence}\label{sec:petz}
+
+\begin{theorem}[Petz--Jensen--Vrana correspondence]\label{thm:petz}
+Let $W$ be unitary. For every real $\alpha$, with powers taken on supports,
+\begin{equation}\label{eq:petz}
+\Qb_\alpha(J_{IJ}\Vert\sigma_{IJ})=\Tr J_{IJ}^\alpha\sigma_{IJ}^{1-\alpha}=\Big(\frac{d_Ie_J}{d}\Big)^{\alpha-1}\Tr\tau_{IJ}^{2-\alpha}=\Big(\frac{d_Ie_J}{d}\Big)^{\alpha-1}f_{2-\alpha}(W;C_{IJ}),
+\end{equation}
+where $f_\beta=\sum_k\lambda_k^\beta$. Equivalently, for $\alpha\neq1$, and by continuity at $\alpha=1$,
+\begin{equation}\label{eq:petzentropy}
+\Db_\alpha(J_{IJ}\Vert\sigma_{IJ})=\log\frac{d_Ie_J}{d}+S_{2-\alpha}(\tau_{IJ}).
+\end{equation}
+\end{theorem}
+\begin{proof}
+The marginal of $\ket W$ on $\KK_\bJ$ is maximally mixed because $W$ is unitary. $J_{IJ}$ is the complementary marginal, so it has the same nonzero spectrum: $J_{IJ}=\frac{e_J}{d}\Pi$ with $\Pi$ a projection, and $J_{IJ}^\alpha=(e_J/d)^{\alpha-1}J_{IJ}$. Since $\sigma_{IJ}^{1-\alpha}=d_I^{\alpha-1}\mathbb 1\otimes\tau^{1-\alpha}$, we get $\Tr J^\alpha\sigma^{1-\alpha}=(d_Ie_J/d)^{\alpha-1}\Tr(\tau\cdot\tau^{1-\alpha})$.
+\end{proof}
+
+Identity~\eqref{eq:petzentropy} is the conditional-R\'enyi duality $\bar H^\downarrow_\alpha(A|B)=-\bar H^\downarrow_{2-\alpha}(A|C)$ for pure states~\cite{tomamichel2014}, specialised to the flat Choi state and the directed cut. What is new is its reading. The Petz influence family of an erasure dichotomy \emph{is} the R\'enyi spectrum of the process's preparation across $C_{IJ}$. We verified~\eqref{eq:petz} numerically for single and grouped interfaces and mixed dimensions, to $2\times10^{-13}$ (\cref{fig:summary}a).
+
+\begin{corollary}[Three distinguished orders]\label{cor:orders}
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item \emph{Strassen endpoint.} $\Db_2(J_{IJ}\Vert\sigma_{IJ})=\log\big(d_Ie_J r_{IJ}/d\big)$, where $r_{IJ}$ is the flattening rank of $\ket W$ across $C_{IJ}$, a point of Strassen's asymptotic spectrum. The rank satisfies $d/(d_Ie_J)\le r_{IJ}\le\min\{de_J/d_I,\,d_Id/e_J\}$. It attains the lower bound if and only if $I$ does not influence $J$.
+\item \emph{Jensen--Vrana segment.} For $\alpha\in[1,2]$, $\Db_\alpha$ is an increasing function of the Jensen--Vrana point $f_{2-\alpha}(W;C_{IJ})$.
+\item \emph{Quadratic response.} At $\alpha=0$, $\Db_0=D_{\min}$, and the averaged commutator measure $\cg(I\to J)=g_{\sigma_0}(J_{IJ}-\sigma_{IJ},J_{IJ}-\sigma_{IJ})$ of~\cite{wp8} (equal to $3\chi$ for qubits) satisfies
+\begin{equation}
+\cg(I\to J)=e_J^2\big(1-e^{-\Db_0(J_{IJ}\Vert\sigma_{IJ})}\big).
+\end{equation}
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+(a) Put $\alpha=2$ in~\eqref{eq:petz}. The rank bounds come from the maximally mixed marginals; $\Db_2=0$ if and only if the normalised states coincide.
+(b) This is immediate from~\eqref{eq:petz}.
+(c) From \cite{wp8}, $\cg=e_J^2-(de_J/d_I)\Tr\tau^2$; insert $\alpha=0$ into~\eqref{eq:petz}.
+\end{proof}
+
+Thus a single object, the Schmidt spectrum of the Choi tensor across the directed cut, determines the whole Petz influence family. Since $\Db_\alpha$ is nondecreasing in $\alpha$, $\cg\le e_J^2\big(1-d/(d_Ie_Jr_{IJ})\big)$, which recovers and sharpens the bounds of~\cite{wp8}.
+
+\paragraph{Monotonicity.} The Petz influence is monotone in both interface sets. Enlarging $J$ cannot increase influence, by data processing for $\alpha\in[0,2]$~\cite{petz1986}. Enlarging $I$ cannot decrease it: by~\eqref{eq:petzentropy} and purity, this reduces to $S_\beta(AC)\ge S_\beta(C)-\log d_A$ for all $\beta\ge0$, which follows by purifying and using that a mixture of unitary conjugations is majorised by the original state. At $\alpha=1$ the increments obey the chain rule of conditional mutual information, $\Db_1(J\Vert\sigma)=I(R_I:\KK_J\mid R_\bI)$.
+
+\paragraph{Discontinuity and smoothing.} The rank endpoint is discontinuous. For $W=e^{-i\epsilon Z\otimes Z}(u\otimes v)$, the rank jumps from $1$ to $2$ at any $\epsilon\neq0$, so $\Db_2$ jumps from $0$ to $\log2$. Meanwhile $\Db_1$ and $\cg$ are $O(\epsilon^2)$; at $\epsilon=10^{-3}$, $\Db_1=1.5\times10^{-5}$. The rank records \emph{which} operator directions carry influence, not how much. Its smoothed and regularised version $\lim_n\frac1n\log\operatorname{rank}_\epsilon(\tau^{\otimes n})=S(\tau)$ is the $\alpha\to1$ member~\cite{tomamichel2009}. Rank therefore cannot be read as a continuously varying physical distance.
+
+\paragraph{Petz versus sandwiched, and the dichotomy spectrum.} Both $\Qb_\alpha$ and $\Qt_\alpha$ are multiplicative under tensor products, additive under block sums and data-processing monotone (for $\alpha\in[1,2]$ and $\alpha\ge1$ respectively). They differ in the defining order of the dichotomy semiring, which also requires monotonicity under $\rho\mapsto\rho'\le\rho$ in the first argument~\cite{pvw2020}. The sandwiched quantity is monotone there, but the Petz quantity is not: we exhibit qubit states with $0\le\rho'\le\rho$ and $\Qb_{1.40}(\rho'\Vert\sigma)>\Qb_{1.40}(\rho\Vert\sigma)$, while $\Qt_{1.40}$ decreases. The correspondence of \cref{thm:petz} therefore relates one genuine asymptotic spectrum, the Jensen--Vrana spectrum of the preparation, to a family of operational divergences on the intervention side. Those divergences are monotone under the exact (equality) conversion preorder of dichotomies, but they are not its asymptotic spectral points. By the Araki--Lieb--Thirring inequality $\Db_\alpha\ge\Dt_\alpha$, with equality at $\alpha=1$; the sandwiched influence admits no comparable closed form in terms of the Schmidt spectrum alone.
+
+\section{Multipartite influence}\label{sec:multi}
+
+\paragraph{Composition.} For unitary (more generally, multiplicative) dynamics, influence composes along chains. If $\Phi=\Psi\circ\Lambda$ with $\Lambda^*$ a $*$-homomorphism, and $k$ is influenced by $i$, then some intermediate interface $m$ is influenced by $i$ in $\Lambda$ and influences $k$ in $\Psi$. Indeed, the Heisenberg image of $\B(\KK_k)$ lies in the algebra generated by $\Lambda^*$-images of the intermediate interfaces it touches, and commutants are algebras. For channels this fails. The classical channel $x\mapsto(A,B)=(r,x\oplus r)$, with an internal uniform bit $r$, has $\I(x\to A)=\I(x\to B)=0$ but $\I(x\to AB)=\log2$. Composed with $(A,B)\mapsto A\oplus B$, it yields influence $\log2$ from $x$ to the output without any pairwise chain. The correct composition statement is the bottleneck inequality $\I(i\to k;\Psi\circ\Lambda)\le\I(i\to M;\Lambda)$ for the \emph{joint} intermediate interface $M$.
+
+\paragraph{Irreducibly multipartite influence.} In the $((2,3))$ qutrit secret-sharing isometry~\cite{cleve1999}, each single share carries zero influence of the secret, while every pair carries the maximal $\log9$. In the repetition code $\ket x\mapsto\ket{xxx}$, each output carries $\I_\infty=\log2$, which is the bound for separable Choi states~\cite{wp8}, while the three outputs jointly carry $\log4$. The quantum part of the transmission is thus visible only jointly.
+
+\begin{theorem}[Operator-support weights]\label{thm:support}
+For qubit inputs (and analogously with any orthonormal local operator bases), expand each Heisenberg image $M_a=\Phi_J^*(G_a)$ of an orthonormal basis $\{G_a\}$ of $\B(\KK_J)$ into orthogonal support components $M_a=\sum_SM_{a,S}$. Here $M_{a,S}$ is traceless on every factor in $S$ and proportional to the identity elsewhere. Set
+\[
+w_{S|J}=\frac{e_J}{d}\sum_a\norm{M_{a,S}}_2^2\ \ge0 .
+\]
+Then for every input set $I$,
+\begin{equation}\label{eq:support}
+\cg(I\to J)=\sum_{S\cap I\neq\varnothing}w_{S|J},\qquad \sum_Sw_{S|J}=e_J^2 .
+\end{equation}
+The family $\{\cg(I\to J)\}_I$ determines $\{w_{S|J}\}_S$ uniquely by Möbius inversion on the lattice of subsets.
+\end{theorem}
+\begin{proof}
+$\E_I=\D_I^*$ is the Hilbert--Schmidt projection onto operators acting trivially on $I$, so $\norm{(\id-\E_I)M}_2^2=\sum_{S\cap I\ne\varnothing}\norm{M_S}_2^2$. Insert this into $\cg=\frac{e_J}{d}\sum_a\norm{(\id-\E_I)M_a}_2^2$~\cite{wp8}. With $G(A)=\sum_{S\subseteq A}w_S$, we have $G(A)=e_J^2-\cg(\bar A\to J)$, and Möbius inversion gives $w_S=\sum_{A\subseteq S}(-1)^{|S\setminus A|}G(A)$.
+\end{proof}
+
+The weights are the operator-size distribution of the evolved output observables~\cite{roberts2018}. The influence of a single input is the quantum Boolean influence $\sum_{S\ni i}w_S$~\cite{montanaro2010}. The weights with $|S|\ge2$ isolate genuinely multipartite dependence. Each output set $J$ thus carries a positive weighted hypergraph on the inputs, derived from the dynamics with no spatial input. Under composition the weights do not obey a closed law, because amplitudes interfere. Closure arises only after averaging over random local gates, where the averaged weights evolve by a Markov transfer operator~\cite{nahum2018}. A positive hypergraph is not yet a metric; the next section constructs cuts from influence data directly.
+
+\section{Operational cuts and spectral geometry}\label{sec:cuts}
+
+\subsection{Cut valuations and their underdetermination}
+A measure $\mu$ on bipartitions $C$ of a site set $V$ defines a pseudometric and a multipartite valuation:
+\begin{equation}
+d_\mu(x,y)=\mu\{C:\ C\text{ separates }x,y\},\qquad P_\mu(S)=\mu\{C:\ C\text{ splits }S\}.
+\end{equation}
+Then $P_\mu(\{x,y\})=d_\mu(x,y)$, and $d_\mu$ is an $\ell_1$-type (cut) metric~\cite{dezalaurent1997}, a measured wall space~\cite{cherix2004}. For a shared label $\Delta_S(q)$ placed on $V$, the weighted average of flattening ranks across the cuts gives $\int\log_2r_C(\Delta_S(q))\,d\mu=P_\mu(S)\log_2q$. This construction is monotone under local restriction, additive under tensor products and consistent under padding and change of site set. However, it is not a spectral point. Its exponential is a weighted geometric mean of flattening ranks, which is superadditive but not additive under direct sums. For instance, EPR pairs on $(A,C)$ and on $(A,B)$ have ranks $(2,1)$ and $(1,2)$ across the cuts $AB|CD$ and $AC|BD$, and their direct sum has ranks $(3,3)$, giving $3>2\sqrt2$. On shared labels and their tensor products, the cut construction and the compatible prices of~\cite{eg2026} agree. On general tensors they need not.
+
+Pairwise distances do not determine $\mu$. On four sites, weight $\tfrac12$ on each singleton cut and weight $\tfrac12$ on each balanced cut both give $d\equiv1$. The full valuations differ: $P(V)=2$ and $P(V)=\tfrac32$ respectively, and the regular tetrahedron's mean width $3\arccos(-\tfrac13)/\pi=1.8245$ corresponds to yet another measure, with singleton weight $0.3245$ and balanced weight $0.1755$. Multipartite data remove this freedom.
+
+\begin{proposition}[All-subset valuations determine the cut measure]\label{prop:moebius}
+The values $P_\mu(T)$ for all $T\subseteq V$ with $|T|\ge2$ determine $\mu$ uniquely.
+\end{proposition}
+\begin{proof}
+Let $\nu(A)=\mu(\{A,A^c\})$ and $M=P_\mu(V)$. For nonempty $T$, $M-P_\mu(T)=\sum_{A\supseteq T}\nu(A)$; for singletons this equals $M$. Möbius inversion on the Boolean lattice recovers $\nu(A)$.
+\end{proof}
+
+\subsection{Walls from arrival times of spectral influence}
+Let a repeated process $U$ act on interfaces at sites $V$. For a source $c$ and any member of the influence family, put $a_c(x)=\min\{t:\I(c\to x;U^t)\ge\eta\}$. The \emph{arrival walls} are $W_{c,t}=\{x:a_c(x)\le t\}$, with the counting measure on sources and times. This choice is canonical, since interfaces and process steps are discrete. It yields
+\begin{equation}\label{eq:walls}
+d(x,y)=\sum_c|a_c(x)-a_c(y)|,\qquad P(S)=\sum_c\big(\max_{x\in S}a_c(x)-\min_{x\in S}a_c(x)\big).
+\end{equation}
+No coordinates enter. For three sites $P(S)=\tfrac12\sum_{\text{pairs}}d$ for every cut measure, so multipartite tests require at least four sites.
+
+\begin{theorem}[Far-field limit]\label{thm:farfield}
+Suppose the arrival functions are asymptotically those of a norm, $a_c(x)=N(x-c)/v$, sources fill the influence ball $\{N(c-x_0)\le R\}$ with uniform density, and $N$ is Euclidean (isotropic propagation). Then, after normalising by the source count,
+\[
+d(x,y)\to\frac{\kappa_D}{v}\norm{x-y},\qquad P(S)\to\frac{\kappa_D}{v}W(S)\qquad(R\to\infty),
+\]
+with $\kappa_D=\Gamma(\tfrac D2)/(\sqrt\pi\,\Gamma(\tfrac{D+1}2))$. The pairwise distances and the multipartite prices then obey the Euclidean mean-width law of~\cite{eg2026} with a common normalisation. For a general norm with unit ball $K$, the limits are the zonoid norm and the mean width induced by the image of the cone measure of $K$ under the Gauss map. These are Euclidean if and only if that image is isotropic.
+\end{theorem}
+\begin{proof}
+For $c=x_0+ru$, $|x-c|=r-u\cdot(x-x_0)+O(|x-x_0|^2/r)$. The sources at $r\le r_0$ form a vanishing fraction, and directions are uniform. Hence $|a_c(x)-a_c(y)|\to|u\cdot(x-y)|/v$ and $\max_Sa_c-\min_Sa_c\to(\max_Su\cdot x-\min_Su\cdot x)/v$. Averaging over $u$ and using the Crofton normalisation $\mathbb E|u_1|=\kappa_D$ gives both limits~\cite{santalo1976,schneider2014}. The general case replaces $u$ by $\nabla N$ at the source direction.
+\end{proof}
+
+\begin{proposition}[Operational interior sites]\label{prop:interior}
+For arrival walls, $P(S\cup\{z\})=P(S)$ if and only if $a_c(z)\in[\min_Sa_c,\max_Sa_c]$ for every source $c$ (\emph{arrival betweenness}). In the far-field Euclidean limit this holds if and only if $z\in\operatorname{conv}S$.
+\end{proposition}
+\begin{proof}
+$P(S\cup\{z\})-P(S)=\sum_c\big[(a_c(z)-\max_Sa_c)_++(\min_Sa_c-a_c(z))_+\big]$. In the limit, betweenness in every direction is the separating-hyperplane characterisation of the convex hull.
+\end{proof}
+
+Interior-site freeness thus has an intrinsic operational meaning. An interface is interior to $S$ when no source reaches it strictly earlier or later than all of $S$. This is a property of influence data, not of an embedding. It holds exactly only for distant sources: a source adjacent to a triangle can reach the centroid first.
+
+\paragraph{Calibration and controls.} With exact relativistic arrival times (isotropic propagation), the measure~\eqref{eq:walls} reproduces Euclidean length to $0.2\%$ and the mean width of quadrilaterals, a regular tetrahedron and an irregular three-dimensional configuration to $0.02$--$0.2\%$ at $R=100$. We test \emph{independent prediction}: reconstruct coordinates from the pairwise $d$ alone by metric scaling, compute $W(\operatorname{conv}S)$ from them, and compare with the directly measured $P(S)$ (\cref{fig:summary}c). In a quantum lattice calibration, arrival times are computed exactly from spectral influence in two-dimensional Clifford brickwork circuits, using the support formula of~\cite{wp8}.
+\begin{itemize}[leftmargin=*]
+\item \emph{Random gates.} The fronts are near-isotropic (diagonal-to-axis arrival ratio $0.89$). A square of sites gives a Euclidean-embeddable four-point configuration with diagonal-to-side ratio $1.37$ (Euclidean value $1.41$), and the multipartite price is predicted from pairs to within $3.3\%$.
+\item \emph{A fixed gate.} The fronts are anisotropic (ratio $0.79$). The reconstructed four-point configuration is not Euclidean (strongly negative Gram eigenvalue), and the prediction error is $11\%$. This is the normed geometry of \cref{thm:farfield}.
+\item \emph{All-to-all pairings.} The wall metric on $128$ sites has only $18\%$ of its positive spectral weight in three dimensions, and a negative-eigenvalue mass of $12\%$. No low-dimensional geometry is assigned.
+\end{itemize}
+Four-point checks alone do not discriminate the all-to-all case; global dimension does.
+
+\paragraph{Units and homogeneity.} Arrival walls count process steps, so $P$ is dimensionless, and a length scale requires a calibration of the step (for instance a propagation velocity). Refining the step rescales arrival times linearly, so the prices are positively homogeneous of degree one under the same calibration that fixes distances. This homogeneity is demonstrated in the continuum calibration, not assumed.
+
+\section{Curvature from cut sections}\label{sec:curvature}
+
+Let $K$ be a finite abstract simplicial complex with vertex set $V$. A bipartition $C$ of $V$ defines the piecewise-linear function $f_C$ equal to $+1$ on $C$ and $-1$ off $C$. Its level set $K_C=f_C^{-1}(0)$, the \emph{cut section}, is a polyhedral complex with one $(k-1)$-cell in each $k$-simplex split by $C$. No embedding is involved.
+
+\begin{theorem}[Cut-section formula]\label{thm:section}
+For every bipartition $C$,
+\begin{equation}\label{eq:chiC}
+\chi(K_C)=\sum_{\sigma\ \text{split by}\ C}(-1)^{\dim\sigma-1}=\chi(K[C])+\chi(K[C^c])-\chi(K),
+\end{equation}
+where $K[\cdot]$ denotes full subcomplexes. Consequently, for every finite measure $\mu$ on bipartitions, with $P_\mu(\sigma)=\mu\{C:C\text{ splits }\sigma\}$,
+\begin{equation}\label{eq:alt}
+\sum_{\sigma\in K,\ \dim\sigma\ge1}(-1)^{\dim\sigma-1}P_\mu(\sigma)=\int\chi(K_C)\,d\mu(C).
+\end{equation}
+\end{theorem}
+\begin{proof}
+Each split $k$-simplex contributes one open $(k-1)$-cell to $K_C$, which gives the first equality. Simplices not split by $C$ lie in $K[C]$ or $K[C^c]$, which gives the second. The sets $f_C^{-1}(0,1]$ and $f_C^{-1}[-1,0)$ deformation retract onto $K[C]$ and $K[C^c]$, so~\eqref{eq:chiC} is also the Mayer--Vietoris relation. Integrate over $\mu$.
+\end{proof}
+
+For a closed triangulated $3$-manifold every $K_C$ is a closed surface. The functional is then the $\mu$-average Euler characteristic of separating surfaces.
+
+\begin{corollary}[Regge curvature as average section topology]\label{cor:regge}
+Let $(K,\ell)$ be a three-dimensional piecewise-flat complex, and suppose a measure $\mu$ realises its simplex mean widths, $P_\mu(\sigma)=V_1(\sigma)$ for all simplices. Then
+\begin{equation}
+\frac{1}{2\pi}\Big(\sum_{e\ \text{interior}}\ell_e\epsilon_e+\sum_{e\in\partial K}\ell_e\psi_e\Big)=\int\chi(K_C)\,d\mu(C),
+\end{equation}
+with deficit angles $\epsilon_e$ and boundary terms $\psi_e$. More generally the bracket reads $\sum_e\ell_e\big[2\pi-\pi\chi(\mathrm{lk}\,e)-\sum\theta\big]$.
+\end{corollary}
+\begin{proof}
+For each simplex, $V_1$ is the Steiner coefficient $V_1(\sigma)=\frac1{2\pi}\sum_{e\subset\sigma}\ell_e(\pi-\theta_{e\sigma})$. Collecting the alternating sum hinge by hinge gives the bracket~\cite{regge1961,cms1984} (\cref{app:proofs}). Then apply \cref{thm:section}.
+\end{proof}
+
+The left side depends only on the valuations, so every realising measure gives the same section average. Whether a realisation exists is a positivity question, decided by a linear program over bipartitions. \Cref{tab:curv} reports exact agreement for a flat triangulated cube (with boundary), for positive- and negative-deficit edge stars, for the closed curved $3$-sphere given by the boundary of the regular $4$-simplex, and for a nonmanifold control. For the cube, a Monte Carlo average of the section Euler characteristic over random planes gives $2.996$, against the exact value $V_1(\text{cube})=3$. This is the classical Crofton--Hadwiger formula, of which \cref{thm:section} is the embedding-free combinatorial form. For the $3$-sphere, all sections in the realising measure are $2$-spheres, and the Regge value $4.1226$ equals twice the total measure.
+
+\begin{table}[t]\centering\small
+\caption{Alternating cut functional, Regge functional and average section Euler characteristic, the last for a compatible realisation found by linear programming. Unit edge lengths unless embedded.}\label{tab:curv}
+\begin{tabular}{@{}lcccc@{}}\toprule
+Complex & $\sum(-1)^{k-1}V_1$ & Regge$/2\pi$ & $\int\chi(K_C)\,d\mu$ & section $\chi$ used \\ \midrule
+flat unit cube (6 tetrahedra) & 3.000000 & 3.000000 & 3.000000 & 1, 2, 3\\
+edge star, 5 tetrahedra ($\epsilon=+0.128$) & 2.622602 & 2.622602 & 2.622602 & 1, 2\\
+edge star, 6 tetrahedra ($\epsilon=-1.103$) & 2.947122 & 2.947122 & 2.947122 & 1, 2\\
+$\partial\Delta^4\cong S^3$ (closed, curved) & 4.122602 & 4.122602 & 4.122602 & 2\\
+nonmanifold control & 4.473561 & 4.473561 & 4.473561 & 1, 2, 3\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What is and is not derived.} Combining \cref{thm:farfield,cor:regge}, the operational wall measure of isotropic far-field propagation realises simplex mean widths on any configuration of interfaces. For a flat domain the cut-section integral then equals the domain's mean width, which is pure boundary curvature. Interior deficit angles are not produced. In a curved region the arrival fronts are themselves curved on the curvature scale, so the walls are not hyperplanes. Their valuations deviate from $V_1(\sigma)$ at the same order as the deficits they would have to encode. On compact curved spaces the section integral then counts the topology of arrival spheres rather than curvature. Compatible realisations of curved complexes exist mathematically (\cref{tab:curv}), but they are not those of arrival walls. Nor are they the wire metrics of a single spectral space, which are nonpositively curved~\cite{eg2026}. Deriving them from quantum dynamics is the open step.
+
+\paragraph{Four dimensions.} The four-dimensional analogue replaces $V_1$ by $V_2$. A degree-two valuation arises from \emph{pairs} of cuts. For convex bodies, the product of two independent hyperplane measures pushes forward to the Crofton measure on codimension-two planes (the angular factor is automatic), so $\iint\chi(K\cap H_1\cap H_2)\,d\mu\,d\mu\propto V_2(K)$. A Monte Carlo test gives the cube-to-tetrahedron ratio $3.39\pm0.24$ against the exact $3.464$. This construction is quadratic in the measure, so it evades the obstruction that fixed linear combinations of degree-one prices cannot be homogeneous of degree two. It is, however, not a function of cut-split data alone. The triangles with vertices $(1,1),(-3,1),(1,-3)$ and $(1,1),(-1,2),(2,-1)$ have identical sign patterns with respect to the two coordinate axes, yet only the first contains their intersection point. The joint section incidence requires affine (chirotope) data on each simplex, beyond the flattening ranks that constitute the spectral information. With arrival walls, that affine data is the linear interpolation of arrival times on simplices, which is the flat-simplex assumption of Regge calculus.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\textwidth]{figures/wp9_summary.pdf}
+\caption{(a) Petz and sandwiched influence of a random three-qubit unitary ($0\to1$). The Petz curve equals $\log(d_ie_j/d)+S_{2-\alpha}$ of the Choi tensor across the directed cut, i.e. the Jensen--Vrana points on $[1,2]$, with the flattening rank at $\alpha=2$. (b) Positive operator-support weights $w_{S|J}$ of the same process. (c) Error of predicting multipartite prices from the geometry reconstructed from pairwise walls: isotropic calibration as a function of source radius, and two-dimensional Clifford circuits. (d) Alternating cut functional, Regge curvature and average section Euler characteristic for flat, curved and nonmanifold complexes.}\label{fig:summary}
+\end{figure}
+
+\section{Discussion}\label{sec:discussion}
+
+The chain from quantum processes to discrete curvature splits into links of different status.
+\begin{itemize}[leftmargin=*]
+\item \emph{Influence spectra to preparation spectra: exact.} The Petz influence family is the R\'enyi spectrum of the Choi tensor across directed cuts, with Jensen--Vrana and Strassen points as distinguished members.
+\item \emph{Multipartite influence to positive relational weights: exact.} The weights are recoverable by inversion and correct the naive pairwise composition rule.
+\item \emph{Influence to cut geometry: operational.} The wall measure is defined from arrival times. It reproduces the Euclidean mean-width prices only under isotropic far-field propagation, a property of the dynamics that the construction detects.
+\item \emph{Cut valuations to curvature: exact.} This is a theorem: Regge curvature is the average Euler characteristic of cut sections for any realisation of the simplex mean widths.
+\end{itemize}
+What is missing is a dynamical mechanism that produces such realisations in curved regimes. A gravitational action is a further, separate step: equating an additive spectral functional with an action would require a microscopic measure or variational principle that we do not have. In the Lorentzian setting, arrival walls already encode causal order and characteristic cones, but the curvature identities above are Euclidean.
+
+Three problems are precise and open:
+\begin{enumerate}[label=(\arabic*),leftmargin=*]
+\item a dynamical selection of compatible cut realisations in curved regimes, for example from interacting dynamics whose fronts are locally flat at the scale of the simplices;
+\item a characterisation of piecewise-flat complexes whose mean widths admit positive cut realisations;
+\item a quantum-relational origin of the affine data needed for the second intrinsic volume.
+\end{enumerate}
+
+\appendix
+\input{appendix}
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

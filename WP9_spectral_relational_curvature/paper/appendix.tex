@@ -1,0 +1,25 @@
+\section{Proofs}\label{app:proofs}
+
+\paragraph{Quadratic response.} Let $\sigma_0=\mathbb 1/(de_J)$ and $\cg(I\to J)=g_{\sigma_0}(\Delta,\Delta)=de_J\norm{\Delta}_2^2$ with $\Delta=J_{IJ}-\sigma_{IJ}$. Expanding a channel in an orthonormal basis $\{G_a\}$ of $\B(\KK_J)$ gives $J(\Psi)=\frac1d\sum_a\Psi^*(G_a^\dagger)^{\mathsf T}\otimes G_a$. Applied to $\Psi=\Phi_J-\Phi_J\circ\D_I$, whose dual is $(\id-\E_I)\Phi_J^*$, this yields $\cg=\frac{e_J}{d}\sum_a\norm{(\id-\E_I)\Phi_J^*(G_a)}_2^2$. For unitary $W$, $\sum_a\norm{\Phi_J^*(G_a)}_2^2=de_J$ and $\norm{\E_IM}_2^2=d_I^{-1}\norm{\Tr_IM}_2^2$, while $\Tr\tau^2=d^{-2}\sum_a\norm{\Tr_IM_a}_2^2$. Hence $\cg=e_J^2-(de_J/d_I)\Tr\tau^2$. For qubits with Pauli bases, $\cg$ equals three times the averaged squared commutator $\frac1{24d}\sum_{P,Q}\norm{[\Phi^*(P_j),Q_i]}_2^2$.
+
+\paragraph{Alternating mean-width identity.} For a Euclidean $k$-simplex ($k\ge1$) in dimension three, Steiner's formula gives $V_1(\sigma)=\frac{1}{2\pi}\sum_{e\subset\sigma}\ell_e(\pi-\theta_{e\sigma})$, where $\theta_{e\sigma}$ is the interior dihedral angle. For a triangle this reduces to the half-perimeter and for an edge to its length. In $\sum_\sigma(-1)^{\dim\sigma-1}V_1(\sigma)$, the coefficient of $\ell_e$ collects $\pi-\theta_{eT}$ from each incident tetrahedron $T$, $-\pi$ from each incident triangle, and $2\pi$ from the edge itself. With $q_e$ incident tetrahedra and $r_e$ incident triangles, this is
+\[
+\tfrac1{2\pi}\big[2\pi+\pi(q_e-r_e)-\textstyle\sum_T\theta_{eT}\big],
+\]
+and $r_e-q_e=\chi(\mathrm{lk}\,e)$ because the link of $e$ is a graph with vertices the incident triangles and edges the incident tetrahedra. For interior edges of a manifold $\chi=0$, giving $\epsilon_e$. For boundary edges $\chi=1$, giving $\psi_e=\pi-\sum\theta$.
+
+\paragraph{Rank bounds in \cref{cor:orders}.} The marginal of $\ket W$ on $R_\bI$ is maximally mixed of dimension $d/d_I$. A state on $R_\bI\otimes\KK_J$ with that marginal has rank at least $(d/d_I)/e_J$. The rank is at most the smaller of the two side dimensions, $de_J/d_I$ and $d_Id/e_J$.
+
+\paragraph{Monotonicity in the input set.} Let $I\subseteq I'$, $A=R_{I'\setminus I}$ and $C=R_I\KK_\bJ$. By~\eqref{eq:petzentropy} and purity, $\Db_\alpha(I'\to J)-\Db_\alpha(I\to J)=\log d_A+S_\beta(AC)-S_\beta(C)$ with $\beta=2-\alpha$. Purify $AC$ by $E$. Then $S_\beta(AC)=S_\beta(E)$ and $S_\beta(C)=S_\beta(AE)$. The state $\mathbb 1_A/d_A\otimes\rho_E$ is a mixture of unitary conjugates of $\rho_{AE}$, hence majorised by it, so $S_\beta(AE)\le S_\beta(E)+\log d_A$ for every $\beta\ge0$.
+
+\section{Numerical methods}\label{app:numerics}
+
+All results are reproduced by a Python package with fixed seeds 9101--9501. Each script writes JSON, and the figure is generated from the JSON files.
+\begin{itemize}[leftmargin=*]
+\item \texttt{petz\_jv.py}: identity~\eqref{eq:petz} for single and grouped interfaces and mixed dimensions; the rank endpoint and its discontinuity; the first-argument counterexample; multiplicativity and block additivity; monotonicity in the input set.
+\item \texttt{multipartite.py}: the secret-sharing counterexample; chain necessity for unitaries; qutrit secret sharing; the repetition code; \cref{thm:support} and its Möbius inversion.
+\item \texttt{cuts\_geometry.py}: the Crofton normalisation, the underdetermination example, \cref{prop:moebius}, the direct-sum example, and the far-field calibration with independent prediction.
+\item \texttt{lattice\_walls.py}: binary-symplectic simulation of two-dimensional Clifford circuits on a $48\times48$ torus (20 steps), and the all-to-all control.
+\item \texttt{regge\_sections.py}: \cref{thm:section} on random complexes; linear-programming realisations; Regge functionals from intrinsic dihedral angles; the hyperplane Monte Carlo; the double-cut test.
+\end{itemize}
+A regression suite of eight tests recomputes the identities and checks the saved data.

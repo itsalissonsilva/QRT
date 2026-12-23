@@ -1,0 +1,39 @@
+{
+  "random_clifford_square": {
+    "sources": 1301,
+    "H": 4040.666666666667,
+    "W_pred_from_pairs": 3911.1571291170744,
+    "rel_err": 0.0331128444279171,
+    "mds_eig_ratio": 0.0663932141428609,
+    "min_eig": -3.9621461935587614e-10,
+    "diag_over_side": 1.3665046544196395
+  },
+  "deterministic_clifford_square": {
+    "sources": 1140,
+    "H": 3803.0,
+    "W_pred_from_pairs": 4285.819062822789,
+    "rel_err": 0.11265502713611712,
+    "mds_eig_ratio": 1.7024132051364023e-17,
+    "min_eig": -944933.2694367497,
+    "diag_over_side": 1.5865409793139564
+  },
+  "front_shape": {
+    "random": {
+      "axis": 7.5,
+      "diagonal": 6.666666666666667,
+      "ratio": 0.888888888888889
+    },
+    "deterministic": {
+      "axis": 12.0,
+      "diagonal": 9.5,
+      "ratio": 0.7916666666666666
+    }
+  },
+  "all_to_all": {
+    "top3_variance_fraction": 0.17683559418888123,
+    "negative_eig_mass": 0.12182434922463188,
+    "mean_pair_distance": 197.81126968503938,
+    "cv_pair_distance": 0.11474824949774826,
+    "four_point_prediction_rel_err_mean": 0.0075699649239946935
+  }
+}

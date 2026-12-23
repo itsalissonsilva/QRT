@@ -1,0 +1,116 @@
+{
+  "section_identity_max_err": 0,
+  "flat_cube": {
+    "alternating": 3.0,
+    "regge": 3.0,
+    "V1_cube": 3.0,
+    "hyperplane_section_integral": 2.9955818716903733,
+    "cut_realisation": {
+      "feasible": true,
+      "total_measure": 2.4194088049601117,
+      "section_integral": 2.999999999999999,
+      "section_chis_used": [
+        1,
+        2,
+        3
+      ],
+      "max_residual": 8.881784197001252e-16
+    }
+  },
+  "S3_boundary_4simplex": {
+    "alternating": 4.12260171954089,
+    "regge": 4.12260171954089,
+    "cut_realisation": {
+      "feasible": true,
+      "total_measure": 2.061300859770445,
+      "section_integral": 4.12260171954089,
+      "section_chis_used": [
+        2
+      ],
+      "max_residual": 0.0
+    }
+  },
+  "edge_star_5": {
+    "deficit": 0.12838822047571252,
+    "alternating": 2.6226017195408904,
+    "regge": 2.6226017195408913,
+    "cut_realisation": {
+      "feasible": true,
+      "total_measure": 2.090547469119082,
+      "section_integral": 2.6226017195408904,
+      "section_chis_used": [
+        1,
+        2
+      ],
+      "max_residual": 0.0
+    }
+  },
+  "edge_star_6": {
+    "deficit": -1.1025711968650622,
+    "alternating": 2.9471220634490685,
+    "regge": 2.947122063449069,
+    "cut_realisation": {
+      "feasible": true,
+      "total_measure": 2.145735816781923,
+      "section_integral": 2.9471220634490685,
+      "section_chis_used": [
+        1,
+        2
+      ],
+      "max_residual": 2.220446049250313e-16
+    }
+  },
+  "nonmanifold": {
+    "alternating": 4.473561031724534,
+    "regge": 4.473561031724536,
+    "cut_realisation": {
+      "feasible": true,
+      "total_measure": 1.941506781302726,
+      "section_integral": 4.473561031724534,
+      "section_chis_used": [
+        1,
+        2,
+        3
+      ],
+      "max_residual": 4.440892098500626e-16
+    }
+  },
+  "codim2_sign_counterexample": {
+    "signs_A": [
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "signs_B": [
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "A_meets": true,
+    "B_meets": false
+  },
+  "V2_double_cut": {
+    "cube_fraction": 0.0711,
+    "tet_fraction": 0.021,
+    "ratio": 3.3857142857142852,
+    "exact_V2_ratio": 3.464101615137755
+  }
+}
