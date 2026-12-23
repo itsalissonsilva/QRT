@@ -1,0 +1,27 @@
+{
+  "marginals": {
+    "markov_log_identity_frobenius": 3.448244480284192e-14,
+    "embedded_marginal_commutator_frobenius": 3.0147692322902464,
+    "w_support_dimension": 2,
+    "w_restricted_total_number": [
+      0.0,
+      0.9999999999999994
+    ],
+    "minimum_cmi": 0.636514168294813,
+    "exterior_c_given_ab": -0.6365141682948128,
+    "max_ac_given_b_with_bc_measured": 0.6931471805599454,
+    "nested_optimization_slack": 1.3296613488547582,
+    "nested_identity_error": 0.0
+  },
+  "cut_identities": {
+    "cuts": 81,
+    "pairwise_equalities": 6561,
+    "baseline_and_elementary_cuts": 9
+  },
+  "completion_hessian": {
+    "predicted_outside_one_slope": -0.18188658660026055,
+    "actual_outside_one_slope": -0.22932075150278622,
+    "metric_slack_second_derivative": 0.10584185927998638,
+    "optimized_slack_second_difference": 0.10584185194950635
+  }
+}

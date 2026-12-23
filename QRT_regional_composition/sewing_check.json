@@ -1,0 +1,98 @@
+{
+  "archive": [
+    {
+      "angles": 3,
+      "coupling": 0.0,
+      "full_MI": 0.983245276760143,
+      "matter_MI": 0.9832452767601434,
+      "frame_MI": -1.3322676295501886e-15,
+      "loss": -4.440892098500626e-16,
+      "station0_pulse_loss_derivative": 2.220446049250313e-16
+    },
+    {
+      "angles": 3,
+      "coupling": 0.25,
+      "full_MI": 2.0698027092346054,
+      "matter_MI": 0.9832044006112906,
+      "frame_MI": 1.0865649504383033,
+      "loss": 1.0865983086233149,
+      "station0_pulse_loss_derivative": 0.001281560161768537
+    },
+    {
+      "angles": 5,
+      "coupling": 0.25,
+      "full_MI": 2.143342108304619,
+      "matter_MI": 0.9825890167310738,
+      "frame_MI": 1.16014101833349,
+      "loss": 1.1607530915735453,
+      "station0_pulse_loss_derivative": 0.007317857850159114
+    },
+    {
+      "angles": 7,
+      "coupling": 0.25,
+      "full_MI": 2.0559363325721365,
+      "matter_MI": 0.9824907397964879,
+      "frame_MI": 1.0726655907699663,
+      "loss": 1.0734455927756485,
+      "station0_pulse_loss_derivative": 0.006554211939430489
+    },
+    {
+      "angles": 9,
+      "coupling": 0.25,
+      "full_MI": 2.0546911492629256,
+      "matter_MI": 0.982493136984967,
+      "frame_MI": 1.0714192261892754,
+      "loss": 1.0721980122779586,
+      "station0_pulse_loss_derivative": 0.0065350792206747485
+    }
+  ],
+  "independent_three_angle_state": {
+    "ground_energy": -4.383929980905889,
+    "residual": 6.007919423841723e-14,
+    "reference": {
+      "full_mutual_information": 2.0698027092346045,
+      "matter_mutual_information": 0.9832044006112899,
+      "loss": 1.0865983086233146,
+      "recovered_state_trace_distance": 0.6613446187449115,
+      "recovered_matter_trace_distance": 1.6659438955081229e-06
+    },
+    "station0_pulse_loss_derivatives": [
+      0.0012815601513338493,
+      0.0012815601646565256
+    ]
+  },
+  "algebra_controls": [
+    {
+      "full_mutual_information": 0.24522435453107194,
+      "matter_mutual_information": 0.24522435453107194,
+      "loss": 0.0,
+      "recovered_state_trace_distance": 2.7883276052913095e-16,
+      "recovered_matter_trace_distance": 1.457167719820518e-16
+    },
+    {
+      "full_mutual_information": 0.7836107497666285,
+      "matter_mutual_information": 0.24522435453107194,
+      "loss": 0.5383863952355565,
+      "recovered_state_trace_distance": 0.49499999999999994,
+      "recovered_matter_trace_distance": 1.3877787807814457e-17
+    }
+  ],
+  "original_receiver": {
+    "single_frame_squeeze": {
+      "full_receiver": -0.5271949719887921,
+      "returning_endpoints": 0.5271949719887921,
+      "matter_receiver": -5.341116509087651e-17
+    },
+    "assisted_edge_0": {
+      "full_receiver": 0.2947865176335493,
+      "returning_endpoints": -0.29471407303339675,
+      "matter_receiver": 7.244460015251835e-05,
+      "flat_prediction_for_full_receiver": 0.2943780315460997
+    },
+    "hamiltonian_mass_commutator": {
+      "full_receiver": -3.469452187413792,
+      "returning_endpoints": 3.592965825113969e-06,
+      "matter_receiver": -3.469448594447967
+    }
+  }
+}
