@@ -1,0 +1,159 @@
+{
+  "units": "nats",
+  "sheet_shape": [
+    2,
+    3
+  ],
+  "fock_sorter_unitarity_frobenius_error": 4.500587543357177e-15,
+  "rows": [
+    {
+      "rank": 1,
+      "overlap": 1.0,
+      "recorded_mode_weight": 0.16666666666666666,
+      "predicted_conditional_entropy": 0.6931471805599453,
+      "output_entropy": 0.6931471805599452,
+      "pointer_entropy": -4.440892098500627e-16,
+      "output_given_pointer": 0.6931471805599456,
+      "matched_output_bell_fidelity": 1.0
+    },
+    {
+      "rank": 1,
+      "overlap": 0.6,
+      "recorded_mode_weight": 0.16666666666666666,
+      "predicted_conditional_entropy": 0.6828331501736122,
+      "output_entropy": 0.6931471805599452,
+      "pointer_entropy": 0.5004024235381879,
+      "output_given_pointer": 0.6828331501736122,
+      "matched_output_bell_fidelity": 0.9388888888888884
+    },
+    {
+      "rank": 1,
+      "overlap": 0.0,
+      "recorded_mode_weight": 0.16666666666666666,
+      "predicted_conditional_entropy": 0.6791932659915257,
+      "output_entropy": 0.6931471805599452,
+      "pointer_entropy": 0.6931471805599452,
+      "output_given_pointer": 0.6791932659915261,
+      "matched_output_bell_fidelity": 0.8472222222222221
+    },
+    {
+      "rank": 3,
+      "overlap": 1.0,
+      "recorded_mode_weight": 0.5000000000000001,
+      "predicted_conditional_entropy": 2.0794415416798357,
+      "output_entropy": 2.079441541679836,
+      "pointer_entropy": -4.440892098500627e-16,
+      "output_given_pointer": 2.0794415416798366,
+      "matched_output_bell_fidelity": 1.0
+    },
+    {
+      "rank": 3,
+      "overlap": 0.6,
+      "recorded_mode_weight": 0.5000000000000001,
+      "predicted_conditional_entropy": 1.9829936045597611,
+      "output_entropy": 2.079441541679836,
+      "pointer_entropy": 0.5004024235381878,
+      "output_given_pointer": 1.9829936045597618,
+      "matched_output_bell_fidelity": 0.8500000000000001
+    },
+    {
+      "rank": 3,
+      "overlap": 0.0,
+      "recorded_mode_weight": 0.5000000000000001,
+      "predicted_conditional_entropy": 1.9486295057386986,
+      "output_entropy": 2.079441541679836,
+      "pointer_entropy": 0.6931471805599453,
+      "output_given_pointer": 1.9486295057386993,
+      "matched_output_bell_fidelity": 0.6250000000000002
+    },
+    {
+      "rank": 4,
+      "overlap": 1.0,
+      "recorded_mode_weight": 0.6666666666666666,
+      "predicted_conditional_entropy": 2.772588722239781,
+      "output_entropy": 2.7725887222397816,
+      "pointer_entropy": -2.220446049250313e-16,
+      "output_given_pointer": 2.7725887222397825,
+      "matched_output_bell_fidelity": 1.0000000000000002
+    },
+    {
+      "rank": 4,
+      "overlap": 0.6,
+      "recorded_mode_weight": 0.6666666666666666,
+      "predicted_conditional_entropy": 2.594212127196828,
+      "output_entropy": 2.7725887222397816,
+      "pointer_entropy": 0.5004024235381876,
+      "output_given_pointer": 2.594212127196829,
+      "matched_output_bell_fidelity": 0.8222222222222224
+    },
+    {
+      "rank": 4,
+      "overlap": 0.0,
+      "recorded_mode_weight": 0.6666666666666666,
+      "predicted_conditional_entropy": 2.5300027505461404,
+      "output_entropy": 2.7725887222397825,
+      "pointer_entropy": 0.6931471805599452,
+      "output_given_pointer": 2.5300027505461413,
+      "matched_output_bell_fidelity": 0.5555555555555558
+    },
+    {
+      "rank": 6,
+      "overlap": 1.0,
+      "recorded_mode_weight": 1.0,
+      "predicted_conditional_entropy": 4.1588830833596715,
+      "output_entropy": 4.158883083359672,
+      "pointer_entropy": 0.0,
+      "output_given_pointer": 4.158883083359672,
+      "matched_output_bell_fidelity": 1.0
+    },
+    {
+      "rank": 6,
+      "overlap": 0.6,
+      "recorded_mode_weight": 1.0,
+      "predicted_conditional_entropy": 3.6584806598214836,
+      "output_entropy": 4.158883083359674,
+      "pointer_entropy": 0.5004024235381876,
+      "output_given_pointer": 3.6584806598214863,
+      "matched_output_bell_fidelity": 0.7999999999999999
+    },
+    {
+      "rank": 6,
+      "overlap": 0.0,
+      "recorded_mode_weight": 1.0,
+      "predicted_conditional_entropy": 3.465735902799726,
+      "output_entropy": 4.158883083359672,
+      "pointer_entropy": 0.6931471805599453,
+      "output_given_pointer": 3.465735902799727,
+      "matched_output_bell_fidelity": 0.5000000000000001
+    }
+  ],
+  "rank_three_complete_site_record": {
+    "output_given_all_site_labels": 1.0397207708399177,
+    "independent_slater_calculation": 1.0397207708399203,
+    "analytic_lower_bound": 1.0397207708399179,
+    "analytic_upper_bound": 1.3294415416798357,
+    "output_pair_negativity": 0.0
+  },
+  "rank_one_complete_site_record": [
+    {
+      "sites": 4,
+      "output_given_all_site_labels": 0.5410977650193836,
+      "fraction_of_bell_value": 0.7806390622295662
+    },
+    {
+      "sites": 16,
+      "output_given_all_site_labels": 0.6608199102468199,
+      "fraction_of_bell_value": 0.953361607433777
+    },
+    {
+      "sites": 64,
+      "output_given_all_site_labels": 0.6852723180784216,
+      "fraction_of_bell_value": 0.9886389749502232
+    },
+    {
+      "sites": 256,
+      "output_given_all_site_labels": 0.6911902207874545,
+      "fraction_of_bell_value": 0.9971767038410083
+    }
+  ]
+}

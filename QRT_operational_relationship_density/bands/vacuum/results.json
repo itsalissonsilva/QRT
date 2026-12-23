@@ -1,0 +1,200 @@
+{
+  "description": "Half the mutual information per proper area, two slabs of proper width 1 and gap 1",
+  "longitudinal_boundary": "antiperiodic",
+  "longitudinal_period_over_slab_width": 48,
+  "integration_orders": [
+    5,
+    22,
+    12
+  ],
+  "full_spinor_half_mi_check": 8.171241461241152e-14,
+  "homogeneous_gains": [
+    {
+      "spacing": 0.2,
+      "gain": 0.8,
+      "layers_per_slab": 4,
+      "layers_in_collar": 4,
+      "proper_mi_density": 0.008174518583697868,
+      "proper_over_flat": 1.1310636441896738
+    },
+    {
+      "spacing": 0.2,
+      "gain": 1.0,
+      "layers_per_slab": 5,
+      "layers_in_collar": 5,
+      "proper_mi_density": 0.007227284358126749,
+      "proper_over_flat": 1.0
+    },
+    {
+      "spacing": 0.2,
+      "gain": 1.2,
+      "layers_per_slab": 6,
+      "layers_in_collar": 6,
+      "proper_mi_density": 0.006400501462697157,
+      "proper_over_flat": 0.885602550769998
+    },
+    {
+      "spacing": 0.1,
+      "gain": 0.8,
+      "layers_per_slab": 8,
+      "layers_in_collar": 8,
+      "proper_mi_density": 0.006153110338138375,
+      "proper_over_flat": 0.9955728501267554
+    },
+    {
+      "spacing": 0.1,
+      "gain": 1.0,
+      "layers_per_slab": 10,
+      "layers_in_collar": 10,
+      "proper_mi_density": 0.006180472214921255,
+      "proper_over_flat": 1.0
+    },
+    {
+      "spacing": 0.1,
+      "gain": 1.2,
+      "layers_per_slab": 12,
+      "layers_in_collar": 12,
+      "proper_mi_density": 0.006229284505722593,
+      "proper_over_flat": 1.0078978254579791
+    },
+    {
+      "spacing": 0.05,
+      "gain": 0.8,
+      "layers_per_slab": 16,
+      "layers_in_collar": 16,
+      "proper_mi_density": 0.006291377522049588,
+      "proper_over_flat": 0.995132250350601
+    },
+    {
+      "spacing": 0.05,
+      "gain": 1.0,
+      "layers_per_slab": 20,
+      "layers_in_collar": 20,
+      "proper_mi_density": 0.0063221521760881885,
+      "proper_over_flat": 1.0
+    },
+    {
+      "spacing": 0.05,
+      "gain": 1.2,
+      "layers_per_slab": 24,
+      "layers_in_collar": 24,
+      "proper_mi_density": 0.006339154467016156,
+      "proper_over_flat": 1.0026893201008786
+    },
+    {
+      "spacing": 0.025,
+      "gain": 0.8,
+      "layers_per_slab": 32,
+      "layers_in_collar": 32,
+      "proper_mi_density": 0.006356243290107319,
+      "proper_over_flat": 0.9987474287169954
+    },
+    {
+      "spacing": 0.025,
+      "gain": 1.0,
+      "layers_per_slab": 40,
+      "layers_in_collar": 40,
+      "proper_mi_density": 0.006364214922958687,
+      "proper_over_flat": 1.0
+    },
+    {
+      "spacing": 0.025,
+      "gain": 1.2,
+      "layers_per_slab": 48,
+      "layers_in_collar": 48,
+      "proper_mi_density": 0.006368560670714435,
+      "proper_over_flat": 1.0006828411372581
+    }
+  ],
+  "numerical_controls": [
+    {
+      "width": 4,
+      "longitudinal_period_over_slab_width": 48,
+      "orders": [
+        8,
+        34,
+        20
+      ],
+      "proper_density": 0.008174929565489538,
+      "fractional_change": 5.027596273254886e-05
+    },
+    {
+      "width": 4,
+      "longitudinal_period_over_slab_width": 96,
+      "orders": [
+        5,
+        22,
+        12
+      ],
+      "proper_density": 0.008174578842003332,
+      "fractional_change": 7.37148063789661e-06
+    },
+    {
+      "width": 12,
+      "longitudinal_period_over_slab_width": 48,
+      "orders": [
+        8,
+        34,
+        20
+      ],
+      "proper_density": 0.006229246916774537,
+      "fractional_change": -6.034232024720865e-06
+    },
+    {
+      "width": 12,
+      "longitudinal_period_over_slab_width": 96,
+      "orders": [
+        5,
+        22,
+        12
+      ],
+      "proper_density": 0.006229340111979822,
+      "fractional_change": 8.92658814644065e-06
+    },
+    {
+      "width": 48,
+      "longitudinal_period_over_slab_width": 48,
+      "orders": [
+        8,
+        34,
+        20
+      ],
+      "proper_density": 0.00636852503650015,
+      "fractional_change": -5.595332466357128e-06
+    },
+    {
+      "width": 48,
+      "longitudinal_period_over_slab_width": 96,
+      "orders": [
+        5,
+        22,
+        12
+      ],
+      "proper_density": 0.006368616269381232,
+      "fractional_change": 8.730177770477354e-06
+    }
+  ],
+  "varying_collar": [
+    {
+      "spacing": 0.05,
+      "gain": 1.0,
+      "slab_width": 1.0,
+      "proper_gap": 0.5,
+      "proper_mi_density": 0.03402481097247344
+    },
+    {
+      "spacing": 0.05,
+      "gain": 1.0,
+      "slab_width": 1.0,
+      "proper_gap": 1.0,
+      "proper_mi_density": 0.0063221521760881885
+    },
+    {
+      "spacing": 0.05,
+      "gain": 1.0,
+      "slab_width": 1.0,
+      "proper_gap": 2.0,
+      "proper_mi_density": 0.0009021476586191533
+    }
+  ]
+}

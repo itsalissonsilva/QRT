@@ -1,0 +1,885 @@
+{
+  "omega": 1.0,
+  "wilson": 0.5,
+  "spin_degeneracy": 2,
+  "continuum_count_per_proper_area": 0.15915494309189535,
+  "checks": {
+    "port_symbol_error": 1.1102230246251565e-16,
+    "energy_gradient_error": 5.464406704902558e-11,
+    "flux_vs_transverse_count_100": 4.440892098500626e-16,
+    "maximum_level": 0.15,
+    "quadrature_fractional_changes_at_maximum_level": {
+      "100": 4.440892098500626e-16,
+      "110": 2.220446049250313e-16,
+      "111": 4.1707748366093256e-12
+    }
+  },
+  "uniform_instantaneous": [
+    {
+      "normal": "100",
+      "spacing": 0.12,
+      "gain": 0.8,
+      "count_per_material_area": 0.25116804191141634,
+      "count_per_proper_area": 0.1607475468233065,
+      "flat_reference": 0.16016815708641877,
+      "proper_over_flat": 1.0036173840507832,
+      "proper_over_continuum": 1.010006624365362,
+      "raw_cut_bonds_per_proper_area": 44.44444444444446
+    },
+    {
+      "normal": "100",
+      "spacing": 0.12,
+      "gain": 0.9,
+      "count_per_material_area": 0.19803571203798448,
+      "count_per_proper_area": 0.16040892675076743,
+      "flat_reference": 0.16016815708641877,
+      "proper_over_flat": 1.0015032305342613,
+      "proper_over_continuum": 1.0078790117008685,
+      "raw_cut_bonds_per_proper_area": 56.25000000000001
+    },
+    {
+      "normal": "100",
+      "spacing": 0.12,
+      "gain": 1.0,
+      "count_per_material_area": 0.16016815708641877,
+      "count_per_proper_area": 0.16016815708641877,
+      "flat_reference": 0.16016815708641877,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0063662112834182,
+      "raw_cut_bonds_per_proper_area": 69.44444444444444
+    },
+    {
+      "normal": "100",
+      "spacing": 0.12,
+      "gain": 1.1,
+      "count_per_material_area": 0.13222378670100082,
+      "count_per_proper_area": 0.15999078190821103,
+      "flat_reference": 0.16016815708641877,
+      "proper_over_flat": 0.9988925690259891,
+      "proper_over_continuum": 1.0052517301698451,
+      "raw_cut_bonds_per_proper_area": 84.0277777777778
+    },
+    {
+      "normal": "100",
+      "spacing": 0.12,
+      "gain": 1.2,
+      "count_per_material_area": 0.1110113244639848,
+      "count_per_proper_area": 0.15985630722813812,
+      "flat_reference": 0.16016815708641877,
+      "proper_over_flat": 0.9980529846634099,
+      "proper_over_continuum": 1.0044068008358233,
+      "raw_cut_bonds_per_proper_area": 100.0
+    },
+    {
+      "normal": "100",
+      "spacing": 0.06,
+      "gain": 0.8,
+      "count_per_material_area": 0.24929407568347842,
+      "count_per_proper_area": 0.15954820843742623,
+      "flat_reference": 0.15940626421815068,
+      "proper_over_flat": 1.000890455716855,
+      "proper_over_continuum": 1.0024709590408625,
+      "raw_cut_bonds_per_proper_area": 177.77777777777783
+    },
+    {
+      "normal": "100",
+      "spacing": 0.06,
+      "gain": 0.9,
+      "count_per_material_area": 0.19687087122919233,
+      "count_per_proper_area": 0.1594654056956458,
+      "flat_reference": 0.15940626421815068,
+      "proper_over_flat": 1.000371011000008,
+      "proper_over_continuum": 1.0019506940703136,
+      "raw_cut_bonds_per_proper_area": 225.00000000000003
+    },
+    {
+      "normal": "100",
+      "spacing": 0.06,
+      "gain": 1.0,
+      "count_per_material_area": 0.15940626421815068,
+      "count_per_proper_area": 0.15940626421815068,
+      "flat_reference": 0.15940626421815068,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0015790972078713,
+      "raw_cut_bonds_per_proper_area": 277.77777777777777
+    },
+    {
+      "normal": "100",
+      "spacing": 0.06,
+      "gain": 1.1,
+      "count_per_material_area": 0.13170458902156,
+      "count_per_proper_area": 0.1593625527160876,
+      "flat_reference": 0.15940626421815068,
+      "proper_over_flat": 0.9997257855437647,
+      "proper_over_continuum": 1.0013044497403538,
+      "raw_cut_bonds_per_proper_area": 336.1111111111112
+    },
+    {
+      "normal": "100",
+      "spacing": 0.06,
+      "gain": 1.2,
+      "count_per_material_area": 0.11064537011617473,
+      "count_per_proper_area": 0.1593293329672916,
+      "flat_reference": 0.15940626421815068,
+      "proper_over_flat": 0.9995173887849614,
+      "proper_over_continuum": 1.0010957239028107,
+      "raw_cut_bonds_per_proper_area": 400.0
+    },
+    {
+      "normal": "100",
+      "spacing": 0.03,
+      "gain": 0.8,
+      "count_per_material_area": 0.24883274997742794,
+      "count_per_proper_area": 0.15925295998555392,
+      "flat_reference": 0.15921765100592175,
+      "proper_over_flat": 1.000221765485228,
+      "proper_over_continuum": 1.000615858306091,
+      "raw_cut_bonds_per_proper_area": 711.1111111111113
+    },
+    {
+      "normal": "100",
+      "spacing": 0.03,
+      "gain": 0.9,
+      "count_per_material_area": 0.1965831753765253,
+      "count_per_proper_area": 0.1592323720549855,
+      "flat_reference": 0.15921765100592175,
+      "proper_over_flat": 1.0000924586499722,
+      "proper_over_continuum": 1.0004865005232382,
+      "raw_cut_bonds_per_proper_area": 900.0000000000001
+    },
+    {
+      "normal": "100",
+      "spacing": 0.03,
+      "gain": 1.0,
+      "count_per_material_area": 0.15921765100592175,
+      "count_per_proper_area": 0.15921765100592175,
+      "flat_reference": 0.15921765100592175,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0003940054440545,
+      "raw_cut_bonds_per_proper_area": 1111.111111111111
+    },
+    {
+      "normal": "100",
+      "spacing": 0.03,
+      "gain": 1.1,
+      "count_per_material_area": 0.13157583634626802,
+      "count_per_proper_area": 0.1592067619789843,
+      "flat_reference": 0.15921765100592175,
+      "proper_over_flat": 0.9999316091722956,
+      "proper_over_continuum": 1.0003255876699917,
+      "raw_cut_bonds_per_proper_area": 1344.4444444444448
+    },
+    {
+      "normal": "100",
+      "spacing": 0.03,
+      "gain": 1.2,
+      "count_per_material_area": 0.11055450112695439,
+      "count_per_proper_area": 0.15919848162281433,
+      "flat_reference": 0.15921765100592175,
+      "proper_over_flat": 0.9998796026509228,
+      "proper_over_continuum": 1.0002735606577664,
+      "raw_cut_bonds_per_proper_area": 1600.0
+    },
+    {
+      "normal": "100",
+      "spacing": 0.015,
+      "gain": 0.8,
+      "count_per_material_area": 0.2487178573285395,
+      "count_per_proper_area": 0.1591794286902653,
+      "flat_reference": 0.15917061244599026,
+      "proper_over_flat": 1.0000553886432901,
+      "proper_over_continuum": 1.0001538475519156,
+      "raw_cut_bonds_per_proper_area": 2844.4444444444453
+    },
+    {
+      "normal": "100",
+      "spacing": 0.015,
+      "gain": 0.9,
+      "count_per_material_area": 0.19651146754205026,
+      "count_per_proper_area": 0.15917428870906072,
+      "flat_reference": 0.15917061244599026,
+      "proper_over_flat": 1.0000230963681924,
+      "proper_over_continuum": 1.0001215520975317,
+      "raw_cut_bonds_per_proper_area": 3600.0000000000005
+    },
+    {
+      "normal": "100",
+      "spacing": 0.015,
+      "gain": 1.0,
+      "count_per_material_area": 0.15917061244599026,
+      "count_per_proper_area": 0.15917061244599026,
+      "flat_reference": 0.15917061244599026,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0000984534554223,
+      "raw_cut_bonds_per_proper_area": 4444.444444444444
+    },
+    {
+      "normal": "100",
+      "spacing": 0.015,
+      "gain": 1.1,
+      "count_per_material_area": 0.13154371289836345,
+      "count_per_proper_area": 0.1591678926070198,
+      "flat_reference": 0.15917061244599026,
+      "proper_over_flat": 0.9999829124300732,
+      "proper_over_continuum": 1.0000813642031652,
+      "raw_cut_bonds_per_proper_area": 5377.777777777779
+    },
+    {
+      "normal": "100",
+      "spacing": 0.015,
+      "gain": 1.2,
+      "count_per_material_area": 0.11053182225616837,
+      "count_per_proper_area": 0.15916582404888244,
+      "flat_reference": 0.15917061244599026,
+      "proper_over_flat": 0.9999699165754643,
+      "proper_over_continuum": 1.0000683670690693,
+      "raw_cut_bonds_per_proper_area": 6400.0
+    },
+    {
+      "normal": "110",
+      "spacing": 0.12,
+      "gain": 0.8,
+      "count_per_material_area": 0.25189374911666257,
+      "count_per_proper_area": 0.16121199943466408,
+      "flat_reference": 0.16046144365193138,
+      "proper_over_flat": 1.0046774836724066,
+      "proper_over_continuum": 1.012924866188925,
+      "raw_cut_bonds_per_proper_area": 31.426968052735447
+    },
+    {
+      "normal": "110",
+      "spacing": 0.12,
+      "gain": 0.9,
+      "count_per_material_area": 0.19848522763702456,
+      "count_per_proper_area": 0.16077303438598992,
+      "flat_reference": 0.16046144365193138,
+      "proper_over_flat": 1.001941841771874,
+      "proper_over_continuum": 1.01016676744473,
+      "raw_cut_bonds_per_proper_area": 39.7747564417433
+    },
+    {
+      "normal": "110",
+      "spacing": 0.12,
+      "gain": 1.0,
+      "count_per_material_area": 0.16046144365193138,
+      "count_per_proper_area": 0.16046144365193138,
+      "flat_reference": 0.16046144365193138,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0082089851226403,
+      "raw_cut_bonds_per_proper_area": 49.10463758239913
+    },
+    {
+      "normal": "110",
+      "spacing": 0.12,
+      "gain": 1.1,
+      "count_per_material_area": 0.13242328372486403,
+      "count_per_proper_area": 0.1602321733070855,
+      "flat_reference": 0.16046144365193138,
+      "proper_over_flat": 0.9985711810910588,
+      "proper_over_continuum": 1.0067684370605328,
+      "raw_cut_bonds_per_proper_area": 59.41661147470296
+    },
+    {
+      "normal": "110",
+      "spacing": 0.12,
+      "gain": 1.2,
+      "count_per_material_area": 0.11115174439330358,
+      "count_per_proper_area": 0.16005851192635714,
+      "flat_reference": 0.16046144365193138,
+      "proper_over_flat": 0.9974889187308555,
+      "proper_over_continuum": 1.0056772904247158,
+      "raw_cut_bonds_per_proper_area": 70.71067811865474
+    },
+    {
+      "normal": "110",
+      "spacing": 0.06,
+      "gain": 0.8,
+      "count_per_material_area": 0.24947053005515513,
+      "count_per_proper_area": 0.15966113923529932,
+      "flat_reference": 0.15947830249179243,
+      "proper_over_flat": 1.0011464678307338,
+      "proper_over_continuum": 1.0031805241707867,
+      "raw_cut_bonds_per_proper_area": 125.70787221094179
+    },
+    {
+      "normal": "110",
+      "spacing": 0.06,
+      "gain": 0.9,
+      "count_per_material_area": 0.1969808195764774,
+      "count_per_proper_area": 0.1595544638569467,
+      "flat_reference": 0.15947830249179243,
+      "proper_over_flat": 1.000477565687396,
+      "proper_over_continuum": 1.0025102630008838,
+      "raw_cut_bonds_per_proper_area": 159.0990257669732
+    },
+    {
+      "normal": "110",
+      "spacing": 0.06,
+      "gain": 1.0,
+      "count_per_material_area": 0.15947830249179243,
+      "count_per_proper_area": 0.15947830249179243,
+      "flat_reference": 0.15947830249179243,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0020317270303718,
+      "raw_cut_bonds_per_proper_area": 196.4185503295965
+    },
+    {
+      "normal": "110",
+      "spacing": 0.06,
+      "gain": 1.1,
+      "count_per_material_area": 0.13175374229476172,
+      "count_per_proper_area": 0.1594220281766617,
+      "flat_reference": 0.15947830249179243,
+      "proper_over_flat": 0.9996471349754076,
+      "proper_over_continuum": 1.001678145080371,
+      "raw_cut_bonds_per_proper_area": 237.66644589881184
+    },
+    {
+      "normal": "110",
+      "spacing": 0.06,
+      "gain": 1.2,
+      "count_per_material_area": 0.11068004888850437,
+      "count_per_proper_area": 0.1593792703994463,
+      "flat_reference": 0.15947830249179243,
+      "proper_over_flat": 0.9993790246648052,
+      "proper_over_continuum": 1.0014094900428032,
+      "raw_cut_bonds_per_proper_area": 282.84271247461896
+    },
+    {
+      "normal": "110",
+      "spacing": 0.03,
+      "gain": 0.8,
+      "count_per_material_area": 0.24887656264904362,
+      "count_per_proper_area": 0.15928100009538795,
+      "flat_reference": 0.15923558199028431,
+      "proper_over_flat": 1.0002852258555277,
+      "proper_over_continuum": 1.0007920395122119,
+      "raw_cut_bonds_per_proper_area": 502.83148884376715
+    },
+    {
+      "normal": "110",
+      "spacing": 0.03,
+      "gain": 0.9,
+      "count_per_material_area": 0.19661051435811627,
+      "count_per_proper_area": 0.1592545166300742,
+      "flat_reference": 0.15923558199028431,
+      "proper_over_flat": 1.0001189096026983,
+      "proper_over_continuum": 1.0006256389920694,
+      "raw_cut_bonds_per_proper_area": 636.3961030678928
+    },
+    {
+      "normal": "110",
+      "spacing": 0.03,
+      "gain": 1.0,
+      "count_per_material_area": 0.15923558199028431,
+      "count_per_proper_area": 0.15923558199028431,
+      "flat_reference": 0.15923558199028431,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0005066691415447,
+      "raw_cut_bonds_per_proper_area": 785.674201318386
+    },
+    {
+      "normal": "110",
+      "spacing": 0.03,
+      "gain": 1.1,
+      "count_per_material_area": 0.1315880803580654,
+      "count_per_proper_area": 0.15922157723325917,
+      "flat_reference": 0.15923558199028431,
+      "proper_over_flat": 0.9999120500779405,
+      "proper_over_continuum": 1.0004186746579737,
+      "raw_cut_bonds_per_proper_area": 950.6657835952474
+    },
+    {
+      "normal": "110",
+      "spacing": 0.03,
+      "gain": 1.2,
+      "count_per_material_area": 0.11056314455682259,
+      "count_per_proper_area": 0.15921092816182453,
+      "flat_reference": 0.15923558199028431,
+      "proper_over_flat": 0.9998451738728766,
+      "proper_over_continuum": 1.0003517645688005,
+      "raw_cut_bonds_per_proper_area": 1131.3708498984759
+    },
+    {
+      "normal": "110",
+      "spacing": 0.015,
+      "gain": 0.8,
+      "count_per_material_area": 0.24872879183768262,
+      "count_per_proper_area": 0.1591864267761169,
+      "flat_reference": 0.159175090305445,
+      "proper_over_flat": 1.000071220130299,
+      "proper_over_continuum": 1.000197817822117,
+      "raw_cut_bonds_per_proper_area": 2011.3259553750686
+    },
+    {
+      "normal": "110",
+      "spacing": 0.015,
+      "gain": 0.9,
+      "count_per_material_area": 0.19651829308873628,
+      "count_per_proper_area": 0.1591798174018764,
+      "flat_reference": 0.159175090305445,
+      "proper_over_flat": 1.0000296974634808,
+      "proper_over_continuum": 1.000156289898999,
+      "raw_cut_bonds_per_proper_area": 2545.584412271571
+    },
+    {
+      "normal": "110",
+      "spacing": 0.015,
+      "gain": 1.0,
+      "count_per_material_area": 0.159175090305445,
+      "count_per_proper_area": 0.159175090305445,
+      "flat_reference": 0.159175090305445,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0001265886761557,
+      "raw_cut_bonds_per_proper_area": 3142.696805273544
+    },
+    {
+      "normal": "110",
+      "spacing": 0.015,
+      "gain": 1.1,
+      "count_per_material_area": 0.13154677114374255,
+      "count_per_proper_area": 0.1591715930839285,
+      "flat_reference": 0.159175090305445,
+      "proper_over_flat": 0.99997802909042,
+      "proper_over_continuum": 1.0001046149853074,
+      "raw_cut_bonds_per_proper_area": 3802.6631343809895
+    },
+    {
+      "normal": "110",
+      "spacing": 0.015,
+      "gain": 1.2,
+      "count_per_material_area": 0.11053398147795512,
+      "count_per_proper_area": 0.15916893332825538,
+      "flat_reference": 0.159175090305445,
+      "proper_over_flat": 0.9999613194679029,
+      "proper_over_continuum": 1.0000879032475414,
+      "raw_cut_bonds_per_proper_area": 4525.483399593903
+    },
+    {
+      "normal": "111",
+      "spacing": 0.12,
+      "gain": 0.8,
+      "count_per_material_area": 0.2521393192694583,
+      "count_per_proper_area": 0.16136916433245335,
+      "flat_reference": 0.1605601508234729,
+      "proper_over_flat": 1.0050386942515388,
+      "proper_over_continuum": 1.013912362365519,
+      "raw_cut_bonds_per_proper_area": 38.49001794597506
+    },
+    {
+      "normal": "111",
+      "spacing": 0.12,
+      "gain": 0.9,
+      "count_per_material_area": 0.19863685716382296,
+      "count_per_proper_area": 0.1608958543026966,
+      "flat_reference": 0.1605601508234729,
+      "proper_over_flat": 1.0020908268801565,
+      "proper_over_continuum": 1.0109384677408106,
+      "raw_cut_bonds_per_proper_area": 48.713928962874675
+    },
+    {
+      "normal": "111",
+      "spacing": 0.12,
+      "gain": 1.0,
+      "count_per_material_area": 0.1605601508234729,
+      "count_per_proper_area": 0.1605601508234729,
+      "flat_reference": 0.1605601508234729,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0088291805725833,
+      "raw_cut_bonds_per_proper_area": 60.140653040586024
+    },
+    {
+      "normal": "111",
+      "spacing": 0.12,
+      "gain": 1.1,
+      "count_per_material_area": 0.13249031332871208,
+      "count_per_proper_area": 0.16031327912774165,
+      "flat_reference": 0.1605601508234729,
+      "proper_over_flat": 0.9984624348291583,
+      "proper_over_continuum": 1.0072780399612062,
+      "raw_cut_bonds_per_proper_area": 72.7701901791091
+    },
+    {
+      "normal": "111",
+      "spacing": 0.12,
+      "gain": 1.2,
+      "count_per_material_area": 0.11119886457050154,
+      "count_per_proper_area": 0.16012636498152222,
+      "flat_reference": 0.1605601508234729,
+      "proper_over_flat": 0.9972982969950768,
+      "proper_over_continuum": 1.0061036237439762,
+      "raw_cut_bonds_per_proper_area": 86.60254037844386
+    },
+    {
+      "normal": "111",
+      "spacing": 0.06,
+      "gain": 0.8,
+      "count_per_material_area": 0.2495295693381341,
+      "count_per_proper_area": 0.15969892437640587,
+      "flat_reference": 0.1595023729790491,
+      "proper_over_flat": 1.0012322788287455,
+      "proper_over_continuum": 1.0034179352142172,
+      "raw_cut_bonds_per_proper_area": 153.96007178390025
+    },
+    {
+      "normal": "111",
+      "spacing": 0.06,
+      "gain": 0.9,
+      "count_per_material_area": 0.19701757784635254,
+      "count_per_proper_area": 0.15958423805554556,
+      "flat_reference": 0.1595023729790491,
+      "proper_over_flat": 1.0005132530317102,
+      "proper_over_continuum": 1.0026973398080532,
+      "raw_cut_bonds_per_proper_area": 194.8557158514987
+    },
+    {
+      "normal": "111",
+      "spacing": 0.06,
+      "gain": 1.0,
+      "count_per_material_area": 0.1595023729790491,
+      "count_per_proper_area": 0.1595023729790491,
+      "flat_reference": 0.1595023729790491,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0021829663622395,
+      "raw_cut_bonds_per_proper_area": 240.5626121623441
+    },
+    {
+      "normal": "111",
+      "spacing": 0.06,
+      "gain": 1.1,
+      "count_per_material_area": 0.13177015926320612,
+      "count_per_proper_area": 0.15944189270847944,
+      "flat_reference": 0.1595023729790491,
+      "proper_over_flat": 0.9996208189919683,
+      "proper_over_continuum": 1.001802957614822,
+      "raw_cut_bonds_per_proper_area": 291.0807607164364
+    },
+    {
+      "normal": "111",
+      "spacing": 0.06,
+      "gain": 1.2,
+      "count_per_material_area": 0.11069162776818185,
+      "count_per_proper_area": 0.15939594398618187,
+      "flat_reference": 0.1595023729790491,
+      "proper_over_flat": 0.9993327435142222,
+      "proper_over_continuum": 1.0015142532779981,
+      "raw_cut_bonds_per_proper_area": 346.41016151377545
+    },
+    {
+      "normal": "111",
+      "spacing": 0.03,
+      "gain": 0.8,
+      "count_per_material_area": 0.24889118057353293,
+      "count_per_proper_area": 0.15929035556706111,
+      "flat_reference": 0.15924156257280384,
+      "proper_over_flat": 1.000306408662845,
+      "proper_over_continuum": 1.0008508216743703,
+      "raw_cut_bonds_per_proper_area": 615.840287135601
+    },
+    {
+      "normal": "111",
+      "spacing": 0.03,
+      "gain": 0.9,
+      "count_per_material_area": 0.196619634105913,
+      "count_per_proper_area": 0.15926190362578954,
+      "flat_reference": 0.15924156257280384,
+      "proper_over_flat": 1.000127737084823,
+      "proper_over_continuum": 1.0006720528550122,
+      "raw_cut_bonds_per_proper_area": 779.4228634059948
+    },
+    {
+      "normal": "111",
+      "spacing": 0.03,
+      "gain": 1.0,
+      "count_per_material_area": 0.15924156257280384,
+      "count_per_proper_area": 0.15924156257280384,
+      "flat_reference": 0.15924156257280384,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0005442462497598,
+      "raw_cut_bonds_per_proper_area": 962.2504486493764
+    },
+    {
+      "normal": "111",
+      "spacing": 0.03,
+      "gain": 1.1,
+      "count_per_material_area": 0.1315921637198508,
+      "count_per_proper_area": 0.15922651810101948,
+      "flat_reference": 0.15924156257280384,
+      "proper_over_flat": 0.9999055242140225,
+      "proper_over_continuum": 1.00044971904569,
+      "raw_cut_bonds_per_proper_area": 1164.3230428657455
+    },
+    {
+      "normal": "111",
+      "spacing": 0.03,
+      "gain": 1.2,
+      "count_per_material_area": 0.11056602690094526,
+      "count_per_proper_area": 0.15921507873736118,
+      "flat_reference": 0.15924156257280384,
+      "proper_over_flat": 0.9998336876691313,
+      "proper_over_continuum": 1.0003778434040287,
+      "raw_cut_bonds_per_proper_area": 1385.6406460551018
+    },
+    {
+      "normal": "111",
+      "spacing": 0.015,
+      "gain": 0.8,
+      "count_per_material_area": 0.2487324375284651,
+      "count_per_proper_area": 0.1591887600182177,
+      "flat_reference": 0.1591765831491802,
+      "proper_over_flat": 1.0000764991231534,
+      "proper_over_continuum": 1.0002124780146024,
+      "raw_cut_bonds_per_proper_area": 2463.361148542404
+    },
+    {
+      "normal": "111",
+      "spacing": 0.015,
+      "gain": 0.9,
+      "count_per_material_area": 0.19652056869235068,
+      "count_per_proper_area": 0.15918166064080405,
+      "flat_reference": 0.1591765831491802,
+      "proper_over_flat": 1.0000318984835797,
+      "proper_over_continuum": 1.0001678713107471,
+      "raw_cut_bonds_per_proper_area": 3117.691453623979
+    },
+    {
+      "normal": "111",
+      "spacing": 0.015,
+      "gain": 1.0,
+      "count_per_material_area": 0.1591765831491802,
+      "count_per_proper_area": 0.1591765831491802,
+      "flat_reference": 0.1591765831491802,
+      "proper_over_flat": 1.0,
+      "proper_over_continuum": 1.0001359684899787,
+      "raw_cut_bonds_per_proper_area": 3849.0017945975055
+    },
+    {
+      "normal": "111",
+      "spacing": 0.015,
+      "gain": 1.1,
+      "count_per_material_area": 0.1315477906852539,
+      "count_per_proper_area": 0.15917282672915725,
+      "flat_reference": 0.1591765831491802,
+      "proper_over_flat": 0.9999764009256347,
+      "proper_over_continuum": 1.000112366206883,
+      "raw_cut_bonds_per_proper_area": 4657.292171462982
+    },
+    {
+      "normal": "111",
+      "spacing": 0.015,
+      "gain": 1.2,
+      "count_per_material_area": 0.11053470129352927,
+      "count_per_proper_area": 0.15916996986268214,
+      "flat_reference": 0.1591765831491802,
+      "proper_over_flat": 0.9999584531445064,
+      "proper_over_continuum": 1.000094415985422,
+      "raw_cut_bonds_per_proper_area": 5542.562584220407
+    }
+  ],
+  "homogeneous_clock_windows": [
+    {
+      "duration": 0.1,
+      "gain_at_center": 0.8,
+      "mean_gain": 0.8000833229172868,
+      "center_proper_over_flat": 0.9998470703125989,
+      "continuum_prediction": 0.9997917252462107
+    },
+    {
+      "duration": 0.1,
+      "gain_at_center": 1.2,
+      "mean_gain": 1.1999166770827132,
+      "center_proper_over_flat": 1.0001088078881055,
+      "continuum_prediction": 1.0001388859941265
+    },
+    {
+      "duration": 1.0,
+      "gain_at_center": 0.8,
+      "mean_gain": 0.8082297845583188,
+      "center_proper_over_flat": 0.9797899325430154,
+      "continuum_prediction": 0.9797387205925244
+    },
+    {
+      "duration": 1.0,
+      "gain_at_center": 1.2,
+      "mean_gain": 1.1917702154416812,
+      "center_proper_over_flat": 1.0138291721271318,
+      "continuum_prediction": 1.0138587118437792
+    },
+    {
+      "duration": 6.283185307179586,
+      "gain_at_center": 0.8,
+      "mean_gain": 1.0,
+      "center_proper_over_flat": 0.6400000000000001,
+      "continuum_prediction": 0.6400000000000001
+    },
+    {
+      "duration": 6.283185307179586,
+      "gain_at_center": 1.2,
+      "mean_gain": 1.0,
+      "center_proper_over_flat": 1.44,
+      "continuum_prediction": 1.44
+    }
+  ],
+  "finite_transverse_periodic_aperture": [
+    {
+      "material_side": 60.0,
+      "spacing": 0.015,
+      "gain": 0.8,
+      "channel_count": 874,
+      "proper_density": 0.15537777777777778,
+      "count_over_thermodynamic_prediction": 0.9761171971543834
+    },
+    {
+      "material_side": 60.0,
+      "spacing": 0.015,
+      "gain": 0.9,
+      "channel_count": 698,
+      "proper_density": 0.15705000000000002,
+      "count_over_thermodynamic_prediction": 0.9866543225901043
+    },
+    {
+      "material_side": 60.0,
+      "spacing": 0.015,
+      "gain": 1.0,
+      "channel_count": 586,
+      "proper_density": 0.16277777777777777,
+      "count_over_thermodynamic_prediction": 1.022662257035742
+    },
+    {
+      "material_side": 60.0,
+      "spacing": 0.015,
+      "gain": 1.1,
+      "channel_count": 482,
+      "proper_density": 0.1620055555555556,
+      "count_over_thermodynamic_prediction": 1.0178281115748757
+    },
+    {
+      "material_side": 60.0,
+      "spacing": 0.015,
+      "gain": 1.2,
+      "channel_count": 386,
+      "proper_density": 0.15439999999999998,
+      "count_over_thermodynamic_prediction": 0.9700574914410094
+    },
+    {
+      "material_side": 120.0,
+      "spacing": 0.015,
+      "gain": 0.8,
+      "channel_count": 3578,
+      "proper_density": 0.15902222222222223,
+      "count_over_thermodynamic_prediction": 0.9990123945704759
+    },
+    {
+      "material_side": 120.0,
+      "spacing": 0.015,
+      "gain": 0.9,
+      "channel_count": 2850,
+      "proper_density": 0.1603125,
+      "count_over_thermodynamic_prediction": 1.0071507232742827
+    },
+    {
+      "material_side": 120.0,
+      "spacing": 0.015,
+      "gain": 1.0,
+      "channel_count": 2274,
+      "proper_density": 0.15791666666666668,
+      "count_over_thermodynamic_prediction": 0.9921220019194869
+    },
+    {
+      "material_side": 120.0,
+      "spacing": 0.015,
+      "gain": 1.1,
+      "channel_count": 1898,
+      "proper_density": 0.15948472222222224,
+      "count_over_thermodynamic_prediction": 1.0019905372246443
+    },
+    {
+      "material_side": 120.0,
+      "spacing": 0.015,
+      "gain": 1.2,
+      "channel_count": 1586,
+      "proper_density": 0.1586,
+      "count_over_thermodynamic_prediction": 0.9964450656900524
+    },
+    {
+      "material_side": 240.0,
+      "spacing": 0.015,
+      "gain": 0.8,
+      "channel_count": 14306,
+      "proper_density": 0.1589555555555556,
+      "count_over_thermodynamic_prediction": 0.9985935799835961
+    },
+    {
+      "material_side": 240.0,
+      "spacing": 0.015,
+      "gain": 0.9,
+      "channel_count": 11314,
+      "proper_density": 0.159103125,
+      "count_over_thermodynamic_prediction": 0.999552919572389
+    },
+    {
+      "material_side": 240.0,
+      "spacing": 0.015,
+      "gain": 1.0,
+      "channel_count": 9162,
+      "proper_density": 0.1590625,
+      "count_over_thermodynamic_prediction": 0.999320776339747
+    },
+    {
+      "material_side": 240.0,
+      "spacing": 0.015,
+      "gain": 1.1,
+      "channel_count": 7586,
+      "proper_density": 0.15935868055555558,
+      "count_over_thermodynamic_prediction": 1.0011986585071326
+    },
+    {
+      "material_side": 240.0,
+      "spacing": 0.015,
+      "gain": 1.2,
+      "channel_count": 6362,
+      "proper_density": 0.15904999999999997,
+      "count_over_thermodynamic_prediction": 0.9992723057881642
+    },
+    {
+      "material_side": 480.0,
+      "spacing": 0.015,
+      "gain": 0.8,
+      "channel_count": 57298,
+      "proper_density": 0.15916111111111111,
+      "count_over_thermodynamic_prediction": 0.9998849249598086
+    },
+    {
+      "material_side": 480.0,
+      "spacing": 0.015,
+      "gain": 0.9,
+      "channel_count": 45234,
+      "proper_density": 0.15902578125,
+      "count_over_thermodynamic_prediction": 0.9990670135216866
+    },
+    {
+      "material_side": 480.0,
+      "spacing": 0.015,
+      "gain": 1.0,
+      "channel_count": 36658,
+      "proper_density": 0.15910590277777778,
+      "count_over_thermodynamic_prediction": 0.9995934571889993
+    },
+    {
+      "material_side": 480.0,
+      "spacing": 0.015,
+      "gain": 1.1,
+      "channel_count": 30338,
+      "proper_density": 0.1593271701388889,
+      "count_over_thermodynamic_prediction": 1.0010006888277547
+    },
+    {
+      "material_side": 480.0,
+      "spacing": 0.015,
+      "gain": 1.2,
+      "channel_count": 25490,
+      "proper_density": 0.1593125,
+      "count_over_thermodynamic_prediction": 1.0009215291787295
+    }
+  ]
+}

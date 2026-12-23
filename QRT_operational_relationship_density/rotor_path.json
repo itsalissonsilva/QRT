@@ -1,0 +1,194 @@
+{
+  "inertia": 4,
+  "rest_mass": 0.95,
+  "initial_phase": 1.0471975511965976,
+  "units": "nats; material station step is one [111] link",
+  "runs": [
+    {
+      "edges": 2,
+      "momentum_cutoff": 4,
+      "coupling": 0.25,
+      "samples": [
+        {
+          "time": 0.0,
+          "total_MI": -6.661338147750939e-16,
+          "matter_MI": -6.661338147750941e-16,
+          "controller_MI": -8.881784197001252e-16,
+          "excess_half_MI": 9.860761315262648e-32,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 2.0,
+          "total_MI": 0.04356996040023553,
+          "matter_MI": 0.042212221904765146,
+          "controller_MI": 2.149694835473781e-07,
+          "excess_half_MI": 0.0006788692477351921,
+          "maximum_cutoff_population": 2.4828624377959184e-10
+        },
+        {
+          "time": 4.0,
+          "total_MI": 0.07446398330232018,
+          "matter_MI": 0.07149573433670092,
+          "controller_MI": 6.074562906022152e-07,
+          "excess_half_MI": 0.001484124482809629,
+          "maximum_cutoff_population": 1.4251320131561238e-09
+        }
+      ]
+    },
+    {
+      "edges": 2,
+      "momentum_cutoff": 6,
+      "coupling": 0.25,
+      "samples": [
+        {
+          "time": 0.0,
+          "total_MI": -6.661338147750939e-16,
+          "matter_MI": -6.661338147750941e-16,
+          "controller_MI": -8.881784197001252e-16,
+          "excess_half_MI": 9.860761315262648e-32,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 2.0,
+          "total_MI": 0.043569960400233976,
+          "matter_MI": 0.042212221904770114,
+          "controller_MI": 2.1496948265919968e-07,
+          "excess_half_MI": 0.0006788692477319308,
+          "maximum_cutoff_population": 7.883096099244045e-18
+        },
+        {
+          "time": 4.0,
+          "total_MI": 0.07446398330206927,
+          "matter_MI": 0.07149573433675666,
+          "controller_MI": 6.07456290158126e-07,
+          "excess_half_MI": 0.0014841244826563071,
+          "maximum_cutoff_population": 1.2587077977454868e-16
+        }
+      ]
+    },
+    {
+      "edges": 2,
+      "momentum_cutoff": 4,
+      "coupling": 0.0,
+      "samples": [
+        {
+          "time": 0.0,
+          "total_MI": -6.661338147750939e-16,
+          "matter_MI": -6.661338147750941e-16,
+          "controller_MI": -8.881784197001252e-16,
+          "excess_half_MI": 9.860761315262648e-32,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 2.0,
+          "total_MI": 0.03322553082687674,
+          "matter_MI": 0.03322553082687679,
+          "controller_MI": -2.220446049250313e-16,
+          "excess_half_MI": -2.7755575615628914e-17,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 4.0,
+          "total_MI": 0.05741382384451921,
+          "matter_MI": 0.05741382384451932,
+          "controller_MI": 0.0,
+          "excess_half_MI": -5.551115123125783e-17,
+          "maximum_cutoff_population": 0.0
+        }
+      ]
+    },
+    {
+      "edges": 3,
+      "momentum_cutoff": 4,
+      "coupling": 0.25,
+      "samples": [
+        {
+          "time": 0.0,
+          "total_MI": -8.881784197001252e-16,
+          "matter_MI": -6.661338147750941e-16,
+          "controller_MI": -8.881784197001252e-16,
+          "excess_half_MI": -1.1102230246251556e-16,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 2.0,
+          "total_MI": 0.0018599046849567813,
+          "matter_MI": 0.0018070248907911812,
+          "controller_MI": 7.385233757872811e-09,
+          "excess_half_MI": 2.6439897082800035e-05,
+          "maximum_cutoff_population": 2.4828853754504637e-10
+        },
+        {
+          "time": 4.0,
+          "total_MI": 0.008083440725830116,
+          "matter_MI": 0.0078552568352383,
+          "controller_MI": 4.73468269035493e-08,
+          "excess_half_MI": 0.00011409194529590772,
+          "maximum_cutoff_population": 1.4229169446513953e-09
+        }
+      ]
+    },
+    {
+      "edges": 3,
+      "momentum_cutoff": 6,
+      "coupling": 0.25,
+      "samples": [
+        {
+          "time": 0.0,
+          "total_MI": -8.881784197001252e-16,
+          "matter_MI": -6.661338147750941e-16,
+          "controller_MI": -8.881784197001252e-16,
+          "excess_half_MI": -1.1102230246251556e-16,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 2.0,
+          "total_MI": 0.0018599046849565593,
+          "matter_MI": 0.0018070248907918751,
+          "controller_MI": 7.385233979917416e-09,
+          "excess_half_MI": 2.6439897082342068e-05,
+          "maximum_cutoff_population": 7.882858245467422e-18
+        },
+        {
+          "time": 4.0,
+          "total_MI": 0.008083440725814128,
+          "matter_MI": 0.00785525683530075,
+          "controller_MI": 4.73468269035493e-08,
+          "excess_half_MI": 0.00011409194525668909,
+          "maximum_cutoff_population": 1.2578347033563323e-16
+        }
+      ]
+    },
+    {
+      "edges": 3,
+      "momentum_cutoff": 4,
+      "coupling": 0.0,
+      "samples": [
+        {
+          "time": 0.0,
+          "total_MI": -8.881784197001252e-16,
+          "matter_MI": -6.661338147750941e-16,
+          "controller_MI": -8.881784197001252e-16,
+          "excess_half_MI": -1.1102230246251556e-16,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 2.0,
+          "total_MI": 0.0012083698627614048,
+          "matter_MI": 0.0012083698627614048,
+          "controller_MI": -6.661338147750939e-16,
+          "excess_half_MI": 0.0,
+          "maximum_cutoff_population": 0.0
+        },
+        {
+          "time": 4.0,
+          "total_MI": 0.005818861396899244,
+          "matter_MI": 0.005818861396899744,
+          "controller_MI": -8.881784197001252e-16,
+          "excess_half_MI": -2.498001805406602e-16,
+          "maximum_cutoff_population": 0.0
+        }
+      ]
+    }
+  ]
+}

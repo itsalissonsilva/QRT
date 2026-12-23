@@ -1,0 +1,465 @@
+{
+  "units": "spanning pairs; multiply by one-end entropy in nats",
+  "spheres": [
+    {
+      "width": 0.0,
+      "spacing": 0.08,
+      "flat_count": 1697.7162049232277,
+      "eta": 135.31646934131845,
+      "slope": 0.0,
+      "area_prediction": -1360.3495231756624,
+      "slope_ratio": -0.0,
+      "curves": [
+        {
+          "c": -0.08,
+          "offset": 1.0488669912869808,
+          "inner": 1.0,
+          "outer": 1.0,
+          "proper_area": 13.386947000688403,
+          "count": 1697.7162049232277,
+          "flat_change": 0.0,
+          "predicted_change": 111.03749942292924
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "inner": 1.0,
+          "outer": 1.0,
+          "proper_area": 12.566370614359172,
+          "count": 1697.7162049232277,
+          "flat_change": 0.0,
+          "predicted_change": 0.0
+        },
+        {
+          "c": 0.08,
+          "offset": 0.9528877643224469,
+          "inner": 1.0,
+          "outer": 1.0,
+          "proper_area": 11.7788691827276,
+          "count": 1697.7162049232277,
+          "flat_change": 0.0,
+          "predicted_change": -106.56191332961801
+        }
+      ]
+    },
+    {
+      "width": 0.025,
+      "spacing": 0.08,
+      "flat_count": 1139.7103889032303,
+      "eta": 90.89317732768971,
+      "slope": -200.64974259867085,
+      "area_prediction": -913.757882093134,
+      "slope_ratio": 0.21958742740368484,
+      "curves": [
+        {
+          "c": -0.08,
+          "offset": 1.0488669912869808,
+          "inner": 0.9878770926820373,
+          "outer": 1.0120986858306686,
+          "proper_area": 13.386947000688403,
+          "count": 1155.380631694074,
+          "flat_change": 15.670242790843758,
+          "predicted_change": 74.5847949935376
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "inner": 0.9875,
+          "outer": 1.0125,
+          "proper_area": 12.566370614359172,
+          "count": 1139.7103889032303,
+          "flat_change": 0.0,
+          "predicted_change": 0.0
+        },
+        {
+          "c": 0.08,
+          "offset": 0.9528877643224469,
+          "inner": 0.9871017499851743,
+          "outer": 1.0129240724398048,
+          "proper_area": 11.7788691827276,
+          "count": 1123.2724502971496,
+          "flat_change": -16.437938606080706,
+          "predicted_change": -71.57850727109799
+        }
+      ]
+    },
+    {
+      "width": 0.05,
+      "spacing": 0.08,
+      "flat_count": 692.7497394194232,
+      "eta": 55.279551286802906,
+      "slope": -312.4963823120197,
+      "area_prediction": -555.7306630923526,
+      "slope_ratio": 0.5623162496975416,
+      "curves": [
+        {
+          "c": -0.08,
+          "offset": 1.0488669912869808,
+          "inner": 0.9757302098991693,
+          "outer": 1.0241729064014558,
+          "proper_area": 13.386947000688403,
+          "count": 717.2826287150875,
+          "flat_change": 24.53288929566429,
+          "predicted_change": 45.36109443282611
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "inner": 0.9750000000000001,
+          "outer": 1.025,
+          "proper_area": 12.566370614359172,
+          "count": 692.7497394194232,
+          "flat_change": 0.0,
+          "predicted_change": 0.0
+        },
+        {
+          "c": 0.08,
+          "offset": 0.9528877643224469,
+          "inner": 0.9742289387310274,
+          "outer": 1.02587435373943,
+          "proper_area": 11.7788691827276,
+          "count": 667.2916134759126,
+          "flat_change": -25.458125943510595,
+          "predicted_change": -43.5327257783082
+        }
+      ]
+    },
+    {
+      "width": 0.08,
+      "spacing": 0.08,
+      "flat_count": 302.7065992479553,
+      "eta": 24.17195912175884,
+      "slope": -330.4977590926228,
+      "area_prediction": -243.00303743932915,
+      "slope_ratio": 1.3600560823242325,
+      "curves": [
+        {
+          "c": -0.08,
+          "offset": 1.0488669912869808,
+          "inner": 0.961122652647184,
+          "outer": 1.0386293370614628,
+          "proper_area": 13.386947000688403,
+          "count": 328.96735951865475,
+          "flat_change": 26.26076027069945,
+          "predicted_change": 19.834938866630754
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "inner": 0.9600000000000001,
+          "outer": 1.04,
+          "proper_area": 12.566370614359172,
+          "count": 302.7065992479553,
+          "flat_change": 0.0,
+          "predicted_change": 0.0
+        },
+        {
+          "c": 0.08,
+          "offset": 0.9528877643224469,
+          "inner": 0.9588146082114911,
+          "outer": 1.0414498352665305,
+          "proper_area": 11.7788691827276,
+          "count": 276.1339294893935,
+          "flat_change": -26.5726697585618,
+          "predicted_change": -19.035452413724922
+        }
+      ]
+    },
+    {
+      "width": 0.12,
+      "spacing": 0.08,
+      "flat_count": 30.38805127898315,
+      "eta": 2.428821347307686,
+      "slope": -157.43077658093796,
+      "area_prediction": -24.417175365068445,
+      "slope_ratio": 6.447542528041988,
+      "curves": [
+        {
+          "c": -0.08,
+          "offset": 1.0488669912869808,
+          "inner": 0.9415935102750286,
+          "outer": 1.0578485218507467,
+          "proper_area": 13.386947000688403,
+          "count": 43.86451224730206,
+          "flat_change": 13.47646096831891,
+          "predicted_change": 1.9930334442130344
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "inner": 0.9400000000000001,
+          "outer": 1.06,
+          "proper_area": 12.566370614359172,
+          "count": 30.38805127898315,
+          "flat_change": 0.0,
+          "predicted_change": 0.0
+        },
+        {
+          "c": 0.08,
+          "offset": 0.9528877643224469,
+          "inner": 0.9383171690517402,
+          "outer": 1.0622778968778004,
+          "proper_area": 11.7788691827276,
+          "count": 18.813975008541615,
+          "flat_change": -11.574076270441534,
+          "predicted_change": -1.9127002881821262
+        }
+      ]
+    },
+    {
+      "width": 0.16,
+      "spacing": 0.08,
+      "flat_count": 0.0,
+      "eta": 0.0,
+      "slope": 0.0,
+      "area_prediction": -0.0,
+      "slope_ratio": null,
+      "curves": [
+        {
+          "c": -0.08,
+          "offset": 1.0488669912869808,
+          "inner": 0.922005436535262,
+          "outer": 1.0770027581398425,
+          "proper_area": 13.386947000688403,
+          "count": 0.0,
+          "flat_change": 0.0,
+          "predicted_change": 0.0
+        },
+        {
+          "c": 0.0,
+          "offset": 1.0,
+          "inner": 0.92,
+          "outer": 1.0799999999999998,
+          "proper_area": 12.566370614359172,
+          "count": 0.0,
+          "flat_change": 0.0,
+          "predicted_change": 0.0
+        },
+        {
+          "c": 0.08,
+          "offset": 0.9528877643224469,
+          "inner": 0.9178811841719233,
+          "outer": 1.0831768803582564,
+          "proper_area": 11.7788691827276,
+          "count": 0.0,
+          "flat_change": 0.0,
+          "predicted_change": -0.0
+        }
+      ]
+    }
+  ],
+  "planes": [
+    {
+      "width_over_a": 0.0,
+      "gain_scan": [
+        {
+          "gain": 0.8,
+          "density": 0.6400000000000001
+        },
+        {
+          "gain": 0.9,
+          "density": 0.81
+        },
+        {
+          "gain": 1.0,
+          "density": 1.0
+        },
+        {
+          "gain": 1.1,
+          "density": 1.2100000000000002
+        },
+        {
+          "gain": 1.2,
+          "density": 1.44
+        }
+      ]
+    },
+    {
+      "width_over_a": 0.25,
+      "gain_scan": [
+        {
+          "gain": 0.8,
+          "density": 0.5120000000000001
+        },
+        {
+          "gain": 0.9,
+          "density": 0.62775
+        },
+        {
+          "gain": 1.0,
+          "density": 0.75
+        },
+        {
+          "gain": 1.1,
+          "density": 0.8772500000000001
+        },
+        {
+          "gain": 1.2,
+          "density": 1.008
+        }
+      ]
+    },
+    {
+      "width_over_a": 0.5,
+      "gain_scan": [
+        {
+          "gain": 0.8,
+          "density": 0.38400000000000006
+        },
+        {
+          "gain": 0.9,
+          "density": 0.44550000000000006
+        },
+        {
+          "gain": 1.0,
+          "density": 0.5
+        },
+        {
+          "gain": 1.1,
+          "density": 0.5445
+        },
+        {
+          "gain": 1.2,
+          "density": 0.576
+        }
+      ]
+    },
+    {
+      "width_over_a": 0.6666666666666666,
+      "gain_scan": [
+        {
+          "gain": 0.8,
+          "density": 0.29866666666666675
+        },
+        {
+          "gain": 0.9,
+          "density": 0.32400000000000007
+        },
+        {
+          "gain": 1.0,
+          "density": 0.33333333333333337
+        },
+        {
+          "gain": 1.1,
+          "density": 0.32266666666666666
+        },
+        {
+          "gain": 1.2,
+          "density": 0.2880000000000001
+        }
+      ]
+    },
+    {
+      "width_over_a": 0.8,
+      "gain_scan": [
+        {
+          "gain": 0.8,
+          "density": 0.23039999999999997
+        },
+        {
+          "gain": 0.9,
+          "density": 0.22679999999999995
+        },
+        {
+          "gain": 1.0,
+          "density": 0.19999999999999996
+        },
+        {
+          "gain": 1.1,
+          "density": 0.14519999999999988
+        },
+        {
+          "gain": 1.2,
+          "density": 0.05760000000000005
+        }
+      ]
+    },
+    {
+      "width_over_a": 1.4,
+      "gain_scan": [
+        {
+          "gain": 0.8,
+          "density": 0.0
+        },
+        {
+          "gain": 0.9,
+          "density": 0.0
+        },
+        {
+          "gain": 1.0,
+          "density": 0.0
+        },
+        {
+          "gain": 1.1,
+          "density": 0.0
+        },
+        {
+          "gain": 1.2,
+          "density": 0.0
+        }
+      ]
+    }
+  ],
+  "discrete_checks": [
+    {
+      "c": 0.0,
+      "width": 0.0,
+      "spacing": 0.08,
+      "exact": 1697.7162049232277,
+      "registrations": 512,
+      "direct_mean": 1697.4765625,
+      "direct_min": 1666,
+      "direct_max": 1730
+    },
+    {
+      "c": -0.08,
+      "width": 0.05,
+      "spacing": 0.08,
+      "exact": 717.2826287150875,
+      "registrations": 512,
+      "direct_mean": 716.427734375,
+      "direct_min": 643,
+      "direct_max": 783
+    },
+    {
+      "c": 0.08,
+      "width": 0.05,
+      "spacing": 0.08,
+      "exact": 667.2916134759126,
+      "registrations": 512,
+      "direct_mean": 666.98046875,
+      "direct_min": 599,
+      "direct_max": 733
+    },
+    {
+      "c": 0.08,
+      "width": 0.16,
+      "spacing": 0.08,
+      "exact": 0.0,
+      "registrations": 512,
+      "direct_mean": 0.0,
+      "direct_min": 0,
+      "direct_max": 0
+    }
+  ],
+  "fixed_width_refinement": [
+    {
+      "spacing": 0.08,
+      "width": 0.05,
+      "c": 0.08,
+      "count": 667.2916134759126
+    },
+    {
+      "spacing": 0.04,
+      "width": 0.05,
+      "c": 0.08,
+      "count": 440.37416805583115
+    },
+    {
+      "spacing": 0.02,
+      "width": 0.05,
+      "c": 0.08,
+      "count": 0.0
+    }
+  ]
+}

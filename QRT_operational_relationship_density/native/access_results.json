@@ -1,0 +1,105 @@
+{
+  "sharp_records": [
+    {
+      "left_entropy": 2.0794415416798375,
+      "matter_distance_from_bell": 0.0
+    },
+    {
+      "left_entropy": 1.0296530140645734,
+      "matter_distance_from_bell": 2.4930998676195594e-16
+    },
+    {
+      "left_entropy": -6.661338147750941e-16,
+      "matter_distance_from_bell": 4.6743564996681435e-16
+    }
+  ],
+  "rotor_four_bond": [
+    {
+      "probability_signs_equal": 0.125,
+      "regional_controller_entropy": 6.1097978787713405,
+      "left_schmidt_rank": 2500,
+      "largest_one_end_probability_error": 3.608224830031759e-16
+    },
+    {
+      "probability_signs_equal": 0.25,
+      "regional_controller_entropy": 6.29536286213371,
+      "left_schmidt_rank": 2500,
+      "largest_one_end_probability_error": 2.220446049250313e-16
+    },
+    {
+      "probability_signs_equal": 0.375,
+      "regional_controller_entropy": 6.3945909556728875,
+      "left_schmidt_rank": 2500,
+      "largest_one_end_probability_error": 4.0245584642661925e-16
+    }
+  ],
+  "entropy_slope_at_quarter": 1.0986122890965788,
+  "predicted_slope_at_quarter": 1.0986122886681098,
+  "rotor_one_edge_by_cutoff": {
+    "12": [
+      {
+        "sign": 0,
+        "predicted_common_energy_shift": 0.0,
+        "joint_vector_error_after_common_phase": 0.0,
+        "matter_trace_distance": 0.0,
+        "relative_momentum_change": 0.019951097363519354,
+        "cutoff_endpoint_probability": 4.2496797029033305e-43
+      },
+      {
+        "sign": 1,
+        "predicted_common_energy_shift": 3.125,
+        "joint_vector_error_after_common_phase": 2.3842385862862623e-15,
+        "matter_trace_distance": 1.138040169985409e-15,
+        "relative_momentum_change": 0.019951097363519854,
+        "cutoff_endpoint_probability": 4.249679702903346e-43
+      },
+      {
+        "sign": -1,
+        "predicted_common_energy_shift": 3.125,
+        "joint_vector_error_after_common_phase": 2.3842385862862623e-15,
+        "matter_trace_distance": 1.138040169985409e-15,
+        "relative_momentum_change": 0.019951097363519854,
+        "cutoff_endpoint_probability": 4.249679702903346e-43
+      }
+    ],
+    "16": [
+      {
+        "sign": 0,
+        "predicted_common_energy_shift": 0.0,
+        "joint_vector_error_after_common_phase": 0.0,
+        "matter_trace_distance": 0.0,
+        "relative_momentum_change": 0.019951097363519854,
+        "cutoff_endpoint_probability": 5.1067842380594355e-65
+      },
+      {
+        "sign": 1,
+        "predicted_common_energy_shift": 3.125,
+        "joint_vector_error_after_common_phase": 5.6530549872583925e-15,
+        "matter_trace_distance": 1.5860227440131971e-15,
+        "relative_momentum_change": 0.019951097363521908,
+        "cutoff_endpoint_probability": 5.106784238059383e-65
+      },
+      {
+        "sign": -1,
+        "predicted_common_energy_shift": 3.125,
+        "joint_vector_error_after_common_phase": 5.6530549872583925e-15,
+        "matter_trace_distance": 1.5860227440131971e-15,
+        "relative_momentum_change": 0.019951097363521908,
+        "cutoff_endpoint_probability": 5.106784238059383e-65
+      }
+    ]
+  },
+  "parameters": {
+    "initial_relative_k": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "boost": 5,
+    "inertia": 4,
+    "coupling": 0.25,
+    "time": 1.5707963267948966
+  }
+}
