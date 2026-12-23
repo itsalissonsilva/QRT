@@ -1,0 +1,3737 @@
+{
+  "runs": [
+    {
+      "k0": 0.2,
+      "parameters": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.2603507094179427,
+          -0.005132010530285266,
+          -0.005132010530285266
+        ],
+        [
+          -0.005132010530285266,
+          0.2603507094179427,
+          -0.005132010530285266
+        ],
+        [
+          -0.005132010530285266,
+          -0.005132010530285266,
+          0.2603507094179427
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.25
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          3.892561049470199,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.892561049470199,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.892561049470199
+        ]
+      ],
+      "metric_relative_error": 0.05056674790739152,
+      "pulse_vs_transmission": 0.031102431671625786,
+      "held_out_max_clock_error": 0.01991008012165829,
+      "min_capture": 0.8838471387834169,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            5444.0,
+            0.0,
+            0.0
+          ],
+          "speed": [
+            1.95984,
+            0.0,
+            0.0
+          ],
+          "bell_capture_probability": 0.8838471387834169,
+          "continuous_peak": 0.8838546442374905,
+          "displacement_in_initial_widths": 39.196799999999996
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            0.0,
+            5444.0,
+            0.0
+          ],
+          "speed": [
+            0.0,
+            1.95984,
+            0.0
+          ],
+          "bell_capture_probability": 0.8838471387834169,
+          "continuous_peak": 0.8838546442374905,
+          "displacement_in_initial_widths": 39.196799999999996
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            0.0,
+            0.0,
+            5444.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.95984
+          ],
+          "bell_capture_probability": 0.8838471387834169,
+          "continuous_peak": 0.8838546442374907,
+          "displacement_in_initial_widths": 39.196799999999996
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            3888.0,
+            3888.0,
+            0.0
+          ],
+          "speed": [
+            1.39968,
+            1.39968,
+            0.0
+          ],
+          "bell_capture_probability": 0.8885988854301113,
+          "continuous_peak": 0.8885988890913035,
+          "displacement_in_initial_widths": 39.588928779647475
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            3888.0,
+            0.0,
+            3888.0
+          ],
+          "speed": [
+            1.39968,
+            0.0,
+            1.39968
+          ],
+          "bell_capture_probability": 0.8885988854301116,
+          "continuous_peak": 0.8885988890913035,
+          "displacement_in_initial_widths": 39.588928779647475
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            0.0,
+            3888.0,
+            3888.0
+          ],
+          "speed": [
+            0.0,
+            1.39968,
+            1.39968
+          ],
+          "bell_capture_probability": 0.8885988854301118,
+          "continuous_peak": 0.8885988890913037,
+          "displacement_in_initial_widths": 39.588928779647475
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            3888.0,
+            -3888.0,
+            0.0
+          ],
+          "speed": [
+            1.39968,
+            -1.39968,
+            0.0
+          ],
+          "bell_capture_probability": 0.8885988854301116,
+          "continuous_peak": 0.8885988890913037,
+          "displacement_in_initial_widths": 39.588928779647475
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            3186.0,
+            3186.0,
+            3186.0
+          ],
+          "speed": [
+            1.14696,
+            1.14696,
+            1.14696
+          ],
+          "bell_capture_probability": 0.8901812837199453,
+          "continuous_peak": 0.8902042258067163,
+          "displacement_in_initial_widths": 39.73185988498399
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            2264.0,
+            4470.0,
+            -2264.0
+          ],
+          "speed": [
+            0.81504,
+            1.6092,
+            -0.81504
+          ],
+          "bell_capture_probability": 0.8886037171134732,
+          "continuous_peak": 0.8886213121925355,
+          "displacement_in_initial_widths": 39.58840761233015
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            -2264.0,
+            2264.0,
+            4470.0
+          ],
+          "speed": [
+            -0.81504,
+            0.81504,
+            1.6092
+          ],
+          "bell_capture_probability": 0.8886037171134755,
+          "continuous_peak": 0.8886213121925375,
+          "displacement_in_initial_widths": 39.58840761233015
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            3668.0,
+            -1850.0,
+            3668.0
+          ],
+          "speed": [
+            1.3204799999999999,
+            -0.666,
+            1.3204799999999999
+          ],
+          "bell_capture_probability": 0.88947031625833,
+          "continuous_peak": 0.8894936953667816,
+          "displacement_in_initial_widths": 39.65294874684605
+        }
+      ],
+      "clock": {
+        "visibility": 0.999999809303562,
+        "mass": 0.30000000000000004,
+        "rest_splitting": 0.0006000000000000001,
+        "clock_rate": 0.6012145190920596,
+        "velocity": [
+          0.6514629236941872,
+          1.2856032202119974,
+          -0.6514629236941817
+        ],
+        "flight_metric_prediction": 0.5868175734118509,
+        "relative_error": 0.023946437125222153
+      }
+    },
+    {
+      "k0": 0.1,
+      "parameters": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.2526131141221236,
+          -0.0012979477783098719,
+          -0.0012979477783098719
+        ],
+        [
+          -0.0012979477783098719,
+          0.2526131141221236,
+          -0.0012979477783098719
+        ],
+        [
+          -0.0012979477783098719,
+          -0.0012979477783098719,
+          0.2526131141221236
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.25
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          3.9729727343960763,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.9729727343960763,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.9729727343960763
+        ]
+      ],
+      "metric_relative_error": 0.012773536572574374,
+      "pulse_vs_transmission": 0.008130221805594959,
+      "held_out_max_clock_error": 0.005151353544665893,
+      "min_capture": 0.9389585423270831,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            15632.0,
+            0.0,
+            0.0
+          ],
+          "speed": [
+            1.98962877663146,
+            0.0,
+            0.0
+          ],
+          "bell_capture_probability": 0.9389585423270934,
+          "continuous_peak": 0.9389590568305765,
+          "displacement_in_initial_widths": 39.7925755326292
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            0.0,
+            15632.0,
+            0.0
+          ],
+          "speed": [
+            0.0,
+            1.98962877663146,
+            0.0
+          ],
+          "bell_capture_probability": 0.9389585423270934,
+          "continuous_peak": 0.938959056830576,
+          "displacement_in_initial_widths": 39.7925755326292
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            0.0,
+            0.0,
+            15632.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.98962877663146
+          ],
+          "bell_capture_probability": 0.9389585423270831,
+          "continuous_peak": 0.9389590568305657,
+          "displacement_in_initial_widths": 39.7925755326292
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            11082.0,
+            11082.0,
+            0.0
+          ],
+          "speed": [
+            1.4105083228396775,
+            1.4105083228396775,
+            0.0
+          ],
+          "bell_capture_probability": 0.9396247543734115,
+          "continuous_peak": 0.9396251456724041,
+          "displacement_in_initial_widths": 39.8952
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            11082.0,
+            0.0,
+            11082.0
+          ],
+          "speed": [
+            1.4105083228396775,
+            0.0,
+            1.4105083228396775
+          ],
+          "bell_capture_probability": 0.9396247543734032,
+          "continuous_peak": 0.9396251456723961,
+          "displacement_in_initial_widths": 39.8952
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            0.0,
+            11082.0,
+            11082.0
+          ],
+          "speed": [
+            0.0,
+            1.4105083228396775,
+            1.4105083228396775
+          ],
+          "bell_capture_probability": 0.9396247543734034,
+          "continuous_peak": 0.9396251456723961,
+          "displacement_in_initial_widths": 39.8952
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            11082.0,
+            -11082.0,
+            0.0
+          ],
+          "speed": [
+            1.4105083228396775,
+            -1.4105083228396775,
+            0.0
+          ],
+          "bell_capture_probability": 0.9396247543734111,
+          "continuous_peak": 0.9396251456724041,
+          "displacement_in_initial_widths": 39.8952
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            9056.0,
+            9056.0,
+            9056.0
+          ],
+          "speed": [
+            1.1526406218765672,
+            1.1526406218765672,
+            1.1526406218765672
+          ],
+          "bell_capture_probability": 0.9398475622639795,
+          "continuous_peak": 0.9398480428084961,
+          "displacement_in_initial_widths": 39.928642399160026
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            6412.0,
+            12782.0,
+            -6412.0
+          ],
+          "speed": [
+            0.8161143625742656,
+            1.626882997882761,
+            -0.8161143625742656
+          ],
+          "bell_capture_probability": 0.9396258208749592,
+          "continuous_peak": 0.9396260617954482,
+          "displacement_in_initial_widths": 39.89402759511754
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            -6412.0,
+            6412.0,
+            12782.0
+          ],
+          "speed": [
+            -0.8161143625742656,
+            0.8161143625742656,
+            1.626882997882761
+          ],
+          "bell_capture_probability": 0.939625820874966,
+          "continuous_peak": 0.939626061795455,
+          "displacement_in_initial_widths": 39.89402759511754
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            10450.0,
+            -5236.0,
+            10450.0
+          ],
+          "speed": [
+            1.3300678554118959,
+            -0.6664339991326973,
+            1.3300678554118959
+          ],
+          "bell_capture_probability": 0.9397483454877926,
+          "continuous_peak": 0.9397491048567579,
+          "displacement_in_initial_widths": 39.91137820321418
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999036209062,
+        "mass": 0.15000000000000002,
+        "rest_splitting": 0.00030000000000000003,
+        "clock_rate": 0.6002865613595102,
+        "velocity": [
+          0.6527130410744794,
+          1.3010789686619355,
+          -0.652713041074481
+        ],
+        "flight_metric_prediction": 0.5966785002483852,
+        "relative_error": 0.006010564525971707
+      }
+    },
+    {
+      "k0": 0.05,
+      "parameters": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.2506587991964246,
+          -0.0002929787301183053,
+          -0.0002929787301183053
+        ],
+        [
+          -0.0002929787301183053,
+          0.2506587991964246,
+          -0.0002929787301183053
+        ],
+        [
+          -0.0002929787301183053,
+          -0.0002929787301183053,
+          0.2506587991964246
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.25
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          3.9932326735432255,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.9932326735432255,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.9932326735432255
+        ]
+      ],
+      "metric_relative_error": 0.0031130421232309735,
+      "pulse_vs_transmission": 0.0019013548321962386,
+      "held_out_max_clock_error": 0.0011695186972613403,
+      "min_capture": 0.9685937414568214,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            44386.0,
+            0.0,
+            0.0
+          ],
+          "speed": [
+            1.9973699999999999,
+            0.0,
+            0.0
+          ],
+          "bell_capture_probability": 0.9685937414568214,
+          "continuous_peak": 0.9685938096899502,
+          "displacement_in_initial_widths": 39.9474
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            0.0,
+            44386.0,
+            0.0
+          ],
+          "speed": [
+            0.0,
+            1.9973699999999999,
+            0.0
+          ],
+          "bell_capture_probability": 0.9685937414568216,
+          "continuous_peak": 0.96859380968995,
+          "displacement_in_initial_widths": 39.9474
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            0.0,
+            0.0,
+            44386.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.9973699999999999
+          ],
+          "bell_capture_probability": 0.9685937414568221,
+          "continuous_peak": 0.9685938096899507,
+          "displacement_in_initial_widths": 39.9474
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            31404.0,
+            31404.0,
+            0.0
+          ],
+          "speed": [
+            1.4131799999999999,
+            1.4131799999999999,
+            0.0
+          ],
+          "bell_capture_probability": 0.9686821225803798,
+          "continuous_peak": 0.9686824114627108,
+          "displacement_in_initial_widths": 39.97076644148821
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            31404.0,
+            0.0,
+            31404.0
+          ],
+          "speed": [
+            1.4131799999999999,
+            0.0,
+            1.4131799999999999
+          ],
+          "bell_capture_probability": 0.9686821225803991,
+          "continuous_peak": 0.9686824114627298,
+          "displacement_in_initial_widths": 39.97076644148821
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            0.0,
+            31404.0,
+            31404.0
+          ],
+          "speed": [
+            0.0,
+            1.4131799999999999,
+            1.4131799999999999
+          ],
+          "bell_capture_probability": 0.9686821225803989,
+          "continuous_peak": 0.9686824114627303,
+          "displacement_in_initial_widths": 39.97076644148821
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            31404.0,
+            -31404.0,
+            0.0
+          ],
+          "speed": [
+            1.4131799999999999,
+            -1.4131799999999999,
+            0.0
+          ],
+          "bell_capture_probability": 0.9686821225803798,
+          "continuous_peak": 0.9686824114627108,
+          "displacement_in_initial_widths": 39.97076644148821
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            25648.0,
+            25648.0,
+            25648.0
+          ],
+          "speed": [
+            1.15416,
+            1.15416,
+            1.15416
+          ],
+          "bell_capture_probability": 0.9687116894776844,
+          "continuous_peak": 0.9687119748784997,
+          "displacement_in_initial_widths": 39.98127520127391
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            18142.0,
+            36254.0,
+            -18142.0
+          ],
+          "speed": [
+            0.81639,
+            1.63143,
+            -0.81639
+          ],
+          "bell_capture_probability": 0.9686822565803138,
+          "continuous_peak": 0.9686824443870362,
+          "displacement_in_initial_widths": 39.972736254101996
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            -18142.0,
+            18142.0,
+            36254.0
+          ],
+          "speed": [
+            -0.81639,
+            0.81639,
+            1.63143
+          ],
+          "bell_capture_probability": 0.9686822565803114,
+          "continuous_peak": 0.9686824443870333,
+          "displacement_in_initial_widths": 39.972736254101996
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            29610.0,
+            -14814.0,
+            29610.0
+          ],
+          "speed": [
+            1.33245,
+            -0.66663,
+            1.33245
+          ],
+          "bell_capture_probability": 0.9686987194251211,
+          "continuous_peak": 0.9686988402636949,
+          "displacement_in_initial_widths": 39.976200729434005
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999516769524,
+        "mass": 0.07500000000000001,
+        "rest_splitting": 0.00015000000000000001,
+        "clock_rate": 0.6000631620412433,
+        "velocity": [
+          0.6530498065574047,
+          1.3050120541598171,
+          -0.6530498065574065
+        ],
+        "flight_metric_prediction": 0.5992203854175746,
+        "relative_error": 0.0014044798564234462
+      }
+    },
+    {
+      "k0": 0.025,
+      "parameters": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.25017459204443565,
+          -7.956496257498244e-05,
+          -7.956496257498244e-05
+        ],
+        [
+          -7.956496257498244e-05,
+          0.25017459204443565,
+          -7.956496257498244e-05
+        ],
+        [
+          -7.956496257498244e-05,
+          -7.956496257498244e-05,
+          0.25017459204443565
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.25
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          3.9983075108877766,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.9983075108877766,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          3.9983075108877766
+        ]
+      ],
+      "metric_relative_error": 0.0008308410054332848,
+      "pulse_vs_transmission": 0.0005271727891936773,
+      "held_out_max_clock_error": 0.0003180883329523265,
+      "min_capture": 0.9840556086795149,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            125664.0,
+            0.0,
+            0.0
+          ],
+          "speed": [
+            1.999301997398092,
+            0.0,
+            0.0
+          ],
+          "bell_capture_probability": 0.9840556086795225,
+          "continuous_peak": 0.9840556130854194,
+          "displacement_in_initial_widths": 39.986039947961835
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            0.0,
+            125664.0,
+            0.0
+          ],
+          "speed": [
+            0.0,
+            1.999301997398092,
+            0.0
+          ],
+          "bell_capture_probability": 0.9840556086795222,
+          "continuous_peak": 0.9840556130854192,
+          "displacement_in_initial_widths": 39.986039947961835
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            0.0,
+            0.0,
+            125664.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.999301997398092
+          ],
+          "bell_capture_probability": 0.9840556086795149,
+          "continuous_peak": 0.9840556130854118,
+          "displacement_in_initial_widths": 39.986039947961835
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            88872.0,
+            88872.0,
+            0.0
+          ],
+          "speed": [
+            1.413944861796244,
+            1.413944861796244,
+            0.0
+          ],
+          "bell_capture_probability": 0.9840670333111463,
+          "continuous_peak": 0.9840670480426285,
+          "displacement_in_initial_widths": 39.9924
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            88872.0,
+            0.0,
+            88872.0
+          ],
+          "speed": [
+            1.413944861796244,
+            0.0,
+            1.413944861796244
+          ],
+          "bell_capture_probability": 0.9840670333111505,
+          "continuous_peak": 0.9840670480426329,
+          "displacement_in_initial_widths": 39.9924
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            0.0,
+            88872.0,
+            88872.0
+          ],
+          "speed": [
+            0.0,
+            1.413944861796244,
+            1.413944861796244
+          ],
+          "bell_capture_probability": 0.9840670333111503,
+          "continuous_peak": 0.9840670480426329,
+          "displacement_in_initial_widths": 39.9924
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            88872.0,
+            -88872.0,
+            0.0
+          ],
+          "speed": [
+            1.413944861796244,
+            -1.413944861796244,
+            0.0
+          ],
+          "bell_capture_probability": 0.9840670333111465,
+          "continuous_peak": 0.9840670480426287,
+          "displacement_in_initial_widths": 39.9924
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            72568.0,
+            72568.0,
+            72568.0
+          ],
+          "speed": [
+            1.154549810185771,
+            1.154549810185771,
+            1.154549810185771
+          ],
+          "bell_capture_probability": 0.9840707888670113,
+          "continuous_peak": 0.9840708606578109,
+          "displacement_in_initial_widths": 39.99477862221517
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            51318.0,
+            102612.0,
+            -51318.0
+          ],
+          "speed": [
+            0.816464380430953,
+            1.6325469232000653,
+            -0.816464380430953
+          ],
+          "bell_capture_probability": 0.9840669927683169,
+          "continuous_peak": 0.9840670491470672,
+          "displacement_in_initial_widths": 39.99218736440906
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            -51318.0,
+            51318.0,
+            102612.0
+          ],
+          "speed": [
+            -0.816464380430953,
+            0.816464380430953,
+            1.6325469232000653
+          ],
+          "bell_capture_probability": 0.9840669927683072,
+          "continuous_peak": 0.9840670491470576,
+          "displacement_in_initial_widths": 39.99218736440906
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            83790.0,
+            -41900.0,
+            83790.0
+          ],
+          "speed": [
+            1.3330907369014684,
+            -0.6666249179636177,
+            1.3330907369014684
+          ],
+          "bell_capture_probability": 0.984069150823403,
+          "continuous_peak": 0.9840691663207999,
+          "displacement_in_initial_widths": 39.99325246525969
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999758207715,
+        "mass": 0.037500000000000006,
+        "rest_splitting": 7.500000000000001e-05,
+        "clock_rate": 0.6000115360317819,
+        "velocity": [
+          0.6531468304822836,
+          1.3060220826065438,
+          -0.6531468304822863
+        ],
+        "flight_metric_prediction": 0.5998012513730723,
+        "relative_error": 0.00035046769283864077
+      }
+    },
+    {
+      "k0": 0.2,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        0.16
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.2044083728701329,
+          0.07105435910230977,
+          -0.008363744466185112
+        ],
+        [
+          0.07105435910230977,
+          0.45188804085623124,
+          -0.011322080526783511
+        ],
+        [
+          -0.008363744466185112,
+          -0.011322080526783511,
+          0.3522924146539214
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775508,
+          0.08176347462061748,
+          0.0
+        ],
+        [
+          0.08176347462061748,
+          0.4444578620402797,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.24950306113081,
+          -0.987315712829209,
+          0.0
+        ],
+        [
+          -0.9718323099584367,
+          2.36823414249767,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.878938152188158
+        ]
+      ],
+      "metric_relative_error": 0.049956976134627844,
+      "pulse_vs_transmission": 0.04605893636236416,
+      "held_out_max_clock_error": 0.02772762603046819,
+      "min_capture": 0.803757108981232,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            6312.0,
+            -1188.0,
+            0.0
+          ],
+          "speed": [
+            2.27232,
+            -0.42768,
+            0.0
+          ],
+          "bell_capture_probability": 0.9587649228473928,
+          "continuous_peak": 0.9587851675092681,
+          "displacement_in_initial_widths": 46.24434393436672
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            -1742.0,
+            4246.0,
+            0.0
+          ],
+          "speed": [
+            -0.62712,
+            1.52856,
+            0.0
+          ],
+          "bell_capture_probability": 0.8138404649181992,
+          "continuous_peak": 0.8138540131910967,
+          "displacement_in_initial_widths": 33.04406251053281
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            0.0,
+            0.0,
+            4680.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.6848
+          ],
+          "bell_capture_probability": 0.8353590218567134,
+          "continuous_peak": 0.8353674359361866,
+          "displacement_in_initial_widths": 33.696
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            5044.0,
+            1696.0,
+            0.0
+          ],
+          "speed": [
+            1.81584,
+            0.61056,
+            0.0
+          ],
+          "bell_capture_probability": 0.8806240235996864,
+          "continuous_peak": 0.8806402086082653,
+          "displacement_in_initial_widths": 38.31479306586426
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            5140.0,
+            -956.0,
+            2810.0
+          ],
+          "speed": [
+            1.8504,
+            -0.34416,
+            1.0116
+          ],
+          "bell_capture_probability": 0.9305704622749736,
+          "continuous_peak": 0.9305743865000184,
+          "displacement_in_initial_widths": 42.7352820306594
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            -1182.0,
+            2882.0,
+            3502.0
+          ],
+          "speed": [
+            -0.42552,
+            1.03752,
+            1.26072
+          ],
+          "bell_capture_probability": 0.8292212286747656,
+          "continuous_peak": 0.8292307290925505,
+          "displacement_in_initial_widths": 33.74569566152104
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            5626.0,
+            -3006.0,
+            0.0
+          ],
+          "speed": [
+            2.02536,
+            -1.08216,
+            0.0
+          ],
+          "bell_capture_probability": 0.955946812996314,
+          "continuous_peak": 0.9559590510752123,
+          "displacement_in_initial_widths": 45.92669548399928
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            4124.0,
+            1370.0,
+            2742.0
+          ],
+          "speed": [
+            1.48464,
+            0.49319999999999997,
+            0.98712
+          ],
+          "bell_capture_probability": 0.8677031916939735,
+          "continuous_peak": 0.867708129677846,
+          "displacement_in_initial_widths": 36.996259616345
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            2576.0,
+            2848.0,
+            -2174.0
+          ],
+          "speed": [
+            0.92736,
+            1.02528,
+            -0.78264
+          ],
+          "bell_capture_probability": 0.803757108981232,
+          "continuous_peak": 0.8037705184989755,
+          "displacement_in_initial_widths": 31.772447293842504
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            -3826.0,
+            2044.0,
+            3476.0
+          ],
+          "speed": [
+            -1.37736,
+            0.7358399999999999,
+            1.25136
+          ],
+          "bell_capture_probability": 0.9026157182311724,
+          "continuous_peak": 0.9026307480334615,
+          "displacement_in_initial_widths": 40.02240834732463
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            5152.0,
+            -1950.0,
+            2576.0
+          ],
+          "speed": [
+            1.85472,
+            -0.702,
+            0.92736
+          ],
+          "bell_capture_probability": 0.9396774184365843,
+          "continuous_peak": 0.9396898877505018,
+          "displacement_in_initial_widths": 43.78486883844692
+        }
+      ],
+      "clock": {
+        "visibility": 0.99999982032957,
+        "mass": 0.30000000000000004,
+        "rest_splitting": 0.0006000000000000001,
+        "clock_rate": 0.6987274986714449,
+        "velocity": [
+          0.6631704120466967,
+          0.7335744160163845,
+          -0.559970422822468
+        ],
+        "flight_metric_prediction": 0.6868860735437999,
+        "relative_error": 0.016947129102776404
+      }
+    },
+    {
+      "k0": 0.1,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        0.16
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.20057414389519082,
+          0.0791729830725386,
+          -0.002006953824846523
+        ],
+        [
+          0.0791729830725386,
+          0.4464790089252768,
+          -0.0026928836247198007
+        ],
+        [
+          -0.002006953824846523,
+          -0.0026928836247198007,
+          0.3415293077594046
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775508,
+          0.08176347462061748,
+          0.0
+        ],
+        [
+          0.08176347462061748,
+          0.4444578620402797,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.3822952494921905,
+          -0.9957087755735475,
+          0.0
+        ],
+        [
+          -0.9917175587582675,
+          2.417156611606574,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.938410634359335
+        ]
+      ],
+      "metric_relative_error": 0.012165539937997297,
+      "pulse_vs_transmission": 0.011438093091193865,
+      "held_out_max_clock_error": 0.007022091216344117,
+      "min_capture": 0.886703983326094,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            18190.0,
+            -3364.0,
+            0.0
+          ],
+          "speed": [
+            2.315209022960994,
+            -0.4281672981440782,
+            0.0
+          ],
+          "bell_capture_probability": 0.9796158346407561,
+          "continuous_peak": 0.9796167950900537,
+          "displacement_in_initial_widths": 47.089362090391504
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            -5000.0,
+            12192.0,
+            0.0
+          ],
+          "speed": [
+            -0.6363961030678927,
+            1.5517882577207496,
+            0.0
+          ],
+          "bell_capture_probability": 0.8988307267625858,
+          "continuous_peak": 0.8988321242062288,
+          "displacement_in_initial_widths": 33.54427997021251
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            0.0,
+            0.0,
+            13444.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.71114184192895
+          ],
+          "bell_capture_probability": 0.9091913688276668,
+          "continuous_peak": 0.9091917212829245,
+          "displacement_in_initial_widths": 34.222836838579
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            14340.0,
+            4692.0,
+            0.0
+          ],
+          "speed": [
+            1.8251840235987165,
+            0.5971941031189105,
+            0.0
+          ],
+          "bell_capture_probability": 0.9338478277670502,
+          "continuous_peak": 0.9338484073554161,
+          "displacement_in_initial_widths": 38.4080070651941
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            14676.0,
+            -2708.0,
+            8008.0
+          ],
+          "speed": [
+            1.8679498417248788,
+            -0.3446721294215707,
+            1.019251998673537
+          ],
+          "bell_capture_probability": 0.962539660991296,
+          "continuous_peak": 0.9625423792032348,
+          "displacement_in_initial_widths": 43.11338597141264
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            -3368.0,
+            8212.0,
+            9982.0
+          ],
+          "speed": [
+            -0.42867641502653253,
+            1.045216959678707,
+            1.270501180164741
+          ],
+          "bell_capture_probability": 0.9048240952897011,
+          "continuous_peak": 0.9048247315407731,
+          "displacement_in_initial_widths": 34.00244232639767
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            16038.0,
+            -8566.0,
+            0.0
+          ],
+          "speed": [
+            2.0413041402005727,
+            -1.0902738037759139,
+            0.0
+          ],
+          "bell_capture_probability": 0.9764710548537033,
+          "continuous_peak": 0.9764715272804443,
+          "displacement_in_initial_widths": 46.28442312484839
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            11700.0,
+            3816.0,
+            7808.0
+          ],
+          "speed": [
+            1.489166881178869,
+            0.48569750586141575,
+            0.9937961545508213
+          ],
+          "bell_capture_probability": 0.9259695601574929,
+          "continuous_peak": 0.9259706917347906,
+          "displacement_in_initial_widths": 37.10067850592493
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            7198.0,
+            8080.0,
+            -6174.0
+          ],
+          "speed": [
+            0.9161558299765384,
+            1.0284161025577148,
+            -0.7858219080682339
+          ],
+          "bell_capture_probability": 0.886703983326094,
+          "continuous_peak": 0.8867061136224943,
+          "displacement_in_initial_widths": 31.714332759810667
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            -10834.0,
+            5786.0,
+            9944.0
+          ],
+          "speed": [
+            -1.37894307612751,
+            0.7364375704701654,
+            1.265664569781425
+          ],
+          "bell_capture_probability": 0.9466796294335036,
+          "continuous_peak": 0.9466817880130001,
+          "displacement_in_initial_widths": 40.228005695535046
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            14688.0,
+            -5508.0,
+            7336.0
+          ],
+          "speed": [
+            1.8694771923722417,
+            -0.7010539471395907,
+            0.9337203624212123
+          ],
+          "bell_capture_probability": 0.9672140074542958,
+          "continuous_peak": 0.9672158264550371,
+          "displacement_in_initial_widths": 44.082900652293745
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999104791484,
+        "mass": 0.15000000000000002,
+        "rest_splitting": 0.00030000000000000003,
+        "clock_rate": 0.6989207108017567,
+        "velocity": [
+          0.6552107174757019,
+          0.7353892380119427,
+          -0.5620673648717239
+        ],
+        "flight_metric_prediction": 0.696090390353405,
+        "relative_error": 0.004049558704741885
+      }
+    },
+    {
+      "k0": 0.05,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        0.16
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.1996325691804106,
+          0.08113842468534957,
+          -0.0004977720689477099
+        ],
+        [
+          0.08113842468534957,
+          0.44499744648785833,
+          -0.0006776871059653966
+        ],
+        [
+          -0.0004977720689477099,
+          -0.0006776871059653966,
+          0.33894610888125676
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775508,
+          0.08176347462061748,
+          0.0
+        ],
+        [
+          0.08176347462061748,
+          0.4444578620402797,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.415943473694781,
+          -0.9977322912750911,
+          0.0
+        ],
+        [
+          -0.9967268480391032,
+          2.429482758583699,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.9533948853525707
+        ]
+      ],
+      "metric_relative_error": 0.0030770515610159927,
+      "pulse_vs_transmission": 0.002865870812237523,
+      "held_out_max_clock_error": 0.001746511682870544,
+      "min_capture": 0.9389596473339461,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            51688.0,
+            -9522.0,
+            0.0
+          ],
+          "speed": [
+            2.32596,
+            -0.42849,
+            0.0
+          ],
+          "bell_capture_probability": 0.9897751504908011,
+          "continuous_peak": 0.9897751906302878,
+          "displacement_in_initial_widths": 47.301981361038145
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            -14200.0,
+            34620.0,
+            0.0
+          ],
+          "speed": [
+            -0.639,
+            1.5579,
+            0.0
+          ],
+          "bell_capture_probability": 0.9467638144206096,
+          "continuous_peak": 0.9467641101159987,
+          "displacement_in_initial_widths": 33.677134141728864
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            0.0,
+            0.0,
+            38170.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.71765
+          ],
+          "bell_capture_probability": 0.9519496650946225,
+          "continuous_peak": 0.9519497344795447,
+          "displacement_in_initial_widths": 34.353
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            40618.0,
+            13196.0,
+            0.0
+          ],
+          "speed": [
+            1.82781,
+            0.59382,
+            0.0
+          ],
+          "bell_capture_probability": 0.965386142918643,
+          "continuous_peak": 0.9653863610596718,
+          "displacement_in_initial_widths": 38.43702167702383
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            41612.0,
+            -7660.0,
+            22688.0
+          ],
+          "speed": [
+            1.8725399999999999,
+            -0.3447,
+            1.02096
+          ],
+          "bell_capture_probability": 0.9806806027080192,
+          "continuous_peak": 0.9806807180154437,
+          "displacement_in_initial_widths": 43.209181724258556
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            -9546.0,
+            23272.0,
+            28292.0
+          ],
+          "speed": [
+            -0.42957,
+            1.04724,
+            1.27314
+          ],
+          "bell_capture_probability": 0.9495073037418619,
+          "continuous_peak": 0.949507586309805,
+          "displacement_in_initial_widths": 34.07126332908717
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            45448.0,
+            -24276.0,
+            0.0
+          ],
+          "speed": [
+            2.04516,
+            -1.09242,
+            0.0
+          ],
+          "bell_capture_probability": 0.9879591589341656,
+          "continuous_peak": 0.9879593173087289,
+          "displacement_in_initial_widths": 46.37266816563395
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            33122.0,
+            10752.0,
+            22120.0
+          ],
+          "speed": [
+            1.4904899999999999,
+            0.48384,
+            0.9954
+          ],
+          "bell_capture_probability": 0.9609923001237272,
+          "continuous_peak": 0.9609923195423941,
+          "displacement_in_initial_widths": 37.12941015260005
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            20300.0,
+            22868.0,
+            -17484.0
+          ],
+          "speed": [
+            0.9135,
+            1.02906,
+            -0.78678
+          ],
+          "bell_capture_probability": 0.9389596473339461,
+          "continuous_peak": 0.938959758103048,
+          "displacement_in_initial_widths": 31.701542561837584
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            -30652.0,
+            16372.0,
+            28204.0
+          ],
+          "speed": [
+            -1.37934,
+            0.73674,
+            1.26918
+          ],
+          "bell_capture_probability": 0.972244229816614,
+          "continuous_peak": 0.9722444316443701,
+          "displacement_in_initial_widths": 40.279933145922676
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            41632.0,
+            -15574.0,
+            20786.0
+          ],
+          "speed": [
+            1.87344,
+            -0.70083,
+            0.93537
+          ],
+          "bell_capture_probability": 0.9830895531789338,
+          "continuous_peak": 0.9830896987466854,
+          "displacement_in_initial_widths": 44.162686328619095
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999552737409,
+        "mass": 0.07500000000000001,
+        "rest_splitting": 0.00015000000000000001,
+        "clock_rate": 0.6989918406162539,
+        "velocity": [
+          0.6532483228453234,
+          0.735861426976017,
+          -0.5626240216749329
+        ],
+        "flight_metric_prediction": 0.6982993789359118,
+        "relative_error": 0.000990657744633472
+      }
+    },
+    {
+      "k0": 0.025,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        0.16
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.19938727487312113,
+          0.08161843070383172,
+          -0.00012324677053357055
+        ],
+        [
+          0.08161843070383172,
+          0.44462699721631027,
+          -0.00016294270861321676
+        ],
+        [
+          -0.00012324677053357055,
+          -0.00016294270861321676,
+          0.33826312482972226
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775508,
+          0.08176347462061748,
+          0.0
+        ],
+        [
+          0.08176347462061748,
+          0.4444578620402797,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.424383967428453,
+          -0.9982333930919627,
+          0.0
+        ],
+        [
+          -0.9979815530120865,
+          2.432570289624121,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.9571482350525975
+        ]
+      ],
+      "metric_relative_error": 0.0007780489420058209,
+      "pulse_vs_transmission": 0.0007162954768602639,
+      "held_out_max_clock_error": 0.0004321268039575443,
+      "min_capture": 0.968292973008769,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            146368.0,
+            -26936.0,
+            0.0
+          ],
+          "speed": [
+            2.328700620346033,
+            -0.42854913580591897,
+            0.0
+          ],
+          "bell_capture_probability": 0.9948696839750611,
+          "continuous_peak": 0.9948697032919503,
+          "displacement_in_initial_widths": 47.35610178635906
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            -40208.0,
+            98016.0,
+            0.0
+          ],
+          "speed": [
+            -0.6397053628038458,
+            1.5594250109575645,
+            0.0
+          ],
+          "bell_capture_probability": 0.9726159144875558,
+          "continuous_peak": 0.9726159336346499,
+          "displacement_in_initial_widths": 33.71070640612564
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            0.0,
+            0.0,
+            108070.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.7193831714636791
+          ],
+          "bell_capture_probability": 0.975230013080419,
+          "continuous_peak": 0.9752300231145293,
+          "displacement_in_initial_widths": 34.38766342927359
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            114932.0,
+            37270.0,
+            0.0
+          ],
+          "speed": [
+            1.8285569229449763,
+            0.5929620690335091,
+            0.0
+          ],
+          "bell_capture_probability": 0.9823267698610662,
+          "continuous_peak": 0.9823267951699182,
+          "displacement_in_initial_widths": 38.44593313089175
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            117772.0,
+            -21668.0,
+            64202.0
+          ],
+          "speed": [
+            1.8737410462627966,
+            -0.3447357690318775,
+            1.0214475652291213
+          ],
+          "bell_capture_probability": 0.9902089963251567,
+          "continuous_peak": 0.9902090297140969,
+          "displacement_in_initial_widths": 43.23472394921702
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            -27018.0,
+            65858.0,
+            80062.0
+          ],
+          "speed": [
+            -0.42985374781720814,
+            1.047794363896132,
+            1.2737786200955408
+          ],
+          "bell_capture_probability": 0.9739550084114679,
+          "continuous_peak": 0.9739550669194352,
+          "displacement_in_initial_widths": 34.089055408077826
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            128612.0,
+            -68694.0,
+            0.0
+          ],
+          "speed": [
+            2.0462043901941955,
+            -1.0929148476036457,
+            0.0
+          ],
+          "bell_capture_probability": 0.9939256601775458,
+          "continuous_peak": 0.9939256623225391,
+          "displacement_in_initial_widths": 46.39575528240703
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            93706.0,
+            30380.0,
+            62592.0
+          ],
+          "speed": [
+            1.490853330851999,
+            0.4833428402800645,
+            0.9958326220806386
+          ],
+          "bell_capture_probability": 0.9800008307592537,
+          "continuous_peak": 0.9800008401773572,
+          "displacement_in_initial_widths": 37.1372942824999
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            57376.0,
+            64692.0,
+            -49466.0
+          ],
+          "speed": [
+            0.9128465702405854,
+            1.029243417491703,
+            -0.7869992408589096
+          ],
+          "bell_capture_probability": 0.968292973008769,
+          "continuous_peak": 0.9682929783131455,
+          "displacement_in_initial_widths": 31.698572071072853
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            -86710.0,
+            46314.0,
+            79830.0
+          ],
+          "speed": [
+            -1.3795476524254244,
+            0.7368512279371596,
+            1.270087522697747
+          ],
+          "bell_capture_probability": 0.9858596840789633,
+          "continuous_peak": 0.9858596851759398,
+          "displacement_in_initial_widths": 40.29503082384973
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            117816.0,
+            -44046.0,
+            58816.0
+          ],
+          "speed": [
+            1.8744410819761712,
+            -0.7007675688932101,
+            0.9357568299510295
+          ],
+          "bell_capture_probability": 0.9914365501924992,
+          "continuous_peak": 0.9914365830171824,
+          "displacement_in_initial_widths": 44.182554929349664
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999776397246,
+        "mass": 0.037500000000000006,
+        "rest_splitting": 7.500000000000001e-05,
+        "clock_rate": 0.6990204458638876,
+        "velocity": [
+          0.6527788424227756,
+          0.7359948444778234,
+          -0.5627791047418329
+        ],
+        "flight_metric_prediction": 0.6988573498169114,
+        "relative_error": 0.00023332085340455055
+      }
+    },
+    {
+      "k0": 0.2,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        -0.12
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.20830338251115427,
+          -0.046318303489402426,
+          -0.004931483042276916
+        ],
+        [
+          -0.046318303489402426,
+          0.2420586342092421,
+          -0.00481668623518318
+        ],
+        [
+          -0.004931483042276916,
+          -0.00481668623518318,
+          0.3522924146539214
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775506,
+          -0.04512418174817095,
+          0.0
+        ],
+        [
+          -0.04512418174817095,
+          0.23271590587107036,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.089082975835326,
+          0.9814180138644072,
+          0.0
+        ],
+        [
+          0.9901274279792119,
+          4.3736815951847134,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.878938152188158
+        ]
+      ],
+      "metric_relative_error": 0.047059519415560906,
+      "pulse_vs_transmission": 0.02573759384566178,
+      "held_out_max_clock_error": 0.013138884336774792,
+      "min_capture": 0.7868687085218543,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            6220.0,
+            1200.0,
+            0.0
+          ],
+          "speed": [
+            2.2392,
+            0.432,
+            0.0
+          ],
+          "bell_capture_probability": 0.9232945099947752,
+          "continuous_peak": 0.9233160435421807,
+          "displacement_in_initial_widths": 45.60982630968901
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            1306.0,
+            5770.0,
+            0.0
+          ],
+          "speed": [
+            0.47015999999999997,
+            2.0772,
+            0.0
+          ],
+          "bell_capture_probability": 0.8931055960795548,
+          "continuous_peak": 0.8931057078883131,
+          "displacement_in_initial_widths": 42.59488356880436
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            0.0,
+            0.0,
+            4680.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.6848
+          ],
+          "bell_capture_probability": 0.7868687085218543,
+          "continuous_peak": 0.7868716568753558,
+          "displacement_in_initial_widths": 33.696
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            4954.0,
+            4362.0,
+            0.0
+          ],
+          "speed": [
+            1.78344,
+            1.57032,
+            0.0
+          ],
+          "bell_capture_probability": 0.9414582879613745,
+          "continuous_peak": 0.9414656425178415,
+          "displacement_in_initial_widths": 47.52499610099931
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            5028.0,
+            972.0,
+            2840.0
+          ],
+          "speed": [
+            1.81008,
+            0.34992,
+            1.0224
+          ],
+          "bell_capture_probability": 0.8867219311732026,
+          "continuous_peak": 0.8867312820449224,
+          "displacement_in_initial_widths": 42.16223605455479
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            1024.0,
+            4526.0,
+            2980.0
+          ],
+          "speed": [
+            0.36863999999999997,
+            1.62936,
+            1.0728
+          ],
+          "bell_capture_probability": 0.8591579764039139,
+          "continuous_peak": 0.8591658773166098,
+          "displacement_in_initial_widths": 39.70697318708642
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            4190.0,
+            -3442.0,
+            0.0
+          ],
+          "speed": [
+            1.5084,
+            -1.23912,
+            0.0
+          ],
+          "bell_capture_probability": 0.854863756691597,
+          "continuous_peak": 0.8548796221462849,
+          "displacement_in_initial_widths": 39.04197195019739
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            4460.0,
+            3926.0,
+            2132.0
+          ],
+          "speed": [
+            1.6056,
+            1.41336,
+            0.76752
+          ],
+          "bell_capture_probability": 0.921795307670057,
+          "continuous_peak": 0.9218163217863464,
+          "displacement_in_initial_widths": 45.4516217532444
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            3618.0,
+            4954.0,
+            -1496.0
+          ],
+          "speed": [
+            1.30248,
+            1.78344,
+            -0.53856
+          ],
+          "bell_capture_probability": 0.9221482166867624,
+          "continuous_peak": 0.9221545491852428,
+          "displacement_in_initial_widths": 45.46277271614656
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            -2654.0,
+            2180.0,
+            3662.0
+          ],
+          "speed": [
+            -0.95544,
+            0.7847999999999999,
+            1.31832
+          ],
+          "bell_capture_probability": 0.8176270151843658,
+          "continuous_peak": 0.8176382969069906,
+          "displacement_in_initial_widths": 36.148273850904694
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 2777.777777777778,
+          "displacement": [
+            4524.0,
+            -1186.0,
+            2824.0
+          ],
+          "speed": [
+            1.6286399999999999,
+            -0.42696,
+            1.01664
+          ],
+          "bell_capture_probability": 0.8553100585004996,
+          "continuous_peak": 0.8553126171371448,
+          "displacement_in_initial_widths": 39.33609020123886
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999997992345827,
+        "mass": 0.30000000000000004,
+        "rest_splitting": 0.0006000000000000001,
+        "clock_rate": 0.557580444353277,
+        "velocity": [
+          1.081030512645911,
+          1.4804994852226636,
+          -0.4468865493028164
+        ],
+        "flight_metric_prediction": 0.5410875183996924,
+        "relative_error": 0.029579455521820508
+      }
+    },
+    {
+      "k0": 0.1,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        -0.12
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.20152703421134754,
+          -0.045447332234048156,
+          -0.0012451204429192052
+        ],
+        [
+          -0.045447332234048156,
+          0.23507147816081672,
+          -0.0011820326430657926
+        ],
+        [
+          -0.0012451204429192052,
+          -0.0011820326430657926,
+          0.3416309458237954
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775506,
+          -0.04512418174817095,
+          0.0
+        ],
+        [
+          -0.04512418174817095,
+          0.23271590587107036,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.207908514475919,
+          1.008443449279453,
+          0.0
+        ],
+        [
+          1.0106885087380444,
+          4.464032164367434,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.938410634359335
+        ]
+      ],
+      "metric_relative_error": 0.011821224770536575,
+      "pulse_vs_transmission": 0.0066920040718257585,
+      "held_out_max_clock_error": 0.0033004246234047407,
+      "min_capture": 0.88083590885848,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            17896.0,
+            3464.0,
+            0.0
+          ],
+          "speed": [
+            2.2777889321006017,
+            0.4408952202054361,
+            0.0
+          ],
+          "bell_capture_probability": 0.9598668579019164,
+          "continuous_peak": 0.9598690920921342,
+          "displacement_in_initial_widths": 46.401340559945034
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            3752.0,
+            16570.0,
+            0.0
+          ],
+          "speed": [
+            0.4775516357421467,
+            2.1090166855669965,
+            0.0
+          ],
+          "bell_capture_probability": 0.9428779576998031,
+          "continuous_peak": 0.9428795894278933,
+          "displacement_in_initial_widths": 43.24815346254681
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            0.0,
+            0.0,
+            13442.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.710887283487723
+          ],
+          "bell_capture_probability": 0.88083590885848,
+          "continuous_peak": 0.8808371530852769,
+          "displacement_in_initial_widths": 34.21774566975446
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            14260.0,
+            12548.0,
+            0.0
+          ],
+          "speed": [
+            1.81500168594963,
+            1.5970996602591836,
+            0.0
+          ],
+          "bell_capture_probability": 0.9690972998758987,
+          "continuous_peak": 0.9690973000865523,
+          "displacement_in_initial_widths": 48.35269773156406
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            14350.0,
+            2780.0,
+            8094.0
+          ],
+          "speed": [
+            1.8264568158048522,
+            0.35383623330574837,
+            1.0301980116463048
+          ],
+          "bell_capture_probability": 0.9379932843307678,
+          "continuous_peak": 0.9379946485348346,
+          "displacement_in_initial_widths": 42.53211738533599
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            2920.0,
+            12900.0,
+            8492.0
+          ],
+          "speed": [
+            0.37165532419164937,
+            1.6419019459151634,
+            1.080855141450509
+          ],
+          "bell_capture_probability": 0.9220629165125843,
+          "continuous_peak": 0.9220632574856081,
+          "displacement_in_initial_widths": 40.01108604774432
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            11940.0,
+            -9814.0,
+            0.0
+          ],
+          "speed": [
+            1.519713894126128,
+            -1.24911827110166,
+            0.0
+          ],
+          "bell_capture_probability": 0.9189187222471383,
+          "continuous_peak": 0.9189191588221212,
+          "displacement_in_initial_widths": 39.343750584813336
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            12770.0,
+            11236.0,
+            6048.0
+          ],
+          "speed": [
+            1.625355647235398,
+            1.4301093228141686,
+            0.7697847262709231
+          ],
+          "bell_capture_probability": 0.9575210570996395,
+          "continuous_peak": 0.9575225312925646,
+          "displacement_in_initial_widths": 45.954595765820855
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            10360.0,
+            14222.0,
+            -4226.0
+          ],
+          "speed": [
+            1.3186127255566737,
+            1.8101650755663141,
+            -0.5378819863129829
+          ],
+          "bell_capture_probability": 0.9581496832386107,
+          "continuous_peak": 0.9581510490162927,
+          "displacement_in_initial_widths": 46.064103820654104
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            -7514.0,
+            6176.0,
+            10476.0
+          ],
+          "speed": [
+            -0.9563760636904293,
+            0.7860764665094612,
+            1.3333771151478488
+          ],
+          "bell_capture_probability": 0.8972039941805263,
+          "continuous_peak": 0.8972045745220703,
+          "displacement_in_initial_widths": 36.38937162194478
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 7856.742013183862,
+          "displacement": [
+            12884.0,
+            -3352.0,
+            8042.0
+          ],
+          "speed": [
+            1.6398654783853461,
+            -0.4266399474967153,
+            1.0235794921743986
+          ],
+          "bell_capture_probability": 0.9194419948002605,
+          "continuous_peak": 0.9194426183504157,
+          "displacement_in_initial_widths": 39.59240032531496
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999998978683,
+        "mass": 0.15000000000000002,
+        "rest_splitting": 0.00030000000000000003,
+        "clock_rate": 0.5559883889686996,
+        "velocity": [
+          1.0959246357888912,
+          1.5045493433616444,
+          -0.4471393300453072
+        ],
+        "flight_metric_prediction": 0.5518979679104861,
+        "relative_error": 0.0073570260447360925
+      }
+    },
+    {
+      "k0": 0.05,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        -0.12
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.19985890425070182,
+          -0.045199894358662014,
+          -0.0003020383303374684
+        ],
+        [
+          -0.045199894358662014,
+          0.23331879133438982,
+          -0.0002805935906190627
+        ],
+        [
+          -0.0003020383303374684,
+          -0.0002805935906190627,
+          0.33894610888125676
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775506,
+          -0.04512418174817095,
+          0.0
+        ],
+        [
+          -0.04512418174817095,
+          0.23271590587107036,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.237954295193838,
+          1.0153038456726298,
+          0.0
+        ],
+        [
+          1.0158694074928696,
+          4.48679623199317,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.9533948853525707
+        ]
+      ],
+      "metric_relative_error": 0.002980883227552,
+      "pulse_vs_transmission": 0.0016863887394837664,
+      "held_out_max_clock_error": 0.0008212782767333948,
+      "min_capture": 0.9364730645321135,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            50834.0,
+            9852.0,
+            0.0
+          ],
+          "speed": [
+            2.28753,
+            0.44334,
+            0.0
+          ],
+          "bell_capture_probability": 0.9794655041941597,
+          "continuous_peak": 0.979465767661243,
+          "displacement_in_initial_widths": 46.60190492458436
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            10652.0,
+            47048.0,
+            0.0
+          ],
+          "speed": [
+            0.47934,
+            2.11716,
+            0.0
+          ],
+          "bell_capture_probability": 0.9704523375047941,
+          "continuous_peak": 0.9704525294264864,
+          "displacement_in_initial_widths": 43.414897448686894
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            0.0,
+            0.0,
+            38170.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.71765
+          ],
+          "bell_capture_probability": 0.9364730645321135,
+          "continuous_peak": 0.9364730809487852,
+          "displacement_in_initial_widths": 34.353
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            40510.0,
+            35640.0,
+            0.0
+          ],
+          "speed": [
+            1.82295,
+            1.6038,
+            0.0
+          ],
+          "bell_capture_probability": 0.984193397384408,
+          "continuous_peak": 0.9841936668428235,
+          "displacement_in_initial_widths": 48.56056483402968
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            40678.0,
+            7886.0,
+            22934.0
+          ],
+          "speed": [
+            1.8305099999999999,
+            0.35487,
+            1.03203
+          ],
+          "bell_capture_probability": 0.9677147321028818,
+          "continuous_peak": 0.9677148658706352,
+          "displacement_in_initial_widths": 42.622930438438885
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            8276.0,
+            36558.0,
+            24064.0
+          ],
+          "speed": [
+            0.37242,
+            1.64511,
+            1.08288
+          ],
+          "bell_capture_probability": 0.959077089975563,
+          "continuous_peak": 0.9590772766868005,
+          "displacement_in_initial_widths": 40.08846548771853
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            33838.0,
+            -27810.0,
+            0.0
+          ],
+          "speed": [
+            1.52271,
+            -1.25145,
+            0.0
+          ],
+          "bell_capture_probability": 0.9571795580815564,
+          "continuous_peak": 0.9571796937320728,
+          "displacement_in_initial_widths": 39.419654217661524
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            36232.0,
+            31876.0,
+            17120.0
+          ],
+          "speed": [
+            1.63044,
+            1.43442,
+            0.7704
+          ],
+          "bell_capture_probability": 0.9780567478057118,
+          "continuous_peak": 0.9780568925376479,
+          "displacement_in_initial_widths": 46.084320500578066
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            29392.0,
+            40376.0,
+            -11952.0
+          ],
+          "speed": [
+            1.32264,
+            1.8169199999999999,
+            -0.53784
+          ],
+          "bell_capture_probability": 0.9784342695308843,
+          "continuous_peak": 0.9784345336971338,
+          "displacement_in_initial_widths": 46.216216727897574
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            -21262.0,
+            17474.0,
+            29714.0
+          ],
+          "speed": [
+            -0.95679,
+            0.78633,
+            1.33713
+          ],
+          "bell_capture_probability": 0.9452941501033179,
+          "continuous_peak": 0.9452942720161831,
+          "displacement_in_initial_widths": 36.45094572106463
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 22222.222222222223,
+          "displacement": [
+            36504.0,
+            -9478.0,
+            22788.0
+          ],
+          "speed": [
+            1.64268,
+            -0.42651,
+            1.02546
+          ],
+          "bell_capture_probability": 0.9575795560495608,
+          "continuous_peak": 0.9575795690651988,
+          "displacement_in_initial_widths": 39.657920137596726
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999487116373,
+        "mass": 0.07500000000000001,
+        "rest_splitting": 0.00015000000000000001,
+        "clock_rate": 0.5555926818096859,
+        "velocity": [
+          1.0997282977808591,
+          1.5106459185324408,
+          -0.44720963834723965
+        ],
+        "flight_metric_prediction": 0.5545824658551045,
+        "relative_error": 0.0018182672084356977
+      }
+    },
+    {
+      "k0": 0.025,
+      "parameters": [
+        1.12,
+        0.94,
+        0.86,
+        -0.12
+      ],
+      "quadrature_order": 10,
+      "measured_metric": [
+        [
+          0.19944855393712826,
+          -0.04515087348342321,
+          -7.382994530349992e-05
+        ],
+        [
+          -0.04515087348342321,
+          0.23287515033061246,
+          -7.346008175634493e-05
+        ],
+        [
+          -7.382994530349992e-05,
+          -7.346008175634493e-05,
+          0.33827564532625864
+        ]
+      ],
+      "cone_metric": [
+        [
+          0.19929846938775506,
+          -0.04512418174817095,
+          0.0
+        ],
+        [
+          -0.04512418174817095,
+          0.23271590587107036,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.3380205516495403
+        ]
+      ],
+      "pulse_inverse_metric": [
+        [
+          5.245487143653717,
+          1.017025521684267,
+          0.0
+        ],
+        [
+          1.0171671817291976,
+          4.492498319233503,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          2.9571482350525975
+        ]
+      ],
+      "metric_relative_error": 0.0008007770372165765,
+      "pulse_vs_transmission": 0.0004448194841192506,
+      "held_out_max_clock_error": 0.00019749205601904407,
+      "min_capture": 0.9671211176866721,
+      "directions": [
+        {
+          "launch": [
+            1,
+            0,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            143934.0,
+            27906.0,
+            0.0
+          ],
+          "speed": [
+            2.2899759174743517,
+            0.44398174130531537,
+            0.0
+          ],
+          "bell_capture_probability": 0.9896152877941283,
+          "continuous_peak": 0.9896152885771914,
+          "displacement_in_initial_widths": 46.6523718120526
+        },
+        {
+          "launch": [
+            0,
+            1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            30158.0,
+            133204.0,
+            0.0
+          ],
+          "speed": [
+            0.47981084190803774,
+            2.1192626628263898,
+            0.0
+          ],
+          "bell_capture_probability": 0.9849720433072948,
+          "continuous_peak": 0.9849720436087196,
+          "displacement_in_initial_widths": 43.457992029372456
+        },
+        {
+          "launch": [
+            0,
+            0,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            0.0,
+            0.0,
+            108068.0
+          ],
+          "speed": [
+            0.0,
+            0.0,
+            1.719351351658526
+          ],
+          "bell_capture_probability": 0.9671211176866721,
+          "continuous_peak": 0.9671211177191001,
+          "displacement_in_initial_widths": 34.38702703317052
+        },
+        {
+          "launch": [
+            1,
+            1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            114710.0,
+            100914.0,
+            0.0
+          ],
+          "speed": [
+            1.8250249245729495,
+            1.6055319086248332,
+            0.0
+          ],
+          "bell_capture_probability": 0.9920182460273697,
+          "continuous_peak": 0.9920182614761615,
+          "displacement_in_initial_widths": 48.61460144822746
+        },
+        {
+          "launch": [
+            1,
+            0,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            115120.0,
+            22320.0,
+            64898.0
+          ],
+          "speed": [
+            1.8315479846293954,
+            0.35510902551188417,
+            1.0325208574225027
+          ],
+          "bell_capture_probability": 0.9835492906707825,
+          "continuous_peak": 0.9835493063762291,
+          "displacement_in_initial_widths": 42.64631173272784
+        },
+        {
+          "launch": [
+            0,
+            1,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            23422.0,
+            103456.0,
+            68100.0
+          ],
+          "speed": [
+            0.3726417381514046,
+            1.6459748809747978,
+            1.0834643654730873
+          ],
+          "bell_capture_probability": 0.9790424976167219,
+          "continuous_peak": 0.9790425170273769,
+          "displacement_in_initial_widths": 40.10980032392333
+        },
+        {
+          "launch": [
+            1,
+            -1,
+            0
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            95758.0,
+            -78700.0,
+            0.0
+          ],
+          "speed": [
+            1.523500450939382,
+            -1.252109332786079,
+            0.0
+          ],
+          "bell_capture_probability": 0.9780027811373905,
+          "continuous_peak": 0.9780027971648235,
+          "displacement_in_initial_widths": 39.44024039106506
+        },
+        {
+          "launch": [
+            1,
+            1,
+            1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            102560.0,
+            90226.0,
+            48436.0
+          ],
+          "speed": [
+            1.631719608266077,
+            1.4354868698850922,
+            0.7706120412049113
+          ],
+          "bell_capture_probability": 0.9888751539749967,
+          "continuous_peak": 0.9888751711421623,
+          "displacement_in_initial_widths": 46.117130663832505
+        },
+        {
+          "launch": [
+            1,
+            2,
+            -1
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            83202.0,
+            114306.0,
+            -33806.0
+          ],
+          "speed": [
+            1.3237357141863704,
+            1.8185973239319637,
+            -0.5378501665078296
+          ],
+          "bell_capture_probability": 0.9890724790678318,
+          "continuous_peak": 0.989072495555623,
+          "displacement_in_initial_widths": 46.25518465745218
+        },
+        {
+          "launch": [
+            -1,
+            1,
+            2
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            -60146.0,
+            49432.0,
+            84106.0
+          ],
+          "speed": [
+            -0.956917000378037,
+            0.7864583041713019,
+            1.3381182661157047
+          ],
+          "bell_capture_probability": 0.971760028720826,
+          "continuous_peak": 0.97176003303516,
+          "displacement_in_initial_widths": 36.467888910245414
+        },
+        {
+          "launch": [
+            2,
+            -1,
+            2
+          ],
+          "clock_time": 62853.93610547089,
+          "displacement": [
+            103298.0,
+            -26806.0,
+            64484.0
+          ],
+          "speed": [
+            1.6434611163676796,
+            -0.4264808484709483,
+            1.02593415775575
+          ],
+          "bell_capture_probability": 0.9782453435572769,
+          "continuous_peak": 0.9782453617607569,
+          "displacement_in_initial_widths": 39.675641147560555
+        }
+      ],
+      "clock": {
+        "visibility": 0.9999999743273686,
+        "mass": 0.037500000000000006,
+        "rest_splitting": 7.500000000000001e-05,
+        "clock_rate": 0.5554949881562324,
+        "velocity": [
+          1.100704011586331,
+          1.512197389866792,
+          -0.4472316752192909
+        ],
+        "flight_metric_prediction": 0.5552531460892102,
+        "relative_error": 0.0004353631845086525
+      }
+    }
+  ],
+  "independent_quadrature_difference": 6.383535944287644e-08
+}

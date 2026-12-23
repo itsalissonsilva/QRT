@@ -1,0 +1,407 @@
+{
+  "dimension": 1344,
+  "flat_eta": 0.026833622509270582,
+  "vacuum_residual": 7.820184849770524e-16,
+  "projected_gap": 0.11544423180073406,
+  "runs": [
+    {
+      "rate": 1.0,
+      "source": "shape_1",
+      "area_slope": 37.58708185486968,
+      "completion_slope": 1.1617754195246919,
+      "outward_slope": 0.18490401713797042,
+      "charge_entropy_error": 8.881784197001252e-16,
+      "geometry_defect": 0.15317785380606486,
+      "relative_geometry_defect": 0.13184807599796983,
+      "completion_slope_without_shape_record": 0.9251523740334799,
+      "high_tangent_norm": 0.4932049432601439
+    },
+    {
+      "rate": 1.0,
+      "source": "shape_2",
+      "area_slope": -67.26428807700799,
+      "completion_slope": -1.9974245930174601,
+      "outward_slope": -0.3179029483428097,
+      "charge_entropy_error": -6.661338147750939e-16,
+      "geometry_defect": -0.19248007840419779,
+      "relative_geometry_defect": 0.09636412762567566,
+      "completion_slope_without_shape_record": -1.6271347934207343,
+      "high_tangent_norm": 0.6029700739398347
+    },
+    {
+      "rate": 1.0,
+      "source": "resolved_matter_boost",
+      "area_slope": 14.057729362886997,
+      "completion_slope": 0.6943668838079637,
+      "outward_slope": 0.11051294770567159,
+      "charge_entropy_error": 0.0,
+      "geometry_defect": 0.31714708074676523,
+      "relative_geometry_defect": 0.45674280865398587,
+      "completion_slope_without_shape_record": 0.6038932101888609,
+      "high_tangent_norm": 0.19775152379318767,
+      "transverse_replicas": [
+        {
+          "n": 2,
+          "swap": -1.0528888955876945,
+          "outward": -1.0528888955876954,
+          "half_angle": -0.6046952188230258
+        },
+        {
+          "n": 3,
+          "swap": -2.430194025734562,
+          "outward": -2.430194025734596,
+          "half_angle": -1.579333343381543
+        }
+      ]
+    },
+    {
+      "rate": 1.0,
+      "source": "matter_transfer_energy",
+      "area_slope": 177.03960013649927,
+      "completion_slope": 3.361945131468515,
+      "outward_slope": 0.5350751528727443,
+      "charge_entropy_error": -8.881784197001252e-16,
+      "geometry_defect": -1.3886686677865145,
+      "relative_geometry_defect": -0.41305512537616484,
+      "completion_slope_without_shape_record": 2.552749315713812,
+      "high_tangent_norm": 1.676546442765928
+    },
+    {
+      "rate": 4.0,
+      "source": "shape_1",
+      "area_slope": 22.179360195846844,
+      "completion_slope": 0.6334470425660481,
+      "outward_slope": 0.10081716383924591,
+      "charge_entropy_error": -9.992007221626409e-16,
+      "geometry_defect": 0.03829446357355226,
+      "relative_geometry_defect": 0.060454088503474834,
+      "completion_slope_without_shape_record": 0.489707621296584,
+      "high_tangent_norm": 0.12363109930810004
+    },
+    {
+      "rate": 4.0,
+      "source": "shape_2",
+      "area_slope": -40.428790720839324,
+      "completion_slope": -1.132970928535776,
+      "outward_slope": -0.18031959745929935,
+      "charge_entropy_error": -2.6645352591003757e-15,
+      "geometry_defect": -0.048120019826472404,
+      "relative_geometry_defect": 0.04247242238480165,
+      "completion_slope_without_shape_record": -0.9054265631014987,
+      "high_tangent_norm": 0.15180417051855016
+    },
+    {
+      "rate": 4.0,
+      "source": "resolved_matter_boost",
+      "area_slope": 8.100449257593333,
+      "completion_slope": 0.29665116776423395,
+      "outward_slope": 0.04721393798357184,
+      "charge_entropy_error": -3.3306690738754696e-16,
+      "geometry_defect": 0.07928677023047331,
+      "relative_geometry_defect": 0.2672727393188189,
+      "completion_slope_without_shape_record": 0.24935230223630556,
+      "high_tangent_norm": 0.049611567509209344,
+      "transverse_replicas": [
+        {
+          "n": 2,
+          "swap": -0.41820113017482735,
+          "outward": -0.4182011301748279,
+          "half_angle": -0.24858480455121226
+        },
+        {
+          "n": 3,
+          "swap": -0.9164287501654257,
+          "outward": -0.9164287501654377,
+          "half_angle": -0.6273016952622419
+        }
+      ]
+    },
+    {
+      "rate": 4.0,
+      "source": "matter_transfer_energy",
+      "area_slope": 109.77258824014952,
+      "completion_slope": 2.5984290283805906,
+      "outward_slope": 0.41355666294958426,
+      "charge_entropy_error": 4.440892098500626e-16,
+      "geometry_defect": -0.3471671663211766,
+      "relative_geometry_defect": -0.13360656093714451,
+      "completion_slope_without_shape_record": 2.043562156252163,
+      "high_tangent_norm": 0.4233039469673778
+    },
+    {
+      "rate": 16.0,
+      "source": "shape_1",
+      "area_slope": 18.314536150971747,
+      "completion_slope": 0.5010189655228645,
+      "outward_slope": 0.07974038513001867,
+      "charge_entropy_error": 4.440892098500626e-16,
+      "geometry_defect": 0.009573616015299213,
+      "relative_geometry_defect": 0.01910829065184821,
+      "completion_slope_without_shape_record": 0.38057708301706433,
+      "high_tangent_norm": 0.030947520900661926
+    },
+    {
+      "rate": 16.0,
+      "source": "shape_2",
+      "area_slope": -33.61525561882651,
+      "completion_slope": -0.9140490850092842,
+      "outward_slope": -0.14547678048537954,
+      "charge_entropy_error": 1.7763568394002505e-15,
+      "geometry_defect": -0.012030005181056791,
+      "relative_geometry_defect": 0.01316122446633662,
+      "completion_slope_without_shape_record": -0.7226924004342671,
+      "high_tangent_norm": 0.03806364003798517
+    },
+    {
+      "rate": 16.0,
+      "source": "resolved_matter_boost",
+      "area_slope": 6.584975132114505,
+      "completion_slope": 0.1965204295292466,
+      "outward_slope": 0.03127748810910771,
+      "charge_entropy_error": -1.1102230246251565e-16,
+      "geometry_defect": 0.01982169260115177,
+      "relative_geometry_defect": 0.1008632672370679,
+      "completion_slope_without_shape_record": 0.16013856321522973,
+      "high_tangent_norm": 0.012422244968818295,
+      "transverse_replicas": [
+        {
+          "n": 2,
+          "swap": -0.25885401057803387,
+          "outward": -0.25885401057803403,
+          "half_angle": -0.15907512740913157
+        },
+        {
+          "n": 3,
+          "swap": -0.5368629126180322,
+          "outward": -0.5368629126180395,
+          "half_angle": -0.38828101586705105
+        }
+      ]
+    },
+    {
+      "rate": 16.0,
+      "source": "matter_transfer_energy",
+      "area_slope": 92.58221576697703,
+      "completion_slope": 2.3975244380044822,
+      "outward_slope": 0.3815814074934147,
+      "charge_entropy_error": -1.3322676295501878e-15,
+      "geometry_defect": -0.08679179095841816,
+      "relative_geometry_defect": -0.03620058656447192,
+      "completion_slope_without_shape_record": 1.9080011407800237,
+      "high_tangent_norm": 0.10628821000650959
+    },
+    {
+      "rate": 64.0,
+      "source": "shape_1",
+      "area_slope": 17.34749267406941,
+      "completion_slope": 0.46788947402404507,
+      "outward_slope": 0.07446761385174862,
+      "charge_entropy_error": 2.7755575615628914e-16,
+      "geometry_defect": 0.0023934041257295813,
+      "relative_geometry_defect": 0.005115319447444084,
+      "completion_slope_without_shape_record": 0.35327779228254347,
+      "high_tangent_norm": 0.00773998014230573
+    },
+    {
+      "rate": 64.0,
+      "source": "shape_2",
+      "area_slope": -31.901906390673762,
+      "completion_slope": -0.8590512149330296,
+      "outward_slope": -0.13672351635168628,
+      "charge_entropy_error": 3.3306690738754696e-16,
+      "geometry_defect": -0.003007501519603162,
+      "relative_geometry_defect": 0.003500957180809787,
+      "completion_slope_without_shape_record": -0.6767891223292084,
+      "high_tangent_norm": 0.009524257378442726
+    },
+    {
+      "rate": 64.0,
+      "source": "resolved_matter_boost",
+      "area_slope": 6.203564336007752,
+      "completion_slope": 0.17141952679820088,
+      "outward_slope": 0.027282518280378917,
+      "charge_entropy_error": 2.7755575615628914e-16,
+      "geometry_defect": 0.00495542319379505,
+      "relative_geometry_defect": 0.028908160501625296,
+      "completion_slope_without_shape_record": 0.1377788307407975,
+      "high_tangent_norm": 0.0031070296616158236,
+      "transverse_replicas": [
+        {
+          "n": 2,
+          "swap": -0.21895473778746433,
+          "outward": -0.2189547377874644,
+          "half_angle": -0.136651896268658
+        },
+        {
+          "n": 3,
+          "swap": -0.4418722415819269,
+          "outward": -0.44187224158193245,
+          "half_angle": -0.3284321066811966
+        }
+      ]
+    },
+    {
+      "rate": 64.0,
+      "source": "matter_transfer_energy",
+      "area_slope": 88.2483056005621,
+      "completion_slope": 2.346323772450166,
+      "outward_slope": 0.37343249283914837,
+      "charge_entropy_error": 8.881784197001252e-16,
+      "geometry_defect": -0.021697947118066274,
+      "relative_geometry_defect": -0.009247635544947844,
+      "completion_slope_without_shape_record": 1.8733066563587635,
+      "high_tangent_norm": 0.026607060019875953
+    },
+    {
+      "rate": 256.0,
+      "source": "shape_1",
+      "area_slope": 17.105684707556193,
+      "completion_slope": 0.45960583735849714,
+      "outward_slope": 0.07314921989175428,
+      "charge_entropy_error": 4.996003610813204e-16,
+      "geometry_defect": 0.0005983511533316777,
+      "relative_geometry_defect": 0.001301878924712085,
+      "completion_slope_without_shape_record": 0.3464520711715616,
+      "high_tangent_norm": 0.0019352010196946891
+    },
+    {
+      "rate": 256.0,
+      "source": "shape_2",
+      "area_slope": -31.472858424754236,
+      "completion_slope": -0.8452826778618169,
+      "outward_slope": -0.13453216527660397,
+      "charge_entropy_error": 3.885780586188048e-15,
+      "geometry_defect": -0.0007518756042453889,
+      "relative_geometry_defect": 0.0008894960513650823,
+      "completion_slope_without_shape_record": -0.6652976297483073,
+      "high_tangent_norm": 0.002381610939456997
+    },
+    {
+      "rate": 256.0,
+      "source": "resolved_matter_boost",
+      "area_slope": 6.108028661449929,
+      "completion_slope": 0.16513939121911075,
+      "outward_slope": 0.026282994381672305,
+      "charge_entropy_error": 8.326672684688674e-17,
+      "geometry_defect": 0.0012388558419580975,
+      "relative_geometry_defect": 0.00750187967154581,
+      "completion_slope_without_shape_record": 0.1321848435559952,
+      "high_tangent_norm": 0.0007768542644440863,
+      "transverse_replicas": [
+        {
+          "n": 2,
+          "swap": -0.20897551630182679,
+          "outward": -0.20897551630182687,
+          "half_angle": -0.13104282271518491
+        },
+        {
+          "n": 3,
+          "swap": -0.418117738587678,
+          "outward": -0.41811773858768375,
+          "half_angle": -0.3134632744527403
+        }
+      ]
+    },
+    {
+      "rate": 256.0,
+      "source": "matter_transfer_energy",
+      "area_slope": 87.1622141961806,
+      "completion_slope": 2.3334534666544986,
+      "outward_slope": 0.3713841010386171,
+      "charge_entropy_error": 1.7763568394002505e-15,
+      "geometry_defect": -0.005424486157997066,
+      "relative_geometry_defect": -0.002324660095225391,
+      "completion_slope_without_shape_record": 1.8645751216479143,
+      "high_tangent_norm": 0.006654072682453222
+    },
+    {
+      "rate": 1024.0,
+      "source": "shape_1",
+      "area_slope": 17.045229914425523,
+      "completion_slope": 0.45753485301766433,
+      "outward_slope": 0.07281960943726039,
+      "charge_entropy_error": -1.887379141862766e-15,
+      "geometry_defect": 0.00014958791024333173,
+      "relative_geometry_defect": 0.00032694320281116706,
+      "completion_slope_without_shape_record": 0.3447455883992663,
+      "high_tangent_norm": 0.00048381333328034065
+    },
+    {
+      "rate": 1024.0,
+      "source": "shape_2",
+      "area_slope": -31.36555040598412,
+      "completion_slope": -0.841839308515069,
+      "outward_slope": -0.13398413093708902,
+      "charge_entropy_error": 1.2212453270876722e-15,
+      "geometry_defect": -0.00018796912539253974,
+      "relative_geometry_defect": 0.0002232838541646396,
+      "completion_slope_without_shape_record": -0.6624237414376045,
+      "high_tangent_norm": 0.000595437307294405
+    },
+    {
+      "rate": 1024.0,
+      "source": "resolved_matter_boost",
+      "area_slope": 6.084132858888138,
+      "completion_slope": 0.1635690384356494,
+      "outward_slope": 0.026033062653813416,
+      "charge_entropy_error": 8.326672684688674e-17,
+      "geometry_defect": 0.00030971400399590343,
+      "relative_geometry_defect": 0.0018934757271789533,
+      "completion_slope_without_shape_record": 0.13078608341364945,
+      "high_tangent_norm": 0.0001942197035943733,
+      "transverse_replicas": [
+        {
+          "n": 2,
+          "swap": -0.20648042675941886,
+          "outward": -0.2064804267594189,
+          "half_angle": -0.12964034282455159
+        },
+        {
+          "n": 3,
+          "swap": -0.41217867477047065,
+          "outward": -0.4121786747704763,
+          "half_angle": -0.30972064013912837
+        }
+      ]
+    },
+    {
+      "rate": 1024.0,
+      "source": "matter_transfer_energy",
+      "area_slope": 86.89052157953144,
+      "completion_slope": 2.3302313347807946,
+      "outward_slope": 0.37087127806338144,
+      "charge_entropy_error": 2.220446049250313e-15,
+      "geometry_defect": -0.0013561209179813183,
+      "relative_geometry_defect": -0.0005819683641447937,
+      "completion_slope_without_shape_record": 1.8623884759880505,
+      "high_tangent_norm": 0.0016636643915796036
+    }
+  ],
+  "limit": [
+    {
+      "source": "shape_1",
+      "area_slope": 17.025078071345444,
+      "completion_slope": 0.4568445183198834
+    },
+    {
+      "source": "shape_2",
+      "area_slope": -31.329776936985645,
+      "completion_slope": -0.8406914079258313
+    },
+    {
+      "source": "resolved_matter_boost",
+      "area_slope": 6.07616652438837,
+      "completion_slope": 0.16304555887691363
+    },
+    {
+      "source": "matter_transfer_energy",
+      "area_slope": 86.79994213184865,
+      "completion_slope": 2.3291568818212416
+    }
+  ],
+  "direct_check_at_rate_four": [
+    0.29665116874078024,
+    8.10044924861586
+  ],
+  "ordinary_mixed_energy_derivative_at_four": 0.047213937861992385
+}

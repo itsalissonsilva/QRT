@@ -1,0 +1,311 @@
+{
+  "convention": "hbar=c=1; vacuum derivative per real amplitude",
+  "cases": [
+    {
+      "order": 4,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.002731615922616781,
+      "outgoing_characteristic_flux": -0.0027785673990700062,
+      "signed_balance": 4.6951476453225335e-05,
+      "omitted_moving_surface_term": -0.0026453597418044927
+    },
+    {
+      "order": 8,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.0027572434019653594,
+      "outgoing_characteristic_flux": -0.0027572434514762795,
+      "signed_balance": 4.951092010332947e-11,
+      "omitted_moving_surface_term": -0.002634441865151384
+    },
+    {
+      "order": 14,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.002757243412551813,
+      "outgoing_characteristic_flux": -0.00275724341255181,
+      "signed_balance": -3.0357660829594124e-18,
+      "omitted_moving_surface_term": -0.0026344418457952433
+    },
+    {
+      "order": 4,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.48,
+        0.0,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.002639173757425071,
+      "outgoing_characteristic_flux": -0.002662423602012607,
+      "signed_balance": 2.324984458753612e-05,
+      "omitted_moving_surface_term": -0.001364998418650582
+    },
+    {
+      "order": 8,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.48,
+        0.0,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.0026419353546734948,
+      "outgoing_characteristic_flux": -0.00264193540176658,
+      "signed_balance": 4.7093085073918184e-11,
+      "omitted_moving_surface_term": -0.001352931866963588
+    },
+    {
+      "order": 14,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.48,
+        0.0,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.0026419353489933526,
+      "outgoing_characteristic_flux": -0.002641935348993349,
+      "signed_balance": -3.469446951953614e-18,
+      "omitted_moving_surface_term": -0.0013529318419994696
+    },
+    {
+      "order": 4,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.0,
+        0.48,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.0013104019741707507,
+      "outgoing_characteristic_flux": -0.0014628440816135786,
+      "signed_balance": 0.00015244210744282788,
+      "omitted_moving_surface_term": -0.0015943048031566533
+    },
+    {
+      "order": 8,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.0,
+        0.48,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.0013581664368535204,
+      "outgoing_characteristic_flux": -0.0013581674929136964,
+      "signed_balance": 1.056060175939899e-09,
+      "omitted_moving_surface_term": -0.0015445835200739336
+    },
+    {
+      "order": 14,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.0,
+        0.48,
+        0.0
+      ],
+      "phase": 0.21,
+      "interior": -0.0013581658543095566,
+      "outgoing_characteristic_flux": -0.001358165854309554,
+      "signed_balance": -2.6020852139652106e-18,
+      "omitted_moving_surface_term": -0.0015445827479578106
+    },
+    {
+      "order": 4,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.48,
+        0.0,
+        0.0
+      ],
+      "phase": 3.351592653589793,
+      "interior": 0.0026391737574250704,
+      "outgoing_characteristic_flux": 0.002662423602012607,
+      "signed_balance": -2.3249844587536553e-05,
+      "omitted_moving_surface_term": 0.0013649984186505822
+    },
+    {
+      "order": 8,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.48,
+        0.0,
+        0.0
+      ],
+      "phase": 3.351592653589793,
+      "interior": 0.0026419353546734943,
+      "outgoing_characteristic_flux": 0.00264193540176658,
+      "signed_balance": -4.709308550759905e-11,
+      "omitted_moving_surface_term": 0.001352931866963588
+    },
+    {
+      "order": 14,
+      "R": 1.15,
+      "event": [
+        0.09,
+        0.17,
+        -0.23,
+        0.14
+      ],
+      "velocity": [
+        0.48,
+        0.0,
+        0.0
+      ],
+      "phase": 3.351592653589793,
+      "interior": 0.0026419353489933526,
+      "outgoing_characteristic_flux": 0.002641935348993349,
+      "signed_balance": 3.469446951953614e-18,
+      "omitted_moving_surface_term": 0.0013529318419994696
+    },
+    {
+      "order": 4,
+      "R": 0.92,
+      "event": [
+        0.16,
+        0.4,
+        0.05,
+        -0.02
+      ],
+      "velocity": [
+        0.22,
+        -0.27,
+        0.1
+      ],
+      "phase": 0.21,
+      "interior": -0.0012542050774004701,
+      "outgoing_characteristic_flux": -0.0012547370470393049,
+      "signed_balance": 5.319696388347318e-07,
+      "omitted_moving_surface_term": -0.0008010488055581646
+    },
+    {
+      "order": 8,
+      "R": 0.92,
+      "event": [
+        0.16,
+        0.4,
+        0.05,
+        -0.02
+      ],
+      "velocity": [
+        0.22,
+        -0.27,
+        0.1
+      ],
+      "phase": 0.21,
+      "interior": -0.0012536136048751686,
+      "outgoing_characteristic_flux": -0.001253613607044723,
+      "signed_balance": 2.1695544666355815e-12,
+      "omitted_moving_surface_term": -0.0008005518723265599
+    },
+    {
+      "order": 14,
+      "R": 0.92,
+      "event": [
+        0.16,
+        0.4,
+        0.05,
+        -0.02
+      ],
+      "velocity": [
+        0.22,
+        -0.27,
+        0.1
+      ],
+      "phase": 0.21,
+      "interior": -0.001253613605102509,
+      "outgoing_characteristic_flux": -0.001253613605102509,
+      "signed_balance": 0.0,
+      "omitted_moving_surface_term": -0.000800551871309156
+    }
+  ],
+  "conserved_dust": {
+    "radius": 1.15,
+    "interior": 1.4652440496220347,
+    "mantle": 1.098933037216526,
+    "trace_work": -0.3663110124055088
+  }
+}

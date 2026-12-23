@@ -1,0 +1,685 @@
+{
+  "vacuum_calibrations": [
+    {
+      "length": 8,
+      "flat": [
+        0.00991592512914908,
+        0.00991592512914908,
+        0.009915925129149083,
+        6.945380904111382e-05
+      ],
+      "plus": [
+        0.009919137856366706,
+        0.009912712387024557,
+        0.009915925021968005,
+        6.948909870742401e-05
+      ],
+      "minus": [
+        0.009912712387024557,
+        0.0099191378563667,
+        0.009915925021968001,
+        6.94185160023119e-05
+      ],
+      "shear_step": 0.0002,
+      "x_log_variance_slope": 1.6199874162348138,
+      "cone_slope": 2.0,
+      "area_scale_independent_ratio": 0.8099937081174069
+    },
+    {
+      "length": 16,
+      "flat": [
+        0.009897818493662074,
+        0.009897818493662062,
+        0.009897818493662057,
+        7.21401887295068e-05
+      ],
+      "plus": [
+        0.009900944346838001,
+        0.00989469259644197,
+        0.009897818406129617,
+        7.218247131519478e-05
+      ],
+      "minus": [
+        0.009894692596441974,
+        0.009900944346838008,
+        0.009897818406129626,
+        7.209790954341065e-05
+      ],
+      "shear_step": 0.0002,
+      "x_log_variance_slope": 1.5790728587772307,
+      "cone_slope": 2.0,
+      "area_scale_independent_ratio": 0.7895364293886153
+    },
+    {
+      "length": 24,
+      "flat": [
+        0.00989711484794998,
+        0.00989711484794998,
+        0.009897114847949976,
+        7.211579309721396e-05
+      ],
+      "plus": [
+        0.009900237273982088,
+        0.009893992376730203,
+        0.009897114761199881,
+        7.215834451851958e-05
+      ],
+      "minus": [
+        0.009893992376730195,
+        0.009900237273982074,
+        0.009897114761199878,
+        7.207324529019324e-05
+      ],
+      "shear_step": 0.0002,
+      "x_log_variance_slope": 1.577454028089953,
+      "cone_slope": 2.0,
+      "area_scale_independent_ratio": 0.7887270140449765
+    }
+  ],
+  "records": [
+    {
+      "port_count": 3,
+      "covariance": [
+        [
+          0.003299038282649993,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.003299038282649993,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.003299038282649992
+        ]
+      ],
+      "gram": [
+        [
+          303.1186407442164,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          303.1186407442164,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          303.1186407442165
+        ]
+      ],
+      "measured_xx": 303.0527789984622,
+      "measured_yy": 303.0527789984622,
+      "measured_xy": 0.0,
+      "tests": [
+        {
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "observed_best_budget": 118.8676757408728,
+          "asymptotic_budget": 242.49491259537314,
+          "expected_copies": 18346.018193414686,
+          "success_probability": 0.006479208430281633,
+          "cost_ratio": 0.5510591275490858,
+          "time_ratio": 0.49018626604845655
+        },
+        {
+          "displacement": [
+            0,
+            2,
+            0
+          ],
+          "observed_best_budget": 118.8676757408728,
+          "asymptotic_budget": 242.49491259537314,
+          "expected_copies": 18346.018193414686,
+          "success_probability": 0.006479208430281633,
+          "cost_ratio": 0.5510591275490858,
+          "time_ratio": 0.49018626604845655
+        },
+        {
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "observed_best_budget": 485.91909909630385,
+          "asymptotic_budget": 484.9898251907463,
+          "expected_copies": 216965.71295779658,
+          "success_probability": 0.0022396123906952203,
+          "cost_ratio": 1.152053105832196,
+          "time_ratio": 1.0019160688684388
+        },
+        {
+          "displacement": [
+            2,
+            -2,
+            0
+          ],
+          "observed_best_budget": 485.91909909630385,
+          "asymptotic_budget": 484.9898251907463,
+          "expected_copies": 216965.71295779658,
+          "success_probability": 0.0022396123906952203,
+          "cost_ratio": 1.152053105832196,
+          "time_ratio": 1.0019160688684388
+        },
+        {
+          "displacement": [
+            2,
+            2,
+            2
+          ],
+          "observed_best_budget": 852.3049885615334,
+          "asymptotic_budget": 727.4847377861195,
+          "expected_copies": 647815.7550983246,
+          "success_probability": 0.001315659555751576,
+          "cost_ratio": 1.2482591253306963,
+          "time_ratio": 1.1715778273991928
+        },
+        {
+          "displacement": [
+            8,
+            0,
+            0
+          ],
+          "observed_best_budget": 3732.84555527136,
+          "asymptotic_budget": 3879.91860152597,
+          "expected_copies": 33514129.447690465,
+          "success_probability": 0.0001113812477539558,
+          "cost_ratio": 0.9830698267932254,
+          "time_ratio": 0.9620937804734443
+        },
+        {
+          "displacement": [
+            0,
+            8,
+            0
+          ],
+          "observed_best_budget": 3732.84555527136,
+          "asymptotic_budget": 3879.91860152597,
+          "expected_copies": 33514129.447690465,
+          "success_probability": 0.0001113812477539558,
+          "cost_ratio": 0.9830698267932254,
+          "time_ratio": 0.9620937804734443
+        },
+        {
+          "displacement": [
+            8,
+            8,
+            0
+          ],
+          "observed_best_budget": 7825.57548136306,
+          "asymptotic_budget": 7759.83720305194,
+          "expected_copies": 195513122.1313553,
+          "success_probability": 4.002583251729494e-05,
+          "cost_ratio": 1.0138118089594261,
+          "time_ratio": 1.0084716053431204
+        },
+        {
+          "displacement": [
+            8,
+            -8,
+            0
+          ],
+          "observed_best_budget": 7825.57548136306,
+          "asymptotic_budget": 7759.83720305194,
+          "expected_copies": 195513122.1313553,
+          "success_probability": 4.002583251729494e-05,
+          "cost_ratio": 1.0138118089594261,
+          "time_ratio": 1.0084716053431204
+        },
+        {
+          "displacement": [
+            8,
+            8,
+            8
+          ],
+          "observed_best_budget": 11771.731973944019,
+          "asymptotic_budget": 11639.755804577911,
+          "expected_copies": 538808274.9213467,
+          "success_probability": 2.1847719350008908e-05,
+          "cost_ratio": 1.013882305958737,
+          "time_ratio": 1.011338396748341
+        },
+        {
+          "displacement": [
+            32,
+            0,
+            0
+          ],
+          "observed_best_budget": 61955.96574309679,
+          "asymptotic_budget": 62078.69762441552,
+          "expected_copies": 34880595605.10716,
+          "success_probability": 1.7762301551417684e-06,
+          "cost_ratio": 0.9991722394479015,
+          "time_ratio": 0.9980229630128313
+        },
+        {
+          "displacement": [
+            0,
+            32,
+            0
+          ],
+          "observed_best_budget": 61955.96574309679,
+          "asymptotic_budget": 62078.69762441552,
+          "expected_copies": 34880595605.10716,
+          "success_probability": 1.7762301551417684e-06,
+          "cost_ratio": 0.9991722394479015,
+          "time_ratio": 0.9980229630128313
+        },
+        {
+          "displacement": [
+            32,
+            32,
+            0
+          ],
+          "observed_best_budget": 124225.45351458895,
+          "asymptotic_budget": 124157.39524883105,
+          "expected_copies": 197648654653.97827,
+          "success_probability": 6.285165650738651e-07,
+          "cost_ratio": 1.0008646271209145,
+          "time_ratio": 1.0005481611918605
+        },
+        {
+          "displacement": [
+            32,
+            -32,
+            0
+          ],
+          "observed_best_budget": 124225.45351458895,
+          "asymptotic_budget": 124157.39524883105,
+          "expected_copies": 197648654653.97827,
+          "success_probability": 6.285165650738651e-07,
+          "cost_ratio": 1.0008646271209145,
+          "time_ratio": 1.0005481611918605
+        },
+        {
+          "displacement": [
+            32,
+            32,
+            32
+          ],
+          "observed_best_budget": 186367.48462991175,
+          "asymptotic_budget": 186236.09287324658,
+          "expected_copies": 544652884260.6119,
+          "success_probability": 3.4217662297504047e-07,
+          "cost_ratio": 1.0008595516047307,
+          "time_ratio": 1.0007055117761443
+        },
+        {
+          "displacement": [
+            96,
+            0,
+            0
+          ],
+          "observed_best_budget": 558586.8822499656,
+          "asymptotic_budget": 558708.2786197397,
+          "expected_copies": 8482238121975.856,
+          "success_probability": 6.585371386860429e-08,
+          "cost_ratio": 0.9999094061397774,
+          "time_ratio": 0.9997827195793948
+        },
+        {
+          "displacement": [
+            0,
+            96,
+            0
+          ],
+          "observed_best_budget": 558586.8822499656,
+          "asymptotic_budget": 558708.2786197397,
+          "expected_copies": 8482238121975.856,
+          "success_probability": 6.585371386860429e-08,
+          "cost_ratio": 0.9999094061397774,
+          "time_ratio": 0.9997827195793948
+        },
+        {
+          "displacement": [
+            96,
+            96,
+            0
+          ],
+          "observed_best_budget": 1117484.6824155494,
+          "asymptotic_budget": 1117416.5572394794,
+          "expected_copies": 47991742393322.195,
+          "success_probability": 2.3284936672168844e-08,
+          "cost_ratio": 1.0000960734279412,
+          "time_ratio": 1.0000609666785665
+        },
+        {
+          "displacement": [
+            96,
+            -96,
+            0
+          ],
+          "observed_best_budget": 1117484.6824155494,
+          "asymptotic_budget": 1117416.5572394794,
+          "expected_copies": 47991742393322.195,
+          "success_probability": 2.3284936672168844e-08,
+          "cost_ratio": 1.0000960734279412,
+          "time_ratio": 1.0000609666785665
+        },
+        {
+          "displacement": [
+            96,
+            96,
+            96
+          ],
+          "observed_best_budget": 1676256.2963688713,
+          "asymptotic_budget": 1676124.8358592193,
+          "expected_copies": 132249608721420.7,
+          "success_probability": 1.2674943333101635e-08,
+          "cost_ratio": 1.000095452567932,
+          "time_ratio": 1.0000784312163626
+        }
+      ]
+    },
+    {
+      "port_count": 4,
+      "covariance": [
+        [
+          0.002546394505084709,
+          3.605789654860698e-05,
+          0.0
+        ],
+        [
+          3.605789654860698e-05,
+          0.0024923076602617984,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.002474278711987494
+        ]
+      ],
+      "gram": [
+        [
+          392.7925966129129,
+          -5.682795523021174,
+          0.0
+        ],
+        [
+          -5.682795523021174,
+          401.31678989744466,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          404.1581876589554
+        ]
+      ],
+      "measured_xx": 392.70696384163455,
+      "measured_yy": 401.23414924635074,
+      "measured_xy": -5.684178930042435,
+      "tests": [
+        {
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "observed_best_budget": 157.9823931023344,
+          "asymptotic_budget": 314.23407729033033,
+          "expected_copies": 24176.599208135947,
+          "success_probability": 0.006534516775592243,
+          "cost_ratio": 0.5745297388343229,
+          "time_ratio": 0.5027538530022946
+        },
+        {
+          "displacement": [
+            0,
+            2,
+            0
+          ],
+          "observed_best_budget": 158.0505287854523,
+          "asymptotic_budget": 321.0534319179557,
+          "expected_copies": 24524.44086763314,
+          "success_probability": 0.006444612932808763,
+          "cost_ratio": 0.5523397855618983,
+          "time_ratio": 0.49228730507961566
+        },
+        {
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "observed_best_budget": 609.061936232567,
+          "asymptotic_budget": 626.1950363714521,
+          "expected_copies": 272417.82800983574,
+          "success_probability": 0.002235763865684211,
+          "cost_ratio": 1.1548138344987657,
+          "time_ratio": 0.9726393549234044
+        },
+        {
+          "displacement": [
+            2,
+            -2,
+            0
+          ],
+          "observed_best_budget": 645.2723728126488,
+          "asymptotic_budget": 644.3799820451198,
+          "expected_copies": 290532.86744691775,
+          "success_probability": 0.0022209961250960505,
+          "cost_ratio": 1.1465438614225856,
+          "time_ratio": 1.0013848828213079
+        },
+        {
+          "displacement": [
+            2,
+            2,
+            2
+          ],
+          "observed_best_budget": 1117.296513160703,
+          "asymptotic_budget": 949.5215864986164,
+          "expected_copies": 844258.2950157739,
+          "success_probability": 0.0013234060236741033,
+          "cost_ratio": 1.2640484901207596,
+          "time_ratio": 1.17669416793436
+        },
+        {
+          "displacement": [
+            8,
+            0,
+            0
+          ],
+          "observed_best_budget": 4834.262266379481,
+          "asymptotic_budget": 5027.745236645285,
+          "expected_copies": 42444869.200907335,
+          "success_probability": 0.0001138950916186625,
+          "cost_ratio": 0.9850143229747648,
+          "time_ratio": 0.9615169502114821
+        },
+        {
+          "displacement": [
+            0,
+            8,
+            0
+          ],
+          "observed_best_budget": 4950.424272801512,
+          "asymptotic_budget": 5136.8549106872915,
+          "expected_copies": 44759928.412531786,
+          "success_probability": 0.00011059946805937028,
+          "cost_ratio": 0.9844567450852444,
+          "time_ratio": 0.9637072408843186
+        },
+        {
+          "displacement": [
+            8,
+            8,
+            0
+          ],
+          "observed_best_budget": 10093.02328194867,
+          "asymptotic_budget": 10019.120581943234,
+          "expected_copies": 245071051.987619,
+          "success_probability": 4.11840696813859e-05,
+          "cost_ratio": 1.014538448657308,
+          "time_ratio": 1.0073761663412482
+        },
+        {
+          "displacement": [
+            8,
+            -8,
+            0
+          ],
+          "observed_best_budget": 10395.103286757007,
+          "asymptotic_budget": 10310.079712721918,
+          "expected_copies": 262918009.87646073,
+          "success_probability": 3.953743333003874e-05,
+          "cost_ratio": 1.0132480641381008,
+          "time_ratio": 1.0082466456520385
+        },
+        {
+          "displacement": [
+            8,
+            8,
+            8
+          ],
+          "observed_best_budget": 15370.666014394576,
+          "asymptotic_budget": 15192.345383977863,
+          "expected_copies": 694086135.1677756,
+          "success_probability": 2.2145185209151488e-05,
+          "cost_ratio": 1.014849893280841,
+          "time_ratio": 1.011737531362654
+        },
+        {
+          "displacement": [
+            32,
+            0,
+            0
+          ],
+          "observed_best_budget": 80284.22857782357,
+          "asymptotic_budget": 80443.92378632457,
+          "expected_copies": 44094506233.76126,
+          "success_probability": 1.8207308672923353e-06,
+          "cost_ratio": 0.9993137730425433,
+          "time_ratio": 0.998014825719775
+        },
+        {
+          "displacement": [
+            0,
+            32,
+            0
+          ],
+          "observed_best_budget": 82035.58966123656,
+          "asymptotic_budget": 82189.67857099666,
+          "expected_copies": 46523438881.93041,
+          "success_probability": 1.7633174080151458e-06,
+          "cost_ratio": 0.9992613919921196,
+          "time_ratio": 0.9981252036455284
+        },
+        {
+          "displacement": [
+            32,
+            32,
+            0
+          ],
+          "observed_best_budget": 160383.2381602816,
+          "asymptotic_budget": 160305.92931109175,
+          "expected_copies": 247581917164.95273,
+          "success_probability": 6.477986760778885e-07,
+          "cost_ratio": 1.0009109958516893,
+          "time_ratio": 1.0004822582016901
+        },
+        {
+          "displacement": [
+            32,
+            -32,
+            0
+          ],
+          "observed_best_budget": 165049.0951989575,
+          "asymptotic_budget": 164961.27540355068,
+          "expected_copies": 265927946662.28958,
+          "success_probability": 6.206534411690045e-07,
+          "cost_ratio": 1.0008280528303781,
+          "time_ratio": 1.0005323661276988
+        },
+        {
+          "displacement": [
+            32,
+            32,
+            32
+          ],
+          "observed_best_budget": 243255.10910285026,
+          "asymptotic_budget": 243077.5261436458,
+          "expected_copies": 700988354026.1138,
+          "success_probability": 3.4701733303516183e-07,
+          "cost_ratio": 1.0009198159626111,
+          "time_ratio": 1.0007305609943533
+        },
+        {
+          "displacement": [
+            96,
+            0,
+            0
+          ],
+          "observed_best_budget": 723837.4757529008,
+          "asymptotic_budget": 723995.314076921,
+          "expected_copies": 10721521574558.172,
+          "success_probability": 6.75125699947799e-08,
+          "cost_ratio": 0.9999252599169369,
+          "time_ratio": 0.9997819898541451
+        },
+        {
+          "displacement": [
+            0,
+            96,
+            0
+          ],
+          "observed_best_budget": 739554.7838908737,
+          "asymptotic_budget": 739707.1071389702,
+          "expected_copies": 11312639223442.086,
+          "success_probability": 6.537420395749619e-08,
+          "cost_ratio": 0.999919326403887,
+          "time_ratio": 0.9997940762679898
+        },
+        {
+          "displacement": [
+            96,
+            96,
+            0
+          ],
+          "observed_best_budget": 1442830.9612125074,
+          "asymptotic_budget": 1442753.3637998258,
+          "expected_copies": 60113732805943.02,
+          "success_probability": 2.4001686367908712e-08,
+          "cost_ratio": 1.0001012309263086,
+          "time_ratio": 1.0000537842535173
+        },
+        {
+          "displacement": [
+            96,
+            -96,
+            0
+          ],
+          "observed_best_budget": 1484739.2756279244,
+          "asymptotic_budget": 1484651.478631956,
+          "expected_copies": 64572966339507.125,
+          "success_probability": 2.299320226085892e-08,
+          "cost_ratio": 1.0000920006644722,
+          "time_ratio": 1.0000591364352052
+        },
+        {
+          "displacement": [
+            96,
+            96,
+            96
+          ],
+          "observed_best_budget": 2187875.102780198,
+          "asymptotic_budget": 2187697.7352928123,
+          "expected_copies": 170201016190309.28,
+          "success_probability": 1.2854653584052817e-08,
+          "cost_ratio": 1.0001021472122824,
+          "time_ratio": 1.0000810749513174
+        }
+      ]
+    }
+  ]
+}
