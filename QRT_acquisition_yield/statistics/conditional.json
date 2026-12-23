@@ -1,0 +1,211 @@
+{
+  "a": 0.17,
+  "b": 0.42,
+  "erasure_success": 0.73,
+  "operations": {
+    "common_rate_at_fixed_marginals": [
+      {
+        "n": 8,
+        "occupied_classes": 58,
+        "information": 2.4811742586946273,
+        "entropy": 4.244292424177796,
+        "yield_nats": 0.9580226203699503,
+        "expected_attempts": 9.29970442256467,
+        "completion_per_port": -0.2020802220064653,
+        "yield_slope_per_port": 0.14531380783794173,
+        "attempts_slope_per_port": -0.2550368415228283,
+        "converted_top_up_slope_per_port": -0.12904798937753728,
+        "yield_completion_residual_per_port": -0.05676641416852357,
+        "certified_yield_residual_bound_per_port": 1.0156532054665324,
+        "fd_yield_slope_per_port": 0.14531380783389114,
+        "fd_attempts_slope_per_port": -0.255036841534384
+      },
+      {
+        "n": 24,
+        "occupied_classes": 554,
+        "information": 8.152429707139486,
+        "entropy": 12.573020546324411,
+        "yield_nats": 7.570365516163895,
+        "expected_attempts": 18.553040347922067,
+        "completion_per_port": -0.22132595743565234,
+        "yield_slope_per_port": 0.22864185751871222,
+        "attempts_slope_per_port": -0.44297426747341656,
+        "converted_top_up_slope_per_port": -0.22414384612865823,
+        "yield_completion_residual_per_port": 0.00731590008305986,
+        "certified_yield_residual_bound_per_port": 0.8786045257466742
+      },
+      {
+        "n": 64,
+        "occupied_classes": 4034,
+        "information": 22.330568328251676,
+        "entropy": 33.39484085169101,
+        "yield_nats": 27.225446951724553,
+        "expected_attempts": 34.54731926250634,
+        "completion_per_port": -0.22734024975727735,
+        "yield_slope_per_port": 0.23355842590211728,
+        "attempts_slope_per_port": -0.46120329269809857,
+        "converted_top_up_slope_per_port": -0.23336768625901466,
+        "yield_completion_residual_per_port": 0.0062181761448399375,
+        "certified_yield_residual_bound_per_port": 0.6908203968375723,
+        "fd_yield_slope_per_port": 0.23355842590500053,
+        "fd_attempts_slope_per_port": -0.4612032926676335
+      },
+      {
+        "n": 128,
+        "occupied_classes": 16258,
+        "information": 45.0155901220312,
+        "entropy": 66.70975334027759,
+        "yield_nats": 59.80574295668913,
+        "expected_attempts": 57.833782531867755,
+        "completion_per_port": -0.22914453745376342,
+        "yield_slope_per_port": 0.232544197323455,
+        "attempts_slope_per_port": -0.4590572517406343,
+        "converted_top_up_slope_per_port": -0.2322817950245209,
+        "yield_completion_residual_per_port": 0.003399659869691568,
+        "certified_yield_residual_bound_per_port": 0.5631141214429332
+      },
+      {
+        "n": 256,
+        "occupied_classes": 65282,
+        "information": 90.38563370959001,
+        "entropy": 133.3395783174505,
+        "yield_nats": 125.72343653691016,
+        "expected_attempts": 102.89250660391326,
+        "completion_per_port": -0.2300466813020074,
+        "yield_slope_per_port": 0.23180649140017914,
+        "attempts_slope_per_port": -0.4576766860492896,
+        "converted_top_up_slope_per_port": -0.23158323231645156,
+        "yield_completion_residual_per_port": 0.001759810098171749,
+        "certified_yield_residual_bound_per_port": 0.45039200994227996
+      }
+    ],
+    "directed_transition": [
+      {
+        "n": 8,
+        "occupied_classes": 58,
+        "information": 4.278818100462714,
+        "entropy": 4.244292424177796,
+        "yield_nats": 0.9580226203699503,
+        "expected_attempts": 9.29970442256467,
+        "completion_per_port": -0.42748173934191935,
+        "yield_slope_per_port": 0.1458702931271207,
+        "attempts_slope_per_port": -0.2689243916782631,
+        "converted_top_up_slope_per_port": -0.13607505422917812,
+        "yield_completion_residual_per_port": -0.28161144621479867,
+        "certified_yield_residual_bound_per_port": 1.3337631743729381,
+        "fd_yield_slope_per_port": 0.1458702931292355,
+        "fd_attempts_slope_per_port": -0.2689243917552986
+      },
+      {
+        "n": 24,
+        "occupied_classes": 554,
+        "information": 12.1572935807029,
+        "entropy": 12.573020546324411,
+        "yield_nats": 7.570365516163895,
+        "expected_attempts": 18.553040347922067,
+        "completion_per_port": -0.4326104191769576,
+        "yield_slope_per_port": 0.34813300771084377,
+        "attempts_slope_per_port": -0.6733924884144828,
+        "converted_top_up_slope_per_port": -0.3407348764709634,
+        "yield_completion_residual_per_port": -0.08447741146611383,
+        "certified_yield_residual_bound_per_port": 1.0729225096463688
+      },
+      {
+        "n": 64,
+        "occupied_classes": 4034,
+        "information": 31.853482281303414,
+        "entropy": 33.39484085169101,
+        "yield_nats": 27.225446951724553,
+        "expected_attempts": 34.54731926250634,
+        "completion_per_port": -0.43421313162541253,
+        "yield_slope_per_port": 0.408940817657794,
+        "attempts_slope_per_port": -0.807786332200825,
+        "converted_top_up_slope_per_port": -0.40873781762169864,
+        "yield_completion_residual_per_port": -0.02527231396761853,
+        "certified_yield_residual_bound_per_port": 0.8250755589313044,
+        "fd_yield_slope_per_port": 0.40894081783371394,
+        "fd_attempts_slope_per_port": -0.8077863321576118
+      },
+      {
+        "n": 128,
+        "occupied_classes": 16258,
+        "information": 63.3673842022643,
+        "entropy": 66.70975334027759,
+        "yield_nats": 59.80574295668913,
+        "expected_attempts": 57.833782531867755,
+        "completion_per_port": -0.43469394535994543,
+        "yield_slope_per_port": 0.4226648463961973,
+        "attempts_slope_per_port": -0.8346127117890946,
+        "converted_top_up_slope_per_port": -0.4223118970663538,
+        "yield_completion_residual_per_port": -0.012029098963748153,
+        "certified_yield_residual_bound_per_port": 0.668109788233993
+      },
+      {
+        "n": 256,
+        "occupied_classes": 65282,
+        "information": 126.39518804418573,
+        "entropy": 133.3395783174505,
+        "yield_nats": 125.72343653691016,
+        "expected_attempts": 102.89250660391326,
+        "completion_per_port": -0.4349343522272151,
+        "yield_slope_per_port": 0.42903741987828325,
+        "attempts_slope_per_port": -0.8473821751644449,
+        "converted_top_up_slope_per_port": -0.4287732128675517,
+        "yield_completion_residual_per_port": -0.005896932348931849,
+        "certified_yield_residual_bound_per_port": 0.5326062322118361
+      }
+    ]
+  },
+  "interior": {
+    "total_ports": 8,
+    "interior_ports": 4,
+    "mixed_patch_rank": 4,
+    "distinct_types": 14,
+    "maximum_readout_matrix_error": 0.0
+  },
+  "compound_merging": [
+    {
+      "error_budget": 0.04,
+      "worst_net_ebits": -0.694309310888739,
+      "guaranteed_ebits": 0.694309310888739,
+      "slope_in_nats": 4.276666119016055
+    },
+    {
+      "error_budget": 0.08,
+      "worst_net_ebits": -0.47102380974003405,
+      "guaranteed_ebits": 0.47102380974003405,
+      "slope_in_nats": 3.5409593240373143
+    },
+    {
+      "error_budget": 0.16,
+      "worst_net_ebits": -0.11209644524404842,
+      "guaranteed_ebits": 0.11209644524404842,
+      "slope_in_nats": 2.7568403652716422
+    },
+    {
+      "error_budget": 0.4,
+      "worst_net_ebits": 0.6049355947431311,
+      "guaranteed_ebits": -0.6049355947431311,
+      "slope_in_nats": 1.504077396776274
+    }
+  ],
+  "weighted_merging": {
+    "price_attempts_per_ebit": [
+      1.36986301369863,
+      2.3255813953488373
+    ],
+    "angle": 0.46,
+    "conditional_information_nats": 0.05521452114907155,
+    "rates_for_cheap_first": [
+      0.8306461382676604,
+      0.5343205605567423
+    ],
+    "rates_for_dear_first": [
+      0.7509884224208363,
+      0.6139782764035664
+    ],
+    "cheap_first_bill": 2.3804773770675878,
+    "dear_first_bill": 2.456607720342667,
+    "savings_from_optimal_order": 0.07613034327507906
+  }
+}

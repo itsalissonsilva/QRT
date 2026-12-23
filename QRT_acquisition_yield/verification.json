@@ -1,0 +1,30 @@
+{
+  "numerical_entries": 1764,
+  "records": [
+    {
+      "file": "surface.json",
+      "numbers": 502,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "file": "optimization/frontier.json",
+      "numbers": 235,
+      "max_absolute_difference": 0
+    },
+    {
+      "file": "statistics/conditional.json",
+      "numbers": 163,
+      "max_absolute_difference": 1.7053025658242404e-13
+    },
+    {
+      "file": "transport/contact.json",
+      "numbers": 787,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "file": "transport/interference.json",
+      "numbers": 77,
+      "max_absolute_difference": 0.0
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "stock_frontier": {
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "prices": [
+      2.0,
+      2.4,
+      3.2,
+      1.6,
+      2.8
+    ],
+    "stocks": [
+      0.6,
+      1.2,
+      0.36,
+      0.74,
+      0.22
+    ],
+    "purchase_caps": [
+      10.0,
+      12.0,
+      10.0,
+      10.0,
+      4.0
+    ],
+    "rows": [
+      {
+        "amount": 0.5,
+        "cost": 0.0,
+        "dual": -0.0,
+        "demand_shadow": -0.0,
+        "stock_shadow": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bought": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "amount": 1.0,
+        "cost": 0.08000000000000007,
+        "dual": 0.08000000000000007,
+        "demand_shadow": 2.0,
+        "stock_shadow": [
+          2.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "bought": [
+          0.040000000000000036,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "amount": 1.4,
+        "cost": 0.8800000000000001,
+        "dual": 0.8799999999999999,
+        "demand_shadow": 2.0,
+        "stock_shadow": [
+          2.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ],
+        "bought": [
+          0.44000000000000006,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "amount": 2.0,
+        "cost": 2.4160000000000004,
+        "dual": 2.416000000000001,
+        "demand_shadow": 4.4,
+        "stock_shadow": [
+          2.0000000000000004,
+          2.4,
+          3.2,
+          1.2000000000000002,
+          1.1999999999999997
+        ],
+        "bought": [
+          0.88,
+          0.06000000000000005,
+          0.16000000000000003,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "amount": 3.0,
+        "cost": 6.816,
+        "dual": 6.816000000000001,
+        "demand_shadow": 4.4,
+        "stock_shadow": [
+          2.0000000000000004,
+          2.4,
+          3.2,
+          1.2000000000000002,
+          1.1999999999999997
+        ],
+        "bought": [
+          1.88,
+          1.0599999999999998,
+          0.16000000000000003,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "amount": 8.0,
+        "cost": 28.816,
+        "dual": 28.816,
+        "demand_shadow": 4.4,
+        "stock_shadow": [
+          2.0000000000000004,
+          2.4,
+          3.2,
+          1.2000000000000002,
+          1.1999999999999997
+        ],
+        "bought": [
+          6.88,
+          6.06,
+          0.16000000000000048,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "amount": 14.0,
+        "cost": 56.368,
+        "dual": 56.36800000000001,
+        "demand_shadow": 4.800000000000001,
+        "stock_shadow": [
+          2.400000000000001,
+          2.4,
+          3.2000000000000006,
+          1.6,
+          0.7999999999999998
+        ],
+        "bought": [
+          10.0,
+          9.18,
+          3.0400000000000005,
+          2.880000000000001,
+          0.0
+        ]
+      }
+    ],
+    "heldout": {
+      "operating_demand": 2.0,
+      "budget": 2.4160000000000004,
+      "stock_perturbation": [
+        0.31,
+        -0.27,
+        0.52,
+        0.37,
+        0.11
+      ],
+      "cost_change": -2.211999999990333,
+      "yield_change": 0.5027272727220478,
+      "marginal_price": 4.4,
+      "marginal_price_change": 0.0
+    }
+  },
+  "three_terminal_cut": {
+    "terminals": [
+      0,
+      2,
+      3
+    ],
+    "balanced_cut_lengths": [
+      3.0,
+      0.20000000000000018,
+      1.4
+    ],
+    "demands": [
+      0.7,
+      1.23,
+      0.42
+    ],
+    "integrated_edge_prices": [
+      2.0,
+      2.4,
+      3.2,
+      1.6,
+      1.2000000000000002
+    ],
+    "routed_cost": 8.324,
+    "lower_bound": 8.324
+  },
+  "pure_factory": {
+    "reference_p": 0.23,
+    "native_length_per_call": 0.8,
+    "physical_pairs_per_arm": 1,
+    "eta_nats_per_area": 0.4417065497585957,
+    "reference_area": 1.8313391836450443,
+    "data": [
+      {
+        "source": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "completion_slope": -1.2083112062133416,
+        "terminal_bits_slope": 0.871612292518975,
+        "area_slope": -2.7355519373051247,
+        "calibrated_area_slope": -1.208311207912489,
+        "price_gram_slope": [
+          -9.476229890559296,
+          -9.476229890559296,
+          -9.476229890559296
+        ]
+      },
+      {
+        "source": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "completion_slope": -1.2083112062133416,
+        "terminal_bits_slope": 0.871612292518975,
+        "area_slope": -2.7355519373051247,
+        "calibrated_area_slope": -1.208311207912489,
+        "price_gram_slope": [
+          -9.476229890559296,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "source": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "completion_slope": -1.2083112062133416,
+        "terminal_bits_slope": 0.871612292518975,
+        "area_slope": -2.7355519373051247,
+        "calibrated_area_slope": -1.208311207912489,
+        "price_gram_slope": [
+          0.0,
+          0.0,
+          -9.476229890559296
+        ]
+      },
+      {
+        "source": [
+          1.0,
+          -1.0,
+          0.0
+        ],
+        "completion_slope": -0.0,
+        "terminal_bits_slope": 0.0,
+        "area_slope": 0.0,
+        "calibrated_area_slope": 0.0,
+        "price_gram_slope": [
+          0.0,
+          -9.476229890559296,
+          -9.476229890559296
+        ]
+      },
+      {
+        "source": [
+          0.55,
+          -0.25,
+          0.92
+        ],
+        "completion_slope": -1.4741396715090003,
+        "terminal_bits_slope": 1.0633669968340698,
+        "area_slope": -3.337373362932716,
+        "calibrated_area_slope": -1.4741396733972514,
+        "price_gram_slope": [
+          -2.8428689636594835,
+          -5.2119264334349324,
+          -13.930057931110793
+        ]
+      }
+    ],
+    "anisotropic_reference": [
+      0.17,
+      0.24,
+      0.33
+    ],
+    "anisotropic_source_specific_ratios": [
+      0.3595928934619137,
+      0.456938165102619,
+      0.5432991547678062
+    ],
+    "actual_block_pairing": [
+      {
+        "copies": 16,
+        "destination_bits_per_snapshot": 0.8404862710112359,
+        "double_yield_slope_nats_one_arm": 1.1300528202316777,
+        "target_slope": 1.208311205924534
+      },
+      {
+        "copies": 32,
+        "destination_bits_per_snapshot": 0.974020448765852,
+        "double_yield_slope_nats_one_arm": 1.1461320079640267,
+        "target_slope": 1.208311205924534
+      },
+      {
+        "copies": 64,
+        "destination_bits_per_snapshot": 1.0630689603208294,
+        "double_yield_slope_nats_one_arm": 1.1830841267041188,
+        "target_slope": 1.208311205924534
+      },
+      {
+        "copies": 128,
+        "destination_bits_per_snapshot": 1.1085267130769996,
+        "double_yield_slope_nats_one_arm": 1.2009920772292513,
+        "target_slope": 1.208311205924534
+      },
+      {
+        "copies": 256,
+        "destination_bits_per_snapshot": 1.1352243805220872,
+        "double_yield_slope_nats_one_arm": 1.2004037750835108,
+        "target_slope": 1.208311205924534
+      },
+      {
+        "copies": 512,
+        "destination_bits_per_snapshot": 1.149465543701371,
+        "double_yield_slope_nats_one_arm": 1.1994562236865858,
+        "target_slope": 1.208311205924534
+      }
+    ]
+  }
+}
