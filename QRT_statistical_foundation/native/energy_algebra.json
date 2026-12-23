@@ -1,0 +1,698 @@
+[
+  {
+    "L": 12,
+    "source": "scalar",
+    "center": [
+      6,
+      6,
+      6
+    ],
+    "R": 2.52,
+    "stations": 15,
+    "ball_K_clips": [
+      -3.945882193014026,
+      -3.945882193014026,
+      -3.945882193014026
+    ],
+    "regional_completion": 3.945882193014026,
+    "independent_ball_stress_integral": 0.7939362593238141,
+    "regional_particle_slope": 0.0,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 3.6741172290019444,
+    "restricted_energy_f_sum": 0.8435354140952438,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.45076513492701553,
+    "restricted_stress": 0.18227871064850687,
+    "minimum_P": 0.000822684479455958,
+    "max_P": 0.9991773155205442
+  },
+  {
+    "L": 12,
+    "source": "scalar",
+    "center": [
+      7.5,
+      6.0,
+      6.0
+    ],
+    "R": 2.52,
+    "stations": 19,
+    "ball_K_clips": [
+      -4.215927029234582,
+      -4.215927029234582,
+      -4.215927029234582
+    ],
+    "regional_completion": 4.215927029234582,
+    "independent_ball_stress_integral": 0.7092262560606118,
+    "regional_particle_slope": 0.0,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 3.6741172290019444,
+    "restricted_energy_f_sum": 0.8435354140952438,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.47550666430831706,
+    "restricted_stress": 0.1628302599794343,
+    "minimum_P": 0.0006453451455225933,
+    "max_P": 0.9993546548544772
+  },
+  {
+    "L": 12,
+    "source": "scalar",
+    "center": [
+      6.0,
+      7.5,
+      6.0
+    ],
+    "R": 2.52,
+    "stations": 19,
+    "ball_K_clips": [
+      -4.2159270292345825,
+      -4.2159270292345825,
+      -4.2159270292345825
+    ],
+    "regional_completion": 4.2159270292345825,
+    "independent_ball_stress_integral": 0.7092262560606091,
+    "regional_particle_slope": -4.440892098500626e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 3.6741172290019444,
+    "restricted_energy_f_sum": 0.8435354140952438,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.4755066643083181,
+    "restricted_stress": 0.16283025997943423,
+    "minimum_P": 0.000645345145522698,
+    "max_P": 0.9993546548544769
+  },
+  {
+    "L": 12,
+    "source": "scalar",
+    "center": [
+      6,
+      6,
+      6
+    ],
+    "R": 3.5999999999999996,
+    "stations": 59,
+    "ball_K_clips": [
+      -6.138725652831207,
+      -6.138725652831207,
+      -6.138725652831207
+    ],
+    "regional_completion": 6.138725652831207,
+    "independent_ball_stress_integral": 2.876748727457024,
+    "regional_particle_slope": -2.220446049250313e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 3.6741172290019444,
+    "restricted_energy_f_sum": 0.8435354140952438,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.3638231135893977,
+    "restricted_stress": 0.6604686997759768,
+    "minimum_P": 3.4947549003653133e-06,
+    "max_P": 0.9999965052451003
+  },
+  {
+    "L": 12,
+    "source": "directional",
+    "center": [
+      6,
+      6,
+      6
+    ],
+    "R": 2.52,
+    "stations": 15,
+    "ball_K_clips": [
+      -1.708702623837155e-16,
+      -1.708702623837155e-16,
+      -1.708702623837155e-16
+    ],
+    "regional_completion": 1.708702623837155e-16,
+    "independent_ball_stress_integral": 1.307950686753237e-16,
+    "regional_particle_slope": -1.734723475976807e-18,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.4494114860012965,
+    "restricted_energy_f_sum": 0.5623569427301623,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -2.0513105103425744e-16,
+    "restricted_stress": -1.4986934952380838e-17,
+    "minimum_P": 0.000822684479455958,
+    "max_P": 0.9991773155205442
+  },
+  {
+    "L": 12,
+    "source": "directional",
+    "center": [
+      7.5,
+      6.0,
+      6.0
+    ],
+    "R": 2.52,
+    "stations": 19,
+    "ball_K_clips": [
+      0.5112105922311032,
+      0.5112105922311032,
+      0.5112105922311032
+    ],
+    "regional_completion": -0.5112105922311032,
+    "independent_ball_stress_integral": -0.07721272558209293,
+    "regional_particle_slope": -1.3877787807814457e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.4494114860012965,
+    "restricted_energy_f_sum": 0.5623569427301623,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": 0.07117619833610891,
+    "restricted_stress": -0.01772716121662934,
+    "minimum_P": 0.0006453451455225933,
+    "max_P": 0.9993546548544772
+  },
+  {
+    "L": 12,
+    "source": "directional",
+    "center": [
+      6.0,
+      7.5,
+      6.0
+    ],
+    "R": 2.52,
+    "stations": 19,
+    "ball_K_clips": [
+      -0.5112105922311023,
+      -0.5112105922311023,
+      -0.5112105922311023
+    ],
+    "regional_completion": 0.5112105922311023,
+    "independent_ball_stress_integral": 0.07721272558209301,
+    "regional_particle_slope": 5.551115123125783e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.4494114860012965,
+    "restricted_energy_f_sum": 0.5623569427301623,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.07117619833610894,
+    "restricted_stress": 0.017727161216629324,
+    "minimum_P": 0.000645345145522698,
+    "max_P": 0.9993546548544769
+  },
+  {
+    "L": 12,
+    "source": "directional",
+    "center": [
+      6,
+      6,
+      6
+    ],
+    "R": 3.5999999999999996,
+    "stations": 59,
+    "ball_K_clips": [
+      2.4667767828390197e-15,
+      2.4667767828390197e-15,
+      2.4667767828390197e-15
+    ],
+    "regional_completion": -2.4667767828390197e-15,
+    "independent_ball_stress_integral": 5.231802747012948e-16,
+    "regional_particle_slope": -5.551115123125783e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.4494114860012965,
+    "restricted_energy_f_sum": 0.5623569427301623,
+    "projector_stationarity_norm": 7.6449898088560975e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -6.591949208711867e-17,
+    "restricted_stress": -1.3624486320346218e-17,
+    "minimum_P": 3.4947549003653133e-06,
+    "max_P": 0.9999965052451003
+  },
+  {
+    "L": 16,
+    "source": "scalar",
+    "center": [
+      8,
+      8,
+      8
+    ],
+    "R": 3.36,
+    "stations": 51,
+    "ball_K_clips": [
+      -5.4593042833995415,
+      -5.4593042833995415,
+      -5.4593042833995415
+    ],
+    "regional_completion": 5.4593042833995415,
+    "independent_ball_stress_integral": 0.8255152295621541,
+    "regional_particle_slope": -2.220446049250313e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.828745204955557,
+    "restricted_energy_f_sum": 0.5710914194765954,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.25562553462308835,
+    "restricted_stress": 0.16666211697833117,
+    "minimum_P": 0.00018471325105564562,
+    "max_P": 0.9998152867489446
+  },
+  {
+    "L": 16,
+    "source": "scalar",
+    "center": [
+      10.0,
+      8.0,
+      8.0
+    ],
+    "R": 3.36,
+    "stations": 51,
+    "ball_K_clips": [
+      -4.926306548717228,
+      -4.926306548717228,
+      -4.926306548717228
+    ],
+    "regional_completion": 4.926306548717228,
+    "independent_ball_stress_integral": 0.7449192919734876,
+    "regional_particle_slope": 0.0,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.828745204955557,
+    "restricted_energy_f_sum": 0.5710914194765954,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.23066853940753293,
+    "restricted_stress": 0.15039071567964862,
+    "minimum_P": 0.00018471325105564562,
+    "max_P": 0.9998152867489446
+  },
+  {
+    "L": 16,
+    "source": "scalar",
+    "center": [
+      8.0,
+      10.0,
+      8.0
+    ],
+    "R": 3.36,
+    "stations": 51,
+    "ball_K_clips": [
+      -4.92630654871723,
+      -4.92630654871723,
+      -4.92630654871723
+    ],
+    "regional_completion": 4.92630654871723,
+    "independent_ball_stress_integral": 0.7449192919734879,
+    "regional_particle_slope": -1.1102230246251565e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.828745204955557,
+    "restricted_energy_f_sum": 0.5710914194765954,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.2306685394075329,
+    "restricted_stress": 0.1503907156796487,
+    "minimum_P": 0.00018471325105564562,
+    "max_P": 0.9998152867489446
+  },
+  {
+    "L": 16,
+    "source": "scalar",
+    "center": [
+      8,
+      8,
+      8
+    ],
+    "R": 4.8,
+    "stations": 113,
+    "ball_K_clips": [
+      -6.732838389630153,
+      -6.732838389630153,
+      -6.732838389630153
+    ],
+    "regional_completion": 6.732838389630153,
+    "independent_ball_stress_integral": 2.9697224037612266,
+    "regional_particle_slope": -4.440892098500626e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.828745204955557,
+    "restricted_energy_f_sum": 0.5710914194765954,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.10085947148346489,
+    "restricted_stress": 0.59955310928829,
+    "minimum_P": 2.56580937012771e-07,
+    "max_P": 0.9999997434190627
+  },
+  {
+    "L": 16,
+    "source": "directional",
+    "center": [
+      8,
+      8,
+      8
+    ],
+    "R": 3.36,
+    "stations": 51,
+    "ball_K_clips": [
+      -1.5612511283791264e-16,
+      -1.5612511283791264e-16,
+      -1.5612511283791264e-16
+    ],
+    "regional_completion": 1.5612511283791264e-16,
+    "independent_ball_stress_integral": 3.487868498008632e-16,
+    "regional_particle_slope": -2.7755575615628914e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.885830136637042,
+    "restricted_energy_f_sum": 0.3807276129843974,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": 4.614364446098307e-16,
+    "restricted_stress": 1.722645989128775e-16,
+    "minimum_P": 0.00018471325105564562,
+    "max_P": 0.9998152867489446
+  },
+  {
+    "L": 16,
+    "source": "directional",
+    "center": [
+      10.0,
+      8.0,
+      8.0
+    ],
+    "R": 3.36,
+    "stations": 51,
+    "ball_K_clips": [
+      0.5329977346823203,
+      0.5329977346823203,
+      0.5329977346823203
+    ],
+    "regional_completion": -0.5329977346823203,
+    "independent_ball_stress_integral": -0.08059593758866124,
+    "regional_particle_slope": -3.469446951953614e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.885830136637042,
+    "restricted_energy_f_sum": 0.3807276129843974,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": 0.02495699521555575,
+    "restricted_stress": -0.01627140129868242,
+    "minimum_P": 0.00018471325105564562,
+    "max_P": 0.9998152867489446
+  },
+  {
+    "L": 16,
+    "source": "directional",
+    "center": [
+      8.0,
+      10.0,
+      8.0
+    ],
+    "R": 3.36,
+    "stations": 51,
+    "ball_K_clips": [
+      -0.5329977346823209,
+      -0.5329977346823209,
+      -0.5329977346823209
+    ],
+    "regional_completion": 0.5329977346823209,
+    "independent_ball_stress_integral": 0.0805959375886614,
+    "regional_particle_slope": -6.591949208711867e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.885830136637042,
+    "restricted_energy_f_sum": 0.3807276129843974,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.024956995215554854,
+    "restricted_stress": 0.01627140129868267,
+    "minimum_P": 0.00018471325105564562,
+    "max_P": 0.9998152867489446
+  },
+  {
+    "L": 16,
+    "source": "directional",
+    "center": [
+      8,
+      8,
+      8
+    ],
+    "R": 4.8,
+    "stations": 113,
+    "ball_K_clips": [
+      1.4849232954361469e-15,
+      1.4849232954361469e-15,
+      1.4849232954361469e-15
+    ],
+    "regional_completion": -1.4849232954361469e-15,
+    "independent_ball_stress_integral": 1.3951473992034527e-15,
+    "regional_particle_slope": 6.938893903907228e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.885830136637042,
+    "restricted_energy_f_sum": 0.3807276129843974,
+    "projector_stationarity_norm": 8.769336192992764e-16,
+    "restricted_modes": 128,
+    "restricted_modular": 1.1171619185290638e-15,
+    "restricted_stress": 6.035647439913374e-16,
+    "minimum_P": 2.56580937012771e-07,
+    "max_P": 0.9999997434190627
+  },
+  {
+    "L": 20,
+    "source": "scalar",
+    "center": [
+      10,
+      10,
+      10
+    ],
+    "R": 4.2,
+    "stations": 65,
+    "ball_K_clips": [
+      -4.273797479839123,
+      -4.273797479839123,
+      -4.273797479839123
+    ],
+    "regional_completion": 4.273797479839123,
+    "independent_ball_stress_integral": 0.8314149216080923,
+    "regional_particle_slope": 5.551115123125783e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.288351080388674,
+    "restricted_energy_f_sum": 0.43255893848478966,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.08196690418218397,
+    "restricted_stress": 0.1571594319653637,
+    "minimum_P": 2.376272857090215e-06,
+    "max_P": 0.9999976237271432
+  },
+  {
+    "L": 20,
+    "source": "scalar",
+    "center": [
+      12.5,
+      10.0,
+      10.0
+    ],
+    "R": 4.2,
+    "stations": 76,
+    "ball_K_clips": [
+      -4.264025086197012,
+      -4.264025086197012,
+      -4.264025086197012
+    ],
+    "regional_completion": 4.264025086197012,
+    "independent_ball_stress_integral": 0.7459001786484492,
+    "regional_particle_slope": -1.1102230246251565e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.288351080388674,
+    "restricted_energy_f_sum": 0.43255893848478966,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.07596233307177437,
+    "restricted_stress": 0.1409948815358285,
+    "minimum_P": 2.260560256743129e-06,
+    "max_P": 0.9999977394397432
+  },
+  {
+    "L": 20,
+    "source": "scalar",
+    "center": [
+      10.0,
+      12.5,
+      10.0
+    ],
+    "R": 4.2,
+    "stations": 76,
+    "ball_K_clips": [
+      -4.264025086197023,
+      -4.264025086197023,
+      -4.264025086197023
+    ],
+    "regional_completion": 4.264025086197023,
+    "independent_ball_stress_integral": 0.7459001786484485,
+    "regional_particle_slope": -1.6653345369377348e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.288351080388674,
+    "restricted_energy_f_sum": 0.43255893848478966,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.07596233307177579,
+    "restricted_stress": 0.14099488153582848,
+    "minimum_P": 2.260560256842908e-06,
+    "max_P": 0.9999977394397435
+  },
+  {
+    "L": 20,
+    "source": "scalar",
+    "center": [
+      10,
+      10,
+      10
+    ],
+    "R": 6.0,
+    "stations": 229,
+    "ball_K_clips": [
+      -7.133368897009663,
+      -7.133368897009663,
+      -7.133368897009663
+    ],
+    "regional_completion": 7.133368897009663,
+    "independent_ball_stress_integral": 3.0069834662629926,
+    "regional_particle_slope": 2.220446049250313e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 2.288351080388674,
+    "restricted_energy_f_sum": 0.43255893848478966,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": 0.12042604596150977,
+    "restricted_stress": 0.5683994852691535,
+    "minimum_P": 4.485108566428533e-09,
+    "max_P": 0.9999999955148925
+  },
+  {
+    "L": 20,
+    "source": "directional",
+    "center": [
+      10,
+      10,
+      10
+    ],
+    "R": 4.2,
+    "stations": 65,
+    "ball_K_clips": [
+      5.366800753803247e-16,
+      5.366800753803247e-16,
+      5.366800753803247e-16
+    ],
+    "regional_completion": -5.366800753803247e-16,
+    "independent_ball_stress_integral": 6.975736996017264e-16,
+    "regional_particle_slope": -8.673617379884035e-18,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.5255673869257835,
+    "restricted_energy_f_sum": 0.2883726256565262,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -4.631711680858075e-16,
+    "restricted_stress": 2.4524075376623192e-17,
+    "minimum_P": 2.376272857090215e-06,
+    "max_P": 0.9999976237271432
+  },
+  {
+    "L": 20,
+    "source": "directional",
+    "center": [
+      12.5,
+      10.0,
+      10.0
+    ],
+    "R": 4.2,
+    "stations": 76,
+    "ball_K_clips": [
+      0.6008339883002124,
+      0.6008339883002124,
+      0.6008339883002124
+    ],
+    "regional_completion": -0.6008339883002124,
+    "independent_ball_stress_integral": -0.08003548720245084,
+    "regional_particle_slope": -3.122502256758253e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.5255673869257835,
+    "restricted_energy_f_sum": 0.2883726256565262,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": 0.021918204637187313,
+    "restricted_stress": -0.015128826027658603,
+    "minimum_P": 2.260560256743129e-06,
+    "max_P": 0.9999977394397432
+  },
+  {
+    "L": 20,
+    "source": "directional",
+    "center": [
+      10.0,
+      12.5,
+      10.0
+    ],
+    "R": 4.2,
+    "stations": 76,
+    "ball_K_clips": [
+      -0.6008339883002138,
+      -0.6008339883002138,
+      -0.6008339883002138
+    ],
+    "regional_completion": 0.6008339883002138,
+    "independent_ball_stress_integral": 0.0800354872024518,
+    "regional_particle_slope": 4.163336342344337e-17,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.5255673869257835,
+    "restricted_energy_f_sum": 0.2883726256565262,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -0.02191820463718855,
+    "restricted_stress": 0.015128826027658703,
+    "minimum_P": 2.260560256842908e-06,
+    "max_P": 0.9999977394397435
+  },
+  {
+    "L": 20,
+    "source": "directional",
+    "center": [
+      10,
+      10,
+      10
+    ],
+    "R": 6.0,
+    "stations": 229,
+    "ball_K_clips": [
+      3.707104068162437e-15,
+      3.707104068162437e-15,
+      3.707104068162437e-15
+    ],
+    "regional_completion": -3.707104068162437e-15,
+    "independent_ball_stress_integral": 4.185442197610358e-15,
+    "regional_particle_slope": -1.5959455978986625e-16,
+    "rod_area_slope": 0.0,
+    "Cspec_slope": 0.0,
+    "native_energy_f_sum": 1.5255673869257835,
+    "restricted_energy_f_sum": 0.2883726256565262,
+    "projector_stationarity_norm": 5.929318607716317e-16,
+    "restricted_modes": 128,
+    "restricted_modular": -6.865168156178214e-15,
+    "restricted_stress": -2.3502238902597226e-17,
+    "minimum_P": 4.485108566428533e-09,
+    "max_P": 0.9999999955148925
+  }
+]

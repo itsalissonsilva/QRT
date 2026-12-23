@@ -1,0 +1,984 @@
+{
+  "alpha": 16,
+  "J0": 1.2461057907957522,
+  "one_end_entropy": 2.4547129497460745,
+  "flat_entropy_log_gain_derivative": 161.7384504617885,
+  "flat_slab_calibration": [
+    {
+      "pulse": 0.002,
+      "readouts": [
+        {
+          "rotor_conditional": -4.913363852342911,
+          "proper_area": 0.643990732971659,
+          "gain": 1.2461209314430446,
+          "separation_for_unit_volume": 1.9349982346685173
+        },
+        {
+          "rotor_conditional": -4.905488199696728,
+          "proper_area": 0.6440220921361973,
+          "gain": 1.2460905925870431,
+          "separation_for_unit_volume": 1.93485690600117
+        }
+      ],
+      "eta_in_units_of_c0": 251.1435735654176
+    },
+    {
+      "pulse": 0.001,
+      "readouts": [
+        {
+          "rotor_conditional": -4.911394844351131,
+          "proper_area": 0.6439985502503699,
+          "gain": 1.2461133683016474,
+          "separation_for_unit_volume": 1.9349630023502242
+        },
+        {
+          "rotor_conditional": -4.907457017896933,
+          "proper_area": 0.6440142298050843,
+          "gain": 1.2460981988995132,
+          "separation_for_unit_volume": 1.9348923381346002
+        }
+      ],
+      "eta_in_units_of_c0": 251.14402327940772
+    }
+  ],
+  "flat_eta_in_units_of_c0": 251.1441731840711,
+  "sign_conventions": "Conditional exterior entropy of pure paired rotors; orientation-averaged flat slab gain calibration.",
+  "analytic_shear_to_flat_ratio": -1.255059017491383,
+  "rows": [
+    {
+      "source": "radial",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": -6.474258304612747,
+        "transport_area": 8.018115340232619e-16,
+        "area": -6.474258304612746,
+        "volume_slope": -2.9488196983237673e-15,
+        "analytic_area": -6.474258304597223
+      },
+      "completion_intrinsic": -70671.34871998642,
+      "completion_from_transport": -2.6583354985687036e-13,
+      "rotor_completion": -70671.34871998642,
+      "predicted_completion": -70406.6636694525,
+      "curvature_price": 1.0304102120328724,
+      "defect": -264.68505053392437,
+      "measured_ratio": 1.0037593749900802,
+      "cut_gain_by_port": [
+        109.23708697314817,
+        109.23708697314817,
+        109.23708697314817,
+        109.23708697314817
+      ],
+      "change_of_seams_by_port": [
+        2.707379185460048e-14,
+        2.707379185460048e-14,
+        2.707379185460048e-14,
+        2.707379185460048e-14
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": -6.474258304612747,
+        "transport_area": 8.018115340232619e-16,
+        "area": -6.474258304612746,
+        "volume_slope": -2.9488196983237673e-15,
+        "analytic_area": -6.474258304597223
+      },
+      "completion_intrinsic": -281890.8446794025,
+      "completion_from_transport": -1.0278736806269052e-12,
+      "rotor_completion": -281890.8446794025,
+      "predicted_completion": -281626.65467781,
+      "curvature_price": 1.0304102120328724,
+      "defect": -264.1900015925057,
+      "measured_ratio": 1.0009380859276078,
+      "cut_gain_by_port": [
+        435.7202073387005,
+        435.7202073387005,
+        435.7202073387005,
+        435.7202073387005
+      ],
+      "change_of_seams_by_port": [
+        1.0468369435347142e-13,
+        1.0468369435347144e-13,
+        1.0468369435347144e-13,
+        1.0468369435347142e-13
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": -6.474258304612747,
+        "transport_area": 8.018115340232619e-16,
+        "area": -6.474258304612746,
+        "volume_slope": -2.9488196983237673e-15,
+        "analytic_area": -6.474258304597223
+      },
+      "completion_intrinsic": -1126770.6849427698,
+      "completion_from_transport": -4.453578645990958e-12,
+      "rotor_completion": -1126770.6849427698,
+      "predicted_completion": -1126506.61871124,
+      "curvature_price": 1.0304102120328724,
+      "defect": -264.0662315299269,
+      "measured_ratio": 1.0002344116112092,
+      "cut_gain_by_port": [
+        1741.6555582881865,
+        1741.6555582881865,
+        1741.6555582881865,
+        1741.6555582881865
+      ],
+      "change_of_seams_by_port": [
+        4.535742811039936e-13,
+        4.535742811039937e-13,
+        4.535742811039937e-13,
+        4.535742811039936e-13
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": -8.578392254957016,
+        "transport_area": 2.1041339489940976,
+        "area": -6.474258305962919,
+        "volume_slope": -3.4426806415283447e-15,
+        "analytic_area": -6.474258304597223
+      },
+      "completion_intrinsic": -93496.30899810146,
+      "completion_from_transport": -694.5676588698014,
+      "rotor_completion": -94190.87665697126,
+      "predicted_completion": -70406.66368413543,
+      "curvature_price": 1.0304102122477592,
+      "defect": -23784.212972835827,
+      "measured_ratio": 1.3378119588159816,
+      "cut_gain_by_port": [
+        144.51775185670897,
+        144.51775185670897,
+        144.51775185670897,
+        144.51775185670897
+      ],
+      "change_of_seams_by_port": [
+        70.73817520513447,
+        70.73817520513451,
+        70.73817520513452,
+        70.73817520513452
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": -8.578392254957016,
+        "transport_area": 2.1041339489940976,
+        "area": -6.474258305962919,
+        "volume_slope": -3.4426806415283447e-15,
+        "analytic_area": -6.474258304597223
+      },
+      "completion_intrinsic": -373362.30203455535,
+      "completion_from_transport": -2778.2706354792062,
+      "rotor_completion": -376140.57267003454,
+      "predicted_completion": -281626.65473654174,
+      "curvature_price": 1.0304102122477592,
+      "defect": -94513.9179334928,
+      "measured_ratio": 1.3356000447539649,
+      "cut_gain_by_port": [
+        577.1081350299631,
+        577.1081350299631,
+        577.1081350299631,
+        577.1081350299631
+      ],
+      "change_of_seams_by_port": [
+        282.9527008205381,
+        282.95270082053804,
+        282.9527008205379,
+        282.9527008205381
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": -8.578392254957016,
+        "transport_area": 2.1041339489940976,
+        "area": -6.474258305962919,
+        "volume_slope": -3.4426806415283447e-15,
+        "analytic_area": -6.474258304597223
+      },
+      "completion_intrinsic": -1492828.130606073,
+      "completion_from_transport": -11113.082541916825,
+      "rotor_completion": -1503941.2131479897,
+      "predicted_completion": -1126506.618946167,
+      "curvature_price": 1.0304102122477592,
+      "defect": -377434.59420182277,
+      "measured_ratio": 1.3350487141876788,
+      "cut_gain_by_port": [
+        2307.4725372102553,
+        2307.4725372102553,
+        2307.4725372102553,
+        2307.4725372102553
+      ],
+      "change_of_seams_by_port": [
+        1131.810803282152,
+        1131.8108032821524,
+        1131.8108032821524,
+        1131.8108032821526
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.3,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": -29.81557806445708,
+        "transport_area": 11.324448913486231,
+        "area": -18.49112915097085,
+        "volume_slope": -1.3770722566113379e-14,
+        "analytic_area": -18.491129143760134
+      },
+      "completion_intrinsic": -324504.97291177145,
+      "completion_from_transport": -3738.1631400372708,
+      "rotor_completion": -328243.1360518087,
+      "predicted_completion": -201088.4721842567,
+      "curvature_price": 2.9429546077276525,
+      "defect": -127154.66386755201,
+      "measured_ratio": 1.6323319406944452,
+      "cut_gain_by_port": [
+        501.58909644747297,
+        501.58909644747297,
+        501.58909644747297,
+        501.58909644747297
+      ],
+      "change_of_seams_by_port": [
+        380.7128589540339,
+        380.7128589540339,
+        380.7128589540339,
+        380.7128589540339
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.3,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": -29.81557806445708,
+        "transport_area": 11.324448913486231,
+        "area": -18.49112915097085,
+        "volume_slope": -1.3770722566113379e-14,
+        "analytic_area": -18.491129143760134
+      },
+      "completion_intrinsic": -1297225.3414465429,
+      "completion_from_transport": -14952.652560149083,
+      "rotor_completion": -1312177.994006692,
+      "predicted_completion": -804353.8887370268,
+      "curvature_price": 2.9429546077276525,
+      "defect": -507824.10526966513,
+      "measured_ratio": 1.6313441289716841,
+      "cut_gain_by_port": [
+        2005.1282452360003,
+        2005.1282452360003,
+        2005.1282452360003,
+        2005.1282452360003
+      ],
+      "change_of_seams_by_port": [
+        1522.8514358161356,
+        1522.8514358161358,
+        1522.8514358161358,
+        1522.8514358161356
+      ]
+    },
+    {
+      "source": "radial",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.3,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": -29.81557806445708,
+        "transport_area": 11.324448913486231,
+        "area": -18.49112915097085,
+        "volume_slope": -1.3770722566113379e-14,
+        "analytic_area": -18.491129143760134
+      },
+      "completion_intrinsic": -5188108.672011335,
+      "completion_from_transport": -59810.61024059633,
+      "rotor_completion": -5247919.282251932,
+      "predicted_completion": -3217415.5549481073,
+      "curvature_price": 2.9429546077276525,
+      "defect": -2030503.7273038244,
+      "measured_ratio": 1.631097753033824,
+      "cut_gain_by_port": [
+        8019.287709877392,
+        8019.287709877392,
+        8019.287709877392,
+        8019.287709877392
+      ],
+      "change_of_seams_by_port": [
+        6091.405743264542,
+        6091.405743264542,
+        6091.405743264542,
+        6091.405743264542
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": 1.079043050794108,
+        "transport_area": 5.730884325390145e-16,
+        "area": 1.0790430507941087,
+        "volume_slope": 2.2995175721519005e-16,
+        "analytic_area": 1.0790430507662039
+      },
+      "completion_intrinsic": -14887.800728925913,
+      "completion_from_transport": -57.8884298635285,
+      "rotor_completion": -14945.689158789442,
+      "predicted_completion": 11734.443945184074,
+      "curvature_price": -0.1717350353428415,
+      "defect": -26680.133103973516,
+      "measured_ratio": -1.2736597685076756,
+      "cut_gain_by_port": [
+        23.012154324495693,
+        23.012154324495693,
+        23.012154324495693,
+        23.012154324495693
+      ],
+      "change_of_seams_by_port": [
+        5.895641470983065,
+        5.895641470983065,
+        5.895641470983065,
+        5.895641470983065
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": 1.079043050794108,
+        "transport_area": 5.730884325390145e-16,
+        "area": 1.0790430507941087,
+        "volume_slope": 2.2995175721519005e-16,
+        "analytic_area": 1.0790430507662039
+      },
+      "completion_intrinsic": -58892.1717914214,
+      "completion_from_transport": -235.97685765032216,
+      "rotor_completion": -59128.14864907172,
+      "predicted_completion": 46937.775780736294,
+      "curvature_price": -0.1717350353428415,
+      "defect": -106065.92442980802,
+      "measured_ratio": -1.2597134752460613,
+      "cut_gain_by_port": [
+        91.02994931519851,
+        91.02994931519851,
+        91.02994931519851,
+        91.02994931519851
+      ],
+      "change_of_seams_by_port": [
+        24.033039960408864,
+        24.03303996040887,
+        24.03303996040887,
+        24.033039960408864
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": 1.079043050794108,
+        "transport_area": 5.730884325390145e-16,
+        "area": 1.0790430507941087,
+        "volume_slope": 2.2995175721519005e-16,
+        "analytic_area": 1.0790430507662039
+      },
+      "completion_intrinsic": -234908.88253069433,
+      "completion_from_transport": -948.3524827410607,
+      "rotor_completion": -235857.2350134354,
+      "predicted_completion": 187751.10312294518,
+      "curvature_price": -0.1717350353428415,
+      "defect": -423608.33813638054,
+      "measured_ratio": -1.2562228987756672,
+      "cut_gain_by_port": [
+        363.099933658312,
+        363.099933658312,
+        363.099933658312,
+        363.099933658312
+      ],
+      "change_of_seams_by_port": [
+        96.58486574154854,
+        96.58486574154855,
+        96.58486574154855,
+        96.58486574154854
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": 1.0790430508411704,
+        "transport_area": 5.917471134245906e-16,
+        "area": 1.079043050841171,
+        "volume_slope": 2.3743855369081707e-16,
+        "analytic_area": 1.0790430507662039
+      },
+      "completion_intrinsic": -14887.800728925913,
+      "completion_from_transport": -57.8884298635285,
+      "rotor_completion": -14945.689158789442,
+      "predicted_completion": 11734.443945695872,
+      "curvature_price": -0.17173503535033172,
+      "defect": -26680.133104485314,
+      "measured_ratio": -1.273659768452125,
+      "cut_gain_by_port": [
+        6.728770532083011,
+        39.295538116908375,
+        6.728770532083011,
+        39.295538116908375
+      ],
+      "change_of_seams_by_port": [
+        16.696816684997835,
+        -4.905533743031699,
+        16.696816684997824,
+        -4.9055337430316985
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": 1.0790430508411704,
+        "transport_area": 5.917471134245906e-16,
+        "area": 1.079043050841171,
+        "volume_slope": 2.3743855369081707e-16,
+        "analytic_area": 1.0790430507662039
+      },
+      "completion_intrinsic": -58892.1717914214,
+      "completion_from_transport": -235.97685765032213,
+      "rotor_completion": -59128.14864907172,
+      "predicted_completion": 46937.77578278349,
+      "curvature_price": -0.17173503535033172,
+      "defect": -106065.92443185521,
+      "measured_ratio": -1.2597134751911188,
+      "cut_gain_by_port": [
+        25.773982688461967,
+        156.28591594193506,
+        25.773982688461967,
+        156.28591594193506
+      ],
+      "change_of_seams_by_port": [
+        67.48260373063955,
+        -19.41652380982181,
+        67.48260373063954,
+        -19.416523809821808
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": 1.0790430508411704,
+        "transport_area": 5.917471134245906e-16,
+        "area": 1.079043050841171,
+        "volume_slope": 2.3743855369081707e-16,
+        "analytic_area": 1.0790430507662039
+      },
+      "completion_intrinsic": -234908.88253069442,
+      "completion_from_transport": -948.352482741061,
+      "rotor_completion": -235857.23501343548,
+      "predicted_completion": 187751.10313113395,
+      "curvature_price": -0.17173503535033172,
+      "defect": -423608.3381445694,
+      "measured_ratio": -1.2562228987208774,
+      "cut_gain_by_port": [
+        101.95363569428011,
+        624.2462316223441,
+        101.95363569428011,
+        624.2462316223441
+      ],
+      "change_of_seams_by_port": [
+        270.6279837366429,
+        -77.45825225354577,
+        270.6279837366429,
+        -77.45825225354577
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0.4,
+        0.1,
+        0.22
+      ],
+      "radius": 1.3,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": 3.0818548578703417,
+        "transport_area": 2.04042853329539e-15,
+        "area": 3.081854857870344,
+        "volume_slope": 1.0643386431861886e-15,
+        "analytic_area": 3.0818548572933553
+      },
+      "completion_intrinsic": -42264.991854874075,
+      "completion_from_transport": -167.05131358256588,
+      "rotor_completion": -42432.04316845664,
+      "predicted_completion": 33514.7453572482,
+      "curvature_price": -0.4904924345218358,
+      "defect": -75946.78852570485,
+      "measured_ratio": -1.26607088062747,
+      "cut_gain_by_port": [
+        105.73160795499993,
+        24.92684627836554,
+        105.73160795499993,
+        24.92684627836554
+      ],
+      "change_of_seams_by_port": [
+        -9.841788712795095,
+        43.86843806090857,
+        -9.841788712795099,
+        43.86843806090856
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0.4,
+        0.1,
+        0.22
+      ],
+      "radius": 1.3,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": 3.0818548578703417,
+        "transport_area": 2.04042853329539e-15,
+        "area": 3.081854857870344,
+        "volume_slope": 1.0643386431861886e-15,
+        "analytic_area": 3.0818548572933553
+      },
+      "completion_intrinsic": -167945.49318960676,
+      "completion_from_transport": -675.7005187099344,
+      "rotor_completion": -168621.19370831668,
+      "predicted_completion": 134058.9814289928,
+      "curvature_price": -0.4904924345218358,
+      "defect": -302680.1751373095,
+      "measured_ratio": -1.257813478149023,
+      "cut_gain_by_port": [
+        421.3833490960311,
+        97.8051701153753,
+        421.3833490960311,
+        97.8051701153753
+      ],
+      "change_of_seams_by_port": [
+        -38.962932658491745,
+        176.59623898455962,
+        -38.96293265849175,
+        176.59623898455965
+      ]
+    },
+    {
+      "source": "shear",
+      "center": [
+        0.4,
+        0.1,
+        0.22
+      ],
+      "radius": 1.3,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": 3.0818548578703417,
+        "transport_area": 2.04042853329539e-15,
+        "area": 3.081854857870344,
+        "volume_slope": 1.0643386431861886e-15,
+        "analytic_area": 3.0818548572933553
+      },
+      "completion_intrinsic": -670666.7250178314,
+      "completion_from_transport": -2710.319253162974,
+      "rotor_completion": -673377.0442709944,
+      "predicted_completion": 536235.9257159712,
+      "curvature_price": -0.4904924345218358,
+      "defect": -1209612.9699869654,
+      "measured_ratio": -1.2557477259135803,
+      "cut_gain_by_port": [
+        1683.989118040464,
+        389.31726984371994,
+        1683.989118040464,
+        389.31726984371994
+      ],
+      "change_of_seams_by_port": [
+        -155.44527661784178,
+        707.5096745026005,
+        -155.44527661784178,
+        707.5096745026005
+      ]
+    },
+    {
+      "source": "reversed",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": -1.0790430508411704,
+        "transport_area": -5.917471134245906e-16,
+        "area": -1.079043050841171,
+        "volume_slope": -2.3743855369081707e-16,
+        "analytic_area": -1.0790430507662039
+      },
+      "completion_intrinsic": 14887.800728925913,
+      "completion_from_transport": 57.8884298635285,
+      "rotor_completion": 14945.689158789442,
+      "predicted_completion": -11734.443945695872,
+      "curvature_price": 0.17173503535033172,
+      "defect": 26680.133104485314,
+      "measured_ratio": -1.273659768452125,
+      "cut_gain_by_port": [
+        -6.728770532083011,
+        -39.295538116908375,
+        -6.728770532083011,
+        -39.295538116908375
+      ],
+      "change_of_seams_by_port": [
+        -16.696816684997835,
+        4.905533743031699,
+        -16.696816684997824,
+        4.9055337430316985
+      ]
+    },
+    {
+      "source": "reversed",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": -1.0790430508411704,
+        "transport_area": -5.917471134245906e-16,
+        "area": -1.079043050841171,
+        "volume_slope": -2.3743855369081707e-16,
+        "analytic_area": -1.0790430507662039
+      },
+      "completion_intrinsic": 58892.1717914214,
+      "completion_from_transport": 235.97685765032213,
+      "rotor_completion": 59128.14864907172,
+      "predicted_completion": -46937.77578278349,
+      "curvature_price": 0.17173503535033172,
+      "defect": 106065.92443185521,
+      "measured_ratio": -1.2597134751911188,
+      "cut_gain_by_port": [
+        -25.773982688461967,
+        -156.28591594193506,
+        -25.773982688461967,
+        -156.28591594193506
+      ],
+      "change_of_seams_by_port": [
+        -67.48260373063955,
+        19.41652380982181,
+        -67.48260373063954,
+        19.416523809821808
+      ]
+    },
+    {
+      "source": "reversed",
+      "center": [
+        0.2,
+        0,
+        -0.3
+      ],
+      "radius": 1.0,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": -1.0790430508411704,
+        "transport_area": -5.917471134245906e-16,
+        "area": -1.079043050841171,
+        "volume_slope": -2.3743855369081707e-16,
+        "analytic_area": -1.0790430507662039
+      },
+      "completion_intrinsic": 234908.88253069442,
+      "completion_from_transport": 948.352482741061,
+      "rotor_completion": 235857.23501343548,
+      "predicted_completion": -187751.10313113395,
+      "curvature_price": 0.17173503535033172,
+      "defect": 423608.3381445694,
+      "measured_ratio": -1.2562228987208774,
+      "cut_gain_by_port": [
+        -101.95363569428011,
+        -624.2462316223441,
+        -101.95363569428011,
+        -624.2462316223441
+      ],
+      "change_of_seams_by_port": [
+        -270.6279837366429,
+        77.45825225354577,
+        -270.6279837366429,
+        77.45825225354577
+      ]
+    },
+    {
+      "source": "flat",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.1,
+      "absolute_eta_flat": 10874.861699492205,
+      "geometry": {
+        "intrinsic_area": -16.185645764729085,
+        "transport_area": 16.185645761493053,
+        "area": -3.236031886899582e-09,
+        "volume_slope": -6.426337197519577e-15,
+        "analytic_area": 0.0
+      },
+      "completion_intrinsic": -175576.6175239619,
+      "completion_from_transport": -5342.828145152312,
+      "rotor_completion": -180919.4456691142,
+      "predicted_completion": -3.519139922517975e-05,
+      "curvature_price": 5.150304708030616e-10,
+      "defect": -180919.44563392282,
+      "measured_ratio": null,
+      "cut_gain_by_port": [
+        271.38972987354475,
+        271.38972987354475,
+        271.38972987354475,
+        271.38972987354475
+      ],
+      "change_of_seams_by_port": [
+        544.1398092702648,
+        544.1398092702648,
+        544.1398092702648,
+        544.1398092702648
+      ]
+    },
+    {
+      "source": "flat",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.05,
+      "absolute_eta_flat": 43499.44679796882,
+      "geometry": {
+        "intrinsic_area": -16.185645764729085,
+        "transport_area": 16.185645761493053,
+        "area": -3.236031886899582e-09,
+        "volume_slope": -6.426337197519577e-15,
+        "analytic_area": 0.0
+      },
+      "completion_intrinsic": -703626.5950396365,
+      "completion_from_transport": -21371.312580609247,
+      "rotor_completion": -724997.9076202457,
+      "predicted_completion": -0.000140765596900719,
+      "curvature_price": 5.150304708030616e-10,
+      "defect": -724997.9074794801,
+      "measured_ratio": null,
+      "cut_gain_by_port": [
+        1087.599443778942,
+        1087.599443778942,
+        1087.599443778942,
+        1087.599443778942
+      ],
+      "change_of_seams_by_port": [
+        2176.559237081059,
+        2176.559237081059,
+        2176.559237081059,
+        2176.559237081059
+      ]
+    },
+    {
+      "source": "flat",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 1.0,
+      "a": 0.025,
+      "absolute_eta_flat": 173997.78719187528,
+      "geometry": {
+        "intrinsic_area": -16.185645764729085,
+        "transport_area": 16.185645761493053,
+        "area": -3.236031886899582e-09,
+        "volume_slope": -6.426337197519577e-15,
+        "analytic_area": 0.0
+      },
+      "completion_intrinsic": -2815826.5051023373,
+      "completion_from_transport": -85485.25032243699,
+      "rotor_completion": -2901311.7554247743,
+      "predicted_completion": -0.000563062387602876,
+      "curvature_price": 5.150304708030616e-10,
+      "defect": -2901311.754861712,
+      "measured_ratio": null,
+      "cut_gain_by_port": [
+        4352.438299400535,
+        4352.438299400535,
+        4352.438299400535,
+        4352.438299400535
+      ],
+      "change_of_seams_by_port": [
+        8706.236948324236,
+        8706.236948324236,
+        8706.236948324236,
+        8706.236948324236
+      ]
+    }
+  ],
+  "geodesic_checks": {
+    "shear": {
+      "expected_radius_slopes": [
+        0.07344355555555554,
+        -0.044444444444444446,
+        -0.044444444444444446,
+        -0.020034737801056288
+      ],
+      "shot_radius_slopes": [
+        0.07344355541560876,
+        -0.04444444396067837,
+        -0.044444444398661354,
+        -0.020034737806540193
+      ],
+      "max_error": 4.837660758094664e-10
+    },
+    "radial": {
+      "expected_radius_slopes": [
+        -0.006000000000000005,
+        0.23399999999999999,
+        -0.14599999999999996,
+        -0.14539310229205782
+      ],
+      "shot_radius_slopes": [
+        -0.006000000755124191,
+        0.23399999853179754,
+        -0.1460000021624719,
+        -0.14539310325800692
+      ],
+      "max_error": 2.1624719237500756e-09
+    },
+    "flat": {
+      "expected_radius_slopes": [
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999999,
+        1.0
+      ],
+      "shot_radius_slopes": [
+        0.9999999999987796,
+        1.000000000000445,
+        1.000000000000445,
+        1.000000000000445
+      ],
+      "max_error": 1.2202461263655096e-12
+    }
+  }
+}

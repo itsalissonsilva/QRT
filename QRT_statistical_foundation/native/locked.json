@@ -1,0 +1,945 @@
+{
+  "coupling": 0.25,
+  "wilson": 0.5,
+  "locking": {
+    "extremal_vertices": 256,
+    "minimum": -5.590169943749474,
+    "above_to_next": 0.2677527297385307,
+    "sign_corner": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "free_bond_energies": [
+      -0.5590169943749472,
+      -0.5590169943749472,
+      -0.5590169943749472,
+      -0.5590169943749472,
+      -0.5590169943749472,
+      -0.5590169943749472,
+      -0.5590169943749472,
+      -0.5590169943749472
+    ],
+    "other_boxes": [
+      {
+        "primitive_period": 4,
+        "half_filling_gap": 0.9999999999999999,
+        "bond_energy": -0.39538154315534524,
+        "microscopic_lock": 0.09884538578883631
+      },
+      {
+        "primitive_period": 8,
+        "half_filling_gap": 0.7691428756723976,
+        "bond_energy": -0.39428288182165117,
+        "microscopic_lock": 0.09857072045541279
+      },
+      {
+        "primitive_period": 16,
+        "half_filling_gap": 0.3906534787079321,
+        "bond_energy": -0.3942575023391063,
+        "microscopic_lock": 0.09856437558477657
+      },
+      {
+        "primitive_period": 32,
+        "half_filling_gap": 0.19609341154347953,
+        "bond_energy": -0.3942561072042652,
+        "microscopic_lock": 0.0985640268010663
+      }
+    ]
+  },
+  "independent_rotor": [
+    {
+      "alpha": 1,
+      "energy_over_V": -0.5350648522878154,
+      "sigma_l2": 0.4181689097807715,
+      "seam_entropy": 0.982279446213199,
+      "gain_rms": 1.1888541137137942,
+      "gain_coherent": 1.1860373267945503,
+      "max_boundary_probability": 1.0443714424532605e-45,
+      "schmidt_to_cos_relative": 0.16508101745447784,
+      "schmidt_to_meter_relative": 0.23992942943442466,
+      "exact_cos_kinetic_identity": 1.4979517469649984e-16,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.78341985972168,
+          "completion": 0.78341985972168,
+          "gain_rms": -0.07997992780719457,
+          "mean_cos": -0.33920879831822703,
+          "completion_predicted": 0.6398394224575565,
+          "tangent_norm": 0.540392563274476
+        },
+        {
+          "source": "sin2",
+          "entropy": -0.7166854593009154,
+          "completion": 0.7166854593009154,
+          "gain_rms": -0.08213320465159397,
+          "mean_cos": -0.3290325314738814,
+          "completion_predicted": 0.6570656372127518,
+          "tangent_norm": 0.8434825116835516
+        },
+        {
+          "source": "sin3",
+          "entropy": -0.31343612045956176,
+          "completion": 0.31343612045956176,
+          "gain_rms": -0.04196098856634793,
+          "mean_cos": -0.15315169301214443,
+          "completion_predicted": 0.33568790853078345,
+          "tangent_norm": 1.155076682409949
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.850154260142445,
+          "completion": -0.850154260142445,
+          "gain_rms": 0.07782665096279526,
+          "mean_cos": 0.34938506516257267,
+          "completion_predicted": -0.6226132077023621,
+          "tangent_norm": 0.6877566560311118
+        }
+      ]
+    },
+    {
+      "alpha": 2,
+      "energy_over_V": -0.7580837335815298,
+      "sigma_l2": 0.9341008457854396,
+      "seam_entropy": 1.3847318498949766,
+      "gain_rms": 1.219438084374829,
+      "gain_coherent": 1.2187115848261776,
+      "max_boundary_probability": 4.582771004140178e-35,
+      "schmidt_to_cos_relative": 0.06877846716025046,
+      "schmidt_to_meter_relative": 0.11793232783711786,
+      "exact_cos_kinetic_identity": 7.94589056983934e-16,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.8803754688131237,
+          "completion": 0.8803754688131237,
+          "gain_rms": -0.049595721599692964,
+          "mean_cos": -0.20630284845765215,
+          "completion_predicted": 0.7935315455950874,
+          "tangent_norm": 0.6169054406767553
+        },
+        {
+          "source": "sin2",
+          "entropy": -1.2036500303865227,
+          "completion": 1.2036500303865227,
+          "gain_rms": -0.06963387119418156,
+          "mean_cos": -0.28490238804172513,
+          "completion_predicted": 1.114141939106905,
+          "tangent_norm": 0.981191313444808
+        },
+        {
+          "source": "sin3",
+          "entropy": -0.9637449740110405,
+          "completion": 0.9637449740110405,
+          "gain_rms": -0.05820607062439214,
+          "mean_cos": -0.23173227110091132,
+          "completion_predicted": 0.9312971299902743,
+          "tangent_norm": 1.2638834218095067
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.5571009072397243,
+          "completion": -0.5571009072397243,
+          "gain_rms": 0.0295575720052044,
+          "mean_cos": 0.1277033088735793,
+          "completion_predicted": -0.4729211520832704,
+          "tangent_norm": 0.522175944748941
+        }
+      ]
+    },
+    {
+      "alpha": 4,
+      "energy_over_V": -0.8769851814793074,
+      "sigma_l2": 1.9359347588793787,
+      "seam_entropy": 1.7492092654914748,
+      "gain_rms": 1.2345593111074984,
+      "gain_coherent": 1.2343707856735722,
+      "max_boundary_probability": 1.0764328603356909e-35,
+      "schmidt_to_cos_relative": 0.03336736594124265,
+      "schmidt_to_meter_relative": 0.06135617927959496,
+      "exact_cos_kinetic_identity": 5.73092758216723e-16,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.9388189610166005,
+          "completion": 0.9388189610166005,
+          "gain_rms": -0.02779375132592825,
+          "mean_cos": -0.11367805927877221,
+          "completion_predicted": 0.889400042429704,
+          "tangent_norm": 0.6596797304880021
+        },
+        {
+          "source": "sin2",
+          "entropy": -1.5540477144366858,
+          "completion": 1.5540477144366858,
+          "gain_rms": -0.04631562915987703,
+          "mean_cos": -0.18859262945081834,
+          "completion_predicted": 1.482100133116065,
+          "tangent_norm": 1.1351618873210811
+        },
+        {
+          "source": "sin3",
+          "entropy": -1.7021432312384972,
+          "completion": 1.7021432312384972,
+          "gain_rms": -0.05129238474605896,
+          "mean_cos": -0.2073214244467833,
+          "completion_predicted": 1.6413563118738868,
+          "tangent_norm": 1.4496377759085843
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.3235902075965149,
+          "completion": -0.3235902075965149,
+          "gain_rms": 0.009271873491979466,
+          "mean_cos": 0.038763489106726064,
+          "completion_predicted": -0.2966999517433429,
+          "tangent_norm": 0.32442487838936745
+        }
+      ]
+    },
+    {
+      "alpha": 8,
+      "energy_over_V": -0.937992188581787,
+      "sigma_l2": 3.936743647490662,
+      "seam_entropy": 2.1041099250042095,
+      "gain_rms": 1.242234983826256,
+      "gain_coherent": 1.242186999581952,
+      "max_boundary_probability": 1.5598636554875944e-40,
+      "schmidt_to_cos_relative": 0.016465497551145708,
+      "schmidt_to_meter_relative": 0.03134034415450578,
+      "exact_cos_kinetic_identity": 7.979728104581122e-17,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.9690775240888962,
+          "completion": 0.9690775240888962,
+          "gain_rms": -0.014729901185687757,
+          "mean_cos": -0.059619905953360024,
+          "completion_predicted": 0.9427136758840164,
+          "tangent_norm": 0.6828173591601915
+        },
+        {
+          "source": "sin2",
+          "entropy": -1.7639141342601823,
+          "completion": 1.7639141342601823,
+          "gain_rms": -0.026856070188583464,
+          "mean_cos": -0.1085767063304058,
+          "completion_predicted": 1.7187884920693417,
+          "tangent_norm": 1.2548181736199806
+        },
+        {
+          "source": "sin3",
+          "entropy": -2.2616635117583384,
+          "completion": 2.2616635117583384,
+          "gain_rms": -0.03453002434981783,
+          "mean_cos": -0.13933604072665268,
+          "completion_predicted": 2.209921558388341,
+          "tangent_norm": 1.676895343531752
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.1742409139176104,
+          "completion": -0.1742409139176104,
+          "gain_rms": 0.002603732182791996,
+          "mean_cos": 0.010663105576314412,
+          "completion_predicted": -0.16663885969868775,
+          "tangent_norm": 0.18122000728742943
+        }
+      ]
+    },
+    {
+      "alpha": 16,
+      "energy_over_V": -0.9688725528361672,
+      "sigma_l2": 7.937127940272916,
+      "seam_entropy": 2.4547129497460745,
+      "gain_rms": 1.2461057907957522,
+      "gain_coherent": 1.2460936889611283,
+      "max_boundary_probability": 2.624783275521869e-41,
+      "schmidt_to_cos_relative": 0.008181228068588058,
+      "schmidt_to_meter_relative": 0.015841797563998894,
+      "exact_cos_kinetic_identity": 2.1594940262321028e-16,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.9844566244747597,
+          "completion": 0.9844566244747597,
+          "gain_rms": -0.007584696756044784,
+          "mean_cos": -0.03052377708079733,
+          "completion_predicted": 0.9708411847737324,
+          "tangent_norm": 0.6948192100118094
+        },
+        {
+          "source": "sin2",
+          "entropy": -1.8785294297532686,
+          "completion": 1.8785294297532686,
+          "gain_rms": -0.014479057459107977,
+          "mean_cos": -0.05825248892601281,
+          "completion_predicted": 1.853319354765821,
+          "tangent_norm": 1.3289810376157016
+        },
+        {
+          "source": "sin3",
+          "entropy": -2.605556595578015,
+          "completion": 2.605556595578015,
+          "gain_rms": -0.02009665331045951,
+          "mean_cos": -0.08081430655298424,
+          "completion_predicted": 2.5723716237388174,
+          "tangent_norm": 1.8627237908234358
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.09038381919625096,
+          "completion": -0.09038381919625096,
+          "gain_rms": 0.0006903360529816804,
+          "mean_cos": 0.0027950652355819682,
+          "completion_predicted": -0.08836301478165509,
+          "tangent_norm": 0.09578860014897532
+        }
+      ]
+    },
+    {
+      "alpha": 32,
+      "energy_over_V": -0.984405577535062,
+      "sigma_l2": 15.937315448389036,
+      "seam_entropy": 2.803269829933218,
+      "gain_rms": 1.2480499060874148,
+      "gain_coherent": 1.2480468674609613,
+      "max_boundary_probability": 1.1702449641605096e-43,
+      "schmidt_to_cos_relative": 0.00407807593753532,
+      "schmidt_to_meter_relative": 0.007964521207803322,
+      "exact_cos_kinetic_identity": 1.5753832377972635e-16,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.9922078752155759,
+          "completion": 0.9922078752155759,
+          "gain_rms": -0.0038487861054061143,
+          "mean_cos": -0.015442669393876743,
+          "completion_predicted": 0.9852892429839653,
+          "tangent_norm": 0.700927432694146
+        },
+        {
+          "source": "sin2",
+          "entropy": -1.9383887573865886,
+          "completion": 1.9383887573865886,
+          "gain_rms": -0.007519814115139661,
+          "mean_cos": -0.03016991324587051,
+          "completion_predicted": 1.9250724134757533,
+          "tangent_norm": 1.3701417754193184
+        },
+        {
+          "source": "sin3",
+          "entropy": -2.7960602666067715,
+          "completion": 2.7960602666067715,
+          "gain_rms": -0.01084895571462291,
+          "mean_cos": -0.04352133024539495,
+          "completion_predicted": 2.777332662943465,
+          "tangent_norm": 1.9815537696875904
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.04602699304456283,
+          "completion": -0.04602699304456283,
+          "gain_rms": 0.0001777580956725984,
+          "mean_cos": 0.0007154255418830068,
+          "completion_predicted": -0.04550607249218519,
+          "tangent_norm": 0.04924392378439277
+        }
+      ]
+    },
+    {
+      "alpha": 64,
+      "energy_over_V": -0.9921951368670345,
+      "sigma_l2": 31.93740808769693,
+      "seam_entropy": 3.150827447910291,
+      "gain_rms": 1.2490241978623626,
+      "gain_coherent": 1.249023436563185,
+      "max_boundary_probability": 3.1343075230928687e-44,
+      "schmidt_to_cos_relative": 0.002035944222025124,
+      "schmidt_to_meter_relative": 0.003993253312346703,
+      "exact_cos_kinetic_identity": 1.8585412276404392e-16,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.9960988400107531,
+          "completion": 0.9960988400107531,
+          "gain_rms": -0.0019386942898850165,
+          "mean_cos": -0.007766820490429892,
+          "completion_predicted": 0.9926114764211285,
+          "tangent_norm": 0.7040082359391691
+        },
+        {
+          "source": "sin2",
+          "entropy": -1.9689729916837169,
+          "completion": 1.9689729916837169,
+          "gain_rms": -0.0038322861394770105,
+          "mean_cos": -0.01535267064692937,
+          "completion_predicted": 1.9621305034122294,
+          "tangent_norm": 1.3918047994717109
+        },
+        {
+          "source": "sin3",
+          "entropy": -2.896298500267698,
+          "completion": 2.896298500267698,
+          "gain_rms": -0.005637418495095664,
+          "mean_cos": -0.02258359421699277,
+          "completion_predicted": 2.88635826948898,
+          "tangent_norm": 2.0486357016738093
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.023224688337789096,
+          "completion": -0.023224688337789096,
+          "gain_rms": 4.510244029301471e-05,
+          "mean_cos": 0.0001809703339303954,
+          "completion_predicted": -0.02309244943002353,
+          "tangent_norm": 0.02496633668411608
+        }
+      ]
+    },
+    {
+      "alpha": 128,
+      "energy_over_V": -0.9960956582813225,
+      "sigma_l2": 63.93745413398416,
+      "seam_entropy": 3.497891176406548,
+      "gain_rms": 1.249511909163143,
+      "gain_coherent": 1.2495117186332425,
+      "max_boundary_probability": 1.1552453797543155e-45,
+      "schmidt_to_cos_relative": 0.0010172036549602542,
+      "schmidt_to_meter_relative": 0.001999385576006068,
+      "exact_cos_kinetic_identity": 1.9122294982336144e-16,
+      "sources": [
+        {
+          "source": "sin1",
+          "entropy": -0.9980481470328151,
+          "completion": 0.9980481470328151,
+          "gain_rms": -0.0009729466926564484,
+          "mean_cos": -0.003894818015398715,
+          "completion_predicted": 0.9962974132802032,
+          "tangent_norm": 0.7055552933196404
+        },
+        {
+          "source": "sin2",
+          "entropy": -1.9844308483586954,
+          "completion": 1.9844308483586954,
+          "gain_rms": -0.001934533881301461,
+          "mean_cos": -0.007744127219374234,
+          "completion_predicted": 1.9809626944526961,
+          "tangent_norm": 1.402914840553509
+        },
+        {
+          "source": "sin3",
+          "entropy": -2.947709684184818,
+          "completion": 2.947709684184818,
+          "gain_rms": -0.002873622890064334,
+          "mean_cos": -0.011503304177310512,
+          "completion_predicted": 2.942589839425878,
+          "tangent_norm": 2.084253888754701
+        },
+        {
+          "source": "sin2-2sin1",
+          "entropy": 0.011665445706934646,
+          "completion": -0.011665445706934646,
+          "gain_rms": 1.1359504011433565e-05,
+          "mean_cos": 4.550881142321886e-05,
+          "completion_predicted": -0.011632132107707971,
+          "tangent_norm": 0.012570139058946666
+        }
+      ]
+    }
+  ],
+  "interacting_active_link": [
+    {
+      "alpha": 1,
+      "inertia": 7.1554175279993295,
+      "sector_dimension": 1750,
+      "E": -5.525672087371052,
+      "ritz_norm": 2.783627074188284e-15,
+      "conditional_seam_entropy": -3.3315365774941643,
+      "entropy_end_charge": 0.9734053902474913,
+      "matter_conditional_block_entropy": 2.358131187246673,
+      "matter_rotor_entanglement": 0.0010294631884177168,
+      "gain_rms": 1.1879877344270477,
+      "mean_cos": 0.7403189345891694,
+      "regional_entropy_finite_difference": -0.7831657531198744,
+      "rotor_commutator_relative_defect": 0.23308092842956968,
+      "sources": [
+        {
+          "source": "squeeze1",
+          "dS": -0.7831657555035131,
+          "dSmax": 0.7831657555035131,
+          "dJ": -0.0804963549979268,
+          "ratio_to_seam_prediction": 1.2161509603815037,
+          "absolute_defect": 0.13919491552009866
+        },
+        {
+          "source": "squeeze2",
+          "dS": -0.7126598716718886,
+          "dSmax": 0.7126598716718886,
+          "dJ": -0.08198098425375204,
+          "ratio_to_seam_prediction": 1.0866237429310812,
+          "absolute_defect": 0.05681199764187228
+        },
+        {
+          "source": "squeeze3",
+          "dS": -0.3117789298619125,
+          "dSmax": 0.3117789298619125,
+          "dJ": -0.04148445929909844,
+          "ratio_to_seam_prediction": 0.9394449606237493,
+          "absolute_defect": -0.02009674453087501
+        },
+        {
+          "source": "matter_bond_commutator",
+          "dS": 0.005679985179755579,
+          "dSmax": -0.005679985179755579,
+          "dJ": 3.469446951953614e-18,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -0.005679985179755551
+        },
+        {
+          "source": "matter_local_mass_commutator",
+          "dS": 3.442636691529799,
+          "dSmax": -3.442636691529799,
+          "dJ": -1.6652646567195863e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -3.4426366915298003
+        },
+        {
+          "source": "combined_mass_and_squeeze",
+          "dS": 2.659470936026285,
+          "dSmax": -2.659470936026285,
+          "dJ": -0.08049635499792694,
+          "ratio_to_seam_prediction": -4.1298002501088025,
+          "absolute_defect": -3.303441776009701
+        },
+        {
+          "source": "actual_H_and_local_mass_commutator",
+          "dS": 4.277249449334796,
+          "dSmax": -4.277249449334796,
+          "dJ": -3.1222312062151314e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -4.277249449334799
+        },
+        {
+          "source": "actual_H_mass_and_squeeze",
+          "dS": 3.494083693831283,
+          "dSmax": -3.494083693831283,
+          "dJ": -0.08049635499792665,
+          "ratio_to_seam_prediction": -5.4258414774204375,
+          "absolute_defect": -4.138054533814696
+        }
+      ]
+    },
+    {
+      "alpha": 2,
+      "inertia": 28.621670111997318,
+      "sector_dimension": 1750,
+      "E": -5.556483217132722,
+      "ritz_norm": 2.7208551505298498e-15,
+      "conditional_seam_entropy": -3.7391550847519257,
+      "entropy_end_charge": 1.3810784796347688,
+      "matter_conditional_block_entropy": 2.358076605117157,
+      "matter_rotor_entanglement": 0.00031353174809751783,
+      "gain_rms": 1.219231146625612,
+      "mean_cos": 0.8739711370706829,
+      "regional_entropy_finite_difference": -0.8800359082683507,
+      "rotor_commutator_relative_defect": 0.11166536501411436,
+      "sources": [
+        {
+          "source": "squeeze1",
+          "dS": -0.8800359093752155,
+          "dSmax": 0.8800359093752155,
+          "dJ": -0.049840320052821525,
+          "ratio_to_seam_prediction": 1.1035692442917453,
+          "absolute_defect": 0.08259078853007107
+        },
+        {
+          "source": "squeeze2",
+          "dS": -1.202081098271028,
+          "dSmax": 1.202081098271028,
+          "dJ": -0.0697907975893911,
+          "ratio_to_seam_prediction": 1.0765039408771533,
+          "absolute_defect": 0.08542833684077045
+        },
+        {
+          "source": "squeeze3",
+          "dS": -0.9618090255467815,
+          "dSmax": 0.9618090255467815,
+          "dJ": -0.058114099980823904,
+          "ratio_to_seam_prediction": 1.0343972309045404,
+          "absolute_defect": 0.031983425853599035
+        },
+        {
+          "source": "matter_bond_commutator",
+          "dS": 0.002735628726706704,
+          "dSmax": -0.002735628726706704,
+          "dJ": 1.3010426069826053e-18,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -0.002735628726706683
+        },
+        {
+          "source": "matter_local_mass_commutator",
+          "dS": 3.4431100207217673,
+          "dSmax": -3.4431100207217673,
+          "dJ": -5.551154607552835e-17,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -3.443110020721768
+        },
+        {
+          "source": "combined_mass_and_squeeze",
+          "dS": 2.563074111346552,
+          "dSmax": -2.563074111346552,
+          "dJ": -0.04984032005282141,
+          "ratio_to_seam_prediction": -3.2141072085690023,
+          "absolute_defect": -3.3605192321916943
+        },
+        {
+          "source": "actual_H_and_local_mass_commutator",
+          "dS": 4.290835163168055,
+          "dSmax": -4.290835163168055,
+          "dJ": 5.0100304764197356e-17,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -4.290835163168054
+        },
+        {
+          "source": "actual_H_mass_and_squeeze",
+          "dS": 3.410799253792839,
+          "dSmax": -3.410799253792839,
+          "dJ": -0.049840320052821414,
+          "ratio_to_seam_prediction": -4.277158596416052,
+          "absolute_defect": -4.208244374637982
+        }
+      ]
+    },
+    {
+      "alpha": 4,
+      "inertia": 114.48668044798927,
+      "sector_dimension": 2310,
+      "E": -5.573009711960467,
+      "ritz_norm": 1.986848207655023e-15,
+      "conditional_seam_entropy": -4.105426446941268,
+      "entropy_end_charge": 1.7473636561059782,
+      "matter_conditional_block_entropy": 2.358062790835289,
+      "matter_rotor_entanglement": 9.357101445656896e-05,
+      "gain_rms": 1.2345043171192993,
+      "mean_cos": 0.9372565393558966,
+      "regional_entropy_finite_difference": -0.9387359567414322,
+      "rotor_commutator_relative_defect": 0.05745013729410596,
+      "sources": [
+        {
+          "source": "squeeze1",
+          "dS": -0.9387359572311799,
+          "dSmax": 0.9387359572311799,
+          "dJ": -0.02787888924369157,
+          "ratio_to_seam_prediction": 1.0522477566107624,
+          "absolute_defect": 0.046611501433049596
+        },
+        {
+          "source": "squeeze2",
+          "dS": -1.5535462577926282,
+          "dSmax": 1.5535462577926282,
+          "dJ": -0.04642049176509069,
+          "ratio_to_seam_prediction": 1.0458381354875934,
+          "absolute_defect": 0.06809052130972604
+        },
+        {
+          "source": "squeeze3",
+          "dS": -1.70110255244667,
+          "dSmax": 1.70110255244667,
+          "dJ": -0.0513449366461263,
+          "ratio_to_seam_prediction": 1.0353397673920206,
+          "absolute_defect": 0.05806457977062851
+        },
+        {
+          "source": "matter_bond_commutator",
+          "dS": 0.0013563432974310992,
+          "dSmax": -0.0013563432974310992,
+          "dJ": -1.0842021724855044e-19,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -0.0013563432974311026
+        },
+        {
+          "source": "matter_local_mass_commutator",
+          "dS": 3.443229598709002,
+          "dSmax": -3.443229598709002,
+          "dJ": -1.6653358528952683e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -3.4432295987090074
+        },
+        {
+          "source": "combined_mass_and_squeeze",
+          "dS": 2.504493641477823,
+          "dSmax": -2.504493641477823,
+          "dJ": -0.027878889243691467,
+          "ratio_to_seam_prediction": -2.807336605560501,
+          "absolute_defect": -3.39661809727595
+        },
+        {
+          "source": "actual_H_and_local_mass_commutator",
+          "dS": 4.297419674436073,
+          "dSmax": -4.297419674436073,
+          "dJ": 9.521327953496139e-17,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -4.29741967443607
+        },
+        {
+          "source": "actual_H_mass_and_squeeze",
+          "dS": 3.358683717204894,
+          "dSmax": -3.358683717204894,
+          "dJ": -0.02787888924369098,
+          "ratio_to_seam_prediction": -3.7648152064166336,
+          "absolute_defect": -4.250808173003005
+        }
+      ]
+    },
+    {
+      "alpha": 8,
+      "inertia": 457.9467217919571,
+      "sector_dimension": 3290,
+      "E": -5.581512132809971,
+      "ritz_norm": 2.1038171012390095e-15,
+      "conditional_seam_entropy": -4.461239439365366,
+      "entropy_end_charge": 2.1031802603776457,
+      "matter_conditional_block_entropy": 2.3580591789877205,
+      "matter_rotor_entanglement": 2.6761142092400963e-05,
+      "gain_rms": 1.2422207941999748,
+      "mean_cos": 0.9686903675699978,
+      "regional_entropy_finite_difference": -0.9690573177056905,
+      "rotor_commutator_relative_defect": 0.029166045249419337,
+      "sources": [
+        {
+          "source": "squeeze1",
+          "dS": -0.9690573179261571,
+          "dSmax": 0.9690573179261571,
+          "dJ": -0.014754908113450762,
+          "ratio_to_seam_prediction": 1.0262022966305702,
+          "absolute_defect": 0.024743198665308386
+        },
+        {
+          "source": "squeeze2",
+          "dS": -1.7637736666156776,
+          "dSmax": 1.7637736666156776,
+          "dJ": -0.026895837225613207,
+          "ratio_to_seam_prediction": 1.0246553512982022,
+          "absolute_defect": 0.0424400841764323
+        },
+        {
+          "source": "squeeze3",
+          "dS": -2.2612901380255193,
+          "dSmax": 2.2612901380255193,
+          "dJ": -0.0345690848390524,
+          "ratio_to_seam_prediction": 1.0220883361868387,
+          "absolute_defect": 0.048868708326165855
+        },
+        {
+          "source": "matter_bond_commutator",
+          "dS": 0.000675344566211186,
+          "dSmax": -0.000675344566211186,
+          "dJ": -1.6263032587282567e-19,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -0.0006753445662111964
+        },
+        {
+          "source": "matter_local_mass_commutator",
+          "dS": 3.443260839208023,
+          "dSmax": -3.443260839208023,
+          "dJ": -6.61732745706909e-23,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -3.443260839208023
+        },
+        {
+          "source": "combined_mass_and_squeeze",
+          "dS": 2.474203521281869,
+          "dSmax": -2.474203521281869,
+          "dJ": -0.014754908113450696,
+          "ratio_to_seam_prediction": -2.6201064569685086,
+          "absolute_defect": -3.4185176405427136
+        },
+        {
+          "source": "actual_H_and_local_mass_commutator",
+          "dS": 4.300741451419286,
+          "dSmax": -4.300741451419286,
+          "dJ": 1.3919842993645633e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -4.300741451419277
+        },
+        {
+          "source": "actual_H_mass_and_squeeze",
+          "dS": 3.331684133493132,
+          "dSmax": -3.331684133493132,
+          "dJ": -0.014754908113450446,
+          "ratio_to_seam_prediction": -3.5281524076978132,
+          "absolute_defect": -4.27599825275396
+        }
+      ]
+    },
+    {
+      "alpha": 16,
+      "inertia": 1831.7868871678284,
+      "sector_dimension": 4550,
+      "E": -5.585821779763684,
+      "ritz_norm": 2.614645966704054e-15,
+      "conditional_seam_entropy": -4.812304472345083,
+      "entropy_end_charge": 2.4542462173054185,
+      "matter_conditional_block_entropy": 2.3580582550396647,
+      "matter_rotor_entanglement": 7.463246542284886e-06,
+      "gain_rms": 1.2461021865737192,
+      "mean_cos": 0.9843602272099741,
+      "regional_entropy_finite_difference": -0.9844516529877723,
+      "rotor_commutator_relative_defect": 0.014695041771250921,
+      "sources": [
+        {
+          "source": "squeeze1",
+          "dS": -0.9844516530921084,
+          "dSmax": 0.9844516530921084,
+          "dJ": -0.007591465925238974,
+          "ratio_to_seam_prediction": 1.0131150709920347,
+          "absolute_defect": 0.012744014661519643
+        },
+        {
+          "source": "squeeze2",
+          "dS": -1.8784923570199352,
+          "dSmax": 1.8784923570199352,
+          "dJ": -0.014491162879317494,
+          "ratio_to_seam_prediction": 1.0127359454474258,
+          "absolute_defect": 0.023623508467295995
+        },
+        {
+          "source": "squeeze3",
+          "dS": -2.6054454341715734,
+          "dSmax": 2.6054454341715734,
+          "dJ": -0.020111596449572184,
+          "ratio_to_seam_prediction": 1.0121047578447415,
+          "absolute_defect": 0.03116108862633382
+        },
+        {
+          "source": "matter_bond_commutator",
+          "dS": 0.00033696531727452766,
+          "dSmax": -0.00033696531727452766,
+          "dJ": 5.421010862427522e-20,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -0.0003369653172745207
+        },
+        {
+          "source": "matter_local_mass_commutator",
+          "dS": 3.443268829020948,
+          "dSmax": -3.443268829020948,
+          "dJ": -1.6653347551050099e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -3.4432688290209694
+        },
+        {
+          "source": "combined_mass_and_squeeze",
+          "dS": 2.4588171759288397,
+          "dSmax": -2.4588171759288397,
+          "dJ": -0.0075914659252396075,
+          "ratio_to_seam_prediction": -2.530408405454017,
+          "absolute_defect": -3.4305248143595097
+        },
+        {
+          "source": "actual_H_and_local_mass_commutator",
+          "dS": 4.302411871435515,
+          "dSmax": -4.302411871435515,
+          "dJ": 9.661465319454627e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -4.302411871435392
+        },
+        {
+          "source": "actual_H_mass_and_squeeze",
+          "dS": 3.317960218343412,
+          "dSmax": -3.317960218343412,
+          "dJ": -0.007591465925238197,
+          "ratio_to_seam_prediction": -3.4145663645318365,
+          "absolute_defect": -4.289667856773901
+        }
+      ]
+    },
+    {
+      "alpha": 32,
+      "inertia": 7327.147548671313,
+      "sector_dimension": 6510,
+      "E": -5.587991066471991,
+      "ritz_norm": 2.4258985299387364e-15,
+      "conditional_seam_entropy": -5.161093987913017,
+      "entropy_end_charge": 2.8030359665569726,
+      "matter_conditional_block_entropy": 2.3580580213560447,
+      "matter_rotor_entanglement": 2.048640056526459e-06,
+      "gain_rms": 1.2480489978289833,
+      "mean_cos": 0.9921838226730648,
+      "regional_entropy_finite_difference": -0.9922066431222731,
+      "rotor_commutator_relative_defect": 0.007375673567341196,
+      "sources": [
+        {
+          "source": "squeeze1",
+          "dS": -0.9922066431731806,
+          "dSmax": 0.9922066431731806,
+          "dJ": -0.0038505465692467767,
+          "ratio_to_seam_prediction": 1.0065602714300899,
+          "absolute_defect": 0.0064667214460057965
+        },
+        {
+          "source": "squeeze2",
+          "dS": -1.93837924139308,
+          "dSmax": 1.93837924139308,
+          "dJ": -0.007523145631075683,
+          "ratio_to_seam_prediction": 1.0064664813100368,
+          "absolute_defect": 0.012453959837705142
+        },
+        {
+          "source": "squeeze3",
+          "dS": -2.7960299862609923,
+          "dSmax": 2.7960299862609923,
+          "dJ": -0.010853504275402498,
+          "ratio_to_seam_prediction": 1.0063102069793919,
+          "absolute_defect": 0.017532891757952918
+        },
+        {
+          "source": "matter_bond_commutator",
+          "dS": 0.00016830568727441814,
+          "dSmax": -0.00016830568727441814,
+          "dJ": -2.710505431213761e-20,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -0.00016830568727442508
+        },
+        {
+          "source": "matter_local_mass_commutator",
+          "dS": 3.443270849667325,
+          "dSmax": -3.443270849667325,
+          "dJ": -3.885780580457523e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -3.4432708496674245
+        },
+        {
+          "source": "combined_mass_and_squeeze",
+          "dS": 2.451064206494145,
+          "dSmax": -2.451064206494145,
+          "dJ": -0.003850546569246505,
+          "ratio_to_seam_prediction": -2.4865222078047315,
+          "absolute_defect": -3.43680412822125
+        },
+        {
+          "source": "actual_H_and_local_mass_commutator",
+          "dS": 4.30324971551929,
+          "dSmax": -4.30324971551929,
+          "dJ": -8.966414435134982e-16,
+          "ratio_to_seam_prediction": null,
+          "absolute_defect": -4.303249715519519
+        },
+        {
+          "source": "actual_H_mass_and_squeeze",
+          "dS": 3.3110430723461093,
+          "dSmax": -3.3110430723461093,
+          "dJ": -0.003850546569247013,
+          "ratio_to_seam_prediction": -3.3589418459834985,
+          "absolute_defect": -4.296782994073345
+        }
+      ]
+    }
+  ]
+}

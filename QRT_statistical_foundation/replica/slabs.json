@@ -1,0 +1,567 @@
+{
+  "dense_checks": [
+    {
+      "chirality": -1,
+      "waves": 1,
+      "dense_relaxed": 0.133453713378473,
+      "dense_prompt": 0.13577318967006313,
+      "divided_difference_error": 2.19508022869519e-09
+    },
+    {
+      "chirality": -1,
+      "waves": 2,
+      "dense_relaxed": -0.03296969454336107,
+      "dense_prompt": -0.034883737722313235,
+      "divided_difference_error": 1.5043256224034351e-09
+    },
+    {
+      "chirality": 1,
+      "waves": 1,
+      "dense_relaxed": 0.1334537133740321,
+      "dense_prompt": 0.13577318966673246,
+      "divided_difference_error": 2.1917505588220365e-09
+    },
+    {
+      "chirality": 1,
+      "waves": 2,
+      "dense_relaxed": -0.032969694558904195,
+      "dense_prompt": -0.0348837377350808,
+      "divided_difference_error": 1.5170925349305975e-09
+    }
+  ],
+  "rows": [
+    {
+      "width": 16,
+      "period": 64,
+      "clock_width": 3,
+      "gauss_order": 8,
+      "eta": -0.009719289502618206,
+      "flat_dilation_ratio": 1.9156744392873364,
+      "flat_surf": 0.009719289502618206,
+      "flat_surf_bulk": 0.010006707207354196,
+      "flat_slab_entropy": 0.6530240279522049,
+      "full_output_entropy_density": 0.03956316334609354,
+      "flat_surf_dilation": -0.037237988936398854,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -0.0007277816002238123,
+          "receiver_K": 0.06082409728462187,
+          "total_K": 0.060096315684398056,
+          "completion": -0.060096315684398056,
+          "flat_prediction": -0.038877158010472826,
+          "defect": -0.02121915767392523,
+          "ratio": 1.5458001242840118,
+          "log_clip_effect": -8.45197856866276e-12,
+          "renyi2_derivative": 0.006630608405085984
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0008511716493614787,
+          "receiver_K": -0.03502069498728721,
+          "total_K": -0.03416952333792573,
+          "completion": 0.03416952333792573,
+          "flat_prediction": 0.038877158010472826,
+          "defect": -0.004707634672547097,
+          "ratio": 0.8789100100558034,
+          "log_clip_effect": -8.739035049851555e-11,
+          "renyi2_derivative": -0.0019342198464363145
+        }
+      ]
+    },
+    {
+      "width": 32,
+      "period": 128,
+      "clock_width": 3,
+      "gauss_order": 8,
+      "eta": -0.009955859588198149,
+      "flat_dilation_ratio": 1.872185891534402,
+      "flat_surf": 0.009955859588198149,
+      "flat_surf_bulk": 0.010045294472762471,
+      "flat_slab_entropy": 1.286110537000038,
+      "full_output_entropy_density": 0.03956312337670355,
+      "flat_surf_dilation": -0.037278439718244155,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -0.00041022184108942706,
+          "receiver_K": 0.07073325726358635,
+          "total_K": 0.07032303542249693,
+          "completion": -0.07032303542249693,
+          "flat_prediction": -0.039823438352792596,
+          "defect": -0.030499597069704336,
+          "ratio": 1.7658705107155965,
+          "log_clip_effect": -1.1596920861959664e-10,
+          "renyi2_derivative": 0.009090695347198535
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0007240091828346289,
+          "receiver_K": -0.0608304810433575,
+          "total_K": -0.06010647186052287,
+          "completion": 0.06010647186052287,
+          "flat_prediction": 0.039823438352792596,
+          "defect": 0.020283033507730273,
+          "ratio": 1.5093240148689455,
+          "log_clip_effect": 9.157366773296478e-12,
+          "renyi2_derivative": -0.006640760198395386
+        }
+      ]
+    },
+    {
+      "width": 48,
+      "period": 192,
+      "clock_width": 3,
+      "gauss_order": 8,
+      "eta": -0.010012787109884543,
+      "flat_dilation_ratio": 1.861799031943333,
+      "flat_surf": 0.010012787109884543,
+      "flat_surf_bulk": 0.010052116861773921,
+      "flat_slab_entropy": 1.9191341316193093,
+      "full_output_entropy_density": 0.03956312287282838,
+      "flat_surf_dilation": -0.03728359469647545,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -0.000255733590936427,
+          "receiver_K": 0.07281611693315806,
+          "total_K": 0.07256038334222163,
+          "completion": -0.07256038334222163,
+          "flat_prediction": -0.04005114843953817,
+          "defect": -0.03250923490268346,
+          "ratio": 1.8116929518702791,
+          "log_clip_effect": -1.4634774638443844e-10,
+          "renyi2_derivative": 0.00962700788302885
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0005395959767566132,
+          "receiver_K": -0.06796506598460024,
+          "total_K": -0.06742547000784363,
+          "completion": 0.06742547000784363,
+          "flat_prediction": 0.04005114843953817,
+          "defect": 0.02737432156830546,
+          "ratio": 1.683484060628877,
+          "log_clip_effect": 8.078686403176566e-11,
+          "renyi2_derivative": -0.008402811613094205
+        }
+      ]
+    },
+    {
+      "width": 64,
+      "period": 256,
+      "clock_width": 3,
+      "gauss_order": 8,
+      "eta": -0.010035368806175348,
+      "flat_dilation_ratio": 1.8576254490712103,
+      "flat_surf": 0.010035368806175348,
+      "flat_surf_bulk": 0.010053659656644157,
+      "flat_slab_entropy": 2.552147182375825,
+      "full_output_entropy_density": 0.03956312286035212,
+      "flat_surf_dilation": -0.03728391297033339,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -0.00017324902950486052,
+          "receiver_K": 0.07356985922081417,
+          "total_K": 0.07339661019130932,
+          "completion": -0.07339661019130932,
+          "flat_prediction": -0.04014147522470139,
+          "defect": -0.033255134966607924,
+          "ratio": 1.8284482516014782,
+          "log_clip_effect": -1.5835530185550116e-10,
+          "renyi2_derivative": 0.0098316733955629
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0004080903918208437,
+          "receiver_K": -0.07073332757930488,
+          "total_K": -0.07032523718748404,
+          "completion": 0.07032523718748404,
+          "flat_prediction": 0.04014147522470139,
+          "defect": 0.03018376196278265,
+          "ratio": 1.751934546346937,
+          "log_clip_effect": 1.1583726709280702e-10,
+          "renyi2_derivative": -0.009093790378653087
+        }
+      ]
+    },
+    {
+      "width": 64,
+      "period": 256,
+      "clock_width": 3,
+      "gauss_order": 12,
+      "eta": -0.010024033195498244,
+      "flat_dilation_ratio": 1.8597533751007944,
+      "flat_surf": 0.010024033195498244,
+      "flat_surf_bulk": 0.010046435680117594,
+      "flat_slab_entropy": 2.552117396445465,
+      "full_output_entropy_density": 0.039562883204456716,
+      "flat_surf_dilation": -0.03728445913490052,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -0.00016620213459884507,
+          "receiver_K": 0.07357155732216089,
+          "total_K": 0.07340535518756204,
+          "completion": -0.07340535518756204,
+          "flat_prediction": -0.04009613278199298,
+          "defect": -0.033309222405569064,
+          "ratio": 1.8307340407783195,
+          "log_clip_effect": -1.3823220847316885e-10,
+          "renyi2_derivative": 0.010170952915788596
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0003971918924749624,
+          "receiver_K": -0.0707332105878927,
+          "total_K": -0.07033601869541774,
+          "completion": 0.07033601869541774,
+          "flat_prediction": 0.04009613278199298,
+          "defect": 0.03023988591342476,
+          "ratio": 1.754184601239284,
+          "log_clip_effect": 9.951294847162087e-11,
+          "renyi2_derivative": -0.009356528195170829
+        }
+      ]
+    },
+    {
+      "width": 32,
+      "period": 128,
+      "clock_width": 5,
+      "gauss_order": 8,
+      "eta": -0.0015706176218484376,
+      "flat_dilation_ratio": 1.3341286555909404,
+      "flat_surf": 0.0015706176218484376,
+      "flat_surf_bulk": 0.0016557163110082814,
+      "flat_slab_entropy": 0.05105826438343278,
+      "full_output_entropy_density": 0.001492088492544258,
+      "flat_surf_dilation": -0.004190811952568192,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -0.00018177306205705688,
+          "receiver_K": 0.0069721621984747935,
+          "total_K": 0.0067903891364177365,
+          "completion": -0.0067903891364177365,
+          "flat_prediction": -0.00628247048739375,
+          "defect": -0.000507918649023986,
+          "ratio": 1.0808469614052565,
+          "log_clip_effect": 5.971416540997541e-11,
+          "renyi2_derivative": 0.0022785093131466212
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0001209331747157019,
+          "receiver_K": -0.004315875384496435,
+          "total_K": -0.004194942209780733,
+          "completion": 0.004194942209780733,
+          "flat_prediction": 0.00628247048739375,
+          "defect": -0.0020875282776130176,
+          "ratio": 0.6677217534404977,
+          "log_clip_effect": -1.2023843410864462e-10,
+          "renyi2_derivative": -0.0007457835413878572
+        }
+      ]
+    },
+    {
+      "width": 64,
+      "period": 256,
+      "clock_width": 5,
+      "gauss_order": 8,
+      "eta": -0.0016459433938625669,
+      "flat_dilation_ratio": 1.2759557349589252,
+      "flat_surf": 0.0016459433938625669,
+      "flat_surf_bulk": 0.0016639014037795191,
+      "flat_slab_entropy": 0.0988213730941354,
+      "full_output_entropy_density": 0.0014920870357277552,
+      "flat_surf_dilation": -0.0042003018256333985,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -0.00010910372887934645,
+          "receiver_K": 0.00799712071419563,
+          "total_K": 0.007888016985316283,
+          "completion": -0.007888016985316283,
+          "flat_prediction": -0.0065837735754502675,
+          "defect": -0.0013042434098660153,
+          "ratio": 1.1980996756524722,
+          "log_clip_effect": -1.1885688728982482e-12,
+          "renyi2_derivative": 0.003105480206879398
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0001800163974235064,
+          "receiver_K": -0.0069735022124858695,
+          "total_K": -0.006793485815062363,
+          "completion": 0.006793485815062363,
+          "flat_prediction": 0.0065837735754502675,
+          "defect": 0.0002097122396120957,
+          "ratio": 1.0318528936648241,
+          "log_clip_effect": -5.7242049305163925e-11,
+          "renyi2_derivative": -0.0022811028008027276
+        }
+      ]
+    },
+    {
+      "width": 96,
+      "period": 384,
+      "clock_width": 5,
+      "gauss_order": 8,
+      "eta": -0.0016602755045253463,
+      "flat_dilation_ratio": 1.265461098816636,
+      "flat_surf": 0.0016602755045253463,
+      "flat_surf_bulk": 0.0016643415696771515,
+      "flat_slab_entropy": 0.1465690384572069,
+      "full_output_entropy_density": 0.001492087034560965,
+      "flat_surf_dilation": -0.004202028128589979,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -6.354001439392364e-05,
+          "receiver_K": 0.008216675701290463,
+          "total_K": 0.008153135686896539,
+          "completion": -0.008153135686896539,
+          "flat_prediction": -0.006641102018101385,
+          "defect": -0.0015120336687951532,
+          "ratio": 1.227678127014743,
+          "log_clip_effect": -1.62056971158898e-11,
+          "renyi2_derivative": 0.0032976760434197047
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.00014439244668843277,
+          "receiver_K": -0.007709043994547468,
+          "total_K": -0.007564651547859035,
+          "completion": 0.007564651547859035,
+          "flat_prediction": 0.006641102018101385,
+          "defect": 0.0009235495297576501,
+          "ratio": 1.1390657043424974,
+          "log_clip_effect": -1.7732389992100984e-11,
+          "renyi2_derivative": -0.0028629556477720447
+        }
+      ]
+    },
+    {
+      "width": 96,
+      "period": 384,
+      "clock_width": 5,
+      "gauss_order": 12,
+      "eta": -0.0016466256603964004,
+      "flat_dilation_ratio": 1.2792630439377395,
+      "flat_surf": 0.0016466256603964004,
+      "flat_surf_bulk": 0.0016566957453938457,
+      "flat_slab_entropy": 0.14666584415089587,
+      "full_output_entropy_density": 0.0014932547152094596,
+      "flat_surf_dilation": -0.004212934709089379,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -6.435584597024836e-05,
+          "receiver_K": 0.008238098623814801,
+          "total_K": 0.008173742777844552,
+          "completion": -0.008173742777844552,
+          "flat_prediction": -0.006586502641585602,
+          "defect": -0.0015872401362589505,
+          "ratio": 1.2409837546010376,
+          "log_clip_effect": 3.4788607226792474e-12,
+          "renyi2_derivative": 0.0029430451872263573
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 0.0001336202338278652,
+          "receiver_K": -0.007730340800759671,
+          "total_K": -0.007596720566931806,
+          "completion": 0.007596720566931806,
+          "flat_prediction": 0.006586502641585602,
+          "defect": 0.001010217925346204,
+          "ratio": 1.1533769862882814,
+          "log_clip_effect": -3.6328288548442814e-11,
+          "renyi2_derivative": -0.002612963002366674
+        }
+      ]
+    },
+    {
+      "width": 96,
+      "period": 384,
+      "clock_width": 8,
+      "gauss_order": 10,
+      "eta": -0.0006042537795680831,
+      "flat_dilation_ratio": 1.0117656849439047,
+      "flat_surf": 0.0006042537795680831,
+      "flat_surf_bulk": 0.00061235040891932,
+      "flat_slab_entropy": 0.02132125745259672,
+      "full_output_entropy_density": 0.00020933913161206322,
+      "flat_surf_dilation": -0.0012227264783292895,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -4.5713859299273746e-05,
+          "receiver_K": 0.0022848362351592724,
+          "total_K": 0.0022391223758599986,
+          "completion": -0.0022391223758599986,
+          "flat_prediction": -0.0024170151182723323,
+          "defect": 0.00017789274241233367,
+          "ratio": 0.9263998222156383,
+          "log_clip_effect": -3.5981371092679307e-10,
+          "renyi2_derivative": 0.0011149270198325663
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 7.044574780935015e-05,
+          "receiver_K": -0.0018912516878493812,
+          "total_K": -0.001820805940040031,
+          "completion": 0.001820805940040031,
+          "flat_prediction": 0.0024170151182723323,
+          "defect": -0.0005962091782323012,
+          "ratio": 0.7533283206525957,
+          "log_clip_effect": 2.827099578119843e-10,
+          "renyi2_derivative": -0.0007709439043920765
+        }
+      ]
+    },
+    {
+      "width": 192,
+      "period": 768,
+      "clock_width": 8,
+      "gauss_order": 10,
+      "eta": -0.0006121270760879706,
+      "flat_dilation_ratio": 0.9996218502220727,
+      "flat_surf": 0.0006121270760879706,
+      "flat_surf_bulk": 0.000612568937786431,
+      "flat_slab_entropy": 0.041418251058696176,
+      "full_output_entropy_density": 0.00020933913116210064,
+      "flat_surf_dilation": -0.0012237912007401694,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -1.722587247944045e-05,
+          "receiver_K": 0.002404254492657606,
+          "total_K": 0.0023870286201781656,
+          "completion": -0.0023870286201781656,
+          "flat_prediction": -0.0024485083043518825,
+          "defect": 6.147968417371695e-05,
+          "ratio": 0.9748909635860963,
+          "log_clip_effect": -3.843503946839924e-10,
+          "renyi2_derivative": 0.0012314373777189934
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 4.559741280854783e-05,
+          "receiver_K": -0.0022848219815974602,
+          "total_K": -0.0022392245687889124,
+          "completion": 0.0022392245687889124,
+          "flat_prediction": 0.0024485083043518825,
+          "defect": -0.00020928373556297012,
+          "ratio": 0.9145260258292784,
+          "log_clip_effect": 3.609840608471409e-10,
+          "renyi2_derivative": -0.0011150120339666325
+        }
+      ]
+    },
+    {
+      "width": 192,
+      "period": 768,
+      "clock_width": 12,
+      "gauss_order": 12,
+      "eta": -0.00027003067648877953,
+      "flat_dilation_ratio": 1.00016803845355,
+      "flat_surf": 0.00027003067648877953,
+      "flat_surf_bulk": 0.0002712292730079822,
+      "flat_slab_entropy": 0.012210218056258496,
+      "full_output_entropy_density": 6.076958078251319e-05,
+      "flat_surf_dilation": -0.0005401521040521356,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -1.412145944143551e-05,
+          "receiver_K": 0.0010378448691958802,
+          "total_K": 0.0010237234097544446,
+          "completion": -0.0010237234097544446,
+          "flat_prediction": -0.0010801227059551181,
+          "defect": 5.6399296200673526e-05,
+          "ratio": 0.9477843620083873,
+          "log_clip_effect": -1.5663575659742583e-11,
+          "renyi2_derivative": 0.000479647797830583
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 2.8638443070410015e-05,
+          "receiver_K": -0.0009271789504354688,
+          "total_K": -0.0008985405073650588,
+          "completion": 0.0008985405073650588,
+          "flat_prediction": 0.0010801227059551181,
+          "defect": -0.00018158219859005934,
+          "ratio": 0.8318874350211053,
+          "log_clip_effect": 1.0738107051526761e-11,
+          "renyi2_derivative": -0.0003847522738281421
+        }
+      ]
+    },
+    {
+      "width": 256,
+      "period": 1024,
+      "clock_width": 12,
+      "gauss_order": 12,
+      "eta": -0.00027093253887850886,
+      "flat_dilation_ratio": 0.9970904537109188,
+      "flat_surf": 0.00027093253887850886,
+      "flat_surf_bulk": 0.0002712389393594893,
+      "flat_slab_entropy": 0.016099490558818413,
+      "full_output_entropy_density": 6.076958078163837e-05,
+      "flat_surf_dilation": -0.0005402884962308471,
+      "response": [
+        {
+          "waves": 1,
+          "fixed_volume_area": 4.0,
+          "matter_K": -9.139663597064877e-06,
+          "receiver_K": 0.0010560229035718668,
+          "total_K": 0.001046883239974802,
+          "completion": -0.001046883239974802,
+          "flat_prediction": -0.0010837301555140354,
+          "defect": 3.68469155392335e-05,
+          "ratio": 0.9659999167211913,
+          "log_clip_effect": -1.6685885832732896e-11,
+          "renyi2_derivative": 0.0004965139078663728
+        },
+        {
+          "waves": 2,
+          "fixed_volume_area": -4.0,
+          "matter_K": 2.290733151150534e-05,
+          "receiver_K": -0.0009892186206678928,
+          "total_K": -0.0009663112891563874,
+          "completion": 0.0009663112891563874,
+          "flat_prediction": 0.0010837301555140354,
+          "defect": -0.00011741886635764805,
+          "ratio": 0.8916530413403936,
+          "log_clip_effect": 1.3459474322919234e-11,
+          "renyi2_derivative": -0.0004364490204864994
+        }
+      ]
+    }
+  ]
+}

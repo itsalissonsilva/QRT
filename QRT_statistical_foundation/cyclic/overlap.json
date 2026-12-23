@@ -1,0 +1,160 @@
+{
+  "center_distance": 42.0,
+  "flat": {
+    "gamma": 0.008,
+    "t": 0.3,
+    "v": 0.3942560652266446,
+    "c": 0.9000099699330236,
+    "S": 0.9602863292586805,
+    "susceptibility": 0.4938049964220183,
+    "derivative_S": -0.29062814223101974,
+    "derivative_c": -0.20861104304936706,
+    "derivative_log_price_gain": -0.0016483888366693872,
+    "derivative_log_clocked_gain": -0.0016569581136240824,
+    "flat_conditional_eta": 76.34465504367559,
+    "analytic_eta": 76.34465505752637,
+    "angular_coefficient": 1.3931579941095
+  },
+  "rows": [
+    {
+      "R": 24.0,
+      "sign": 1,
+      "support": 12.0,
+      "power": 4,
+      "strength_from_volume": 72.18750000000001,
+      "flat_collar_thickness": 12.0,
+      "flat_eta_radius": 76.31151934270177,
+      "flat_eta_planar": 76.34465504367559,
+      "signed_spectral_curvature": -3.7978878796862676,
+      "delta_K_leading": -1821.0090667730565,
+      "full_completion_leading": 1821.0090667730565,
+      "finite_radius_prediction": 1821.0090667730562,
+      "large_plane_prediction": 1821.799778482467,
+      "direct_readings": [
+        {
+          "step": 0.0002,
+          "material_edge_motion": -9.111822407703585e-08,
+          "area": 23.862778266448004,
+          "conditional_endpoints": 1821.009105151461
+        },
+        {
+          "step": 5e-05,
+          "material_edge_motion": -5.6843418860808015e-09,
+          "area": 23.862829884819803,
+          "conditional_endpoints": 1821.0090703723836
+        },
+        {
+          "step": 1e-05,
+          "material_edge_motion": 0.0,
+          "area": 23.86283317719062,
+          "conditional_endpoints": 1821.009068044077
+        }
+      ]
+    },
+    {
+      "R": 26.0,
+      "sign": 1,
+      "support": 14.0,
+      "power": 3,
+      "strength_from_volume": 42.0344387755102,
+      "flat_collar_thickness": 12.0,
+      "flat_eta_radius": 76.31642107361505,
+      "flat_eta_planar": 76.34465504367559,
+      "signed_spectral_curvature": -4.457243414354017,
+      "delta_K_leading": -2137.2937505373734,
+      "full_completion_leading": 2137.2937505373734,
+      "finite_radius_prediction": 2137.2937505373707,
+      "large_plane_prediction": 2138.0844622467816,
+      "direct_readings": [
+        {
+          "step": 0.0002,
+          "material_edge_motion": -3.398170633772679e-08,
+          "area": 28.005664034935762,
+          "conditional_endpoints": 2137.2937620503762
+        },
+        {
+          "step": 5e-05,
+          "material_edge_motion": -2.0605739337042905e-09,
+          "area": 28.00568496240885,
+          "conditional_endpoints": 2137.293752630285
+        },
+        {
+          "step": 1e-05,
+          "material_edge_motion": 3.5527136788005004e-10,
+          "area": 28.005686363030687,
+          "conditional_endpoints": 2137.2937518208346
+        }
+      ]
+    },
+    {
+      "R": 24.0,
+      "sign": -1,
+      "support": 12.0,
+      "power": 4,
+      "strength_from_volume": 72.18750000000001,
+      "flat_collar_thickness": 12.0,
+      "flat_eta_radius": 76.31151934270177,
+      "flat_eta_planar": 76.34465504367559,
+      "signed_spectral_curvature": 3.7978878796862676,
+      "delta_K_leading": 1821.0090667730565,
+      "full_completion_leading": -1821.0090667730565,
+      "finite_radius_prediction": -1821.0090667730562,
+      "large_plane_prediction": -1821.799778482467,
+      "direct_readings": [
+        {
+          "step": 0.0002,
+          "material_edge_motion": 9.111822407703585e-08,
+          "area": -23.862778266448004,
+          "conditional_endpoints": -1821.009105151461
+        },
+        {
+          "step": 5e-05,
+          "material_edge_motion": 5.6843418860808015e-09,
+          "area": -23.862829884819803,
+          "conditional_endpoints": -1821.0090703723836
+        },
+        {
+          "step": 1e-05,
+          "material_edge_motion": 0.0,
+          "area": -23.86283317719062,
+          "conditional_endpoints": -1821.009068044077
+        }
+      ]
+    },
+    {
+      "R": 26.0,
+      "sign": -1,
+      "support": 14.0,
+      "power": 3,
+      "strength_from_volume": 42.0344387755102,
+      "flat_collar_thickness": 12.0,
+      "flat_eta_radius": 76.31642107361505,
+      "flat_eta_planar": 76.34465504367559,
+      "signed_spectral_curvature": 4.457243414354017,
+      "delta_K_leading": 2137.2937505373734,
+      "full_completion_leading": -2137.2937505373734,
+      "finite_radius_prediction": -2137.2937505373707,
+      "large_plane_prediction": -2138.0844622467816,
+      "direct_readings": [
+        {
+          "step": 0.0002,
+          "material_edge_motion": 3.398170633772679e-08,
+          "area": -28.005664034935762,
+          "conditional_endpoints": -2137.2937620503762
+        },
+        {
+          "step": 5e-05,
+          "material_edge_motion": 2.0605739337042905e-09,
+          "area": -28.00568496240885,
+          "conditional_endpoints": -2137.293752630285
+        },
+        {
+          "step": 1e-05,
+          "material_edge_motion": -3.5527136788005004e-10,
+          "area": -28.005686363030687,
+          "conditional_endpoints": -2137.2937518208346
+        }
+      ]
+    }
+  ]
+}

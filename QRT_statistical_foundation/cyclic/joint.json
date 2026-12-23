@@ -1,0 +1,507 @@
+[
+  {
+    "gamma": 0.25,
+    "t": 0.3,
+    "reference": {
+      "t": 0.3,
+      "lock": 0.5590169943749473,
+      "c": 0.950391562054679,
+      "prob": [
+        0.5129556129771952,
+        0.2435221935114025,
+        0.2435221935114025
+      ],
+      "seam_S": 1.0304048908431345,
+      "schmidt_per_cosine": 1.3881905692630139,
+      "operator_error": 2.7755575615628914e-16,
+      "dc_dv": 0.18196378586728987
+    },
+    "dimension": 17920,
+    "filled_particle_number": 4,
+    "vacuum_energy": -5.244100792187527,
+    "next_Ritz_energy": -5.053613167274203,
+    "ground_residual": 1.66059751372925e-11,
+    "ideal_overlap": 0.9991672533524492,
+    "rotor_matter_entropy": 0.005353627274295056,
+    "full_site_conditional": -10.568925937841918,
+    "flat_rms_gain": 1.2387611352950056,
+    "links": 8,
+    "rows": [
+      {
+        "source": "relative_rotor",
+        "complete_conditional_slope": -0.5415934656887946,
+        "regional_modular_slope": 0.5415934656887946,
+        "summed_dcos": 0.3899522626597292,
+        "summed_dlog_rms": 0.0675002294662011,
+        "flat_predicted_completion": -0.5418982510715851,
+        "completion_minus_prediction": 0.0003047853827904401,
+        "tangent_norm": 0.7071067811865467
+      },
+      {
+        "source": "native_assisted_edge",
+        "complete_conditional_slope": 0.3045886144380561,
+        "regional_modular_slope": -0.3045886144380561,
+        "summed_dcos": -0.21195654786480894,
+        "summed_dlog_rms": -0.03668940274933774,
+        "flat_predicted_completion": 0.2945460088055324,
+        "completion_minus_prediction": 0.010042605632523738,
+        "tangent_norm": 0.4676952435511872
+      },
+      {
+        "source": "native_assisted_all",
+        "complete_conditional_slope": 2.4367089154988673,
+        "regional_modular_slope": -2.4367089154988673,
+        "summed_dcos": -1.6956523829251045,
+        "summed_dlog_rms": -0.2935152219958331,
+        "flat_predicted_completion": 2.35636807045334,
+        "completion_minus_prediction": 0.08034084504552741,
+        "tangent_norm": 1.3228312660156767
+      },
+      {
+        "source": "carrier_commutator",
+        "complete_conditional_slope": -3.4410904132597673,
+        "regional_modular_slope": 3.4410904132597673,
+        "summed_dcos": 1.5099039911165707e-14,
+        "summed_dlog_rms": 4.4200742558498535e-16,
+        "flat_predicted_completion": -3.5484775796961103e-15,
+        "completion_minus_prediction": -3.4410904132597637,
+        "tangent_norm": 1.9993935562340825
+      },
+      {
+        "source": "assisted_plus_carrier",
+        "complete_conditional_slope": -3.1365017988216954,
+        "regional_modular_slope": 3.1365017988216954,
+        "summed_dcos": -0.2119565478648126,
+        "summed_dlog_rms": -0.036689402749337345,
+        "flat_predicted_completion": 0.2945460088055292,
+        "completion_minus_prediction": -3.4310478076272246,
+        "tangent_norm": 2.053366366129235
+      },
+      {
+        "source": "total_hamiltonian_mass_commutator",
+        "complete_conditional_slope": -4.262255111880868,
+        "regional_modular_slope": 4.262255111880868,
+        "summed_dcos": 4.749152460181705e-14,
+        "summed_dlog_rms": -3.123645820741546e-16,
+        "flat_predicted_completion": 2.507692522844655e-15,
+        "completion_minus_prediction": -4.2622551118808705,
+        "tangent_norm": 2.4750961473563233
+      },
+      {
+        "source": "assisted_plus_dressed",
+        "complete_conditional_slope": -3.957666497442851,
+        "regional_modular_slope": 3.957666497442851,
+        "summed_dcos": -0.21195654786479085,
+        "summed_dlog_rms": -0.03668940274933867,
+        "flat_predicted_completion": 0.2945460088055398,
+        "completion_minus_prediction": -4.252212506248391,
+        "tangent_norm": 2.5177420193916102
+      }
+    ],
+    "entropy_finite_difference": -0.3045886117369889
+  },
+  {
+    "gamma": 0.08,
+    "t": 0.3,
+    "reference": {
+      "t": 0.3,
+      "lock": 0.5590169943749473,
+      "c": 0.950391562054679,
+      "prob": [
+        0.5129556129771952,
+        0.2435221935114025,
+        0.2435221935114025
+      ],
+      "seam_S": 1.0304048908431345,
+      "schmidt_per_cosine": 1.3881905692630139,
+      "operator_error": 2.7755575615628914e-16,
+      "dc_dv": 0.18196378586728987
+    },
+    "dimension": 17920,
+    "filled_particle_number": 4,
+    "vacuum_energy": -4.7188369609446195,
+    "next_Ritz_energy": -4.656384975172842,
+    "ground_residual": 9.526653582209728e-12,
+    "ideal_overlap": 0.9998876000729333,
+    "rotor_matter_entropy": 0.0008833999372127516,
+    "full_site_conditional": -10.589488890405192,
+    "flat_rms_gain": 1.076163349133003,
+    "links": 8,
+    "rows": [
+      {
+        "source": "relative_rotor",
+        "complete_conditional_slope": -0.5321258166576655,
+        "regional_modular_slope": 0.5321258166576655,
+        "summed_dcos": 0.3832513751894435,
+        "summed_dlog_rms": 0.027003340095812997,
+        "flat_predicted_completion": -0.532106956665792,
+        "completion_minus_prediction": -1.885999187345444e-05,
+        "tangent_norm": 0.7071067811865481
+      },
+      {
+        "source": "native_assisted_edge",
+        "complete_conditional_slope": 0.2981633018878241,
+        "regional_modular_slope": -0.2981633018878241,
+        "summed_dcos": -0.21203302307918998,
+        "summed_dlog_rms": -0.01493954152394225,
+        "flat_predicted_completion": 0.29438706271450243,
+        "completion_minus_prediction": 0.0037762391733216494,
+        "tangent_norm": 0.46770532416063887
+      },
+      {
+        "source": "native_assisted_all",
+        "complete_conditional_slope": 2.385306415106737,
+        "regional_modular_slope": -2.385306415106737,
+        "summed_dcos": -1.6962641846436237,
+        "summed_dlog_rms": -0.11951633219225595,
+        "flat_predicted_completion": 2.355096501730167,
+        "completion_minus_prediction": 0.030209913376570086,
+        "tangent_norm": 1.3228253558388736
+      },
+      {
+        "source": "carrier_commutator",
+        "complete_conditional_slope": -3.442976269365817,
+        "regional_modular_slope": 3.442976269365817,
+        "summed_dcos": -7.105433286831633e-15,
+        "summed_dlog_rms": -1.0951440820153029e-16,
+        "flat_predicted_completion": 2.158006315233837e-15,
+        "completion_minus_prediction": -3.4429762693658192,
+        "tangent_norm": 1.9999196308302984
+      },
+      {
+        "source": "assisted_plus_carrier",
+        "complete_conditional_slope": -3.1448129674779848,
+        "regional_modular_slope": 3.1448129674779848,
+        "summed_dcos": -0.2120330230791906,
+        "summed_dlog_rms": -0.014939541523942144,
+        "flat_predicted_completion": 0.2943870627145003,
+        "completion_minus_prediction": -3.439200030192485,
+        "tangent_norm": 2.0538809118419206
+      },
+      {
+        "source": "total_hamiltonian_mass_commutator",
+        "complete_conditional_slope": -3.705165541784749,
+        "regional_modular_slope": 3.705165541784749,
+        "summed_dcos": 9.545207506345132e-15,
+        "summed_dlog_rms": 5.160835521526366e-16,
+        "flat_predicted_completion": -1.0169543743360507e-14,
+        "completion_minus_prediction": -3.705165541784739,
+        "tangent_norm": 2.1520526855982096
+      },
+      {
+        "source": "assisted_plus_dressed",
+        "complete_conditional_slope": -3.4070022398969306,
+        "regional_modular_slope": 3.4070022398969306,
+        "summed_dcos": -0.21203302307918992,
+        "summed_dlog_rms": -0.014939541523942225,
+        "flat_predicted_completion": 0.29438706271450193,
+        "completion_minus_prediction": -3.7013893026114326,
+        "tangent_norm": 2.2018904048607646
+      }
+    ],
+    "entropy_finite_difference": -0.2981632992327121
+  },
+  {
+    "gamma": 0.025,
+    "t": 0.3,
+    "reference": {
+      "t": 0.3,
+      "lock": 0.5590169943749473,
+      "c": 0.950391562054679,
+      "prob": [
+        0.5129556129771952,
+        0.2435221935114025,
+        0.2435221935114025
+      ],
+      "seam_S": 1.0304048908431345,
+      "schmidt_per_cosine": 1.3881905692630139,
+      "operator_error": 2.7755575615628914e-16,
+      "dc_dv": 0.18196378586728987
+    },
+    "dimension": 17920,
+    "filled_particle_number": 4,
+    "vacuum_energy": -4.5491899319970335,
+    "next_Ritz_energy": -4.52950137852078,
+    "ground_residual": 6.0851863047572265e-12,
+    "ideal_overlap": 0.9999878724874159,
+    "rotor_matter_entropy": 0.00011452310946703432,
+    "full_site_conditional": -10.597428628486789,
+    "flat_rms_gain": 1.0237731466611741,
+    "links": 8,
+    "rows": [
+      {
+        "source": "relative_rotor",
+        "complete_conditional_slope": -0.5284199538123623,
+        "regional_modular_slope": 0.5284199538123623,
+        "summed_dcos": 0.3806299525852867,
+        "summed_dlog_rms": 0.009135690857601656,
+        "flat_predicted_completion": -0.5283957931894507,
+        "completion_minus_prediction": -2.4160622911550966e-05,
+        "tangent_norm": 0.7071067811865489
+      },
+      {
+        "source": "native_assisted_edge",
+        "complete_conditional_slope": 0.2956272105316776,
+        "regional_modular_slope": -0.2956272105316776,
+        "summed_dcos": -0.21205302564028403,
+        "summed_dlog_rms": -0.005089591280220278,
+        "flat_predicted_completion": 0.294374958986749,
+        "completion_minus_prediction": 0.0012522515449286398,
+        "tangent_norm": 0.46770696350709684
+      },
+      {
+        "source": "native_assisted_all",
+        "complete_conditional_slope": 2.3650176842508843,
+        "regional_modular_slope": -2.3650176842508843,
+        "summed_dcos": -1.696424205119854,
+        "summed_dlog_rms": -0.04071673024170365,
+        "flat_predicted_completion": 2.3549996718906043,
+        "completion_minus_prediction": 0.010018012360279993,
+        "tangent_norm": 1.3228545067216737
+      },
+      {
+        "source": "carrier_commutator",
+        "complete_conditional_slope": -3.4432396259048055,
+        "regional_modular_slope": 3.4432396259048055,
+        "summed_dcos": 6.217249043779995e-15,
+        "summed_dlog_rms": 8.793518133801037e-17,
+        "flat_predicted_completion": -5.086049934985899e-15,
+        "completion_minus_prediction": -3.4432396259048006,
+        "tangent_norm": 1.9999913911067206
+      },
+      {
+        "source": "assisted_plus_carrier",
+        "complete_conditional_slope": -3.1476124153731124,
+        "regional_modular_slope": 3.1476124153731124,
+        "summed_dcos": -0.21205302564029338,
+        "summed_dlog_rms": -0.005089591280220306,
+        "flat_predicted_completion": 0.29437495898675065,
+        "completion_minus_prediction": -3.4419873743598632,
+        "tangent_norm": 2.053951160133564
+      },
+      {
+        "source": "total_hamiltonian_mass_commutator",
+        "complete_conditional_slope": -3.525092718380924,
+        "regional_modular_slope": 3.525092718380924,
+        "summed_dcos": 5.331306685181503e-15,
+        "summed_dlog_rms": 1.4128312657578035e-16,
+        "flat_predicted_completion": -8.171621708190482e-15,
+        "completion_minus_prediction": -3.525092718380916,
+        "tangent_norm": 2.0475186212755814
+      },
+      {
+        "source": "assisted_plus_dressed",
+        "complete_conditional_slope": -3.2294655078492522,
+        "regional_modular_slope": 3.2294655078492522,
+        "summed_dcos": -0.21205302564027295,
+        "summed_dlog_rms": -0.005089591280220315,
+        "flat_predicted_completion": 0.29437495898675115,
+        "completion_minus_prediction": -3.5238404668360035,
+        "tangent_norm": 2.100129958641852
+      }
+    ],
+    "entropy_finite_difference": -0.2956272078780131
+  },
+  {
+    "gamma": 0.008,
+    "t": 0.3,
+    "reference": {
+      "t": 0.3,
+      "lock": 0.5590169943749473,
+      "c": 0.950391562054679,
+      "prob": [
+        0.5129556129771952,
+        0.2435221935114025,
+        0.2435221935114025
+      ],
+      "seam_S": 1.0304048908431345,
+      "schmidt_per_cosine": 1.3881905692630139,
+      "operator_error": 2.7755575615628914e-16,
+      "dc_dv": 0.18196378586728987
+    },
+    "dimension": 17920,
+    "filled_particle_number": 4,
+    "vacuum_energy": -4.49678898842285,
+    "next_Ritz_energy": -4.490470237707471,
+    "ground_residual": 3.4390899380823755e-11,
+    "ideal_overlap": 0.9999987177132063,
+    "rotor_matter_entropy": 1.4151834214762516e-05,
+    "full_site_conditional": -10.600040253900506,
+    "flat_rms_gain": 1.0076045156737692,
+    "links": 8,
+    "rows": [
+      {
+        "source": "relative_rotor",
+        "complete_conditional_slope": -0.5271949745663815,
+        "regional_modular_slope": 0.5271949745663815,
+        "summed_dcos": 0.3797635704811826,
+        "summed_dlog_rms": 0.0029984084981878375,
+        "flat_predicted_completion": -0.5271851508484336,
+        "completion_minus_prediction": -9.823717947887722e-06,
+        "tangent_norm": 0.7071067811865477
+      },
+      {
+        "source": "native_assisted_edge",
+        "complete_conditional_slope": 0.2947865190754758,
+        "regional_modular_slope": -0.2947865190754758,
+        "summed_dcos": -0.21205842416321946,
+        "summed_dlog_rms": -0.0016742990390512724,
+        "flat_predicted_completion": 0.2943780315460997,
+        "completion_minus_prediction": 0.00040848752937611144,
+        "tangent_norm": 0.4677071507969864
+      },
+      {
+        "source": "native_assisted_all",
+        "complete_conditional_slope": 2.3582921555917906,
+        "regional_modular_slope": -2.3582921555917906,
+        "summed_dcos": -1.6964673954075178,
+        "summed_dlog_rms": -0.013394392329031637,
+        "flat_predicted_completion": 2.3550242552912097,
+        "completion_minus_prediction": 0.0032679003005808838,
+        "tangent_norm": 1.3228682711479836
+      },
+      {
+        "source": "carrier_commutator",
+        "complete_conditional_slope": -3.443268152966474,
+        "regional_modular_slope": 3.443268152966474,
+        "summed_dcos": -7.10542743701034e-15,
+        "summed_dlog_rms": 1.4025157090483846e-17,
+        "flat_predicted_completion": -2.465926360897244e-15,
+        "completion_minus_prediction": -3.4432681529664713,
+        "tangent_norm": 1.9999990919380195
+      },
+      {
+        "source": "assisted_plus_carrier",
+        "complete_conditional_slope": -3.1484816338909787,
+        "regional_modular_slope": 3.1484816338909787,
+        "summed_dcos": -0.21205842416321555,
+        "summed_dlog_rms": -0.0016742990390513112,
+        "flat_predicted_completion": 0.29437803154610653,
+        "completion_minus_prediction": -3.4428596654370853,
+        "tangent_norm": 2.0539587013032983
+      },
+      {
+        "source": "total_hamiltonian_mass_commutator",
+        "complete_conditional_slope": -3.4694521873967057,
+        "regional_modular_slope": 3.4694521873967057,
+        "summed_dcos": 2.5360129171344073e-14,
+        "summed_dlog_rms": 3.8777314985518214e-18,
+        "flat_predicted_completion": -6.817891779086397e-16,
+        "completion_minus_prediction": -3.469452187396705,
+        "tangent_norm": 2.015206167643085
+      },
+      {
+        "source": "assisted_plus_dressed",
+        "complete_conditional_slope": -3.1746656683212273,
+        "regional_modular_slope": 3.1746656683212273,
+        "summed_dcos": -0.21205842416321685,
+        "summed_dlog_rms": -0.0016742990390512802,
+        "flat_predicted_completion": 0.29437803154610104,
+        "completion_minus_prediction": -3.469043699867328,
+        "tangent_norm": 2.068728007835718
+      }
+    ],
+    "entropy_finite_difference": -0.29478651643266574
+  },
+  {
+    "gamma": 0.08,
+    "t": 0.7,
+    "reference": {
+      "t": 0.7,
+      "lock": 0.5590169943749473,
+      "c": 0.7568949687674704,
+      "prob": [
+        0.734795978199549,
+        0.13260201090022547,
+        0.13260201090022547
+      ],
+      "seam_S": 0.7622555022590931,
+      "schmidt_per_cosine": 1.3673880209365192,
+      "operator_error": 1.1102230246251565e-16,
+      "dc_dv": 0.6824743846734812
+    },
+    "dimension": 17920,
+    "filled_particle_number": 4,
+    "vacuum_energy": -4.624935299293141,
+    "next_Ritz_energy": -4.554299556574437,
+    "ground_residual": 8.440570486979224e-12,
+    "ideal_overlap": 0.9995782478218713,
+    "rotor_matter_entropy": 0.003295084236115756,
+    "full_site_conditional": -8.424376504977463,
+    "flat_rms_gain": 1.0612434198960172,
+    "links": 8,
+    "rows": [
+      {
+        "source": "relative_rotor",
+        "complete_conditional_slope": -1.0732200505738057,
+        "regional_modular_slope": 1.0732200505738057,
+        "summed_dcos": 0.7854527551711592,
+        "summed_dlog_rms": 0.05690890184636891,
+        "flat_predicted_completion": -1.074483740194616,
+        "completion_minus_prediction": 0.0012636896208102488,
+        "tangent_norm": 0.7071067811865483
+      },
+      {
+        "source": "native_assisted_edge",
+        "complete_conditional_slope": 0.6038900832146098,
+        "regional_modular_slope": -0.6038900832146098,
+        "summed_dcos": -0.4357235734127102,
+        "summed_dlog_rms": -0.03156975376079692,
+        "flat_predicted_completion": 0.5960611784338704,
+        "completion_minus_prediction": 0.007828904780739387,
+        "tangent_norm": 0.46769932435978845
+      },
+      {
+        "source": "native_assisted_all",
+        "complete_conditional_slope": 4.831120665716489,
+        "regional_modular_slope": -4.831120665716489,
+        "summed_dcos": -3.4857885873001475,
+        "summed_dlog_rms": -0.2525580300862611,
+        "flat_predicted_completion": 4.768489427468806,
+        "completion_minus_prediction": 0.06263123824768346,
+        "tangent_norm": 1.3227552886471667
+      },
+      {
+        "source": "carrier_commutator",
+        "complete_conditional_slope": -3.44200451266016,
+        "regional_modular_slope": 3.44200451266016,
+        "summed_dcos": -5.3291077876504306e-15,
+        "summed_dlog_rms": 1.4479324555880248e-16,
+        "flat_predicted_completion": -2.7338075941605303e-15,
+        "completion_minus_prediction": -3.4420045126601573,
+        "tangent_norm": 1.9996544196198278
+      },
+      {
+        "source": "assisted_plus_carrier",
+        "complete_conditional_slope": -2.8381144294455534,
+        "regional_modular_slope": 2.8381144294455534,
+        "summed_dcos": -0.43572357341270684,
+        "summed_dlog_rms": -0.031569753760797195,
+        "flat_predicted_completion": 0.5960611784338756,
+        "completion_minus_prediction": -3.434175607879429,
+        "tangent_norm": 2.0536213029455364
+      },
+      {
+        "source": "total_hamiltonian_mass_commutator",
+        "complete_conditional_slope": -3.652789554602591,
+        "regional_modular_slope": 3.652789554602591,
+        "summed_dcos": -2.1892210266827306e-15,
+        "summed_dlog_rms": -3.6778375657307606e-16,
+        "flat_predicted_completion": 6.9440395706858885e-15,
+        "completion_minus_prediction": -3.652789554602598,
+        "tangent_norm": 2.121321296883855
+      },
+      {
+        "source": "assisted_plus_dressed",
+        "complete_conditional_slope": -3.0488994713879793,
+        "regional_modular_slope": 3.0488994713879793,
+        "summed_dcos": -0.4357235734127055,
+        "summed_dlog_rms": -0.0315697537607967,
+        "flat_predicted_completion": 0.5960611784338663,
+        "completion_minus_prediction": -3.6449606498218454,
+        "tangent_norm": 2.1714438948184904
+      }
+    ],
+    "entropy_finite_difference": -0.603890074355462
+  }
+]

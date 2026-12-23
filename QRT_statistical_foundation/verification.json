@@ -1,0 +1,89 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.4.2",
+  "scipy": "1.17.1",
+  "threadpoolctl": "3.6.0",
+  "absolute_tolerance": 2e-06,
+  "relative_tolerance": 2e-06,
+  "comparisons": [
+    {
+      "solver": "cyclic/geometry.py",
+      "data": "cyclic/geometry.json",
+      "float_values": 858,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "cyclic/joint.py",
+      "data": "cyclic/joint.json",
+      "float_values": 345,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "cyclic/overlap.py",
+      "data": "cyclic/overlap.json",
+      "float_values": 106,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "cyclic/sewing.py",
+      "data": "cyclic/sewing.json",
+      "float_values": 180,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "cyclic/shear.py",
+      "data": "cyclic/shear.json",
+      "float_values": 175,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "gap_certificate.py",
+      "data": "gap_bounds.json",
+      "float_values": 55,
+      "max_fraction_of_tolerance": 0
+    },
+    {
+      "solver": "native/all_rotors.py",
+      "data": "native/all_rotors.json",
+      "float_values": 400,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "native/energy_algebra.py",
+      "data": "native/energy_algebra.json",
+      "float_values": 420,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "native/locked.py",
+      "data": "native/locked.json",
+      "float_values": 576,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "replica/balls.py",
+      "data": "replica/balls.json",
+      "float_values": 327,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "replica/receiver.py",
+      "data": "replica/slabs.json",
+      "float_values": 363,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "sectors/balls.py",
+      "data": "sectors/balls.json",
+      "float_values": 628,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "solver": "sectors/collar.py",
+      "data": "sectors/collar.json",
+      "float_values": 771,
+      "max_fraction_of_tolerance": 0.0
+    }
+  ],
+  "scientific_checks": "passed"
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "gamma": 0.25,
+    "t": 0.3,
+    "torus_band_energy": -4.472135954999571,
+    "single_edge_lock": 0.5590169943749473,
+    "variational_ground_upper": -5.242479391784123,
+    "second_in_P": -5.044770656884853,
+    "min_excited_electron_block": -4.192627457812105,
+    "offdiagonal_norm_before_gamma": 1.5000000000000002,
+    "schur_eigenvalue_loss_bound": 0.16502508047123998,
+    "zero_charge_even_gap_lower": 0.03268365442802973,
+    "odd_parity_energy_penalty": 0.049999999999999996
+  },
+  {
+    "gamma": 0.08,
+    "t": 0.3,
+    "torus_band_energy": -4.472135954999571,
+    "single_edge_lock": 0.5590169943749473,
+    "variational_ground_upper": -4.718645854770627,
+    "second_in_P": -4.655379059602861,
+    "min_excited_electron_block": -3.6224301235496594,
+    "offdiagonal_norm_before_gamma": 1.5000000000000002,
+    "schur_eigenvalue_loss_bound": 0.013940669763426075,
+    "zero_charge_even_gap_lower": 0.04932612540434024,
+    "odd_parity_energy_penalty": 0.016
+  },
+  {
+    "gamma": 0.025,
+    "t": 0.3,
+    "torus_band_energy": -4.472135954999571,
+    "single_edge_lock": 0.5590169943749473,
+    "variational_ground_upper": -4.549170298678026,
+    "second_in_P": -4.529399425188099,
+    "min_excited_electron_block": -3.4379545154059263,
+    "offdiagonal_norm_before_gamma": 1.5000000000000002,
+    "schur_eigenvalue_loss_bound": 0.0012884296654795486,
+    "zero_charge_even_gap_lower": 0.018482443824447425,
+    "odd_parity_energy_penalty": 0.005
+  },
+  {
+    "gamma": 0.008,
+    "t": 0.3,
+    "torus_band_energy": -4.472135954999571,
+    "single_edge_lock": 0.5590169943749473,
+    "variational_ground_upper": -4.496786944976677,
+    "second_in_P": -4.4904602654599,
+    "min_excited_electron_block": -3.3809347819796827,
+    "offdiagonal_norm_before_gamma": 1.5000000000000002,
+    "schur_eigenvalue_loss_bound": 0.00012978521191628635,
+    "zero_charge_even_gap_lower": 0.006196894304860345,
+    "odd_parity_energy_penalty": 0.0015999999999999999
+  },
+  {
+    "gamma": 0.08,
+    "t": 0.7,
+    "torus_band_energy": -4.472135954999571,
+    "single_edge_lock": 0.5590169943749473,
+    "variational_ground_upper": -4.624119529551631,
+    "second_in_P": -4.552484315688614,
+    "min_excited_electron_block": -3.6224301235496594,
+    "offdiagonal_norm_before_gamma": 1.5000000000000002,
+    "schur_eigenvalue_loss_bound": 0.015482968757855544,
+    "zero_charge_even_gap_lower": 0.05615224510516181,
+    "odd_parity_energy_penalty": 0.03733333333333333
+  }
+]
