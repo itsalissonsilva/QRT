@@ -1,0 +1,1646 @@
+{
+  "segment": {
+    "coordinates": [
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "width": 2.0,
+    "extension_status": "nonempty by EG Theorem 1.1",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 0.0,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": 1.0
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": 0.0,
+      "maximum_four_point_violation": 0.0,
+      "four_point_order": [],
+      "triangle_GHZ_conversion_violation": 0.0,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "triangle": {
+    "coordinates": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        0.0
+      ],
+      [
+        0.4,
+        1.2
+      ]
+    ],
+    "width": 2.632455532033675,
+    "extension_status": "nonempty by EG Theorem 1.1",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 5.551115123125783e-16,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": 0.24025307335204238
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": 0.5194938532959157
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": 0.240253073352042
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": 3.13827064147846e-17,
+      "maximum_four_point_violation": 0.0,
+      "four_point_order": [],
+      "triangle_GHZ_conversion_violation": 0.0,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.7597469266479581
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 0.48050614670408437
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.7597469266479583
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "quadrilateral": {
+    "coordinates": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "width": 3.0,
+    "extension_status": "nonempty by EG Theorem 1.1",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 2.220446049250313e-16,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": 0.1273220037500351
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": 0.12732200375003522
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": 0.0786893258332631
+        },
+        {
+          "cut": [
+            2
+          ],
+          "weight": 0.127322003750035
+        },
+        {
+          "cut": [
+            0,
+            2
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            1,
+            2
+          ],
+          "weight": 0.4120226591665965
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2
+          ],
+          "weight": 0.1273220037500351
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": -5.298601942777178e-17,
+      "maximum_four_point_violation": 5.551115123125783e-17,
+      "four_point_order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "triangle_GHZ_conversion_violation": 2.220446049250313e-16,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            3
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 0.7453559924999299
+        },
+        {
+          "subset": [
+            0,
+            3
+          ],
+          "price": 0.3333333333333333
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.3333333333333333
+        },
+        {
+          "subset": [
+            1,
+            3
+          ],
+          "price": 0.7453559924999299
+        },
+        {
+          "subset": [
+            2,
+            3
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 0.872677996249965
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "price": 0.872677996249965
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "price": 0.872677996249965
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "price": 0.872677996249965
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "triangle_interior": {
+    "coordinates": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        2.0,
+        0.0
+      ],
+      [
+        0.4,
+        1.2
+      ],
+      [
+        0.7,
+        0.3
+      ]
+    ],
+    "width": 2.632455532033676,
+    "extension_status": "nonempty by EG Theorem 1.1",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 2.7755575615628914e-16,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": 0.18652952493475222
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": 0.4349056163532195
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": 0.018185248683965094
+        },
+        {
+          "cut": [
+            2
+          ],
+          "weight": 0.22206782466807679
+        },
+        {
+          "cut": [
+            0,
+            2
+          ],
+          "weight": 0.08458823694269652
+        },
+        {
+          "cut": [
+            1,
+            2
+          ],
+          "weight": 0.053723548417289824
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2
+          ],
+          "weight": 0.0
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": -4.470738231974267e-17,
+      "maximum_four_point_violation": 0.0,
+      "four_point_order": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "triangle_GHZ_conversion_violation": 4.440892098500626e-16,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            3
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.7597469266479578
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 0.4805061467040842
+        },
+        {
+          "subset": [
+            0,
+            3
+          ],
+          "price": 0.28930301056141383
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.759746926647958
+        },
+        {
+          "subset": [
+            1,
+            3
+          ],
+          "price": 0.5068144134544742
+        },
+        {
+          "subset": [
+            2,
+            3
+          ],
+          "price": 0.3603796100280631
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 0.9999999999999997
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "price": 0.7779321753319232
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "price": 0.5650943836467804
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "price": 0.8134704750652477
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "regular_tetrahedron": {
+    "coordinates": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.8660254037844386,
+        0.0
+      ],
+      [
+        0.5,
+        0.28867513459481287,
+        0.816496580927726
+      ]
+    ],
+    "width": 1.8245203439081783,
+    "extension_status": "nonempty by EG Theorem 1.1",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 1.1102230246251565e-16,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": 0.17786611423199905
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": 0.177866114231999
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": 0.09617851435733454
+        },
+        {
+          "cut": [
+            2
+          ],
+          "weight": 0.17786611423199905
+        },
+        {
+          "cut": [
+            0,
+            2
+          ],
+          "weight": 0.0961785143573346
+        },
+        {
+          "cut": [
+            1,
+            2
+          ],
+          "weight": 0.09617851435733465
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2
+          ],
+          "weight": 0.1778661142319991
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": -1.3010426069828355e-17,
+      "maximum_four_point_violation": 0.0,
+      "four_point_order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "triangle_GHZ_conversion_violation": 0.0,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            3
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.5480892571786673
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 0.5480892571786673
+        },
+        {
+          "subset": [
+            0,
+            3
+          ],
+          "price": 0.5480892571786673
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.5480892571786673
+        },
+        {
+          "subset": [
+            1,
+            3
+          ],
+          "price": 0.5480892571786673
+        },
+        {
+          "subset": [
+            2,
+            3
+          ],
+          "price": 0.5480892571786674
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 0.822133885768001
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "price": 0.822133885768001
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "price": 0.822133885768001
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "price": 0.822133885768001
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "irregular_tetrahedron": {
+    "coordinates": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.2,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        1.1,
+        0.0
+      ],
+      [
+        0.2,
+        0.4,
+        0.9
+      ]
+    ],
+    "width": 2.229713893845903,
+    "extension_status": "nonempty by EG Theorem 1.1",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 6.661338147750939e-16,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": 0.1098888852290354
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": 0.262301026486643
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": 0.11449207139212358
+        },
+        {
+          "cut": [
+            2
+          ],
+          "weight": 0.19080325578235402
+        },
+        {
+          "cut": [
+            0,
+            2
+          ],
+          "weight": 0.06982490665301339
+        },
+        {
+          "cut": [
+            1,
+            2
+          ],
+          "weight": 0.09617082209040367
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2
+          ],
+          "weight": 0.15651903236642695
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": -6.928051882182373e-17,
+      "maximum_four_point_violation": 0.0,
+      "four_point_order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "triangle_GHZ_conversion_violation": 3.3306690738754696e-16,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            3
+          ],
+          "price": 0.0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.5381856404590951
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 0.5113550344939173
+        },
+        {
+          "subset": [
+            0,
+            3
+          ],
+          "price": 0.4507248956405993
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.6374212603141335
+        },
+        {
+          "subset": [
+            1,
+            3
+          ],
+          "price": 0.6294829523355975
+        },
+        {
+          "subset": [
+            2,
+            3
+          ],
+          "price": 0.513318016892198
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 0.843480967633573
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "price": 0.809196744217646
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "price": 0.737698973513357
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "price": 0.8901111147709646
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "non_Euclidean_laminar_star": {
+    "extension_status": "explicit singleton quantum functional theta=(0,1/3,1/3,1/3)",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 1.1102230246251565e-16,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": 0.33333333333333337
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            2
+          ],
+          "weight": 0.3333333333333333
+        },
+        {
+          "cut": [
+            0,
+            2
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            1,
+            2
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2
+          ],
+          "weight": 0.3333333333333333
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": -0.02777777777777778,
+      "maximum_four_point_violation": 0.0,
+      "four_point_order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "triangle_GHZ_conversion_violation": 2.220446049250313e-16,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            3
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.3333333333333333
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 0.3333333333333333
+        },
+        {
+          "subset": [
+            0,
+            3
+          ],
+          "price": 0.3333333333333333
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            1,
+            3
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            2,
+            3
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "price": 0.6666666666666666
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "five_site_laminar_tree": {
+    "extension_status": "upper laminar quantum functional, VZ26 Theorem 1.9",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 0.0,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": 0.25
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            2
+          ],
+          "weight": 0.25
+        },
+        {
+          "cut": [
+            0,
+            2
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            1,
+            2
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2
+          ],
+          "weight": 0.25
+        },
+        {
+          "cut": [
+            3
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            0,
+            3
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            1,
+            3
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            0,
+            1,
+            3
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            2,
+            3
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            0,
+            2,
+            3
+          ],
+          "weight": 0.0
+        },
+        {
+          "cut": [
+            1,
+            2,
+            3
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "weight": 0.25
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": -0.024999999999999977,
+      "maximum_four_point_violation": 0.0,
+      "four_point_order": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "triangle_GHZ_conversion_violation": 0.0,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            3
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            4
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.25
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            0,
+            3
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            0,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.25
+        },
+        {
+          "subset": [
+            1,
+            3
+          ],
+          "price": 0.25
+        },
+        {
+          "subset": [
+            1,
+            4
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            2,
+            3
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            2,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            3,
+            4
+          ],
+          "price": 0.25
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            0,
+            1,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            0,
+            2,
+            4
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            0,
+            3,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            1,
+            2,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            1,
+            3,
+            4
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            2,
+            3,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "price": 0.75
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  },
+  "crossing_Hamming_square": {
+    "extension_status": "EMPTY: EG four-point certificate",
+    "tests": {
+      "cut_LP_feasible": true,
+      "cut_LP_residual": 0.0,
+      "cut_weights": [
+        {
+          "cut": [
+            0
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            1
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            0,
+            1
+          ],
+          "weight": 0.5
+        },
+        {
+          "cut": [
+            2
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            0,
+            2
+          ],
+          "weight": -0.0
+        },
+        {
+          "cut": [
+            1,
+            2
+          ],
+          "weight": 0.5
+        },
+        {
+          "cut": [
+            0,
+            1,
+            2
+          ],
+          "weight": 0.0
+        }
+      ],
+      "minimum_centered_Gram_eigenvalue": -0.24999999999999983,
+      "maximum_four_point_violation": 1.0,
+      "four_point_order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "triangle_GHZ_conversion_violation": 0.0,
+      "subset_monotonicity_violation": 0.0,
+      "prices": [
+        {
+          "subset": [
+            0
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            1
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            2
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            3
+          ],
+          "price": 0
+        },
+        {
+          "subset": [
+            0,
+            1
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            0,
+            2
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            0,
+            3
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            1,
+            2
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            1,
+            3
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            2,
+            3
+          ],
+          "price": 0.5
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            0,
+            1,
+            3
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            0,
+            2,
+            3
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        },
+        {
+          "subset": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "price": 1.0
+        }
+      ]
+    }
+  }
+}

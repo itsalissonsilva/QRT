@@ -1,0 +1,16 @@
+{
+  "ranks_U": [
+    2.0,
+    1.0
+  ],
+  "ranks_V": [
+    1.0,
+    2.0
+  ],
+  "F_U": 1.4142135623730951,
+  "F_V": 1.4142135623730951,
+  "spectral_extension_on_direct_sum": 2.8284271247461903,
+  "geometric_mean_on_direct_sum": 3.0,
+  "log_defect": 0.05889151782819191,
+  "mean_Bernoulli_reverse_KL": 0.05889151782819166
+}

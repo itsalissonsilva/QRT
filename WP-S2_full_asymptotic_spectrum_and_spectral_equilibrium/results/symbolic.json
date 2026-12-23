@@ -1,0 +1,10 @@
+{
+  "Wills_segment_product": "a*b*t**2 + a*t + b*t + 1",
+  "V2_coefficient": "a*b",
+  "binary_entropy_derivative_nats": "log((1 - p)/p)",
+  "spectral_GHZ_log_derivative": 0,
+  "entropy_derivative_at_2_over_3": "-log(2)",
+  "modular_ball_coefficient_hbar_1": "8*pi**2*ell**4/15",
+  "spectral_first_derivative_D12": "2**(2/3)*log(2)",
+  "spectral_first_derivative_D23": "-2**(2/3)*log(2)"
+}

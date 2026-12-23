@@ -1,0 +1,32 @@
+{
+  "Positive": {
+    "tetrahedra": 5,
+    "local_dihedral": 1.2309594173407747,
+    "interior_deficit": 0.12838822047571252,
+    "S3": 2.6226017195408895,
+    "Regge_with_boundary": 16.478292590803246,
+    "local_V1": 1.8245203439081783,
+    "local_extension": "EG nonempty in each tetrahedron",
+    "full_overlap_extension": "not certified"
+  },
+  "Zero": {
+    "tetrahedra": 5,
+    "local_dihedral": 1.2566370614359172,
+    "interior_deficit": 0.0,
+    "S3": 2.6500198353888065,
+    "Regge_with_boundary": 16.650565693449433,
+    "local_V1": 1.8300039670777615,
+    "local_extension": "EG nonempty in each tetrahedron",
+    "full_overlap_extension": "not certified"
+  },
+  "Negative": {
+    "tetrahedra": 6,
+    "local_dihedral": 1.2309594173407747,
+    "interior_deficit": -1.1025711968650622,
+    "S3": 2.947122063449067,
+    "Regge_with_boundary": 18.51731404752798,
+    "local_V1": 1.8245203439081783,
+    "local_extension": "EG nonempty in each tetrahedron",
+    "full_overlap_extension": "not certified"
+  }
+}
