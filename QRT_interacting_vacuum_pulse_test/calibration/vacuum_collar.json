@@ -1,0 +1,83 @@
+{
+  "units": "hbar=c=epsilon=1; natural logarithms; eta=I/(2 proper area)",
+  "light_species_convergence": [
+    {
+      "cells": 16,
+      "quadrature_order": 8,
+      "bessel_join": 8,
+      "light_density": 0.0007155836477263909
+    },
+    {
+      "cells": 32,
+      "quadrature_order": 8,
+      "bessel_join": 8,
+      "light_density": 0.0007138684841048028
+    },
+    {
+      "cells": 64,
+      "quadrature_order": 8,
+      "bessel_join": 8,
+      "light_density": 0.0007134385033506225
+    },
+    {
+      "cells": 128,
+      "quadrature_order": 8,
+      "bessel_join": 8,
+      "light_density": 0.0007133310398504699
+    },
+    {
+      "cells": 256,
+      "quadrature_order": 8,
+      "bessel_join": 8,
+      "light_density": 0.0007133041800596496
+    },
+    {
+      "cells": 128,
+      "quadrature_order": 12,
+      "bessel_join": 8,
+      "light_density": 0.0007133310398038994
+    },
+    {
+      "cells": 128,
+      "quadrature_order": 8,
+      "bessel_join": 7,
+      "light_density": 0.0007133310188829287
+    }
+  ],
+  "light_a_squared_extrapolations": [
+    0.0007132967628976067,
+    0.0007132951764325625,
+    0.0007132952186837523,
+    0.0007132952267960428
+  ],
+  "check_longitudinal_information": [
+    {
+      "t": 1.0,
+      "direct_information_128_cells": 0.014898106258611765,
+      "leading_continuum_tail": 0.014236734093691677
+    },
+    {
+      "t": 4.0,
+      "direct_information_128_cells": 1.8340972657959753e-05,
+      "leading_continuum_tail": 1.8308838152851924e-05
+    },
+    {
+      "t": 6.0,
+      "direct_information_128_cells": 2.755270773757701e-07,
+      "leading_continuum_tail": 2.751031746639365e-07
+    },
+    {
+      "t": 7.0,
+      "direct_information_128_cells": 3.4591873032674414e-08,
+      "leading_continuum_tail": 3.451713529977024e-08
+    },
+    {
+      "t": 8.0,
+      "direct_information_128_cells": 4.387451624232597e-09,
+      "leading_continuum_tail": 4.374264579920624e-09
+    }
+  ],
+  "continuum_asymptotic_eta_mass_24": 3.1013001045342533e-23,
+  "log10_continuum_asymptotic_eta_mass_512": -445.7185404286391,
+  "eta_vacuum_leading": 0.0007132952267960428
+}

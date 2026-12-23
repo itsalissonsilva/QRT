@@ -1,0 +1,221 @@
+{
+  "observable": "d<right-wedge K>/d(pair amplitude) at zero, hbar=c=1",
+  "generator": "2 pi integral at t=0 over x dot n>0 of (x dot n) T00 d3x",
+  "fixed_order": "Minimal canonical scalar T, leading term of the interacting vacuum expansion",
+  "normalization": "Same normalized packets and quadrature nodes for the Cauchy/horizon comparison",
+  "archive_orders": [
+    44,
+    24,
+    4,
+    8
+  ],
+  "comparisons": [
+    {
+      "center": 2.6,
+      "relative_to_largest": 2.446958540123406e-15,
+      "checks": [
+        {
+          "source": "x",
+          "max_abs_difference": 3.3306690738754696e-16,
+          "max_abs_boost": 0.9301167809597578
+        },
+        {
+          "source": "y",
+          "max_abs_difference": 3.3306690738754696e-16,
+          "max_abs_boost": 0.9301167809597578
+        },
+        {
+          "source": "z",
+          "max_abs_difference": 3.3306690738754696e-16,
+          "max_abs_boost": 0.9301167809597576
+        },
+        {
+          "source": "xy_plus",
+          "max_abs_difference": 6.661338147750939e-16,
+          "max_abs_boost": 0.9301167809597578
+        },
+        {
+          "source": "xz_plus",
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_abs_boost": 0.9301167809597578
+        },
+        {
+          "source": "yz_plus",
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_abs_boost": 0.9301167809597579
+        },
+        {
+          "source": "trace",
+          "max_abs_difference": 2.220446049250313e-16,
+          "max_abs_boost": 0.919992577090714
+        },
+        {
+          "source": "xz_shear",
+          "max_abs_difference": 2.275957200481571e-15,
+          "max_abs_boost": 0.1186071721916112
+        },
+        {
+          "source": "mixture",
+          "max_abs_difference": 9.992007221626409e-16,
+          "max_abs_boost": 0.9027645731637068
+        }
+      ]
+    },
+    {
+      "center": 3.2,
+      "relative_to_largest": 1.783011007445688e-15,
+      "checks": [
+        {
+          "source": "x",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9651346407750153
+        },
+        {
+          "source": "y",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9651346407750153
+        },
+        {
+          "source": "z",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9651346407750153
+        },
+        {
+          "source": "xy_plus",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9651346407750153
+        },
+        {
+          "source": "xz_plus",
+          "max_abs_difference": 6.661338147750939e-16,
+          "max_abs_boost": 0.9651346407750152
+        },
+        {
+          "source": "yz_plus",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9651346407750154
+        },
+        {
+          "source": "trace",
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_abs_boost": 0.9404050087343079
+        },
+        {
+          "source": "xz_shear",
+          "max_abs_difference": 1.7208456881689926e-15,
+          "max_abs_boost": 0.18800262757845743
+        },
+        {
+          "source": "mixture",
+          "max_abs_difference": 9.992007221626409e-16,
+          "max_abs_boost": 0.9035008006665602
+        }
+      ]
+    },
+    {
+      "center": 3.6,
+      "relative_to_largest": 1.657535739072421e-15,
+      "checks": [
+        {
+          "source": "x",
+          "max_abs_difference": 6.661338147750939e-16,
+          "max_abs_boost": 0.9712148871114873
+        },
+        {
+          "source": "y",
+          "max_abs_difference": 6.661338147750939e-16,
+          "max_abs_boost": 0.9712148871114873
+        },
+        {
+          "source": "z",
+          "max_abs_difference": 6.661338147750939e-16,
+          "max_abs_boost": 0.9712148871114873
+        },
+        {
+          "source": "xy_plus",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9712148871114868
+        },
+        {
+          "source": "xz_plus",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9712148871114868
+        },
+        {
+          "source": "yz_plus",
+          "max_abs_difference": 4.440892098500626e-16,
+          "max_abs_boost": 0.9712148871114868
+        },
+        {
+          "source": "trace",
+          "max_abs_difference": 5.551115123125783e-16,
+          "max_abs_boost": 0.9377138805436191
+        },
+        {
+          "source": "xz_shear",
+          "max_abs_difference": 1.609823385706477e-15,
+          "max_abs_boost": 0.2190076455301331
+        },
+        {
+          "source": "mixture",
+          "max_abs_difference": 9.992007221626409e-16,
+          "max_abs_boost": 0.8940523589148454
+        }
+      ]
+    }
+  ],
+  "direct_spatial_check": {
+    "center": 3.2,
+    "source": "z",
+    "ray": "z",
+    "phases": [
+      0.5235987755982988,
+      2.6179938779914944
+    ],
+    "fourier_boost": [
+      -0.9651346257774823,
+      0.9651346257774823
+    ],
+    "archived_null_boost": [
+      -0.9651346407750149,
+      0.9651346407750149
+    ],
+    "matched_epsilon": 0.005580770283598585,
+    "matched_finite_phase_half_difference": -0.005386026891419864,
+    "relative_change_refining_charge_at_fixed_norm": 1.5539316389201474e-08,
+    "spatial_integrals": [
+      {
+        "cutoff": 150,
+        "boost": [
+          -0.9652449910298387,
+          0.9652449910298387
+        ],
+        "max_relative_error": 0.00011435218404631797
+      },
+      {
+        "cutoff": 300,
+        "boost": [
+          -0.9651455465655868,
+          0.9651455465655866
+        ],
+        "max_relative_error": 1.1315300283420981e-05
+      },
+      {
+        "cutoff": 500,
+        "boost": [
+          -0.9651344784285351,
+          0.9651344784285348
+        ],
+        "max_relative_error": 1.5267191078027764e-07
+      },
+      {
+        "cutoff": 800,
+        "boost": [
+          -0.965134627468491,
+          0.9651346274684902
+        ],
+        "max_relative_error": 1.7520962458661415e-09
+      }
+    ]
+  }
+}

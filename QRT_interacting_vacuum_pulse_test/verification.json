@@ -1,0 +1,16 @@
+{
+  "clean_rebuild": true,
+  "initial_files": "Python sources only",
+  "numerical_records": [
+    "pulses/packets.json",
+    "calibration/vacuum_collar.json",
+    "optics/sidebands.json",
+    "calibration/boost.json",
+    "comparison.json",
+    "optics/packet_spectroscopy.json",
+    "results.json"
+  ],
+  "figure_regenerated": true,
+  "phase_energy": 0.0001,
+  "checks": "Source rank, energy, affine moments, boost, optical sign, channel ratios and convergence."
+}

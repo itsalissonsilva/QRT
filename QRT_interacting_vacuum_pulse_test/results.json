@@ -1,0 +1,286 @@
+{
+  "eta": 0.0007132952267960428,
+  "matched_energy": 0.0001,
+  "bands": [
+    {
+      "center": 2.6,
+      "settings": [
+        {
+          "launch_k_over_M": 0.35,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            8.589058190434185e-14,
+            1.9572346895979188e-15,
+            1.9572346895979164e-15,
+            5.062217025865245e-16,
+            5.062217025865221e-16,
+            3.5047446618059625e-16
+          ],
+          "trace_to_shear_required_eta": 3.086514881693417,
+          "xz_shear": {
+            "half_flux": 0.00017685690967774562,
+            "moment": -0.00011638389236507407,
+            "modular": 0.0007312615625006028,
+            "predicted_area": 1.0251877974639765,
+            "detected_area": -5.713378087544768e-15,
+            "raw_crest_area": -5.727088140659319e-15
+          }
+        },
+        {
+          "launch_k_over_M": 0.55,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            8.589057566886299e-14,
+            1.9572346951012195e-15,
+            1.9572346951012156e-15,
+            5.062217040099498e-16,
+            5.06221704009946e-16,
+            3.504744670564676e-16
+          ],
+          "trace_to_shear_required_eta": 3.086515115412304,
+          "xz_shear": {
+            "half_flux": 0.00017685690967774562,
+            "moment": -0.00011638389236507407,
+            "modular": 0.0007312615625006028,
+            "predicted_area": 1.0251877974639765,
+            "detected_area": -5.713378103609835e-15,
+            "raw_crest_area": -5.724954530601732e-15
+          }
+        },
+        {
+          "launch_k_over_M": 0.85,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            8.589056111941024e-14,
+            1.9572347079425068e-15,
+            1.9572347079425064e-15,
+            5.062217073312276e-16,
+            5.062217073312252e-16,
+            3.5047446910007e-16
+          ],
+          "trace_to_shear_required_eta": 3.086515660756573,
+          "xz_shear": {
+            "half_flux": 0.00017685690967774562,
+            "moment": -0.00011638389236507407,
+            "modular": 0.0007312615625006028,
+            "predicted_area": 1.0251877974639765,
+            "detected_area": -5.713378141094932e-15,
+            "raw_crest_area": -5.7217133180571924e-15
+          }
+        },
+        {
+          "launch_k_over_M": 5.0,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            8.588972010719163e-14,
+            1.9572354502022583e-15,
+            1.957235450202255e-15,
+            5.06221899310288e-16,
+            5.062218993102839e-16,
+            3.5047458722678894e-16
+          ],
+          "trace_to_shear_required_eta": 3.0865471839659495,
+          "xz_shear": {
+            "half_flux": 0.00017685690967774562,
+            "moment": -0.00011638389236507407,
+            "modular": 0.0007312615625006028,
+            "predicted_area": 1.0251877974639765,
+            "detected_area": -5.713380307830921e-15,
+            "raw_crest_area": -5.712350442708601e-15
+          }
+        }
+      ]
+    },
+    {
+      "center": 3.2,
+      "settings": [
+        {
+          "launch_k_over_M": 0.35,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            1.8875093403806394e-13,
+            6.728229253193684e-15,
+            6.728229253193674e-15,
+            1.7401978853358772e-15,
+            1.7401978853358608e-15,
+            1.20197138502223e-15
+          ],
+          "trace_to_shear_required_eta": 1.953824829845641,
+          "xz_shear": {
+            "half_flux": 0.000309741284848045,
+            "moment": -0.00016681852094211247,
+            "modular": 0.0010481516797489101,
+            "predicted_area": 1.4694500122438292,
+            "detected_area": -1.251197166901612e-14,
+            "raw_crest_area": -1.256061033760342e-14
+          }
+        },
+        {
+          "launch_k_over_M": 0.55,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            1.8875092070310997e-13,
+            6.728229305819417e-15,
+            6.728229305819414e-15,
+            1.74019789894706e-15,
+            1.740197898947056e-15,
+            1.2019713938075307e-15
+          ],
+          "trace_to_shear_required_eta": 1.95382498416427,
+          "xz_shear": {
+            "half_flux": 0.000309741284848045,
+            "moment": -0.00016681852094211247,
+            "modular": 0.0010481516797489101,
+            "predicted_area": 1.4694500122438292,
+            "detected_area": -1.251197176688048e-14,
+            "raw_crest_area": -1.2553626364763397e-14
+          }
+        },
+        {
+          "launch_k_over_M": 0.85,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            1.887508895882125e-13,
+            6.728229428613159e-15,
+            6.728229428613155e-15,
+            1.7401979307067647e-15,
+            1.7401979307067601e-15,
+            1.2019714143059772e-15
+          ],
+          "trace_to_shear_required_eta": 1.953825344241205,
+          "xz_shear": {
+            "half_flux": 0.000309741284848045,
+            "moment": -0.00016681852094211247,
+            "modular": 0.0010481516797489101,
+            "predicted_area": 1.4694500122438292,
+            "detected_area": -1.2511971995230618e-14,
+            "raw_crest_area": -1.2543021807983971e-14
+          }
+        },
+        {
+          "launch_k_over_M": 5.0,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            1.8874909102924245e-13,
+            6.728236526464451e-15,
+            6.728236526464449e-15,
+            1.7401997665040351e-15,
+            1.7401997665040302e-15,
+            1.201972599180904e-15
+          ],
+          "trace_to_shear_required_eta": 1.9538461582282043,
+          "xz_shear": {
+            "half_flux": 0.000309741284848045,
+            "moment": -0.00016681852094211247,
+            "modular": 0.0010481516797489101,
+            "predicted_area": 1.4694500122438292,
+            "detected_area": -1.2511985194559923e-14,
+            "raw_crest_area": -1.2512427499929403e-14
+          }
+        }
+      ]
+    },
+    {
+      "center": 3.6,
+      "settings": [
+        {
+          "launch_k_over_M": 0.35,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            2.6104840910440135e-13,
+            1.0865137840717722e-14,
+            1.0865137840717718e-14,
+            2.8101732540288876e-15,
+            2.810173254028868e-15,
+            1.938885296888915e-15
+          ],
+          "trace_to_shear_required_eta": 1.667016902533214,
+          "xz_shear": {
+            "half_flux": 0.00038236911886005,
+            "moment": -0.00018336260804602847,
+            "modular": 0.0011521012447609396,
+            "predicted_area": 1.615181486543674,
+            "detected_area": -1.7397078764817043e-14,
+            "raw_crest_area": -1.7483500985636477e-14
+          }
+        },
+        {
+          "launch_k_over_M": 0.55,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            2.6104838904445855e-13,
+            1.0865137964989062e-14,
+            1.0865137964989053e-14,
+            2.8101732861707188e-15,
+            2.8101732861707124e-15,
+            1.9388853177547187e-15
+          ],
+          "trace_to_shear_required_eta": 1.6670170508263051,
+          "xz_shear": {
+            "half_flux": 0.00038236911886005,
+            "moment": -0.00018336260804602847,
+            "modular": 0.0011521012447609396,
+            "predicted_area": 1.615181486543674,
+            "detected_area": -1.7397078963798163e-14,
+            "raw_crest_area": -1.7471234603415243e-14
+          }
+        },
+        {
+          "launch_k_over_M": 0.85,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            2.610483422379184e-13,
+            1.0865138254955429e-14,
+            1.0865138254955413e-14,
+            2.810173361167679e-15,
+            2.810173361167668e-15,
+            1.9388853664415205e-15
+          ],
+          "trace_to_shear_required_eta": 1.667017396843622,
+          "xz_shear": {
+            "half_flux": 0.00038236911886005,
+            "moment": -0.00018336260804602847,
+            "modular": 0.0011521012447609396,
+            "predicted_area": 1.615181486543674,
+            "detected_area": -1.7397079428087215e-14,
+            "raw_crest_area": -1.7452616020953758e-14
+          }
+        },
+        {
+          "launch_k_over_M": 5.0,
+          "matched_channels": 36,
+          "wrong_sign_channels": 36,
+          "optical_singular_values": [
+            2.610456366394273e-13,
+            1.0865155015903527e-14,
+            1.0865155015903515e-14,
+            2.8101776962411214e-15,
+            2.8101776962411202e-15,
+            1.93888818071397e-15
+          ],
+          "trace_to_shear_required_eta": 1.667037398158293,
+          "xz_shear": {
+            "half_flux": 0.00038236911886005,
+            "moment": -0.00018336260804602847,
+            "modular": 0.0011521012447609396,
+            "predicted_area": 1.615181486543674,
+            "detected_area": -1.7397106265440036e-14,
+            "raw_crest_area": -1.739895076548968e-14
+          }
+        }
+      ]
+    }
+  ],
+  "number_of_packet_probe_readouts": 1512
+}
