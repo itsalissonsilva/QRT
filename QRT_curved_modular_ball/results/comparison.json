@@ -1,0 +1,1494 @@
+{
+  "cases": {
+    "P24_T24_R3_A+0.15": {
+      "P": 24,
+      "T": 24,
+      "A": 0.15,
+      "R": 3.0,
+      "periods_x": 1,
+      "stations": 59,
+      "dimension": 236,
+      "min_occ": 4.6644054435805015e-06,
+      "max_occ": 0.9999953355945559,
+      "central_bond_inferred": 1.533033852670154,
+      "central_bond_expected": 1.3101779621330154,
+      "phase_rms_error": 0.06172103028843537,
+      "phase_rms_motion": 0.3807925970053602,
+      "beyond_native_fraction_squared": 0.016796429131976542,
+      "center_velocities": [
+        [
+          1.0534324599409821,
+          0.9140488480685219
+        ],
+        [
+          1.044941195756931,
+          0.9140488480685222
+        ],
+        [
+          1.0449411957570236,
+          0.9140488480685222
+        ]
+      ],
+      "mean_boundary_slope": 0.9756422090683291,
+      "main": {
+        "trace_prediction": 0.12629851653043722,
+        "unit_slope_prediction": 0.1053471715393821,
+        "parabolic_distance": 0.10038254516406464
+      },
+      "compact": {
+        "trace_prediction": 0.134274035847761,
+        "unit_slope_prediction": 0.11309188475529308,
+        "parabolic_distance": 0.10787145247171794
+      },
+      "regulator_max_relative_shift": 5.532552574626177e-16
+    },
+    "P24_T24_R3_A+0.3": {
+      "P": 24,
+      "T": 24,
+      "A": 0.3,
+      "R": 3.0,
+      "periods_x": 1,
+      "stations": 59,
+      "dimension": 236,
+      "min_occ": 4.705153598528328e-06,
+      "max_occ": 0.9999952948464021,
+      "central_bond_inferred": 1.5351002911658402,
+      "central_bond_expected": 1.269961769271963,
+      "phase_rms_error": 0.0713480526404389,
+      "phase_rms_motion": 0.3806476628782711,
+      "beyond_native_fraction_squared": 0.01674690315324867,
+      "center_velocities": [
+        [
+          1.0547553433970276,
+          0.8838294162831981
+        ],
+        [
+          1.044801773463697,
+          0.8838294162831981
+        ],
+        [
+          1.0448017734637451,
+          0.8838294162831981
+        ]
+      ],
+      "mean_boundary_slope": 0.9518600512696389,
+      "main": {
+        "trace_prediction": 0.1548764480046474,
+        "unit_slope_prediction": 0.11343997856440394,
+        "parabolic_distance": 0.10375993728692737
+      },
+      "compact": {
+        "trace_prediction": 0.16248374310543687,
+        "unit_slope_prediction": 0.12078994602954,
+        "parabolic_distance": 0.11063743228954147
+      },
+      "regulator_max_relative_shift": 4.798024945990492e-16
+    },
+    "P24_T24_R3_A+0": {
+      "P": 24,
+      "T": 24,
+      "A": 0.0,
+      "R": 3.0,
+      "periods_x": 1,
+      "stations": 59,
+      "dimension": 236,
+      "min_occ": 4.6387919173612525e-06,
+      "max_occ": 0.9999953612080819,
+      "central_bond_inferred": 1.5306546527112785,
+      "central_bond_expected": 1.3520710059171506,
+      "phase_rms_error": 0.05260677144988885,
+      "phase_rms_motion": 0.38089998573183653,
+      "beyond_native_fraction_squared": 0.01684375882541045,
+      "center_velocities": [
+        [
+          1.051975345013134,
+          0.945534636949286
+        ],
+        [
+          1.0449580212272662,
+          0.945534636949286
+        ],
+        [
+          1.0449580212272234,
+          0.945534636949286
+        ]
+      ],
+      "mean_boundary_slope": 0.9999999999999958,
+      "main": {
+        "trace_prediction": 0.09695385530468456,
+        "unit_slope_prediction": 0.09695385530468092,
+        "parabolic_distance": 0.09695385530467847
+      },
+      "compact": {
+        "trace_prediction": 0.10502382562255036,
+        "unit_slope_prediction": 0.1050238256225467,
+        "parabolic_distance": 0.10502382562254411
+      },
+      "regulator_max_relative_shift": 5.291234490576614e-16
+    },
+    "P24_T24_R3_A-0.15": {
+      "P": 24,
+      "T": 24,
+      "A": -0.15,
+      "R": 3.0,
+      "periods_x": 1,
+      "stations": 59,
+      "dimension": 236,
+      "min_occ": 4.6265615460082915e-06,
+      "max_occ": 0.9999953734384537,
+      "central_bond_inferred": 1.52800025698179,
+      "central_bond_expected": 1.3957065704523466,
+      "phase_rms_error": 0.0447718431884573,
+      "phase_rms_motion": 0.38097458547137597,
+      "beyond_native_fraction_squared": 0.01688914502709371,
+      "center_velocities": [
+        [
+          1.0504040005573834,
+          0.9783348215214792
+        ],
+        [
+          1.04486772612916,
+          0.9783348215214793
+        ],
+        [
+          1.0448677261291162,
+          0.9783348215214792
+        ]
+      ],
+      "mean_boundary_slope": 1.024927473847694,
+      "main": {
+        "trace_prediction": 0.06762420532537473,
+        "unit_slope_prediction": 0.08829218822479995,
+        "parabolic_distance": 0.09349107211225699
+      },
+      "compact": {
+        "trace_prediction": 0.07505055813590081,
+        "unit_slope_prediction": 0.09659809055373125,
+        "parabolic_distance": 0.1021096723278672
+      },
+      "regulator_max_relative_shift": 4.1781320048675395e-16
+    },
+    "P24_T24_R3_A-0.3": {
+      "P": 24,
+      "T": 24,
+      "A": -0.3,
+      "R": 3.0,
+      "periods_x": 1,
+      "stations": 61,
+      "dimension": 244,
+      "min_occ": 3.943389536770805e-06,
+      "max_occ": 0.9999960566104634,
+      "central_bond_inferred": 1.5417251151123696,
+      "central_bond_expected": 1.4411526032764002,
+      "phase_rms_error": 0.04223913514300439,
+      "phase_rms_motion": 0.3840746974375334,
+      "beyond_native_fraction_squared": 0.016371311093260177,
+      "center_velocities": [
+        [
+          1.0717303396009166,
+          1.0124989644846778
+        ],
+        [
+          1.048438247221518,
+          1.0124989644846778
+        ],
+        [
+          1.048438247221483,
+          1.0124989644846778
+        ]
+      ],
+      "mean_boundary_slope": 1.050417225092353,
+      "main": {
+        "trace_prediction": 0.048289131409893445,
+        "unit_slope_prediction": 0.08655580233237545,
+        "parabolic_distance": 0.0970880797484899
+      },
+      "compact": {
+        "trace_prediction": 0.054584707049172655,
+        "unit_slope_prediction": 0.09603553004228155,
+        "parabolic_distance": 0.10719046279312189
+      },
+      "regulator_max_relative_shift": 4.165353815423444e-16
+    },
+    "P32_T32_R4_A+0.15": {
+      "P": 32,
+      "T": 32,
+      "A": 0.15,
+      "R": 4.0,
+      "periods_x": 1,
+      "stations": 153,
+      "dimension": 612,
+      "min_occ": 1.571108260306221e-07,
+      "max_occ": 0.9999998428891743,
+      "central_bond_inferred": 1.949068649139365,
+      "central_bond_expected": 1.8303977023345075,
+      "phase_rms_error": 0.07049544811745982,
+      "phase_rms_motion": 0.46782448392399884,
+      "beyond_native_fraction_squared": 0.015859256938765998,
+      "center_velocities": [
+        [
+          1.7392458027082203,
+          1.5606259371422013
+        ],
+        [
+          1.7365092685782582,
+          1.560625937142201
+        ],
+        [
+          1.736509268574255,
+          1.560625937142201
+        ]
+      ],
+      "mean_boundary_slope": 0.9756422090683291,
+      "main": {
+        "trace_prediction": 0.09576673321159161,
+        "unit_slope_prediction": 0.07397402113523019,
+        "parabolic_distance": 0.06865578587749753
+      },
+      "compact": {
+        "trace_prediction": 0.10121985195089081,
+        "unit_slope_prediction": 0.07891905716402704,
+        "parabolic_distance": 0.07317790135612338
+      },
+      "regulator_max_relative_shift": 6.105214032008732e-16
+    },
+    "P32_T32_R4_A+0.3": {
+      "P": 32,
+      "T": 32,
+      "A": 0.3,
+      "R": 4.0,
+      "periods_x": 1,
+      "stations": 137,
+      "dimension": 548,
+      "min_occ": 2.424427082339941e-07,
+      "max_occ": 0.9999997575572923,
+      "central_bond_inferred": 1.880913799932756,
+      "central_bond_expected": 1.7741269367149144,
+      "phase_rms_error": 0.07095714012784675,
+      "phase_rms_motion": 0.4572923274806719,
+      "beyond_native_fraction_squared": 0.013042164597223183,
+      "center_velocities": [
+        [
+          1.714086388398324,
+          1.508857753002155
+        ],
+        [
+          1.6895009108260837,
+          1.5088577530021545
+        ],
+        [
+          1.6895009108266883,
+          1.5088577530021545
+        ]
+      ],
+      "mean_boundary_slope": 0.9518600512696389,
+      "main": {
+        "trace_prediction": 0.1046916834326279,
+        "unit_slope_prediction": 0.06136202979716012,
+        "parabolic_distance": 0.05124617486804617
+      },
+      "compact": {
+        "trace_prediction": 0.10862438199667847,
+        "unit_slope_prediction": 0.06419178569322949,
+        "parabolic_distance": 0.05300109883610188
+      },
+      "regulator_max_relative_shift": 6.265016010114877e-16
+    },
+    "P32_T32_R4_A+0": {
+      "P": 32,
+      "T": 32,
+      "A": 0.0,
+      "R": 4.0,
+      "periods_x": 1,
+      "stations": 169,
+      "dimension": 676,
+      "min_occ": 8.216022859186223e-09,
+      "max_occ": 0.9999999917839775,
+      "central_bond_inferred": 2.3215877827291385,
+      "central_bond_expected": 1.889053254437857,
+      "phase_rms_error": 0.0773712532329156,
+      "phase_rms_motion": 0.49890816540674915,
+      "beyond_native_fraction_squared": 0.01687600187995253,
+      "center_velocities": [
+        [
+          1.8514784977605931,
+          1.6145801498929788
+        ],
+        [
+          1.827121860545621,
+          1.6145801498929786
+        ],
+        [
+          1.827121860545336,
+          1.6145801498929786
+        ]
+      ],
+      "mean_boundary_slope": 0.9999999999999958,
+      "main": {
+        "trace_prediction": 0.11690741703850262,
+        "unit_slope_prediction": 0.11690741703849894,
+        "parabolic_distance": 0.11690741703849673
+      },
+      "compact": {
+        "trace_prediction": 0.1353590871682417,
+        "unit_slope_prediction": 0.13535908716823802,
+        "parabolic_distance": 0.13535908716823608
+      },
+      "regulator_max_relative_shift": 5.216916759889844e-16
+    },
+    "P32_T32_R4_A-0.15": {
+      "P": 32,
+      "T": 32,
+      "A": -0.15,
+      "R": 4.0,
+      "periods_x": 1,
+      "stations": 169,
+      "dimension": 676,
+      "min_occ": 8.196512924704375e-09,
+      "max_occ": 0.9999999918034879,
+      "central_bond_inferred": 2.3198961200258363,
+      "central_bond_expected": 1.9501904596173472,
+      "phase_rms_error": 0.06452861099174916,
+      "phase_rms_motion": 0.498817950706015,
+      "beyond_native_fraction_squared": 0.01691860868632611,
+      "center_velocities": [
+        [
+          1.8476404244721603,
+          1.6708043641595955
+        ],
+        [
+          1.8277592782630558,
+          1.6708043641595955
+        ],
+        [
+          1.8277592782666028,
+          1.6708043641595955
+        ]
+      ],
+      "mean_boundary_slope": 1.024927473847694,
+      "main": {
+        "trace_prediction": 0.0867447822883572,
+        "unit_slope_prediction": 0.10814060158650322,
+        "parabolic_distance": 0.11357953777281565
+      },
+      "compact": {
+        "trace_prediction": 0.10593663382558419,
+        "unit_slope_prediction": 0.12738019040533974,
+        "parabolic_distance": 0.13302449665313576
+      },
+      "regulator_max_relative_shift": 4.66740161914074e-16
+    },
+    "P32_T32_R4_A-0.3": {
+      "P": 32,
+      "T": 32,
+      "A": -0.3,
+      "R": 4.0,
+      "periods_x": 1,
+      "stations": 169,
+      "dimension": 676,
+      "min_occ": 8.224562609670564e-09,
+      "max_occ": 0.9999999917754377,
+      "central_bond_inferred": 2.317522710007604,
+      "central_bond_expected": 2.0139097775890766,
+      "phase_rms_error": 0.05311556135476863,
+      "phase_rms_motion": 0.4986853858952569,
+      "beyond_native_fraction_squared": 0.016953151965660496,
+      "center_velocities": [
+        [
+          1.843744118611541,
+          1.7293852521530777
+        ],
+        [
+          1.8282089845094947,
+          1.7293852521530775
+        ],
+        [
+          1.828208984514506,
+          1.7293852521530775
+        ]
+      ],
+      "mean_boundary_slope": 1.050417225092353,
+      "main": {
+        "trace_prediction": 0.05659434746129527,
+        "unit_slope_prediction": 0.09903350901344792,
+        "parabolic_distance": 0.11020663543120465
+      },
+      "compact": {
+        "trace_prediction": 0.07554732963466336,
+        "unit_slope_prediction": 0.11899909374352315,
+        "parabolic_distance": 0.1306181274150304
+      },
+      "regulator_max_relative_shift": 4.517092677864101e-16
+    },
+    "P32_T48_R4_A+0.3_X2": {
+      "P": 32,
+      "T": 48,
+      "A": 0.3,
+      "R": 4.0,
+      "periods_x": 2,
+      "stations": 137,
+      "dimension": 548,
+      "min_occ": 2.416236787542327e-07,
+      "max_occ": 0.9999997583763209,
+      "central_bond_inferred": 1.8813221759291507,
+      "central_bond_expected": 1.7741269367149144,
+      "phase_rms_error": 0.07108738769861497,
+      "phase_rms_motion": 0.45746861381252046,
+      "beyond_native_fraction_squared": 0.013039269069863635,
+      "center_velocities": [
+        [
+          1.7091913103545964,
+          1.508857753002155
+        ],
+        [
+          1.6945570870109405,
+          1.5088577530021545
+        ],
+        [
+          1.6945570870125242,
+          1.5088577530021545
+        ]
+      ],
+      "mean_boundary_slope": 0.9518600512696389,
+      "main": {
+        "trace_prediction": 0.10540096298242085,
+        "unit_slope_prediction": 0.062018411501788745,
+        "parabolic_distance": 0.05185909685390686
+      },
+      "compact": {
+        "trace_prediction": 0.10918185341511627,
+        "unit_slope_prediction": 0.06472372485713002,
+        "parabolic_distance": 0.053509550876682216
+      },
+      "regulator_max_relative_shift": 4.285693628502014e-16
+    },
+    "P32_T48_R4_A+0_X2": {
+      "P": 32,
+      "T": 48,
+      "A": 0.0,
+      "R": 4.0,
+      "periods_x": 2,
+      "stations": 169,
+      "dimension": 676,
+      "min_occ": 8.342783211034974e-09,
+      "max_occ": 0.9999999916572164,
+      "central_bond_inferred": 2.31981321736298,
+      "central_bond_expected": 1.889053254437857,
+      "phase_rms_error": 0.07713436959975414,
+      "phase_rms_motion": 0.49871002434874595,
+      "beyond_native_fraction_squared": 0.016884662406700723,
+      "center_velocities": [
+        [
+          1.8373355697429268,
+          1.6145801498929788
+        ],
+        [
+          1.832917816449838,
+          1.6145801498929786
+        ],
+        [
+          1.832917816448463,
+          1.6145801498929786
+        ]
+      ],
+      "mean_boundary_slope": 0.9999999999999958,
+      "main": {
+        "trace_prediction": 0.11637490768067929,
+        "unit_slope_prediction": 0.1163749076806756,
+        "parabolic_distance": 0.11637490768067339
+      },
+      "compact": {
+        "trace_prediction": 0.1347883730679794,
+        "unit_slope_prediction": 0.13478837306797573,
+        "parabolic_distance": 0.13478837306797375
+      },
+      "regulator_max_relative_shift": 4.1311309077505486e-16
+    },
+    "P32_T48_R4_A-0.3_X2": {
+      "P": 32,
+      "T": 48,
+      "A": -0.3,
+      "R": 4.0,
+      "periods_x": 2,
+      "stations": 169,
+      "dimension": 676,
+      "min_occ": 8.575064557308505e-09,
+      "max_occ": 0.9999999914249361,
+      "central_bond_inferred": 2.3121921460219705,
+      "central_bond_expected": 2.0139097775890766,
+      "phase_rms_error": 0.05259214885363786,
+      "phase_rms_motion": 0.49803568046971725,
+      "beyond_native_fraction_squared": 0.016976460582632247,
+      "center_velocities": [
+        [
+          1.8238445039895363,
+          1.7293852521530777
+        ],
+        [
+          1.831803127533224,
+          1.7293852521530775
+        ],
+        [
+          1.83180312753671,
+          1.7293852521530775
+        ]
+      ],
+      "mean_boundary_slope": 1.050417225092353,
+      "main": {
+        "trace_prediction": 0.05455649605528767,
+        "unit_slope_prediction": 0.09705385197111524,
+        "parabolic_distance": 0.10825483756410278
+      },
+      "compact": {
+        "trace_prediction": 0.07347522457390572,
+        "unit_slope_prediction": 0.11703480512326953,
+        "parabolic_distance": 0.12868330371348458
+      },
+      "regulator_max_relative_shift": 5.375922557176358e-16
+    },
+    "P40_T40_R5_A+0.15": {
+      "P": 40,
+      "T": 40,
+      "A": 0.15,
+      "R": 5.0,
+      "periods_x": 1,
+      "stations": 283,
+      "dimension": 1132,
+      "min_occ": 3.923086829737005e-10,
+      "max_occ": 0.9999999996076928,
+      "central_bond_inferred": 2.6443380892504305,
+      "central_bond_expected": 2.3361735495521447,
+      "phase_rms_error": 0.04960201967293092,
+      "phase_rms_motion": 0.4989361077029362,
+      "beyond_native_fraction_squared": 0.01678675815276054,
+      "center_velocities": [
+        [
+          2.3149832486655826,
+          2.1829128576066466
+        ],
+        [
+          2.2819830452861916,
+          2.1829128576066466
+        ],
+        [
+          2.2819830453063514,
+          2.1829128576066466
+        ]
+      ],
+      "mean_boundary_slope": 0.9756422090683291,
+      "main": {
+        "trace_prediction": 0.04812775685365991,
+        "unit_slope_prediction": 0.02720541780489251,
+        "parabolic_distance": 0.022896526823126685
+      },
+      "compact": {
+        "trace_prediction": 0.058470400063783665,
+        "unit_slope_prediction": 0.036020782822043115,
+        "parabolic_distance": 0.030491556134503422
+      },
+      "regulator_max_relative_shift": 3.7374723726136205e-16
+    },
+    "P40_T40_R5_A+0.3": {
+      "P": 40,
+      "T": 40,
+      "A": 0.3,
+      "R": 5.0,
+      "periods_x": 1,
+      "stations": 275,
+      "dimension": 1100,
+      "min_occ": 4.5785069593546643e-10,
+      "max_occ": 0.9999999995421502,
+      "central_bond_inferred": 2.629701419615205,
+      "central_bond_expected": 2.264184755453702,
+      "phase_rms_error": 0.05554787178582706,
+      "phase_rms_motion": 0.4940693155364888,
+      "beyond_native_fraction_squared": 0.017040702401640573,
+      "center_velocities": [
+        [
+          2.2827109430519017,
+          2.1104313674425623
+        ],
+        [
+          2.2695038494379958,
+          2.1104313674425623
+        ],
+        [
+          2.2695038494366115,
+          2.110431367442562
+        ]
+      ],
+      "mean_boundary_slope": 0.9518600512696389,
+      "main": {
+        "trace_prediction": 0.06994087787181026,
+        "unit_slope_prediction": 0.026700540649522344,
+        "parabolic_distance": 0.019078458021757325
+      },
+      "compact": {
+        "trace_prediction": 0.07867458426521742,
+        "unit_slope_prediction": 0.03302559583194686,
+        "parabolic_distance": 0.02201110959602119
+      },
+      "regulator_max_relative_shift": 3.371772354739022e-16
+    },
+    "P40_T40_R5_A+0": {
+      "P": 40,
+      "T": 40,
+      "A": 0.0,
+      "R": 5.0,
+      "periods_x": 1,
+      "stations": 283,
+      "dimension": 1132,
+      "min_occ": 3.9041202275309593e-10,
+      "max_occ": 0.9999999996095897,
+      "central_bond_inferred": 2.6434056021754677,
+      "central_bond_expected": 2.4112426035502796,
+      "phase_rms_error": 0.043690812542046854,
+      "phase_rms_motion": 0.4988303142505363,
+      "beyond_native_fraction_squared": 0.01681489729869068,
+      "center_velocities": [
+        [
+          2.310038632299333,
+          2.2584643341840516
+        ],
+        [
+          2.283093413251559,
+          2.2584643341840516
+        ],
+        [
+          2.2830934132526925,
+          2.2584643341840516
+        ]
+      ],
+      "mean_boundary_slope": 0.9999999999999958,
+      "main": {
+        "trace_prediction": 0.020184910958319854,
+        "unit_slope_prediction": 0.02018491095831747,
+        "parabolic_distance": 0.020184910958315785
+      },
+      "compact": {
+        "trace_prediction": 0.02786502840457252,
+        "unit_slope_prediction": 0.027865028404568917,
+        "parabolic_distance": 0.0278650284045666
+      },
+      "regulator_max_relative_shift": 4.0105892630519817e-16
+    },
+    "P40_T40_R5_A-0.15": {
+      "P": 40,
+      "T": 40,
+      "A": -0.15,
+      "R": 5.0,
+      "periods_x": 1,
+      "stations": 291,
+      "dimension": 1164,
+      "min_occ": 3.5741261294424615e-10,
+      "max_occ": 0.9999999996425868,
+      "central_bond_inferred": 2.6703340932206334,
+      "central_bond_expected": 2.4895193510582616,
+      "phase_rms_error": 0.042827346763540164,
+      "phase_rms_motion": 0.5098901367930908,
+      "beyond_native_fraction_squared": 0.01681655519416103,
+      "center_velocities": [
+        [
+          2.4040188675101364,
+          2.3372043589318503
+        ],
+        [
+          2.306242909890365,
+          2.3372043589318503
+        ],
+        [
+          2.306242909895263,
+          2.3372043589318503
+        ]
+      ],
+      "mean_boundary_slope": 1.024927473847694,
+      "main": {
+        "trace_prediction": 0.02619011837606726,
+        "unit_slope_prediction": 0.03336900909152339,
+        "parabolic_distance": 0.037568739468586
+      },
+      "compact": {
+        "trace_prediction": 0.02851725608030979,
+        "unit_slope_prediction": 0.0443970504889363,
+        "parabolic_distance": 0.04967977527142589
+      },
+      "regulator_max_relative_shift": 4.1387865308932966e-16
+    },
+    "P40_T40_R5_A-0.3": {
+      "P": 40,
+      "T": 40,
+      "A": -0.3,
+      "R": 5.0,
+      "periods_x": 1,
+      "stations": 299,
+      "dimension": 1196,
+      "min_occ": 2.8646736383646624e-10,
+      "max_occ": 0.999999999713532,
+      "central_bond_inferred": 2.707997218788451,
+      "central_bond_expected": 2.571136085544956,
+      "phase_rms_error": 0.04598844807120839,
+      "phase_rms_motion": 0.5169760739660825,
+      "beyond_native_fraction_squared": 0.01675425238489081,
+      "center_velocities": [
+        [
+          2.4690694357359613,
+          2.419255336385853
+        ],
+        [
+          2.32422313798156,
+          2.419255336385853
+        ],
+        [
+          2.324223137986197,
+          2.419255336385853
+        ]
+      ],
+      "mean_boundary_slope": 1.050417225092353,
+      "main": {
+        "trace_prediction": 0.04051639330202161,
+        "unit_slope_prediction": 0.041638619044937014,
+        "parabolic_distance": 0.05031267098791503
+      },
+      "compact": {
+        "trace_prediction": 0.032745419963462016,
+        "unit_slope_prediction": 0.04955102817303334,
+        "parabolic_distance": 0.06010414427039791
+      },
+      "regulator_max_relative_shift": 4.789657860410343e-16
+    },
+    "P48_T48_R6_A+0.15": {
+      "P": 48,
+      "T": 48,
+      "A": 0.15,
+      "R": 6.0,
+      "periods_x": 1,
+      "stations": 515,
+      "dimension": 2060,
+      "min_occ": 1.090157914141719e-12,
+      "max_occ": 0.9999999999989108,
+      "central_bond_inferred": 3.3660093211720943,
+      "central_bond_expected": 2.8347704118026114,
+      "phase_rms_error": 0.06044785132685177,
+      "phase_rms_motion": 0.5531856138506566,
+      "beyond_native_fraction_squared": 0.016274727379895215,
+      "center_velocities": [
+        [
+          3.023677451414292,
+          2.783787511002624
+        ],
+        [
+          3.021224848969229,
+          2.7837875110026244
+        ],
+        [
+          3.0212248484050357,
+          2.783787511002624
+        ]
+      ],
+      "mean_boundary_slope": 0.9756422090683291,
+      "main": {
+        "trace_prediction": 0.07787621710637332,
+        "unit_slope_prediction": 0.05570097664098816,
+        "parabolic_distance": 0.05027536692294358
+      },
+      "compact": {
+        "trace_prediction": 0.08114130340952201,
+        "unit_slope_prediction": 0.05867133262599891,
+        "parabolic_distance": 0.052891369347796736
+      },
+      "regulator_max_relative_shift": 9.617490417040595e-05
+    },
+    "P48_T48_R6_A+0.3": {
+      "P": 48,
+      "T": 48,
+      "A": 0.3,
+      "R": 6.0,
+      "periods_x": 1,
+      "stations": 499,
+      "dimension": 1996,
+      "min_occ": 9.878924815823659e-12,
+      "max_occ": 0.9999999999901221,
+      "central_bond_inferred": 3.205296420231484,
+      "central_bond_expected": 2.747270800657805,
+      "phase_rms_error": 0.06650748389639284,
+      "phase_rms_motion": 0.5417059408444375,
+      "beyond_native_fraction_squared": 0.016100573675212115,
+      "center_velocities": [
+        [
+          2.960018902508803,
+          2.6913000624712278
+        ],
+        [
+          2.966536040603807,
+          2.6913000624712278
+        ],
+        [
+          2.9665360407425463,
+          2.6913000624712278
+        ]
+      ],
+      "mean_boundary_slope": 0.9518600512696389,
+      "main": {
+        "trace_prediction": 0.09079380387144904,
+        "unit_slope_prediction": 0.0460420649611388,
+        "parabolic_distance": 0.035451546890730004
+      },
+      "compact": {
+        "trace_prediction": 0.09406063255252013,
+        "unit_slope_prediction": 0.04891678400784072,
+        "parabolic_distance": 0.037554800837973884
+      },
+      "regulator_max_relative_shift": 4.1938649946580155e-05
+    },
+    "P48_T48_R6_A+0": {
+      "P": 48,
+      "T": 48,
+      "A": 0.0,
+      "R": 6.0,
+      "periods_x": 1,
+      "stations": 531,
+      "dimension": 2124,
+      "min_occ": 9.51299652986263e-13,
+      "max_occ": 0.9999999999990498,
+      "central_bond_inferred": 3.389929414891135,
+      "central_bond_expected": 2.9260355029585603,
+      "phase_rms_error": 0.05069766745252332,
+      "phase_rms_motion": 0.5593235959749596,
+      "beyond_native_fraction_squared": 0.015957750108399615,
+      "center_velocities": [
+        [
+          3.0895841722592103,
+          2.8801985718231466
+        ],
+        [
+          3.0377694243779283,
+          2.880198571823147
+        ],
+        [
+          3.0377694246175038,
+          2.8801985718231466
+        ]
+      ],
+      "mean_boundary_slope": 0.9999999999999958,
+      "main": {
+        "trace_prediction": 0.05782238145734205,
+        "unit_slope_prediction": 0.05782238145733836,
+        "parabolic_distance": 0.05782238145733618
+      },
+      "compact": {
+        "trace_prediction": 0.05927855087801125,
+        "unit_slope_prediction": 0.0592785508780075,
+        "parabolic_distance": 0.05927855087800532
+      },
+      "regulator_max_relative_shift": 7.414718947753064e-05
+    },
+    "P48_T48_R6_A-0.15": {
+      "P": 48,
+      "T": 48,
+      "A": -0.15,
+      "R": 6.0,
+      "periods_x": 1,
+      "stations": 531,
+      "dimension": 2124,
+      "min_occ": 9.487073587419547e-13,
+      "max_occ": 0.9999999999990519,
+      "central_bond_inferred": 3.388736645656703,
+      "central_bond_expected": 3.021223473297898,
+      "phase_rms_error": 0.0389761432524479,
+      "phase_rms_motion": 0.5590465890998261,
+      "beyond_native_fraction_squared": 0.015992032952035107,
+      "center_velocities": [
+        [
+          3.0820889726199976,
+          2.9806851766079685
+        ],
+        [
+          3.038976085498021,
+          2.9806851766079676
+        ],
+        [
+          3.038976085955895,
+          2.9806851766079685
+        ]
+      ],
+      "mean_boundary_slope": 1.024927473847694,
+      "main": {
+        "trace_prediction": 0.028241480240650853,
+        "unit_slope_prediction": 0.04856987569411802,
+        "parabolic_distance": 0.05420200431719297
+      },
+      "compact": {
+        "trace_prediction": 0.02928345379755837,
+        "unit_slope_prediction": 0.05052129339808652,
+        "parabolic_distance": 0.05648658345767803
+      },
+      "regulator_max_relative_shift": 7.473219976586169e-05
+    },
+    "P48_T48_R6_A-0.3": {
+      "P": 48,
+      "T": 48,
+      "A": -0.3,
+      "R": 6.0,
+      "periods_x": 1,
+      "stations": 533,
+      "dimension": 2132,
+      "min_occ": 9.481627848873283e-13,
+      "max_occ": 0.9999999999990513,
+      "central_bond_inferred": 3.3885193656247314,
+      "central_bond_expected": 3.1204978117295434,
+      "phase_rms_error": 0.03573760571503789,
+      "phase_rms_motion": 0.5593166973385328,
+      "beyond_native_fraction_squared": 0.016125612352771435,
+      "center_velocities": [
+        [
+          3.080920671977571,
+          3.0854042012031133
+        ],
+        [
+          3.042095251761491,
+          3.0854042012031133
+        ],
+        [
+          3.042095253609916,
+          3.0854042012031124
+        ]
+      ],
+      "mean_boundary_slope": 1.050417225092353,
+      "main": {
+        "trace_prediction": 0.022867496527953647,
+        "unit_slope_prediction": 0.04035214594901036,
+        "parabolic_distance": 0.05172331138888301
+      },
+      "compact": {
+        "trace_prediction": 0.019362299142861684,
+        "unit_slope_prediction": 0.042887438681061894,
+        "parabolic_distance": 0.05501073257162551
+      },
+      "regulator_max_relative_shift": 7.796507599059942e-05
+    }
+  },
+  "signed": [
+    {
+      "P": 24,
+      "R": 3.0,
+      "T": 24,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        59,
+        59,
+        59
+      ],
+      "measured_norm_over_flat": 0.012082106495456754,
+      "trace_prediction": {
+        "norm_over_flat": 0.21280356608483975,
+        "relative_difference": 17.291943592920816,
+        "cosine": 0.34663393278988497
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.0643305655013171,
+        "relative_difference": 5.016843459005889,
+        "cosine": 0.3926268687158924
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.029875832559935953,
+        "relative_difference": 2.189727105705716,
+        "cosine": 0.4690168159040748
+      }
+    },
+    {
+      "P": 24,
+      "R": 3.0,
+      "T": 24,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        59,
+        59,
+        59
+      ],
+      "measured_norm_over_flat": 0.011447454634410293,
+      "trace_prediction": {
+        "norm_over_flat": 0.20783123115680383,
+        "relative_difference": 17.79895236813005,
+        "cosine": 0.3803271915048926
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.06101480630185996,
+        "relative_difference": 4.972675291163587,
+        "cosine": 0.4391455923711186
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.026324861148702174,
+        "relative_difference": 1.9443648613116895,
+        "cosine": 0.5452460653737938
+      }
+    },
+    {
+      "P": 24,
+      "R": 3.0,
+      "T": 24,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        61,
+        59,
+        59
+      ],
+      "measured_norm_over_flat": 0.01950127145970512,
+      "trace_prediction": {
+        "norm_over_flat": 0.2129674028378201,
+        "relative_difference": 10.12909760841515,
+        "cosine": 0.808690506579354
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.06437627961270788,
+        "relative_difference": 2.5742815245176365,
+        "cosine": 0.7982942304196523
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.029875272246058127,
+        "relative_difference": 1.0468915996849133,
+        "cosine": 0.7346562438160618
+      }
+    },
+    {
+      "P": 24,
+      "R": 3.0,
+      "T": 24,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        61,
+        59,
+        59
+      ],
+      "measured_norm_over_flat": 0.02214231439280342,
+      "trace_prediction": {
+        "norm_over_flat": 0.20799492379310763,
+        "relative_difference": 8.647738237841367,
+        "cosine": 0.7694319187384784
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.0610628389369236,
+        "relative_difference": 2.1054339956290096,
+        "cosine": 0.7564698594547036
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.026324556581229792,
+        "relative_difference": 0.9203088085614521,
+        "cosine": 0.6587996432211176
+      }
+    },
+    {
+      "P": 32,
+      "R": 4.0,
+      "T": 32,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        169,
+        169,
+        153
+      ],
+      "measured_norm_over_flat": 0.19161596279576612,
+      "trace_prediction": {
+        "norm_over_flat": 0.2046198074929788,
+        "relative_difference": 0.24896655779700705,
+        "cosine": 0.9731338421273849
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.05938932629159742,
+        "relative_difference": 0.702911999798889,
+        "cosine": 0.971120843190484
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.02401159042711963,
+        "relative_difference": 0.8836824874432048,
+        "cosine": 0.9369013367449182
+      }
+    },
+    {
+      "P": 32,
+      "R": 4.0,
+      "T": 32,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        169,
+        169,
+        153
+      ],
+      "measured_norm_over_flat": 0.24168718720267396,
+      "trace_prediction": {
+        "norm_over_flat": 0.1958074738559445,
+        "relative_difference": 0.33726756227916244,
+        "cosine": 0.952038643588567
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.05376671972261717,
+        "relative_difference": 0.7911321612020721,
+        "cosine": 0.9520641680336359
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.017599128565920143,
+        "relative_difference": 0.9339584543086797,
+        "cosine": 0.9134033330599286
+      }
+    },
+    {
+      "P": 32,
+      "R": 4.0,
+      "T": 32,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        169,
+        169,
+        137
+      ],
+      "measured_norm_over_flat": 0.13385888159829254,
+      "trace_prediction": {
+        "norm_over_flat": 0.2047795747086586,
+        "relative_difference": 0.5854348531104028,
+        "cosine": 0.9797269668949679
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.05943567632511457,
+        "relative_difference": 0.5732799201615826,
+        "cosine": 0.9780039641645033
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.024011032576057054,
+        "relative_difference": 0.8328312088010221,
+        "cosine": 0.9437393044097274
+      }
+    },
+    {
+      "P": 32,
+      "R": 4.0,
+      "T": 32,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        169,
+        169,
+        137
+      ],
+      "measured_norm_over_flat": 0.16144300022732405,
+      "trace_prediction": {
+        "norm_over_flat": 0.195965561455821,
+        "relative_difference": 0.38367989905135036,
+        "cosine": 0.9581971192252553
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.05381604940351886,
+        "relative_difference": 0.6867973593206315,
+        "cosine": 0.9591107933206681
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.017598958591535686,
+        "relative_difference": 0.9004320404347375,
+        "cosine": 0.922414204707054
+      }
+    },
+    {
+      "P": 32,
+      "R": 4.0,
+      "T": 48,
+      "periods_x": 2,
+      "A": 0.3,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        169,
+        169,
+        137
+      ],
+      "measured_norm_over_flat": 0.12949076511407512,
+      "trace_prediction": {
+        "norm_over_flat": 0.2048723196920844,
+        "relative_difference": 0.643800590533098,
+        "cosine": 0.9761101775344695
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.059462594834069946,
+        "relative_difference": 0.5619434932121076,
+        "cosine": 0.9746087583615723
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.02402190720953293,
+        "relative_difference": 0.8277570581341063,
+        "cosine": 0.941273605165933
+      }
+    },
+    {
+      "P": 32,
+      "R": 4.0,
+      "T": 48,
+      "periods_x": 2,
+      "A": 0.3,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        169,
+        169,
+        137
+      ],
+      "measured_norm_over_flat": 0.15729359933742898,
+      "trace_prediction": {
+        "norm_over_flat": 0.1960711381629228,
+        "relative_difference": 0.4173721816122319,
+        "cosine": 0.9545046284566339
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.05384504287177441,
+        "relative_difference": 0.6804491629234981,
+        "cosine": 0.955494268699921
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.01760844005390444,
+        "relative_difference": 0.89815161227341,
+        "cosine": 0.9194391353242481
+      }
+    },
+    {
+      "P": 40,
+      "R": 5.0,
+      "T": 40,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        291,
+        283,
+        283
+      ],
+      "measured_norm_over_flat": 0.07829201640701064,
+      "trace_prediction": {
+        "norm_over_flat": 0.22713209769425494,
+        "relative_difference": 2.136015513364115,
+        "cosine": 0.8365401045763664
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.06498396110303852,
+        "relative_difference": 0.5505761397396727,
+        "cosine": 0.8347986266036987
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.02489794207319365,
+        "relative_difference": 0.7666166164869295,
+        "cosine": 0.8072475706924395
+      }
+    },
+    {
+      "P": 40,
+      "R": 5.0,
+      "T": 40,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        291,
+        283,
+        283
+      ],
+      "measured_norm_over_flat": 0.09133791111290998,
+      "trace_prediction": {
+        "norm_over_flat": 0.21985833279580747,
+        "relative_difference": 1.7353427177818677,
+        "cosine": 0.7857328581957527
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.059804794845634245,
+        "relative_difference": 0.6286499044002882,
+        "cosine": 0.7892272162186116
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.018715549819301066,
+        "relative_difference": 0.8533100376677065,
+        "cosine": 0.7658392660151405
+      }
+    },
+    {
+      "P": 40,
+      "R": 5.0,
+      "T": 40,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        299,
+        283,
+        275
+      ],
+      "measured_norm_over_flat": 0.08877504728984678,
+      "trace_prediction": {
+        "norm_over_flat": 0.2273101204130258,
+        "relative_difference": 1.7971234111004413,
+        "cosine": 0.8448681887705585
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.06503642235695122,
+        "relative_difference": 0.5292531302392,
+        "cosine": 0.8576265243671156
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.02489744818893385,
+        "relative_difference": 0.7698870458114637,
+        "cosine": 0.8663214872026246
+      }
+    },
+    {
+      "P": 40,
+      "R": 5.0,
+      "T": 40,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        299,
+        283,
+        275
+      ],
+      "measured_norm_over_flat": 0.08965584042918302,
+      "trace_prediction": {
+        "norm_over_flat": 0.220036008951252,
+        "relative_difference": 1.7139983379555523,
+        "cosine": 0.8323288745135579
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.059860327261209365,
+        "relative_difference": 0.5667445722257872,
+        "cosine": 0.8421709448413719
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.0187153843431438,
+        "relative_difference": 0.8326346218890126,
+        "cosine": 0.839041863953811
+      }
+    },
+    {
+      "P": 48,
+      "R": 6.0,
+      "T": 48,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        531,
+        531,
+        515
+      ],
+      "measured_norm_over_flat": 0.04608965934532955,
+      "trace_prediction": {
+        "norm_over_flat": 0.2167886241911181,
+        "relative_difference": 3.9396582029459903,
+        "cosine": 0.8082284177301625
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.06161329894939381,
+        "relative_difference": 0.7537832913747704,
+        "cosine": 0.8299143919948389
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.022931451270068882,
+        "relative_difference": 0.6187171651542976,
+        "cosine": 0.8690106185785406
+      }
+    },
+    {
+      "P": 48,
+      "R": 6.0,
+      "T": 48,
+      "periods_x": 1,
+      "A": 0.15,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        531,
+        531,
+        515
+      ],
+      "measured_norm_over_flat": 0.03372378785516302,
+      "trace_prediction": {
+        "norm_over_flat": 0.21209571467867497,
+        "relative_difference": 5.497438647762544,
+        "cosine": 0.8214261779511842
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.05725196850411598,
+        "relative_difference": 1.0280080591400618,
+        "cosine": 0.8321076177143074
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.017105133760131775,
+        "relative_difference": 0.6340896815062497,
+        "cosine": 0.8430338924018987
+      }
+    },
+    {
+      "P": 48,
+      "R": 6.0,
+      "T": 48,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "main",
+      "counts_minus_flat_plus": [
+        533,
+        531,
+        499
+      ],
+      "measured_norm_over_flat": 0.05281987279849485,
+      "trace_prediction": {
+        "norm_over_flat": 0.21695895269854354,
+        "relative_difference": 3.157387624368423,
+        "cosine": 0.9619741295241931
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.06166384203189694,
+        "relative_difference": 0.3233442083815474,
+        "cosine": 0.9672288229441867
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.02293104311979814,
+        "relative_difference": 0.5945433207901353,
+        "cosine": 0.9616705486587199
+      }
+    },
+    {
+      "P": 48,
+      "R": 6.0,
+      "T": 48,
+      "periods_x": 1,
+      "A": 0.3,
+      "channel": "compact",
+      "counts_minus_flat_plus": [
+        533,
+        531,
+        499
+      ],
+      "measured_norm_over_flat": 0.047491238588792034,
+      "trace_prediction": {
+        "norm_over_flat": 0.21226757349515166,
+        "relative_difference": 3.5169206638758035,
+        "cosine": 0.9630281816862292
+      },
+      "unit_slope_prediction": {
+        "norm_over_flat": 0.057305982436396743,
+        "relative_difference": 0.3723826042714813,
+        "cosine": 0.9602380428910942
+      },
+      "parabolic_distance": {
+        "norm_over_flat": 0.017104995085995927,
+        "relative_difference": 0.6832443076780517,
+        "cosine": 0.9202569061627769
+      }
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "cases": [
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": -0.3,
+      "degree": 7,
+      "center_w_over_R": 0.5334347796864627,
+      "center_small_ball": 0.5334127232328546,
+      "curvature_at_center_R2": 0.9622864291062123,
+      "relative_rms_tf": 0.013888196908019958,
+      "relative_max_tf": 0.03211608751928613,
+      "max_trace_equation_error_over_6": 3.9122507307827924e-08,
+      "max_abs_boundary_w_over_R": 4.556948400005316e-11,
+      "rms_small_ball_error_over_R": 0.0005696102691724634,
+      "boundary": {
+        "area_weighted_mean": 1.050417225092353,
+        "polar": 1.049636704587301,
+        "equatorial": 1.0505863339431702,
+        "area_over_4piR2": 0.9521670165994511
+      },
+      "sites": 169
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": -0.15,
+      "degree": 7,
+      "center_w_over_R": 0.5163608299570437,
+      "center_small_ball": 0.5167063616164272,
+      "curvature_at_center_R2": 0.48114321455310616,
+      "relative_rms_tf": 0.006683584699145852,
+      "relative_max_tf": 0.015198591316208683,
+      "max_trace_equation_error_over_6": 1.359864813347637e-09,
+      "max_abs_boundary_w_over_R": 9.034381596425484e-13,
+      "rms_small_ball_error_over_R": 0.0003496776334275362,
+      "boundary": {
+        "area_weighted_mean": 1.024927473847694,
+        "polar": 1.0251133497900382,
+        "equatorial": 1.0246927306827853,
+        "area_over_4piR2": 0.9754987905709417
+      },
+      "sites": 169
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.0,
+      "degree": 7,
+      "center_w_over_R": 0.49999999999999684,
+      "center_small_ball": 0.5,
+      "curvature_at_center_R2": -0.0,
+      "relative_rms_tf": 3.1757078540936057e-14,
+      "relative_max_tf": 2.0015259856184432e-13,
+      "max_trace_equation_error_over_6": 7.183142969324763e-14,
+      "max_abs_boundary_w_over_R": 7.366133445639912e-14,
+      "rms_small_ball_error_over_R": 1.0679383955373801e-14,
+      "boundary": {
+        "area_weighted_mean": 0.9999999999999958,
+        "polar": 1.0000000000000562,
+        "equatorial": 1.0000000000000269,
+        "area_over_4piR2": 0.9999999999999863
+      },
+      "sites": 169
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.15,
+      "degree": 7,
+      "center_w_over_R": 0.4843230788377277,
+      "center_small_ball": 0.4832936383835727,
+      "curvature_at_center_R2": -0.48114321455310616,
+      "relative_rms_tf": 0.006243434662270903,
+      "relative_max_tf": 0.013614151987791676,
+      "max_trace_equation_error_over_6": 1.6204963297165403e-11,
+      "max_abs_boundary_w_over_R": 9.239849403296478e-13,
+      "rms_small_ball_error_over_R": 0.0005507738470470891,
+      "boundary": {
+        "area_weighted_mean": 0.9756422090683291,
+        "polar": 0.9745098230968212,
+        "equatorial": 0.9764478409373815,
+        "area_over_4piR2": 1.025719598022823
+      },
+      "sites": 153
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.3,
+      "degree": 7,
+      "center_w_over_R": 0.46930197700731896,
+      "center_small_ball": 0.4665872767671454,
+      "curvature_at_center_R2": -0.9622864291062123,
+      "relative_rms_tf": 0.012112785956160724,
+      "relative_max_tf": 0.02577103554014535,
+      "max_trace_equation_error_over_6": 9.38904139620907e-11,
+      "max_abs_boundary_w_over_R": 2.409429837038836e-12,
+      "rms_small_ball_error_over_R": 0.0013222085112209916,
+      "boundary": {
+        "area_weighted_mean": 0.9518600512696389,
+        "polar": 0.9488360896076256,
+        "equatorial": 0.9539786447347459,
+        "area_over_4piR2": 1.0527089640898741
+      },
+      "sites": 137
+    },
+    {
+      "P": 32.0,
+      "R": 2.6666666666666665,
+      "A": -0.3,
+      "degree": 7,
+      "center_w_over_R": 0.5148650776631446,
+      "center_small_ball": 0.514850099214602,
+      "curvature_at_center_R2": 0.4276828573805388,
+      "relative_rms_tf": 0.006220964852930067,
+      "relative_max_tf": 0.012657549686757589,
+      "max_trace_equation_error_over_6": 1.4161923485763359e-10,
+      "max_abs_boundary_w_over_R": 5.502955202487675e-13,
+      "rms_small_ball_error_over_R": 0.00010776225321548583,
+      "boundary": {
+        "area_weighted_mean": 1.0231807033799436,
+        "polar": 1.0249691511544736,
+        "equatorial": 1.0222603354577364,
+        "area_over_4piR2": 0.9773914171929408
+      },
+      "sites": 59
+    },
+    {
+      "P": 32.0,
+      "R": 2.6666666666666665,
+      "A": -0.15,
+      "degree": 7,
+      "center_w_over_R": 0.5073591678415178,
+      "center_small_ball": 0.5074250496073011,
+      "curvature_at_center_R2": 0.2138414286902694,
+      "relative_rms_tf": 0.003068953155888887,
+      "relative_max_tf": 0.006168415739959635,
+      "max_trace_equation_error_over_6": 4.990082421348537e-12,
+      "max_abs_boundary_w_over_R": 3.1203901349720075e-13,
+      "rms_small_ball_error_over_R": 6.81789745395948e-05,
+      "boundary": {
+        "area_weighted_mean": 1.0115257831812972,
+        "polar": 1.012505721642873,
+        "equatorial": 1.0110092114460136,
+        "area_over_4piR2": 0.988571772207985
+      },
+      "sites": 59
+    },
+    {
+      "P": 32.0,
+      "R": 2.6666666666666665,
+      "A": 0.0,
+      "degree": 7,
+      "center_w_over_R": 0.49999999999999684,
+      "center_small_ball": 0.5,
+      "curvature_at_center_R2": -0.0,
+      "relative_rms_tf": 3.1757078540936057e-14,
+      "relative_max_tf": 2.0015259856184432e-13,
+      "max_trace_equation_error_over_6": 7.183142969324763e-14,
+      "max_abs_boundary_w_over_R": 7.366133445639912e-14,
+      "rms_small_ball_error_over_R": 1.0679383955373801e-14,
+      "boundary": {
+        "area_weighted_mean": 0.9999999999999958,
+        "polar": 1.0000000000000562,
+        "equatorial": 1.0000000000000269,
+        "area_over_4piR2": 0.9999999999999863
+      },
+      "sites": 59
+    },
+    {
+      "P": 32.0,
+      "R": 2.6666666666666665,
+      "A": 0.15,
+      "degree": 7,
+      "center_w_over_R": 0.4927847472700633,
+      "center_small_ball": 0.492574950392699,
+      "curvature_at_center_R2": -0.2138414286902694,
+      "relative_rms_tf": 0.002991279691374697,
+      "relative_max_tf": 0.005859926525466556,
+      "max_trace_equation_error_over_6": 8.126832540256146e-14,
+      "max_abs_boundary_w_over_R": 3.650341978586359e-13,
+      "rms_small_ball_error_over_R": 0.00011246087456311257,
+      "boundary": {
+        "area_weighted_mean": 0.988603801799217,
+        "polar": 0.9874710603713297,
+        "equatorial": 0.98922699097903,
+        "area_over_4piR2": 1.0116807270766286
+      },
+      "sites": 51
+    },
+    {
+      "P": 32.0,
+      "R": 2.6666666666666665,
+      "A": 0.3,
+      "degree": 7,
+      "center_w_over_R": 0.4857106285815024,
+      "center_small_ball": 0.48514990078539794,
+      "curvature_at_center_R2": -0.4276828573805388,
+      "relative_rms_tf": 0.005909681563213292,
+      "relative_max_tf": 0.011423261815208093,
+      "max_trace_equation_error_over_6": 4.114116454919288e-13,
+      "max_abs_boundary_w_over_R": 7.372268160356473e-13,
+      "rms_small_ball_error_over_R": 0.00027402073180045366,
+      "boundary": {
+        "area_weighted_mean": 0.9773375605996603,
+        "polar": 0.9749369330394498,
+        "equatorial": 0.9786845903451504,
+        "area_over_4piR2": 1.0236186804804197
+      },
+      "sites": 51
+    },
+    {
+      "P": 32.0,
+      "R": 2.0,
+      "A": -0.3,
+      "degree": 7,
+      "center_w_over_R": 0.5083591201378311,
+      "center_small_ball": 0.5083531808082137,
+      "curvature_at_center_R2": 0.24057160727655308,
+      "relative_rms_tf": 0.003539254278115533,
+      "relative_max_tf": 0.006808068290031599,
+      "max_trace_equation_error_over_6": 2.4839019729938627e-12,
+      "max_abs_boundary_w_over_R": 3.541724586162369e-13,
+      "rms_small_ball_error_over_R": 3.353912477056224e-05,
+      "boundary": {
+        "area_weighted_mean": 1.0131843142713428,
+        "polar": 1.0145931050001713,
+        "equatorial": 1.0124740566033246,
+        "area_over_4piR2": 0.9870039081298134
+      },
+      "sites": 15
+    },
+    {
+      "P": 32.0,
+      "R": 2.0,
+      "A": -0.15,
+      "degree": 7,
+      "center_w_over_R": 0.5041560202006896,
+      "center_small_ball": 0.5041765904041068,
+      "curvature_at_center_R2": 0.12028580363827654,
+      "relative_rms_tf": 0.0017572443335077477,
+      "relative_max_tf": 0.003354415807637674,
+      "max_trace_equation_error_over_6": 1.7619239400801234e-13,
+      "max_abs_boundary_w_over_R": 2.035513691073744e-13,
+      "rms_small_ball_error_over_R": 2.1462405918558388e-05,
+      "boundary": {
+        "area_weighted_mean": 1.0065706856050103,
+        "polar": 1.007298727658721,
+        "equatorial": 1.0061985102091897,
+        "area_over_4piR2": 0.9934617470143264
+      },
+      "sites": 15
+    },
+    {
+      "P": 32.0,
+      "R": 2.0,
+      "A": 0.0,
+      "degree": 7,
+      "center_w_over_R": 0.49999999999999684,
+      "center_small_ball": 0.5,
+      "curvature_at_center_R2": -0.0,
+      "relative_rms_tf": 3.1757078540936057e-14,
+      "relative_max_tf": 2.0015259856184432e-13,
+      "max_trace_equation_error_over_6": 7.183142969324763e-14,
+      "max_abs_boundary_w_over_R": 7.366133445639912e-14,
+      "rms_small_ball_error_over_R": 1.0679383955373801e-14,
+      "boundary": {
+        "area_weighted_mean": 0.9999999999999958,
+        "polar": 1.0000000000000562,
+        "equatorial": 1.0000000000000269,
+        "area_over_4piR2": 0.9999999999999863
+      },
+      "sites": 15
+    },
+    {
+      "P": 32.0,
+      "R": 2.0,
+      "A": 0.15,
+      "degree": 7,
+      "center_w_over_R": 0.4958905383027376,
+      "center_small_ball": 0.49582340959589316,
+      "curvature_at_center_R2": -0.12028580363827654,
+      "relative_rms_tf": 0.0017333203498503123,
+      "relative_max_tf": 0.0032573793975967285,
+      "max_trace_equation_error_over_6": 6.909287956583891e-14,
+      "max_abs_boundary_w_over_R": 2.2326267883323148e-13,
+      "rms_small_ball_error_over_R": 3.6009234761407065e-05,
+      "boundary": {
+        "area_weighted_mean": 0.9934723211324407,
+        "polar": 0.992700304670684,
+        "equatorial": 0.9938774819143035,
+        "area_over_4piR2": 1.0066195119364014
+      },
+      "sites": 15
+    },
+    {
+      "P": 32.0,
+      "R": 2.0,
+      "A": 0.3,
+      "degree": 7,
+      "center_w_over_R": 0.4918271185601769,
+      "center_small_ball": 0.4916468191917864,
+      "curvature_at_center_R2": -0.24057160727655308,
+      "relative_rms_tf": 0.0034435008485318203,
+      "relative_max_tf": 0.006419887748013752,
+      "max_trace_equation_error_over_6": 6.827871601444713e-14,
+      "max_abs_boundary_w_over_R": 3.9499868614083975e-13,
+      "rms_small_ball_error_over_R": 8.821556684717132e-05,
+      "boundary": {
+        "area_weighted_mean": 0.9869877043537086,
+        "polar": 0.9854029098628534,
+        "equatorial": 0.9878299239633034,
+        "area_over_4piR2": 1.0133211379531477
+      },
+      "sites": 15
+    },
+    {
+      "P": 32.0,
+      "R": 1.3333333333333333,
+      "A": -0.3,
+      "degree": 7,
+      "center_w_over_R": 0.5037138684895897,
+      "center_small_ball": 0.5037125248036505,
+      "curvature_at_center_R2": 0.1069207143451347,
+      "relative_rms_tf": 0.001589372384515593,
+      "relative_max_tf": 0.00292785547754977,
+      "max_trace_equation_error_over_6": 2.695251429448338e-13,
+      "max_abs_boundary_w_over_R": 1.9564056240548713e-13,
+      "rms_small_ball_error_over_R": 6.544592462443191e-06,
+      "boundary": {
+        "area_weighted_mean": 1.005904703614123,
+        "polar": 1.0066555638926011,
+        "equatorial": 1.0055284828091342,
+        "area_over_4piR2": 0.9941335154017481
+      },
+      "sites": 9
+    },
+    {
+      "P": 32.0,
+      "R": 1.3333333333333333,
+      "A": -0.15,
+      "degree": 7,
+      "center_w_over_R": 0.5018522387527633,
+      "center_small_ball": 0.5018562624018252,
+      "curvature_at_center_R2": 0.05346035717256735,
+      "relative_rms_tf": 0.0007923225798862901,
+      "relative_max_tf": 0.0014542893497077776,
+      "max_trace_equation_error_over_6": 3.441691376337985e-14,
+      "max_abs_boundary_w_over_R": 1.3048461368833674e-13,
+      "rms_small_ball_error_over_R": 4.223301841543786e-06,
+      "boundary": {
+        "area_weighted_mean": 1.0029479612261003,
+        "polar": 1.0033275518120102,
+        "equatorial": 1.0027565990823,
+        "area_over_4piR2": 0.9970586716479533
+      },
+      "sites": 9
+    },
+    {
+      "P": 32.0,
+      "R": 1.3333333333333333,
+      "A": 0.0,
+      "degree": 7,
+      "center_w_over_R": 0.49999999999999684,
+      "center_small_ball": 0.5,
+      "curvature_at_center_R2": -0.0,
+      "relative_rms_tf": 3.1757078540936057e-14,
+      "relative_max_tf": 2.0015259856184432e-13,
+      "max_trace_equation_error_over_6": 7.183142969324763e-14,
+      "max_abs_boundary_w_over_R": 7.366133445639912e-14,
+      "rms_small_ball_error_over_R": 1.0679383955373801e-14,
+      "boundary": {
+        "area_weighted_mean": 0.9999999999999958,
+        "polar": 1.0000000000000562,
+        "equatorial": 1.0000000000000269,
+        "area_over_4piR2": 0.9999999999999863
+      },
+      "sites": 9
+    },
+    {
+      "P": 32.0,
+      "R": 1.3333333333333333,
+      "A": 0.15,
+      "degree": 7,
+      "center_w_over_R": 0.49815710528482887,
+      "center_small_ball": 0.49814373759817476,
+      "curvature_at_center_R2": -0.05346035717256735,
+      "relative_rms_tf": 0.0007876619301093728,
+      "relative_max_tf": 0.001435207142015555,
+      "max_trace_equation_error_over_6": 1.0184445879228103e-13,
+      "max_abs_boundary_w_over_R": 1.3774622020772981e-13,
+      "rms_small_ball_error_over_R": 7.1743478517440745e-06,
+      "boundary": {
+        "area_weighted_mean": 0.9970608244161234,
+        "polar": 0.9966732036066279,
+        "equatorial": 0.9972585921086123,
+        "area_over_4piR2": 1.0029575759992237
+      },
+      "sites": 1
+    },
+    {
+      "P": 32.0,
+      "R": 1.3333333333333333,
+      "A": 0.3,
+      "degree": 7,
+      "center_w_over_R": 0.49632350784699364,
+      "center_small_ball": 0.49628747519634947,
+      "curvature_at_center_R2": -0.1069207143451347,
+      "relative_rms_tf": 0.0015707276068462484,
+      "relative_max_tf": 0.0028515252348813623,
+      "max_trace_equation_error_over_6": 1.8070730097482132e-13,
+      "max_abs_boundary_w_over_R": 2.0369618186581526e-13,
+      "rms_small_ball_error_over_R": 1.7644999186871903e-05,
+      "boundary": {
+        "area_weighted_mean": 0.9941304386094978,
+        "polar": 0.9933474530229325,
+        "equatorial": 0.9945322824389747,
+        "area_over_4piR2": 1.0059314755947224
+      },
+      "sites": 1
+    }
+  ],
+  "polynomial_orders": [
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.3,
+      "degree": 4,
+      "center_w_over_R": 0.46930187970425213,
+      "center_small_ball": 0.4665872767671454,
+      "curvature_at_center_R2": -0.9622864291062123,
+      "relative_rms_tf": 0.01211278442980827,
+      "relative_max_tf": 0.025770311841669294,
+      "max_trace_equation_error_over_6": 6.543411836257285e-06,
+      "max_abs_boundary_w_over_R": 1.1574380455384868e-08,
+      "rms_small_ball_error_over_R": 0.0013221824193632103,
+      "boundary": {
+        "area_weighted_mean": 0.9518599628057636,
+        "polar": 0.9488356936536857,
+        "equatorial": 0.9539785047357172,
+        "area_over_4piR2": 1.0527089640898741
+      }
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.3,
+      "degree": 5,
+      "center_w_over_R": 0.46930197739165713,
+      "center_small_ball": 0.4665872767671454,
+      "curvature_at_center_R2": -0.9622864291062123,
+      "relative_rms_tf": 0.01211278605339554,
+      "relative_max_tf": 0.02577103681230392,
+      "max_trace_equation_error_over_6": 4.536229828803565e-08,
+      "max_abs_boundary_w_over_R": 2.5261990546893633e-10,
+      "rms_small_ball_error_over_R": 0.0013222086691106827,
+      "boundary": {
+        "area_weighted_mean": 0.9518600519398921,
+        "polar": 0.9488360877178807,
+        "equatorial": 0.953978646836697,
+        "area_over_4piR2": 1.0527089640898741
+      }
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.3,
+      "degree": 6,
+      "center_w_over_R": 0.4693019770414184,
+      "center_small_ball": 0.4665872767671454,
+      "curvature_at_center_R2": -0.9622864291062123,
+      "relative_rms_tf": 0.012112785955993336,
+      "relative_max_tf": 0.025771035867130657,
+      "max_trace_equation_error_over_6": 3.4335235765681205e-09,
+      "max_abs_boundary_w_over_R": 2.235788268740598e-12,
+      "rms_small_ball_error_over_R": 0.0013222085206197358,
+      "boundary": {
+        "area_weighted_mean": 0.9518600512925093,
+        "polar": 0.948836089738891,
+        "equatorial": 0.9539786447822073,
+        "area_over_4piR2": 1.0527089640898741
+      }
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.3,
+      "degree": 7,
+      "center_w_over_R": 0.46930197700731896,
+      "center_small_ball": 0.4665872767671454,
+      "curvature_at_center_R2": -0.9622864291062123,
+      "relative_rms_tf": 0.012112785956160724,
+      "relative_max_tf": 0.02577103554014535,
+      "max_trace_equation_error_over_6": 9.38904139620907e-11,
+      "max_abs_boundary_w_over_R": 2.409429837038836e-12,
+      "rms_small_ball_error_over_R": 0.0013222085112209916,
+      "boundary": {
+        "area_weighted_mean": 0.9518600512696389,
+        "polar": 0.9488360896076256,
+        "equatorial": 0.9539786447347459,
+        "area_over_4piR2": 1.0527089640898741
+      }
+    },
+    {
+      "P": 32.0,
+      "R": 4.0,
+      "A": 0.3,
+      "degree": 8,
+      "center_w_over_R": 0.46930197700807996,
+      "center_small_ball": 0.4665872767671454,
+      "curvature_at_center_R2": -0.9622864291062123,
+      "relative_rms_tf": 0.01211278595619424,
+      "relative_max_tf": 0.0257710355466488,
+      "max_trace_equation_error_over_6": 6.94777568810423e-13,
+      "max_abs_boundary_w_over_R": 2.335137093479434e-12,
+      "rms_small_ball_error_over_R": 0.0013222085114549184,
+      "boundary": {
+        "area_weighted_mean": 0.9518600512702143,
+        "polar": 0.9488360896039815,
+        "equatorial": 0.9539786447372154,
+        "area_over_4piR2": 1.0527089640898741
+      }
+    }
+  ],
+  "space_forms": [
+    {
+      "k_R2": -0.12,
+      "max_lapse_error_over_R": 3.014914706778171e-13,
+      "max_radial_tangential_adjoint_difference": 1.9194423828139406e-11,
+      "boundary_slope": 0.9618310673971963,
+      "exact_boundary_slope": 0.9618310673972019,
+      "center_exact": 0.4761633958797649
+    },
+    {
+      "k_R2": 0.12,
+      "max_lapse_error_over_R": 3.376188217885101e-13,
+      "max_radial_tangential_adjoint_difference": 2.0785373422427256e-11,
+      "boundary_slope": 1.0420180238200105,
+      "exact_boundary_slope": 1.042018023820018,
+      "center_exact": 0.5262823916379963
+    }
+  ],
+  "amplitude_derivative": {
+    "center_dw_over_R_dA": -0.10676070115347358,
+    "mean_slope_dA": -0.16429166704976547,
+    "normalized_center_dw_over_R_dA": -0.024614867628590845,
+    "centered_difference_increment": 0.001,
+    "max_all_station_derivative_difference": 1.3420723143919844e-08,
+    "mean_slope_derivative_difference": 3.706260576219478e-10
+  }
+}

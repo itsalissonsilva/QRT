@@ -1,0 +1,72 @@
+{
+  "direct": {
+    "full_covariance_max_error": 3.4416932077550864e-15,
+    "full_volume_info": {
+      "volume_sites": 54,
+      "region_sites": 54,
+      "one_particle_gap": 0.46611972408833763,
+      "transverse_fibers": 9,
+      "occupied_per_fiber": 12,
+      "number_x_periods": 1,
+      "projected_hermiticity_max": 3.1031676915590914e-17,
+      "projector_relative_error": 1.239229913354815e-15,
+      "h_projector_commutator": 1.1357984413435667e-15,
+      "inner_band_pairing_error": 1.1657341758564144e-15,
+      "trace_per_station": 1.9999999999999998
+    },
+    "interior_stations": 14,
+    "regional_covariance_max_error": 1.9984015561099573e-15,
+    "regional_hamiltonian_error": 0.0,
+    "regional_modular_relative_frobenius_error": 1.1685154724620203e-13,
+    "recovered_occupations_max_error": 1.1102230373269481e-15
+  },
+  "fixed_mask_derivative": {
+    "P": 32,
+    "T": 32,
+    "R": 4.0,
+    "sites": 169,
+    "clip": 1e-12,
+    "min_occupation": 8.216022859186223e-09,
+    "max_occupation": 0.9999999917839775,
+    "num_clipped": 0,
+    "dC_norm": 0.04780168869012262,
+    "dK_norm": 1.4537966382667145,
+    "compressed_dK_norm": 0.27150347241394773,
+    "compression_width": 0.93,
+    "derivative_beyond_onsite_nearest_weight_fraction": 0.4655188901215974,
+    "centered_difference_checks": [
+      {
+        "step": 0.03,
+        "dC_relative_error": 1.8332504374130277e-05,
+        "dK_relative_error": 9.094850028963224e-05,
+        "compressed_dK_relative_error": 6.265752994300726e-05
+      },
+      {
+        "step": 0.01,
+        "dC_relative_error": 2.0368500717984033e-06,
+        "dK_relative_error": 1.111554909264985e-05,
+        "compressed_dK_relative_error": 6.876916025330508e-06
+      }
+    ],
+    "geometric_trace_comparisons": [
+      {
+        "step": 0.01,
+        "trace_norm": 5.473437224743829,
+        "unit_slope_norm": 1.5886232718571462,
+        "trace_error_relative_to_observed": 20.10926905770669,
+        "slope_error_relative_to_observed": 5.827656326318373,
+        "trace_cosine": 0.0752016415981026,
+        "unit_slope_cosine": 0.10895664979955773
+      },
+      {
+        "step": 0.005,
+        "trace_norm": 5.473432480843374,
+        "unit_slope_norm": 1.5886218955109832,
+        "trace_error_relative_to_observed": 20.10925162905235,
+        "slope_error_relative_to_observed": 5.827651312467103,
+        "trace_cosine": 0.07520161909775926,
+        "unit_slope_cosine": 0.10895666851708644
+      }
+    ]
+  }
+}
