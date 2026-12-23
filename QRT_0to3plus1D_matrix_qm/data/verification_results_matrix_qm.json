@@ -1,0 +1,110 @@
+{
+  "all_passed": true,
+  "num_suites": 5,
+  "num_passed": 5,
+  "suites": [
+    {
+      "name": "Suite M1: Exact 0->3D Fuzzy S^3_N Matrices & Exact 3+1D Relativistic Dispersion",
+      "m": 2,
+      "matrix_dim_N": 24,
+      "radius_identity_error": 1.897149936107019e-15,
+      "hermiticity_error": 0.0,
+      "full_End_ker_D_LR_dim": 182,
+      "P_LR_projected_single_tower_dim": 91,
+      "gamma5_grading_retained_dim_control": 70,
+      "P_LR_Box_commutator_error": 1.5280799322856756e-14,
+      "P_LR_91mode_spectrum_error": 3.907985046680551e-14,
+      "so4_algebra_error": 2.175583928816829e-15,
+      "even_harmonics_dim_jL_eq_jR": 35,
+      "odd_harmonics_dim_jL_eq_jR": 56,
+      "total_scalar_harmonics_ell_0_to_2m_plus_1": 91,
+      "bare_Box_X_even_scale_c": 0.04166666666666627,
+      "bare_Box_X_even_spectrum_max_error": 1.199040866595169e-14,
+      "casimir_laplacian_even_max_error": 2.842170943040401e-14,
+      "casimir_laplacian_odd_max_error": 7.460698725481052e-14,
+      "bare_Box_X_odd_chiral_shifted_eigenvalue_X1": 2.1666666666666674,
+      "bare_Box_X_X1_eigenvector_error": 1.616509124176106e-15,
+      "passed": true
+    },
+    {
+      "name": "Suite M2: Exact Euclidean W-Boson Resource Metric & Global CAT(0) from 0+1D MQM",
+      "max_wboson_vs_euclidean_error": 4.440892098500626e-16,
+      "max_cat0_violation_all_quadruples": -0.4195251305443559,
+      "local_simplex_min_gram_eigenvalue": 0.029775673916262655,
+      "local_simplex_chordal_vs_geodesic_rel_diff": 0.002491853714138048,
+      "passed": true
+    },
+    {
+      "name": "Suite M3: Emergent 3+1D Area Law & Conformal Diamond Lapse from 0+1D Matrix QM",
+      "uv_cutoff_L": 30,
+      "area_law": {
+        "slope_S_over_Area": 2.6294027078179565,
+        "intercept": -0.571712101305189,
+        "R_squared": 0.9999114632341213,
+        "sample_areas": [
+          1.4775401137225912,
+          2.6568124788977103,
+          4.071632192038479,
+          5.630101081870069
+        ],
+        "sample_entropies": [
+          3.432477166355656,
+          6.229601475442193,
+          10.06828519051339,
+          14.358841421294997
+        ]
+      },
+      "modular_lapse_at_theta0_1.0": {
+        "n_interior_nodes": 13,
+        "pearson_correlation_with_exact_wB_S3": 0.9976135165651604,
+        "relative_L2_error_vs_exact_wB_S3": 0.0547105571537127,
+        "sample_theta": [
+          0.06684239688489414,
+          0.13368479376978062,
+          0.20052719065466854,
+          0.26736958753955686,
+          0.3342119844244461
+        ],
+        "sample_w_extracted": [
+          0.3909846870865847,
+          0.5134815294453483,
+          0.5255653994228754,
+          0.5016233203024869,
+          0.46104052904792836
+        ],
+        "sample_w_exact_S3": [
+          0.5436486593289368,
+          0.5356990204356835,
+          0.5224890781811317,
+          0.5040778313741524,
+          0.4805475091123836
+        ]
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite M4: Dynamical 3D Curvature & Fixed-Volume Area Variation from Matrix Deformation",
+      "round_S3_degeneracy_error": 5.551115123125783e-17,
+      "ell2_round_eigenvalue": 0.3333333333333335,
+      "deformed_splitting_d_delta_lam_deps": -0.33348798514038325,
+      "fixed_volume_dA_over_A0_deps": -0.6666666666666666,
+      "passed": true
+    },
+    {
+      "name": "Suite M5: Built-in SU(N) Gauss-Law Edge-Mode Center & Type II_1 Equilibrium",
+      "center_dimension": 3,
+      "S_shannon": 0.9972715231823841,
+      "S_edge_mode_area_term": 0.9261243412542806,
+      "S_bulk": 0.719025233249239,
+      "S_total_direct": 2.6424210976859035,
+      "entropy_decomposition_error": 0.0,
+      "coupled_type_II1_equilibrium": {
+        "eta_delta_A_fixed_V": -4.1887902047863905,
+        "delta_K_M": 4.1887902047863905,
+        "first_order_residual": 0.0,
+        "second_order_delta_S_II": -0.0006553515431445495
+      },
+      "passed": true
+    }
+  ]
+}
