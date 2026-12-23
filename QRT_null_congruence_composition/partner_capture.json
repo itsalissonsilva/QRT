@@ -1,0 +1,908 @@
+{
+  "planar": [
+    {
+      "length": 8,
+      "shape": [
+        2,
+        2
+      ],
+      "all_stations": 128,
+      "physical_axial_gap": 0.38457143783619835,
+      "single_cross_section_area": 16,
+      "retained_sites": 4,
+      "covariance_eigenvalue_range": [
+        0.11669531550888311,
+        0.8833046844911173
+      ],
+      "m_entropy": 7.3890658990788545,
+      "apertures": {
+        "east": {
+          "added_stations": 2,
+          "completion_change": -3.666640205496739,
+          "added_entropy": 3.7214029149864967,
+          "mutual_information": 0.05476270948975781,
+          "partner_fraction": 0.0035755853281006535,
+          "weakest_capture": -1.8041671035614647e-18,
+          "strongest_capture": 0.01291693267942671
+        },
+        "north": {
+          "added_stations": 2,
+          "completion_change": -3.655624670887182,
+          "added_entropy": 3.7245742385828677,
+          "mutual_information": 0.06894956769568594,
+          "partner_fraction": 0.0041964642359805385,
+          "weakest_capture": -2.7576492584193808e-18,
+          "strongest_capture": 0.016814632145446585
+        },
+        "east_and_north": {
+          "added_stations": 4,
+          "completion_change": -7.318131505728488,
+          "added_entropy": 7.442959889579735,
+          "mutual_information": 0.12482838385124762,
+          "partner_fraction": 0.007772049564081192,
+          "weakest_capture": 7.353621772586694e-06,
+          "strongest_capture": 0.025714879474271698
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 18,
+          "completion_change": -19.66788524173597,
+          "added_entropy": 32.67100516800811,
+          "mutual_information": 13.003119926272138,
+          "partner_fraction": 0.9398918114607342,
+          "weakest_capture": 0.9144423664754299,
+          "strongest_capture": 0.9563459077155526
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 16,
+          "added_entropy": 8.499829726398852,
+          "completion_change": 4.029907779924411,
+          "mutual_information": 12.529737506323263,
+          "partner_fraction": 0.9316389225275937,
+          "weakest_capture": 0.9091985341125718,
+          "strongest_capture": 0.9449042248582363
+        },
+        "forward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.921864125208991,
+          "completion_change": -2.146623787856372,
+          "mutual_information": 5.775240337352619,
+          "partner_fraction": 0.46687481858490093,
+          "weakest_capture": 0.08945910894998728,
+          "strongest_capture": 0.8577224525810797
+        },
+        "backward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.921864125208991,
+          "completion_change": -2.146623787856395,
+          "mutual_information": 5.775240337352596,
+          "partner_fraction": 0.4668748185849006,
+          "weakest_capture": 0.08945910894998702,
+          "strongest_capture": 0.8577224525810783
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 16,
+          "added_entropy": 8.267424389309893,
+          "completion_change": 4.491130487680556,
+          "mutual_information": 12.758554876990448,
+          "partner_fraction": 0.9398918114607342,
+          "weakest_capture": 0.9144423664754304,
+          "strongest_capture": 0.9563459077155531
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_0": {
+          "maximum_car_overlap": 0.3095238095238096,
+          "mean_squared_car_overlap": 0.054276063529817044
+        },
+        "forward_0": {
+          "maximum_car_overlap": 0.6930912806714461,
+          "mean_squared_car_overlap": 0.1989213091066846
+        },
+        "bilateral_1": {
+          "maximum_car_overlap": 0.30952380952380953,
+          "mean_squared_car_overlap": 0.05427606352981704
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.6930912806714462,
+          "mean_squared_car_overlap": 0.19892130910668465
+        }
+      }
+    },
+    {
+      "length": 12,
+      "shape": [
+        2,
+        2
+      ],
+      "all_stations": 432,
+      "physical_axial_gap": 0.25937918273504756,
+      "single_cross_section_area": 16,
+      "retained_sites": 4,
+      "covariance_eigenvalue_range": [
+        0.11648855632254665,
+        0.8835114436774542
+      ],
+      "m_entropy": 7.398588085111264,
+      "apertures": {
+        "east": {
+          "added_stations": 2,
+          "completion_change": -3.66745479042568,
+          "added_entropy": 3.7277964919638285,
+          "mutual_information": 0.06034170153814866,
+          "partner_fraction": 0.0037725994243388086,
+          "weakest_capture": -2.875184588067149e-18,
+          "strongest_capture": 0.01520492111734869
+        },
+        "north": {
+          "added_stations": 2,
+          "completion_change": -3.6670559841787345,
+          "added_entropy": 3.7278845161524803,
+          "mutual_information": 0.060828531973745825,
+          "partner_fraction": 0.003778237737760402,
+          "weakest_capture": -1.955091151777536e-18,
+          "strongest_capture": 0.015449690966204545
+        },
+        "east_and_north": {
+          "added_stations": 4,
+          "completion_change": -7.330593670930844,
+          "added_entropy": 7.453115978603197,
+          "mutual_information": 0.12252230767235339,
+          "partner_fraction": 0.0075508371620992085,
+          "weakest_capture": 1.987963520437126e-05,
+          "strongest_capture": 0.026426576580368923
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 18,
+          "completion_change": -19.745066045909624,
+          "added_entropy": 32.75349993512435,
+          "mutual_information": 13.008433889214729,
+          "partner_fraction": 0.9395992370988129,
+          "weakest_capture": 0.9133805694174891,
+          "strongest_capture": 0.9550396546841128
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 16,
+          "added_entropy": 8.495612594257484,
+          "completion_change": 4.056455494195909,
+          "mutual_information": 12.552068088453392,
+          "partner_fraction": 0.931916782970405,
+          "weakest_capture": 0.9086790874961028,
+          "strongest_capture": 0.9443806743234842
+        },
+        "forward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.945287174113021,
+          "completion_change": -2.167167052086107,
+          "mutual_information": 5.778120122026914,
+          "partner_fraction": 0.4668889292821414,
+          "weakest_capture": 0.09080481530506411,
+          "strongest_capture": 0.8557454519943624
+        },
+        "backward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.945287174113026,
+          "completion_change": -2.1671670520861106,
+          "mutual_information": 5.778120122026916,
+          "partner_fraction": 0.46688892928214093,
+          "weakest_capture": 0.09080481530506442,
+          "strongest_capture": 0.8557454519943606
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 16,
+          "added_entropy": 8.269407407819921,
+          "completion_change": 4.499384478755985,
+          "mutual_information": 12.768791886575906,
+          "partner_fraction": 0.9395992370988113,
+          "weakest_capture": 0.9133805694174887,
+          "strongest_capture": 0.9550396546841129
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_0": {
+          "maximum_car_overlap": 0.3095238095238096,
+          "mean_squared_car_overlap": 0.054276063529817044
+        },
+        "forward_0": {
+          "maximum_car_overlap": 0.6930912806714461,
+          "mean_squared_car_overlap": 0.1989213091066846
+        },
+        "bilateral_1": {
+          "maximum_car_overlap": 0.30952380952380953,
+          "mean_squared_car_overlap": 0.05427606352981704
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.6930912806714462,
+          "mean_squared_car_overlap": 0.19892130910668465
+        }
+      }
+    },
+    {
+      "length": 16,
+      "shape": [
+        2,
+        2
+      ],
+      "all_stations": 1024,
+      "physical_axial_gap": 0.19532673935396613,
+      "single_cross_section_area": 16,
+      "retained_sites": 4,
+      "covariance_eigenvalue_range": [
+        0.1164841411545973,
+        0.8835158588454031
+      ],
+      "m_entropy": 7.3993969522521805,
+      "apertures": {
+        "east": {
+          "added_stations": 2,
+          "completion_change": -3.667672318033585,
+          "added_entropy": 3.7282487109412745,
+          "mutual_information": 0.06057639290768968,
+          "partner_fraction": 0.003773896037422904,
+          "weakest_capture": -4.295677211347522e-18,
+          "strongest_capture": 0.015343721995026498
+        },
+        "north": {
+          "added_stations": 2,
+          "completion_change": -3.6677086048260144,
+          "added_entropy": 3.7282155908984778,
+          "mutual_information": 0.06050698607246341,
+          "partner_fraction": 0.003763973121239758,
+          "weakest_capture": -2.6140141603401974e-18,
+          "strongest_capture": 0.015371787347622219
+        },
+        "east_and_north": {
+          "added_stations": 4,
+          "completion_change": -7.331480096450665,
+          "added_entropy": 7.453927481213531,
+          "mutual_information": 0.12244738476286621,
+          "partner_fraction": 0.007537869158662662,
+          "weakest_capture": 2.0658564384340252e-05,
+          "strongest_capture": 0.026467107916519805
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 18,
+          "completion_change": -19.74926937220873,
+          "added_entropy": 32.7587466360004,
+          "mutual_information": 13.009477263791673,
+          "partner_fraction": 0.9395825272026446,
+          "weakest_capture": 0.9133744356855604,
+          "strongest_capture": 0.954935897950357
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 16,
+          "added_entropy": 8.495219621945951,
+          "completion_change": 4.058718978802228,
+          "mutual_information": 12.553938600748179,
+          "partner_fraction": 0.9319316551259882,
+          "weakest_capture": 0.9086727402244342,
+          "strongest_capture": 0.9443413735506189
+        },
+        "forward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.947175076717502,
+          "completion_change": -2.168945843438257,
+          "mutual_information": 5.778229233279244,
+          "partner_fraction": 0.46688601893608267,
+          "weakest_capture": 0.09097019109022748,
+          "strongest_capture": 0.8555274551811992
+        },
+        "backward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.947175076717508,
+          "completion_change": -2.168945843438257,
+          "mutual_information": 5.7782292332792515,
+          "partner_fraction": 0.46688601893608267,
+          "weakest_capture": 0.09097019109022772,
+          "strongest_capture": 0.8555274551811972
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 16,
+          "added_entropy": 8.26922377582176,
+          "completion_change": 4.500783199108022,
+          "mutual_information": 12.770006974929782,
+          "partner_fraction": 0.9395825272026438,
+          "weakest_capture": 0.9133744356855605,
+          "strongest_capture": 0.954935897950356
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_0": {
+          "maximum_car_overlap": 0.3095238095238096,
+          "mean_squared_car_overlap": 0.054276063529817044
+        },
+        "forward_0": {
+          "maximum_car_overlap": 0.6930912806714461,
+          "mean_squared_car_overlap": 0.1989213091066846
+        },
+        "bilateral_1": {
+          "maximum_car_overlap": 0.30952380952380953,
+          "mean_squared_car_overlap": 0.05427606352981704
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.6930912806714462,
+          "mean_squared_car_overlap": 0.19892130910668465
+        }
+      }
+    },
+    {
+      "length": 24,
+      "shape": [
+        2,
+        2
+      ],
+      "all_stations": 3456,
+      "physical_axial_gap": 0.13059626508707675,
+      "single_cross_section_area": 16,
+      "retained_sites": 4,
+      "covariance_eigenvalue_range": [
+        0.11648425133996838,
+        0.8835157486600324
+      ],
+      "m_entropy": 7.399503628150246,
+      "apertures": {
+        "east": {
+          "added_stations": 2,
+          "completion_change": -3.6677502678121385,
+          "added_entropy": 3.7282803021131916,
+          "mutual_information": 0.06053003430105308,
+          "partner_fraction": 0.0037676078432932253,
+          "weakest_capture": -3.569161141747039e-18,
+          "strongest_capture": 0.015357337282908064
+        },
+        "north": {
+          "added_stations": 2,
+          "completion_change": -3.66776726437557,
+          "added_entropy": 3.7282694003918824,
+          "mutual_information": 0.06050213601631249,
+          "partner_fraction": 0.003764869197431925,
+          "weakest_capture": -2.1962168874139485e-18,
+          "strongest_capture": 0.015359940740700566
+        },
+        "east_and_north": {
+          "added_stations": 4,
+          "completion_change": -7.3316265308433834,
+          "added_entropy": 7.454023778014419,
+          "mutual_information": 0.12239724717103595,
+          "partner_fraction": 0.0075324770407251525,
+          "weakest_capture": 2.0744132736132232e-05,
+          "strongest_capture": 0.026466921047139828
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 18,
+          "completion_change": -19.749876621496433,
+          "added_entropy": 32.75934413218619,
+          "mutual_information": 13.00946751068976,
+          "partner_fraction": 0.9395739696931039,
+          "weakest_capture": 0.9133744409723744,
+          "strongest_capture": 0.9549033260290897
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 16,
+          "added_entropy": 8.495176482883982,
+          "completion_change": 4.059002903142314,
+          "mutual_information": 12.554179386026297,
+          "partner_fraction": 0.9319323080091417,
+          "weakest_capture": 0.9086728077618053,
+          "strongest_capture": 0.9443304583574951
+        },
+        "forward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.947530183010822,
+          "completion_change": -2.169409886582347,
+          "mutual_information": 5.778120296428476,
+          "partner_fraction": 0.46688289035149144,
+          "weakest_capture": 0.09102515081281981,
+          "strongest_capture": 0.8554590540747231
+        },
+        "backward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.947530183010823,
+          "completion_change": -2.1694098865823577,
+          "mutual_information": 5.778120296428465,
+          "partner_fraction": 0.46688289035149105,
+          "weakest_capture": 0.0910251508128195,
+          "strongest_capture": 0.8554590540747212
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 16,
+          "added_entropy": 8.269247228599014,
+          "completion_change": 4.500767202683193,
+          "mutual_information": 12.770014431282206,
+          "partner_fraction": 0.9395739696931034,
+          "weakest_capture": 0.9133744409723734,
+          "strongest_capture": 0.95490332602909
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_0": {
+          "maximum_car_overlap": 0.3095238095238096,
+          "mean_squared_car_overlap": 0.054276063529817044
+        },
+        "forward_0": {
+          "maximum_car_overlap": 0.6930912806714461,
+          "mean_squared_car_overlap": 0.1989213091066846
+        },
+        "bilateral_1": {
+          "maximum_car_overlap": 0.30952380952380953,
+          "mean_squared_car_overlap": 0.05427606352981704
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.6930912806714462,
+          "mean_squared_car_overlap": 0.19892130910668465
+        }
+      }
+    }
+  ],
+  "positive_band": {
+    "length": 8,
+    "stations": 128,
+    "one_particle_modes": 512,
+    "launch_modes": 4,
+    "launch_gram_error": 1.1661292296192932e-15,
+    "runs": [
+      {
+        "contrast": 0.0,
+        "time": 0.6,
+        "propagated_beam_occupancy": 5.373866694920323e-30,
+        "propagated_beam_entropy": 3.694623496760576e-28,
+        "propagated_frame_norm_error": 1.0249309907880995e-15
+      },
+      {
+        "contrast": 0.12,
+        "time": 0.6,
+        "propagated_beam_occupancy": 5.500646231297532e-30,
+        "propagated_beam_entropy": 3.7808089052239964e-28,
+        "propagated_frame_norm_error": 1.0977576069057711e-15
+      },
+      {
+        "contrast": -0.12,
+        "time": 0.6,
+        "propagated_beam_occupancy": 5.4317857837162025e-30,
+        "propagated_beam_entropy": 3.733963900772451e-28,
+        "propagated_frame_norm_error": 1.320171437252826e-15
+      }
+    ]
+  },
+  "joined_patches": [
+    {
+      "length": 24,
+      "shape": [
+        1,
+        2
+      ],
+      "all_stations": 3456,
+      "physical_axial_gap": 0.13059626508707675,
+      "single_cross_section_area": 8,
+      "retained_sites": 2,
+      "covariance_eigenvalue_range": [
+        0.15017404948514593,
+        0.8498259505148545
+      ],
+      "m_entropy": 3.7282803021131956,
+      "apertures": {
+        "east": {
+          "added_stations": 2,
+          "completion_change": -3.671223326037045,
+          "added_entropy": 3.728280302113191,
+          "mutual_information": 0.05705697607614635,
+          "partner_fraction": 0.007291255306158568,
+          "weakest_capture": 0.00010430590495074334,
+          "strongest_capture": 0.013572860467644684
+        },
+        "north": {
+          "added_stations": 1,
+          "completion_change": -1.8504844862899175,
+          "added_entropy": 1.8765606687416945,
+          "mutual_information": 0.026076182451777008,
+          "partner_fraction": 0.003372233013080396,
+          "weakest_capture": -5.300499773160511e-19,
+          "strongest_capture": 0.012157489923422504
+        },
+        "east_and_north": {
+          "added_stations": 3,
+          "completion_change": -5.518478811011842,
+          "added_entropy": 5.602507055856328,
+          "mutual_information": 0.08402824484448601,
+          "partner_fraction": 0.010663488319238967,
+          "weakest_capture": 0.0008200237948537193,
+          "strongest_capture": 0.02247863827298086
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 12,
+          "completion_change": -15.487246959797439,
+          "added_entropy": 21.92168329590487,
+          "mutual_information": 6.4344363361074315,
+          "partner_fraction": 0.9300578262775393,
+          "weakest_capture": 0.9175338983188813,
+          "strongest_capture": 0.9400969891691718
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 8,
+          "added_entropy": 4.313108196320776,
+          "completion_change": 1.9111507705587276,
+          "mutual_information": 6.224258966879503,
+          "partner_fraction": 0.92286031950727,
+          "weakest_capture": 0.9118317556714521,
+          "strongest_capture": 0.9315953851010894
+        },
+        "forward_native_hopping": {
+          "added_modes": 8,
+          "added_entropy": 4.107240993484702,
+          "completion_change": -1.3056886144697177,
+          "mutual_information": 2.801552379014984,
+          "partner_fraction": 0.4622023168680371,
+          "weakest_capture": 0.2371095475043998,
+          "strongest_capture": 0.6943757026307751
+        },
+        "backward_native_hopping": {
+          "added_modes": 8,
+          "added_entropy": 4.107240993484702,
+          "completion_change": -1.3056886144697177,
+          "mutual_information": 2.801552379014984,
+          "partner_fraction": 0.4622023168680371,
+          "weakest_capture": 0.23710954750440014,
+          "strongest_capture": 0.6943757026307743
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 8,
+          "added_entropy": 4.190596695161862,
+          "completion_change": 2.127670729732666,
+          "mutual_information": 6.318267424894527,
+          "partner_fraction": 0.930057826277539,
+          "weakest_capture": 0.9175338983188818,
+          "strongest_capture": 0.9400969891691718
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_1": {
+          "maximum_car_overlap": 0.19230769230769243,
+          "mean_squared_car_overlap": 0.03698224852071009
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.46543110494808365,
+          "mean_squared_car_overlap": 0.14115297535136062
+        }
+      }
+    },
+    {
+      "length": 24,
+      "shape": [
+        2,
+        2
+      ],
+      "all_stations": 3456,
+      "physical_axial_gap": 0.13059626508707675,
+      "single_cross_section_area": 16,
+      "retained_sites": 4,
+      "covariance_eigenvalue_range": [
+        0.11648425133996838,
+        0.8835157486600324
+      ],
+      "m_entropy": 7.399503628150246,
+      "apertures": {
+        "east": {
+          "added_stations": 2,
+          "completion_change": -3.6677502678121385,
+          "added_entropy": 3.7282803021131916,
+          "mutual_information": 0.06053003430105308,
+          "partner_fraction": 0.0037676078432932253,
+          "weakest_capture": -3.569161141747039e-18,
+          "strongest_capture": 0.015357337282908064
+        },
+        "north": {
+          "added_stations": 2,
+          "completion_change": -3.66776726437557,
+          "added_entropy": 3.7282694003918824,
+          "mutual_information": 0.06050213601631249,
+          "partner_fraction": 0.003764869197431925,
+          "weakest_capture": -2.1962168874139485e-18,
+          "strongest_capture": 0.015359940740700566
+        },
+        "east_and_north": {
+          "added_stations": 4,
+          "completion_change": -7.3316265308433834,
+          "added_entropy": 7.454023778014419,
+          "mutual_information": 0.12239724717103595,
+          "partner_fraction": 0.0075324770407251525,
+          "weakest_capture": 2.0744132736132232e-05,
+          "strongest_capture": 0.026466921047139828
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 18,
+          "completion_change": -19.749876621496433,
+          "added_entropy": 32.75934413218619,
+          "mutual_information": 13.00946751068976,
+          "partner_fraction": 0.9395739696931039,
+          "weakest_capture": 0.9133744409723744,
+          "strongest_capture": 0.9549033260290897
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 16,
+          "added_entropy": 8.495176482883982,
+          "completion_change": 4.059002903142314,
+          "mutual_information": 12.554179386026297,
+          "partner_fraction": 0.9319323080091417,
+          "weakest_capture": 0.9086728077618053,
+          "strongest_capture": 0.9443304583574951
+        },
+        "forward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.947530183010822,
+          "completion_change": -2.169409886582347,
+          "mutual_information": 5.778120296428476,
+          "partner_fraction": 0.46688289035149144,
+          "weakest_capture": 0.09102515081281981,
+          "strongest_capture": 0.8554590540747231
+        },
+        "backward_native_hopping": {
+          "added_modes": 16,
+          "added_entropy": 7.947530183010823,
+          "completion_change": -2.1694098865823577,
+          "mutual_information": 5.778120296428465,
+          "partner_fraction": 0.46688289035149105,
+          "weakest_capture": 0.0910251508128195,
+          "strongest_capture": 0.8554590540747212
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 16,
+          "added_entropy": 8.269247228599014,
+          "completion_change": 4.500767202683193,
+          "mutual_information": 12.770014431282206,
+          "partner_fraction": 0.9395739696931034,
+          "weakest_capture": 0.9133744409723734,
+          "strongest_capture": 0.95490332602909
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_0": {
+          "maximum_car_overlap": 0.3095238095238096,
+          "mean_squared_car_overlap": 0.054276063529817044
+        },
+        "forward_0": {
+          "maximum_car_overlap": 0.6930912806714461,
+          "mean_squared_car_overlap": 0.1989213091066846
+        },
+        "bilateral_1": {
+          "maximum_car_overlap": 0.30952380952380953,
+          "mean_squared_car_overlap": 0.05427606352981704
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.6930912806714462,
+          "mean_squared_car_overlap": 0.19892130910668465
+        }
+      }
+    },
+    {
+      "length": 24,
+      "shape": [
+        4,
+        2
+      ],
+      "all_stations": 3456,
+      "physical_axial_gap": 0.13059626508707675,
+      "single_cross_section_area": 32,
+      "retained_sites": 8,
+      "covariance_eigenvalue_range": [
+        0.08999629499719193,
+        0.9100037050028068
+      ],
+      "m_entropy": 14.734544773453818,
+      "apertures": {
+        "east": {
+          "added_stations": 2,
+          "completion_change": -3.667230741833025,
+          "added_entropy": 3.7282803021131925,
+          "mutual_information": 0.06104956028016728,
+          "partner_fraction": 0.0018965572700745724,
+          "weakest_capture": -3.299804388968062e-18,
+          "strongest_capture": 0.015776615758798306
+        },
+        "north": {
+          "added_stations": 4,
+          "completion_change": -7.296145327968263,
+          "added_entropy": 7.429074661413926,
+          "mutual_information": 0.13292933344566293,
+          "partner_fraction": 0.003991343776440726,
+          "weakest_capture": -7.71512923991676e-18,
+          "strongest_capture": 0.019171380633744982
+        },
+        "east_and_north": {
+          "added_stations": 6,
+          "completion_change": -10.959269049303616,
+          "added_entropy": 11.154799797715249,
+          "mutual_information": 0.19553074841163287,
+          "partner_fraction": 0.005887901046515298,
+          "weakest_capture": -3.1014323571295484e-18,
+          "strongest_capture": 0.028399164313351117
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 30,
+          "completion_change": -28.24556801575529,
+          "added_entropy": 54.42916908968211,
+          "mutual_information": 26.183601073926823,
+          "partner_fraction": 0.944744602508007,
+          "weakest_capture": 0.9038710842163703,
+          "strongest_capture": 0.9692723167292884
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 32,
+          "added_entropy": 16.82979171011562,
+          "completion_change": 8.42791741805856,
+          "mutual_information": 25.257709128174184,
+          "partner_fraction": 0.9370144594292998,
+          "weakest_capture": 0.8995370671164685,
+          "strongest_capture": 0.9595545577779431
+        },
+        "forward_native_hopping": {
+          "added_modes": 32,
+          "added_entropy": 15.598599045906532,
+          "completion_change": -3.819735806315334,
+          "mutual_information": 11.7788632395912,
+          "partner_fraction": 0.46965320896301155,
+          "weakest_capture": 0.05067159732356284,
+          "strongest_capture": 0.9108709462678812
+        },
+        "backward_native_hopping": {
+          "added_modes": 32,
+          "added_entropy": 15.598599045906527,
+          "completion_change": -3.8197358063153377,
+          "mutual_information": 11.778863239591189,
+          "partner_fraction": 0.4696532089630115,
+          "weakest_capture": 0.0506715973235625,
+          "strongest_capture": 0.9108709462678803
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 32,
+          "added_entropy": 16.401852016422918,
+          "completion_change": 9.308031309831925,
+          "mutual_information": 25.70988332625484,
+          "partner_fraction": 0.9447446025080082,
+          "weakest_capture": 0.903871084216369,
+          "strongest_capture": 0.969272316729288
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_0": {
+          "maximum_car_overlap": 0.34231974921630104,
+          "mean_squared_car_overlap": 0.03256531233146441
+        },
+        "forward_0": {
+          "maximum_car_overlap": 0.7335272301930021,
+          "mean_squared_car_overlap": 0.13410681474271108
+        },
+        "bilateral_1": {
+          "maximum_car_overlap": 0.4146913153166858,
+          "mean_squared_car_overlap": 0.0660501078599019
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.7781332497640256,
+          "mean_squared_car_overlap": 0.23430235270790364
+        }
+      }
+    },
+    {
+      "length": 24,
+      "shape": [
+        4,
+        4
+      ],
+      "all_stations": 3456,
+      "physical_axial_gap": 0.13059626508707675,
+      "single_cross_section_area": 64,
+      "retained_sites": 16,
+      "covariance_eigenvalue_range": [
+        0.05926583463043773,
+        0.9407341653695627
+      ],
+      "m_entropy": 29.325269200343094,
+      "apertures": {
+        "east": {
+          "added_stations": 4,
+          "completion_change": -7.294224582919377,
+          "added_entropy": 7.4291104064588716,
+          "mutual_information": 0.13488582353949496,
+          "partner_fraction": 0.0020121970206482087,
+          "weakest_capture": -1.1669667518349903e-17,
+          "strongest_capture": 0.020678456399931083
+        },
+        "north": {
+          "added_stations": 4,
+          "completion_change": -7.2942692352176195,
+          "added_entropy": 7.429074661413926,
+          "mutual_information": 0.13480542619630675,
+          "partner_fraction": 0.0020101720672992636,
+          "weakest_capture": -1.3063014462416367e-17,
+          "strongest_capture": 0.02068136611780976
+        },
+        "east_and_north": {
+          "added_stations": 8,
+          "completion_change": -14.584012296216791,
+          "added_entropy": 14.855596437864966,
+          "mutual_information": 0.2715841416481748,
+          "partner_fraction": 0.004022369087947469,
+          "weakest_capture": -1.0725087869692389e-17,
+          "strongest_capture": 0.031947514390801186
+        },
+        "touching_nearest_neighbors": {
+          "added_stations": 50,
+          "completion_change": -37.67995774442614,
+          "added_entropy": 90.41223763154571,
+          "mutual_information": 52.73227988711957,
+          "partner_fraction": 0.9503466172198017,
+          "weakest_capture": 0.8995071942606719,
+          "strongest_capture": 0.9761735506428002
+        }
+      },
+      "coherent_neighbor_modes": {
+        "one_native_hopping_step": {
+          "added_modes": 64,
+          "added_entropy": 33.207044123056676,
+          "completion_change": 17.676171568808535,
+          "mutual_information": 50.88321569186521,
+          "partner_fraction": 0.9427882202160074,
+          "weakest_capture": 0.8955220025500036,
+          "strongest_capture": 0.967969557587804
+        },
+        "forward_native_hopping": {
+          "added_modes": 64,
+          "added_entropy": 30.58669967076898,
+          "completion_change": -6.4470961396317605,
+          "mutual_information": 24.13960353113722,
+          "partner_fraction": 0.4730445259729529,
+          "weakest_capture": 0.025822720113705525,
+          "strongest_capture": 0.9412934363745146
+        },
+        "backward_native_hopping": {
+          "added_modes": 64,
+          "added_entropy": 30.586699670768965,
+          "completion_change": -6.4470961396317605,
+          "mutual_information": 24.139603531137205,
+          "partner_fraction": 0.4730445259729525,
+          "weakest_capture": 0.025822720113705403,
+          "strongest_capture": 0.941293436374513
+        },
+        "restricted_spectral_sign": {
+          "added_modes": 64,
+          "added_entropy": 32.41416779881993,
+          "completion_change": 19.3914628364086,
+          "mutual_information": 51.80563063522853,
+          "partner_fraction": 0.9503466172198072,
+          "weakest_capture": 0.8995071942606713,
+          "strongest_capture": 0.9761735506428003
+        }
+      },
+      "joined_mode_overlaps": {
+        "bilateral_0": {
+          "maximum_car_overlap": 0.5008161031700585,
+          "mean_squared_car_overlap": 0.04423155507709896
+        },
+        "forward_0": {
+          "maximum_car_overlap": 0.8298269501530172,
+          "mean_squared_car_overlap": 0.15958598828946852
+        },
+        "bilateral_1": {
+          "maximum_car_overlap": 0.500816103170059,
+          "mean_squared_car_overlap": 0.044231555077099007
+        },
+        "forward_1": {
+          "maximum_car_overlap": 0.8298269501530168,
+          "mean_squared_car_overlap": 0.15958598828946846
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+{
+  "sources": [
+    "point native energy",
+    "point Wilson mass"
+  ],
+  "results": [
+    {
+      "cubic_side": 8,
+      "bcc_sites": 128,
+      "source_position": [
+        0,
+        2,
+        -2
+      ],
+      "last_cut": 4,
+      "detector_impacts": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "regions": [
+        {
+          "start": 0,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            1.0541149924968981e-05,
+            -2.0214308372397943e-05
+          ],
+          "matter_entropy": 4.153436056375018,
+          "minimum_gram": 0.8244762594738381,
+          "covariance_range": [
+            0.4739122777278722,
+            0.5260877222721275
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -9.567247785727556e-06,
+            -7.723584630343608e-05
+          ],
+          "matter_entropy": 4.153436056375018,
+          "minimum_gram": 0.8244762594738392,
+          "covariance_range": [
+            0.47391227772787226,
+            0.5260877222721274
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            2.580309605682147e-05,
+            -3.632134341307019e-05
+          ],
+          "matter_entropy": 4.153436056375018,
+          "minimum_gram": 0.824476259473839,
+          "covariance_range": [
+            0.47391227772787164,
+            0.5260877222721271
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            4.299942753914517e-05,
+            -0.00019509162770074942
+          ],
+          "matter_entropy": 8.305669737673757,
+          "minimum_gram": 0.8060747522350887,
+          "covariance_range": [
+            0.466097440874432,
+            0.5339025591255678
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -8.218413628832305e-06,
+            0.00026538794942683176
+          ],
+          "matter_entropy": 12.45606644715609,
+          "minimum_gram": 0.774420751961388,
+          "covariance_range": [
+            0.4561345549417488,
+            0.5438654450582512
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -2.455893913099571e-06,
+            -1.2605331916881796e-05
+          ],
+          "matter_entropy": 2.7699196261871513,
+          "minimum_gram": 0.8774166817146389,
+          "covariance_range": [
+            0.48173629854404404,
+            0.5182637014559569
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -2.4268438050714536e-05,
+            -5.549806639303687e-05
+          ],
+          "matter_entropy": 2.7699196261871513,
+          "minimum_gram": 0.877416681714639,
+          "covariance_range": [
+            0.4817362985440432,
+            0.5182637014559559
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            6.13581359566927e-06,
+            2.7070959620689216e-05
+          ],
+          "matter_entropy": 2.7699196261871513,
+          "minimum_gram": 0.8774166817146382,
+          "covariance_range": [
+            0.48173629854404343,
+            0.5182637014559561
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -3.336484690005875e-05,
+            -8.491598128062716e-05
+          ],
+          "matter_entropy": 5.53947739373644,
+          "minimum_gram": 0.8584754519160707,
+          "covariance_range": [
+            0.4769615294341381,
+            0.5230384705658616
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -1.5882902529284111e-06,
+            4.223373733639173e-05
+          ],
+          "matter_entropy": 8.308209903910436,
+          "minimum_gram": 0.8349867603384207,
+          "covariance_range": [
+            0.4704874405708458,
+            0.5295125594291542
+          ]
+        }
+      ],
+      "dense_centered_difference": [
+        {
+          "finite_difference": -8.218409064397747e-06,
+          "kubo": -8.218413628832305e-06
+        },
+        {
+          "finite_difference": 0.0002653880031289191,
+          "kubo": 0.00026538794942683176
+        }
+      ]
+    },
+    {
+      "cubic_side": 16,
+      "bcc_sites": 1024,
+      "source_position": [
+        0,
+        2,
+        -2
+      ],
+      "last_cut": 8,
+      "detector_impacts": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "regions": [
+        {
+          "start": 0,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -4.396327151393866e-06,
+            1.7303897710363115e-05
+          ],
+          "matter_entropy": 6.917770113065107,
+          "minimum_gram": 0.8273943870572292,
+          "covariance_range": [
+            0.46108620595152033,
+            0.5389137940484806
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -8.482860058746492e-06,
+            1.3922554784133172e-05
+          ],
+          "matter_entropy": 6.917770113065107,
+          "minimum_gram": 0.8273943870572292,
+          "covariance_range": [
+            0.46108620595152017,
+            0.5389137940484805
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            8.112238606691959e-06,
+            3.2853606051467826e-05
+          ],
+          "matter_entropy": 6.917770113065107,
+          "minimum_gram": 0.8273943870572285,
+          "covariance_range": [
+            0.46108620595152006,
+            0.5389137940484805
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -1.382807569374105e-05,
+            3.2100097535089835e-05
+          ],
+          "matter_entropy": 13.833862720336928,
+          "minimum_gram": 0.8025500579519034,
+          "covariance_range": [
+            0.452105526652075,
+            0.5478944733479251
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            4.55251905496895e-06,
+            5.394008402541833e-05
+          ],
+          "matter_entropy": 20.747649453197496,
+          "minimum_gram": 0.7734550177654177,
+          "covariance_range": [
+            0.4454982747490731,
+            0.554501725250927
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -1.1688097429580179e-06,
+            -7.614006825202312e-06
+          ],
+          "matter_entropy": 5.53523974135469,
+          "minimum_gram": 0.8351083544176191,
+          "covariance_range": [
+            0.46514875700080577,
+            0.5348512429991942
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -2.385525363531599e-06,
+            -1.5285310285558955e-05
+          ],
+          "matter_entropy": 5.53523974135469,
+          "minimum_gram": 0.8351083544176187,
+          "covariance_range": [
+            0.46514875700080566,
+            0.5348512429991942
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            2.5862837085817582e-06,
+            6.570636258757326e-05
+          ],
+          "matter_entropy": 5.535239741354691,
+          "minimum_gram": 0.8351083544176182,
+          "covariance_range": [
+            0.4651487570008059,
+            0.5348512429991947
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -4.96902760203965e-06,
+            -2.710251741884574e-05
+          ],
+          "matter_entropy": 11.069284420271996,
+          "minimum_gram": 0.8097618668359154,
+          "covariance_range": [
+            0.45665296892085167,
+            0.5433470310791486
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            2.365383022306232e-06,
+            5.0678593435625806e-05
+          ],
+          "matter_entropy": 16.60169978097131,
+          "minimum_gram": 0.7812873416326266,
+          "covariance_range": [
+            0.44983640070959174,
+            0.5501635992904087
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -8.733605254414047e-07,
+            -3.80346578164506e-06
+          ],
+          "matter_entropy": 4.152699811230001,
+          "minimum_gram": 0.8470747540375281,
+          "covariance_range": [
+            0.4722059237399348,
+            0.5277940762600655
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -2.390498834170829e-06,
+            -1.0739353298044332e-05
+          ],
+          "matter_entropy": 4.152699811230001,
+          "minimum_gram": 0.8470747540375271,
+          "covariance_range": [
+            0.4722059237399344,
+            0.5277940762600657
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            3.943093848591077e-06,
+            4.203820599738409e-05
+          ],
+          "matter_entropy": 4.152699811230001,
+          "minimum_gram": 0.8470747540375257,
+          "covariance_range": [
+            0.4722059237399346,
+            0.5277940762600659
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -4.111264455316783e-06,
+            -1.866766157637298e-05
+          ],
+          "matter_entropy": 8.304658757753154,
+          "minimum_gram": 0.8233183017689362,
+          "covariance_range": [
+            0.46512172892448184,
+            0.5348782710755184
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -1.035654551194218e-07,
+            3.193333787546566e-05
+          ],
+          "matter_entropy": 12.45561962914999,
+          "minimum_gram": 0.7958532894304797,
+          "covariance_range": [
+            0.45815497269446365,
+            0.5418450273055362
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -1.4957332453068935e-06,
+            -2.0503929099945373e-06
+          ],
+          "matter_entropy": 2.770123408116136,
+          "minimum_gram": 0.877287443327802,
+          "covariance_range": [
+            0.48244719537771535,
+            0.5175528046222848
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -2.9278459609523835e-06,
+            -6.0437509566619215e-06
+          ],
+          "matter_entropy": 2.7701234081161354,
+          "minimum_gram": 0.8772874433278014,
+          "covariance_range": [
+            0.4824471953777153,
+            0.5175528046222847
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            2.0369191815534373e-06,
+            1.02737119664964e-05
+          ],
+          "matter_entropy": 2.770123408116136,
+          "minimum_gram": 0.8772874433278015,
+          "covariance_range": [
+            0.4824471953777154,
+            0.5175528046222848
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -5.58458640329978e-06,
+            -1.0196634631590725e-05
+          ],
+          "matter_entropy": 5.539920431941294,
+          "minimum_gram": 0.8583128197168594,
+          "covariance_range": [
+            0.47791198228798865,
+            0.5220880177120116
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -3.5793629037158697e-06,
+            5.729121861217984e-06
+          ],
+          "matter_entropy": 8.309102777984144,
+          "minimum_gram": 0.8345690520404676,
+          "covariance_range": [
+            0.4722155989130469,
+            0.5277844010869538
+          ]
+        }
+      ],
+      "dense_centered_difference": []
+    },
+    {
+      "cubic_side": 24,
+      "bcc_sites": 3456,
+      "source_position": [
+        0,
+        2,
+        -2
+      ],
+      "last_cut": 8,
+      "detector_impacts": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "regions": [
+        {
+          "start": 0,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -4.478774999891787e-06,
+            2.4702763807065e-05
+          ],
+          "matter_entropy": 6.917731270184515,
+          "minimum_gram": 0.8287414607412408,
+          "covariance_range": [
+            0.4617338489393055,
+            0.538266151060695
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -7.857133104088355e-06,
+            2.8076234251775313e-05
+          ],
+          "matter_entropy": 6.917731270184513,
+          "minimum_gram": 0.8287414607412403,
+          "covariance_range": [
+            0.4617338489393059,
+            0.5382661510606952
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            7.155874387656758e-06,
+            -2.86421610058025e-05
+          ],
+          "matter_entropy": 6.917731270184513,
+          "minimum_gram": 0.8287414607412402,
+          "covariance_range": [
+            0.4617338489393053,
+            0.538266151060695
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -1.5408826648511503e-05,
+            6.631263218989333e-05
+          ],
+          "matter_entropy": 13.833890507312052,
+          "minimum_gram": 0.8028137240626136,
+          "covariance_range": [
+            0.4525602318390264,
+            0.5474397681609742
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            1.2677465764026108e-06,
+            -1.5626863678424795e-05
+          ],
+          "matter_entropy": 20.747947415796585,
+          "minimum_gram": 0.7737567312222965,
+          "covariance_range": [
+            0.4454639859540666,
+            0.5545360140459343
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -1.5413623887997708e-08,
+            -1.4834200131578646e-06
+          ],
+          "matter_entropy": 5.5352846387609596,
+          "minimum_gram": 0.8350638162094857,
+          "covariance_range": [
+            0.46520470297033906,
+            0.5347952970296619
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -1.8475467703446152e-07,
+            -2.5491172151744657e-06
+          ],
+          "matter_entropy": 5.5352846387609596,
+          "minimum_gram": 0.8350638162094861,
+          "covariance_range": [
+            0.4652047029703392,
+            0.5347952970296616
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            -2.3527754295829703e-07,
+            9.429891773043757e-06
+          ],
+          "matter_entropy": 5.5352846387609596,
+          "minimum_gram": 0.8350638162094857,
+          "covariance_range": [
+            0.4652047029703389,
+            0.5347952970296614
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -3.104574968508409e-07,
+            -5.206616784452126e-06
+          ],
+          "matter_entropy": 11.069422409316072,
+          "minimum_gram": 0.8096812877492447,
+          "covariance_range": [
+            0.4567567551589085,
+            0.543243244841092
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -3.39122132406844e-07,
+            7.679788881554843e-06
+          ],
+          "matter_entropy": 16.601993208568878,
+          "minimum_gram": 0.7811590744449738,
+          "covariance_range": [
+            0.44992449517001065,
+            0.5500755048299897
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -3.357425365282352e-08,
+            1.9448637157708488e-07
+          ],
+          "matter_entropy": 4.152738054616188,
+          "minimum_gram": 0.8470749534805961,
+          "covariance_range": [
+            0.47229196570306053,
+            0.5277080342969398
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            1.1093862065168282e-07,
+            5.335425817835341e-07
+          ],
+          "matter_entropy": 4.152738054616188,
+          "minimum_gram": 0.847074953480596,
+          "covariance_range": [
+            0.47229196570305976,
+            0.5277080342969399
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            -4.0599794051379833e-07,
+            -1.7062991779166611e-06
+          ],
+          "matter_entropy": 4.152738054616188,
+          "minimum_gram": 0.8470749534805957,
+          "covariance_range": [
+            0.4722919657030602,
+            0.5277080342969396
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            9.926068994143756e-08,
+            9.16681402789052e-07
+          ],
+          "matter_entropy": 8.304750598765228,
+          "minimum_gram": 0.8233184844354815,
+          "covariance_range": [
+            0.46527881639882807,
+            0.5347211836011729
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -3.7325840626516254e-07,
+            -9.059065330704735e-07
+          ],
+          "matter_entropy": 12.4557628069876,
+          "minimum_gram": 0.7958535947770711,
+          "covariance_range": [
+            0.45835203694121246,
+            0.5416479630587875
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -1.7565253330817737e-08,
+            -1.810293548169812e-08
+          ],
+          "matter_entropy": 2.7701316091230117,
+          "minimum_gram": 0.8772874433271679,
+          "covariance_range": [
+            0.4824764089065817,
+            0.5175235910934188
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -1.264274065816288e-07,
+            -1.1757835339484044e-08
+          ],
+          "matter_entropy": 2.7701316091230117,
+          "minimum_gram": 0.8772874433271682,
+          "covariance_range": [
+            0.48247640890658167,
+            0.5175235910934186
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            2.0896560399362024e-07,
+            -6.784814668809633e-08
+          ],
+          "matter_entropy": 2.7701316091230117,
+          "minimum_gram": 0.8772874433271678,
+          "covariance_range": [
+            0.4824764089065812,
+            0.5175235910934189
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -1.8368226203273244e-07,
+            -3.28210269221956e-08
+          ],
+          "matter_entropy": 5.539940338338363,
+          "minimum_gram": 0.8583128197161389,
+          "covariance_range": [
+            0.47796552611089343,
+            0.5220344738891067
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            8.253616975553447e-08,
+            -5.95075517399561e-08
+          ],
+          "matter_entropy": 8.30913905965065,
+          "minimum_gram": 0.8345690520381152,
+          "covariance_range": [
+            0.47229271760825864,
+            0.5277072823917419
+          ]
+        }
+      ],
+      "dense_centered_difference": []
+    },
+    {
+      "cubic_side": 32,
+      "bcc_sites": 8192,
+      "source_position": [
+        0,
+        2,
+        -2
+      ],
+      "last_cut": 8,
+      "detector_impacts": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "regions": [
+        {
+          "start": 0,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -4.3029205016142146e-06,
+            2.4379498029644168e-05
+          ],
+          "matter_entropy": 6.917745083823441,
+          "minimum_gram": 0.8287418692532595,
+          "covariance_range": [
+            0.4617236239796556,
+            0.5382763760203444
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -7.719443742197008e-06,
+            2.768543238333119e-05
+          ],
+          "matter_entropy": 6.917745083823441,
+          "minimum_gram": 0.8287418692532593,
+          "covariance_range": [
+            0.4617236239796556,
+            0.5382763760203445
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            7.152853350922806e-06,
+            -2.715749825105068e-05
+          ],
+          "matter_entropy": 6.917745083823441,
+          "minimum_gram": 0.8287418692532595,
+          "covariance_range": [
+            0.46172362397965566,
+            0.5382763760203446
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -1.4984312496757858e-05,
+            6.538332112987526e-05
+          ],
+          "matter_entropy": 13.833926973191923,
+          "minimum_gram": 0.8028140432712938,
+          "covariance_range": [
+            0.45254802856438686,
+            0.5474519714356132
+          ]
+        },
+        {
+          "start": 0,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            1.7336734646828228e-06,
+            -1.4776712299281572e-05
+          ],
+          "matter_entropy": 20.748007656335865,
+          "minimum_gram": 0.7737572831083572,
+          "covariance_range": [
+            0.44544889003893806,
+            0.5545511099610617
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            9.394654175964366e-09,
+            -1.4765309096058985e-06
+          ],
+          "matter_entropy": 5.5352913976636735,
+          "minimum_gram": 0.8350638159304704,
+          "covariance_range": [
+            0.4652151162153215,
+            0.5347848837846784
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -1.7000915179060289e-07,
+            -2.569534214320873e-06
+          ],
+          "matter_entropy": 5.5352913976636735,
+          "minimum_gram": 0.8350638159304702,
+          "covariance_range": [
+            0.46521511621532174,
+            0.5347848837846786
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            -1.9492241807927367e-07,
+            9.41265160415542e-06
+          ],
+          "matter_entropy": 5.535291397663674,
+          "minimum_gram": 0.83506381593047,
+          "covariance_range": [
+            0.4652151162153215,
+            0.5347848837846784
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -2.450714798270034e-07,
+            -5.182904248179436e-06
+          ],
+          "matter_entropy": 11.069440773367091,
+          "minimum_gram": 0.8096812874255812,
+          "covariance_range": [
+            0.4567792512509447,
+            0.5432207487490553
+          ]
+        },
+        {
+          "start": 2,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -2.1235854464714592e-07,
+            7.553982485404626e-06
+          ],
+          "matter_entropy": 16.6020258215764,
+          "minimum_gram": 0.7811590738763096,
+          "covariance_range": [
+            0.4499537089081551,
+            0.5500462910918448
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -1.567392600663439e-08,
+            1.6915135245110728e-07
+          ],
+          "matter_entropy": 4.152743070325051,
+          "minimum_gram": 0.847074953480603,
+          "covariance_range": [
+            0.4723032701741493,
+            0.5276967298258508
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            1.1286786151887813e-07,
+            4.5910919104887414e-07
+          ],
+          "matter_entropy": 4.152743070325051,
+          "minimum_gram": 0.8470749534806026,
+          "covariance_range": [
+            0.47230327017414875,
+            0.5276967298258497
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            -3.4592713254608664e-07,
+            -1.5546916630759215e-06
+          ],
+          "matter_entropy": 4.152743070325051,
+          "minimum_gram": 0.8470749534806032,
+          "covariance_range": [
+            0.47230327017414914,
+            0.5276967298258503
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            1.2373125748708928e-07,
+            7.91744519286774e-07
+          ],
+          "matter_entropy": 8.304762892011322,
+          "minimum_gram": 0.8233184844354885,
+          "covariance_range": [
+            0.4653006281285388,
+            0.5346993718714615
+          ]
+        },
+        {
+          "start": 4,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            -2.7933084415486186e-07,
+            -8.608258312142265e-07
+          ],
+          "matter_entropy": 12.455782420384406,
+          "minimum_gram": 0.7958535947770825,
+          "covariance_range": [
+            0.45838066685720114,
+            0.5416193331427993
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0
+          ],
+          "completion_slopes": [
+            -7.893352925137067e-09,
+            -2.4037229807894164e-08
+          ],
+          "matter_entropy": 2.77013287054709,
+          "minimum_gram": 0.8772874433271681,
+          "covariance_range": [
+            0.48248090666264115,
+            0.5175190933373587
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            1
+          ],
+          "completion_slopes": [
+            -8.866810224170654e-08,
+            -5.194959199368095e-08
+          ],
+          "matter_entropy": 2.77013287054709,
+          "minimum_gram": 0.8772874433271679,
+          "covariance_range": [
+            0.48248090666264104,
+            0.5175190933373589
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            2
+          ],
+          "completion_slopes": [
+            1.5780969859452276e-07,
+            8.045825887143056e-09
+          ],
+          "matter_entropy": 2.77013287054709,
+          "minimum_gram": 0.8772874433271679,
+          "covariance_range": [
+            0.48248090666264104,
+            0.5175190933373589
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0,
+            1
+          ],
+          "completion_slopes": [
+            -1.2392758338164816e-07,
+            -9.247373032845812e-08
+          ],
+          "matter_entropy": 5.539943475246599,
+          "minimum_gram": 0.858312819716139,
+          "covariance_range": [
+            0.47797430028512955,
+            0.5220256997148705
+          ]
+        },
+        {
+          "start": 6,
+          "transverse_labels": [
+            0,
+            1,
+            2
+          ],
+          "completion_slopes": [
+            7.794478597564376e-08,
+            -3.4004600628108776e-08
+          ],
+          "matter_entropy": 8.309144875367299,
+          "minimum_gram": 0.8345690520381143,
+          "covariance_range": [
+            0.4723055782874961,
+            0.5276944217125044
+          ]
+        }
+      ],
+      "dense_centered_difference": []
+    }
+  ]
+}

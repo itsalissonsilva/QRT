@@ -1,0 +1,346 @@
+[
+  {
+    "n": 8,
+    "coordinate_levels_per_axis": 8,
+    "microscopic_sites": 128,
+    "aperture_radius": 1.35,
+    "source_radius": 1.65,
+    "source_sites": 15,
+    "original_energy_slacks": [
+      8.217341473937267e-09,
+      8.225356395996641e-09
+    ],
+    "affine_parameters": [
+      0.0,
+      0.4,
+      0.8,
+      1.2000000000000002,
+      1.6
+    ],
+    "proper_areas": {
+      "left": [
+        1.9966847961019762,
+        1.9919129896162477,
+        1.9734258561853977,
+        1.9328739014448126,
+        1.867260706025406
+      ],
+      "right": [
+        1.9966847961019767,
+        1.9919129896162477,
+        1.973425856185398,
+        1.9328739014448129,
+        1.867260706025406
+      ]
+    },
+    "max_congruence_orthogonality_error": 9.460608685341043e-11,
+    "max_entropy_finite_step_error": 3.9895279926871474e-09,
+    "outgoing_plane_velocity": "-alpha",
+    "samples": [
+      {
+        "affine_cap": 0.4,
+        "t_at_centers": 0.3995585091383663,
+        "selected": {
+          "union": {
+            "modes": 16,
+            "gram_min": 0.07243117867397875,
+            "completion_slope": 0.0013480749638057512,
+            "finite_step": 0.0013480745890692702,
+            "covariance_slope_norm": 0.007107211041485755
+          },
+          "left": {
+            "modes": 8,
+            "gram_min": 0.08311457899105679,
+            "completion_slope": -0.0007208291286817492,
+            "finite_step": -0.0007208292387428372,
+            "covariance_slope_norm": 0.0033611540206656037
+          },
+          "right": {
+            "modes": 8,
+            "gram_min": 0.08311457899105612,
+            "completion_slope": -0.000720829128681759,
+            "finite_step": -0.0007208292349680789,
+            "covariance_slope_norm": 0.0033611540206656128
+          }
+        },
+        "normalized_cross_car": 0.6510049426337899,
+        "joined_interpatch_information_slope": 0.002637143741988631,
+        "center_x_right": 0.4864351679132267,
+        "center_z": -0.7837967501406187,
+        "integration_proper_area": 3.9838259792324955
+      },
+      {
+        "affine_cap": 0.8,
+        "t_at_centers": 0.7967065975740132,
+        "selected": {
+          "union": {
+            "modes": 24,
+            "gram_min": 0.0010077682444535904,
+            "completion_slope": -0.034641857657283386,
+            "finite_step": -0.03464186164681138,
+            "covariance_slope_norm": 0.01921272414285726
+          },
+          "left": {
+            "modes": 12,
+            "gram_min": 0.002830350775812886,
+            "completion_slope": -0.02414223644726979,
+            "finite_step": -0.024142238688185103,
+            "covariance_slope_norm": 0.011569259349455192
+          },
+          "right": {
+            "modes": 12,
+            "gram_min": 0.002830350775812284,
+            "completion_slope": -0.02414223644727094,
+            "finite_step": -0.024142238685520567,
+            "covariance_slope_norm": 0.011569259349455461
+          }
+        },
+        "normalized_cross_car": 0.9783076544978544,
+        "joined_interpatch_information_slope": -0.00024414374863729327,
+        "center_x_right": 0.4490483264519817,
+        "center_z": -0.3755355952729592,
+        "integration_proper_area": 3.946851712370796
+      },
+      {
+        "affine_cap": 1.2000000000000002,
+        "t_at_centers": 1.1900354881538469,
+        "selected": {
+          "union": {
+            "modes": 32,
+            "gram_min": 0.0009966558776505227,
+            "completion_slope": 0.02435129480438633,
+            "finite_step": 0.02435129483657761,
+            "covariance_slope_norm": 0.028741250076637158
+          },
+          "left": {
+            "modes": 16,
+            "gram_min": 0.0027514009846539684,
+            "completion_slope": 0.0147241852724352,
+            "finite_step": 0.01472418554948618,
+            "covariance_slope_norm": 0.01969653907982112
+          },
+          "right": {
+            "modes": 16,
+            "gram_min": 0.002751400984653565,
+            "completion_slope": 0.014724185272434779,
+            "finite_step": 0.01472418555525934,
+            "covariance_slope_norm": 0.019696539079821267
+          }
+        },
+        "normalized_cross_car": 0.9789715783108474,
+        "joined_interpatch_information_slope": 0.04279278610038546,
+        "center_x_right": 0.39591200662309467,
+        "center_z": 0.021211517003275657,
+        "integration_proper_area": 3.8657478028896257
+      },
+      {
+        "affine_cap": 1.6,
+        "t_at_centers": 1.5794561737371613,
+        "selected": {
+          "union": {
+            "modes": 40,
+            "gram_min": 0.000996072482320277,
+            "completion_slope": -0.004099319435737272,
+            "finite_step": -0.004099323314576964,
+            "covariance_slope_norm": 0.03606268039961386
+          },
+          "left": {
+            "modes": 20,
+            "gram_min": 0.002453826749283595,
+            "completion_slope": -0.0013302033577325709,
+            "finite_step": -0.0013302058827768803,
+            "covariance_slope_norm": 0.022821401262692782
+          },
+          "right": {
+            "modes": 20,
+            "gram_min": 0.0024538267492833377,
+            "completion_slope": -0.0013302033577321528,
+            "finite_step": -0.0013302058765596314,
+            "covariance_slope_norm": 0.022821401262693098
+          }
+        },
+        "normalized_cross_car": 0.9822891467230551,
+        "joined_interpatch_information_slope": 0.03949102576839203,
+        "center_x_right": 0.336159211929105,
+        "center_z": 0.4078847097767093,
+        "integration_proper_area": 3.734521412050812
+      }
+    ],
+    "joined_second_difference": [
+      0.09498308508275885,
+      -0.08744376670179332
+    ]
+  },
+  {
+    "n": 12,
+    "coordinate_levels_per_axis": 12,
+    "microscopic_sites": 432,
+    "aperture_radius": 1.35,
+    "source_radius": 1.65,
+    "source_sites": 27,
+    "original_energy_slacks": [
+      1.0467147149029188e-08,
+      1.0478061085450463e-08
+    ],
+    "affine_parameters": [
+      0.0,
+      0.4,
+      0.8,
+      1.2000000000000002,
+      1.6
+    ],
+    "proper_areas": {
+      "left": [
+        1.9966847961019762,
+        1.9919129896162477,
+        1.9734258561853977,
+        1.9328739014448126,
+        1.867260706025406
+      ],
+      "right": [
+        1.9966847961019767,
+        1.9919129896162477,
+        1.973425856185398,
+        1.9328739014448129,
+        1.867260706025406
+      ]
+    },
+    "max_congruence_orthogonality_error": 9.460608685341043e-11,
+    "max_entropy_finite_step_error": 3.62136996518575e-09,
+    "outgoing_plane_velocity": "-alpha",
+    "samples": [
+      {
+        "affine_cap": 0.4,
+        "t_at_centers": 0.3995585091383663,
+        "selected": {
+          "union": {
+            "modes": 16,
+            "gram_min": 0.24354763392228368,
+            "completion_slope": 0.004092817499206841,
+            "finite_step": 0.004092818322032343,
+            "covariance_slope_norm": 0.0011936621672812237
+          },
+          "left": {
+            "modes": 8,
+            "gram_min": 0.3552350951168056,
+            "completion_slope": 0.002365002565453746,
+            "finite_step": 0.00236500309713783,
+            "covariance_slope_norm": 0.0006438781565370993
+          },
+          "right": {
+            "modes": 8,
+            "gram_min": 0.3552350951168052,
+            "completion_slope": 0.0023650025654537183,
+            "finite_step": 0.00236500312511545,
+            "covariance_slope_norm": 0.0006438781565371008
+          }
+        },
+        "normalized_cross_car": 0.3260940140470374,
+        "joined_interpatch_information_slope": 7.298790317640221e-05,
+        "center_x_right": 0.4864351679132267,
+        "center_z": -0.7837967501406187,
+        "integration_proper_area": 3.9838259792324955
+      },
+      {
+        "affine_cap": 0.8,
+        "t_at_centers": 0.7967065975740132,
+        "selected": {
+          "union": {
+            "modes": 24,
+            "gram_min": 0.07427164954978002,
+            "completion_slope": -0.00844042642131715,
+            "finite_step": -0.008440429139611183,
+            "covariance_slope_norm": 0.007989907881460036
+          },
+          "left": {
+            "modes": 12,
+            "gram_min": 0.12701703163512873,
+            "completion_slope": -0.005965675805051302,
+            "finite_step": -0.0059656775310834576,
+            "covariance_slope_norm": 0.005471570804603537
+          },
+          "right": {
+            "modes": 12,
+            "gram_min": 0.12701703163512865,
+            "completion_slope": -0.0059656758050512845,
+            "finite_step": -0.005965677491559518,
+            "covariance_slope_norm": 0.005471570804603536
+          }
+        },
+        "normalized_cross_car": 0.483107597450143,
+        "joined_interpatch_information_slope": -0.00019995505161216672,
+        "center_x_right": 0.4490483264519817,
+        "center_z": -0.3755355952729592,
+        "integration_proper_area": 3.946851712370796
+      },
+      {
+        "affine_cap": 1.2000000000000002,
+        "t_at_centers": 1.1900354881538469,
+        "selected": {
+          "union": {
+            "modes": 32,
+            "gram_min": 0.03211575133829169,
+            "completion_slope": 0.0038177289674153087,
+            "finite_step": 0.003817727298738305,
+            "covariance_slope_norm": 0.011546763906807032
+          },
+          "left": {
+            "modes": 16,
+            "gram_min": 0.061462360536407655,
+            "completion_slope": 0.003429628057129981,
+            "finite_step": 0.0034296272231060243,
+            "covariance_slope_norm": 0.008059332327070902
+          },
+          "right": {
+            "modes": 16,
+            "gram_min": 0.06146236053640736,
+            "completion_slope": 0.003429628057129925,
+            "finite_step": 0.0034296273145884015,
+            "covariance_slope_norm": 0.008059332327070902
+          }
+        },
+        "normalized_cross_car": 0.5790403093423024,
+        "joined_interpatch_information_slope": 0.0010370288540205077,
+        "center_x_right": 0.39591200662309467,
+        "center_z": 0.021211517003275657,
+        "integration_proper_area": 3.8657478028896257
+      },
+      {
+        "affine_cap": 1.6,
+        "t_at_centers": 1.5794561737371613,
+        "selected": {
+          "union": {
+            "modes": 40,
+            "gram_min": 0.012631953094001577,
+            "completion_slope": -0.006205613500131951,
+            "finite_step": -0.006205617121501916,
+            "covariance_slope_norm": 0.01367327428823091
+          },
+          "left": {
+            "modes": 20,
+            "gram_min": 0.03137945160182619,
+            "completion_slope": -0.004284168044768664,
+            "finite_step": -0.0042841706999752205,
+            "covariance_slope_norm": 0.009323933690721967
+          },
+          "right": {
+            "modes": 20,
+            "gram_min": 0.031379451601826515,
+            "completion_slope": -0.004284168044768496,
+            "finite_step": -0.004284170564972101,
+            "covariance_slope_norm": 0.009323933690721974
+          }
+        },
+        "normalized_cross_car": 0.698670081203176,
+        "joined_interpatch_information_slope": 0.003506091941466381,
+        "center_x_right": 0.336159211929105,
+        "center_z": 0.4078847097767093,
+        "integration_proper_area": 3.734521412050812
+      }
+    ],
+    "joined_second_difference": [
+      0.024791399309256452,
+      -0.022281497856279718
+    ]
+  }
+]

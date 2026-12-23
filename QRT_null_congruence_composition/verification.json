@@ -1,0 +1,56 @@
+{
+  "archives": 10,
+  "numeric_fields": 3668,
+  "results": [
+    {
+      "archive": "stress/wilson_stress.json",
+      "numbers": 609,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "matter/patches.json",
+      "numbers": 501,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "stress/halfspace.json",
+      "numbers": 280,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "events/null_tails.json",
+      "numbers": 654,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "bcc/pencil.json",
+      "numbers": 225,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "bcc/branch_optics.json",
+      "numbers": 76,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "bcc/rotor_corners.json",
+      "numbers": 453,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "partner_capture.json",
+      "numbers": 608,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "matter/screen_cuts.json",
+      "numbers": 230,
+      "max_abs_difference": 0.0
+    },
+    {
+      "archive": "stress/direct_slab.json",
+      "numbers": 32,
+      "max_abs_difference": 0.0
+    }
+  ]
+}

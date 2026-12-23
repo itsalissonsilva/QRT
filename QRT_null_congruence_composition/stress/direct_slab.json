@@ -1,0 +1,51 @@
+{
+  "length": 8,
+  "connected_bcc_sites": 128,
+  "matrix_dimension": 512,
+  "source_step": 0.0003,
+  "max_absolute_discrepancy": 5.131082538023524e-10,
+  "rows": [
+    {
+      "site": [
+        0,
+        0,
+        0
+      ],
+      "depth": 0,
+      "source_wholly_in_slab": false,
+      "minus_entropy_negative_source": -33.02062686099543,
+      "minus_entropy_positive_source": -33.0206087423922,
+      "direct_slope": 0.03019767204885208,
+      "reduced_slope": 0.03019767212786289,
+      "absolute_discrepancy": 7.901080831262952e-11
+    },
+    {
+      "site": [
+        1,
+        1,
+        1
+      ],
+      "depth": 1,
+      "source_wholly_in_slab": true,
+      "minus_entropy_negative_source": -33.020608743259935,
+      "minus_entropy_positive_source": -33.02062686186352,
+      "direct_slope": -0.030197672640971028,
+      "reduced_slope": -0.030197672127862774,
+      "absolute_discrepancy": 5.131082538023524e-10
+    },
+    {
+      "site": [
+        0,
+        0,
+        2
+      ],
+      "depth": 2,
+      "source_wholly_in_slab": true,
+      "minus_entropy_negative_source": -33.020608743260006,
+      "minus_entropy_positive_source": -33.02062686186323,
+      "direct_slope": -0.030197672037009703,
+      "reduced_slope": -0.030197672127862774,
+      "absolute_discrepancy": 9.085307159373279e-11
+    }
+  ]
+}
