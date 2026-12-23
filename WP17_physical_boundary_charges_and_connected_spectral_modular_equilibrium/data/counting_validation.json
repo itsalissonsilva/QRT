@@ -1,0 +1,209 @@
+{
+  "checks": [
+    {
+      "name": "frozen physical interlock enumeration",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N1",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N2",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N3",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N4",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N5",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N6",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N7",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N8",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N9",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N10",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N11",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "physical transfer count N12",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "Binet relative count N5",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Binet relative count N10",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Binet relative count N20",
+      "error": 6.661338147750939e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Binet relative count N40",
+      "error": 1.3322676295501878e-15,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Binet relative count N80",
+      "error": 2.6645352591003757e-15,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "Binet relative count N160",
+      "error": 5.329070518200751e-15,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "sharp shell adjacent entropy slope",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "physical sector populations give lambda charge",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform microstate population cancellation",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell entropy derivative phase0.07",
+      "error": 1.7102502747334825e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell mean area derivative phase0.07",
+      "error": 1.33620048359262e-09,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell entropy derivative phase0.23",
+      "error": 6.92415569325533e-11,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell mean area derivative phase0.23",
+      "error": 7.569340709778771e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell entropy derivative phase0.41",
+      "error": 1.0982437181894511e-11,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell mean area derivative phase0.41",
+      "error": 1.0990994780968322e-09,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell entropy derivative phase0.63",
+      "error": 6.972200594645983e-12,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell mean area derivative phase0.63",
+      "error": 1.9013046692606395e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell entropy derivative phase0.87",
+      "error": 1.3564874223881418e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "arithmetic shell mean area derivative phase0.87",
+      "error": 6.523778184330808e-10,
+      "tolerance": 2e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 same trace replica entropy",
+      "error": 2.5410340498410733e-11,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 same trace replica entropy",
+      "error": 5.848743711567295e-11,
+      "tolerance": 2e-08,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,1397 @@
+{
+  "checks": [
+    {
+      "name": "v2 geometry charge area identity",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 total U1 conservation",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 reference stationarity",
+      "error": 2.72869353440035e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 complete global area quotient",
+      "error": 6.513866257867146e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 complete global compensation quotient",
+      "error": 1.3227631419436302e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 global constraint rank exact integer elimination",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] physical algebra compatibility block0",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] physical algebra compatibility block1",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] physical algebra compatibility block2",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] completion formula",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] endpoint support suffices (0, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] endpoint support suffices (1, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] endpoint support suffices (1, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] endpoint support suffices (1, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] endpoint support suffices (2, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] endpoint support suffices (2, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[0, 1, 2, 3] endpoint support suffices (2, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] physical algebra compatibility block0",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] physical algebra compatibility block1",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] physical algebra compatibility block2",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] completion formula",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] endpoint support suffices (0, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] endpoint support suffices (1, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] endpoint support suffices (1, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] endpoint support suffices (1, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] endpoint support suffices (2, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] endpoint support suffices (2, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R[1, 2, 3, 4] endpoint support suffices (2, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) reference mean flux",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) global exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) charges exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) common exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) common-domain area",
+      "error": 5.3736831420841546e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) common-domain compensation",
+      "error": 3.921253123093706e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) reference mean flux",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) global exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) charges exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) common exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) common-domain area",
+      "error": 4.264687286661202e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) common-domain compensation",
+      "error": 5.434758563014068e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 independent budget 16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 global geometric entropy first law",
+      "error": 9.998558425650117e-09,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 global matter compensation",
+      "error": 1.8418688796373317e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 R(0, 1, 2, 3) geometry finite difference",
+      "error": 1.0020762220008805e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 R(0, 1, 2, 3) matter finite difference",
+      "error": 1.8418688796373317e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 R(1, 2, 3, 4) geometry finite difference",
+      "error": 1.0020763108187225e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path0 R(1, 2, 3, 4) matter finite difference",
+      "error": 1.6198264951583496e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 independent budget 16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 global geometric entropy first law",
+      "error": 9.998558425650117e-09,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 global matter compensation",
+      "error": 1.8418688796373317e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 R(0, 1, 2, 3) geometry finite difference",
+      "error": 1.0020762220008805e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 R(0, 1, 2, 3) matter finite difference",
+      "error": 1.8418688796373317e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 R(1, 2, 3, 4) geometry finite difference",
+      "error": 1.0020763108187225e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 path1 R(1, 2, 3, 4) matter finite difference",
+      "error": 1.6198264951583496e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R1 charge budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R1 charge budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R1 charge budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R1 charge budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R1 charge budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R1 exact entropy defect",
+      "error": 4.996003610813204e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R1 fixed area",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R2 charge budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R2 charge budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R2 charge budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R2 charge budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R2 charge budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R2 exact entropy defect",
+      "error": 3.3306690738754696e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 seam witness R2 fixed area",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "literal regional versus physical algebra entropy gap",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] Kraus trace preservation",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension returns same reference",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] path0 is same parent reservoir extension",
+      "error": 6.938893903907228e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] path1 is same parent reservoir extension",
+      "error": 6.938893903907228e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension defect is physical seam function (0, 0)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension defect is physical seam function (1, 0)",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension defect is physical seam function (1, 1)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension defect is physical seam function (1, 2)",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension defect is physical seam function (2, 0)",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension defect is physical seam function (2, 1)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[0, 1, 2, 3] extension defect is physical seam function (2, 2)",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] Kraus trace preservation",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension returns same reference",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] path0 is same parent reservoir extension",
+      "error": 6.938893903907228e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] path1 is same parent reservoir extension",
+      "error": 6.938893903907228e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension defect is physical seam function (0, 0)",
+      "error": 1.3322676295501878e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension defect is physical seam function (1, 0)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension defect is physical seam function (1, 1)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension defect is physical seam function (1, 2)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension defect is physical seam function (2, 0)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension defect is physical seam function (2, 1)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "R[1, 2, 3, 4] extension defect is physical seam function (2, 2)",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "true Gibbs joint gradient in physical H span",
+      "error": 1.5987211554602254e-14,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "true Gibbs positive tangent marginal derivative",
+      "error": 2.2535164845294275e-09,
+      "tolerance": 3e-06,
+      "passed": true
+    },
+    {
+      "name": "true Gibbs tangent independent budget 0",
+      "error": 3.1697977576072844e-11,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "true Gibbs tangent independent budget 1",
+      "error": 2.0550139367969678e-10,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "true Gibbs tangent independent budget 2",
+      "error": 2.06723971274414e-10,
+      "tolerance": 2e-08,
+      "passed": true
+    },
+    {
+      "name": "unitary trajectory conserved total charge",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "unitary trajectory conserved physical Hamiltonian",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 geometry charge area identity",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 total U1 conservation",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 reference stationarity",
+      "error": 4.3172829766215115e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 complete global area quotient",
+      "error": 2.9348681243650083e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 complete global compensation quotient",
+      "error": 1.1816925783757264e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 global constraint rank exact integer elimination",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] physical algebra compatibility block0",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] physical algebra compatibility block1",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] physical algebra compatibility block2",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] completion formula",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] endpoint support suffices (0, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] endpoint support suffices (1, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] endpoint support suffices (1, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] endpoint support suffices (1, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] endpoint support suffices (2, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] endpoint support suffices (2, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[0, 1, 2, 3] endpoint support suffices (2, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] physical algebra compatibility block0",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] physical algebra compatibility block1",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] physical algebra compatibility block2",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] completion formula",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] endpoint support suffices (0, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] endpoint support suffices (1, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] endpoint support suffices (1, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] endpoint support suffices (1, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] endpoint support suffices (2, 0)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] endpoint support suffices (2, 1)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R[1, 2, 3, 4] endpoint support suffices (2, 2)",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) reference mean flux",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) global exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) charges exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) common exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) common-domain area",
+      "error": 1.9138228124723977e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) reference mean flux",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) global exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) charges exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) common exact constraint rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) common-domain area",
+      "error": 4.799997629588551e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 independent budget 16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 global geometric entropy first law",
+      "error": 1.002076288614262e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 global matter compensation",
+      "error": 8.503207027388271e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 R(0, 1, 2, 3) geometry finite difference",
+      "error": 1.002076244205341e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 R(0, 1, 2, 3) matter finite difference",
+      "error": 9.221474694953713e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 R(0, 1, 2, 3) exact capacity obstruction",
+      "error": 2.7755575615628914e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 R(1, 2, 3, 4) geometry finite difference",
+      "error": 1.002076288614262e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 R(1, 2, 3, 4) matter finite difference",
+      "error": 9.221474694953713e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path0 R(1, 2, 3, 4) exact capacity obstruction",
+      "error": 2.7755575615628914e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 independent budget 16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 global geometric entropy first law",
+      "error": 1.002076288614262e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 global matter compensation",
+      "error": 8.503207027388271e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 R(0, 1, 2, 3) geometry finite difference",
+      "error": 1.002076244205341e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 R(0, 1, 2, 3) matter finite difference",
+      "error": 9.221474694953713e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 R(0, 1, 2, 3) exact capacity obstruction",
+      "error": 2.7755575615628914e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 R(1, 2, 3, 4) geometry finite difference",
+      "error": 1.002076288614262e-08,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 R(1, 2, 3, 4) matter finite difference",
+      "error": 9.221474694953713e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "v1 path1 R(1, 2, 3, 4) exact capacity obstruction",
+      "error": 2.7755575615628914e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R1 charge budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R1 charge budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R1 charge budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R1 charge budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R1 charge budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R1 exact entropy defect",
+      "error": 4.996003610813204e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R1 fixed area",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R2 charge budget 0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R2 charge budget 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R2 charge budget 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R2 charge budget 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R2 charge budget 4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R2 exact entropy defect",
+      "error": 3.3306690738754696e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 seam witness R2 fixed area",
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

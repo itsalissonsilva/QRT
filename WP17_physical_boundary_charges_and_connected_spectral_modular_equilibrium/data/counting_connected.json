@@ -1,0 +1,260 @@
+{
+  "physical_model": "frozen connected five-slot interlocked boundary",
+  "physical_counts": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    13
+  ],
+  "geometry_dimension": 32,
+  "compatibility_matrix": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "single_tile_area": 1.7320508075688772,
+  "perron_root": 1.618033988749895,
+  "count_density": 0.27782777673539316,
+  "charge_density_lambda_one": 0.5773502691896258,
+  "sharp_shell_asymptotics": [
+    {
+      "N": 5,
+      "count": "13",
+      "entropy": 2.5649493574615367,
+      "entropy_per_area": 0.2961748403976352,
+      "adjacent_shell_slope": 0.27688164698529805,
+      "perron_relative_error": 0.001186241289642176
+    },
+    {
+      "N": 10,
+      "count": "144",
+      "entropy": 4.969813299576001,
+      "entropy_per_area": 0.28693230463323866,
+      "adjacent_shell_slope": 0.2778354721967724,
+      "perron_relative_error": -9.64487567867156e-06
+    },
+    {
+      "N": 20,
+      "count": "17711",
+      "entropy": 9.781941194456632,
+      "entropy_per_area": 0.28238031909083133,
+      "adjacent_shell_slope": 0.2778277772441152,
+      "perron_relative_error": -6.375940886371723e-10
+    },
+    {
+      "N": 40,
+      "count": "267914296",
+      "entropy": 19.406177696286296,
+      "entropy_per_area": 0.28010404792231514,
+      "adjacent_shell_slope": 0.27782777673539316,
+      "perron_relative_error": -1.2212453270876722e-15
+    },
+    {
+      "N": 80,
+      "count": "61305790721611591",
+      "entropy": 38.65465069867043,
+      "entropy_per_area": 0.27896591232885415,
+      "adjacent_shell_slope": 0.27782777673539316,
+      "perron_relative_error": -2.4424906541753444e-15
+    },
+    {
+      "N": 160,
+      "count": "3210056809456107725247980776292056",
+      "entropy": 77.15159670343871,
+      "entropy_per_area": 0.2783968445321237,
+      "adjacent_shell_slope": 0.27782777673539316,
+      "perron_relative_error": -5.440092820663267e-15
+    }
+  ],
+  "frozen_reference": {
+    "lambda": 1.0,
+    "ZG": 2.624818495990027,
+    "mean_N": 1.2643326049898342,
+    "entropy_G": 2.2293443542580866,
+    "sector_probabilities": [
+      0.3809787234918202,
+      0.2803084797927606,
+      0.15467959035266593,
+      0.09483906876594395,
+      0.05582294979013672,
+      0.03337118780667259
+    ],
+    "modular_eigenvalues_by_sector": [
+      0.9650117492682524,
+      1.9650117492682524,
+      2.9650117492682524,
+      3.9650117492682524,
+      4.9650117492682515,
+      5.9650117492682515
+    ]
+  },
+  "uniform_microstate_control": {
+    "sector_probabilities": [
+      0.03125,
+      0.0625,
+      0.09375,
+      0.15625,
+      0.25,
+      0.40625
+    ],
+    "modular_by_sector": [
+      3.4657359027997265,
+      3.4657359027997265,
+      3.465735902799727,
+      3.4657359027997265,
+      3.465735902799726,
+      3.4657359027997265
+    ]
+  },
+  "nearcritical_formal_uncapped_geometry": [
+    {
+      "lambda_minus_critical": 0.5,
+      "lambda": 0.9812118250596035,
+      "partition": 2.836943496744953,
+      "mean_N": 1.626048565696672,
+      "entropy_per_mean_area": 0.9367371496383193,
+      "charge_first_law_density": 0.566502911330206,
+      "count_density": 0.27782777673539316
+    },
+    {
+      "lambda_minus_critical": 0.2,
+      "lambda": 0.6812118250596035,
+      "partition": 6.328886505699025,
+      "mean_N": 4.614419281343817,
+      "entropy_per_mean_area": 0.624157436943962,
+      "charge_first_law_density": 0.39329783057331835,
+      "count_density": 0.27782777673539316
+    },
+    {
+      "lambda_minus_critical": 0.1,
+      "lambda": 0.5812118250596034,
+      "partition": 12.176423577886581,
+      "mean_N": 9.610139180695597,
+      "entropy_per_mean_area": 0.4857258645421109,
+      "charge_first_law_density": 0.33556280365435576,
+      "count_density": 0.27782777673539316
+    },
+    {
+      "lambda_minus_critical": 0.03,
+      "lambda": 0.5112118250596035,
+      "partition": 39.49105883067356,
+      "mean_N": 32.940309157020515,
+      "entropy_per_mean_area": 0.35957944935695274,
+      "charge_first_law_density": 0.29514828481108196,
+      "count_density": 0.27782777673539316
+    },
+    {
+      "lambda_minus_critical": 0.01,
+      "lambda": 0.4912118250596035,
+      "partition": 117.54447753017782,
+      "mean_N": 99.6060437851633,
+      "entropy_per_mean_area": 0.31123135943734337,
+      "charge_first_law_density": 0.28360127942728947,
+      "count_density": 0.27782777673539316
+    },
+    {
+      "lambda_minus_critical": 0.003,
+      "lambda": 0.4842118250596035,
+      "partition": 390.7354580971173,
+      "mean_N": 332.9390477869046,
+      "entropy_per_mean_area": 0.28990900161798455,
+      "charge_first_law_density": 0.27955982754296205,
+      "count_density": 0.27782777673539316
+    }
+  ],
+  "finite_cap_critical_controls": [
+    {
+      "cap": 5,
+      "partition_at_critical": 6.901699437494742,
+      "partition_over_cap_plus_one": 1.150283239582457,
+      "mean_N": 2.5499034390885256
+    },
+    {
+      "cap": 20,
+      "partition_at_critical": 24.46362146029236,
+      "partition_over_cap_plus_one": 1.164934355252017,
+      "mean_N": 10.05192330399646
+    },
+    {
+      "cap": 80,
+      "partition_at_critical": 94.7128450554948,
+      "partition_over_cap_plus_one": 1.1692943834011704,
+      "mean_N": 40.052563472100644
+    },
+    {
+      "cap": 160,
+      "partition_at_critical": 188.37847651548935,
+      "partition_over_cap_plus_one": 1.1700526491645302,
+      "mean_N": 80.05267431864924
+    }
+  ],
+  "arithmetic_fixed_resolution_control": [
+    {
+      "entropy": 20.67178800414815,
+      "mean_area": 69.86644013601537,
+      "entropy_slope": 0.372971593172127,
+      "mean_area_slope": 1.0136663029807842,
+      "ratio": 0.36794317032673163,
+      "phase": 0.07,
+      "count_law_derivative_defect": 0.09134693786339032
+    },
+    {
+      "entropy": 20.779252133210864,
+      "mean_area": 70.15483174573492,
+      "entropy_slope": 0.38755053665976724,
+      "mean_area_slope": 1.0611457156992472,
+      "ratio": 0.36521896185048336,
+      "phase": 0.23,
+      "count_law_derivative_defect": 0.0927347816747578
+    },
+    {
+      "entropy": 20.889093971794026,
+      "mean_area": 70.48770083909152,
+      "entropy_slope": 0.3045248881395989,
+      "mean_area_slope": 1.0626014070092218,
+      "ratio": 0.2865843072772781,
+      "phase": 0.41,
+      "count_law_derivative_defect": 0.009304701674326177
+    },
+    {
+      "entropy": 20.97890507772356,
+      "mean_area": 70.87815166221132,
+      "entropy_slope": 0.16731752658230015,
+      "mean_area_slope": 0.9732189864539116,
+      "ratio": 0.17192176571888504,
+      "phase": 0.63,
+      "count_law_derivative_defect": -0.10306974070086283
+    },
+    {
+      "entropy": 21.044739274074793,
+      "mean_area": 71.26292328273959,
+      "entropy_slope": 0.2325142984396028,
+      "mean_area_slope": 0.9252543662214947,
+      "ratio": 0.2512977046400035,
+      "phase": 0.87,
+      "count_law_derivative_defect": -0.024547065042430316
+    }
+  ],
+  "same_model_replicas": {
+    "1": {
+      "Z1": 7.452902303396412,
+      "Z2": 2.2489011685443216,
+      "entropy": 3.9207487040921927,
+      "replica_entropy_derivative": 3.920748704117603
+    },
+    "2": {
+      "Z1": 12.570090055035726,
+      "Z2": 2.5301238961648598,
+      "entropy": 5.1403598986991765,
+      "replica_entropy_derivative": 5.140359898757664
+    }
+  },
+  "scope": "Only geometry counting is continued beyond L=5; no infinite matter dynamics or continuum region is asserted."
+}

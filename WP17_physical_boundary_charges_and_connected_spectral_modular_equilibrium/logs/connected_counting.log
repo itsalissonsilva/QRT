@@ -1,0 +1,15 @@
+{
+  "checks": 34,
+  "passed": true,
+  "physical_counts": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    13
+  ],
+  "eta_count": 0.27782777673539316,
+  "eta_charge": 0.5773502691896258,
+  "max_arithmetic_derivative_defect": 0.10306974070086283
+}

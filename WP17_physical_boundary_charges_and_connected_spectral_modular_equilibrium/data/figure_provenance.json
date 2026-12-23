@@ -1,0 +1,13 @@
+{
+  "source_files": {
+    "data/connected_geometry.json": "90da4cce54f41a6c8736dde0322de270f3a66ff67e7ba30ea19c3e80132cfabb",
+    "data/counting_connected.json": "bc45fe3aaa4070280398c2e22e27a73a5c0775c9390d42685295fcc45c4660c5",
+    "data/equilibrium_connected.json": "5c4878c0bf969b1cab297a3d03b551d0e159c547c6fa92e4b548043c2f8da9d2"
+  },
+  "panels": {
+    "A": "strips[2] and global_network_obstruction; hubs at face centroids are schematic",
+    "B": "sharp_shell_asymptotics, count_density, charge_density_lambda_one",
+    "C": "regions[].quotients.charges/common.compensation, v2 and v1"
+  },
+  "transformations": "Graphical placement, log axes and formatting only; no fitted or invented samples"
+}

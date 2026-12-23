@@ -1,0 +1,78 @@
+{
+  "started_utc": "2026-11-28T18:21:41.718341+00:00",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8"
+  },
+  "scientific_source_hashes": {
+    "code/preservation.py": "eb695a20928eda8009784f2f4ba6cbcd86d9caaa650e883d079d4342baa892b1",
+    "code/connected_geometry.py": "db6406d809539f00c1bae5e6e58813c18b53dcddcee45d25e743854c373fc0ae",
+    "code/connected_counting.py": "15bc72d741d2d3be37cef2cbcdd2fa090352d77a6bc337344f92d2be4860b7d0",
+    "code/connected_equilibrium.py": "853ac1c3e9bbc47fe507a69ab360bf6fa88c78e21928a53c0bf06971f79d4d42",
+    "code/make_figures.py": "c71fefa587cdc28dfef56933ff04195291aafafa99e29c710ed0b593e8f90b60",
+    "code/common_model.py": "e9c7177f3265881529d1465cd8fb1b407f711020d4137a629b93e4f1a90de5b2",
+    "MODEL_SPEC_v1.md": "26d3d263b1c94f5a8afdd4a1996c4409c608ea9426f4219b654cfaf7dacadf68",
+    "MODEL_SPEC_v2.md": "fc15aaa8ee8c4489eade438ee317a1885a8078d342545a5d373b0e86ad7dab15"
+  },
+  "steps": [
+    {
+      "program": "preservation.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 3.0954423999937717,
+      "log": "logs/preservation.log",
+      "executed_this_run": true,
+      "completed_utc": "2026-11-28T18:21:45.191978+00:00"
+    },
+    {
+      "program": "connected_geometry.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 0.7159069000044838,
+      "log": "logs/connected_geometry.log",
+      "executed_this_run": false
+    },
+    {
+      "program": "connected_counting.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 1.5825948999990942,
+      "log": "logs/connected_counting.log",
+      "executed_this_run": false
+    },
+    {
+      "program": "connected_equilibrium.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 5.0266736000048695,
+      "log": "logs/connected_equilibrium.log",
+      "executed_this_run": true,
+      "completed_utc": "2026-11-28T18:21:50.225001+00:00"
+    },
+    {
+      "program": "make_figures.py",
+      "arguments": [],
+      "returncode": 0,
+      "seconds": 5.618798399998923,
+      "log": "logs/make_figures.log",
+      "executed_this_run": true,
+      "completed_utc": "2026-11-28T18:21:55.845400+00:00"
+    }
+  ],
+  "mode": "changed dependencies",
+  "prior_run_started_utc": "2026-11-28T18:13:23.738945+00:00",
+  "output_hashes": {
+    "data/connected_geometry.json": "90da4cce54f41a6c8736dde0322de270f3a66ff67e7ba30ea19c3e80132cfabb",
+    "data/counting_connected.json": "bc45fe3aaa4070280398c2e22e27a73a5c0775c9390d42685295fcc45c4660c5",
+    "data/counting_validation.json": "c498a40dcf07570f3c2a74bfaa1b77c1daf90484cff92eae1399bea072a5ff4f",
+    "data/equilibrium_connected.json": "5c4878c0bf969b1cab297a3d03b551d0e159c547c6fa92e4b548043c2f8da9d2",
+    "data/equilibrium_validation.json": "27f7e31cc59c3c85d2456f79dee7aee7b10aade21e96f0bd56b61cad3e6a1b73",
+    "data/figure_provenance.json": "853359d5ba0f1780af6f354f35a95195402059e35c123bf7eff2b3c5fdc84ddd",
+    "figures/connected_spectral_modular.png": "4f2dfa23882800b118c1218cbfe976a91c986594c52f53a99e248bb1eeb6b703",
+    "figures/connected_spectral_modular.pdf": "e29f29f27781cede8e9a4120d50bf4f0e6d48017ec033fc2afe00b9c45bc6436"
+  },
+  "completed_science_utc": "2026-11-28T18:21:55.927148+00:00"
+}

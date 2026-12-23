@@ -1,0 +1,802 @@
+{
+  "principal_v2": {
+    "version": 2,
+    "dimensions": {
+      "G": 32,
+      "M": 32,
+      "joint": 1024
+    },
+    "reference": "exp(-Q)/Z; lambda=1 independently frozen",
+    "tile_area": 1.7320508075688772,
+    "global_area_quotient": 6.513866257867146e-13,
+    "global_compensation_quotient": 1.3227631419436302e-11,
+    "global_constraint_rank": 3,
+    "global_quantum_tangent_dimension": 1048573,
+    "regions": [
+      {
+        "region": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "physical_algebra_block_dimensions": [
+          11,
+          5,
+          3
+        ],
+        "slot_extension_dimension": 19,
+        "geometric_completion_values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.7357588823428847,
+          1.3678794411714423,
+          1.0,
+          1.7357588823428847,
+          1.0,
+          1.0,
+          1.7357588823428847,
+          1.3678794411714423,
+          1.0,
+          1.0,
+          1.0,
+          1.7357588823428847,
+          1.3678794411714423,
+          1.0,
+          1.7357588823428847
+        ],
+        "matter_excitation_modular_coefficient": 0.9999999999999998,
+        "flux_operator_HS_norm": 3.846660889654819,
+        "reference_mean_flux": 0.0,
+        "quotients": {
+          "global": {
+            "area": 6.032477653388569,
+            "compensation": 19.16296150155741,
+            "constraint_rank": 3,
+            "real_quantum_tangent_dimension": 1048573
+          },
+          "charges": {
+            "area": 5.849529649294578,
+            "compensation": 5.849529649294579,
+            "constraint_rank": 5,
+            "real_quantum_tangent_dimension": 1048571
+          },
+          "common": {
+            "area": 5.3736831420841546e-12,
+            "compensation": 3.921253123093706e-11,
+            "constraint_rank": 13,
+            "real_quantum_tangent_dimension": 1048563
+          }
+        }
+      },
+      {
+        "region": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "physical_algebra_block_dimensions": [
+          1,
+          11,
+          7
+        ],
+        "slot_extension_dimension": 19,
+        "geometric_completion_values": [
+          1.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233
+        ],
+        "matter_excitation_modular_coefficient": 0.9999999999999998,
+        "flux_operator_HS_norm": 3.846660889654819,
+        "reference_mean_flux": 0.0,
+        "quotients": {
+          "global": {
+            "area": 12.119324591628155,
+            "compensation": 19.96382902271669,
+            "constraint_rank": 3,
+            "real_quantum_tangent_dimension": 1048573
+          },
+          "charges": {
+            "area": 11.954138779949236,
+            "compensation": 11.954138779949238,
+            "constraint_rank": 5,
+            "real_quantum_tangent_dimension": 1048571
+          },
+          "common": {
+            "area": 4.264687286661202e-12,
+            "compensation": 5.434758563014068e-11,
+            "constraint_rank": 13,
+            "real_quantum_tangent_dimension": 1048563
+          }
+        }
+      }
+    ],
+    "common_parent_paths": [
+      {
+        "color": 0,
+        "positivity_radius": 0.0277331659242497,
+        "dS_G": 1.0000000000000007,
+        "dS_M": -1.0000000000000004,
+        "dA": 1.7320508075688774,
+        "local": [
+          {
+            "region": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "dS_G": 1.0000000000000007,
+            "dS_M": -1.0,
+            "dA": 1.7320508075688774,
+            "compensation_residual": 0.0
+          },
+          {
+            "region": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "dS_G": 0.9999999999999998,
+            "dS_M": -0.9999999999999998,
+            "dA": 1.7320508075688772,
+            "compensation_residual": 0.0
+          }
+        ]
+      },
+      {
+        "color": 1,
+        "positivity_radius": 0.0277331659242497,
+        "dS_G": 1.0000000000000007,
+        "dS_M": -1.0000000000000004,
+        "dA": 1.7320508075688774,
+        "local": [
+          {
+            "region": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "dS_G": 1.0000000000000007,
+            "dS_M": -1.0,
+            "dA": 1.7320508075688774,
+            "compensation_residual": 0.0
+          },
+          {
+            "region": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "dS_G": 0.9999999999999998,
+            "dS_M": -0.9999999999999998,
+            "dA": 1.7320508075688772,
+            "compensation_residual": 0.0
+          }
+        ]
+      }
+    ],
+    "physical_region_convention": "Literal slot extension and independently derived completion-support local algebra; first derivatives coincide at diagonal reference.",
+    "seam_negative_controls": [
+      {
+        "region": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "before_word": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "after_word": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "dS_G": 0.23818302641382783,
+        "dA": 0.0,
+        "exact_expression": "log((1+2e^-lambda)/(1+e^-lambda))",
+        "scope": "Preserves global and regional charges and mean H; changes physical seam flavor."
+      },
+      {
+        "region": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "before_word": [
+          0,
+          0
+        ],
+        "after_word": [
+          0,
+          1
+        ],
+        "dS_G": 0.693147180559945,
+        "dA": 0.0,
+        "exact_expression": "log(2)",
+        "scope": "Preserves global and regional charges and mean H; changes physical seam flavor."
+      }
+    ],
+    "coherent_algebra_control": {
+      "region": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "local_states": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "common_exterior": [
+        0
+      ],
+      "extension_entropy": -0.0,
+      "algebra_entropy": 0.6931471805599453,
+      "interpretation": "Compression is an operator system; completion-support blocks form the constraint-preserving algebra."
+    },
+    "extensions": [
+      {
+        "kraus_count": 26,
+        "regional_dimension": 304,
+        "trace_preservation_error": 0.0,
+        "reference_reconstruction_error": 1.3877787807814457e-17,
+        "same_parent_path_errors": [
+          6.938893903907228e-18,
+          6.938893903907228e-18
+        ],
+        "defect_range": [
+          0.5822031088882174,
+          1.5575309380544429
+        ],
+        "domain": "Endpoint-state block algebra; fixed external conditional reservoirs."
+      },
+      {
+        "kraus_count": 24,
+        "regional_dimension": 304,
+        "trace_preservation_error": 0.0,
+        "reference_reconstruction_error": 2.7755575615628914e-17,
+        "same_parent_path_errors": [
+          6.938893903907228e-18,
+          6.938893903907228e-18
+        ],
+        "defect_range": [
+          0.5822031088882174,
+          1.557530938054441
+        ],
+        "domain": "Endpoint-state block algebra; fixed external conditional reservoirs."
+      }
+    ],
+    "true_interacting_Gibbs": {
+      "state": "actual exp(-H)/Tr exp(-H)",
+      "mutual_information": 0.02373226364565184,
+      "marginal_sum_quotient_residual": 5.289853253801833,
+      "area_coefficient_one_over_a_residual": 0.5623705169763975,
+      "positive_tangent_radius": 1.723640800044335e-06,
+      "marginal_derivative_finite_difference": 5.289853256055349
+    },
+    "actual_exchange": {
+      "preparation_step": 0.0007921513394077662,
+      "area_amplitude": 0.001038724668322999,
+      "rows": [
+        {
+          "time": 0.0,
+          "mean_area": 2.1912603558754418,
+          "mean_NG": 1.2651247563292418,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 0.25,
+          "mean_area": 2.191251312047746,
+          "mean_NG": 1.2651195348728872,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 0.5,
+          "mean_area": 2.1912245243464965,
+          "mean_NG": 1.2651040689863597,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 0.75,
+          "mean_area": 2.1911810080321747,
+          "mean_NG": 1.265078944830572,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 1.0,
+          "mean_area": 2.1911224025272893,
+          "mean_NG": 1.2650451089265502,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 1.25,
+          "mean_area": 2.191050895615079,
+          "mean_NG": 1.265003824391537,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 1.5,
+          "mean_area": 2.1909691235095208,
+          "mean_NG": 1.2649566132443804,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 1.75,
+          "mean_area": 2.190880052449164,
+          "mean_NG": 1.2649051880437068,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 2.0,
+          "mean_area": 2.190786848365831,
+          "mean_NG": 1.2648513766411045,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 2.25,
+          "mean_area": 2.190692741628456,
+          "mean_NG": 1.2647970440909486,
+          "mean_Q": 2.60903971183981,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 2.5,
+          "mean_area": 2.1906008938492163,
+          "mean_NG": 1.26474401575088,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 2.75,
+          "mean_area": 2.1905142732877527,
+          "mean_NG": 1.2646940053464015,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 3.0,
+          "mean_area": 2.1904355445576575,
+          "mean_NG": 1.2646485512928884,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 3.25,
+          "mean_area": 2.1903669772117222,
+          "mean_NG": 1.2646089639172549,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 3.5,
+          "mean_area": 2.1903103764602663,
+          "mean_NG": 1.2645762854581655,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 3.75,
+          "mean_area": 2.1902670378686038,
+          "mean_NG": 1.2645512639106027,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 4.0,
+          "mean_area": 2.190237726490195,
+          "mean_NG": 1.2645343409783878,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 4.25,
+          "mean_area": 2.1902226796136626,
+          "mean_NG": 1.2645256536601717,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 4.5,
+          "mean_area": 2.1902216312071188,
+          "mean_NG": 1.2645250483623716,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 4.75,
+          "mean_area": 2.1902338552806166,
+          "mean_NG": 1.264532105934496,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 5.0,
+          "mean_area": 2.190258224779943,
+          "mean_NG": 1.2645461756714922,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 5.25,
+          "mean_area": 2.1902932822710866,
+          "mean_NG": 1.2645664161234411,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 5.5,
+          "mean_area": 2.1903373185531163,
+          "mean_NG": 1.264591840482725,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 5.75,
+          "mean_area": 2.190388455411811,
+          "mean_NG": 1.2646213643618576,
+          "mean_Q": 2.609039711839809,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 6.0,
+          "mean_area": 2.190444728952968,
+          "mean_NG": 1.264653853905993,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 6.25,
+          "mean_area": 2.1905041702872454,
+          "mean_NG": 1.2646881723763392,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 6.5,
+          "mean_area": 2.190564880736035,
+          "mean_NG": 1.2647232235702903,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 6.75,
+          "mean_area": 2.1906250991570757,
+          "mean_NG": 1.2647579906918884,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 7.0,
+          "mean_area": 2.190683259426746,
+          "mean_NG": 1.2647915695392387,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 7.25,
+          "mean_area": 2.1907380365516396,
+          "mean_NG": 1.2648231951270417,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 7.5,
+          "mean_area": 2.1907883803129997,
+          "mean_NG": 1.2648522611112147,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 7.75,
+          "mean_area": 2.1908335357780744,
+          "mean_NG": 1.264878331631131,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        },
+        {
+          "time": 8.0,
+          "mean_area": 2.190873050449299,
+          "mean_NG": 1.2649011454371992,
+          "mean_Q": 2.6090397118398094,
+          "mean_H": 2.6090397118398094
+        }
+      ],
+      "scope": "Off-equilibrium motion demonstrates exchange; the equilibrium reference is stationary."
+    }
+  },
+  "capacity_comparison_v1": {
+    "version": 1,
+    "dimensions": {
+      "G": 32,
+      "M": 6,
+      "joint": 192
+    },
+    "reference": "exp(-Q)/Z; lambda=1 independently frozen",
+    "tile_area": 1.7320508075688772,
+    "global_area_quotient": 2.9348681243650083e-13,
+    "global_compensation_quotient": 1.1816925783757264e-12,
+    "global_constraint_rank": 3,
+    "global_quantum_tangent_dimension": 36861,
+    "regions": [
+      {
+        "region": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "physical_algebra_block_dimensions": [
+          11,
+          5,
+          3
+        ],
+        "slot_extension_dimension": 19,
+        "geometric_completion_values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.7357588823428847,
+          1.3678794411714423,
+          1.0,
+          1.7357588823428847,
+          1.0,
+          1.0,
+          1.7357588823428847,
+          1.3678794411714423,
+          1.0,
+          1.0,
+          1.0,
+          1.7357588823428847,
+          1.3678794411714423,
+          1.0,
+          1.7357588823428847
+        ],
+        "matter_excitation_modular_coefficient": 1.3132616875182228,
+        "flux_operator_HS_norm": 1.3600000000000005,
+        "reference_mean_flux": 0.0,
+        "quotients": {
+          "global": {
+            "area": 2.0683577639482604,
+            "compensation": 8.576691122668414,
+            "constraint_rank": 3,
+            "real_quantum_tangent_dimension": 36861
+          },
+          "charges": {
+            "area": 2.038968007329627,
+            "compensation": 2.8844533761885818,
+            "constraint_rank": 5,
+            "real_quantum_tangent_dimension": 36859
+          },
+          "common": {
+            "area": 1.9138228124723977e-12,
+            "compensation": 0.8650952805292672,
+            "constraint_rank": 13,
+            "real_quantum_tangent_dimension": 36851
+          }
+        }
+      },
+      {
+        "region": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "physical_algebra_block_dimensions": [
+          1,
+          11,
+          7
+        ],
+        "slot_extension_dimension": 19,
+        "geometric_completion_values": [
+          1.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.7357588823428847,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233,
+          0.36787944117144233
+        ],
+        "matter_excitation_modular_coefficient": 1.3132616875182228,
+        "flux_operator_HS_norm": 1.3600000000000005,
+        "reference_mean_flux": 0.0,
+        "quotients": {
+          "global": {
+            "area": 4.9902861322016365,
+            "compensation": 8.275627787391606,
+            "constraint_rank": 3,
+            "real_quantum_tangent_dimension": 36861
+          },
+          "charges": {
+            "area": 4.875859649889738,
+            "compensation": 4.990825595238691,
+            "constraint_rank": 5,
+            "real_quantum_tangent_dimension": 36859
+          },
+          "common": {
+            "area": 4.799997629588551e-13,
+            "compensation": 0.8650952805292639,
+            "constraint_rank": 13,
+            "real_quantum_tangent_dimension": 36851
+          }
+        }
+      }
+    ],
+    "common_parent_paths": [
+      {
+        "color": 0,
+        "positivity_radius": 0.013360451094381083,
+        "dS_G": 1.0000000000000004,
+        "dS_M": -1.0,
+        "dA": 1.7320508075688776,
+        "local": [
+          {
+            "region": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "dS_G": 1.0000000000000004,
+            "dS_M": -1.3132616875182228,
+            "dA": 1.7320508075688776,
+            "compensation_residual": -0.3132616875182226
+          },
+          {
+            "region": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "dS_G": 1.0,
+            "dS_M": -1.3132616875182228,
+            "dA": 1.7320508075688772,
+            "compensation_residual": -0.3132616875182226
+          }
+        ]
+      },
+      {
+        "color": 1,
+        "positivity_radius": 0.013360451094381083,
+        "dS_G": 1.0000000000000004,
+        "dS_M": -1.0,
+        "dA": 1.7320508075688776,
+        "local": [
+          {
+            "region": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "dS_G": 1.0000000000000004,
+            "dS_M": -1.3132616875182228,
+            "dA": 1.7320508075688776,
+            "compensation_residual": -0.3132616875182226
+          },
+          {
+            "region": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "dS_G": 1.0,
+            "dS_M": -1.3132616875182228,
+            "dA": 1.7320508075688772,
+            "compensation_residual": -0.3132616875182226
+          }
+        ]
+      }
+    ],
+    "physical_region_convention": "Literal slot extension and independently derived completion-support local algebra; first derivatives coincide at diagonal reference.",
+    "seam_negative_controls": [
+      {
+        "region": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "before_word": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "after_word": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "dS_G": 0.23818302641382783,
+        "dA": 0.0,
+        "exact_expression": "log((1+2e^-lambda)/(1+e^-lambda))",
+        "scope": "Preserves global and regional charges and mean H; changes physical seam flavor."
+      },
+      {
+        "region": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "before_word": [
+          0,
+          0
+        ],
+        "after_word": [
+          0,
+          1
+        ],
+        "dS_G": 0.693147180559945,
+        "dA": 0.0,
+        "exact_expression": "log(2)",
+        "scope": "Preserves global and regional charges and mean H; changes physical seam flavor."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "named_checks": 232,
+  "all_passed": true,
+  "v2_common_quotients": [
+    {
+      "area": 5.3736831420841546e-12,
+      "compensation": 3.921253123093706e-11,
+      "constraint_rank": 13,
+      "real_quantum_tangent_dimension": 1048563
+    },
+    {
+      "area": 4.264687286661202e-12,
+      "compensation": 5.434758563014068e-11,
+      "constraint_rank": 13,
+      "real_quantum_tangent_dimension": 1048563
+    }
+  ],
+  "v1_local_path_residuals": [
+    -0.3132616875182226,
+    -0.3132616875182226
+  ]
+}
