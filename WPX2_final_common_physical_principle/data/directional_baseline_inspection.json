@@ -1,0 +1,89 @@
+{
+  "scope": "Read all WP-X data JSON and every saved numerical array; validate saved checks and selected invariants without rerunning old programs.",
+  "files": {
+    "artifact_manifest.json": {
+      "sha256": "7f9daa41c20a63b907fcb6a468f4f7753a475b1514de086cc0be3cfa367fcc5c",
+      "bytes": 8584,
+      "named_checks_inspected": 0
+    },
+    "final_audit.json": {
+      "sha256": "5b7240d86467af258fb6affce6f597263300f5519149f4580ac7d102dd8ae6e1",
+      "bytes": 3389,
+      "named_checks_inspected": 0
+    },
+    "flat_ball_benchmark.json": {
+      "sha256": "5ad3927d87a2acf5a6622b46671c91b0aee060b40ff692bd63d53f3632a088c4",
+      "bytes": 11888,
+      "named_checks_inspected": 33
+    },
+    "geometry_reproduction.json": {
+      "sha256": "16d89fe30024c6d49e8ae3f3fb7f4e19d09e2848ec08a833178031c88668e936",
+      "bytes": 525991,
+      "named_checks_inspected": 553
+    },
+    "model_freeze.json": {
+      "sha256": "3208583f9451d8a5228627af0841d21eedd85bb72809a46b83e56f92e4237396",
+      "bytes": 289,
+      "named_checks_inspected": 0
+    },
+    "model_runtime.json": {
+      "sha256": "af8adb84080c828e7df41b108209ce1ed462c51bf9e8921b0d6a1dd14a56102f",
+      "bytes": 527,
+      "named_checks_inspected": 0
+    },
+    "modular_diagnostics.json": {
+      "sha256": "4bbe7bd64b8c561bdcaf82e1bb2110b1c31383c039a3cced57043257b49eb96c",
+      "bytes": 152435,
+      "named_checks_inspected": 0
+    },
+    "modular_validation.json": {
+      "sha256": "35cc34a7ba461cffd55e1104b1e35f64e2415101222ec79208b3293f7ab5ce79",
+      "bytes": 11049,
+      "named_checks_inspected": 95
+    },
+    "prior_research_manifest.json": {
+      "sha256": "ca003c3c277e309913dfd3adb985cb4651ba987b3d0893aa360bda8cb826b8dc",
+      "bytes": 344676,
+      "named_checks_inspected": 0
+    },
+    "protocol_control.json": {
+      "sha256": "d994f21cc699f218a1ed3ec35a40d77a7559e24bf0f1845fd12bc0e488fc4d7a",
+      "bytes": 2126,
+      "named_checks_inspected": 8
+    },
+    "request_provenance.json": {
+      "sha256": "e479f94b07fac4af1e660136de9af186340bf0449c700f18d63f4d500a0b529e",
+      "bytes": 219,
+      "named_checks_inspected": 0
+    },
+    "statistics_diagnostics.json": {
+      "sha256": "ad6c849c212a5c0d020ad017b0243af67013cd8b64155117738cb5a7141a270b",
+      "bytes": 26527,
+      "named_checks_inspected": 95
+    }
+  },
+  "saved_checks_inspected": 784,
+  "geometry_records": 32,
+  "geometry_cells": 96,
+  "frozen_sha256": "68885d10ef1c4ef031b836a8db4a1898e3e41906b8f163c38660d1c97d3a73d5",
+  "model_state_sha256": "f588ba8c6c09c564a15efb456b4a977545ebf0fdfa32b2181385e9ab5258a0b9",
+  "array_shapes": {
+    "H": [
+      512,
+      512
+    ],
+    "HG": [
+      32,
+      32
+    ],
+    "sigma": [
+      512,
+      512
+    ],
+    "eigenvalues": [
+      512
+    ],
+    "freeze_hash": []
+  },
+  "all_inspection_assertions_passed": true
+}
