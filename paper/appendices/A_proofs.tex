@@ -1,0 +1,18 @@
+\section{Supplementary proofs}\label{app:proofs}
+
+\begin{lemma}[Torus-invariant operator subspaces]\label{lem:torus}\status{proved}
+Let $\mathbb T^d$ act on $M_d$ by conjugation with diagonal unitaries $D_\varphi=\mathrm{diag}(e^{i\varphi_1},\dots,e^{i\varphi_d})$. Every invariant subspace $V$ satisfies
+\[
+V=(V\cap\mathcal D)\oplus\spn\{e_{ab}:a\neq b,\ e_{ab}\in V\},
+\]
+where $\mathcal D$ is the diagonal algebra.
+\end{lemma}
+\begin{proof}
+For $x\in V$ and $a\ne b$, the Haar average $\int e^{-i(\varphi_a-\varphi_b)}D_\varphi xD_\varphi^*\,d\varphi$ equals $x_{ab}e_{ab}$. The average $\int D_\varphi xD_\varphi^*\,d\varphi$ equals the diagonal part of $x$. Both lie in $V$, which is finite-dimensional and invariant, and $x$ is their sum.
+\end{proof}
+
+\paragraph{Windows of combs.} Let a causally ordered comb be realised sequentially as $W_T=U_T\cdots U_1$, where $U_k$ acts on a memory and on the $k$-th tooth's registers~\cite{cdp2009}. Each tooth's output registers are retained or passed on. The proof of \cref{thm:windows}(vi) applies verbatim: later unitaries do not act on already-emitted registers. Two sequential realisations of the same comb differ by isometries on the memory~\cite{cdp2009}. The windows of \emph{emitted} registers, which are operator systems under fixed inputs, are therefore realisation-independent by \cref{prop:opsys}(a).
+
+\paragraph{Endomorphisms.} For the shift $\alpha(x)=1\otimes x$ on $\bigotimes_{j\ge0}M_2$, the tracial product state is invariant and faithful, and averaging over the first site gives a normal expectation onto $\alpha(M)$. In the GNS space the traceless first-site excitations are orthogonal to $\alpha(M)\Omega$, so the tail is not cyclic, in agreement with \cref{thm:exact}. In the CCR flow on $\Gamma(L^2(\mathbb R_+))$, the vacuum factorises across $[0,s)\oplus[s,\infty)$, and the future algebra is likewise not cyclic~\cite{arveson2003}. Proper endomorphic ranges alone therefore do not yield common standardness.
+
+\paragraph{Energy-window Weyl algebras.} Let $V_\Lambda=1_{[m,\Lambda]}(H_1)\mathcal H_1$ be a spectral subspace of the one-particle space of a free scalar field. Then $\{W(f):f\in V_\Lambda\}''=\B(\Gamma_s(V_\Lambda))\otimes1$ by Fock factorisation and irreducibility. The vacuum $\Omega=\Omega_\Lambda\otimes\Omega_\perp$ is not cyclic, since its orbit misses excitations in $V_\Lambda^\perp$. It is not separating either: a nonzero projection in the first factor orthogonal to $\Omega_\Lambda$ annihilates it.

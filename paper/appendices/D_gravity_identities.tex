@@ -1,0 +1,20 @@
+\section{Classical curvature identities and their scope}\label{app:gravity}
+
+These identities motivated an earlier, abandoned attempt to obtain gravitational actions from tensor-spectral invariants~\cite{strassen1988,cvz2023}. We record them with their scope; they are not used in the main argument.
+
+\paragraph{Intrinsic volumes and Regge calculus.} For a Euclidean $d$-simplex $\sigma$, Steiner's formula gives
+\[
+V_{d-2}(\sigma)=\frac1{2\pi}\sum_{h\subset\sigma}v_h(\pi-\theta_{h\sigma}),
+\]
+where $h$ ranges over codimension-2 faces (hinges), $v_h$ is the $(d-2)$-volume of $h$, and $\theta_{h\sigma}$ is the interior dihedral angle~\cite{schneider2014}. For a simplicial complex define $\mathcal S_d=\sum_\sigma V_{d-2}(\sigma)-\sum_fV_{d-2}(f)+\sum_hv_h$, summing over top simplices, facets and hinges. Collecting coefficients hinge by hinge, and using $\chi(\mathrm{lk}\,h)=\#\text{facets}-\#\text{simplices}$, gives
+\[
+2\pi\mathcal S_d=\sum_hv_h\Big[2\pi-\pi\chi(\mathrm{lk}\,h)-\sum_{\sigma\supset h}\theta_{h\sigma}\Big]
+=\sum_{h\in\mathrm{int}}v_h\epsilon_h+\sum_{h\in\partial}v_h\psi_h,
+\]
+the Regge action with deficit angles $\epsilon_h$ and boundary terms $\psi_h$~\cite{regge1961,cms1984} \status{proved; classical}. In $d=3$, $V_1$ has degree one in length. In $d=4$, $V_2$ has degree two.
+
+\paragraph{Homogeneity obstruction.} If $Q=\sum_jc_jP_j$ with fixed coefficients and each $P_j$ homogeneous of degree one, then $Q$ cannot equal a nonzero degree-two action at all scales \status{proved}. This excludes fixed linear combinations of degree-one spectral prices in four dimensions. It does not exclude scale-dependent coefficients, nonlinear constructions or other resource theories.
+
+\paragraph{Filtering obstruction.} Bipartite pure states of equal Schmidt rank are interconvertible by invertible local linear maps. Every restriction monotone therefore takes the same value on them, while their entanglement entropies differ. No function of filtering-invariant bipartite spectral data equals the von Neumann entropy \status{proved}.
+
+\paragraph{Replica bridge.} A conical replica construction applied to the identity above converts it into an $L/4G$ (in $d=3$) or $A/4G$ (in $d=4$) geometric entropy once a gravitational action has been chosen. It derives neither the action nor an equality with an independently defined state entropy.

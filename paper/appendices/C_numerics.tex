@@ -1,0 +1,22 @@
+\section{Numerical methods, provenance and reproducibility}\label{app:numerics}
+
+All numbers marked \status{reproduced} in the main text come from the archived package \texttt{experiment7/}. It is self-contained: it uses only NumPy, SciPy and Matplotlib and does not import earlier code, so it serves as an independent cross-check of earlier implementations. Each script writes a JSON file to \texttt{results/}, and the figure is generated from those files only. \Cref{tab:scripts} lists the scripts, their seeds and their checks.
+
+\begin{table}[h]\centering\small
+\caption{Scripts, seeds and checks.}\label{tab:scripts}
+\begin{tabular}{@{}L{0.28\textwidth}L{0.09\textwidth}L{0.53\textwidth}@{}}\toprule
+Script & Seed & Content and norms \\ \midrule
+\texttt{output\_windows.py} & 726, 727 & Window lattice (Frobenius-orthonormal spans, eigenvalue threshold $1-10^{-8}$), history consistency (operator norm), product-state test (trace norm), amplitudes, operator system and dilation independence \\
+\texttt{influence.py} & 707 & $\chi$ by partial traces against direct commutators; CNOT backgrounds (trace distance) \\
+\texttt{interface\_selection.py} & 7101 & Riemannian gradient descent on $U(16)$ with Armijo steps; 500 iterations; held-out dynamics and time; controls; robustness $\epsilon=10^{-3}$; covariance \\
+\texttt{obstruction.py} & 717 & GNS ($\Omega=\rho^{1/2}$) least squares; minimisation over the Bloch ball of $\tau$; 400 random complex cross-term tests \\
+\texttt{dirac.py} & 737 & Principal matrix logarithm for $h_a$; 161 momenta; block-operator support; port weights \\
+\texttt{universality.py} & -- & Adaptive quadrature (tolerance $10^{-13}$); RK45 flow (relative tolerance $10^{-10}$) \\ \bottomrule
+\end{tabular}
+\end{table}
+
+The regression suite (\texttt{pytest experiment7/tests}, 17 tests) recomputes the finite identities and checks the saved results. The recorded environment is CPython 3.14, NumPy 2.4.2, SciPy 1.17.1 and Matplotlib 3.10.8. BLAS and rounding can change trailing digits, so the tests use tolerances between $10^{-12}$ and $2\times10^{-6}$ for reproduced constants.
+
+\paragraph{Earlier packages.} The preparation-cost, recovery and hybrid record examples cited in \cref{sec:recovery,sec:records} are reproducible with the archived earlier package. They are not needed for any theorem.
+
+\paragraph{Excluded evidence.} A previous numerical fit of modular generators to an affine Lie algebra is \emph{not} used. Its generating script was not preserved, and its residual (about $0.09$) did not converge to zero under refinement. Signalling tables computed with a maximally mixed background are superseded by \cref{thm:influence} and \cref{prop:cnot}.

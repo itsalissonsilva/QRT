@@ -1,0 +1,45 @@
+\documentclass[11pt,a4paper]{article}
+\input{preamble}
+
+\title{Foundations of Quantum Relational Theory:\\ Operational Locality from Quantum Information Flow}
+\author{[Author names withheld in this draft]}
+\date{Draft of 28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We formulate a minimal operational framework, a \emph{quantum relational system}, in which locality is analysed rather than presupposed. Its primitive data are an observable algebra, a state, a composable family of completely positive processes, declared input/output interfaces, and an admissible class of interventions with resource costs. Three notions are kept apart: operational locality (what can be prepared, controlled and retained), causal locality (which interventions can influence which outputs), and geometric locality (an embedding of influence into a Lorentzian geometry with universal cones and calibrated clocks).
+
+The central construction pulls back retained output registers through a transmission process, giving \emph{output-window} algebras. We prove ten structural properties: isotony, the intersection and join lattice, commutation, history consistency, covariance and state independence. We also show the following.
+(i) With restricted readout the windows become operator systems that need not be algebras; at channel level they are independent of the Stinespring dilation.
+(ii) A correlated output state admits no state-preserving conditional expectation onto a window.
+(iii) Operational influence, quantified over arbitrary ancilla-assisted interventions and backgrounds, is equivalent to commutation of windows with input algebras, with explicit two-sided bounds. A fixed maximally mixed background is not a valid test.
+
+On the \emph{interface-selection problem}, we prove that no selection rule covariant under isomorphisms of the data $(\mathcal A,\omega,U)$ can output a nontrivial tensor-product interface when $U$ has nondegenerate spectrum. A bounded numerical study confirms that sparsity selectors applied to a single dynamics, or to two dynamics, select non-physical interfaces and fail held-out tests and nonlocal controls. In the tested class the physical interfaces become the best minimum found once three or more dynamics share them. Interfaces therefore enter as an explicit axiom, and we prove the weaker data insufficient.
+
+We give quantitative forms of the known obstruction that a state-preserving conditional expectation cannot relate a proper common-standard inclusion. These include a cross-term bound with constant one, preparation-cost and postselection bounds, and a compactness gap. For the continuum, a supplied Dirac quantum walk converges with explicit band-limited error $ta|m|K$ and passes held-out boost tests. For velocity universality across species, an exactly solvable $1+1$ model gives a negative answer. A one-loop $3+1$ Yukawa model gives a velocity mismatch that decays only as $(\ln\Lambda/\mu)^{-7/15}$. We do not claim an emergent spacetime, an equivalence principle, or a derivation of gravity. The gravitational material is limited to a scoped benchmark and the precise missing hypotheses.
+\end{abstract}
+
+\tableofcontents
+
+\input{sections/01_introduction}
+\input{sections/02_foundations}
+\input{sections/03_information_flow}
+\input{sections/04_interface_selection}
+\input{sections/05_consistency}
+\input{sections/06_causal_continuum}
+\input{sections/07_gravity}
+\input{sections/08_literature}
+\input{sections/09_conclusions}
+
+\appendix
+\input{appendices/A_proofs}
+\input{appendices/B_one_loop}
+\input{appendices/C_numerics}
+\input{appendices/D_gravity_identities}
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

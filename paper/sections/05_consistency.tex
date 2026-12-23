@@ -1,0 +1,96 @@
+\section{Consistency: equilibrium projection, access and recovery}\label{sec:consistency}
+
+A natural alternative to output windows selects local algebras as images of state-preserving coarse-grainings, for example the fixed-point algebra of a channel with a faithful invariant state, obtained by Ces\`aro averaging. This section shows why that route cannot produce the common-standard inclusions that modular reconstruction requires, and quantifies the obstruction.
+
+Throughout, $N\subseteq M\subseteq\B(\HH)$ are von Neumann algebras, $\Omega$ is a unit vector and $\omega=\langle\Omega,\cdot\,\Omega\rangle$. A \emph{conditional expectation} $E:M\to N$ is a unital positive projection onto $N$ satisfying $E(y_1xy_2)=y_1E(x)y_2$ for $y_i\in N$. Normality is not assumed.
+
+\subsection{Exact obstruction}
+
+\begin{theorem}[Exact obstruction]\label{thm:exact}\status{proved; standard, cf.~\cite{takesaki1972,accardi1982}}
+If $\omega\circ E=\omega$, $\Omega$ is cyclic for $N$ and separating for $M$, then $N=M$.
+\end{theorem}
+\begin{proof}
+For $x\in M$ and $y\in N$, $\langle y\Omega,(x-E(x))\Omega\rangle=\omega(y^*x)-\omega(y^*E(x))=\omega(E(y^*x))-\omega(E(y^*x))=0$. Cyclicity gives $(x-E(x))\Omega=0$, and separation gives $x=E(x)\in N$.
+\end{proof}
+
+Takesaki's theorem~\cite{takesaki1972} states that, for a faithful normal state, a normal $\omega$-preserving expectation onto $N$ exists if and only if $\sigma_t^\omega(N)=N$ for all $t$. We rely on the proof of Accardi and Cecchini~\cite{accardi1982}, \S5, whose full text we checked; the original article was not accessible to us. \Cref{thm:exact} needs neither normality nor modular theory. It applies to genuine conditional expectations. It does not apply to generalised (Petz or Accardi--Cecchini) recovery maps, which need not be idempotent or bimodular (\cref{sec:recovery}). The classification
+\begin{itemize}[leftmargin=*]
+\item exact conditional expectation onto $N$: applies;
+\item UCP projection whose range is a C*-subalgebra: applies, since its range lies in the multiplicative domain;
+\item CP projection onto an operator system: does not apply without a product check;
+\item recovery of one reference state: does not apply;
+\end{itemize}
+prevents the theorem from being overextended.
+
+\subsection{Quantitative form}
+
+Let $\epsilon=\norm{\omega-\omega E}=\sup_{\norm a\le1}|\omega(a)-\omega(E(a))|\in[0,2]$, the full dual norm. In finite dimension $\epsilon$ is the trace norm of the density difference.
+
+\begin{theorem}[Cross-term, cost and postselection bounds]\label{thm:quant}\status{proved}
+Let $z=x-E(x)$, $a=\norm{z\Omega}$, $y\in N$. Then:
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item $\langle y\Omega,z\Omega\rangle=(\omega-\omega E)(y^*x)$, hence $|\langle y\Omega,z\Omega\rangle|\le\epsilon\norm y\norm x$, with constant one;
+\item if $\norm{y\Omega-z\Omega/a}\le\eta<1$, then $\norm y\ge a(1-\eta)/(\epsilon\norm x)$;
+\item if a success Kraus operator $K\in N$, a contraction, prepares $\phi=K\Omega/\sqrt p$ with $\norm{\phi-z\Omega/a}\le\eta$, then
+\[
+p\le\min\Big\{1,\ \frac{\epsilon^2\norm x^2}{a^2(1-\eta)^2}\Big\}.
+\]
+If instead an unnormalised approximant with error $\eta$ is implemented as $y/\norm y$, then $p\le\min\{1,(1+\eta)^2\epsilon^2\norm x^2/[a^2(1-\eta)^2]\}$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) Bimodularity gives $\omega(y^*E(x))=\omega(E(y^*x))$, so $\langle y\Omega,z\Omega\rangle=\omega(y^*x)-\omega(E(y^*x))$. Then use $\norm{y^*x}\le\norm y\norm x$.
+
+(ii) Put $\psi=z\Omega/a$. Then $a=\langle\psi,z\Omega\rangle=\langle y\Omega,z\Omega\rangle+\langle\psi-y\Omega,z\Omega\rangle\le\epsilon\norm y\norm x+\eta a$.
+
+(iii) Apply (ii) to $y=K/\sqrt p$ with $\norm y\le1/\sqrt p$. The conservative variant follows from $\norm{y\Omega}\le1+\eta$.
+\end{proof}
+
+With $a=\norm x=1$ and $\eta=0.1$, the errors $\epsilon=0.1,0.03,0.01$ require $\norm y\ge9,30,90$. The success probabilities are then at most $0.0123$, $0.00111$ and $1.23\times10^{-4}$, or $0.0149$, $0.00134$ and $1.49\times10^{-4}$ in the conservative convention (\cref{fig:summary}a). These are conditional bounds. They bite only when $a/\norm x$ stays bounded below, and no family saturating them is constructed. Operator norm is not energy. An energy budget must be specified separately.
+
+\begin{proposition}[Approximate maps]\label{prop:approx}\status{proved}
+Let $F:M\to M$ be UCP with $\epsilon=\norm{\omega-\omega F}$ and bimodule defect $\norm{F(y^*x)-y^*F(x)}\le b\norm y\norm x$ for $y\in N$. Then $|\langle y\Omega,(x-F(x))\Omega\rangle|\le(\epsilon+b)\norm y\norm x$, without assuming idempotence. Arguing instead through the projection defect $q=\norm{F^2-F}$ gives the weaker coefficient $2(\epsilon+b)+q$. A small $q$ alone is insufficient. For $F_q=qE+(1-q)\tr(\cdot)1$ on $M_4$, with $E$ the tracial expectation onto $M_2\otimes1$ and $x=y=X\otimes1$, the trace state is preserved exactly, and the cross term and bimodule defect both equal $1-q$. At $q=0$ the projection defect $q(1-q)$ vanishes although the cross term is $1$. \status{reproduced}
+\end{proposition}
+
+\begin{theorem}[Compactness gap and automatic normality]\label{thm:gap}\status{proved}
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item Fix $N\subsetneq M$ with $\Omega$ cyclic for $N$ and separating for $M$. If the set $\mathcal E(M,N)$ of conditional expectations onto $N$ is nonempty, then $\inf_{E\in\mathcal E(M,N)}\norm{\omega-\omega E}>0$, and the infimum is attained.
+\item A positive unital map preserving a faithful normal state is normal.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+(i) $\mathcal E(M,N)$ is a closed subset of $\prod_{x\in M}\{n\in N:\norm n\le\norm x\}$ in the point-ultraweak topology. The defining conditions (linearity, positivity, unitality, $E|_N=\id$, bimodularity with fixed elements of $N$) are closed, and the product of balls is compact by Tychonoff's theorem. The map $E\mapsto\norm{\omega-\omega E}$ is a supremum of continuous functions, since $\omega$ is normal, and is therefore lower semicontinuous. It attains its minimum, which is nonzero by \cref{thm:exact}.
+
+(ii) For $0\le x_\alpha\uparrow x$, put $b=\sup F(x_\alpha)\le F(x)$. Then $\omega(b)=\sup\omega(x_\alpha)=\omega(x)=\omega(F(x))$, and faithfulness gives $b=F(x)$.
+\end{proof}
+
+Hence ``losing normality'' is not an escape route while exact preservation of a faithful normal state is retained. For a changing family of systems, a sufficient setting in which the obstruction survives a limit consists of:
+\begin{itemize}[leftmargin=*]
+\item a fixed inclusion $N\subseteq M$;
+\item UCP maps that asymptotically fix $N$;
+\item vanishing bimodule defects;
+\item $\norm{\omega-\omega F_L}\to0$.
+\end{itemize}
+Singular changes of representation, or nonuniform costs, can evade this sufficient setting, so it is not an existence theorem for any limit.
+
+\begin{table}[t]\centering\small
+\caption{Finite diagnostic. $\rho_\lambda=\lambda\ket{\Phi^+}\bra{\Phi^+}+(1-\lambda)1/4$, $N=M_2\otimes1$, $x=Z\otimes Z$. Exactly, $\epsilon=3\lambda/2$, $a=1$ and $\mathrm{dist}(x\Omega,N\Omega)=\sqrt{1-\lambda^2}$; the minimum of $\epsilon$ over all expectations $E_\tau$ equals $3\lambda/2$. The cyclic rank is $4$ of $16$. Across $400$ random complex tests, the left side of \cref{thm:quant}(i) never exceeded $0.42$ times the bound. \status{reproduced}}\label{tab:obstruction}
+\begin{tabular}{@{}ccccccc@{}}\toprule
+$\lambda$ & 0 & 0.02 & 0.1 & 0.4 & 0.8 & 0.99\\ \midrule
+$\epsilon=\min_\tau\norm{\omega-\omega E_\tau}$ & 0 & 0.03 & 0.15 & 0.60 & 1.20 & 1.485\\
+$\mathrm{dist}(x\Omega,N\Omega)$ & 1 & 0.9998 & 0.99499 & 0.91652 & 0.6 & 0.14107\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\Cref{tab:obstruction} shows a trade-off that the bounds make quantitative. As preservation improves ($\lambda\to0$), the correlated target $x\Omega$ becomes \emph{less} accessible from $N$.
+
+\subsection{Vacuum correlations, preparation cost and the split property}\label{sec:recovery}
+
+\paragraph{Reeh--Schlieder.} In the vacuum sector of a relativistic local quantum field theory satisfying the usual hypotheses, the vacuum is cyclic and separating for local algebras of open regions with nonempty causal complement~\cite{reehschlieder1961,haag1996}; see~\cite{witten2018} for an exposition. Cyclicity gives no uniform bound on norm, success probability or energy. Postselection does not signal. For a local instrument $\{K_i\}\subset N$ and $B\in N'$, $\sum_i\langle\Omega,K_i^*BK_i\Omega\rangle=\langle\Omega,B\Omega\rangle$. Preparation costs can be explicit. For $\Omega=\sum_k\sqrt{\lambda_k}\ket{k,k}$ with $\lambda_k=(1-q)q^k$ and $N=\B(\ell^2)\otimes1$, the target $\ket{j,k}$ is reached exactly by $(\ket j\bra k/\sqrt{\lambda_k})\otimes1$, and the success probability is at most $\lambda_k$ (\status{proved}). The cost grows exponentially in the energy $k$ for the Hamiltonian $\sum_kk\ket k\bra k$ of the second factor. A modular bound $\norm A\ge e^{-\langle K\rangle_\psi/2}$, with $K=-\log\Delta_N$, is proved in~\cite{blanco2026}. A domain-safe variant follows from Tomita's identity: if $\psi$ is supported where $K\le-\kappa$ and $\norm{A\Omega-\psi}\le\eta<1$, then $\norm A\ge e^{\kappa/2}(1-\eta)$ \status{proved}. Modular energy is not physical energy without a calibration.
+
+\paragraph{Split inclusions.} A split inclusion $N_1\subset F\subset N_2$ with $F$ a type-I factor~\cite{doplicherlongo1984} admits normal product states across $N_1$ and $N_2'$; nuclearity criteria give the split property in QFT~\cite{buchholzwichmann1986,fewster2016,lechnersanders2016}. If $\Omega$ is cyclic for $N_1$ and separating for $N_2$, then $\Omega$ is cyclic and separating for $F$, so \cref{thm:exact} forbids an $\omega$-preserving expectation from $N_2$ onto a proper $F$ \status{proved}. Split independence provides other states and operations, not the forbidden projection. Finite-dimensional type-I interfaces can therefore be operationally meaningful inside a correlated continuum without being equilibrium images.
+
+\paragraph{Recovery is not projection.} Rotated Petz recovery~\cite{petz1988,junge2018} and its von Neumann algebra generalisation~\cite{fhsw2022} preserve a reference state and recover state families approximately. They are not conditional expectations. For amplitude damping with $\eta=0.7$, the integrated recovery composite fixes the reference state to $10^{-15}$ yet has idempotence defect $0.248$ (reproducible with the archived package; \cref{app:numerics}). Recovery is compatible with general inclusions precisely because it avoids the hypotheses of \cref{thm:exact}.
+
+\subsection{Records versus quantum transmission}\label{sec:records}
+Generalised einselection selects robust pointer algebras~\cite{zurek2003}. Quantum Darwinism explains redundancy of classical records~\cite{zurek2009}. Within the present framework records are \emph{abelian} windows (\cref{rem:general}(b)), while quantum transmission requires noncommutative windows. The two coexist. Couple a classical control $c$, copied into redundant record registers, to the collision angle $\theta_c$. Each branch's memory channel is then amplitude damping with survival $\cos^4\theta_c$ after two collisions. This channel is not entanglement breaking: the partial transpose of its normalised Choi state has eigenvalue $-\cos^4\theta_c/2<0$. With full access to memory, probes and the record, the conditional decoder $W_c^*$ recovers inputs entangled with a reference \status{proved}. Records copy the orthogonal label $c$, not the quantum input, as no-cloning requires. Einselection thus explains \emph{effective classical interfaces}. It does not derive the quantum interfaces of \cref{ax:Q3}, and the obstruction of \cref{thm:exact} rules out identifying selected pointer algebras obtained by exact equilibrium projection with common-standard local algebras.

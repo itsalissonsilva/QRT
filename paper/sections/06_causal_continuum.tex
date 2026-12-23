@@ -1,0 +1,102 @@
+\section{Causal structure, continuum limits and universality}\label{sec:causal}
+
+\subsection{Causal order from influence}
+Let a repeated process act on ports $\{1,\dots,n\}$. An \emph{event} is a pair (port, step). We put $(i,s)\prec(j,s+1)$ if $i\rightsquigarrow j$ for one step (\cref{def:influence}), and let $\preceq$ be the reflexive--transitive closure. By \cref{ax:Q6} and the step ordering, $\preceq$ is antisymmetric. It is a partial order whose cones contain all mediated influence (\cref{sec:influence}). For a quantum cellular automaton with neighbourhood radius $r$, Heisenberg images grow by at most $r$ cells per step. This gives exact light cones, the discrete analogue of Lieb--Robinson bounds~\cite{liebrobinson1972,schumacherwerner2004,arrighi2011,farrelly2020}. \emph{The graph, the cell labels and the identification of steps with time are supplied by the model.} Influence data recover adjacency only relative to supplied ports, as the next result shows.
+
+\begin{proposition}[Adjacency from ports]\label{prop:ports}\status{reproduced}
+For the Dirac walk below on $11$ cells, the following hold:
+\begin{itemize}[leftmargin=*]
+\item the transition weights $w_{ij}=\tfrac12\norm{P_iUP_j}_F^2$ between port projectors are sums of squared moduli, so no cancellation can hide influence;
+\item they reconstruct the chain adjacency (each port has degree $2$) after random relabelling of the ports and a global unitary conjugation of all data (invariance to $2\times10^{-15}$);
+\item a Haar-random control has degree $11$.
+\end{itemize}
+\end{proposition}
+
+\subsection{A controlled Dirac continuum on supplied cells}
+On $\ell^2(a\mathbb Z)\otimes\mathbb C^2$, shift the two components by one cell per step in opposite directions, then apply the coin $e^{-imaX}$. In momentum space this is $U_a(k)=e^{-imaX}e^{-ikaZ}$~\cite{bialynicki1994,meyer1996,arrighi2014,dariano2014,bisio2015}.
+
+\begin{theorem}[Band-limited convergence]\label{thm:dirac}\status{proved; reproduced}
+Let $h(k)=mX+kZ$ and $t=na$. On the band $|k|\le K$,
+\[
+\norm{(U_a^n-e^{-ith})1_{|k|\le K}}\le t\,a\,|m|\,K .
+\]
+The walk converges strongly to the massive Dirac evolution $i\partial_t\psi=(-iZ\partial_x+mX)\psi$, whose gamma matrices $\gamma^0=X$, $\gamma^1=-iY$ satisfy $\{\gamma^\mu,\gamma^\nu\}=2\eta^{\mu\nu}$. The exact dispersion is $\cos(aE_a)=\cos(am)\cos(ak)$, with $E_a^2=m^2+k^2-a^2m^2k^2/3+O(a^4)$. The quasifree states with covariance $P_{-,a}=\tfrac12(1-h_a/E_a)$ converge on smeared polynomials to the free Dirac vacuum. Support spreads by at most one cell per step.
+\end{theorem}
+\begin{proof}
+A double Duhamel expansion gives $\norm{e^{-ia(A+B)}-e^{-iaA}e^{-iaB}}\le\tfrac{a^2}{2}\norm{[A,B]}=a^2|mk|$ for $A=mX$, $B=kZ$. Telescoping $n=t/a$ steps gives the bound, and density plus unitarity give strong convergence. $\tfrac12\Tr U_a=\cos(am)\cos(ak)$ gives the dispersion relation, and expanding to fourth order gives the mass shell. The mass gap makes the projector convergence uniform on bands. Dominated convergence and Wick's determinant formula transfer it to smeared fields. The support statement holds because each step shifts by at most one cell.
+\end{proof}
+
+\begin{table}[t]\centering\small
+\caption{Dirac walk with $m=0.7$, $t=2$, $K=2$; maxima over $161$ momenta. The boost test uses held-out momenta $\{-1.7,-0.8,0.35,1.4\}$ and rapidities $\{0.2,0.6\}$. It compares $S_\eta D_a(E,k)S_\eta^{-1}$ with $D_a(E',k')$, where $D_a=X(E-h_a)$ and $S_\eta=e^{-\eta Z/2}$. Values are reproduced by independent code using a matrix logarithm. \status{reproduced}}\label{tab:dirac}
+\begin{tabular}{@{}cccccc@{}}\toprule
+$a$ & evolution error & bound $ta|m|K$ & vacuum projector & held-out boost & mass shell \\ \midrule
+0.2 & 0.119145 & 0.56 & 0.0668180 & 0.226307 & 0.0264495\\
+0.1 & 0.0589709 & 0.28 & 0.0331277 & 0.107130 & 0.00655294\\
+0.05 & 0.0294108 & 0.14 & 0.0165291 & 0.0526120 & 0.00163456\\
+0.025 & 0.0146961 & 0.07 & 0.00826020 & 0.0261323 & 0.000408410\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\Cref{tab:dirac} and \cref{fig:summary}c show first-order convergence of evolution, vacuum and boost covariance, and second-order convergence of the mass shell. The walk is unitary, homogeneous and of finite range, and \emph{no} boost symmetry is imposed at finite $a$. However, the cells, the adjacency, the two shift directions, the coin and the conversion of steps into time units are all supplied. This is a controlled \emph{nonmodular} reconstruction of a $1+1$ causal continuum on given cells, not background-independent emergence.
+
+\subsection{Species universality}
+
+Finite propagation speed per species does not give a common metric.
+
+\begin{proposition}[Unequal velocities]\label{prop:unequal}\status{proved; reproduced}
+A second walk that shifts by two cells per step has the limit $h_2=mX+2kZ$. Its mass shell is not invariant under the boosts of the first species. At $k=1.1$ and $\eta=0.4$ the residual $|E'^2-4k'^2-m^2|$ tends to $3.4559$; the values at $a=0.1,0.05,0.025$ are $3.4470,3.4537,3.4554$.
+\end{proposition}
+
+Do interactions drive distinct species to a common limiting velocity? We define the velocity prescription before computing. $c_i(\mu)$ is the ratio of the spatial to the temporal coefficient of the 1PI two-point function at Euclidean scale $\mu$, which equals the slope of the dispersion relation at $|p|\sim\mu$. We answer the question in two analytically controlled models.
+
+\begin{proposition}[Exact negative result in $1+1$ dimensions]\label{prop:luttinger}\status{proved; reproduced}
+Let $H=\tfrac12\int[\Pi^{\mathsf T}\Pi+(\partial_x\phi)^{\mathsf T}\mathcal N(\partial_x\phi)]\,dx$ with $\mathcal N=\left(\begin{smallmatrix}v_1^2&g\\g&v_2^2\end{smallmatrix}\right)>0$. This is the bosonised form of two fermion species with forward-scattering density couplings~\cite{haldane1981,giamarchi2004}. The normal-mode velocities satisfy $u_\pm^2=\mathrm{eig}(\mathcal N)$ at all scales, and there is a single cone if and only if $v_1=v_2$ and $g=0$. An interaction splits equal bare velocities: $u_\pm^2=v^2\pm g$.
+\end{proposition}
+\begin{proof}
+The equations of motion are $\ddot\phi=\mathcal N\partial_x^2\phi$, giving $\omega^2=k^2\,\mathrm{eig}(\mathcal N)$. Every term has scaling dimension two, so all couplings are exactly marginal and nothing flows. A $2\times2$ symmetric matrix has a double eigenvalue only if it is a multiple of the identity.
+\end{proof}
+
+\begin{theorem}[One-loop attraction in $3+1$ dimensions]\label{thm:yukawa}\status{proved at one loop; reproduced}
+Consider a Dirac fermion with velocity $v$ and a real scalar with velocity $c$, coupled by $g\,\phi\bar\psi\psi$, in the massless regime with quartic coupling tuned. Put $r=c/v$ and $L=\ln(\Lambda/\mu)$. At one loop the velocities flow as
+\[
+\frac{d\ln v}{dL}=\frac{g^2}{v^3}\,\frac{r-1}{6\pi^2\,r(1+r)^2},\qquad
+\frac{d\ln c}{dL}=\frac{g^2}{8\pi^2v^3}\Big(\frac{1}{r^2}-1\Big).
+\]
+The mismatch $\delta=\ln(c/v)$ therefore obeys $d\delta/dL=-\tfrac{7}{24\pi^2}\tfrac{g^2}{v^3}\delta+O(\delta^2)$. With the standard running $dg^2/dL=-5g^4/(8\pi^2)$~\cite{peskin1995,srednicki2007} (at $v\simeq c\simeq1$),
+\[
+\delta(L)\simeq\delta_0\Big(1+\frac{5g_0^2L}{8\pi^2}\Big)^{-7/15}.
+\]
+\end{theorem}
+The derivation (\cref{app:oneloop}) checks the Lorentz-invariant limits against the standard anomalous dimensions $\gamma_\psi=g^2/32\pi^2$ and $\gamma_\phi=g^2/8\pi^2$. It confirms the closed forms by quadrature to $10^{-17}$ and integrates the nonlinear flow numerically (\cref{fig:summary}d). Over $19$ decades ($L=43.7$) the mismatch falls only from $0.182$ to $0.130$ ($g_0^2=0.5$) or to $0.086$ ($g_0^2=2$).
+
+\paragraph{Assessment.}
+\begin{itemize}[leftmargin=*]
+\item Universality is a \emph{conditional} infrared attractor. It requires every species to share marginal couplings, and it is approached only logarithmically. This agrees with the established results of Chadha and Nielsen~\cite{chadha1983}, Anber and Donoghue~\cite{anber2011}, and Roy, Juri\v{c}i\'c and Herbut~\cite{roy2016}, whose work we independently re-derive here for one model without claiming priority.
+\item It does not predict the common value, and it stops below the particle masses.
+\item Without fine tuning it is quantitatively far too slow to explain observed Lorentz invariance~\cite{collins2004}.
+\item In $1+1$ dimensions with Gaussian couplings it fails exactly.
+\item Velocity universality is not the equivalence principle: a common cone says nothing about universal coupling to curvature or clocks.
+\end{itemize}
+
+\subsection{Modular reconstruction as a conditional test}\label{sec:modular}
+Let $N\subset M$ have a common cyclic and separating vector $\Omega$, and suppose $\Delta_M^{it}N\Delta_M^{-it}\subseteq N$ for $t\le0$, so that the inclusion is half-sided modular. Then $P=\frac1{2\pi}(\log\Delta_N-\log\Delta_M)$ closes to a positive operator that generates translations satisfying $\Delta_M^{it}e^{isP}\Delta_M^{-it}=e^{ie^{-2\pi t}sP}$~\cite{wiesbrock1993,arakizsido2005,borchers1992}. Further intersection conditions reconstruct Poincar\'e or conformal groups~\cite{bdfs2000,summers2005}. Three facts constrain any use of this route here.
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item \emph{Finite dimension.} A bounded $P$ with $\Delta^{it}P\Delta^{-it}=e^{-2\pi t}P$ must vanish, because the norm is unitarily invariant.
+\item \emph{Equilibrium selection.} By \cref{thm:exact}, the two algebras of a proper half-sided inclusion cannot be related by an $\omega$-preserving conditional expectation.
+\item \emph{Output windows.} In finite dimension, windows fail common standardness (\cref{thm:windows}(x)).
+\end{enumerate}
+In a relativistic free field with supplied wedge geometry, the Bisognano--Wichmann property and the construction of Brunetti, Guido and Longo provide genuine half-sided inclusions~\cite{bisognano1975,bgl2002}. There the geometry is an input. A coordinate-free energy-window selector, the Weyl algebra of one-particle modes in $[m,\Lambda]$, generates a type-I factor whose vacuum is neither cyclic nor separating, so it does not recover the wedges \status{proved}. We therefore treat modular reconstruction as a \emph{consistency test} for any future continuum construction, never as an objective to fit. We do not use modular Lie-algebra fits as evidence.
+
+\subsection{Six levels of spacetime structure}
+\begin{table}[h]\centering\small
+\caption{Levels of spacetime structure and their status in this work.}\label{tab:levels}
+\begin{tabular}{@{}L{0.05\textwidth}L{0.36\textwidth}L{0.50\textwidth}@{}}\toprule
+Level & Structure & Status \\ \midrule
+L0 & Process order (composition) & Primitive (\cref{ax:Q2}) \\
+L1 & Causal preorder from influence & Derived from dynamics plus interfaces (\cref{thm:influence}) \\
+L2 & Bounded-speed light cones on a graph & Derived given ports; adjacency recovered (\cref{prop:ports}) \\
+L3 & Continuum causal (conformal) structure & Controlled for a supplied walk (\cref{thm:dirac}) \\
+L4 & Lorentzian metric: common cone, calibrated clocks & Not achieved; universality conditional and logarithmic (\cref{thm:yukawa}) \\
+L5 & Dynamical geometry and gravitational response & Not achieved (\cref{sec:gravity}) \\ \bottomrule
+\end{tabular}
+\end{table}

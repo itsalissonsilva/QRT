@@ -1,0 +1,143 @@
+\section{Quantum relational systems: primitives, axioms and three notions of locality}\label{sec:foundations}
+
+\subsection{Primitive and derived data}
+
+\begin{definition}[Quantum relational system]\label{def:qrs}
+A \emph{quantum relational system} is a tuple $\Q=(\A,\omega,\T,\circ;\R,\Int)$, optionally with a cost structure $C$, consisting of:
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item a unital C*-algebra $\A$ (a von Neumann algebra when normality is required) of observables, possibly $\B(\HH)$;
+\item a state $\omega$ on $\A$, the reference preparation;
+\item a family $\T$ of processes, each a UCP map $T:\A_{\rm out}(T)\to\A_{\rm in}(T)$ between subalgebras of $\A$ (Heisenberg picture), including unitary conjugations and *-endomorphisms;
+\item a partial, associative \emph{sequential composition} $\circ$ on $\T$ with identities. This makes $\T$ the arrows of a category whose objects are the algebras $\A_{\rm in},\A_{\rm out}$;
+\item \emph{interface data} $\R$. For each process $T$ these are families of \emph{input ports} $\{\Pi^{\rm in}_k(T)\}$ and \emph{output ports} $\{\Pi^{\rm out}_l(T)\}$. Ports are pairwise commuting subalgebras whose generated algebras are, respectively, $\A_{\rm in}(T)$ and $\A_{\rm out}(T)$ and are canonically isomorphic to the tensor products of the ports. $\R$ also specifies an incidence relation saying which output port of one process is an input port of another;
+\item an \emph{admissible intervention class} $\Int$, consisting of
+\begin{itemize}[leftmargin=*]
+\item for each port, a set of instruments acting on the port tensored with an ancilla;
+\item admissible preparations;
+\item admissible readouts;
+\item a \emph{retention rule} specifying which output registers can be kept and jointly controlled coherently;
+\end{itemize}
+\item optionally, a cost function $C$ on $\Int$, such as operator norm, inverse success probability, energy or protocol length.
+\end{enumerate}
+\end{definition}
+
+\Cref{tab:primitive} separates primitive from derived structure. The main point of the paper is visible there: the interface data $\R$ are primitive. \Cref{thm:gauge} proves they cannot in general be recovered from $(\A,\omega,\T,\circ)$.
+
+\begin{table}[t]\centering\small
+\caption{Primitive versus derived structure in a quantum relational system.}\label{tab:primitive}
+\begin{tabular}{@{}L{0.30\textwidth}L{0.60\textwidth}@{}}\toprule
+Primitive & Role \\ \midrule
+$\A,\omega$ & Kinematics and reference preparation \\
+$\T,\circ$ & Processes and their composition order (not physical time) \\
+$\R$ (ports, incidence) & Operational interfaces; not derivable from $(\A,\omega,\T)$ (\cref{thm:gauge}) \\
+$\Int$, $C$ & Admissible interventions, retention and costs; fix the meaning of ``influence'' and ``access'' \\ \midrule
+Derived & Construction \\ \midrule
+Output windows $\Win_I$ & Pullback of retained registers (\cref{def:window}) \\
+Influence relation $\rightsquigarrow$ & Ancilla-assisted interventions (\cref{def:influence}) \\
+Causal preorder on events & Transitive closure of influence (\cref{sec:causal}) \\
+Records & Abelian windows and redundancy (\cref{sec:records}) \\
+Modular data & Only for a common cyclic and separating vector (\cref{sec:modular}) \\
+Light cones, metric, clocks & Only with additional continuum and universality input (\cref{sec:causal}) \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Axioms}
+These axioms are a staged set of sufficient assumptions. We do not claim that they are minimal or independent, except where a counterexample is given.
+
+\begin{axiom}[Operational quantum consistency]\label{ax:Q1}
+States are positive and normalised. Processes are UCP. Instruments are finite families of CP maps whose sum is UCP. The probability of outcome $e$ of an instrument after preparation $\omega$ and process $T$ is $\omega(T(\mathcal E_e(1)))$.
+\end{axiom}
+\emph{Motivation:} reproducible statistics. \emph{Assumes:} the algebraic (quantum) state space. A generalised probabilistic starting point~\cite{hardy2001,cdp2011,masanes2011} could replace it; we do not derive quantum theory. \emph{Consequences:} GNS representations, Stinespring dilations~\cite{stinespring1955} and the multiplicative-domain theorem~\cite{choi1974}. \emph{Counterexample to a weaker form:} with positive but not completely positive maps (transposition), interventions cease to be well defined in the presence of ancillas. The influence theorem (\cref{thm:influence}) quantifies over ancillas, so complete positivity is used.
+
+\begin{axiom}[Sequential composition and process order]\label{ax:Q2}
+$(\T,\circ)$ is a category: composition is associative where defined and has identities. The induced order on composable process occurrences is the \emph{process order}.
+\end{axiom}
+\emph{Consequences:} combs and networks are well defined, and output windows (\cref{def:window}) are defined relative to a composite process. \emph{Process order is not physical time.} No duration, metric or clock is implied. In \cref{sec:causal}, converting steps into seconds requires a separately supplied calibration. \emph{Counterexample to identifying them:} the same composite process can be realised with arbitrary step durations, and the operational statistics of \cref{ax:Q1} do not change.
+
+\begin{axiom}[Interface axiom]\label{ax:Q3}
+Each process carries input and output ports as in \cref{def:qrs}(e). Distinct ports commute and are \emph{operationally independent}: product preparations across ports exist in $\Int$, and joint readout of distinct ports is admissible. Parallel composition $\otimes$ means this operational independence and nothing more. In particular it is not spatial separation.
+\end{axiom}
+\emph{Motivation:} independent laboratories, detectors or registers~\cite{zanardi2001,zanardi2004}. \emph{Consequences:} output windows, influence and causal order become definable. \emph{Relations:} \cref{ax:Q3} is not implied by \cref{ax:Q1,ax:Q2,ax:Q4,ax:Q5,ax:Q6} together with $(\A,\omega,\T)$; this is \cref{thm:gauge}. \emph{Counterexamples to weaker forms:}
+\begin{itemize}[leftmargin=*]
+\item Mere commutation does not give independence. A commuting pair with nontrivial common centre does not admit product preparations that are arbitrary on both.
+\item The spectrum of a Hamiltonian does not fix the decomposition. Binary encodings of eigenvalues make generic spectra approximately one-local; see \cref{sec:interfaces} and~\cite{cotler2019}.
+\end{itemize}
+
+\begin{axiom}[Admissible interventions and resources]\label{ax:Q4}
+For each port $\Pi$, $\Int$ specifies a class of instruments on $\Pi\otimes\B(\HH_{\rm anc})$, the \emph{complete class} by default: every instrument and every finite ancilla. $\Int$ also specifies admissible background preparations, by default all states including those entangled with ancillas, and the cost $C$ of each intervention.
+\end{axiom}
+\emph{Consequences:} influence (\cref{def:influence}) is a well-defined, falsifiable relation. \emph{Counterexample to a weaker form:} fixing the background to the maximally mixed state misses genuine signalling (\cref{prop:cnot}). Restricting interventions to energy- or norm-bounded classes changes access statements but not the algebraic results of \cref{sec:flow}; the cost bounds of \cref{sec:consistency} quantify the difference.
+
+\begin{axiom}[Retention and access]\label{ax:Q5}
+$\Int$ specifies which output registers are retained and whether they can be controlled coherently and jointly (full access) or only through a declared family of effects (restricted access).
+\end{axiom}
+\emph{Consequences:} under full access, output windows are algebras; under restricted access they are operator systems (\cref{thm:windows}(ix)). \emph{Independence from \cref{ax:Q3}:} the same ports with different retention rules yield different accessible structures (\cref{prop:opsys}).
+
+\begin{axiom}[Causal consistency]\label{ax:Q6}
+Composite processes are causally ordered combs~\cite{cdp2009}. Discarding all outputs of the later processes yields marginals on earlier outputs that do not depend on later inputs or interventions.
+\end{axiom}
+\emph{Consequences:} history consistency of windows (\cref{thm:windows}(vi)), and terminality implies non-signalling from the future~\cite{coecke2014,cdp2010}. \emph{Relation:} process matrices with indefinite causal order~\cite{ocb2012} satisfy local quantum consistency but violate \cref{ax:Q6}. \cref{ax:Q6} is therefore a restriction, not a consequence of \cref{ax:Q1}.
+
+\begin{axiom}[Controlled continuum regime; optional]\label{ax:Q7}
+Where a continuum is asserted, the following are declared: a family of regulated systems, comparison maps into a common Hilbert space, a topology of convergence (for example strong convergence on a fixed spectral band), and the observables for which convergence is claimed.
+\end{axiom}
+\emph{Consequences:} statements such as \cref{thm:dirac} become precise. \emph{Counterexample to a weaker form:} convergence of a fitted spectrum or of selected correlators does not imply convergence of modular generators, entropies or ultraviolet determinants (\cref{sec:causal}).
+
+\subsection{Three notions of locality}
+
+Let $\Q$ satisfy \cref{ax:Q1,ax:Q2,ax:Q3,ax:Q4,ax:Q5,ax:Q6}.
+
+\begin{definition}[Operational locality]\label{def:oplocal}
+$\Q$ is \emph{operationally local} with respect to $(\R,\Int)$ if:
+\begin{itemize}[leftmargin=*]
+\item every admissible intervention acts within one port (plus ancilla);
+\item interventions at distinct ports commute in the Heisenberg picture;
+\item retained outputs at distinct ports can be read out jointly.
+\end{itemize}
+\end{definition}
+
+\begin{definition}[Causal locality]\label{def:causallocal}
+Let $\Gamma$ be a graph on the ports of a repeated process $U$. $\Q$ is \emph{causally local with radius $r$ on $\Gamma$} if, for one application of $U$, input port $i$ influences output port $j$ (\cref{def:influence}) only when the $\Gamma$-distance satisfies $d_\Gamma(i,j)\le r$.
+\end{definition}
+
+\begin{definition}[Geometric locality]\label{def:geomlocal}
+$\Q$ is \emph{geometrically local} if there is a Lorentzian manifold $(M,g)$, together with an embedding of port events into $M$, such that:
+\begin{itemize}[leftmargin=*]
+\item the influence relation is contained in the causal relation of $g$;
+\item every species of excitation propagates within the same cone of $g$;
+\item process steps are calibrated by clocks whose rates are fixed by $g$.
+\end{itemize}
+\end{definition}
+
+\begin{proposition}[Strict separation]\label{prop:separation}\status{proved}
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item Operational locality does not imply causal locality on any sparse graph. A Haar-random unitary on $n$ qubit ports is operationally local with respect to its ports, yet its one-step influence relation is complete.
+\item Causal locality does not imply geometric locality. Two decoupled Dirac quantum walks with shifts of one and two cells per step are causally local with radius $2$ on the chain. However, their continuum limits have distinct limiting speeds, so no single metric cone is shared (\cref{prop:unequal}).
+\item The influence graph is not the decomposition graph of a circuit. A circuit followed by its inverse has empty influence, while its gates couple neighbouring ports.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) Interventions on distinct qubits commute, so the system is operationally local. For Haar-random $U$, almost surely no Heisenberg image $U^*PU$ of a nontrivial single-port Pauli operator lies in the commutant of another port's algebra. Influence therefore holds between all pairs (\cref{thm:influence}); this is reproduced in \cref{sec:interfaces}. (ii) See \cref{prop:unequal}. (iii) $U^{-1}U=1$.
+\end{proof}
+
+\subsection{Representation covariance and gauge}
+
+\begin{definition}[Isomorphism]\label{def:iso}
+An isomorphism $\Q\to\Q'$ is a *-isomorphism $\alpha:\A\to\A'$ with:
+\begin{itemize}[leftmargin=*]
+\item $\omega'\circ\alpha=\omega$;
+\item $\alpha\circ T=T'\circ\alpha$ for a bijection $T\mapsto T'$ of processes that respects $\circ$;
+\item $\alpha(\Pi)=\Pi'$ for a bijection of ports that respects incidence;
+\item $\alpha$ maps admissible instruments, preparations and retention rules bijectively onto admissible ones, with equal costs.
+\end{itemize}
+An automorphism of $\Q$ is a \emph{gauge transformation}.
+\end{definition}
+
+\begin{proposition}[Gauge equals preserved predictions]\label{prop:gauge}\status{proved}
+Let $\beta$ be a *-automorphism of $\A$, and let $\Q^\beta$ be $\Q$ with ports, interventions and costs transported by $\beta$ while $\omega$ and $\T$ are kept. If $\omega\circ\beta=\omega$ and $\beta\circ T=T\circ\beta$ for all $T\in\T$, then $\beta$ is an isomorphism $\Q\to\Q^\beta$. In that case every outcome probability of every admissible experiment in $\Q$ equals that of the transported experiment in $\Q^\beta$. If instead some admissible experiment has different statistics in $\Q$ and $\Q^\beta$, the change of decomposition is not gauge: it is physical.
+\end{proposition}
+\begin{proof}
+An experiment is a composite of preparations, processes and instruments, whose probabilities are values $\omega(T_1\mathcal E_1T_2\cdots(1))$. Transporting each instrument by $\beta$ and using $\beta T=T\beta$ and $\omega\beta=\omega$ gives the same value. The converse is the contrapositive.
+\end{proof}
+
+\Cref{prop:gauge} formalises when a change of tensor decomposition counts as gauge: only when it preserves all operational predictions. \Cref{sec:interfaces} shows that the commutant of a single dynamics produces such changes in abundance. It also shows that any further datum, such as another dynamics, a product preparation or a detector coupling, breaks them.

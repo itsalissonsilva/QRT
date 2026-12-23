@@ -1,0 +1,44 @@
+\section{Relation to the literature, novelty and limitations}\label{sec:literature}
+
+\Cref{tab:literature} places the work against sixteen neighbouring fields. Our assessment is deliberately conservative. Pulling back output algebras is a standard Heisenberg-picture operation, and several results here are elementary consequences of known theorems. Vacuum structure and recovery~\cite{reehschlieder1961,witten2018,doplicherlongo1984,buchholzwichmann1986,petz1988,junge2018,fhsw2022} are discussed in \cref{sec:recovery}.
+
+\begin{table}[t]\centering\footnotesize
+\caption{Sixteen neighbouring fields: what they establish and how this work relates.}\label{tab:literature}
+\begin{tabular}{@{}L{0.25\textwidth}L{0.33\textwidth}L{0.34\textwidth}@{}}\toprule
+Field & Established content & Relation here \\ \midrule
+1.\ AQFT and local nets~\cite{haagkastler1964,haag1996,bfv2003,fewsterverch2020} & Region-indexed local algebras; probe-induced observables & Regions supplied there; ports primitive here. Fewster--Verch induced observables are the closest antecedent of windows \\
+2.\ Information-theoretic locality~\cite{beckman2001,eggeling2002,schumacher2005,arrighi2011,lorenz2021} & Causality $\Leftrightarrow$ commutation; localisability & \cref{thm:influence} restates this; we add bounds and the fixed-background counterexample \\
+3.\ Operational and GPT theories~\cite{hardy2001,cdp2010,cdp2011,masanes2011,coecke2014,kissinger2019} & Quantum theory from composition; terminality & Composition is assumed there and here (\cref{ax:Q1,ax:Q2,ax:Q3,ax:Q4,ax:Q5,ax:Q6}) \\
+4.\ Quantum causal models~\cite{costa2016,allen2017,barrett2019} & Causal inference from interventions & Same intervention logic; windows and the selection problem are added \\
+5.\ Combs and process tensors~\cite{cdp2009,pollock2018,ocb2012} & Sequential dilations; indefinite order & Windows defined tooth by tooth; \cref{ax:Q6} excludes indefinite order \\
+6.\ Quantum causal histories~\cite{markopoulou2000,hms2003} & CP evolution on a given causal set & Causal order derived from influence, given ports \\
+7.\ Channels, dilations, endomorphisms~\cite{stinespring1955,arveson1997,bhat1996,attal2006,ciccarello2022} & Stinespring, $E_0$-semigroups, collision models & Windows are output algebras of dilations; dilation independence (\cref{prop:opsys}) \\
+8.\ Algebraic subsystem emergence~\cite{zanardi2001,zanardi2004,cotler2019,carroll2021,cao2017} & Observable-induced TPS; locality from the spectrum & \cref{thm:gauge}; family selection study \\
+9.\ Relational quantum mechanics~\cite{rovelli1996} & States relative to systems & Interpretive; ``relational'' here means operational relations among accessible algebras \\
+10.\ Quantum reference frames~\cite{pagewootters1983,giacomini2019,hohn2021} & Frame changes; relational dynamics & Analogous gauge criterion (\cref{prop:gauge}); not used \\
+11.\ Decoherence and Darwinism~\cite{zurek2003,zurek2009} & Einselection; redundant records & Records are abelian windows (\cref{sec:records}) \\
+12.\ Operator-algebra QEC~\cite{beny2007} & Correctable algebras in the Heisenberg picture & Correctability differs from preserving expectations (\cref{thm:exact}) \\
+13.\ Modular localisation and reconstruction~\cite{takesaki1972,accardi1982,borchers1992,wiesbrock1993,arakizsido2005,bisognano1975,bdfs2000,bgl2002,connesrovelli1994} & Expectations; HSMI; geometric modular action & \cref{thm:exact} is a known core; modular reconstruction used only as a conditional test \\
+14.\ Quantum walks and QCA~\cite{bialynicki1994,meyer1996,arrighi2014,dariano2014,bisio2015,gnvw2012,farrelly2020} & Dirac equation from walks and QCA; index theory & \cref{thm:dirac} is a band-limited variant \\
+15.\ RG emergence of Lorentz invariance~\cite{chadha1983,anber2011,roy2016,collins2004} & Logarithmic velocity attraction; fine tuning & Re-derived example (\cref{thm:yukawa}); exact $1+1$ counterexample \\
+16.\ Induced gravity and entropy~\cite{sakharov1967,jacobson1994,susskinduglum1994,larsenwilczek1996,solodukhin2011,visser2002} & Induced $G$; conical entropy & Benchmark only (\cref{sec:gravity}) \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Novelty statement.} We claim no new physical theory. Our potential contributions are as follows:
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item an explicit separation of primitive and derived data in an operational relational framework, with three locality notions proved to be distinct;
+\item a structure theorem for output windows across process types, including the restricted-access and dilation-independence statements, which are elementary;
+\item the commutant-gauge theorem, with the observation that no covariant single-valued selector exists for a nondegenerate dynamics. This is elementary but, to our knowledge, not stated in this form; it is close in spirit to~\cite{zanardi2004}. It comes with a reproducible numerical study separating identifiability from search;
+\item quantitative corollaries of the expectation obstruction: the constant-one cross term, cost, postselection and compactness gap;
+\item an assembled, falsifiable account of where velocity universality can and cannot come from.
+\end{enumerate}
+The one-loop exponent $7/15$ is a model-specific instance of a known mechanism~\cite{chadha1983,anber2011}. We expect equivalent formulas in the literature and claim no priority. Historical novelty of (ii)--(iv) has not been established by an exhaustive search.
+
+\paragraph{Limitations.}
+\begin{itemize}[leftmargin=*]
+\item The interface study uses $n=4$ qubits, one seed, one score and a limited search. \Cref{conj:family} could fail for larger systems.
+\item All continuum statements concern supplied lattices.
+\item The modular route is not realised.
+\item Several sources were checked only at the level of statements. These include~\cite{bhat1996,buchholzwichmann1986} (inaccessible originals) and the full proofs of~\cite{fhsw2022,lechnersanders2016}. No proof in this paper depends on an unverified theorem, except where \status{cited} is stated.
+\end{itemize}

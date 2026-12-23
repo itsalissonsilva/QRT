@@ -1,0 +1,161 @@
+\section{Output windows and operational information flow}\label{sec:flow}
+
+\subsection{The construction}
+
+Consider a memory $S$ and fresh probes $Q_1,Q_2,\dots$. The collision steps $U_j$ act on $\HH_S\otimes\HH_{Q_j}$ in the process order $1,2,\dots,T$~\cite{attal2006,ciccarello2022}. Put $W_T=U_T\cdots U_1$ on $\HH=\HH_S\otimes\bigotimes_{j\le T}\HH_{Q_j}$, with each $U_j$ extended by the identity.
+
+\begin{definition}[Output window]\label{def:window}
+For $I\subseteq\{1,\dots,T\}$ with full retention of the probes in $I$ (\cref{ax:Q5}), the \emph{output window} is
+\begin{equation}\label{eq:window}
+\Win_I^{(T)} \;=\; W_T^*\big(\B(\HH_{Q_I})\otimes 1\big)W_T,\qquad \HH_{Q_I}=\textstyle\bigotimes_{j\in I}\HH_{Q_j}.
+\end{equation}
+With restricted readout described by an operator system $\mathcal R_I\subseteq\B(\HH_{Q_I})$, the accessible set is $W_T^*(\mathcal R_I\otimes1)W_T$.
+\end{definition}
+
+\begin{remark}[Generalisations]\label{rem:general}
+Definition~\eqref{eq:window} is the Heisenberg pullback of retained registers through a dilation of the process. It extends to other processes as follows.
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item \emph{Channels.} If $\Phi$ has Stinespring isometry $V:\HH_S\to\HH_{S'}\otimes\HH_E$, the window of a retained environment is $V^*(1\otimes\B(\HH_E))V$ (\cref{prop:opsys}).
+\item \emph{Instruments.} A classical record register yields an abelian window $W^*(D\otimes1)W$, where $D$ is the diagonal algebra of the record.
+\item \emph{Combs and process tensors.} A causally ordered comb has a sequential Stinespring realisation~\cite{cdp2009,pollock2018}; windows are defined tooth by tooth, as in~\eqref{eq:window}.
+\item \emph{Endomorphisms.} For a *-endomorphism $\alpha$ of a von Neumann algebra $M$, the ranges $\alpha^n(M)$ are nested windows of the ``future'' registers. On the one-sided product $\bigotimes_{j\ge0}M_2$ with $\alpha(x)=1\otimes x$, these are the tails.
+\item \emph{Operator systems.} Restricted readout yields an operator system. It is an algebra only if the readout family is one.
+\end{enumerate}
+\end{remark}
+
+\subsection{Structure theorem}
+
+\begin{lemma}[Expectations onto a full tensor factor]\label{lem:Etau}\status{proved}
+Every conditional expectation $E$ from $\B(\HH_A\otimes\HH_B)$ onto $\B(\HH_A)\otimes1$, with $\HH_B$ finite-dimensional, has the form $E_\tau(a\otimes b)=\tau(b)\,a\otimes1$ for a state $\tau$ on $\B(\HH_B)$. If $E$ preserves a state $\rho_{AB}$, then $\rho_{AB}=\rho_A\otimes\rho_B$ and $\tau=\rho_B$.
+\end{lemma}
+\begin{proof}
+For $b\in\B(\HH_B)$ and $a\in\B(\HH_A)$, bimodularity gives
+\[
+E(1\otimes b)(a\otimes1)=E((1\otimes b)(a\otimes1))=E((a\otimes1)(1\otimes b))=(a\otimes1)E(1\otimes b).
+\]
+Hence $E(1\otimes b)$ lies in the centre of $\B(\HH_A)\otimes1$, which consists of the scalars; write $E(1\otimes b)=\tau(b)1$. Positivity and unitality make $\tau$ a state. Bimodularity then gives $E(a\otimes b)=E((a\otimes1)(1\otimes b))=\tau(b)\,a\otimes1$. If $\rho\circ E=\rho$, evaluating on $a\otimes b$ gives $\rho(a\otimes b)=\rho_A(a)\tau(b)$, so $\rho=\rho_A\otimes\tau$, and taking the $B$-marginal gives $\tau=\rho_B$.
+\end{proof}
+
+\begin{theorem}[Output windows]\label{thm:windows}\status{proved}
+In the setting of \cref{def:window}, with every $U_j$ unitary, the following hold.
+\begin{enumerate}[label=(\roman*),leftmargin=*]
+\item \emph{Algebra.} Under full retention, $\Win_I$ is a von Neumann algebra *-isomorphic to $\B(\HH_{Q_I})$.
+\item \emph{Isotony.} $I\subseteq J\Rightarrow \Win_I\subseteq\Win_J$.
+\item \emph{Intersections.} $\Win_I\cap\Win_J=\Win_{I\cap J}$.
+\item \emph{Joins.} $\Win_I\vee\Win_J=\Win_{I\cup J}$.
+\item \emph{Commutation.} If $I\cap J=\emptyset$ then $[\Win_I,\Win_J]=0$. More generally, the relative commutant satisfies $\Win_I'\cap\Win_{I\cup J}=\Win_{J\setminus I}$.
+\item \emph{History consistency.} For $T'\ge T$ and $I\subseteq\{1,\dots,T\}$, $\Win_I^{(T')}=\Win_I^{(T)}\otimes1$: later collisions do not change earlier windows.
+\item \emph{Representation covariance.} Under a global unitary relabelling $V$ (with $W\mapsto VWV^*$ and ports $\Pi\mapsto V\Pi V^*$), windows transform as $\Win_I\mapsto V\Win_IV^*$, and all relations (ii)--(v) are preserved.
+\item \emph{State independence.} The windows and their relations do not depend on the preparation $\omega$. Only the restricted states $\omega|_{\Win_I}$, their correlations, entropies and modular data do. In particular a perturbation $\omega\mapsto\omega+\delta\omega$ leaves the relational data unchanged: $\delta\R=0$.
+\item \emph{Restricted access.} With readout operator systems $\mathcal R_I$, the accessible set $W^*(\mathcal R_I\otimes1)W$ is an operator system. It is an algebra if and only if $\mathcal R_I$ is.
+\item \emph{No preserving expectation under correlations.} Let $\omega$ be a state with output density $\rho=W\rho_{\rm in}W^*$. A conditional expectation from $\B(\HH)$ onto $\Win_I$ preserving $\omega$ exists if and only if $\rho=\rho_{Q_I}\otimes\rho_{\overline{Q_I}}$, where $\overline{Q_I}$ is the complement. If $\rho$ is faithful and the dimension is finite, no proper window has a common cyclic vector with the ambient algebra: in the standard representation of $\B(\HH)$ with vector $\rho^{1/2}$, the cyclic subspace $\overline{\Win_I\rho^{1/2}}$ has dimension $\dim\Win_I<\dim\B(\HH)$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+$\Ad W^*$ is a *-automorphism of $\B(\HH)$. It therefore preserves algebraic operations, inclusions, intersections, generated algebras and commutants. Each of (i)--(v) is the corresponding statement for the tensor-factor algebras $\B(\HH_{Q_I})\otimes1$, which is elementary. For (v), use $(\B(\HH_{Q_I})\otimes1)'=1_{Q_I}\otimes\B(\HH_{\overline{Q_I}})$.
+
+(vi) For $k>T$, $U_k$ acts on $\HH_S\otimes\HH_{Q_k}$ and commutes with $b\otimes1$ for $b\in\B(\HH_{Q_I})$. Hence $W_{T'}^*(b\otimes1)W_{T'}=W_T^*U_{T+1}^*\cdots U_{T'}^*(b\otimes1)U_{T'}\cdots U_{T+1}W_T=W_T^*(b\otimes1)W_T$.
+
+(vii) is immediate from the definition, and (viii) holds because $\omega$ does not appear in~\eqref{eq:window}.
+
+(ix) The image of a self-adjoint unital subspace under a *-automorphism is again one. $\Ad W^*$ is multiplicative and bijective, so the image is closed under products if and only if $\mathcal R_I$ is.
+
+(x) $\Ad W$ carries conditional expectations onto $\Win_I$ that preserve $\omega$ bijectively to conditional expectations onto $\B(\HH_{Q_I})\otimes1$ that preserve $\rho$; apply \cref{lem:Etau}. For the last statement, $x\mapsto x\rho^{1/2}$ is injective when $\rho$ is faithful, so $\dim\overline{\Win_I\rho^{1/2}}=\dim\Win_I$.
+\end{proof}
+
+\begin{table}[t]\centering\small
+\caption{Output windows of the collision model with exchange coupling $U_j(\theta)=\exp[-i\theta(\sigma^S_+\sigma^{Q_j}_-+\sigma^S_-\sigma^{Q_j}_+)]$, $\theta=0.43$, $T=3$, $\rho_S=\left(\begin{smallmatrix}0.5&0.2\\0.2&0.5\end{smallmatrix}\right)$, $\rho_{Q_j}=\mathrm{diag}(0.9,0.1)$. By \cref{thm:windows}(x), a nonzero product-state defect certifies that \emph{no} $\omega$-preserving expectation onto the window exists. The window dimension $4^k$ is also the cyclic rank, out of $256$. \status{reproduced}}\label{tab:windows}
+\begin{tabular}{@{}cccc@{}}\toprule
+Outputs retained $k$ & $\dim\Win$ & $\norm{\rho-\rho_{Q_I}\otimes\rho_{\overline{Q_I}}}_1$ & Mutual information \\ \midrule
+1 & 4 & 0.351308 & 0.123763\\
+2 & 16 & 0.452789 & 0.195555\\
+3 & 64 & 0.505799 & 0.234794\\ \bottomrule
+\end{tabular}
+\end{table}
+
+\Cref{tab:windows} reproduces the finite example. The independent code also checks the lattice relations: $\dim(\Win_{12}\cap\Win_{23})=4=\dim\Win_2$ and $\Win_{12}\vee\Win_{23}=\Win_{123}$ (dimension 64). Disjoint windows commute to $1.5\times10^{-16}$, and history consistency between $T=3$ and $T=5$ holds to $2.8\times10^{-16}$.
+
+\paragraph{Transmission and a controlled reduced limit.} With vacuum probes and an excited memory, the one-excitation amplitudes are $a_S(T)=\cos^T\theta$ and $a_j(T)=-i\sin\theta\cos^{j-1}\theta$ \status{proved by induction; reproduced to $10^{-16}$}. The reduced memory channel is amplitude damping with survival probability $\cos^{2T}\theta$. With $\theta=\sqrt{\gamma h}$ and $T=\lfloor t/h\rfloor$, $\cos^{2T}\sqrt{\gamma h}\to e^{-\gamma t}$. At $\gamma=0.7$ and $t=1$ the errors for $T=20,40,80,160$ are $2.04264\times10^{-3}$, $1.01757\times10^{-3}$, $5.07857\times10^{-4}$ and $2.53697\times10^{-4}$, the expected first-order rate. This is a controlled open-system limit~\cite{attal2006}. Its clock and probe stream are supplied; it is not a relativistic continuum.
+
+\subsection{Channel-level windows and dilation independence}
+
+\begin{proposition}[Channel windows are dilation-independent operator systems]\label{prop:opsys}\status{proved; reproduced}
+Let $\Phi:\B(\HH_S)\to\B(\HH_R)$ be the Schr\"odinger-picture channel from a system input to a retained register $R$, with all other inputs fixed. Its accessible set on the system side is $\mathcal O(\Phi)=\Phi^*(\B(\HH_R))$, an operator system.
+\begin{enumerate}[label=(\alph*),leftmargin=*]
+\item If $\Phi'=\Ad J\circ\Phi$ for an isometry $J:\HH_R\to\HH_{R'}$ (an isometric re-encoding of the register, for example by appending an ancilla and rotating jointly), then $\mathcal O(\Phi')=\mathcal O(\Phi)$.
+\item Let $V_1:\HH_S\to\HH_{S'}\otimes\HH_{E_1}$ and $V_2:\HH_S\to\HH_{S'}\otimes\HH_{E_2}$ be two Stinespring isometries of the same channel. Then the environment-accessible operator systems coincide: $V_1^*(1\otimes\B(\HH_{E_1}))V_1=V_2^*(1\otimes\B(\HH_{E_2}))V_2$.
+\item $\mathcal O(\Phi)$ need not be an algebra.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) $\Phi'^*(b')=\Phi^*(J^*b'J)$, and $J^*\B(\HH_{R'})J=\B(\HH_R)$ because $b=J^*(JbJ^*)J$.
+
+(b) By uniqueness of the Stinespring dilation, there is a partial isometry $W:\HH_{E_1}\to\HH_{E_2}$ with $V_2=(1\otimes W)V_1$, and $(1\otimes P)V_1=V_1$ for $P=W^*W$~\cite{paulsen2002,watrous2018}. Then $V_2^*(1\otimes b)V_2=V_1^*(1\otimes W^*bW)V_1$. Here $W^*\B(\HH_{E_2})W=P\B(\HH_{E_1})P$, and $V_1^*(1\otimes PcP)V_1=V_1^*(1\otimes c)V_1$ for every $c$.
+
+(c) Take a two-qubit memory, one probe prepared in $\ket0$, and a Haar-random coupling on all three qubits (seed fixed). The accessible set has dimension $4$ and generates the full algebra $M_4$, of dimension $16$. An enlarged dilation (an appended ancilla rotated jointly with the probe) gives the same operator system, with projector difference $1.2\times10^{-15}$. \status{reproduced}
+\end{proof}
+
+\Cref{prop:opsys} makes the role of \cref{ax:Q5} precise. Algebraic windows require full coherent access to retained registers. Fixing the probes' inputs and asking what is learnable about the system yields a dilation-invariant operator system, which in general is not an algebra.
+
+\subsection{Operational influence}\label{sec:influence}
+
+Let $W:\bigotimes_k\HH_k\to\bigotimes_l\KK_l$ be unitary, with input ports $\HH_k$ and output ports $\KK_l$. For an output observable $O$ on port $j$ write $M_O=W^*(O\otimes1)W$.
+
+\begin{definition}[Operational influence]\label{def:influence}
+Input port $i$ \emph{influences} output port $j$, written $i\rightsquigarrow j$, if there exist:
+\begin{itemize}[leftmargin=*]
+\item a finite ancilla $\HH_{\rm anc}$;
+\item a background state $\rho$ on $\bigotimes_k\HH_k\otimes\HH_{\rm anc}$, arbitrary and possibly entangled;
+\item an intervention channel $\Phi$ on $\B(\HH_i\otimes\HH_{\rm anc})$;
+\end{itemize}
+such that the output marginal on $\KK_j$ differs with and without $\Phi$. The \emph{influence strength} is
+\[
+S_{j\leftarrow i}=\sup_{\rho,\Phi,\norm{O}\le1}\big|\Tr[(\Phi\otimes\id)(\rho)\,M_O]-\Tr[\rho\,M_O]\big|,
+\]
+where $\Phi$ acts on port $i$ and the ancilla and the identity acts on the remaining inputs. Direct influence refers to a single process (gate); mediated influence refers to a composite.
+\end{definition}
+
+\begin{theorem}[Influence equals non-commutation]\label{thm:influence}\status{proved; cf.~\cite{beckman2001,schumacher2005,lorenz2021}}
+$i\not\rightsquigarrow j$ if and only if $W^*(\B(\KK_j)\otimes1)W\subseteq\B(\HH_i)'$, that is, the output window of port $j$ commutes with the input algebra of port $i$. Moreover, when $i\rightsquigarrow j$, product pure backgrounds and unitary interventions without ancilla already suffice to detect it.
+\end{theorem}
+\begin{proof}
+($\Leftarrow$) If $M_O=1_i\otimes m$, then $(\Phi^*\otimes\id)(M_O\otimes1_{\rm anc})=M_O\otimes1_{\rm anc}$, because $\Phi^*$ is unital and acts only on $\B(\HH_i\otimes\HH_{\rm anc})$.
+
+($\Rightarrow$) Suppose some Hermitian $O$ has $M_O\notin\B(\HH_i)'$. Then some unitary $u$ on $\HH_i$ satisfies $\Delta:=u^*M_Ou-M_O\neq0$, because the unitaries span $\B(\HH_i)$. $\Delta$ is Hermitian, and product states span the state space, so some product pure state $\rho$ has $\Tr\rho\Delta\ne0$. The intervention $\Phi=\Ad u$ then changes $\langle O\rangle$.
+\end{proof}
+
+\begin{proposition}[A maximally mixed background is not a valid test]\label{prop:cnot}\status{proved; reproduced}
+For $\mathrm{CNOT}$ with control $0$ and target $1$:
+\begin{itemize}[leftmargin=*]
+\item $W^*Z_1W=Z_0Z_1$ and $W^*X_0W=X_0X_1$, so $0\rightsquigarrow1$ and $1\rightsquigarrow0$;
+\item if every input other than the intervened one is maximally mixed, the output marginal of the other port does not depend on the intervention, in either direction;
+\item random pure product backgrounds expose influence with trace-distance changes up to $0.85$ in $200$ trials, while the exact supremum is $1$.
+\end{itemize}
+In general, a fixed background $\sigma$ tests only whether $\Tr_{\neg i}[(1_i\otimes\sigma)M_O]\propto1_i$. That condition is strictly weaker than $M_O\in\B(\HH_i)'$.
+\end{proposition}
+
+For quantitative work we use two measures. For qubit ports, define the worst-case Pauli commutator $\kappa_{j\leftarrow i}=\max_{P\in\{X,Y,Z\}_j,Q\in\{X,Y,Z\}_i}\norm{[W^*PW,Q]}$ and the averaged measure
+\begin{equation}\label{eq:chi}
+\chi_{j\leftarrow i}=\frac{1}{24d}\sum_{P,Q}\norm{[W^*PW,Q]}_F^2=1-\frac{1}{6d}\sum_{P}\norm{\Tr_i(W^*P_jW)}_F^2\in[0,1],
+\end{equation}
+where $d$ is the total input dimension.
+
+\begin{proposition}[Quantitative influence]\label{prop:quant-influence}\status{proved}
+For qubit ports,
+\[
+\kappa_{j\leftarrow i}\;\le\;S_{j\leftarrow i}\;\le\;\tfrac92\,\kappa_{j\leftarrow i},\qquad
+\frac{\kappa_{j\leftarrow i}^2}{24d}\;\le\;\chi_{j\leftarrow i}\;\le\;\frac38\,\kappa_{j\leftarrow i}^2 .
+\]
+In particular $\chi_{j\leftarrow i}=0$ if and only if $i\not\rightsquigarrow j$. The comparison between $\chi$ and the operational strength $S$ depends on the dimension.
+\end{proposition}
+\begin{proof}
+\emph{Upper bound.} Let $M=M_O$ and put $M_0=\tfrac14\sum_{Q\in\{1,X,Y,Z\}}QMQ=\tfrac12 1_i\otimes\Tr_iM$. Then $\Phi^*(M_0)=M_0$, and $M-M_0=\tfrac14\sum_{Q\in\{X,Y,Z\}}Q[Q,M]$. Write $O=o_01+\sum_Po_PP$ with $|o_P|\le\norm O\le1$. Then $\norm{[Q,M]}\le\sum_P|o_P|\,\norm{[Q,W^*PW]}\le3\kappa$, so $\norm{M-M_0}\le\tfrac94\kappa$. Since $\Phi^*$ is unital and contractive, $|\Tr[\rho(\Phi^*(M)-M)]|\le\norm{\Phi^*(M-M_0)-(M-M_0)}\le\tfrac92\kappa$.
+
+\emph{Lower bound.} Choose $P,Q$ attaining $\kappa$, set $O=P$ and $\Phi=\Ad Q$, and let $\rho$ be an eigenvector of the Hermitian operator $QM_PQ-M_P=Q[M_P,Q]$ for an eigenvalue of modulus $\kappa$.
+
+\emph{Bounds on $\chi$.} The second expression in~\eqref{eq:chi} uses $\sum_{Q\in\{X,Y,Z\}}QMQ=2\cdot1_i\otimes\Tr_iM-M$ and $M_P^2=1$. The bounds follow from $\norm A^2\le\norm A_F^2\le d\norm A^2$.
+\end{proof}
+
+\paragraph{Order properties.} One-step influence is in general neither reflexive, symmetric nor transitive. For the cyclic shift of three qubits, $0\rightsquigarrow1$ and $1\rightsquigarrow2$, but $0\not\rightsquigarrow2$, $1\not\rightsquigarrow0$ and $0\not\rightsquigarrow0$. It can be symmetric in special cases: CNOT has $0\rightsquigarrow1$ and $1\rightsquigarrow0$, the latter by phase kickback. A causal \emph{order} therefore needs two additional ingredients: indexing by process steps, and closure under composition (\cref{sec:causal}).
+
+\paragraph{Direct and mediated influence.} In a network, the influence of the composite is contained in the transitive closure of the direct influences of its gates. This follows from \cref{thm:influence}: Heisenberg images of port algebras spread only through gates. The containment can be strict: a circuit followed by its inverse has no influence at all. The influence relation is therefore a property of the composite process together with the interfaces, not of a chosen circuit decomposition.
