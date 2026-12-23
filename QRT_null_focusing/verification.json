@@ -1,0 +1,84 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.4.2",
+  "scipy": "1.17.1",
+  "threadpoolctl": "3.6.0",
+  "absolute_tolerance": 3e-06,
+  "relative_tolerance": 2e-07,
+  "experiments": [
+    {
+      "script": "optical/run_optics.py",
+      "archive": "optical/optics_data.json",
+      "floating_values": 2243,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "optical/native_kick.py",
+      "archive": "optical/native_kick_data.json",
+      "floating_values": 255,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "optical/native_beams.py",
+      "archive": "optical/native_beam_data.json",
+      "floating_values": 272,
+      "max_fraction_of_tolerance": 2.96059473233375e-10,
+      "least_reproducible_value": "root[7].observations[2].max_norm_error"
+    },
+    {
+      "script": "optical/diamond_trace.py",
+      "archive": "optical/diamond_trace_data.json",
+      "floating_values": 432,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "optical/tilted_diamonds.py",
+      "archive": "optical/tilted_data.json",
+      "floating_values": 405,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "diamond/diamond.py",
+      "archive": "diamond/diamond.json",
+      "floating_values": 1409,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "diamond/tilt.py",
+      "archive": "diamond/tilt.json",
+      "floating_values": 81,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "diamond/exchange.py",
+      "archive": "diamond/exchange.json",
+      "floating_values": 18,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "scattering/scatter.py",
+      "archive": "scattering/results.json",
+      "floating_values": 591,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "projective/test_orbit.py",
+      "archive": "projective/orbit.json",
+      "floating_values": 1006,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "order/collective.py",
+      "archive": "order/order.json",
+      "floating_values": 283,
+      "max_fraction_of_tolerance": 0.0
+    },
+    {
+      "script": "tilted_order/receiver.py",
+      "archive": "tilted_order/results.json",
+      "floating_values": 667,
+      "max_fraction_of_tolerance": 0.0
+    }
+  ],
+  "scientific_checks": "passed"
+}

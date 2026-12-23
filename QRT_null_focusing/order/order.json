@@ -1,0 +1,460 @@
+{
+  "parameters": {
+    "gamma": 0.6,
+    "density": 256.0,
+    "spin_contact": 0.015625,
+    "density_contact": 0.00390625,
+    "hbar": 1,
+    "mass": 1
+  },
+  "shear": [
+    {
+      "p": 0.64,
+      "omega": 0.7707099635177138,
+      "other_frequencies": [
+        1.2962804634800293,
+        1.4892022611232238
+      ],
+      "acoustic_omega": 0.7297122720634482,
+      "torque": 0.1947451832587377,
+      "acoustic_torque": 0.16839513970694958,
+      "proper_shear_per_material_quasiparticle_density": 0.44905370588519894,
+      "metric_shear_slope": -0.3575435740878555,
+      "ricci_over_shear": 0.0003830782082900791
+    },
+    {
+      "p": 0.32,
+      "omega": 0.37012274460604566,
+      "other_frequencies": [
+        0.6420447336440038,
+        0.733444940213843
+      ],
+      "acoustic_omega": 0.3648561360317241,
+      "torque": 0.08767884020641215,
+      "acoustic_torque": 0.08419756985347479,
+      "proper_shear_per_material_quasiparticle_density": 0.22452685294259947,
+      "metric_shear_slope": -0.3710945566293231,
+      "ricci_over_shear": 0.00035801491645694823
+    },
+    {
+      "p": 0.16,
+      "omega": 0.1830910810425964,
+      "other_frequencies": [
+        0.32025589768183804,
+        0.3653230439524089
+      ],
+      "acoustic_omega": 0.18242806801586206,
+      "torque": 0.04254019051248836,
+      "acoustic_torque": 0.042098784926737395,
+      "proper_shear_per_material_quasiparticle_density": 0.11226342647129973,
+      "metric_shear_slope": -0.3740627375543686,
+      "ricci_over_shear": 0.00035018344855228424
+    },
+    {
+      "p": 0.08,
+      "omega": 0.09129705922276975,
+      "other_frequencies": [
+        0.1600319968006398,
+        0.18248644162587951
+      ],
+      "acoustic_omega": 0.09121403400793103,
+      "torque": 0.021104766276432152,
+      "acoustic_torque": 0.021049392463368698,
+      "proper_shear_per_material_quasiparticle_density": 0.05613171323564987,
+      "metric_shear_slope": -0.37476832032852214,
+      "ricci_over_shear": 0.0003481169354983966
+    },
+    {
+      "p": 0.04,
+      "omega": 0.04561739981601071,
+      "other_frequencies": [
+        0.08000399990000498,
+        0.09122133102529371
+      ],
+      "acoustic_omega": 0.045607017003965515,
+      "torque": 0.010531624036660275,
+      "acoustic_torque": 0.010524696231684349,
+      "proper_shear_per_material_quasiparticle_density": 0.028065856617824934,
+      "metric_shear_slope": -0.3749422428793896,
+      "ricci_over_shear": 0.00034759334125895354
+    },
+    {
+      "p": 0.02,
+      "omega": 0.022804806499324835,
+      "other_frequencies": [
+        0.04000049999687504,
+        0.04560792914101322
+      ],
+      "acoustic_omega": 0.022803508501982758,
+      "torque": 0.005263214061575899,
+      "acoustic_torque": 0.005262348115842174,
+      "proper_shear_per_material_quasiparticle_density": 0.014032928308912467,
+      "metric_shear_slope": -0.3749855549897856,
+      "ricci_over_shear": 0.00034746198461348284
+    }
+  ],
+  "static": [
+    {
+      "length": 48,
+      "q": 0.1308996938995747,
+      "texture_static_eigenvalue": 4.380230976609069,
+      "shear_angle_per_occupation": -0.011737969200279669,
+      "ir_residue": 0.0037605565040367173,
+      "analytic_limit": 0.00390625,
+      "independent_uniform_torque": 0.05348328928740653,
+      "interference_torque": 0.051415016293548776,
+      "stationary_beam_frequency": 0.23870115491607397,
+      "scalar_compressibility_inverse": 0.003922959255129276,
+      "scalar_density_ir_factor": 4.367807246684672
+    },
+    {
+      "length": 96,
+      "q": 0.06544984694978735,
+      "texture_static_eigenvalue": 1.0962313018350043,
+      "shear_angle_per_occupation": -0.04829450866349111,
+      "ir_residue": 0.0038680930569195467,
+      "analytic_limit": 0.00390625,
+      "independent_uniform_torque": 0.05348328928740653,
+      "interference_torque": 0.05294195210365839,
+      "stationary_beam_frequency": 0.23170509584185126,
+      "scalar_compressibility_inverse": 0.003910431790549602,
+      "scalar_density_ir_factor": 1.0954499899737484
+    },
+    {
+      "length": 192,
+      "q": 0.032724923474893676,
+      "texture_static_eigenvalue": 0.27413121210079,
+      "shear_angle_per_occupation": -0.19460146529884068,
+      "ir_residue": 0.003896595066500061,
+      "analytic_limit": 0.00390625,
+      "independent_uniform_torque": 0.05348328928740653,
+      "interference_torque": 0.053346335558968935,
+      "stationary_beam_frequency": 0.2299246775349702,
+      "scalar_compressibility_inverse": 0.003907295727585224,
+      "scalar_density_ir_factor": 0.27408230425893426
+    },
+    {
+      "length": 384,
+      "q": 0.016362461737446838,
+      "texture_static_eigenvalue": 0.06853739030436716,
+      "shear_angle_per_occupation": -0.7798509487033766,
+      "ir_residue": 0.003903828980239791,
+      "analytic_limit": 0.00390625,
+      "independent_uniform_torque": 0.05348328928740653,
+      "interference_torque": 0.05344894885051739,
+      "stationary_beam_frequency": 0.22947753176796004,
+      "scalar_compressibility_inverse": 0.003906511449395387,
+      "scalar_density_ir_factor": 0.06853433237751
+    },
+    {
+      "length": 768,
+      "q": 0.008181230868723419,
+      "texture_static_eigenvalue": 0.017134634290635026,
+      "shear_angle_per_occupation": -3.120854395043692,
+      "ir_residue": 0.003905644357661194,
+      "analytic_limit": 0.00390625,
+      "independent_uniform_torque": 0.05348328928740653,
+      "interference_torque": 0.05347469873377077,
+      "stationary_beam_frequency": 0.22936561646538056,
+      "scalar_compressibility_inverse": 0.003906315363442576,
+      "scalar_density_ir_factor": 0.017134443151657457
+    }
+  ],
+  "gaussian_flat": [
+    {
+      "size": 8,
+      "pin": 0.001,
+      "depletion_fraction": 0.001555315142558729,
+      "orientations": {
+        "x": {
+          "slab_entropy_nats": 7.955858027262362,
+          "two_geometric_face_area": 101.19288512538813,
+          "pure_conditional_entropy_per_area": -0.0786207253346345
+        },
+        "z": {
+          "slab_entropy_nats": 7.764388852974937,
+          "two_geometric_face_area": 128.0,
+          "pure_conditional_entropy_per_area": -0.0606592879138667
+        }
+      }
+    },
+    {
+      "size": 12,
+      "pin": 0.001,
+      "depletion_fraction": 0.0012901187259387857,
+      "orientations": {
+        "x": {
+          "slab_entropy_nats": 14.292209198929344,
+          "two_geometric_face_area": 227.68399153212331,
+          "pure_conditional_entropy_per_area": -0.06277213036698233
+        },
+        "z": {
+          "slab_entropy_nats": 13.853959641724508,
+          "two_geometric_face_area": 288.0,
+          "pure_conditional_entropy_per_area": -0.04810402653376565
+        }
+      }
+    },
+    {
+      "size": 16,
+      "pin": 0.001,
+      "depletion_fraction": 0.0012292304466439224,
+      "orientations": {
+        "x": {
+          "slab_entropy_nats": 23.56251901200771,
+          "two_geometric_face_area": 404.7715405015525,
+          "pure_conditional_entropy_per_area": -0.05821189647575367
+        },
+        "z": {
+          "slab_entropy_nats": 22.779367874475575,
+          "two_geometric_face_area": 512.0,
+          "pure_conditional_entropy_per_area": -0.04449095287983511
+        }
+      }
+    },
+    {
+      "size": 16,
+      "pin": 0.0001,
+      "depletion_fraction": 0.001345447080923419,
+      "orientations": {
+        "x": {
+          "slab_entropy_nats": 25.262307751166762,
+          "two_geometric_face_area": 404.7715405015525,
+          "pure_conditional_entropy_per_area": -0.06241127456704152
+        },
+        "z": {
+          "slab_entropy_nats": 24.478313500746733,
+          "two_geometric_face_area": 512.0,
+          "pure_conditional_entropy_per_area": -0.04780920605614596
+        }
+      }
+    },
+    {
+      "size": 24,
+      "pin": 0.0001,
+      "depletion_fraction": 0.0012355741553962876,
+      "orientations": {
+        "x": {
+          "slab_entropy_nats": 52.381146688054024,
+          "two_geometric_face_area": 910.7359661284933,
+          "pure_conditional_entropy_per_area": -0.05751518402279032
+        },
+        "z": {
+          "slab_entropy_nats": 50.6116330326574,
+          "two_geometric_face_area": 1152.0,
+          "pure_conditional_entropy_per_area": -0.04393370922973733
+        }
+      }
+    }
+  ],
+  "cubic_one_loop": [
+    {
+      "size": 12,
+      "one_loop_tilt_stiffness": -0.003277999867101755,
+      "diagonal_minus_axial": -0.00041019543995712837
+    },
+    {
+      "size": 20,
+      "one_loop_tilt_stiffness": -0.0032379264780502126,
+      "diagonal_minus_axial": -0.000405361813220928
+    },
+    {
+      "size": 32,
+      "one_loop_tilt_stiffness": -0.0032329745192072323,
+      "diagonal_minus_axial": -0.0004047754244069779
+    },
+    {
+      "size": 48,
+      "one_loop_tilt_stiffness": -0.0032322632126380313,
+      "diagonal_minus_axial": -0.000404691787991851
+    }
+  ],
+  "fixed_volume": [
+    {
+      "radius": 12.0,
+      "center_y": 0.0,
+      "speed": 0.0,
+      "diagonal_sign": 1,
+      "raw_area": -6.569307170998812e-15,
+      "volume_adjustment": -0.0,
+      "fixed_volume_area": -6.569307170998812e-15,
+      "integrated_stress_uu": 0.0,
+      "predicted_area": -0.0
+    },
+    {
+      "radius": 12.0,
+      "center_y": 0.0,
+      "speed": 0.25,
+      "diagonal_sign": 1,
+      "raw_area": 16.66831778462123,
+      "volume_adjustment": -17.06408929466203,
+      "fixed_volume_area": -0.3957715100407988,
+      "integrated_stress_uu": 1139.17897817484,
+      "predicted_area": -0.3957715100407915
+    },
+    {
+      "radius": 12.0,
+      "center_y": 0.0,
+      "speed": 0.25,
+      "diagonal_sign": -1,
+      "raw_area": -16.668317784621237,
+      "volume_adjustment": 17.06408929466203,
+      "fixed_volume_area": 0.3957715100407917,
+      "integrated_stress_uu": -1139.17897817484,
+      "predicted_area": 0.3957715100407915
+    },
+    {
+      "radius": 12.0,
+      "center_y": 16.0,
+      "speed": 0.0,
+      "diagonal_sign": 1,
+      "raw_area": -5.025631552758739e-15,
+      "volume_adjustment": -0.0,
+      "fixed_volume_area": -5.025631552758739e-15,
+      "integrated_stress_uu": 0.0,
+      "predicted_area": -0.0
+    },
+    {
+      "radius": 12.0,
+      "center_y": 16.0,
+      "speed": 0.25,
+      "diagonal_sign": 1,
+      "raw_area": 13.369586986111997,
+      "volume_adjustment": -13.687033635407182,
+      "fixed_volume_area": -0.31744664929518507,
+      "integrated_stress_uu": 913.7306258650023,
+      "predicted_area": -0.3174466492951795
+    },
+    {
+      "radius": 12.0,
+      "center_y": 16.0,
+      "speed": 0.25,
+      "diagonal_sign": -1,
+      "raw_area": -13.369586986112006,
+      "volume_adjustment": 13.687033635407182,
+      "fixed_volume_area": 0.3174466492951762,
+      "integrated_stress_uu": -913.7306258650023,
+      "predicted_area": 0.3174466492951795
+    },
+    {
+      "radius": 24.0,
+      "center_y": 0.0,
+      "speed": 0.0,
+      "diagonal_sign": 1,
+      "raw_area": -2.1811989470458745e-14,
+      "volume_adjustment": -0.0,
+      "fixed_volume_area": -2.1811989470458745e-14,
+      "integrated_stress_uu": 0.0,
+      "predicted_area": -0.0
+    },
+    {
+      "radius": 24.0,
+      "center_y": 0.0,
+      "speed": 0.25,
+      "diagonal_sign": 1,
+      "raw_area": 57.59873844430429,
+      "volume_adjustment": -63.623271346107,
+      "fixed_volume_area": -6.024532901802715,
+      "integrated_stress_uu": 17340.867295750835,
+      "predicted_area": -6.024532901802683
+    },
+    {
+      "radius": 24.0,
+      "center_y": 0.0,
+      "speed": 0.25,
+      "diagonal_sign": -1,
+      "raw_area": -57.59873844430432,
+      "volume_adjustment": 63.623271346107,
+      "fixed_volume_area": 6.0245329018026865,
+      "integrated_stress_uu": -17340.867295750835,
+      "predicted_area": 6.024532901802683
+    }
+  ],
+  "retarded": [
+    {
+      "length": 96,
+      "duration_over_length": 0.0625,
+      "angle": -0.014143935416716734,
+      "fraction_of_static": 0.29286839866764536,
+      "acoustic_prediction": 0.2928932188134524
+    },
+    {
+      "length": 96,
+      "duration_over_length": 0.125,
+      "angle": -0.048291118234162086,
+      "fraction_of_static": 0.9999297967942797,
+      "acoustic_prediction": 0.9999999999999999
+    },
+    {
+      "length": 96,
+      "duration_over_length": 0.25,
+      "angle": -0.09658901685093985,
+      "fraction_of_static": 1.999999990143019,
+      "acoustic_prediction": 2.0
+    },
+    {
+      "length": 192,
+      "duration_over_length": 0.0625,
+      "angle": -0.0569962434718571,
+      "fraction_of_static": 0.29288702109371106,
+      "acoustic_prediction": 0.2928932188134524
+    },
+    {
+      "length": 192,
+      "duration_over_length": 0.125,
+      "angle": -0.19459805395942023,
+      "fraction_of_static": 0.9999824701245487,
+      "acoustic_prediction": 0.9999999999999999
+    },
+    {
+      "length": 192,
+      "duration_over_length": 0.25,
+      "angle": -0.38920293047813825,
+      "fraction_of_static": 1.999999999385406,
+      "acoustic_prediction": 2.0
+    },
+    {
+      "length": 384,
+      "duration_over_length": 0.0625,
+      "angle": -0.22841184659281968,
+      "fraction_of_static": 0.29289166984098286,
+      "acoustic_prediction": 0.2928932188134524
+    },
+    {
+      "length": 384,
+      "duration_over_length": 0.125,
+      "angle": -0.7798475320512118,
+      "fraction_of_static": 0.9999956188394525,
+      "acoustic_prediction": 0.9999999999999999
+    },
+    {
+      "length": 384,
+      "duration_over_length": 0.25,
+      "angle": -1.5597018973769037,
+      "fraction_of_static": 1.9999999999616096,
+      "acoustic_prediction": 2.0
+    },
+    {
+      "length": 768,
+      "duration_over_length": 0.0625,
+      "angle": -0.9140758807787392,
+      "fraction_of_static": 0.2928928315989293,
+      "acoustic_prediction": 0.2928932188134524
+    },
+    {
+      "length": 768,
+      "duration_over_length": 0.125,
+      "angle": -3.1208509770798156,
+      "fraction_of_static": 0.9999989047916394,
+      "acoustic_prediction": 0.9999999999999999
+    },
+    {
+      "length": 768,
+      "duration_over_length": 0.25,
+      "angle": -6.24170879012379,
+      "fraction_of_static": 1.9999999999975995,
+      "acoustic_prediction": 2.0
+    }
+  ],
+  "ricci_over_shear_continuum": 0.0003474181999696705
+}

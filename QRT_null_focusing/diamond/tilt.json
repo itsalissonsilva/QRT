@@ -1,0 +1,161 @@
+{
+  "tilted": [
+    {
+      "length": 128,
+      "beta": 0,
+      "chirality": 1,
+      "coordinate_halfwidth": 16,
+      "chiral_halfwidth": 16,
+      "gram_min": 0.9999999999999928,
+      "gram_max": 1.0000000000000073,
+      "delta_K": 1.3594532234972212,
+      "conformal_charge_prediction": 1.3568948051416976,
+      "abs_contribution_below_1e_15": 1.1268290407262007e-12
+    },
+    {
+      "length": 128,
+      "beta": 0.35,
+      "chirality": 1,
+      "coordinate_halfwidth": 16,
+      "chiral_halfwidth": 10.4,
+      "gram_min": 0.7412315369577245,
+      "gram_max": 1.5303258034211165,
+      "delta_K": 1.0473901439900815,
+      "conformal_charge_prediction": 1.0180386934235812,
+      "abs_contribution_below_1e_15": 2.495301241455564e-13
+    },
+    {
+      "length": 128,
+      "beta": -0.35,
+      "chirality": 1,
+      "coordinate_halfwidth": 16,
+      "chiral_halfwidth": 21.6,
+      "gram_min": 0.7412315369577244,
+      "gram_max": 1.5303258034211165,
+      "delta_K": 1.0083386185003738,
+      "conformal_charge_prediction": 0.9875165965726743,
+      "abs_contribution_below_1e_15": 1.9686785048732372e-12
+    },
+    {
+      "length": 128,
+      "beta": 0.35,
+      "chirality": -1,
+      "coordinate_halfwidth": 16,
+      "chiral_halfwidth": 21.6,
+      "gram_min": 0.7412315369577245,
+      "gram_max": 1.5303258034211165,
+      "delta_K": 1.008338618500373,
+      "conformal_charge_prediction": 0.9875165965726743,
+      "abs_contribution_below_1e_15": 1.969753947987667e-12
+    },
+    {
+      "length": 256,
+      "beta": 0,
+      "chirality": 1,
+      "coordinate_halfwidth": 32,
+      "chiral_halfwidth": 32,
+      "gram_min": 0.9999999999999829,
+      "gram_max": 1.000000000000018,
+      "delta_K": 1.3580442477852892,
+      "conformal_charge_prediction": 1.3574051966652507,
+      "abs_contribution_below_1e_15": 1.1560901163556566e-11
+    },
+    {
+      "length": 256,
+      "beta": 0.35,
+      "chirality": 1,
+      "coordinate_halfwidth": 32,
+      "chiral_halfwidth": 20.8,
+      "gram_min": 0.740865518761127,
+      "gram_max": 1.5362674029229426,
+      "delta_K": 1.032085247911826,
+      "conformal_charge_prediction": 1.018480995154294,
+      "abs_contribution_below_1e_15": 2.4416889845594425e-12
+    },
+    {
+      "length": 256,
+      "beta": -0.35,
+      "chirality": 1,
+      "coordinate_halfwidth": 32,
+      "chiral_halfwidth": 43.2,
+      "gram_min": 0.7408655187611272,
+      "gram_max": 1.5362674029229422,
+      "delta_K": 0.997108458936423,
+      "conformal_charge_prediction": 0.9877573088376601,
+      "abs_contribution_below_1e_15": 2.021220063739669e-11
+    },
+    {
+      "length": 256,
+      "beta": 0.35,
+      "chirality": -1,
+      "coordinate_halfwidth": 32,
+      "chiral_halfwidth": 43.2,
+      "gram_min": 0.740865518761127,
+      "gram_max": 1.5362674029229426,
+      "delta_K": 0.9971084589364211,
+      "conformal_charge_prediction": 0.9877573088376601,
+      "abs_contribution_below_1e_15": 2.021287539433436e-11
+    },
+    {
+      "length": 512,
+      "beta": 0,
+      "chirality": 1,
+      "coordinate_halfwidth": 64,
+      "chiral_halfwidth": 64,
+      "gram_min": 0.9999999999999619,
+      "gram_max": 1.000000000000038,
+      "delta_K": 1.357692548260071,
+      "conformal_charge_prediction": 1.3575328200025802,
+      "abs_contribution_below_1e_15": 3.3778396752303616e-12
+    },
+    {
+      "length": 512,
+      "beta": 0.35,
+      "chirality": 1,
+      "coordinate_halfwidth": 64,
+      "chiral_halfwidth": 41.6,
+      "gram_min": 0.7407722040045372,
+      "gram_max": 1.537892189032746,
+      "delta_K": 1.0251137739544085,
+      "conformal_charge_prediction": 1.0185915964866574,
+      "abs_contribution_below_1e_15": 7.075988144901048e-13
+    },
+    {
+      "length": 512,
+      "beta": -0.35,
+      "chirality": 1,
+      "coordinate_halfwidth": 64,
+      "chiral_halfwidth": 86.4,
+      "gram_min": 0.7407722040045371,
+      "gram_max": 1.5378921890327464,
+      "delta_K": 0.992227945364056,
+      "conformal_charge_prediction": 0.9878174919334618,
+      "abs_contribution_below_1e_15": 5.921180257309296e-12
+    },
+    {
+      "length": 512,
+      "beta": 0.35,
+      "chirality": -1,
+      "coordinate_halfwidth": 64,
+      "chiral_halfwidth": 86.4,
+      "gram_min": 0.7407722040045372,
+      "gram_max": 1.537892189032746,
+      "delta_K": 0.9922279453640627,
+      "conformal_charge_prediction": 0.9878174919334618,
+      "abs_contribution_below_1e_15": 5.920079044377935e-12
+    }
+  ],
+  "transverse_stress": {
+    "axes": [
+      "y",
+      "z",
+      "energy_difference"
+    ],
+    "differences": [
+      3.0000000000000018,
+      -3.0000000000000018,
+      0.0
+    ],
+    "reference_support": "vacuum has zero particles in both compared transverse modes"
+  }
+}

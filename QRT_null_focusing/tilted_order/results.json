@@ -1,0 +1,2822 @@
+[
+  {
+    "n": 12,
+    "radius": 1.45,
+    "v": 0,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.0,
+    "diagnostics": {
+      "darboux_error": 6.8833827526759706e-15,
+      "commutator_min_pair": 0.999999999999995,
+      "commutator_max_pair": 1.0000000000000067,
+      "min_symplectic_eigenvalue": 0.5000013014046804,
+      "max_symplectic_eigenvalue": 0.6086493389863395,
+      "largest_modular_frequency": 13.552067654932374,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 8.881784197001252e-16
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.04470605646994213,
+        "reversed_per_energy": 0.044706056469942176,
+        "standing_per_unit_material_energy_density": 77.25206558006003,
+        "thermal_entropy_derivative_per_energy": 0.044706056472746704,
+        "first_law_error_per_energy": 2.8045551991873197e-12,
+        "covariance_contraction_error": 0.0
+      },
+      {
+        "sign": -1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          -0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.044706056469941656,
+        "reversed_per_energy": 0.04470605646994158,
+        "standing_per_unit_material_energy_density": 77.25206558005912,
+        "thermal_entropy_derivative_per_energy": 0.04470605623920729,
+        "first_law_error_per_energy": 2.3073433441656022e-10,
+        "covariance_contraction_error": 0.0
+      }
+    ],
+    "standing_shear_ratio": 1.0000000000000118,
+    "continuum_single_cone_ideal_ratio": 1.0,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.8212821055841667,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.6967060521385026,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 3,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.17765768436627577,
+        "displaced_phase_average_error": 5.551115123125783e-17
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 12,
+    "radius": 1.45,
+    "v": 0.12,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.15193485306737936,
+    "diagnostics": {
+      "darboux_error": 3.4416913763379853e-15,
+      "commutator_min_pair": 0.8938605075539923,
+      "commutator_max_pair": 1.1248618352090147,
+      "min_symplectic_eigenvalue": 0.5000018057734479,
+      "max_symplectic_eigenvalue": 0.6067195358764953,
+      "largest_modular_frequency": 13.224523360722165,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.04010188546061534
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.04004597792497366,
+        "reversed_per_energy": 0.049853461421684696,
+        "standing_per_unit_material_energy_density": 77.67311559551281,
+        "thermal_entropy_derivative_per_energy": 0.044949719635568534,
+        "first_law_error_per_energy": 3.7760641835582476e-11,
+        "covariance_contraction_error": 0.0
+      },
+      {
+        "sign": -1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          -0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.04470731979966257,
+        "reversed_per_energy": 0.04507808453493568,
+        "standing_per_unit_material_energy_density": 77.57458934509289,
+        "thermal_entropy_derivative_per_energy": 0.04489270205524853,
+        "first_law_error_per_energy": 1.1205059796681738e-10,
+        "covariance_contraction_error": 6.938893903907228e-18
+      }
+    ],
+    "standing_shear_ratio": 1.001270084073299,
+    "continuum_single_cone_ideal_ratio": 1.0140086001423732,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.73470926185583,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.6254283512331804,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      },
+      {
+        "y_offset": 3,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.16292094534776871,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 12,
+    "radius": 1.45,
+    "v": 0.24,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 3.552713678800501e-15,
+      "commutator_min_pair": 0.7983007979767788,
+      "commutator_max_pair": 1.2901960172604154,
+      "min_symplectic_eigenvalue": 0.5000032671092215,
+      "max_symplectic_eigenvalue": 0.6009215797933513,
+      "largest_modular_frequency": 12.631608261268806,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08492378128780097
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.03580716062593528,
+        "reversed_per_energy": 0.05562050414191152,
+        "standing_per_unit_material_energy_density": 78.99350235941964,
+        "thermal_entropy_derivative_per_energy": 0.045713832079958466,
+        "first_law_error_per_energy": 3.039649365543795e-10,
+        "covariance_contraction_error": 0.0
+      },
+      {
+        "sign": -1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          -0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.04499490921947781,
+        "reversed_per_energy": 0.04575712224600712,
+        "standing_per_unit_material_energy_density": 78.40975518617898,
+        "thermal_entropy_derivative_per_energy": 0.045376015748542935,
+        "first_law_error_per_energy": 1.58004651029664e-11,
+        "covariance_contraction_error": 6.938893903907228e-18
+      }
+    ],
+    "standing_shear_ratio": 1.0074448284126711,
+    "continuum_single_cone_ideal_ratio": 1.056001756983744,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.658380509131568,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.5622385992588406,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.14917590388135626,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 12,
+    "radius": 1.45,
+    "v": -0.24,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 8.881784197001252e-15,
+      "commutator_min_pair": 0.7983007979767738,
+      "commutator_max_pair": 1.290196017260416,
+      "min_symplectic_eigenvalue": 0.5000032671092208,
+      "max_symplectic_eigenvalue": 0.600921579793352,
+      "largest_modular_frequency": 12.631608261455707,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08492378128780101
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.05562050414191421,
+        "reversed_per_energy": 0.03580716062593734,
+        "standing_per_unit_material_energy_density": 78.99350235942374,
+        "thermal_entropy_derivative_per_energy": 0.0457138320305559,
+        "first_law_error_per_energy": 3.533698750279868e-10,
+        "covariance_contraction_error": 6.938893903907228e-18
+      },
+      {
+        "sign": -1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          -0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.0457571222460095,
+        "reversed_per_energy": 0.044994909219480975,
+        "standing_per_unit_material_energy_density": 78.40975518618377,
+        "thermal_entropy_derivative_per_energy": 0.04537601571061773,
+        "first_law_error_per_energy": 2.21275081591088e-11,
+        "covariance_contraction_error": 6.938893903907228e-18
+      }
+    ],
+    "standing_shear_ratio": 1.007444828412662,
+    "continuum_single_cone_ideal_ratio": 1.056001756983744,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 1.0282947521813475,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.8655804451371725,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      },
+      {
+        "y_offset": 3,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.2098111858257653,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 12,
+    "radius": 1.45,
+    "v": 0.24,
+    "tilt_z": -1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 3.774758283725532e-15,
+      "commutator_min_pair": 0.7983007979767746,
+      "commutator_max_pair": 1.2901960172604146,
+      "min_symplectic_eigenvalue": 0.500003267109221,
+      "max_symplectic_eigenvalue": 0.6009215797933504,
+      "largest_modular_frequency": 12.631608261387743,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08492378128780097
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.0449949092194792,
+        "reversed_per_energy": 0.04575712224600809,
+        "standing_per_unit_material_energy_density": 78.40975518618103,
+        "thermal_entropy_derivative_per_energy": 0.045376015420190506,
+        "first_law_error_per_energy": 3.1255314308920035e-10,
+        "covariance_contraction_error": 2.0816681711721685e-17
+      },
+      {
+        "sign": -1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          -0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.03580716062593671,
+        "reversed_per_energy": 0.05562050414191399,
+        "standing_per_unit_material_energy_density": 78.99350235942299,
+        "thermal_entropy_derivative_per_energy": 0.045713832119879734,
+        "first_law_error_per_energy": 2.640456117641854e-10,
+        "covariance_contraction_error": 6.938893903907228e-18
+      }
+    ],
+    "standing_shear_ratio": 0.9926101874735735,
+    "continuum_single_cone_ideal_ratio": 0.9469681213943225,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.8326896624916033,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.7056255251919237,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 1.107494934122312,
+        "K_per_incident_energy": 0.17844015424940304,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.45,
+    "v": 0,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.0,
+    "diagnostics": {
+      "darboux_error": 7.549516567451064e-15,
+      "commutator_min_pair": 0.9999999999999934,
+      "commutator_max_pair": 1.0000000000000056,
+      "min_symplectic_eigenvalue": 0.5000011060515026,
+      "max_symplectic_eigenvalue": 0.5730951043707275,
+      "largest_modular_frequency": 13.714715195459073,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 3.0878077872387166e-16
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.02901613052763533,
+        "reversed_per_energy": 0.029016130527635412,
+        "standing_per_unit_material_energy_density": 118.85007064119448,
+        "thermal_entropy_derivative_per_energy": 0.029016130666279664,
+        "first_law_error_per_energy": 1.386442939621535e-10,
+        "covariance_contraction_error": 0.0
+      },
+      {
+        "sign": -1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.029016130527635228,
+        "reversed_per_energy": 0.02901613052763525,
+        "standing_per_unit_material_energy_density": 118.85007064119394,
+        "thermal_entropy_derivative_per_energy": 0.02901613071342902,
+        "first_law_error_per_energy": 1.8579377966676525e-10,
+        "covariance_contraction_error": 3.469446951953614e-18
+      }
+    ],
+    "standing_shear_ratio": 1.0000000000000044,
+    "continuum_single_cone_ideal_ratio": 1.0,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.0533583400353785,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.8943403674266883,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.2314234877063924,
+        "displaced_phase_average_error": 5.551115123125783e-17
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.45,
+    "v": 0.12,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.15193485306737936,
+    "diagnostics": {
+      "darboux_error": 5.329070518200751e-15,
+      "commutator_min_pair": 0.8938605075545236,
+      "commutator_max_pair": 1.1248618352069313,
+      "min_symplectic_eigenvalue": 0.5000016154092121,
+      "max_symplectic_eigenvalue": 0.571663705758998,
+      "largest_modular_frequency": 13.33592386669242,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.04010188546061538
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.027064341036377015,
+        "reversed_per_energy": 0.031042997401668795,
+        "standing_per_unit_material_energy_density": 119.00382912111782,
+        "thermal_entropy_derivative_per_energy": 0.02905366902829312,
+        "first_law_error_per_energy": 1.9072978613143832e-10,
+        "covariance_contraction_error": 3.469446951953614e-18
+      },
+      {
+        "sign": -1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.028979552995384704,
+        "reversed_per_energy": 0.029074566817454087,
+        "standing_per_unit_material_energy_density": 118.89483737669384,
+        "thermal_entropy_derivative_per_energy": 0.029027059791215264,
+        "first_law_error_per_energy": 1.152041309571139e-10,
+        "covariance_contraction_error": 6.938893903907228e-18
+      }
+    ],
+    "standing_shear_ratio": 1.000916707123949,
+    "continuum_single_cone_ideal_ratio": 1.0140086001423732,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.9814280662108085,
+        "displaced_phase_average_error": 3.3306690738754696e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.8350386969329544,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.21907171850403587,
+        "displaced_phase_average_error": 5.551115123125783e-17
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.45,
+    "v": 0.24,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 4.440892098500626e-15,
+      "commutator_min_pair": 0.7983007979942677,
+      "commutator_max_pair": 1.2901960169919116,
+      "min_symplectic_eigenvalue": 0.5000031049648666,
+      "max_symplectic_eigenvalue": 0.5674471413378385,
+      "largest_modular_frequency": 12.682511262713962,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08492378128779995
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.025140820678358565,
+        "reversed_per_energy": 0.0331914528712422,
+        "standing_per_unit_material_energy_density": 119.46449622958237,
+        "thermal_entropy_derivative_per_energy": 0.029166136598256037,
+        "first_law_error_per_energy": 1.7654434511515937e-10,
+        "covariance_contraction_error": 3.469446951953614e-18
+      },
+      {
+        "sign": -1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.028914041976153063,
+        "reversed_per_energy": 0.029120710933042745,
+        "standing_per_unit_material_energy_density": 118.85517395803302,
+        "thermal_entropy_derivative_per_energy": 0.02901737635149467,
+        "first_law_error_per_energy": 1.031032342835303e-10,
+        "covariance_contraction_error": 6.938893903907228e-18
+      }
+    ],
+    "standing_shear_ratio": 1.0051265944195622,
+    "continuum_single_cone_ideal_ratio": 1.056001756983744,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.9156251316944091,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.7803540874037309,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.20677542160214313,
+        "displaced_phase_average_error": 2.7755575615628914e-17
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.45,
+    "v": -0.24,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 4.218847493575595e-15,
+      "commutator_min_pair": 0.7983007979942682,
+      "commutator_max_pair": 1.2901960169919187,
+      "min_symplectic_eigenvalue": 0.5000031049648668,
+      "max_symplectic_eigenvalue": 0.5674471413378384,
+      "largest_modular_frequency": 12.682511262642448,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08492378128780012
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.03319145287124182,
+        "reversed_per_energy": 0.025140820678358346,
+        "standing_per_unit_material_energy_density": 119.46449622958113,
+        "thermal_entropy_derivative_per_energy": 0.029166136536520913,
+        "first_law_error_per_energy": 2.3827916723062614e-10,
+        "covariance_contraction_error": 6.938893903907228e-18
+      },
+      {
+        "sign": -1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.029120710933042363,
+        "reversed_per_energy": 0.02891404197615239,
+        "standing_per_unit_material_energy_density": 118.85517395803086,
+        "thermal_entropy_derivative_per_energy": 0.029017376308415766,
+        "first_law_error_per_energy": 1.461816119541215e-10,
+        "covariance_contraction_error": 0.0
+      }
+    ],
+    "standing_shear_ratio": 1.00512659441957,
+    "continuum_single_cone_ideal_ratio": 1.056001756983744,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.2215874210786037,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.0313665028299475,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.2567765107480585,
+        "displaced_phase_average_error": 2.7755575615628914e-17
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.45,
+    "v": 0.24,
+    "tilt_z": -1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 4.6629367034256575e-15,
+      "commutator_min_pair": 0.7983007979942718,
+      "commutator_max_pair": 1.2901960169919129,
+      "min_symplectic_eigenvalue": 0.5000031049648669,
+      "max_symplectic_eigenvalue": 0.5674471413378379,
+      "largest_modular_frequency": 12.68251126262457,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.0849237812878
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.02891404197615231,
+        "reversed_per_energy": 0.029120710933042197,
+        "standing_per_unit_material_energy_density": 118.85517395803035,
+        "thermal_entropy_derivative_per_energy": 0.029017376639478846,
+        "first_law_error_per_energy": 1.848815926741576e-10,
+        "covariance_contraction_error": 0.0
+      },
+      {
+        "sign": -1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.025140820678358218,
+        "reversed_per_energy": 0.03319145287124198,
+        "standing_per_unit_material_energy_density": 119.4644962295812,
+        "thermal_entropy_derivative_per_energy": 0.029166136696285986,
+        "first_law_error_per_energy": 7.851411187864699e-11,
+        "covariance_contraction_error": 3.469446951953614e-18
+      }
+    ],
+    "standing_shear_ratio": 0.9948995535009842,
+    "continuum_single_cone_ideal_ratio": 0.9469681213943225,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.0602553925097535,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.8992835054159171,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.2308374551363988,
+        "displaced_phase_average_error": 5.551115123125783e-17
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.75,
+    "v": 0,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "n_sites": 29,
+    "max_site_time": 0.0,
+    "diagnostics": {
+      "darboux_error": 1.199040866595169e-14,
+      "commutator_min_pair": 0.9999999999999888,
+      "commutator_max_pair": 1.000000000000007,
+      "min_symplectic_eigenvalue": 0.5000008088177501,
+      "max_symplectic_eigenvalue": 0.5834443388085181,
+      "largest_modular_frequency": 14.027693032105244,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 3.0878077872387166e-16
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.042224714429130866,
+        "reversed_per_energy": 0.04222471442913034,
+        "standing_per_unit_material_energy_density": 172.95243030171895,
+        "thermal_entropy_derivative_per_energy": 0.04222471364218173,
+        "first_law_error_per_energy": 7.869488741207853e-10,
+        "covariance_contraction_error": 1.0408340855860843e-17
+      },
+      {
+        "sign": -1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.04222471442913032,
+        "reversed_per_energy": 0.04222471442913072,
+        "standing_per_unit_material_energy_density": 172.9524303017186,
+        "thermal_entropy_derivative_per_energy": 0.04222471403090948,
+        "first_law_error_per_energy": 3.9822103947706466e-10,
+        "covariance_contraction_error": 6.938893903907228e-18
+      }
+    ],
+    "standing_shear_ratio": 1.000000000000002,
+    "continuum_single_cone_ideal_ratio": 1.0,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.40818276742542,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.2063711928164484,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.32719625485109616,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.75,
+    "v": 0.24,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        -1,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "n_sites": 29,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 5.551115123125783e-15,
+      "commutator_min_pair": 0.7917843059668588,
+      "commutator_max_pair": 1.3084219903311307,
+      "min_symplectic_eigenvalue": 0.5000012033453622,
+      "max_symplectic_eigenvalue": 0.5789722813495831,
+      "largest_modular_frequency": 13.630406281356827,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08492378128780004
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.03485299366070991,
+        "reversed_per_energy": 0.04976663077126576,
+        "standing_per_unit_material_energy_density": 173.30099083668617,
+        "thermal_entropy_derivative_per_energy": 0.0423098120248558,
+        "first_law_error_per_energy": 1.9113203381104782e-10,
+        "covariance_contraction_error": 1.3877787807814457e-17
+      },
+      {
+        "sign": -1,
+        "energy": 0.654604961446863,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.04275813192115457,
+        "reversed_per_energy": 0.04120577565271925,
+        "standing_per_unit_material_energy_density": 171.95808271129357,
+        "thermal_entropy_derivative_per_energy": 0.041981953840823004,
+        "first_law_error_per_energy": 5.3886096973432274e-11,
+        "covariance_contraction_error": 0.0
+      }
+    ],
+    "standing_shear_ratio": 1.0078095085977858,
+    "continuum_single_cone_ideal_ratio": 1.056001756983744,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.1723129230955462,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 1.0081483779584695,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.920703011196064,
+        "K_per_incident_energy": 0.2802911193385788,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 16,
+    "radius": 1.45,
+    "v": 0,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.0,
+    "diagnostics": {
+      "darboux_error": 7.105427357601002e-15,
+      "commutator_min_pair": 0.999999999999995,
+      "commutator_max_pair": 1.0000000000000044,
+      "min_symplectic_eigenvalue": 0.5000015120116704,
+      "max_symplectic_eigenvalue": 0.6389125719230659,
+      "largest_modular_frequency": 13.402071073748282,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 2.3245294578089215e-16
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.6529585479862419,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.023485230422996422,
+        "reversed_per_energy": 0.0234852304229965,
+        "standing_per_unit_material_energy_density": 96.1955038125935,
+        "thermal_entropy_derivative_per_energy": 0.023485230432735094,
+        "first_law_error_per_energy": 9.738633510725236e-12,
+        "covariance_contraction_error": 1.734723475976807e-18
+      },
+      {
+        "sign": -1,
+        "energy": 0.6529585479862419,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.023485230422996377,
+        "reversed_per_energy": 0.023485230422996564,
+        "standing_per_unit_material_energy_density": 96.19550381259354,
+        "thermal_entropy_derivative_per_energy": 0.023485230655813975,
+        "first_law_error_per_energy": 2.3281750485826258e-10,
+        "covariance_contraction_error": 3.469446951953614e-18
+      }
+    ],
+    "standing_shear_ratio": 0.9999999999999996,
+    "continuum_single_cone_ideal_ratio": 1.0,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.9192167602542944,
+        "K_per_incident_energy": 0.8614353503232139,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.9192167602542944,
+        "K_per_incident_energy": 0.7370080204578539,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.9192167602542944,
+        "K_per_incident_energy": 0.19968609095815149,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.0001
+  },
+  {
+    "n": 16,
+    "radius": 1.45,
+    "v": 0.24,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 6.661338147750939e-15,
+      "commutator_min_pair": 0.7983004944708495,
+      "commutator_max_pair": 1.2901962388070254,
+      "min_symplectic_eigenvalue": 0.5000034876801337,
+      "max_symplectic_eigenvalue": 0.6294939593937048,
+      "largest_modular_frequency": 12.566277248584418,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08491873087284797
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.6529585479862419,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.019725728367955313,
+        "reversed_per_energy": 0.027779097199737566,
+        "standing_per_unit_material_energy_density": 97.28988276263502,
+        "thermal_entropy_derivative_per_energy": 0.023752412826175996,
+        "first_law_error_per_energy": 4.232955652661019e-11,
+        "covariance_contraction_error": 3.469446951953614e-18
+      },
+      {
+        "sign": -1,
+        "energy": 0.6529585479862419,
+        "k": [
+          0.39269908169872414,
+          0.0,
+          -0.39269908169872414
+        ],
+        "K_per_incident_energy": 0.023464506896916187,
+        "reversed_per_energy": 0.023810386591010948,
+        "standing_per_unit_material_energy_density": 96.81898186327477,
+        "thermal_entropy_derivative_per_energy": 0.023637446699969537,
+        "first_law_error_per_energy": 4.399403064070384e-11,
+        "covariance_contraction_error": 5.204170427930421e-18
+      }
+    ],
+    "standing_shear_ratio": 1.0048637249669206,
+    "continuum_single_cone_ideal_ratio": 1.056001756983744,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.9192167602542944,
+        "K_per_incident_energy": 0.7184216202649027,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.9192167602542944,
+        "K_per_incident_energy": 0.6189103102926404,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.9192167602542944,
+        "K_per_incident_energy": 0.17456191067468202,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.0001
+  },
+  {
+    "n": 24,
+    "radius": 1.45,
+    "v": 0,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.0,
+    "diagnostics": {
+      "darboux_error": 5.10702591327572e-15,
+      "commutator_min_pair": 0.9999999999999974,
+      "commutator_max_pair": 1.0000000000000089,
+      "min_symplectic_eigenvalue": 0.5000008216563419,
+      "max_symplectic_eigenvalue": 0.555419740927016,
+      "largest_modular_frequency": 14.011944426588588,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 3.1086244689504383e-15
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.0066126605173591705,
+        "reversed_per_energy": 0.006612660517359226,
+        "standing_per_unit_material_energy_density": 91.41341899197356,
+        "thermal_entropy_derivative_per_energy": 0.0066126605622787655,
+        "first_law_error_per_energy": 4.4919567197820864e-11,
+        "covariance_contraction_error": 8.673617379884035e-19
+      },
+      {
+        "sign": -1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          -0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.006612660517359193,
+        "reversed_per_energy": 0.0066126605173591774,
+        "standing_per_unit_material_energy_density": 91.41341899197337,
+        "thermal_entropy_derivative_per_energy": 0.006612660533335846,
+        "first_law_error_per_energy": 1.5976660966421363e-11,
+        "covariance_contraction_error": 1.734723475976807e-18
+      }
+    ],
+    "standing_shear_ratio": 1.000000000000002,
+    "continuum_single_cone_ideal_ratio": 1.0,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.7617351584899494,
+        "K_per_incident_energy": 1.3951382549966231,
+        "displaced_phase_average_error": 2.220446049250313e-16
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.7617351584899494,
+        "K_per_incident_energy": 1.1871039851038168,
+        "displaced_phase_average_error": 1.1102230246251565e-16
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.7617351584899494,
+        "K_per_incident_energy": 0.31754710041216344,
+        "displaced_phase_average_error": 2.7755575615628914e-17
+      }
+    ],
+    "pin": 0.001
+  },
+  {
+    "n": 24,
+    "radius": 1.45,
+    "v": 0.24,
+    "tilt_z": 1,
+    "sites": [
+      [
+        -1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "n_sites": 19,
+    "max_site_time": 0.3038697061347587,
+    "diagnostics": {
+      "darboux_error": 3.9968028886505635e-15,
+      "commutator_min_pair": 0.7983007979942693,
+      "commutator_max_pair": 1.2901960169919302,
+      "min_symplectic_eigenvalue": 0.500002850889479,
+      "max_symplectic_eigenvalue": 0.5508913266711056,
+      "largest_modular_frequency": 12.76788236533304,
+      "pure_eigenvalue_clips": 0,
+      "raw_unequal_time_commutator_change": 0.08492378128780029
+    },
+    "plane_occupations": [
+      {
+        "sign": 1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.005496908760158445,
+        "reversed_per_energy": 0.007933826213850262,
+        "standing_per_unit_material_energy_density": 92.83324014034818,
+        "thermal_entropy_derivative_per_energy": 0.006715367577609742,
+        "first_law_error_per_energy": 9.060538864319456e-11,
+        "covariance_contraction_error": 0.0
+      },
+      {
+        "sign": -1,
+        "energy": 0.8899300712859726,
+        "k": [
+          0.5235987755982988,
+          0.0,
+          -0.5235987755982988
+        ],
+        "K_per_incident_energy": 0.0066399178957652055,
+        "reversed_per_energy": 0.006690899371717366,
+        "standing_per_unit_material_energy_density": 92.14260895283954,
+        "thermal_entropy_derivative_per_energy": 0.006665408811506762,
+        "first_law_error_per_energy": 1.7776547595049763e-10,
+        "covariance_contraction_error": 0.0
+      }
+    ],
+    "standing_shear_ratio": 1.0074952423787145,
+    "continuum_single_cone_ideal_ratio": 1.056001756983744,
+    "localized_occupations": [
+      {
+        "y_offset": 0,
+        "energy": 0.7617351584899494,
+        "K_per_incident_energy": 1.287849082285393,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 1,
+        "energy": 0.7617351584899494,
+        "K_per_incident_energy": 1.0979164134173498,
+        "displaced_phase_average_error": 0.0
+      },
+      {
+        "y_offset": 3,
+        "energy": 0.7617351584899494,
+        "K_per_incident_energy": 0.29739239386242444,
+        "displaced_phase_average_error": 0.0
+      }
+    ],
+    "pin": 0.001
+  }
+]

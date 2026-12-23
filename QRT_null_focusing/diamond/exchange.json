@@ -1,0 +1,31 @@
+{
+  "length": 8,
+  "longitudinal_particles": 4,
+  "transverse_laplacian_ev": 3,
+  "base_dim": 70,
+  "one_transverse_particle_dim": 560,
+  "source_rotation": 0.4,
+  "central_time_step": 0.0002,
+  "rows": [
+    {
+      "g": 0.1,
+      "bare_transverse_hopping": 1.0653281482438188,
+      "flat_measured_frequency": 2.9999996997405995,
+      "excited_measured_frequency": 2.985130876869551,
+      "measured_shift": -0.014868822871048515,
+      "source_prediction": -0.014868827014579068,
+      "measured_recoil": -0.057402509760519076,
+      "predicted_recoil": -0.057402514854763526
+    },
+    {
+      "g": 0.2,
+      "bare_transverse_hopping": 1.1306562964876377,
+      "flat_measured_frequency": 2.999999698945147,
+      "excited_measured_frequency": 2.9702620536455546,
+      "measured_shift": -0.02973764529959233,
+      "source_prediction": -0.029737654029158136,
+      "measured_recoil": -0.11480501863377515,
+      "predicted_recoil": -0.11480502970952705
+    }
+  ]
+}

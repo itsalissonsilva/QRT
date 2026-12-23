@@ -1,0 +1,2826 @@
+{
+  "model": "spinless 3x3 transverse torus, t_x=t_y=t_z=1, hbar=a=1",
+  "vacuum": "one occupied transverse zero band; antiperiodic longitudinal ring",
+  "rows": [
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 64,
+      "center": 64,
+      "radius": 16,
+      "J_inside": 0.3998139319299302,
+      "J_signed_exterior": -0.3998139319299314,
+      "J_sum": -1.2212453270876722e-15,
+      "J_flux": 0.39987982550145545,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 7.066879252325843e-05,
+          "max_abs_delta_transverse_service": 6.548870101371479e-06
+        },
+        {
+          "orientation": 1,
+          "J": 0.3998091567089322,
+          "max_abs_delta_transverse_service": 0.00032611666323525675
+        }
+      ],
+      "delta_K": 1.3594862810756347,
+      "angular_prediction": 1.3595414414471547,
+      "delta_K_tail_below_1e_15": 1.686367047255861e-12,
+      "max_abs_delta_waist_service": 3.141776962046884e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -1.3594862138632813,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.00046179413269224626,
+            -0.0004617941326922357
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.001385382398076739,
+            -0.0013853823980767073
+          ],
+          "delta_radius_at_fixed_volume": 0.0017882317313117845,
+          "delta_two_face_service_area_fixed_volume": 0.016624588776920676
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0009235882653844925,
+            -0.0009235882653844714
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.002770764796153478,
+            -0.0027707647961534147
+          ],
+          "delta_radius_at_fixed_volume": 0.003576463462623569,
+          "delta_two_face_service_area_fixed_volume": 0.03324917755384135
+        }
+      ],
+      "delta_Renyi": {
+        "2": 1.088320682530452,
+        "3": 1.0123889400533124
+      },
+      "delta_S_central_differences": [
+        1.3594860116311613,
+        1.3594862138632813
+      ],
+      "length": 128,
+      "filling": 0.375,
+      "vacuum_entropy": 1.8199210179860223
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 64,
+      "center": 64,
+      "radius": 16,
+      "J_inside": 0.9699844624439545,
+      "J_signed_exterior": -0.9587799603512532,
+      "J_sum": 0.011204502092701296,
+      "J_flux": 0.9742249686919108,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.00019892918865963195,
+          "max_abs_delta_transverse_service": 0.001675530401235395
+        },
+        {
+          "orientation": 1,
+          "J": 0.9744238978805704,
+          "max_abs_delta_transverse_service": 0.002612220441876174
+        }
+      ],
+      "delta_K": 3.2658698900405794,
+      "angular_prediction": 3.2983694887438633,
+      "delta_K_tail_below_1e_15": 9.856081700794162e-07,
+      "max_abs_delta_waist_service": 0.0026111159364889964,
+      "delta_global_grand_energy": 0.2507847878233749,
+      "delta_S_pure_conditional": -0.4428963359009588,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.0007755812939494224,
+            -0.0007755812939494169
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0023267438818482676,
+            -0.002326743881848251
+          ],
+          "delta_radius_at_fixed_volume": -0.03364372570837676,
+          "delta_two_face_service_area_fixed_volume": 0.02792092658217911
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0015511625878988449,
+            -0.0015511625878988338
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.004653487763696535,
+            -0.004653487763696502
+          ],
+          "delta_radius_at_fixed_volume": -0.06728745141675352,
+          "delta_two_face_service_area_fixed_volume": 0.05584185316435822
+        }
+      ],
+      "delta_S": 0.4428963359009588,
+      "relative_entropy": 2.8229735541396206,
+      "length": 128,
+      "filling": 0.375,
+      "vacuum_entropy": 1.8199210179860223
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 76,
+      "center": 64,
+      "radius": 16,
+      "J_inside": -0.13714857243587905,
+      "J_signed_exterior": 0.13714857243588033,
+      "J_sum": 1.27675647831893e-15,
+      "J_flux": -0.13616404707704213,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -3.4998626137116594e-05,
+          "max_abs_delta_transverse_service": 0.00014466798455620763
+        },
+        {
+          "orientation": 1,
+          "J": -0.136129048450905,
+          "max_abs_delta_transverse_service": 0.0002211136641940154
+        }
+      ],
+      "delta_K": -0.4663508266844597,
+      "angular_prediction": -0.46636485867774274,
+      "delta_K_tail_below_1e_15": 1.6009213235069167e-12,
+      "max_abs_delta_waist_service": 5.936609228898406e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.4663507957536339,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.00011657255694224301,
+            0.0004393288574700936
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00034971767082672906,
+            0.0013179865724102808
+          ],
+          "delta_radius_at_fixed_volume": 0.000692143284787359,
+          "delta_two_face_service_area_fixed_volume": -0.01000622545942206
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.00023314511388448602,
+            0.0008786577149401872
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0006994353416534581,
+            0.0026359731448205616
+          ],
+          "delta_radius_at_fixed_volume": 0.001384286569574718,
+          "delta_two_face_service_area_fixed_volume": -0.02001245091884412
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.40081801502496633,
+        "3": -0.3783169074729884
+      },
+      "delta_S_central_differences": [
+        -0.46635070053258065,
+        -0.4663507957536339
+      ],
+      "length": 128,
+      "filling": 0.375,
+      "vacuum_entropy": 1.8199210179860223
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": -1,
+      "x0": 52,
+      "center": 64,
+      "radius": 16,
+      "J_inside": -0.13714857243587994,
+      "J_signed_exterior": 0.1371485724358801,
+      "J_sum": 1.6653345369377348e-16,
+      "J_flux": -0.13616404707704352,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.1361290484509064,
+          "max_abs_delta_transverse_service": 0.0002211136641940151
+        },
+        {
+          "orientation": 1,
+          "J": -3.499862613711689e-05,
+          "max_abs_delta_transverse_service": 0.00014466798455621253
+        }
+      ],
+      "delta_K": -0.46635082668446337,
+      "angular_prediction": -0.46636485867774574,
+      "delta_K_tail_below_1e_15": 1.6006163115525914e-12,
+      "max_abs_delta_waist_service": 4.9343245538895844e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.4663507953006629,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.0004393288574701007,
+            0.00011657255694223958
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0013179865724103023,
+            0.0003497176708267188
+          ],
+          "delta_radius_at_fixed_volume": 0.0006921432847874197,
+          "delta_two_face_service_area_fixed_volume": -0.010006225459422126
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.0008786577149402014,
+            0.00023314511388447916
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0026359731448206045,
+            0.0006994353416534376
+          ],
+          "delta_radius_at_fixed_volume": 0.0013842865695748393,
+          "delta_two_face_service_area_fixed_volume": -0.020012450918844252
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.4008180150249705,
+        "3": -0.3783169074729924
+      },
+      "delta_S_central_differences": [
+        -0.46635070064415807,
+        -0.4663507953006629
+      ],
+      "length": 128,
+      "filling": 0.375,
+      "vacuum_entropy": 1.8199210179860223
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 64,
+      "center": 72,
+      "radius": 16,
+      "J_inside": 0.10025083711664695,
+      "J_signed_exterior": -0.1002508371166483,
+      "J_sum": -1.3461454173580023e-15,
+      "J_flux": 0.09831614725626928,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 3.5568107556503423e-06,
+          "max_abs_delta_transverse_service": 0.00043218851337088553
+        },
+        {
+          "orientation": 1,
+          "J": 0.09831259044551363,
+          "max_abs_delta_transverse_service": 0.000432244121816992
+        }
+      ],
+      "delta_K": 0.3408845254188062,
+      "angular_prediction": 0.34089649388140053,
+      "delta_K_tail_below_1e_15": 6.532205994917018e-13,
+      "max_abs_delta_waist_service": 3.141776962046884e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -0.34088449217262173,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            3.974995817825926e-05,
+            -8.642357123450681e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00011924987453477778,
+            -0.00025927071370352047
+          ],
+          "delta_radius_at_fixed_volume": 0.0015893489258388114,
+          "delta_two_face_service_area_fixed_volume": 0.0008401250350124558
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            7.949991635651852e-05,
+            -0.00017284714246901362
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00023849974906955555,
+            -0.0005185414274070409
+          ],
+          "delta_radius_at_fixed_volume": 0.003178697851677623,
+          "delta_two_face_service_area_fixed_volume": 0.0016802500700249115
+        }
+      ],
+      "delta_Renyi": {
+        "2": 0.24432384122324663,
+        "3": 0.22160020665358676
+      },
+      "delta_S_central_differences": [
+        0.3408843935009953,
+        0.34088449217262173
+      ],
+      "length": 128,
+      "filling": 0.375,
+      "vacuum_entropy": 1.8199210179861067
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 64,
+      "center": 72,
+      "radius": 16,
+      "J_inside": 0.8834616925003302,
+      "J_signed_exterior": -1.2620054208436815,
+      "J_sum": -0.37854372834335126,
+      "J_flux": 0.8955263437478602,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.00028035856982342074,
+          "max_abs_delta_transverse_service": 0.002338063780801324
+        },
+        {
+          "orientation": 1,
+          "J": 0.8958067023176837,
+          "max_abs_delta_transverse_service": 0.0026122018903276508
+        }
+      ],
+      "delta_K": 2.974573778519372,
+      "angular_prediction": 3.004154400241717,
+      "delta_K_tail_below_1e_15": 8.948211498550836e-07,
+      "max_abs_delta_waist_service": 0.0026111159364889964,
+      "delta_global_grand_energy": 0.2507847878233749,
+      "delta_S_pure_conditional": -0.4739379055507156,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.0010812947437660182,
+            -0.00044499189882324543
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.003243884231298055,
+            -0.0013349756964697364
+          ],
+          "delta_radius_at_fixed_volume": -0.030992858767645702,
+          "delta_two_face_service_area_fixed_volume": 0.027473159566606745
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0021625894875320364,
+            -0.0008899837976464909
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.00648776846259611,
+            -0.002669951392939473
+          ],
+          "delta_radius_at_fixed_volume": -0.061985717535291404,
+          "delta_two_face_service_area_fixed_volume": 0.05494631913321349
+        }
+      ],
+      "delta_S": 0.4739379055507156,
+      "relative_entropy": 2.5006358729686564,
+      "length": 128,
+      "filling": 0.375,
+      "vacuum_entropy": 1.8199210179861067
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 128,
+      "center": 128,
+      "radius": 32,
+      "J_inside": 0.3993801020815939,
+      "J_signed_exterior": -0.39938010208158303,
+      "J_sum": 1.0880185641326534e-14,
+      "J_flux": 0.3993986416343507,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 1.7504100385829874e-05,
+          "max_abs_delta_transverse_service": 2.528618935021774e-06
+        },
+        {
+          "orientation": 1,
+          "J": 0.39938113753396487,
+          "max_abs_delta_transverse_service": 8.150740017461357e-05
+        }
+      ],
+      "delta_K": 1.358052567157722,
+      "angular_prediction": 1.3580662310799152,
+      "delta_K_tail_below_1e_15": 5.634215142617871e-12,
+      "max_abs_delta_waist_service": 3.39234813079909e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -1.3580524998779708,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.000116312445932265,
+            -0.00011631244593225147
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.00034893733779679505,
+            -0.00034893733779675445
+          ],
+          "delta_radius_at_fixed_volume": 0.0008939791959582016,
+          "delta_two_face_service_area_fixed_volume": 0.004187248053561297
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.00023262489186453,
+            -0.00023262489186450295
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0006978746755935901,
+            -0.0006978746755935089
+          ],
+          "delta_radius_at_fixed_volume": 0.0017879583919164033,
+          "delta_two_face_service_area_fixed_volume": 0.008374496107122594
+        }
+      ],
+      "delta_Renyi": {
+        "2": 1.0767442056269274,
+        "3": 0.9908140214776784
+      },
+      "delta_S_central_differences": [
+        1.3580522972511666,
+        1.3580524998779708
+      ],
+      "length": 256,
+      "filling": 0.375,
+      "vacuum_entropy": 2.0509678524319295
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 128,
+      "center": 128,
+      "radius": 32,
+      "J_inside": 0.9578408879327592,
+      "J_signed_exterior": -0.9469159804881198,
+      "J_sum": 0.010924907444639476,
+      "J_flux": 0.9604837902201953,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -5.988679095318801e-05,
+          "max_abs_delta_transverse_service": 0.0008377685532616919
+        },
+        {
+          "orientation": 1,
+          "J": 0.9605436770111484,
+          "max_abs_delta_transverse_service": 0.001306089684393494
+        }
+      ],
+      "delta_K": 3.2402551280091174,
+      "angular_prediction": 3.25707604827875,
+      "delta_K_tail_below_1e_15": 2.2571050294238382e-06,
+      "max_abs_delta_waist_service": 0.0013059819667465544,
+      "delta_global_grand_energy": 0.12394631821662033,
+      "delta_S_pure_conditional": -0.44030875272570213,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.0004835369476225754,
+            -0.0004835369476225773
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0014506108428677265,
+            -0.0014506108428677322
+          ],
+          "delta_radius_at_fixed_volume": -0.04196157877425763,
+          "delta_two_face_service_area_fixed_volume": 0.01740733011441275
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0009670738952451508,
+            -0.0009670738952451546
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.002901221685735453,
+            -0.0029012216857354643
+          ],
+          "delta_radius_at_fixed_volume": -0.08392315754851526,
+          "delta_two_face_service_area_fixed_volume": 0.0348146602288255
+        }
+      ],
+      "delta_S": 0.44030875272570213,
+      "relative_entropy": 2.7999463752834153,
+      "length": 256,
+      "filling": 0.375,
+      "vacuum_entropy": 2.0509678524319295
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 152,
+      "center": 128,
+      "radius": 32,
+      "J_inside": -0.1368727453741534,
+      "J_signed_exterior": 0.1368727453741453,
+      "J_sum": -8.104628079763643e-15,
+      "J_flux": -0.13662802303205104,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -8.72103172485631e-06,
+          "max_abs_delta_transverse_service": 3.567248999180321e-05
+        },
+        {
+          "orientation": 1,
+          "J": -0.13661930200032618,
+          "max_abs_delta_transverse_service": 5.5172438272022196e-05
+        }
+      ],
+      "delta_K": -0.465423393721661,
+      "angular_prediction": -0.46542692657698154,
+      "delta_K_tail_below_1e_15": 5.332321732338004e-12,
+      "max_abs_delta_waist_service": 7.750840864190818e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46542336221033764,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            2.9586293858185677e-05,
+            0.00011059009689330102
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            8.875888157455704e-05,
+            0.0003317702906799031
+          ],
+          "delta_radius_at_fixed_volume": 0.0003477264355732587,
+          "delta_two_face_service_area_fixed_volume": -0.0025231750335267607
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            5.9172587716371353e-05,
+            0.00022118019378660205
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00017751776314911408,
+            0.0006635405813598062
+          ],
+          "delta_radius_at_fixed_volume": 0.0006954528711465174,
+          "delta_two_face_service_area_fixed_volume": -0.005046350067053521
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.39580266689469085,
+        "3": -0.3692917265523261
+      },
+      "delta_S_central_differences": [
+        -0.46542326770704356,
+        -0.46542336221033764
+      ],
+      "length": 256,
+      "filling": 0.375,
+      "vacuum_entropy": 2.0509678524319295
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": -1,
+      "x0": 104,
+      "center": 128,
+      "radius": 32,
+      "J_inside": -0.13687274537415312,
+      "J_signed_exterior": 0.1368727453741447,
+      "J_sum": -8.409939411535561e-15,
+      "J_flux": -0.13662802303204932,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.13661930200032446,
+          "max_abs_delta_transverse_service": 5.5172438272023694e-05
+        },
+        {
+          "orientation": 1,
+          "J": -8.721031724856257e-06,
+          "max_abs_delta_transverse_service": 3.5672489991795544e-05
+        }
+      ],
+      "delta_K": -0.4654233937216599,
+      "angular_prediction": -0.46542692657698054,
+      "delta_K_tail_below_1e_15": 5.332383541719937e-12,
+      "max_abs_delta_waist_service": 5.107796901487265e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46542336206600865,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.00011059009689331325,
+            2.9586293858192182e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0003317702906799398,
+            8.875888157457656e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00034772643557298195,
+          "delta_two_face_service_area_fixed_volume": -0.0025231750335270977
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.0002211801937866265,
+            5.9172587716384364e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0006635405813598796,
+            0.0001775177631491531
+          ],
+          "delta_radius_at_fixed_volume": 0.0006954528711459639,
+          "delta_two_face_service_area_fixed_volume": -0.005046350067054195
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.39580266689468996,
+        "3": -0.36929172655232506
+      },
+      "delta_S_central_differences": [
+        -0.4654232677381298,
+        -0.46542336206600865
+      ],
+      "length": 256,
+      "filling": 0.375,
+      "vacuum_entropy": 2.0509678524319295
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 128,
+      "center": 144,
+      "radius": 32,
+      "J_inside": 0.10024186446483288,
+      "J_signed_exterior": -0.10024186446482325,
+      "J_sum": 9.631184738623233e-15,
+      "J_flux": 0.09975819487132499,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 1.1694890413264363e-06,
+          "max_abs_delta_transverse_service": 0.0001081226335227745
+        },
+        {
+          "orientation": 1,
+          "J": 0.09975702538228366,
+          "max_abs_delta_transverse_service": 0.00010813829714234389
+        }
+      ],
+      "delta_K": 0.3408630910765357,
+      "angular_prediction": 0.3408659829586769,
+      "delta_K_tail_below_1e_15": 2.1497743593855646e-12,
+      "max_abs_delta_waist_service": 3.39234813079909e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -0.340863058498897,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            9.826927298882573e-06,
+            -2.144000187726445e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            2.948078189664772e-05,
+            -6.432000563179335e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0007963506766986578,
+          "delta_two_face_service_area_fixed_volume": 0.00020903534241087376
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            1.9653854597765146e-05,
+            -4.28800037545289e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            5.896156379329544e-05,
+            -0.0001286400112635867
+          ],
+          "delta_radius_at_fixed_volume": 0.0015927013533973155,
+          "delta_two_face_service_area_fixed_volume": 0.00041807068482174753
+        }
+      ],
+      "delta_Renyi": {
+        "2": 0.24242374430475816,
+        "3": 0.21780434024412917
+      },
+      "delta_S_central_differences": [
+        0.34086295858770654,
+        0.340863058498897
+      ],
+      "length": 256,
+      "filling": 0.375,
+      "vacuum_entropy": 2.050967852431999
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 128,
+      "center": 144,
+      "radius": 32,
+      "J_inside": 0.8723328757184015,
+      "J_signed_exterior": -1.2466500178324385,
+      "J_sum": -0.374317142114037,
+      "J_flux": 0.8792681964352743,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -8.409914354594767e-05,
+          "max_abs_delta_transverse_service": 0.0011690342186400481
+        },
+        {
+          "orientation": 1,
+          "J": 0.8793522955788202,
+          "max_abs_delta_transverse_service": 0.0013060193596738214
+        }
+      ],
+      "delta_K": 2.9510041680451753,
+      "angular_prediction": 2.9663115778661413,
+      "delta_K_tail_below_1e_15": 2.0489213801849035e-06,
+      "max_abs_delta_waist_service": 0.0013059819667465544,
+      "delta_global_grand_energy": 0.12394631821662033,
+      "delta_S_pure_conditional": -0.47145034216914494,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.0006745521294055084,
+            -0.0002771870546824017
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0020236563882165253,
+            -0.0008315611640472052
+          ],
+          "delta_radius_at_fixed_volume": -0.038653537054297846,
+          "delta_two_face_service_area_fixed_volume": 0.01713130531358238
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0013491042588110167,
+            -0.0005543741093648034
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.004047312776433051,
+            -0.0016631223280944103
+          ],
+          "delta_radius_at_fixed_volume": -0.07730707410859569,
+          "delta_two_face_service_area_fixed_volume": 0.03426261062716476
+        }
+      ],
+      "delta_S": 0.47145034216914494,
+      "relative_entropy": 2.4795538258760303,
+      "length": 256,
+      "filling": 0.375,
+      "vacuum_entropy": 2.050967852431999
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 256,
+      "center": 256,
+      "radius": 64,
+      "J_inside": 0.39927182434802744,
+      "J_signed_exterior": -0.39927182434805647,
+      "J_sum": -2.9032332093947844e-14,
+      "J_flux": 0.3992765884746232,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 4.36567526833523e-06,
+          "max_abs_delta_transverse_service": 6.878471543505146e-07
+        },
+        {
+          "orientation": 1,
+          "J": 0.39927222279935487,
+          "max_abs_delta_transverse_service": 2.0375192167848228e-05
+        }
+      ],
+      "delta_K": 1.3576946314693903,
+      "angular_prediction": 1.3576980396433163,
+      "delta_K_tail_below_1e_15": 1.8724733028433823e-11,
+      "max_abs_delta_waist_service": 4.2187511200491514e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -1.3576945649740324,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -2.9132302487044017e-05,
+            -2.9132302487048936e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -8.739690746113205e-05,
+            -8.739690746114682e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0004469725565742278,
+          "delta_two_face_service_area_fixed_volume": 0.0010487628895336732
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -5.8264604974088034e-05,
+            -5.826460497409787e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0001747938149222641,
+            -0.00017479381492229365
+          ],
+          "delta_radius_at_fixed_volume": 0.0008939451131484556,
+          "delta_two_face_service_area_fixed_volume": 0.0020975257790673465
+        }
+      ],
+      "delta_Renyi": {
+        "2": 1.0713490701110244,
+        "3": 0.9776945301089823
+      },
+      "delta_S_central_differences": [
+        1.3576943621440574,
+        1.3576945649740324
+      ],
+      "length": 512,
+      "filling": 0.375,
+      "vacuum_entropy": 2.282016344424461
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 256,
+      "center": 256,
+      "radius": 64,
+      "J_inside": 0.9510391420123107,
+      "J_signed_exterior": -0.9402760057767514,
+      "J_sum": 0.010763136235559245,
+      "J_flux": 0.9524959886457736,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -1.6340181945545188e-05,
+          "max_abs_delta_transverse_service": 0.0004188852682519616
+        },
+        {
+          "orientation": 1,
+          "J": 0.9525123288277191,
+          "max_abs_delta_transverse_service": 0.0006530117501104406
+        }
+      ],
+      "delta_K": 3.2254078449997636,
+      "angular_prediction": 3.2339471507728357,
+      "delta_K_tail_below_1e_15": 3.598538644318836e-06,
+      "max_abs_delta_waist_service": 0.000653043993856709,
+      "delta_global_grand_energy": 0.061572226848293,
+      "delta_S_pure_conditional": -0.43886819137931754,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.0002653078644977717,
+            -0.00026530786449777203
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0007959235934933153,
+            -0.0007959235934933162
+          ],
+          "delta_radius_at_fixed_volume": -0.0460510752906656,
+          "delta_two_face_service_area_fixed_volume": 0.009551083121919789
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0005306157289955434,
+            -0.0005306157289955441
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0015918471869866306,
+            -0.0015918471869866323
+          ],
+          "delta_radius_at_fixed_volume": -0.0921021505813312,
+          "delta_two_face_service_area_fixed_volume": 0.019102166243839577
+        }
+      ],
+      "delta_S": 0.43886819137931754,
+      "relative_entropy": 2.786539653620446,
+      "length": 512,
+      "filling": 0.375,
+      "vacuum_entropy": 2.282016344424461
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 304,
+      "center": 256,
+      "radius": 64,
+      "J_inside": -0.13680392992662793,
+      "J_signed_exterior": 0.13680392992668483,
+      "J_sum": 5.689893001203927e-14,
+      "J_flux": -0.13674283759700176,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -2.1783587448562466e-06,
+          "max_abs_delta_transverse_service": 8.887147771725972e-06
+        },
+        {
+          "orientation": 1,
+          "J": -0.1367406592382569,
+          "max_abs_delta_transverse_service": 1.3786236546125576e-05
+        }
+      ],
+      "delta_K": -0.46519203935161235,
+      "angular_prediction": -0.4651929240941991,
+      "delta_K_tail_below_1e_15": 1.7804460353039976e-11,
+      "max_abs_delta_waist_service": 4.3006686175258345e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46519200674666195,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            7.424399447659693e-06,
+            2.7695066972767794e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            2.227319834297908e-05,
+            8.308520091830339e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0001740700332973073,
+          "delta_two_face_service_area_fixed_volume": -0.0006321503955676948
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            1.4848798895319386e-05,
+            5.539013394553559e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            4.454639668595816e-05,
+            0.00016617040183660678
+          ],
+          "delta_radius_at_fixed_volume": 0.0003481400665946146,
+          "delta_two_face_service_area_fixed_volume": -0.0012643007911353895
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.3935179303747143,
+        "3": -0.363889350498822
+      },
+      "delta_S_central_differences": [
+        -0.4651919137166338,
+        -0.46519200674666195
+      ],
+      "length": 512,
+      "filling": 0.375,
+      "vacuum_entropy": 2.282016344424461
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": -1,
+      "x0": 208,
+      "center": 256,
+      "radius": 64,
+      "J_inside": -0.1368039299266227,
+      "J_signed_exterior": 0.13680392992662685,
+      "J_sum": 4.135580766728708e-15,
+      "J_flux": -0.13674283759699543,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.13674065923825057,
+          "max_abs_delta_transverse_service": 1.3786236546119023e-05
+        },
+        {
+          "orientation": 1,
+          "J": -2.178358744856223e-06,
+          "max_abs_delta_transverse_service": 8.887147771715491e-06
+        }
+      ],
+      "delta_K": -0.4651920393515953,
+      "angular_prediction": -0.4651929240941814,
+      "delta_K_tail_below_1e_15": 1.7804613750269062e-11,
+      "max_abs_delta_waist_service": 4.2825985813177425e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46519200641359504,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            2.7695066972773215e-05,
+            7.424399447673245e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            8.308520091831966e-05,
+            2.2273198343019738e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00017407003329693795,
+          "delta_two_face_service_area_fixed_volume": -0.0006321503955680363
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            5.539013394554643e-05,
+            1.484879889534649e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0001661704018366393,
+            4.4546396686039475e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0003481400665938759,
+          "delta_two_face_service_area_fixed_volume": -0.0012643007911360726
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.39351793037470023,
+        "3": -0.3638893504988087
+      },
+      "delta_S_central_differences": [
+        -0.4651919141784866,
+        -0.46519200641359504
+      ],
+      "length": 512,
+      "filling": 0.375,
+      "vacuum_entropy": 2.282016344424461
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 256,
+      "center": 288,
+      "radius": 64,
+      "J_inside": 0.10023959785095746,
+      "J_signed_exterior": -0.10023959785097915,
+      "J_sum": -2.1690982343613996e-14,
+      "J_flux": 0.10011868141882516,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 3.0987688320961163e-07,
+          "max_abs_delta_transverse_service": 2.7034758093209012e-05
+        },
+        {
+          "orientation": 1,
+          "J": 0.10011837154194195,
+          "max_abs_delta_transverse_service": 2.703878440550242e-05
+        }
+      ],
+      "delta_K": 0.34085755869659184,
+      "angular_prediction": 0.3408582754846514,
+      "delta_K_tail_below_1e_15": 7.258579701993559e-12,
+      "max_abs_delta_waist_service": 4.2187511200491514e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -0.34085752545598424,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            2.4497536236224894e-06,
+            -5.349526132449994e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            7.349260870867468e-06,
+            -1.6048578397349983e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0003983848477740917,
+          "delta_two_face_service_area_fixed_volume": 5.2195905158895087e-05
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            4.899507247244979e-06,
+            -1.0699052264899989e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            1.4698521741734937e-05,
+            -3.2097156794699967e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0007967696955481834,
+          "delta_two_face_service_area_fixed_volume": 0.00010439181031779017
+        }
+      ],
+      "delta_Renyi": {
+        "2": 0.24150173426339533,
+        "3": 0.21543443838488185
+      },
+      "delta_S_central_differences": [
+        0.3408574256258401,
+        0.34085752545598424
+      ],
+      "length": 512,
+      "filling": 0.375,
+      "vacuum_entropy": 2.2820163444243726
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 256,
+      "center": 288,
+      "radius": 64,
+      "J_inside": 0.8660949165361194,
+      "J_signed_exterior": -1.2380745915987736,
+      "J_sum": -0.3719796750626543,
+      "J_flux": 0.8697875072543526,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -2.289067076173941e-05,
+          "max_abs_delta_transverse_service": 0.0005845177995233936
+        },
+        {
+          "orientation": 1,
+          "J": 0.8698103979251144,
+          "max_abs_delta_transverse_service": 0.0006530137796001047
+        }
+      ],
+      "delta_K": 2.9373296098558765,
+      "angular_prediction": 2.9450998007341362,
+      "delta_K_tail_below_1e_15": 3.2663059097195754e-06,
+      "max_abs_delta_waist_service": 0.000653043993856709,
+      "delta_global_grand_energy": 0.061572226848293,
+      "delta_S_pure_conditional": -0.47006670400671746,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.0003701794309136316,
+            -0.00015205155885583246
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.001110538292740895,
+            -0.0004561546765674974
+          ],
+          "delta_radius_at_fixed_volume": -0.04242004764753643,
+          "delta_two_face_service_area_fixed_volume": 0.009400157815850354
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0007403588618272632,
+            -0.0003041031177116649
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.00222107658548179,
+            -0.0009123093531349948
+          ],
+          "delta_radius_at_fixed_volume": -0.08484009529507286,
+          "delta_two_face_service_area_fixed_volume": 0.018800315631700707
+        }
+      ],
+      "delta_S": 0.47006670400671746,
+      "relative_entropy": 2.467262905849159,
+      "length": 512,
+      "filling": 0.375,
+      "vacuum_entropy": 2.2820163444243726
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 512,
+      "center": 512,
+      "radius": 128,
+      "J_inside": 0.3992447661250139,
+      "J_signed_exterior": -0.39924476612499504,
+      "J_sum": 1.887379141862766e-14,
+      "J_flux": 0.39924596523558875,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 1.0907695147060737e-06,
+          "max_abs_delta_transverse_service": 1.7544217239502552e-07
+        },
+        {
+          "orientation": 1,
+          "J": 0.39924487446607404,
+          "max_abs_delta_transverse_service": 5.0936897521201916e-06
+        }
+      ],
+      "delta_K": 1.3576051783475502,
+      "angular_prediction": 1.3576060299043327,
+      "delta_K_tail_below_1e_15": 5.708723423688003e-12,
+      "max_abs_delta_waist_service": 4.4187261874187e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -1.3576051092845098,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -7.286465634801084e-06,
+            -7.2864656347865125e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -2.1859396904403256e-05,
+            -2.185939690435954e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00022348414942683986,
+          "delta_two_face_service_area_fixed_volume": 0.00026231276285257674
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -1.4572931269602168e-05,
+            -1.4572931269573025e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -4.371879380880651e-05,
+            -4.371879380871908e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0004469682988536797,
+          "delta_two_face_service_area_fixed_volume": 0.0005246255257051535
+        }
+      ],
+      "delta_Renyi": {
+        "2": 1.0687469579815665,
+        "3": 0.9695210885407384
+      },
+      "delta_S_central_differences": [
+        1.3576049078256602,
+        1.3576051092845098
+      ],
+      "length": 1024,
+      "filling": 0.375,
+      "vacuum_entropy": 2.5130652618402203
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 512,
+      "center": 512,
+      "radius": 128,
+      "J_inside": 0.9474580643084174,
+      "J_signed_exterior": -0.9367812463065597,
+      "J_sum": 0.010676818001857713,
+      "J_flux": 0.9482209684644569,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -4.2624462371032905e-06,
+          "max_abs_delta_transverse_service": 0.00020944290093380304
+        },
+        {
+          "orientation": 1,
+          "J": 0.948225230910694,
+          "max_abs_delta_transverse_service": 0.00032649271870968715
+        }
+      ],
+      "delta_K": 3.217470025715238,
+      "angular_prediction": 3.2217699274330083,
+      "delta_K_tail_below_1e_15": 1.401356081086227e-06,
+      "max_abs_delta_waist_service": 0.00032652862357228867,
+      "delta_global_grand_energy": 0.030681009913486768,
+      "delta_S_pure_conditional": -0.43810985995691576,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.00013848241079832008,
+            -0.000138482410798327
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.00041544723239496026,
+            -0.000415447232394981
+          ],
+          "delta_radius_at_fixed_volume": -0.04807604995810182,
+          "delta_two_face_service_area_fixed_volume": 0.004985366788739648
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.00027696482159664015,
+            -0.000276964821596654
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0008308944647899205,
+            -0.000830894464789962
+          ],
+          "delta_radius_at_fixed_volume": -0.09615209991620365,
+          "delta_two_face_service_area_fixed_volume": 0.009970733577479296
+        }
+      ],
+      "delta_S": 0.43810985995691576,
+      "relative_entropy": 2.7793601657583222,
+      "length": 1024,
+      "filling": 0.375,
+      "vacuum_entropy": 2.5130652618402203
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 608,
+      "center": 512,
+      "radius": 128,
+      "J_inside": -0.1367867348776471,
+      "J_signed_exterior": 0.136786734877631,
+      "J_sum": -1.609823385706477e-14,
+      "J_flux": -0.13677146731420278,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -5.444692669224728e-07,
+          "max_abs_delta_transverse_service": 2.2198500033480443e-06
+        },
+        {
+          "orientation": 1,
+          "J": -0.13677092284493586,
+          "max_abs_delta_transverse_service": 3.4461256782140017e-06
+        }
+      ],
+      "delta_K": -0.4651342321603733,
+      "angular_prediction": -0.4651344534412023,
+      "delta_K_tail_below_1e_15": 5.4117002861455235e-12,
+      "max_abs_delta_waist_service": 4.712665443070326e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46513420139504547,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            1.8578410026272672e-06,
+            6.926740906379171e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            5.573523007881802e-06,
+            2.0780222719137516e-05
+          ],
+          "delta_radius_at_fixed_volume": 8.706086754317805e-05,
+          "delta_two_face_service_area_fixed_volume": -0.0001581224743621159
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            3.7156820052545344e-06,
+            1.3853481812758342e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            1.1147046015763604e-05,
+            4.156044543827503e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0001741217350863561,
+          "delta_two_face_service_area_fixed_volume": -0.0003162449487242318
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.39242971826865436,
+        "3": -0.3605451543193666
+      },
+      "delta_S_central_differences": [
+        -0.465134105899212,
+        -0.46513420139504547
+      ],
+      "length": 1024,
+      "filling": 0.375,
+      "vacuum_entropy": 2.5130652618402203
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": -1,
+      "x0": 416,
+      "center": 512,
+      "radius": 128,
+      "J_inside": -0.13678673487763335,
+      "J_signed_exterior": 0.13678673487766413,
+      "J_sum": 3.0780933357732465e-14,
+      "J_flux": -0.13677146731420073,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.1367709228449338,
+          "max_abs_delta_transverse_service": 3.44612567822135e-06
+        },
+        {
+          "orientation": 1,
+          "J": -5.444692669224472e-07,
+          "max_abs_delta_transverse_service": 2.2198500033470926e-06
+        }
+      ],
+      "delta_K": -0.46513423216033095,
+      "angular_prediction": -0.46513445344115556,
+      "delta_K_tail_below_1e_15": 5.4124221032231445e-12,
+      "max_abs_delta_waist_service": 5.093340872520792e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46513419928784216,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            6.92674090637793e-06,
+            1.857841002615322e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            2.0780222719133793e-05,
+            5.573523007845967e-06
+          ],
+          "delta_radius_at_fixed_volume": 8.706086754311604e-05,
+          "delta_two_face_service_area_fixed_volume": -0.00015812247436187854
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            1.385348181275586e-05,
+            3.715682005230644e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            4.1560445438267585e-05,
+            1.1147046015691933e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00017412173508623207,
+          "delta_two_face_service_area_fixed_volume": -0.0003162449487237571
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.3924297182686246,
+        "3": -0.3605451543193416
+      },
+      "delta_S_central_differences": [
+        -0.46513410813964207,
+        -0.46513419928784216
+      ],
+      "length": 1024,
+      "filling": 0.375,
+      "vacuum_entropy": 2.5130652618402203
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 512,
+      "center": 576,
+      "radius": 128,
+      "J_inside": 0.100239029736988,
+      "J_signed_exterior": -0.10023902973696833,
+      "J_sum": 1.96787031114809e-14,
+      "J_flux": 0.10020880070174977,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 7.85630217120748e-08,
+          "max_abs_delta_transverse_service": 6.758936011839546e-06
+        },
+        {
+          "orientation": 1,
+          "J": 0.10020872213872806,
+          "max_abs_delta_transverse_service": 6.759949495099914e-06
+        }
+      ],
+      "delta_K": 0.3408561648379481,
+      "angular_prediction": 0.34085634364980716,
+      "delta_K_tail_below_1e_15": 2.2016303537851663e-12,
+      "max_abs_delta_waist_service": 4.4187261874187e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -0.3408561313245073,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            6.120012013754482e-07,
+            -1.336725223391588e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            1.836003604126345e-06,
+            -4.010175670174764e-06
+          ],
+          "delta_radius_at_fixed_volume": 0.00019921861202872526,
+          "delta_two_face_service_area_fixed_volume": 1.3045032396290514e-05
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            1.2240024027508965e-06,
+            -2.673450446783176e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            3.67200720825269e-06,
+            -8.020351340349529e-06
+          ],
+          "delta_radius_at_fixed_volume": 0.0003984372240574505,
+          "delta_two_face_service_area_fixed_volume": 2.609006479258103e-05
+        }
+      ],
+      "delta_Renyi": {
+        "2": 0.24104758039502977,
+        "3": 0.21394262300353178
+      },
+      "delta_S_central_differences": [
+        0.34085603259348396,
+        0.3408561313245073
+      ],
+      "length": 1024,
+      "filling": 0.375,
+      "vacuum_entropy": 2.51306526184047
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 512,
+      "center": 576,
+      "radius": 128,
+      "J_inside": 0.8628096705309479,
+      "J_signed_exterior": -1.2335652098389076,
+      "J_sum": -0.3707555393079597,
+      "J_flux": 0.8647120608973671,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -5.962961258066848e-06,
+          "max_abs_delta_transverse_service": 0.00029225908563082427
+        },
+        {
+          "orientation": 1,
+          "J": 0.8647180238586252,
+          "max_abs_delta_transverse_service": 0.0003265217127983324
+        }
+      ],
+      "delta_K": 2.9300161170170216,
+      "angular_prediction": 2.9339285339705707,
+      "delta_K_tail_below_1e_15": 1.2719308739434415e-06,
+      "max_abs_delta_waist_service": 0.00032652862357228867,
+      "delta_global_grand_energy": 0.030681009913486768,
+      "delta_S_pure_conditional": -0.46933862369887436,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.00019323295983609135,
+            -7.93607006608531e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0005796988795082742,
+            -0.0002380821019825593
+          ],
+          "delta_radius_at_fixed_volume": -0.04428514136802065,
+          "delta_two_face_service_area_fixed_volume": 0.004906685888945
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0003864659196721827,
+            -0.0001587214013217062
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0011593977590165483,
+            -0.0004761642039651186
+          ],
+          "delta_radius_at_fixed_volume": -0.0885702827360413,
+          "delta_two_face_service_area_fixed_volume": 0.00981337177789
+        }
+      ],
+      "delta_S": 0.46933862369887436,
+      "relative_entropy": 2.4606774933181472,
+      "length": 1024,
+      "filling": 0.375,
+      "vacuum_entropy": 2.51306526184047
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 64,
+      "center": 64,
+      "radius": 16,
+      "J_inside": 0.43275548148918974,
+      "J_signed_exterior": -0.43275548148919446,
+      "J_sum": -4.718447854656915e-15,
+      "J_flux": 0.4331144235575776,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 6.322511476234472e-07,
+          "max_abs_delta_transverse_service": 2.42861286636753e-17
+        },
+        {
+          "orientation": 1,
+          "J": 0.43311379130643,
+          "max_abs_delta_transverse_service": 4.70302809042601e-17
+        }
+      ],
+      "delta_K": 1.3594532234972194,
+      "angular_prediction": 1.3595414414471523,
+      "delta_K_tail_below_1e_15": 1.126907298602046e-12,
+      "max_abs_delta_waist_service": 4.847588380090744e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -1.3594531562388656,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.0004998423673668708,
+            -0.0004998423673668812
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0014995271021006125,
+            -0.0014995271021006438
+          ],
+          "delta_radius_at_fixed_volume": 0.0019355680782871872,
+          "delta_two_face_service_area_fixed_volume": 0.017994325225207535
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.0009996847347337415,
+            -0.0009996847347337624
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.002999054204201225,
+            -0.0029990542042012875
+          ],
+          "delta_radius_at_fixed_volume": 0.0038711361565743744,
+          "delta_two_face_service_area_fixed_volume": 0.03598865045041507
+        }
+      ],
+      "delta_Renyi": {
+        "2": 1.0865626050423494,
+        "3": 1.0093580886450497
+      },
+      "delta_S_central_differences": [
+        1.3594529538374367,
+        1.3594531562388656
+      ],
+      "length": 128,
+      "filling": 0.5,
+      "vacuum_entropy": 1.8463225956776015
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 64,
+      "center": 64,
+      "radius": 16,
+      "J_inside": 1.0174207052106126,
+      "J_signed_exterior": -1.006085453212143,
+      "J_sum": 0.01133525199846952,
+      "J_flux": 1.0154278186914485,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -7.035648102624632e-06,
+          "max_abs_delta_transverse_service": 0.001689721263860668
+        },
+        {
+          "orientation": 1,
+          "J": 1.015434854339551,
+          "max_abs_delta_transverse_service": 0.0026119957349620684
+        }
+      ],
+      "delta_K": 3.1988894733493214,
+      "angular_prediction": 3.196321413099807,
+      "delta_K_tail_below_1e_15": 2.8088997195453453e-07,
+      "max_abs_delta_waist_service": 0.0026111159364889964,
+      "delta_global_grand_energy": 0.263845946147799,
+      "delta_S_pure_conditional": -0.4366569558847948,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.0003981652076344008,
+            0.0003981652076344006
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0011944956229032026,
+            0.0011944956229032017
+          ],
+          "delta_radius_at_fixed_volume": 0.017287594342338123,
+          "delta_two_face_service_area_fixed_volume": -0.014333947474838425
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.0007963304152688016,
+            0.0007963304152688012
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.002388991245806405,
+            0.0023889912458064035
+          ],
+          "delta_radius_at_fixed_volume": 0.034575188684676246,
+          "delta_two_face_service_area_fixed_volume": -0.02866789494967685
+        }
+      ],
+      "delta_S": 0.4366569558847948,
+      "relative_entropy": 2.7622325174645264,
+      "length": 128,
+      "filling": 0.5,
+      "vacuum_entropy": 1.8463225956776015
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 76,
+      "center": 64,
+      "radius": 16,
+      "J_inside": -0.14844854508583283,
+      "J_signed_exterior": 0.14844854508582758,
+      "J_sum": -5.245803791353865e-15,
+      "J_flux": -0.14765410862326941,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -4.233092421119712e-07,
+          "max_abs_delta_transverse_service": 2.592447861320895e-17
+        },
+        {
+          "orientation": 1,
+          "J": -0.1476536853140273,
+          "max_abs_delta_transverse_service": 4.0573254632568656e-17
+        }
+      ],
+      "delta_K": -0.46630176184412103,
+      "angular_prediction": -0.4663648586777456,
+      "delta_K_tail_below_1e_15": 1.0670042430112599e-12,
+      "max_abs_delta_waist_service": 6.32210333467103e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46630173007544684,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.0001261772264024155,
+            0.0004755261286889974
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00037853167920724653,
+            0.0014265783860669924
+          ],
+          "delta_radius_at_fixed_volume": 0.0007491704929387416,
+          "delta_two_face_service_area_fixed_volume": -0.010830660391645432
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.000252354452804831,
+            0.0009510522573779948
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0007570633584144931,
+            0.0028531567721339847
+          ],
+          "delta_radius_at_fixed_volume": 0.0014983409858774833,
+          "delta_two_face_service_area_fixed_volume": -0.021661320783290864
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.40005334410444143,
+        "3": -0.3770400064153647
+      },
+      "delta_S_central_differences": [
+        -0.4663016356071248,
+        -0.46630173007544684
+      ],
+      "length": 128,
+      "filling": 0.5,
+      "vacuum_entropy": 1.8463225956776015
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": -1,
+      "x0": 52,
+      "center": 64,
+      "radius": 16,
+      "J_inside": -0.1484485450858326,
+      "J_signed_exterior": 0.14844854508583785,
+      "J_sum": 5.245803791353865e-15,
+      "J_flux": -0.14765410862326944,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.14765368531402734,
+          "max_abs_delta_transverse_service": 4.394632805807911e-17
+        },
+        {
+          "orientation": 1,
+          "J": -4.2330924211197077e-07,
+          "max_abs_delta_transverse_service": 4.61629191662717e-17
+        }
+      ],
+      "delta_K": -0.46630176184412064,
+      "angular_prediction": -0.4663648586777449,
+      "delta_K_tail_below_1e_15": 1.067313540428427e-12,
+      "max_abs_delta_waist_service": 3.8453037050819226e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.4663017306327788,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.00047552612868898404,
+            0.00012617722640241593
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0014265783860669522,
+            0.00037853167920724783
+          ],
+          "delta_radius_at_fixed_volume": 0.0007491704929387466,
+          "delta_two_face_service_area_fixed_volume": -0.010830660391645201
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.0009510522573779681,
+            0.00025235445280483187
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0028531567721339045,
+            0.0007570633584144957
+          ],
+          "delta_radius_at_fixed_volume": 0.0014983409858774933,
+          "delta_two_face_service_area_fixed_volume": -0.021661320783290403
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.40005334410444143,
+        "3": -0.377040006415365
+      },
+      "delta_S_central_differences": [
+        -0.46630163576921735,
+        -0.4663017306327788
+      ],
+      "length": 128,
+      "filling": 0.5,
+      "vacuum_entropy": 1.8463225956776015
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 64,
+      "center": 72,
+      "radius": 16,
+      "J_inside": 0.10851072416783988,
+      "J_signed_exterior": -0.1085107241678461,
+      "J_sum": -6.217248937900877e-15,
+      "J_flux": 0.10668609068942204,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 1.3822219153875185e-07,
+          "max_abs_delta_transverse_service": 6.688322735155023e-17
+        },
+        {
+          "orientation": 1,
+          "J": 0.1066859524672305,
+          "max_abs_delta_transverse_service": 8.673617379884035e-17
+        }
+      ],
+      "delta_K": 0.3409085286965792,
+      "angular_prediction": 0.3408964938813942,
+      "delta_K_tail_below_1e_15": 4.3448719385799533e-13,
+      "max_abs_delta_waist_service": 4.847588380090744e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -0.34090849597268047,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            4.30250446941053e-05,
+            -9.354419942562528e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0001290751340823159,
+            -0.00028063259827687585
+          ],
+          "delta_radius_at_fixed_volume": 0.0017202988808709889,
+          "delta_two_face_service_area_fixed_volume": 0.0009093447851673595
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            8.60500893882106e-05,
+            -0.00018708839885125055
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0002581502681646318,
+            -0.0005612651965537517
+          ],
+          "delta_radius_at_fixed_volume": 0.0034405977617419778,
+          "delta_two_face_service_area_fixed_volume": 0.001818689570334719
+        }
+      ],
+      "delta_Renyi": {
+        "2": 0.2440373211037458,
+        "3": 0.22107313180193555
+      },
+      "delta_S_central_differences": [
+        0.34090839647671345,
+        0.34090849597268047
+      ],
+      "length": 128,
+      "filling": 0.5,
+      "vacuum_entropy": 1.8463225956774596
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 64,
+      "center": 72,
+      "radius": 16,
+      "J_inside": 0.9264453815736071,
+      "J_signed_exterior": -1.3251224263792107,
+      "J_sum": -0.3986770448056036,
+      "J_flux": 0.9227252519447494,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -9.87816068581219e-06,
+          "max_abs_delta_transverse_service": 0.0023479765848403167
+        },
+        {
+          "orientation": 1,
+          "J": 0.9227351301054352,
+          "max_abs_delta_transverse_service": 0.002612213461148198
+        }
+      ],
+      "delta_K": 2.9128448812893843,
+      "angular_prediction": 2.910514004703837,
+      "delta_K_tail_below_1e_15": 2.5490070964162123e-07,
+      "max_abs_delta_waist_service": 0.0026111159364889964,
+      "delta_global_grand_energy": 0.263845946147799,
+      "delta_S_pure_conditional": -0.46795054599045605,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.0005556364188324999,
+            0.00022827623166177437
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0016669092564975,
+            0.0006848286949853232
+          ],
+          "delta_radius_at_fixed_volume": 0.015923743777916846,
+          "delta_two_face_service_area_fixed_volume": -0.014110427708896936
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.0011112728376649998,
+            0.00045655246332354873
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.003333818512995,
+            0.0013696573899706463
+          ],
+          "delta_radius_at_fixed_volume": 0.03184748755583369,
+          "delta_two_face_service_area_fixed_volume": -0.028220855417793872
+        }
+      ],
+      "delta_S": 0.46795054599045605,
+      "relative_entropy": 2.4448943352989283,
+      "length": 128,
+      "filling": 0.5,
+      "vacuum_entropy": 1.8463225956774596
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 128,
+      "center": 128,
+      "radius": 32,
+      "J_inside": 0.43228590744509804,
+      "J_signed_exterior": -0.4322859074451129,
+      "J_sum": -1.4876988529977098e-14,
+      "J_flux": 0.43237720219241677,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 3.937466412206612e-08,
+          "max_abs_delta_transverse_service": 2.42861286636753e-17
+        },
+        {
+          "orientation": 1,
+          "J": 0.4323771628177526,
+          "max_abs_delta_transverse_service": 5.088522196198634e-17
+        }
+      ],
+      "delta_K": 1.3580442477852928,
+      "angular_prediction": 1.3580662310799172,
+      "delta_K_tail_below_1e_15": 1.156126522213212e-11,
+      "max_abs_delta_waist_service": 5.66676335485757e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -1.3580441803306975,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -0.00012589568427400798,
+            -0.00012589568427400185
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.00037768705282202397,
+            -0.0003776870528220056
+          ],
+          "delta_radius_at_fixed_volume": 0.0009676361089288564,
+          "delta_two_face_service_area_fixed_volume": 0.004532244633864177
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -0.00025179136854801596,
+            -0.0002517913685480037
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.0007553741056440479,
+            -0.0007553741056440112
+          ],
+          "delta_radius_at_fixed_volume": 0.0019352722178577128,
+          "delta_two_face_service_area_fixed_volume": 0.009064489267728354
+        }
+      ],
+      "delta_Renyi": {
+        "2": 1.075924845084749,
+        "3": 0.9889868859182946
+      },
+      "delta_S_central_differences": [
+        1.358043978001433,
+        1.3580441803306975
+      ],
+      "length": 256,
+      "filling": 0.5,
+      "vacuum_entropy": 2.077361636378077
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 128,
+      "center": 128,
+      "radius": 32,
+      "J_inside": 1.0204910976002592,
+      "J_signed_exterior": -1.0090629096478383,
+      "J_sum": 0.011428187952420954,
+      "J_flux": 1.019995212567381,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -4.388792896015525e-07,
+          "max_abs_delta_transverse_service": 0.0008395479866788535
+        },
+        {
+          "orientation": 1,
+          "J": 1.0199956514466706,
+          "max_abs_delta_transverse_service": 0.0013059297620337648
+        }
+      ],
+      "delta_K": 3.2066155370364555,
+      "angular_prediction": 3.205967335274759,
+      "delta_K_tail_below_1e_15": 1.7990086927945447e-06,
+      "max_abs_delta_waist_service": 0.001305981966746554,
+      "delta_global_grand_energy": 0.1322555457076623,
+      "delta_S_pure_conditional": -0.43715875380859126,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            9.980011280350532e-05,
+            9.980011280349877e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.000299400338410516,
+            0.00029940033841049636
+          ],
+          "delta_radius_at_fixed_volume": 0.008667029728355667,
+          "delta_two_face_service_area_fixed_volume": -0.0035928040609260734
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.00019960022560701064,
+            0.00019960022560699755
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.000598800676821032,
+            0.0005988006768209927
+          ],
+          "delta_radius_at_fixed_volume": 0.017334059456711334,
+          "delta_two_face_service_area_fixed_volume": -0.007185608121852147
+        }
+      ],
+      "delta_S": 0.43715875380859126,
+      "relative_entropy": 2.7694567832278643,
+      "length": 256,
+      "filling": 0.5,
+      "vacuum_entropy": 2.077361636378077
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 152,
+      "center": 128,
+      "radius": 32,
+      "J_inside": -0.14814999202558704,
+      "J_signed_exterior": 0.14814999202557802,
+      "J_sum": -9.020562075079397e-15,
+      "J_flux": -0.14795273269289327,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -2.6429077656387178e-08,
+          "max_abs_delta_transverse_service": 2.549079774421475e-17
+        },
+        {
+          "orientation": 1,
+          "J": -0.14795270626381563,
+          "max_abs_delta_transverse_service": 4.7223027957146414e-17
+        }
+      ],
+      "delta_K": -0.46541116672632965,
+      "angular_prediction": -0.46542692657697066,
+      "delta_K_tail_below_1e_15": 1.0987539439526881e-11,
+      "max_abs_delta_waist_service": 6.534125092845973e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46541113638554066,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            3.202397370767284e-05,
+            0.00011970185830690092
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            9.607192112301854e-05,
+            0.00035910557492070276
+          ],
+          "delta_radius_at_fixed_volume": 0.0003763763816995361,
+          "delta_two_face_service_area_fixed_volume": -0.0027310649762623276
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            6.404794741534568e-05,
+            0.00023940371661380184
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00019214384224603708,
+            0.0007182111498414055
+          ],
+          "delta_radius_at_fixed_volume": 0.0007527527633990722,
+          "delta_two_face_service_area_fixed_volume": -0.005462129952524655
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.395455043734397,
+        "3": -0.3685371780736216
+      },
+      "delta_S_central_differences": [
+        -0.4654110411794754,
+        -0.46541113638554066
+      ],
+      "length": 256,
+      "filling": 0.5,
+      "vacuum_entropy": 2.077361636378077
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": -1,
+      "x0": 104,
+      "center": 128,
+      "radius": 32,
+      "J_inside": -0.14814999202558643,
+      "J_signed_exterior": 0.14814999202557094,
+      "J_sum": -1.5487611193520934e-14,
+      "J_flux": -0.1479527326928938,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.14795270626381615,
+          "max_abs_delta_transverse_service": 3.729655473350135e-17
+        },
+        {
+          "orientation": 1,
+          "J": -2.64290776563872e-08,
+          "max_abs_delta_transverse_service": 4.211523105565915e-17
+        }
+      ],
+      "delta_K": -0.46541116672632976,
+      "angular_prediction": -0.46542692657696877,
+      "delta_K_tail_below_1e_15": 1.0987311885196971e-11,
+      "max_abs_delta_waist_service": 3.710380768061504e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.4654111353930013,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.00011970185830690538,
+            3.2023973707671216e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0003591055749207162,
+            9.607192112301366e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0003763763816995721,
+          "delta_two_face_service_area_fixed_volume": -0.0027310649762623787
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.00023940371661381076,
+            6.404794741534243e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0007182111498414324,
+            0.00019214384224602732
+          ],
+          "delta_radius_at_fixed_volume": 0.0007527527633991442,
+          "delta_two_face_service_area_fixed_volume": -0.0054621299525247574
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.39545504373439655,
+        "3": -0.3685371780736206
+      },
+      "delta_S_central_differences": [
+        -0.465411040629915,
+        -0.4654111353930013
+      ],
+      "length": 256,
+      "filling": 0.5,
+      "vacuum_entropy": 2.077361636378077
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 128,
+      "center": 144,
+      "radius": 32,
+      "J_inside": 0.10850101223950259,
+      "J_signed_exterior": -0.1085010122395143,
+      "J_sum": -1.1712852909795402e-14,
+      "J_flux": 0.108045933751607,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 9.01012720873812e-09,
+          "max_abs_delta_transverse_service": 4.4789596414456725e-17
+        },
+        {
+          "orientation": 1,
+          "J": 0.10804592474147978,
+          "max_abs_delta_transverse_service": 5.2282638095412103e-17
+        }
+      ],
+      "delta_K": 0.3408690171248293,
+      "angular_prediction": 0.3408659829586776,
+      "delta_K_tail_below_1e_15": 4.483518954520219e-12,
+      "max_abs_delta_waist_service": 5.66676335485757e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -0.34086898497598384,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            1.0636589461150509e-05,
+            -2.3206490806215275e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            3.190976838345153e-05,
+            -6.961947241864583e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0008619637611561955,
+          "delta_two_face_service_area_fixed_volume": 0.00022625822421116582
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            2.1273178922301018e-05,
+            -4.641298161243055e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            6.381953676690305e-05,
+            -0.00013923894483729165
+          ],
+          "delta_radius_at_fixed_volume": 0.001723927522312391,
+          "delta_two_face_service_area_fixed_volume": 0.00045251644842233163
+        }
+      ],
+      "delta_Renyi": {
+        "2": 0.24228414468682474,
+        "3": 0.21747576344808678
+      },
+      "delta_S_central_differences": [
+        0.3408688846406882,
+        0.34086898497598384
+      ],
+      "length": 256,
+      "filling": 0.5,
+      "vacuum_entropy": 2.07736163637819
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 128,
+      "center": 144,
+      "radius": 32,
+      "J_inside": 0.9292779114621977,
+      "J_signed_exterior": -1.3289005443413169,
+      "J_sum": -0.39962263287911914,
+      "J_flux": 0.9283474908172425,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -6.176454177625966e-07,
+          "max_abs_delta_transverse_service": 0.0011702850460886074
+        },
+        {
+          "orientation": 1,
+          "J": 0.9283481084626604,
+          "max_abs_delta_transverse_service": 0.0013061224493644556
+        }
+      ],
+      "delta_K": 2.9200010339069937,
+      "angular_prediction": 2.9194126597929064,
+      "delta_K_tail_below_1e_15": 1.6326975998667668e-06,
+      "max_abs_delta_waist_service": 0.001305981966746554,
+      "delta_global_grand_energy": 0.1322555457076623,
+      "delta_S_pure_conditional": -0.4684273451104679,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            0.00013933077835226085,
+            5.71757706396727e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0004179923350567826,
+            0.00017152731191901813
+          ],
+          "delta_radius_at_fixed_volume": 0.007983073099712572,
+          "delta_two_face_service_area_fixed_volume": -0.003537117881854804
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            0.0002786615567045217,
+            0.0001143515412793454
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.0008359846701135652,
+            0.00034305462383803627
+          ],
+          "delta_radius_at_fixed_volume": 0.015966146199425144,
+          "delta_two_face_service_area_fixed_volume": -0.007074235763709608
+        }
+      ],
+      "delta_S": 0.4684273451104679,
+      "relative_entropy": 2.451573688796526,
+      "length": 256,
+      "filling": 0.5,
+      "vacuum_entropy": 2.07736163637819
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 256,
+      "center": 256,
+      "radius": 64,
+      "J_inside": 0.43216870847082245,
+      "J_signed_exterior": -0.4321687084708823,
+      "J_sum": -5.984102102729594e-14,
+      "J_flux": 0.4321916291255811,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 2.4586760791038883e-09,
+          "max_abs_delta_transverse_service": 2.1491296396823777e-17
+        },
+        {
+          "orientation": 1,
+          "J": 0.432191626666905,
+          "max_abs_delta_transverse_service": 4.364516078794425e-17
+        }
+      ],
+      "delta_K": 1.3576925482600717,
+      "angular_prediction": 1.3576980396433247,
+      "delta_K_tail_below_1e_15": 3.379386163572494e-12,
+      "max_abs_delta_waist_service": 5.825779673488778e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -1.357692480148387,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            -3.153257698853081e-05,
+            -3.153257698853023e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -9.459773096559243e-05,
+            -9.45977309655907e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00048379960898105176,
+          "delta_two_face_service_area_fixed_volume": 0.0011351727715870987
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            -6.306515397706162e-05,
+            -6.306515397706047e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            -0.00018919546193118487,
+            -0.0001891954619311814
+          ],
+          "delta_radius_at_fixed_volume": 0.0009675992179621035,
+          "delta_two_face_service_area_fixed_volume": 0.0022703455431741975
+        }
+      ],
+      "delta_Renyi": {
+        "2": 1.0709535275924802,
+        "3": 0.9765590223232683
+      },
+      "delta_S_central_differences": [
+        1.3576922786473489,
+        1.357692480148387
+      ],
+      "length": 512,
+      "filling": 0.5,
+      "vacuum_entropy": 2.308408187867374
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 256,
+      "center": 256,
+      "radius": 64,
+      "J_inside": 1.0212597727218635,
+      "J_signed_exterior": -1.0098083412869197,
+      "J_sum": 0.01145143143494387,
+      "J_flux": 1.021135948866062,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -2.7416513774721937e-08,
+          "max_abs_delta_transverse_service": 0.0004191083696754571
+        },
+        {
+          "orientation": 1,
+          "J": 1.0211359762825758,
+          "max_abs_delta_transverse_service": 0.0006529549076903452
+        }
+      ],
+      "delta_K": 3.2085446341402046,
+      "angular_prediction": 3.208382199389788,
+      "delta_K_tail_below_1e_15": 8.265021553640621e-07,
+      "max_abs_delta_waist_service": 0.0006530439938567092,
+      "delta_global_grand_energy": 0.06616939022498423,
+      "delta_S_pure_conditional": -0.4372839041168102,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            2.4966220903495804e-05,
+            2.496622090349569e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            7.489866271048741e-05,
+            7.489866271048707e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0043364224631424406,
+          "delta_two_face_service_area_fixed_volume": -0.0008987839525258468
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            4.993244180699161e-05,
+            4.993244180699138e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00014979732542097482,
+            0.00014979732542097415
+          ],
+          "delta_radius_at_fixed_volume": 0.008672844926284881,
+          "delta_two_face_service_area_fixed_volume": -0.0017975679050516937
+        }
+      ],
+      "delta_S": 0.4372839041168102,
+      "relative_entropy": 2.7712607300233945,
+      "length": 512,
+      "filling": 0.5,
+      "vacuum_entropy": 2.308408187867374
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 304,
+      "center": 256,
+      "radius": 64,
+      "J_inside": -0.14807550672192743,
+      "J_signed_exterior": 0.14807550672194708,
+      "J_sum": 1.965094753586527e-14,
+      "J_flux": -0.14802627603426793,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -1.6513596887164916e-09,
+          "max_abs_delta_transverse_service": 2.5370330836160804e-17
+        },
+        {
+          "orientation": 1,
+          "J": -0.14802627438290825,
+          "max_abs_delta_transverse_service": 3.9802266421023404e-17
+        }
+      ],
+      "delta_K": -0.4651889850407154,
+      "angular_prediction": -0.4651929240941932,
+      "delta_K_tail_below_1e_15": 3.2006231442352963e-12,
+      "max_abs_delta_waist_service": 6.78469626159818e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.46518895355340817,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            8.036112054004388e-06,
+            2.9976924477891913e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            2.410833616201317e-05,
+            8.993077343367575e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00018841204634554535,
+          "delta_two_face_service_area_fixed_volume": -0.0006842346575741334
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            1.6072224108008777e-05,
+            5.9953848955783826e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            4.821667232402634e-05,
+            0.0001798615468673515
+          ],
+          "delta_radius_at_fixed_volume": 0.0003768240926910907,
+          "delta_two_face_service_area_fixed_volume": -0.0013684693151482668
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.3933523669517462,
+        "3": -0.3634242284108345
+      },
+      "delta_S_central_differences": [
+        -0.46518885917778974,
+        -0.46518895355340817
+      ],
+      "length": 512,
+      "filling": 0.5,
+      "vacuum_entropy": 2.308408187867374
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": -1,
+      "x0": 208,
+      "center": 256,
+      "radius": 64,
+      "J_inside": -0.14807550672192904,
+      "J_signed_exterior": 0.1480755067219442,
+      "J_sum": 1.5154544286133387e-14,
+      "J_flux": -0.14802627603426846,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -0.14802627438290877,
+          "max_abs_delta_transverse_service": 3.0261287303150965e-17
+        },
+        {
+          "orientation": 1,
+          "J": -1.6513596887164935e-09,
+          "max_abs_delta_transverse_service": 3.7754328984106344e-17
+        }
+      ],
+      "delta_K": -0.46518898504071493,
+      "angular_prediction": -0.4651929240941983,
+      "delta_K_tail_below_1e_15": 3.199704036532613e-12,
+      "max_abs_delta_waist_service": 4.411498172935464e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": 0.465188954588136,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            2.9976924477892675e-05,
+            8.03611205400389e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            8.993077343367804e-05,
+            2.4108336162011673e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0001884120463455397,
+          "delta_two_face_service_area_fixed_volume": -0.0006842346575741383
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            5.995384895578535e-05,
+            1.607222410800778e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00017986154686735608,
+            4.8216672324023345e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0003768240926910794,
+          "delta_two_face_service_area_fixed_volume": -0.0013684693151482766
+        }
+      ],
+      "delta_Renyi": {
+        "2": -0.39335236695174636,
+        "3": -0.3634242284108346
+      },
+      "delta_S_central_differences": [
+        -0.465188859353205,
+        -0.465188954588136
+      ],
+      "length": 512,
+      "filling": 0.5,
+      "vacuum_entropy": 2.308408187867374
+    },
+    {
+      "kind": "stress_tangent",
+      "chirality": 1,
+      "x0": 256,
+      "center": 288,
+      "radius": 64,
+      "J_inside": 0.10849855887432416,
+      "J_signed_exterior": -0.10849855887438026,
+      "J_sum": -5.6094018319186034e-14,
+      "J_flux": 0.1083848574671716,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": 5.68937914215405e-10,
+          "max_abs_delta_transverse_service": 5.342707372192458e-17
+        },
+        {
+          "orientation": 1,
+          "J": 0.10838485689823368,
+          "max_abs_delta_transverse_service": 7.517135062566164e-17
+        }
+      ],
+      "delta_K": 0.3408590355992015,
+      "angular_prediction": 0.34085827548465647,
+      "delta_K_tail_below_1e_15": 1.3004489028307806e-12,
+      "max_abs_delta_waist_service": 5.825779673488778e-17,
+      "delta_global_grand_energy": 0.0,
+      "delta_S_pure_conditional": -0.3408590026987568,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            2.6515942148481452e-06,
+            -5.790285361033853e-06
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            7.954782644544435e-06,
+            -1.7370856083101562e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0004312086519455456,
+          "delta_two_face_service_area_fixed_volume": 5.649644063134275e-05
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            5.3031884296962905e-06,
+            -1.1580570722067707e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            1.590956528908887e-05,
+            -3.4741712166203124e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.0008624173038910912,
+          "delta_two_face_service_area_fixed_volume": 0.0001129928812626855
+        }
+      ],
+      "delta_Renyi": {
+        "2": 0.2414327955471125,
+        "3": 0.21522754300214164
+      },
+      "delta_S_central_differences": [
+        0.3408589045972299,
+        0.3408590026987568
+      ],
+      "length": 512,
+      "filling": 0.5,
+      "vacuum_entropy": 2.3084081878675953
+    },
+    {
+      "kind": "positive_particle",
+      "chirality": 1,
+      "x0": 256,
+      "center": 288,
+      "radius": 64,
+      "J_inside": 0.9299870524091255,
+      "J_signed_exterior": -1.3298463575759334,
+      "J_sum": -0.3998593051668079,
+      "J_flux": 0.9297544243574379,
+      "branches": [
+        {
+          "orientation": -1,
+          "J": -3.8606661015072075e-08,
+          "max_abs_delta_transverse_service": 0.0005846748672814263
+        },
+        {
+          "orientation": 1,
+          "J": 0.9297544629640989,
+          "max_abs_delta_transverse_service": 0.0006530600573060084
+        }
+      ],
+      "delta_K": 2.9217879366305954,
+      "angular_prediction": 2.9216404917821346,
+      "delta_K_tail_below_1e_15": 7.501250903101321e-07,
+      "max_abs_delta_waist_service": 0.0006530439938567092,
+      "delta_global_grand_energy": 0.06616939022498423,
+      "delta_S_pure_conditional": -0.4685462261442268,
+      "correlated_hopping": [
+        {
+          "g": 0.1,
+          "delta_gain_seams": [
+            3.485908989089156e-05,
+            1.4300611554928862e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00010457726967267468,
+            4.290183466478659e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00399418987930222,
+          "delta_two_face_service_area_fixed_volume": -0.0008848746260247675
+        },
+        {
+          "g": 0.2,
+          "delta_gain_seams": [
+            6.971817978178311e-05,
+            2.8601223109857723e-05
+          ],
+          "delta_transverse_frequencies_lambda3": [
+            0.00020915453934534936,
+            8.580366932957318e-05
+          ],
+          "delta_radius_at_fixed_volume": 0.00798837975860444,
+          "delta_two_face_service_area_fixed_volume": -0.001769749252049535
+        }
+      ],
+      "delta_S": 0.4685462261442268,
+      "relative_entropy": 2.4532417104863686,
+      "length": 512,
+      "filling": 0.5,
+      "vacuum_entropy": 2.3084081878675953
+    }
+  ],
+  "quadrature_crosscheck": {
+    "stress_tangent": [
+      0.43219162912557735,
+      0.43219162912558473
+    ],
+    "positive_particle": [
+      1.0211359488660572,
+      1.0211359488660654
+    ]
+  },
+  "flat_equal_volume_calibration": {
+    "cells": [
+      {
+        "transverse": [
+          3,
+          3
+        ],
+        "length": 512,
+        "volume": 1152,
+        "area": 18,
+        "ground_conditional_entropy": -2.282016344424461
+      },
+      {
+        "transverse": [
+          3,
+          4
+        ],
+        "length": 384,
+        "volume": 1152,
+        "area": 24,
+        "ground_conditional_entropy": -2.186122468030709
+      },
+      {
+        "transverse": [
+          4,
+          4
+        ],
+        "length": 288,
+        "volume": 1152,
+        "area": 32,
+        "ground_conditional_entropy": -2.0902287057866187
+      }
+    ],
+    "successive_secants": [
+      0.015982312732292003,
+      0.011986720280511287
+    ]
+  }
+}
