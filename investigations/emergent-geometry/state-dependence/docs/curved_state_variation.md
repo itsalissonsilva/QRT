@@ -1,0 +1,18 @@
+# Regional state response on a fixed curved BCC ball
+
+The geometry is the archived 137-site rod ball at period 32, hopping amplitude +0.30 and proper radius 4. Its restricted vacuum covariance $C$, hopping matrix $H_B$ and 548-dimensional one-particle modular kernel $k$ are taken from the same archive. Reconstructing $k=\log(1-C)-\log C$ reproduces the stored matrix. The smallest occupation is $2.42\times10^{-7}$, above the numerical log cutoff. [Vacuum matrices](../../../modular-theory/curved-modular-ball/results/P32_T32_R4_A+0.3.npz) · [Ball, lapse and vacuum data](../../../modular-theory/curved-modular-ball/results/P32_T32_R4_A+0.3.json)
+
+The comparison uses the geometrically computed Dirichlet solution of $-2\Delta_h w-\mathcal R w=3\lambda$, with $\lambda=2/R=0.5$. Write $W$ for the diagonal matrix of its station values and $k_w=\pi(WH_B+H_BW)$. The reference statistical residual is $k-k_w$. A second normalization divides $w$ by its independently computed mean boundary slope, 0.95186005. The scalar curvature varies across the ball, so the trace solution has a tensor residual in the adjoint scalar-curvature equation. Along **either state path** the rods, $h$, $w$, the boundary area and volume are fixed. The contraction of the geometric shear with the metric variation vanishes since $\delta h=0$. The shear tensor of the background may itself be nonzero. [Geometric lapse and compatibility condition](../../../modular-theory/curved-modular-ball/docs/geometric_lapse.md)
+
+| State tangent | Entropy slope | Trace-lapse energy slope | Statistical residual | Residual with unit mean boundary slope |
+|---|---:|---:|---:|---:|
+| Localized particle–hole occupations | +16.869955 | +14.841415 | +2.028539 | +1.277941 |
+| Regional energy-current unitary | 0, exact | −1.178991 | +1.178991 | +1.238618 |
+
+All entries are in nats per unit of the respective preparation parameter. The three columns preceding the final control are $\mathrm{Tr}(k\,\delta C)$, $\mathrm{Tr}(k_w\,\delta C)$, and their difference. The second normalization uses the same state tangents.
+
+For the occupation path, project the same compactly supported spinor seed used in the flat test onto the empty and filled bands of the actual inhomogeneous vacuum. Normalize each global projection, increase the empty-mode occupation by $t$, and decrease the filled-mode occupation by $t$ in a new quasifree state. This preserves mean global charge. The seed is supported inside the ball, so the **regional restrictions** of its two global projections follow exactly from the archived restricted covariance. The particle and hole have probabilities 0.98165 and 0.96907 in the ball. One-sided finite entropy differences extrapolate to 16.869944. At $t=0.01$ the entropy increase is 0.101520 nats and relative entropy is 0.0671795 nats.
+
+For the unitary path take $G=i[H_B,k_w]/(2\pi)$ and conjugate the regional covariance by $e^{itG}$. The generator is supported inside the ball and is constructed from the independent lapse and native hoppings. The entropy is constant by unitary invariance. The local energy contribution and the statistical residual cancel to first order. The one-particle modular generator still changes, with $\|\dot k\|_F=17.26817$. This provides a direct check that a nonzero statistical residual requires no shear or curvature *variation* on this background. The size of the residual on this finite ball does not determine a continuum coefficient or a backreaction law.
+
+Run `python -B investigations/emergent-geometry/state-dependence/code/curved_state_variation.py` at the workspace root. [Calculation](../code/curved_state_variation.py) · [Finite displacements, modular susceptibilities and archive hash](../results/curved_state_variation.json)

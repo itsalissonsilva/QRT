@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\input{preamble}
+\title{Supplementary Material for\\ ``Foundations of Quantum Relational Theory: Operational Locality from Quantum Information Flow''}
+\author{[Author names withheld in this draft]}
+\date{Draft of 28 November 2026}
+\begin{document}
+\maketitle
+
+\section*{S1. Extended numerical tables}
+The tables below are generated automatically from the archived JSON results by the script\\ \texttt{research-history/experiments/07-continuum/make\_supplement\_tables.py}; no number is transcribed by hand. Theorem, table and section numbers refer to the main text.
+
+\input{supplement_tables}
+
+\clearpage
+\section*{S2. Reproducibility and code availability}
+The complete package \texttt{research-history/experiments/07-continuum/} contains:
+\begin{itemize}[leftmargin=*]
+\item six analysis scripts;
+\item a figure script and a table generator;
+\item a 17-test regression suite;
+\item a README with the exact commands.
+\end{itemize}
+To rebuild everything:
+\begin{verbatim}
+python research-history/experiments/07-continuum/output_windows.py
+python research-history/experiments/07-continuum/influence.py
+python research-history/experiments/07-continuum/obstruction.py
+python research-history/experiments/07-continuum/dirac.py
+python research-history/experiments/07-continuum/universality.py
+python research-history/experiments/07-continuum/interface_selection.py   # ~6 min
+python research-history/experiments/07-continuum/plot_results.py
+python research-history/experiments/07-continuum/make_supplement_tables.py
+python -m pytest research-history/experiments/07-continuum/tests -q
+\end{verbatim}
+Seeds and parameters are stored in the JSON outputs. Floating-point results may differ in trailing digits across BLAS builds. The interface-selection optimisation is deterministic for fixed seeds on a fixed platform, but its trajectories can change under different rounding, so the conclusions are stated as orderings of scores, not exact values.
+
+\section*{S3. Excluded material}
+Earlier exploratory work on tensor-spectral prices, causal sets from rewriting systems and modular generator fits is excluded. Either it lies outside the thesis of this paper, or its provenance or convergence could not be established (see Appendix~C of the main text).
+
+\end{document}
