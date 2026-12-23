@@ -1,0 +1,13 @@
+{
+  "program": "make_figures.py",
+  "source_sha256": "7a0adfc82f1c82a8bc6d5d26f0e037a5be7a14da54db5538c25052f6a5169b96",
+  "started_utc": "2026-11-28T16:32:42.869080+00:00",
+  "python_assert_source_sites": [],
+  "instrumentation": "counter inserted after each successful Python assert; no source file changed",
+  "status": "success",
+  "finished_utc": "2026-11-28T16:32:46.781272+00:00",
+  "elapsed_seconds": 3.912818500000867,
+  "successful_python_assert_executions": 0,
+  "assertion_executions_by_line": {},
+  "counting_note": "Repeated successful Python assert executions are counted; named check() cases are separate and must not be added as independent-theorem counts."
+}

@@ -1,0 +1,899 @@
+{
+  "2": [
+    {
+      "time": 0.0,
+      "geometry_excitation": 0.72,
+      "shape_Q12_sum": -1.53,
+      "entropy_geometry": 2.7702485264084045,
+      "entropy_matter": 0.787034528004259,
+      "entropy_joint": 2.964329736965189,
+      "energy": 1.0
+    },
+    {
+      "time": 0.125,
+      "geometry_excitation": 0.7187220438186928,
+      "shape_Q12_sum": -1.5312779561813072,
+      "entropy_geometry": 2.7700452081455778,
+      "entropy_matter": 0.7891203703703328,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 0.25,
+      "geometry_excitation": 0.7149535021548246,
+      "shape_Q12_sum": -1.5350464978451757,
+      "entropy_geometry": 2.7693719666993557,
+      "entropy_matter": 0.7951911097542186,
+      "entropy_joint": 2.964329736965189,
+      "energy": 1.0
+    },
+    {
+      "time": 0.375,
+      "geometry_excitation": 0.7088870162529495,
+      "shape_Q12_sum": -1.54111298374705,
+      "entropy_geometry": 2.7680564264812926,
+      "entropy_matter": 0.8047172028014428,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 0.5,
+      "geometry_excitation": 0.7008326942393521,
+      "shape_Q12_sum": -1.5491673057606472,
+      "entropy_geometry": 2.765865687943574,
+      "entropy_matter": 0.8169096503369245,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 0.625,
+      "geometry_excitation": 0.6912022589381739,
+      "shape_Q12_sum": -1.5587977410618263,
+      "entropy_geometry": 2.762575431429783,
+      "entropy_matter": 0.8308328587419215,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 0.75,
+      "geometry_excitation": 0.6804880013222863,
+      "shape_Q12_sum": -1.5695119986777133,
+      "entropy_geometry": 2.7580451601559086,
+      "entropy_matter": 0.8455205466228415,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 0.875,
+      "geometry_excitation": 0.6692376154616242,
+      "shape_Q12_sum": -1.5807623845383758,
+      "entropy_geometry": 2.7522845070867046,
+      "entropy_matter": 0.8600735352682313,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 1.0,
+      "geometry_excitation": 0.6580262013622958,
+      "shape_Q12_sum": -1.5919737986377043,
+      "entropy_geometry": 2.7454973201403745,
+      "entropy_matter": 0.8737274757444004,
+      "entropy_joint": 2.964329736965189,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 1.125,
+      "geometry_excitation": 0.6474268668622791,
+      "shape_Q12_sum": -1.6025731331377209,
+      "entropy_geometry": 2.738093461689016,
+      "entropy_matter": 0.8858872149827635,
+      "entropy_joint": 2.964329736965189,
+      "energy": 1.0
+    },
+    {
+      "time": 1.25,
+      "geometry_excitation": 0.637981431363255,
+      "shape_Q12_sum": -1.6120185686367452,
+      "entropy_geometry": 2.7306623411182462,
+      "entropy_matter": 0.8961307374042584,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 1.375,
+      "geometry_excitation": 0.6301727289724683,
+      "shape_Q12_sum": -1.6198272710275312,
+      "entropy_geometry": 2.723907362372276,
+      "entropy_matter": 0.9041894752893656,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 1.5,
+      "geometry_excitation": 0.6243999268694513,
+      "shape_Q12_sum": -1.6256000731305489,
+      "entropy_geometry": 2.7185473963902798,
+      "entropy_matter": 0.9099138804675515,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 1.625,
+      "geometry_excitation": 0.6209581205794443,
+      "shape_Q12_sum": -1.6290418794205563,
+      "entropy_geometry": 2.7152001727153747,
+      "entropy_matter": 0.913233933242196,
+      "entropy_joint": 2.9643297369651895,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 1.75,
+      "geometry_excitation": 0.6200232492073741,
+      "shape_Q12_sum": -1.6299767507926262,
+      "entropy_geometry": 2.714271154061071,
+      "entropy_matter": 0.914123854897827,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 1.875,
+      "geometry_excitation": 0.6216431017391879,
+      "shape_Q12_sum": -1.6283568982608125,
+      "entropy_geometry": 2.715875464096685,
+      "entropy_matter": 0.9125786731682133,
+      "entropy_joint": 2.964329736965189,
+      "energy": 1.0000000000000002
+    },
+    {
+      "time": 2.0,
+      "geometry_excitation": 0.6257348741526514,
+      "shape_Q12_sum": -1.6242651258473488,
+      "entropy_geometry": 2.719814996664073,
+      "entropy_matter": 0.9086075518139658,
+      "entropy_joint": 2.9643297369651895,
+      "energy": 1.0
+    },
+    {
+      "time": 2.125,
+      "geometry_excitation": 0.6320894022138335,
+      "shape_Q12_sum": -1.6179105977861665,
+      "entropy_geometry": 2.7256176089892477,
+      "entropy_matter": 0.9022452659913505,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 2.25,
+      "geometry_excitation": 0.640381853586131,
+      "shape_Q12_sum": -1.6096181464138688,
+      "entropy_geometry": 2.732626693860092,
+      "entropy_matter": 0.8935794425026775,
+      "entropy_joint": 2.964329736965188,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 2.375,
+      "geometry_excitation": 0.6501883326899677,
+      "shape_Q12_sum": -1.5998116673100329,
+      "entropy_geometry": 2.7401164651419103,
+      "entropy_matter": 0.8827878202476243,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 2.5,
+      "geometry_excitation": 0.6610075495018384,
+      "shape_Q12_sum": -1.5889924504981616,
+      "entropy_geometry": 2.747405694930905,
+      "entropy_matter": 0.8701773285763315,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 2.625,
+      "geometry_excitation": 0.6722864446216781,
+      "shape_Q12_sum": -1.5777135553783221,
+      "entropy_geometry": 2.753948439556661,
+      "entropy_matter": 0.856215488751644,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0000000000000002
+    },
+    {
+      "time": 2.75,
+      "geometry_excitation": 0.683448460700018,
+      "shape_Q12_sum": -1.5665515392999816,
+      "entropy_geometry": 2.7593893455148084,
+      "entropy_matter": 0.8415445555375689,
+      "entropy_joint": 2.964329736965188,
+      "energy": 0.9999999999999997
+    },
+    {
+      "time": 2.875,
+      "geometry_excitation": 0.693923015039132,
+      "shape_Q12_sum": -1.556076984960868,
+      "entropy_geometry": 2.7635794944318377,
+      "entropy_matter": 0.8269699300071385,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    },
+    {
+      "time": 3.0,
+      "geometry_excitation": 0.7031746667804555,
+      "shape_Q12_sum": -1.5468253332195454,
+      "entropy_geometry": 2.7665551394566577,
+      "entropy_matter": 0.8134168896334237,
+      "entropy_joint": 2.9643297369651895,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 3.125,
+      "geometry_excitation": 0.710730487702783,
+      "shape_Q12_sum": -1.539269512297217,
+      "entropy_geometry": 2.7684864968145426,
+      "entropy_matter": 0.8018541218600944,
+      "entropy_joint": 2.964329736965188,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 3.25,
+      "geometry_excitation": 0.7162042374840133,
+      "shape_Q12_sum": -1.5337957625159868,
+      "entropy_geometry": 2.7696076184934597,
+      "entropy_matter": 0.7931894813688408,
+      "entropy_joint": 2.964329736965189,
+      "energy": 1.0
+    },
+    {
+      "time": 3.375,
+      "geometry_excitation": 0.7193161076294317,
+      "shape_Q12_sum": -1.530683892370568,
+      "entropy_geometry": 2.770141294099333,
+      "entropy_matter": 0.788152483585475,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 3.5,
+      "geometry_excitation": 0.7199070247915289,
+      "shape_Q12_sum": -1.530092975208471,
+      "entropy_geometry": 2.7702341607706398,
+      "entropy_matter": 0.7871867481535538,
+      "entropy_joint": 2.964329736965189,
+      "energy": 1.0
+    },
+    {
+      "time": 3.625,
+      "geometry_excitation": 0.7179467823207057,
+      "shape_Q12_sum": -1.532053217679293,
+      "entropy_geometry": 2.7699157039326714,
+      "entropy_matter": 0.7903789819509639,
+      "entropy_joint": 2.9643297369651878,
+      "energy": 0.9999999999999994
+    },
+    {
+      "time": 3.75,
+      "geometry_excitation": 0.7135355843762622,
+      "shape_Q12_sum": -1.5364644156237381,
+      "entropy_geometry": 2.7690901253773266,
+      "entropy_matter": 0.7974446049436434,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0000000000000002
+    },
+    {
+      "time": 3.875,
+      "geometry_excitation": 0.7068989236653989,
+      "shape_Q12_sum": -1.5431010763346005,
+      "entropy_geometry": 2.767562891584883,
+      "entropy_matter": 0.8077743231540957,
+      "entropy_joint": 2.9643297369651878,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 4.0,
+      "geometry_excitation": 0.698376054651265,
+      "shape_Q12_sum": -1.5516239453487355,
+      "entropy_geometry": 2.765096083793837,
+      "entropy_matter": 0.8205279877014615,
+      "entropy_joint": 2.9643297369651886,
+      "energy": 1.0
+    }
+  ],
+  "3": [
+    {
+      "time": 0.0,
+      "geometry_excitation": 0.72,
+      "shape_Q12_sum": -1.53,
+      "entropy_geometry": 2.7702485264084045,
+      "entropy_matter": 0.9005647582745451,
+      "entropy_joint": 3.0778599672354754,
+      "energy": 1.0
+    },
+    {
+      "time": 0.125,
+      "geometry_excitation": 0.7171945103838271,
+      "shape_Q12_sum": -1.5328054896161731,
+      "entropy_geometry": 2.7697855883242006,
+      "entropy_matter": 0.9062493593400954,
+      "entropy_joint": 3.077859967235476,
+      "energy": 1.0
+    },
+    {
+      "time": 0.25,
+      "geometry_excitation": 0.7089926989531211,
+      "shape_Q12_sum": -1.5410073010468794,
+      "entropy_geometry": 2.7680817977890113,
+      "entropy_matter": 0.9223439516468105,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 0.375,
+      "geometry_excitation": 0.6960221138024995,
+      "shape_Q12_sum": -1.5539778861975004,
+      "entropy_geometry": 2.764313955050704,
+      "entropy_matter": 0.9463038949642817,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 1.0
+    },
+    {
+      "time": 0.5,
+      "geometry_excitation": 0.6792751778943922,
+      "shape_Q12_sum": -1.5707248221056085,
+      "entropy_geometry": 2.757473960639831,
+      "entropy_matter": 0.974777332949871,
+      "entropy_joint": 3.0778599672354754,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 0.625,
+      "geometry_excitation": 0.6600332554504234,
+      "shape_Q12_sum": -1.589966744549577,
+      "entropy_geometry": 2.746790359144827,
+      "entropy_matter": 1.0044078334178477,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 0.75,
+      "geometry_excitation": 0.6397686104781872,
+      "shape_Q12_sum": -1.6102313895218128,
+      "entropy_geometry": 2.732129812640037,
+      "entropy_matter": 1.0323937401728593,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 0.875,
+      "geometry_excitation": 0.6200317589152751,
+      "shape_Q12_sum": -1.6299682410847245,
+      "entropy_geometry": 2.7142796489621674,
+      "entropy_matter": 1.0567520341466334,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 1.0,
+      "geometry_excitation": 0.6023328334557518,
+      "shape_Q12_sum": -1.647667166544248,
+      "entropy_geometry": 2.6950374511163675,
+      "entropy_matter": 1.0763388116334034,
+      "entropy_joint": 3.077859967235475,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 1.125,
+      "geometry_excitation": 0.5880260382340021,
+      "shape_Q12_sum": -1.661973961765998,
+      "entropy_geometry": 2.6770460228614246,
+      "entropy_matter": 1.0907002209359085,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 1.25,
+      "geometry_excitation": 0.5782060341255345,
+      "shape_Q12_sum": -1.6717939658744658,
+      "entropy_geometry": 2.6633244523488253,
+      "entropy_matter": 1.0998271936839177,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 1.375,
+      "geometry_excitation": 0.5736241825728154,
+      "shape_Q12_sum": -1.6763758174271843,
+      "entropy_geometry": 2.6565132533940536,
+      "entropy_matter": 1.1038874009863722,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 1.5,
+      "geometry_excitation": 0.5746310564018626,
+      "shape_Q12_sum": -1.6753689435981367,
+      "entropy_geometry": 2.65803312213343,
+      "entropy_matter": 1.1030058543475936,
+      "entropy_joint": 3.077859967235475,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 1.625,
+      "geometry_excitation": 0.5811496163197988,
+      "shape_Q12_sum": -1.6688503836802009,
+      "entropy_geometry": 2.667560598450822,
+      "entropy_matter": 1.0971525660916313,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 1.75,
+      "geometry_excitation": 0.5926811054494734,
+      "shape_Q12_sum": -1.6573188945505262,
+      "entropy_geometry": 2.6831519520474627,
+      "entropy_matter": 1.0861677859283323,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 1.875,
+      "geometry_excitation": 0.6083432108905504,
+      "shape_Q12_sum": -1.6416567891094491,
+      "entropy_geometry": 2.7019319643722364,
+      "entropy_matter": 1.069917912399354,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 2.0,
+      "geometry_excitation": 0.6269375724380573,
+      "shape_Q12_sum": -1.6230624275619423,
+      "entropy_geometry": 2.7209424684685968,
+      "entropy_matter": 1.0485400072123947,
+      "entropy_joint": 3.077859967235474,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 2.125,
+      "geometry_excitation": 0.6470414731399694,
+      "shape_Q12_sum": -1.602958526860031,
+      "entropy_geometry": 2.7378058001182013,
+      "entropy_matter": 1.0227101495120952,
+      "entropy_joint": 3.0778599672354754,
+      "energy": 1.0
+    },
+    {
+      "time": 2.25,
+      "geometry_excitation": 0.6671166961418198,
+      "shape_Q12_sum": -1.5828833038581807,
+      "entropy_geometry": 2.7510814771552843,
+      "entropy_matter": 0.9938626636419656,
+      "entropy_joint": 3.0778599672354754,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 2.375,
+      "geometry_excitation": 0.685627218816135,
+      "shape_Q12_sum": -1.5643727811838652,
+      "entropy_geometry": 2.7603333763189997,
+      "entropy_matter": 0.9642870111491462,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 1.0
+    },
+    {
+      "time": 2.5,
+      "geometry_excitation": 0.7011567390042034,
+      "shape_Q12_sum": -1.5488432609957967,
+      "entropy_geometry": 2.7659636539635932,
+      "entropy_matter": 0.9370284941719766,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 1.0
+    },
+    {
+      "time": 2.625,
+      "geometry_excitation": 0.7125170410433413,
+      "shape_Q12_sum": -1.5374829589566592,
+      "entropy_geometry": 2.768878024500841,
+      "entropy_matter": 0.9155217143205179,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 2.75,
+      "geometry_excitation": 0.7188389101315282,
+      "shape_Q12_sum": -1.5311610898684713,
+      "entropy_geometry": 2.7700643264183986,
+      "entropy_matter": 0.902928821612793,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 2.875,
+      "geometry_excitation": 0.7196386388665361,
+      "shape_Q12_sum": -1.5303613611334632,
+      "entropy_geometry": 2.7701923170801566,
+      "entropy_matter": 0.9013022564322184,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 0.9999999999999996
+    },
+    {
+      "time": 3.0,
+      "geometry_excitation": 0.714855037321225,
+      "shape_Q12_sum": -1.5351449626787756,
+      "entropy_geometry": 2.769352899284299,
+      "entropy_matter": 0.9109186000473889,
+      "entropy_joint": 3.0778599672354754,
+      "energy": 1.0
+    },
+    {
+      "time": 3.125,
+      "geometry_excitation": 0.7048541148900466,
+      "shape_Q12_sum": -1.5451458851099535,
+      "entropy_geometry": 2.7670230362885406,
+      "entropy_matter": 0.9301811264776553,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 3.25,
+      "geometry_excitation": 0.6904010756829879,
+      "shape_Q12_sum": -1.559598924317012,
+      "entropy_geometry": 2.762268525749199,
+      "entropy_matter": 0.9561571143194596,
+      "entropy_joint": 3.0778599672354745,
+      "energy": 1.0
+    },
+    {
+      "time": 3.375,
+      "geometry_excitation": 0.6726017701932533,
+      "shape_Q12_sum": -1.5773982298067444,
+      "entropy_geometry": 2.7541161464134705,
+      "entropy_matter": 0.9854103226648294,
+      "entropy_joint": 3.0778599672354723,
+      "energy": 0.999999999999999
+    },
+    {
+      "time": 3.5,
+      "geometry_excitation": 0.6528180829679325,
+      "shape_Q12_sum": -1.597181917032066,
+      "entropy_geometry": 2.7419810487592255,
+      "entropy_matter": 1.014734441111475,
+      "entropy_joint": 3.0778599672354736,
+      "energy": 0.9999999999999992
+    },
+    {
+      "time": 3.625,
+      "geometry_excitation": 0.6325637302546677,
+      "shape_Q12_sum": -1.6174362697453337,
+      "entropy_geometry": 2.726035572056164,
+      "entropy_matter": 1.0416046727905708,
+      "entropy_joint": 3.0778599672354763,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 3.75,
+      "geometry_excitation": 0.6133884404958041,
+      "shape_Q12_sum": -1.6366115595041961,
+      "entropy_geometry": 2.707430288746122,
+      "entropy_matter": 1.064346359642891,
+      "entropy_joint": 3.077859967235475,
+      "energy": 1.0
+    },
+    {
+      "time": 3.875,
+      "geometry_excitation": 0.5967593794087679,
+      "shape_Q12_sum": -1.6532406205912316,
+      "entropy_geometry": 2.688299262089381,
+      "entropy_matter": 1.0820862485474734,
+      "entropy_joint": 3.077859967235475,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 4.0,
+      "geometry_excitation": 0.5839488922173695,
+      "shape_Q12_sum": -1.666051107782629,
+      "entropy_geometry": 2.671490368988536,
+      "entropy_matter": 1.0945606147678546,
+      "entropy_joint": 3.0778599672354736,
+      "energy": 0.9999999999999996
+    }
+  ],
+  "4": [
+    {
+      "time": 0.0,
+      "geometry_excitation": 0.72,
+      "shape_Q12_sum": -1.5299999999999998,
+      "entropy_geometry": 2.7702485264084045,
+      "entropy_matter": 0.9811157385610436,
+      "entropy_joint": 3.1584109475219746,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 0.125,
+      "geometry_excitation": 0.7156735217499945,
+      "shape_Q12_sum": -1.5343264782500057,
+      "entropy_geometry": 2.7695091087869868,
+      "entropy_matter": 0.9910556480912821,
+      "entropy_joint": 3.158410947521974,
+      "energy": 1.0
+    },
+    {
+      "time": 0.25,
+      "geometry_excitation": 0.703134520271691,
+      "shape_Q12_sum": -1.54686547972831,
+      "entropy_geometry": 2.766543683782417,
+      "entropy_matter": 1.018340186747815,
+      "entropy_joint": 3.1584109475219746,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 0.375,
+      "geometry_excitation": 0.683659459498563,
+      "shape_Q12_sum": -1.5663405405014361,
+      "entropy_geometry": 2.7594824427493316,
+      "entropy_matter": 1.0567578314780568,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 0.9999999999999996
+    },
+    {
+      "time": 0.5,
+      "geometry_excitation": 0.6592308906506694,
+      "shape_Q12_sum": -1.59076910934933,
+      "entropy_geometry": 2.7462775541209896,
+      "entropy_matter": 1.0991603656390576,
+      "entropy_joint": 3.158410947521973,
+      "energy": 0.9999999999999997
+    },
+    {
+      "time": 0.625,
+      "geometry_excitation": 0.6323356295350497,
+      "shape_Q12_sum": -1.6176643704649507,
+      "entropy_geometry": 2.725834837551981,
+      "entropy_matter": 1.1395174386658797,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 0.75,
+      "geometry_excitation": 0.6057115999692307,
+      "shape_Q12_sum": -1.644288400030769,
+      "entropy_geometry": 2.698959946587535,
+      "entropy_matter": 1.1737972894092177,
+      "entropy_joint": 3.1584109475219724,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 0.875,
+      "geometry_excitation": 0.582069114537779,
+      "shape_Q12_sum": -1.6679308854622215,
+      "entropy_geometry": 2.668861948674073,
+      "entropy_matter": 1.2000064272215338,
+      "entropy_joint": 3.158410947521974,
+      "energy": 1.0
+    },
+    {
+      "time": 1.0,
+      "geometry_excitation": 0.5638149661582288,
+      "shape_Q12_sum": -1.6861850338417714,
+      "entropy_geometry": 2.640997366053889,
+      "entropy_matter": 1.2177288814001417,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0
+    },
+    {
+      "time": 1.125,
+      "geometry_excitation": 0.5528074177937914,
+      "shape_Q12_sum": -1.697192582206208,
+      "entropy_geometry": 2.6219464521191003,
+      "entropy_matter": 1.2274111125915579,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 0.9999999999999997
+    },
+    {
+      "time": 1.25,
+      "geometry_excitation": 0.5501670322346941,
+      "shape_Q12_sum": -1.6998329677653055,
+      "entropy_geometry": 2.6170974532028235,
+      "entropy_matter": 1.2296242836424154,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 1.375,
+      "geometry_excitation": 0.5561625993795967,
+      "shape_Q12_sum": -1.6938374006204029,
+      "entropy_geometry": 2.6279479164630972,
+      "entropy_matter": 1.224538164101284,
+      "entropy_joint": 3.158410947521973,
+      "energy": 0.9999999999999997
+    },
+    {
+      "time": 1.5,
+      "geometry_excitation": 0.570183773561467,
+      "shape_Q12_sum": -1.6798162264385321,
+      "entropy_geometry": 2.6512196374123485,
+      "entropy_matter": 1.2117854318319894,
+      "entropy_joint": 3.158410947521973,
+      "energy": 0.9999999999999998
+    },
+    {
+      "time": 1.625,
+      "geometry_excitation": 0.5908032064241314,
+      "shape_Q12_sum": -1.6591967935758685,
+      "entropy_geometry": 2.6807187286207252,
+      "entropy_matter": 1.1907644337126282,
+      "entropy_joint": 3.158410947521974,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 1.75,
+      "geometry_excitation": 0.6159218502544659,
+      "shape_Q12_sum": -1.634078149745535,
+      "entropy_geometry": 2.7100940033623533,
+      "entropy_matter": 1.1612743003038442,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 1.875,
+      "geometry_excitation": 0.6429826399653739,
+      "shape_Q12_sum": -1.6070173600346265,
+      "entropy_geometry": 2.7346963887076425,
+      "entropy_matter": 1.1242722473649327,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 1.0000000000000002
+    },
+    {
+      "time": 2.0,
+      "geometry_excitation": 0.6692308010130394,
+      "shape_Q12_sum": -1.5807691989869608,
+      "entropy_geometry": 2.7522807017275555,
+      "entropy_matter": 1.0825161576050581,
+      "entropy_joint": 3.158410947521974,
+      "energy": 1.0
+    },
+    {
+      "time": 2.125,
+      "geometry_excitation": 0.6919942840356887,
+      "shape_Q12_sum": -1.5580057159643108,
+      "entropy_geometry": 2.7628737983915648,
+      "entropy_matter": 1.0408621562937854,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 1.0
+    },
+    {
+      "time": 2.25,
+      "geometry_excitation": 0.7089557781111608,
+      "shape_Q12_sum": -1.5410442218888383,
+      "entropy_geometry": 2.768072944086585,
+      "entropy_matter": 1.0059432501110548,
+      "entropy_joint": 3.158410947521973,
+      "energy": 0.9999999999999996
+    },
+    {
+      "time": 2.375,
+      "geometry_excitation": 0.7183886118228648,
+      "shape_Q12_sum": -1.5316113881771343,
+      "entropy_geometry": 2.769990080286967,
+      "entropy_matter": 0.9848512804114491,
+      "entropy_joint": 3.158410947521973,
+      "energy": 0.9999999999999996
+    },
+    {
+      "time": 2.5,
+      "geometry_excitation": 0.7193325275263389,
+      "shape_Q12_sum": -1.5306674724736602,
+      "entropy_geometry": 2.7701439111064157,
+      "entropy_matter": 0.9826679723141993,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 0.9999999999999997
+    },
+    {
+      "time": 2.625,
+      "geometry_excitation": 0.7116914350860325,
+      "shape_Q12_sum": -1.5383085649139672,
+      "entropy_geometry": 2.7687001789971633,
+      "entropy_matter": 0.9999581912517357,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 2.75,
+      "geometry_excitation": 0.6962431938019278,
+      "shape_Q12_sum": -1.5537568061980713,
+      "entropy_geometry": 2.7643892767653924,
+      "entropy_matter": 1.0324509603418928,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 0.9999999999999996
+    },
+    {
+      "time": 2.875,
+      "geometry_excitation": 0.6745604267308846,
+      "shape_Q12_sum": -1.5754395732691155,
+      "entropy_geometry": 2.7551395204760687,
+      "entropy_matter": 1.073249983079211,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0
+    },
+    {
+      "time": 3.0,
+      "geometry_excitation": 0.6488504284642622,
+      "shape_Q12_sum": -1.6011495715357376,
+      "entropy_geometry": 2.739144691600504,
+      "entropy_matter": 1.1154685507258655,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 0.9999999999999999
+    },
+    {
+      "time": 3.125,
+      "geometry_excitation": 0.621730463668137,
+      "shape_Q12_sum": -1.6282695363318656,
+      "entropy_geometry": 2.715961262563147,
+      "entropy_matter": 1.1538091340355106,
+      "entropy_joint": 3.1584109475219755,
+      "energy": 1.0000000000000009
+    },
+    {
+      "time": 3.25,
+      "geometry_excitation": 0.595961330879716,
+      "shape_Q12_sum": -1.6540386691202844,
+      "entropy_geometry": 2.6873066234537806,
+      "entropy_matter": 1.1850667541586581,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 3.375,
+      "geometry_excitation": 0.5741663146291323,
+      "shape_Q12_sum": -1.6758336853708675,
+      "entropy_geometry": 2.6573332317878795,
+      "entropy_matter": 1.2079392326996155,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0
+    },
+    {
+      "time": 3.5,
+      "geometry_excitation": 0.5585641364167773,
+      "shape_Q12_sum": -1.691435863583223,
+      "entropy_geometry": 2.632136856834325,
+      "entropy_matter": 1.222439837102827,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0
+    },
+    {
+      "time": 3.625,
+      "geometry_excitation": 0.550743090000027,
+      "shape_Q12_sum": -1.6992569099999741,
+      "entropy_geometry": 2.6181650400134022,
+      "entropy_matter": 1.2291450010010303,
+      "entropy_joint": 3.1584109475219746,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 3.75,
+      "geometry_excitation": 0.5514993539015716,
+      "shape_Q12_sum": -1.6985006460984295,
+      "entropy_geometry": 2.6195583592155147,
+      "entropy_matter": 1.2285127652042622,
+      "entropy_joint": 3.1584109475219737,
+      "energy": 1.0000000000000004
+    },
+    {
+      "time": 3.875,
+      "geometry_excitation": 0.5607559408432627,
+      "shape_Q12_sum": -1.6892440591567373,
+      "entropy_geometry": 2.635884424905284,
+      "entropy_matter": 1.220494004972121,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 1.0
+    },
+    {
+      "time": 4.0,
+      "geometry_excitation": 0.5775705350116305,
+      "shape_Q12_sum": -1.6724294649883698,
+      "entropy_geometry": 2.662395705477116,
+      "entropy_matter": 1.2045714455872318,
+      "entropy_joint": 3.1584109475219733,
+      "energy": 1.0
+    }
+  ]
+}

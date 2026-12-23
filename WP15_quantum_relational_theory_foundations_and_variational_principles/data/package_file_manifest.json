@@ -1,0 +1,272 @@
+{
+  "created_utc": "2026-11-28T16:33:48.665740+00:00",
+  "exclusions": "*.log, *manifest*, package_audit.json, package_validation.json, execution_*, __pycache__, *.pyc",
+  "files": [
+    {
+      "path": "code/audit_package.py",
+      "size_bytes": 20098,
+      "sha256": "5ff9cd10e0513aed1479e2e2f45ed6b2f0caa6a71617ef8e8bb033fcda0a93f1"
+    },
+    {
+      "path": "code/build_manuscript.py",
+      "size_bytes": 11816,
+      "sha256": "7c84f2705a7b3f3349bb73d66bddcd99c2b75b6546d02b75a6ec7ccdce65f966"
+    },
+    {
+      "path": "code/dynamical_relational_equilibrium.py",
+      "size_bytes": 16272,
+      "sha256": "e6d9c45818a8940322d724d00fca2493a494da0412a09c334572a90749536e98"
+    },
+    {
+      "path": "code/foundations_and_gravity_controls.py",
+      "size_bytes": 3802,
+      "sha256": "e30f21cdfc89b28ff6424b4602e605e5c26a9ca389da884f39c14f275f78602b"
+    },
+    {
+      "path": "code/make_figures.py",
+      "size_bytes": 10704,
+      "sha256": "7a0adfc82f1c82a8bc6d5d26f0e037a5be7a14da54db5538c25052f6a5169b96"
+    },
+    {
+      "path": "code/replica_variational_bridge.py",
+      "size_bytes": 12086,
+      "sha256": "67be866ea4f4a80165161ab59d5982c924cfd490d9d8ec20b77eb7649a8df364"
+    },
+    {
+      "path": "code/run_all.py",
+      "size_bytes": 9273,
+      "sha256": "279155250af88a4ff21f1dd8b514688699f163940e178b60c61d7bb87079f1f9"
+    },
+    {
+      "path": "code/universal_modular_equilibrium.py",
+      "size_bytes": 8565,
+      "sha256": "7709194243baf049dff8f197d8a0e977dbd2b26fcb59c8f376cdd97224815f30"
+    },
+    {
+      "path": "data/equilibrium_information_controls.json",
+      "size_bytes": 2114,
+      "sha256": "0c36f1b1a8c49f8e3d534cee1a74753dc346c7681fa4f62341eb8fd87828060d"
+    },
+    {
+      "path": "data/foundations_gravity_controls.json",
+      "size_bytes": 1968,
+      "sha256": "c399d077423c3d95a2cf1a93333c890996361798beebbfa2d48030f591723dbd"
+    },
+    {
+      "path": "data/modular_universal_controls.json",
+      "size_bytes": 3867,
+      "sha256": "8764d933cbf814a7839779de4f567f035586e538cbff55408ccbada7fbb5e131"
+    },
+    {
+      "path": "data/relational_exchange_trajectories.json",
+      "size_bytes": 29243,
+      "sha256": "06fcd955592b73e0b73fabd25ef325270f6a273dd440823fd33891b4db08dbf8"
+    },
+    {
+      "path": "data/relational_figure_arrays.csv",
+      "size_bytes": 108911,
+      "sha256": "66d566b514f7a35c6e0c44c5d8d8e81997f8f665cc8ae356682aea9739ddb843"
+    },
+    {
+      "path": "data/relational_figure_validation.json",
+      "size_bytes": 2019,
+      "sha256": "2fba7ac3283a8e23deb4a5c5ec3c1355329cca5293284b963a88c43da0285c2b"
+    },
+    {
+      "path": "data/relational_joint_equilibrium.json",
+      "size_bytes": 10671,
+      "sha256": "d614b2945dd5bd52435b931fb762d9db1fc859b217c59b36e0673aa0f5a8c19f"
+    },
+    {
+      "path": "data/relational_local_transfer.json",
+      "size_bytes": 2726,
+      "sha256": "a23c4dbd9d6b1520691c33523898ca232a350f983d565edf8b6f3affef52cd19"
+    },
+    {
+      "path": "data/replica_charge_ring.json",
+      "size_bytes": 2193,
+      "sha256": "00053afc44c1cd885f2616c6624981e0465f5d4a2d5311af9890f2668c43013d"
+    },
+    {
+      "path": "data/replica_fock_trace.json",
+      "size_bytes": 1042,
+      "sha256": "d535d032e33a12003cac08a037bd090b80a0284743dab2da0b479f369e488168"
+    },
+    {
+      "path": "data/replica_mechanical.json",
+      "size_bytes": 1709,
+      "sha256": "ffe92a3cdbcdacbbf7ce1dd44889dc0299b8f25389cf6704016b384db884408c"
+    },
+    {
+      "path": "data/replica_noncommuting.json",
+      "size_bytes": 213,
+      "sha256": "2d6d0fa4921056589f625a75cbff371855bad00f047bbe8999f5fd996eecefa2"
+    },
+    {
+      "path": "data/replica_validation.json",
+      "size_bytes": 24699,
+      "sha256": "230a87c2df89f2735f407a15d81e8f6043b89bf4cba380f86b7144299e184229"
+    },
+    {
+      "path": "figures/WP15_variational_diagnostics.pdf",
+      "size_bytes": 45481,
+      "sha256": "1edee88ff4033af9e3dddcbe79302bd3c18da3e79560aaf05b7e1a1dd4a60c6c"
+    },
+    {
+      "path": "figures/WP15_variational_diagnostics.png",
+      "size_bytes": 418672,
+      "sha256": "f3bbb1721f5612a97e3ffd7b080f673a20d264717fc40b932afca661ab8452f9"
+    },
+    {
+      "path": "ledgers/action_realization_baseline.md",
+      "size_bytes": 6786,
+      "sha256": "6ee4814abde622184df56132bf1497ecddcfca159c51d1ef1fa2a0d8e93c003e"
+    },
+    {
+      "path": "ledgers/action_realization_sources.md",
+      "size_bytes": 4750,
+      "sha256": "5131b037e60302d97310899064e09b3ecf84fc774cea468965ebbbcf24bfcf9b"
+    },
+    {
+      "path": "ledgers/foundational_axioms.md",
+      "size_bytes": 3514,
+      "sha256": "9abdceb0139f7115ed471d48b9900b80da422c93289dc887b9ac29205e2286f4"
+    },
+    {
+      "path": "ledgers/foundational_baseline.md",
+      "size_bytes": 4177,
+      "sha256": "211987c206943027c0311a9ecc1ed274df425718cde932127811eb695b4817d6"
+    },
+    {
+      "path": "ledgers/historical_development.md",
+      "size_bytes": 7192,
+      "sha256": "70820c5cfbdb40c1759be032557f4fbad662a9995436cf1bef565353f5da5941"
+    },
+    {
+      "path": "ledgers/literature_verification.md",
+      "size_bytes": 3666,
+      "sha256": "34d7e6dc5711799e59899fa5163da750646b90d31deaa7a4b7e6985237e7ad51"
+    },
+    {
+      "path": "ledgers/modular_equilibrium_baseline.md",
+      "size_bytes": 9051,
+      "sha256": "93b74f79d72477419b96fc710d146523c5b9a1efcbf30083fc1542b57075257d"
+    },
+    {
+      "path": "ledgers/modular_equilibrium_sources.md",
+      "size_bytes": 10319,
+      "sha256": "4222753140e4c1228b9f5b3fbae7aa425b5dbd74c29439dbdf0a1b200748388a"
+    },
+    {
+      "path": "ledgers/negative_results.md",
+      "size_bytes": 5926,
+      "sha256": "773810d8bfa6774b70b4537a207db5f893750b3cd77f35ef99c57aa8d6c639a0"
+    },
+    {
+      "path": "ledgers/physical_postulates_and_conjectures.md",
+      "size_bytes": 3435,
+      "sha256": "e36d3ada1602fd41c0771e4154e84c2bd4edc272e5854e8c4cf469e1aa512164"
+    },
+    {
+      "path": "ledgers/statistical_baseline.md",
+      "size_bytes": 9298,
+      "sha256": "ae9a6862e9641682c02e9fdfbd5bd9670c01734ab789371197fb999b9102d763"
+    },
+    {
+      "path": "ledgers/statistical_sources.md",
+      "size_bytes": 4837,
+      "sha256": "c288c56c0d63383b5df86ce05d8dfd40a6fe547e4600fc2687d46ee84e9eeeba"
+    },
+    {
+      "path": "ledgers/theorem_dependencies.md",
+      "size_bytes": 5399,
+      "sha256": "07aa364085d81595137822740ea421aaae5ee63289ee5cee81e0a39390ca3da4"
+    },
+    {
+      "path": "ledgers/variational_principle_comparison.md",
+      "size_bytes": 4658,
+      "sha256": "78930805de8e61944016ec1f355e4bec86e558a3504b4a731ac3e23110e013d5"
+    },
+    {
+      "path": "logs/research_log.md",
+      "size_bytes": 5114,
+      "sha256": "4c67bfcd1e1eadc1fb7b1e5e2d48a0ef2f0bd020fa028f7496c83dadabfaa6d3"
+    },
+    {
+      "path": "Quantum_Relational_Theory_Foundations_and_Gravitational_Equilibrium.md",
+      "size_bytes": 186134,
+      "sha256": "379e50944a3484fb3098eead02d33e6bd3a6b648755b5049272fc363bb2a1f91"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 6350,
+      "sha256": "56dffae8e5081039119a69f75b934b3039cf52c012999a1266457306b46ed8d3"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 151,
+      "sha256": "75a573a212f5ce0c693c0277724a21b5ba5dd14c9f2fab2a944ef1572038398a"
+    },
+    {
+      "path": "testbed_realization_dictionary.md",
+      "size_bytes": 8264,
+      "sha256": "c009b3fdd7395dad4bcafd6407c3c8502a1e9e3b743acb1602886eac42f2dac1"
+    },
+    {
+      "path": "WP15_final_synthesis.md",
+      "size_bytes": 18208,
+      "sha256": "86aea3d3f2961ef65a60b2bc0cdd165d69c2b88f0af21518a8d84da623193b63"
+    },
+    {
+      "path": "WP15_REQUEST.md",
+      "size_bytes": 66192,
+      "sha256": "8687a315d34f8f19cdc29e734df4fc46dc2ffcb4fd19f3094c0f1c37535ad550"
+    },
+    {
+      "path": "WP15A_model_independent_qrt_foundations.md",
+      "size_bytes": 15911,
+      "sha256": "242a4d0d6816491dd6e331fe3512295a446382efcf57065720905ea0501b735b"
+    },
+    {
+      "path": "WP15B_universal_spectral_modular_geometry.md",
+      "size_bytes": 22803,
+      "sha256": "b458f2aec066c55e409e7c35a06b87a1a8be7c8e21c1fde4b832835863ead2f1"
+    },
+    {
+      "path": "WP15C_fundamental_quantum_equilibrium.md",
+      "size_bytes": 23684,
+      "sha256": "ad7e6f14b9d2ea91e017d8ff09df5049d22d5ab0b3eaaf6d38be3e014065384b"
+    },
+    {
+      "path": "WP15D_relational_geometry_statistical_mechanics.md",
+      "size_bytes": 18705,
+      "sha256": "55f32d7b1c1f9026626404abd568177647ac7ed99edfb33b177705f906595c90"
+    },
+    {
+      "path": "WP15E_relational_partition_functions_and_effective_actions.md",
+      "size_bytes": 23731,
+      "sha256": "c1e3552d24ef24269031acd0384325a0a833d04ff3b3345e1a60d6502393f12a"
+    },
+    {
+      "path": "WP15F_physical_constraints_and_modular_charges.md",
+      "size_bytes": 20804,
+      "sha256": "95ade39dc3be88bbf63802794468bd8144d01eb9ea8b3ffb65be87c97a430b7f"
+    },
+    {
+      "path": "WP15G_spectral_modular_gravitational_equilibrium.md",
+      "size_bytes": 15358,
+      "sha256": "270debb77384b4364e7f170d261aeb6a7c57af1a1ce4d5a2fd7f156c009e760a"
+    },
+    {
+      "path": "WP15H_substrate_independent_realizations.md",
+      "size_bytes": 17619,
+      "sha256": "799e98db17e50ec94234f108756c228532f549cd5674f992eb496ba3d1f67f15"
+    },
+    {
+      "path": "WP15I_unified_quantum_relational_theory.md",
+      "size_bytes": 16085,
+      "sha256": "27922cd87f137a6b9b4bf5f2b8639b17d465d195c0d463b020e8c8009493cb56"
+    }
+  ],
+  "file_count": 53
+}

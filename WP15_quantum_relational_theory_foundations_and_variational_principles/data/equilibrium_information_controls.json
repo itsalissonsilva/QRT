@@ -1,0 +1,87 @@
+{
+  "checks": 9,
+  "passivity_activation": {
+    "energies": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "single_copy_probabilities": [
+      0.5,
+      0.4,
+      0.1
+    ],
+    "single_copy_passive": true,
+    "copies": 3,
+    "lower_energy_configuration": [
+      0,
+      0,
+      2
+    ],
+    "higher_energy_configuration": [
+      1,
+      1,
+      1
+    ],
+    "extracted_work": 0.039000000000000014,
+    "gibbs_max_higher_energy_probability_excess": -0.0028699002674074763,
+    "zero_hamiltonian_all_states_completely_passive": true
+  },
+  "self_reference_valley": [
+    {
+      "q": -0.3,
+      "relative_entropy": 0.0,
+      "entropy": 0.6175835605577156
+    },
+    {
+      "q": 0.0,
+      "relative_entropy": 0.0,
+      "entropy": 0.4973599659364365
+    },
+    {
+      "q": 0.3,
+      "relative_entropy": 0.0,
+      "entropy": 0.36457893636166916
+    }
+  ],
+  "transverse_hessian": {
+    "BKM": 0.8736479178541536,
+    "finite_difference": 0.8736479407411304
+  },
+  "information_projection": {
+    "pythagorean_error": -2.0816681711721685e-17,
+    "charge": 0.2,
+    "multiplier": 0.08647814770798165,
+    "normalized_prior_force": 0.0772702935656136,
+    "unnormalized_measure_force": -0.20000000000075513,
+    "normalization_force": 0.27727029356494626
+  },
+  "normalization_invisibility": [
+    {
+      "q": -0.4,
+      "phi": -0.11999999999999994,
+      "normalized_state_difference": 0.0,
+      "log_partition_shift": -0.12,
+      "force_shift": -0.10000000000000009
+    },
+    {
+      "q": 0.0,
+      "phi": 0.0,
+      "normalized_state_difference": 0.0,
+      "log_partition_shift": 0.0,
+      "force_shift": 0.7
+    },
+    {
+      "q": 0.4,
+      "phi": 0.44,
+      "normalized_state_difference": 1.1102230246251565e-16,
+      "log_partition_shift": 0.43999999999999984,
+      "force_shift": 1.5
+    }
+  ],
+  "comparison_map_control": {
+    "initial_entropy": 0.5004024235381879,
+    "fixed_global_state_moved_access_entropy": 0.588965207890813,
+    "common_relabelling_error": 1.1443916996305594e-16
+  }
+}

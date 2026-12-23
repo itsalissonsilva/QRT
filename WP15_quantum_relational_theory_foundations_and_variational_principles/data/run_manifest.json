@@ -1,0 +1,163 @@
+{
+  "started_utc": "2026-11-28T16:32:29.929612+00:00",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8"
+  },
+  "execution_order": [
+    "universal_modular_equilibrium.py",
+    "dynamical_relational_equilibrium.py",
+    "replica_variational_bridge.py",
+    "foundations_and_gravity_controls.py",
+    "make_figures.py"
+  ],
+  "programs": [
+    {
+      "program": "universal_modular_equilibrium.py",
+      "returncode": 0,
+      "source_sha256": "7709194243baf049dff8f197d8a0e977dbd2b26fcb59c8f376cdd97224815f30",
+      "log": "logs/universal_modular_equilibrium.log",
+      "log_sha256": "1c00c90e49eefe5630e2b72014b85aea024e1ff9ab2c0acd737ba390b593ba5b",
+      "execution_record": "data/execution_universal_modular_equilibrium.json",
+      "execution_record_sha256": "345802fed4ff75da03ff234b5e98e8e6ddc711ad146575c99b5af16da956c3a5",
+      "successful_python_assert_executions": 15,
+      "elapsed_seconds": 1.8859207999921637,
+      "outputs": [
+        {
+          "path": "data/modular_universal_controls.json",
+          "sha256": "8764d933cbf814a7839779de4f567f035586e538cbff55408ccbada7fbb5e131",
+          "size_bytes": 3867
+        },
+        {
+          "path": "data/equilibrium_information_controls.json",
+          "sha256": "0c36f1b1a8c49f8e3d534cee1a74753dc346c7681fa4f62341eb8fd87828060d",
+          "size_bytes": 2114
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "dynamical_relational_equilibrium.py",
+      "returncode": 0,
+      "source_sha256": "e6d9c45818a8940322d724d00fca2493a494da0412a09c334572a90749536e98",
+      "log": "logs/dynamical_relational_equilibrium.log",
+      "log_sha256": "6afb9f63d4a41aa13bc9f44ea70c071c2faedb39c2e4b7024b5c42c8e5f676cb",
+      "execution_record": "data/execution_dynamical_relational_equilibrium.json",
+      "execution_record_sha256": "117c09d8411c9dac911976f6cd0672c905f4fd01a9423ec65194d188bb75fad2",
+      "successful_python_assert_executions": 442,
+      "elapsed_seconds": 1.3717089999991003,
+      "outputs": [
+        {
+          "path": "data/relational_joint_equilibrium.json",
+          "sha256": "d614b2945dd5bd52435b931fb762d9db1fc859b217c59b36e0673aa0f5a8c19f",
+          "size_bytes": 10671
+        },
+        {
+          "path": "data/relational_exchange_trajectories.json",
+          "sha256": "06fcd955592b73e0b73fabd25ef325270f6a273dd440823fd33891b4db08dbf8",
+          "size_bytes": 29243
+        },
+        {
+          "path": "data/relational_local_transfer.json",
+          "sha256": "a23c4dbd9d6b1520691c33523898ca232a350f983d565edf8b6f3affef52cd19",
+          "size_bytes": 2726
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "replica_variational_bridge.py",
+      "returncode": 0,
+      "source_sha256": "67be866ea4f4a80165161ab59d5982c924cfd490d9d8ec20b77eb7649a8df364",
+      "log": "logs/replica_variational_bridge.log",
+      "log_sha256": "13ad76214cf74e74ca6e987fe8a600c358d761696ebc931ff9aa01d14f75eba6",
+      "execution_record": "data/execution_replica_variational_bridge.json",
+      "execution_record_sha256": "9aa305d54904a3a415bdcf5c70b9f639e9937f0865077369ecfd81840ac14275",
+      "successful_python_assert_executions": 0,
+      "elapsed_seconds": 2.290903300003265,
+      "outputs": [
+        {
+          "path": "data/replica_mechanical.json",
+          "sha256": "ffe92a3cdbcdacbbf7ce1dd44889dc0299b8f25389cf6704016b384db884408c",
+          "size_bytes": 1709
+        },
+        {
+          "path": "data/replica_noncommuting.json",
+          "sha256": "2d6d0fa4921056589f625a75cbff371855bad00f047bbe8999f5fd996eecefa2",
+          "size_bytes": 213
+        },
+        {
+          "path": "data/replica_charge_ring.json",
+          "sha256": "00053afc44c1cd885f2616c6624981e0465f5d4a2d5311af9890f2668c43013d",
+          "size_bytes": 2193
+        },
+        {
+          "path": "data/replica_fock_trace.json",
+          "sha256": "d535d032e33a12003cac08a037bd090b80a0284743dab2da0b479f369e488168",
+          "size_bytes": 1042
+        },
+        {
+          "path": "data/replica_validation.json",
+          "sha256": "230a87c2df89f2735f407a15d81e8f6043b89bf4cba380f86b7144299e184229",
+          "size_bytes": 24699
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "foundations_and_gravity_controls.py",
+      "returncode": 0,
+      "source_sha256": "e30f21cdfc89b28ff6424b4602e605e5c26a9ca389da884f39c14f275f78602b",
+      "log": "logs/foundations_and_gravity_controls.log",
+      "log_sha256": "bf49dcb343882c3571170097462f47242b7761808af721be1f7e7da32d4b24e4",
+      "execution_record": "data/execution_foundations_and_gravity_controls.json",
+      "execution_record_sha256": "1f08d6cf643ae8db1c78d62c2fd8d51e0b5fa6240a01deb00c5285960b2745c5",
+      "successful_python_assert_executions": 0,
+      "elapsed_seconds": 4.2134760999906575,
+      "outputs": [
+        {
+          "path": "data/foundations_gravity_controls.json",
+          "sha256": "c399d077423c3d95a2cf1a93333c890996361798beebbfa2d48030f591723dbd",
+          "size_bytes": 1968
+        }
+      ],
+      "missing_outputs": []
+    },
+    {
+      "program": "make_figures.py",
+      "returncode": 0,
+      "source_sha256": "7a0adfc82f1c82a8bc6d5d26f0e037a5be7a14da54db5538c25052f6a5169b96",
+      "log": "logs/make_figures.log",
+      "log_sha256": "2ccbe07c0893ef35c9bb424dc2d86a46c91ccec3b56126fb70ec6e1ec8c042b3",
+      "execution_record": "data/execution_make_figures.json",
+      "execution_record_sha256": "21a5c6b3dbf84d25e984b5a26a5ce869638283a153c78d0ae401b3ca10fbdaeb",
+      "successful_python_assert_executions": 0,
+      "elapsed_seconds": 3.912818500000867,
+      "outputs": [
+        {
+          "path": "figures/WP15_variational_diagnostics.pdf",
+          "sha256": "1edee88ff4033af9e3dddcbe79302bd3c18da3e79560aaf05b7e1a1dd4a60c6c",
+          "size_bytes": 45481
+        },
+        {
+          "path": "figures/WP15_variational_diagnostics.png",
+          "sha256": "f3bbb1721f5612a97e3ffd7b080f673a20d264717fc40b932afca661ab8452f9",
+          "size_bytes": 418672
+        }
+      ],
+      "missing_outputs": []
+    }
+  ],
+  "audit_status": "completed",
+  "prior_snapshot_sha256": "02ffb22bac4b511b5cabed03baceebdee3726d07772c58e7a88273dbcb8f49d1",
+  "programs_finished_utc": "2026-11-28T16:32:47.000727+00:00",
+  "all_programs_succeeded": true,
+  "audit_returncode": 0,
+  "finished_utc": "2026-11-28T16:32:48.424509+00:00",
+  "all_passed": true,
+  "package_complete": true
+}

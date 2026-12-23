@@ -1,0 +1,79 @@
+{
+  "source_files": [
+    "relational_joint_equilibrium.json",
+    "relational_exchange_trajectories.json",
+    "replica_mechanical.json"
+  ],
+  "panels_A_B_C_model": "D vacancy/shape charge shell",
+  "panel_D_model": "E separate two-level mechanical trace",
+  "checks": [
+    {
+      "name": "count-derived geometry gradients",
+      "error": 6.661338147750939e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "count-derived matter gradients",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "unequal-count residual",
+      "error": 4.996003610813204e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "balanced reference entropies",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "shape occupation identity on trajectory",
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "trajectory energy conservation",
+      "error": 9.992007221626409e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "trajectory joint entropy conservation",
+      "error": 3.1086244689504383e-15,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "mechanical beta convention",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "mechanical action reference",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "mechanical entropy reference",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "mechanical action stationarity",
+      "error": 0.0,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "mechanical entropy slope",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09
+    },
+    {
+      "name": "mechanical stable action Hessian",
+      "error": 0.0,
+      "tolerance": 1e-09
+    }
+  ],
+  "plotted_rows": 1828,
+  "figure_png": "figures/WP15_variational_diagnostics.png",
+  "figure_pdf": "figures/WP15_variational_diagnostics.pdf"
+}

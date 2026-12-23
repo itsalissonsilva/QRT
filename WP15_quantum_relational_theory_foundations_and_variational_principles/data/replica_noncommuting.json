@@ -1,0 +1,8 @@
+{
+  "beta": 0.8,
+  "q_star": 0.13,
+  "commutator_norm": 0.9022194854911969,
+  "entropy_gradient": 0.05709861163477196,
+  "action_hessian": 1.3869778909847104,
+  "BKM_susceptibility": 0.33284704533639026
+}

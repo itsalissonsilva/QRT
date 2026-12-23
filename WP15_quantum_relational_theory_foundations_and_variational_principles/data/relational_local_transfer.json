@@ -1,0 +1,135 @@
+{
+  "ring_H": [
+    [
+      1.0,
+      0.37,
+      0.0,
+      0.0,
+      0.0,
+      0.37
+    ],
+    [
+      0.37,
+      1.0,
+      0.37,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.37,
+      1.0,
+      0.37,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.37,
+      1.0,
+      0.37,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.37,
+      1.0,
+      0.37
+    ],
+    [
+      0.37,
+      0.0,
+      0.0,
+      0.0,
+      0.37,
+      1.0
+    ]
+  ],
+  "balanced_regions": [
+    {
+      "pairs_in_region": 1,
+      "region_sites": [
+        0,
+        1
+      ],
+      "complement_sites": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "entropy_slopes": {
+        "G": 1.6094379124143021,
+        "M": -1.6094379124143021,
+        "R": 0.0,
+        "C": 0.0
+      },
+      "predicted_G_slope": 1.6094379124341003,
+      "local_charge_derivative": 0.0,
+      "global_energy_derivative": 0.0,
+      "extension_entropy_identity_error": 0.0,
+      "R_complement_mutual_information_slope": 0.0,
+      "G_M_mutual_information_slope": 0.0
+    },
+    {
+      "pairs_in_region": 2,
+      "region_sites": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "complement_sites": [
+        4,
+        5
+      ],
+      "entropy_slopes": {
+        "G": 1.3862943611941958,
+        "M": -1.3862943611941958,
+        "R": 0.0,
+        "C": 0.0
+      },
+      "predicted_G_slope": 1.3862943611198906,
+      "local_charge_derivative": 0.0,
+      "global_energy_derivative": 0.0,
+      "extension_entropy_identity_error": 2.220446049250313e-16,
+      "R_complement_mutual_information_slope": 0.0,
+      "G_M_mutual_information_slope": 0.0
+    },
+    {
+      "pairs_in_region": 3,
+      "region_sites": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ],
+      "complement_sites": [],
+      "entropy_slopes": {
+        "G": 1.0986122886968985,
+        "M": -1.0986122886968985,
+        "R": 0.0,
+        "C": 0.0
+      },
+      "predicted_G_slope": 1.0986122886681098,
+      "local_charge_derivative": 1.1102230246251565e-16,
+      "global_energy_derivative": 0.0,
+      "extension_entropy_identity_error": 0.0,
+      "R_complement_mutual_information_slope": 0.0,
+      "G_M_mutual_information_slope": 0.0
+    }
+  ],
+  "omitted_local_charge_control": {
+    "global_energy_derivative": 0.0,
+    "global_charge_derivative": 0.0,
+    "regional_joint_entropy_derivative": 1.3862943611198906,
+    "expected_log4": 1.3862943611198906,
+    "interpretation": "global equilibrium alone does not fix each regional charge"
+  }
+}

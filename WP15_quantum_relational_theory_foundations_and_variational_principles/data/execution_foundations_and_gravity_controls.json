@@ -1,0 +1,13 @@
+{
+  "program": "foundations_and_gravity_controls.py",
+  "source_sha256": "e30f21cdfc89b28ff6424b4602e605e5c26a9ca389da884f39c14f275f78602b",
+  "started_utc": "2026-11-28T16:32:37.986112+00:00",
+  "python_assert_source_sites": [],
+  "instrumentation": "counter inserted after each successful Python assert; no source file changed",
+  "status": "success",
+  "finished_utc": "2026-11-28T16:32:42.198893+00:00",
+  "elapsed_seconds": 4.2134760999906575,
+  "successful_python_assert_executions": 0,
+  "assertion_executions_by_line": {},
+  "counting_note": "Repeated successful Python assert executions are counted; named check() cases are separate and must not be added as independent-theorem counts."
+}

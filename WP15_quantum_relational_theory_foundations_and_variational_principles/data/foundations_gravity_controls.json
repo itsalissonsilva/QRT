@@ -1,0 +1,92 @@
+{
+  "scope": "Finite operational controls and continuum weighted-kernel mathematics; not a gravity realization.",
+  "filter": {
+    "p": 0.2,
+    "q": 0.5,
+    "success_probability": 0.39999999999999997,
+    "entropy_before": 0.5004024235381879,
+    "entropy_after": 0.6931471805599453
+  },
+  "coherence": {
+    "coherent_XX": 1.0000000000000002,
+    "dephased_XX": 0.0
+  },
+  "gravity_kernel": {
+    "mass": "4*pi*ell**4/15",
+    "half_second_moment_ratio": "ell**2/14",
+    "first_blind_root": 5.763459196894548,
+    "independent_quadrature": 1.2738894709523715e-16,
+    "nonzero_mode_samples": [
+      1.0,
+      0.8384595845908192,
+      -0.157581855119256,
+      -0.6272113429131652,
+      0.8679552374852948
+    ],
+    "lengths": [
+      0.5,
+      0.25,
+      0.125,
+      0.0625
+    ],
+    "absolute_residual": [
+      0.05235987755982988,
+      0.0032724923474893677,
+      0.00020453077171808548,
+      1.2783173232380343e-05
+    ],
+    "normalized_residual": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "checks": [
+    {
+      "name": "local contraction",
+      "passed": true
+    },
+    {
+      "name": "recorded nonzero success",
+      "passed": true
+    },
+    {
+      "name": "actual filtered ray",
+      "passed": true
+    },
+    {
+      "name": "same rank different entropy",
+      "passed": true
+    },
+    {
+      "name": "direct-sum coherence witness",
+      "passed": true
+    },
+    {
+      "name": "weighted mass",
+      "passed": true
+    },
+    {
+      "name": "Taylor coefficient",
+      "passed": true
+    },
+    {
+      "name": "fixed-radius blind mode",
+      "passed": true
+    },
+    {
+      "name": "blind mode is nonzero",
+      "passed": true
+    },
+    {
+      "name": "absolute convergence insufficient",
+      "passed": true
+    }
+  ],
+  "versions": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0"
+  }
+}

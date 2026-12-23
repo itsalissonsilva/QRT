@@ -1,0 +1,13 @@
+{
+  "program": "replica_variational_bridge.py",
+  "source_sha256": "67be866ea4f4a80165161ab59d5982c924cfd490d9d8ec20b77eb7649a8df364",
+  "started_utc": "2026-11-28T16:32:35.056714+00:00",
+  "python_assert_source_sites": [],
+  "instrumentation": "counter inserted after each successful Python assert; no source file changed",
+  "status": "success",
+  "finished_utc": "2026-11-28T16:32:37.346794+00:00",
+  "elapsed_seconds": 2.290903300003265,
+  "successful_python_assert_executions": 0,
+  "assertion_executions_by_line": {},
+  "counting_note": "Repeated successful Python assert executions are counted; named check() cases are separate and must not be added as independent-theorem counts."
+}

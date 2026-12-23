@@ -1,0 +1,54 @@
+{
+  "complete": true,
+  "errors": [],
+  "pending": [],
+  "warnings": [],
+  "prior_files": 185,
+  "runtime_assertions": [
+    {
+      "program": "universal_modular_equilibrium.py",
+      "successful_python_assert_executions": 15,
+      "distinct_assert_source_sites": 15
+    },
+    {
+      "program": "dynamical_relational_equilibrium.py",
+      "successful_python_assert_executions": 442,
+      "distinct_assert_source_sites": 22
+    },
+    {
+      "program": "replica_variational_bridge.py",
+      "successful_python_assert_executions": 0,
+      "distinct_assert_source_sites": 0
+    },
+    {
+      "program": "foundations_and_gravity_controls.py",
+      "successful_python_assert_executions": 0,
+      "distinct_assert_source_sites": 0
+    },
+    {
+      "program": "make_figures.py",
+      "successful_python_assert_executions": 0,
+      "distinct_assert_source_sites": 0
+    }
+  ],
+  "named_checks": {
+    "data/replica_validation.json": {
+      "recorded_cases": 169,
+      "all_passed": true
+    },
+    "data/foundations_gravity_controls.json": {
+      "recorded_cases": 10,
+      "all_passed": true
+    },
+    "data/modular_universal_controls.json": {
+      "declared_control_count": 6,
+      "per_case_registry": false,
+      "pass_evidence": "successful unoptimized program run with Python assertions; see run manifest"
+    },
+    "data/equilibrium_information_controls.json": {
+      "declared_control_count": 9,
+      "per_case_registry": false,
+      "pass_evidence": "successful unoptimized program run with Python assertions; see run manifest"
+    }
+  }
+}

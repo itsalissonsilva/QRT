@@ -1,0 +1,305 @@
+{
+  "cell": {
+    "Q12": [
+      [
+        -0.75,
+        -0.0
+      ],
+      [
+        -0.0,
+        0.25
+      ]
+    ],
+    "Q13": [
+      [
+        0.0,
+        -0.4330127018922193
+      ],
+      [
+        -0.4330127018922193,
+        -0.5
+      ]
+    ],
+    "commutator_error": 0.0,
+    "positive_volume": 0.31020161970069987,
+    "full_cell_volume_spectrum": [
+      0.0,
+      0.31020161970069987,
+      0.31020161970069987
+    ]
+  },
+  "joint_models": {
+    "2": {
+      "matter_qubits": 2,
+      "active_geometry_cells": 3,
+      "vacancy_positions": 4,
+      "ambient_geometry_dimension": 81,
+      "ambient_matter_dimension": 4,
+      "volume_sector_geometry_dimension": 32,
+      "shell_dimension": 20,
+      "volume_eigenvalue_multiplicities_n_times_v0": {
+        "0": 1,
+        "1": 8,
+        "2": 24,
+        "3": 32,
+        "4": 16
+      },
+      "reference_geometry_excitation": 0.6,
+      "reference_energy": 1.0000000000000002,
+      "energy_variance": 0.4343599999999994,
+      "energy_shell_status": "V,Q sharp; H fixed in mean, beta=0, not sharp energy",
+      "reference_entropies_geometry_matter_joint": [
+        2.718473401330013,
+        0.9502705392332347,
+        2.995732273553991
+      ],
+      "analytic_slopes_geometry_matter_joint": [
+        0.6931471805599452,
+        -1.0986122886681096,
+        0.0
+      ],
+      "finite_difference_slopes": [
+        0.6931471805193822,
+        -1.0986122887302052,
+        -4.4408920985006255e-11
+      ],
+      "mutual_information_slope": -0.4054651081081644,
+      "full_tangent_sum_entropy_residual_HS": 0.8883295439684483,
+      "independent_constraint_rank": 2,
+      "fixed_mean_energy_tangent_dimension": 398,
+      "random_admissible_tangent_entropy_sum_slopes": [
+        -0.0023538120682592145,
+        0.04576430865447678,
+        -0.0037705907182692677,
+        0.08773056594365863,
+        0.051272856764734503,
+        0.03901034932950459,
+        0.009437844499302739,
+        -0.017074359099543024
+      ],
+      "path_positivity_interval_for_t_equals_p_minus_p0": [
+        -0.6,
+        0.4
+      ],
+      "shape_Q12_sum_derivative": 1.0000000000000002,
+      "shape_Q13_sum_derivative": -0.5,
+      "volume_derivative": -5.551115123125783e-17,
+      "spectral_area_status": "not reconstructed; face Casimir area sum fixed",
+      "joint_BKM_on_unit_HS_tangent": 20.000000000000004,
+      "joint_entropy_path_hessian_fd": -4.166666767169147,
+      "joint_entropy_path_hessian_exact": -4.166666666666667,
+      "geometry_matter_exchange_commutator_norm": 2.5634351952019383,
+      "vacancy_position_commutator_norm": 1.0285912696499033,
+      "repeated_copy_macrostate_counts": [
+        {
+          "copies": 20,
+          "mode_geometry_excitation_fraction": 0.6,
+          "log_count_at_mode_per_copy": 2.9099105596620527,
+          "limiting_log_shell_dimension": 2.995732273553991,
+          "geometry_fraction_variance": 0.012
+        },
+        {
+          "copies": 100,
+          "mode_geometry_excitation_fraction": 0.6,
+          "log_count_at_mode_per_copy": 2.970626230716079,
+          "limiting_log_shell_dimension": 2.995732273553991,
+          "geometry_fraction_variance": 0.0024
+        },
+        {
+          "copies": 500,
+          "mode_geometry_excitation_fraction": 0.6,
+          "log_count_at_mode_per_copy": 2.9891058491901,
+          "limiting_log_shell_dimension": 2.995732273553991,
+          "geometry_fraction_variance": 0.00047999999999999996
+        }
+      ],
+      "nonequilibrium_geometry_excitation_range": 0.09997675079262591,
+      "time_evolution_energy_drift": 9.992007221626409e-16,
+      "time_evolution_joint_entropy_drift": 1.7763568394002505e-15
+    },
+    "3": {
+      "matter_qubits": 3,
+      "active_geometry_cells": 3,
+      "vacancy_positions": 4,
+      "ambient_geometry_dimension": 81,
+      "ambient_matter_dimension": 8,
+      "volume_sector_geometry_dimension": 32,
+      "shell_dimension": 24,
+      "volume_eigenvalue_multiplicities_n_times_v0": {
+        "0": 1,
+        "1": 8,
+        "2": 24,
+        "3": 32,
+        "4": 16
+      },
+      "reference_geometry_excitation": 0.5,
+      "reference_energy": 1.0,
+      "energy_variance": 0.5164999999999997,
+      "energy_shell_status": "V,Q sharp; H fixed in mean, beta=0, not sharp energy",
+      "reference_entropies_geometry_matter_joint": [
+        2.6287476860138907,
+        1.2424533248940002,
+        3.1780538303479466
+      ],
+      "analytic_slopes_geometry_matter_joint": [
+        1.09861228866811,
+        -1.0986122886681096,
+        0.0
+      ],
+      "finite_difference_slopes": [
+        1.0986122886524896,
+        -1.098612288674694,
+        0.0
+      ],
+      "mutual_information_slope": 4.440892098500626e-16,
+      "full_tangent_sum_entropy_residual_HS": 5.546775287905042e-15,
+      "independent_constraint_rank": 2,
+      "fixed_mean_energy_tangent_dimension": 574,
+      "random_admissible_tangent_entropy_sum_slopes": [
+        8.326672684688674e-17,
+        3.0531133177191805e-16,
+        1.8041124150158794e-16,
+        -5.551115123125783e-17,
+        -2.220446049250313e-16,
+        -6.279698983036042e-16,
+        2.498001805406602e-16,
+        2.220446049250313e-16
+      ],
+      "path_positivity_interval_for_t_equals_p_minus_p0": [
+        -0.5,
+        0.5
+      ],
+      "shape_Q12_sum_derivative": 1.0000000000000002,
+      "shape_Q13_sum_derivative": -0.5,
+      "volume_derivative": 0.0,
+      "spectral_area_status": "not reconstructed; face Casimir area sum fixed",
+      "joint_BKM_on_unit_HS_tangent": 24.0,
+      "joint_entropy_path_hessian_fd": -4.000000242143642,
+      "joint_entropy_path_hessian_exact": -4.0,
+      "geometry_matter_exchange_commutator_norm": 3.1395541084682708,
+      "vacancy_position_commutator_norm": 1.126765281680262,
+      "repeated_copy_macrostate_counts": [
+        {
+          "copies": 20,
+          "mode_geometry_excitation_fraction": 0.5,
+          "log_count_at_mode_per_copy": 3.0912462155181233,
+          "limiting_log_shell_dimension": 3.1780538303479458,
+          "geometry_fraction_variance": 0.0125
+        },
+        {
+          "copies": 100,
+          "mode_geometry_excitation_fraction": 0.5,
+          "log_count_at_mode_per_copy": 3.1527450663081744,
+          "limiting_log_shell_dimension": 3.1780538303479458,
+          "geometry_fraction_variance": 0.0025
+        },
+        {
+          "copies": 500,
+          "mode_geometry_excitation_fraction": 0.5,
+          "log_count_at_mode_per_copy": 3.1713866395449,
+          "limiting_log_shell_dimension": 3.1780538303479458,
+          "geometry_fraction_variance": 0.0005
+        }
+      ],
+      "nonequilibrium_geometry_excitation_range": 0.14637581742718453,
+      "time_evolution_energy_drift": 1.4432899320127035e-15,
+      "time_evolution_joint_entropy_drift": 3.9968028886505635e-15
+    },
+    "4": {
+      "matter_qubits": 4,
+      "active_geometry_cells": 3,
+      "vacancy_positions": 4,
+      "ambient_geometry_dimension": 81,
+      "ambient_matter_dimension": 16,
+      "volume_sector_geometry_dimension": 32,
+      "shell_dimension": 28,
+      "volume_eigenvalue_multiplicities_n_times_v0": {
+        "0": 1,
+        "1": 8,
+        "2": 24,
+        "3": 32,
+        "4": 16
+      },
+      "reference_geometry_excitation": 0.42857142857142855,
+      "reference_energy": 0.9999999999999999,
+      "energy_variance": 0.5751714285714289,
+      "energy_shell_status": "V,Q sharp; H fixed in mean, beta=0, not sharp energy",
+      "reference_entropies_geometry_matter_joint": [
+        2.5400363038209806,
+        1.4750763110546947,
+        3.332204510175204
+      ],
+      "analytic_slopes_geometry_matter_joint": [
+        1.38629436111989,
+        -1.0986122886681096,
+        0.0
+      ],
+      "finite_difference_slopes": [
+        1.3862943611719911,
+        -1.0986122886302851,
+        1.7763568394002502e-10
+      ],
+      "mutual_information_slope": 0.28768207245178035,
+      "full_tangent_sum_entropy_residual_HS": 0.7533284989097462,
+      "independent_constraint_rank": 2,
+      "fixed_mean_energy_tangent_dimension": 782,
+      "random_admissible_tangent_entropy_sum_slopes": [
+        0.027180062105371938,
+        0.021700951689779924,
+        0.02466946608619308,
+        0.009870253829003833,
+        -0.03158131628191871,
+        0.00429532765893037,
+        -0.007702054858509014,
+        0.010083218309988318
+      ],
+      "path_positivity_interval_for_t_equals_p_minus_p0": [
+        -0.42857142857142855,
+        0.5714285714285714
+      ],
+      "shape_Q12_sum_derivative": 1.0,
+      "shape_Q13_sum_derivative": -0.49999999999999994,
+      "volume_derivative": -4.163336342344337e-17,
+      "spectral_area_status": "not reconstructed; face Casimir area sum fixed",
+      "joint_BKM_on_unit_HS_tangent": 28.000000000000007,
+      "joint_entropy_path_hessian_fd": -4.0833335046563946,
+      "joint_entropy_path_hessian_exact": -4.083333333333334,
+      "geometry_matter_exchange_commutator_norm": 3.6252448193191036,
+      "vacancy_position_commutator_norm": 1.2170456030897117,
+      "repeated_copy_macrostate_counts": [
+        {
+          "copies": 20,
+          "mode_geometry_excitation_fraction": 0.4,
+          "log_count_at_mode_per_copy": 3.2447058463763865,
+          "limiting_log_shell_dimension": 3.332204510175204,
+          "geometry_fraction_variance": 0.012244897959183671
+        },
+        {
+          "copies": 100,
+          "mode_geometry_excitation_fraction": 0.43,
+          "log_count_at_mode_per_copy": 3.30698988741679,
+          "limiting_log_shell_dimension": 3.332204510175204,
+          "geometry_fraction_variance": 0.0024489795918367346
+        },
+        {
+          "copies": 500,
+          "mode_geometry_excitation_fraction": 0.428,
+          "log_count_at_mode_per_copy": 3.3255575784077847,
+          "limiting_log_shell_dimension": 3.332204510175204,
+          "geometry_fraction_variance": 0.0004897959183673469
+        }
+      ],
+      "nonequilibrium_geometry_excitation_range": 0.16983296776530588,
+      "time_evolution_energy_drift": 1.3322676295501878e-15,
+      "time_evolution_joint_entropy_drift": 3.1086244689504383e-15
+    }
+  },
+  "normalization": {
+    "hbar": 1,
+    "kappa": 1,
+    "omega": 1,
+    "exchange": 0.37,
+    "vacancy_transport": 0.23
+  },
+  "eta_status": "none introduced; no spectral-area identification"
+}

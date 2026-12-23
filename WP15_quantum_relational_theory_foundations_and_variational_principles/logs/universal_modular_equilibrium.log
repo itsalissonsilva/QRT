@@ -1,0 +1,3 @@
+15 abstract-theorem controls passed.
+Three-copy work gain: 0.039000000000000014
+Information/measure/normalization forces: {'pythagorean_error': -2.0816681711721685e-17, 'charge': 0.2, 'multiplier': 0.08647814770798165, 'normalized_prior_force': 0.0772702935656136, 'unnormalized_measure_force': -0.20000000000075513, 'normalization_force': 0.27727029356494626}

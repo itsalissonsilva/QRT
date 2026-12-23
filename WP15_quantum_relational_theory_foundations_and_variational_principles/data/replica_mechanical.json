@@ -1,0 +1,62 @@
+{
+  "model": "H(q)=q^2 I+(m+q) sigma_z",
+  "beta": 1.0,
+  "hbar": 1.0,
+  "m": 0.2993061443340549,
+  "q_star": 0.25,
+  "rho_eigenvalues": [
+    0.25,
+    0.75
+  ],
+  "gamma_star": -0.7744882167858358,
+  "entropy": 0.5623351446188083,
+  "action_hessian": 1.25,
+  "entropy_gradient": -0.41197960825054114,
+  "replica_saddle_velocity": 0.3295836866004329,
+  "shifted_force": 0.37000000002174177,
+  "boundary_entropy_derivative": 0.3295836866004329,
+  "replica_saddles": [
+    {
+      "n": 0.8,
+      "q_saddle": 0.18435473804885966,
+      "gamma_on_shell": -0.7390182432729826,
+      "entropy_of_normalized_kernel": 0.5885703111812635
+    },
+    {
+      "n": 0.9,
+      "q_saddle": 0.21691115701994818,
+      "gamma_on_shell": -0.7550535215594228,
+      "entropy_of_normalized_kernel": 0.5757716854094805
+    },
+    {
+      "n": 0.99,
+      "q_saddle": 0.2467009750921901,
+      "gamma_on_shell": -0.7723847659042506,
+      "entropy_of_normalized_kernel": 0.5636924259608814
+    },
+    {
+      "n": 1.0,
+      "q_saddle": 0.25,
+      "gamma_on_shell": -0.7744882167858358,
+      "entropy_of_normalized_kernel": 0.5623351446188083
+    },
+    {
+      "n": 1.01,
+      "q_saddle": 0.2532922284454027,
+      "gamma_on_shell": -0.776627874869618,
+      "entropy_of_normalized_kernel": 0.5609769919126631
+    },
+    {
+      "n": 1.1,
+      "q_saddle": 0.28241249753348374,
+      "gamma_on_shell": -0.7975311924738661,
+      "entropy_of_normalized_kernel": 0.5488139348865254
+    },
+    {
+      "n": 1.2,
+      "q_saddle": 0.31297899460396134,
+      "gamma_on_shell": -0.8242451521132531,
+      "entropy_of_normalized_kernel": 0.5357890430359832
+    }
+  ]
+}

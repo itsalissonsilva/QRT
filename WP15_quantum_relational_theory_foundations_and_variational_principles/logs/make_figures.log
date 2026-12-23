@@ -1,0 +1,8 @@
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+{
+  "checks_passed": 13,
+  "plotted_rows": 1828,
+  "figure_png": "figures/WP15_variational_diagnostics.png",
+  "figure_pdf": "figures/WP15_variational_diagnostics.pdf"
+}

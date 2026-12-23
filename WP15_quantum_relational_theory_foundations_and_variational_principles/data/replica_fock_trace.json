@@ -1,0 +1,52 @@
+{
+  "single_mode_volume": 1.0,
+  "beta": 1.0,
+  "rows": [
+    {
+      "mu": 0.5,
+      "occupation_cap": 10,
+      "Z_capped": 2.5311075771092613
+    },
+    {
+      "mu": 0.5,
+      "occupation_cap": 100,
+      "Z_capped": 2.541494082536798
+    },
+    {
+      "mu": 0.5,
+      "occupation_cap": 1000,
+      "Z_capped": 2.541494082536798
+    },
+    {
+      "mu": 0.9,
+      "occupation_cap": 10,
+      "Z_capped": 7.010412102458633
+    },
+    {
+      "mu": 0.9,
+      "occupation_cap": 100,
+      "Z_capped": 10.507900267172598
+    },
+    {
+      "mu": 0.9,
+      "occupation_cap": 1000,
+      "Z_capped": 10.50833194477505
+    },
+    {
+      "mu": 1.0,
+      "occupation_cap": 10,
+      "Z_capped": 11.0
+    },
+    {
+      "mu": 1.0,
+      "occupation_cap": 100,
+      "Z_capped": 101.0
+    },
+    {
+      "mu": 1.0,
+      "occupation_cap": 1000,
+      "Z_capped": 1001.0
+    }
+  ],
+  "condition": "For unrestricted finite-mode bosonic Fock trace, every v_alpha-mu>0; equality diverges."
+}

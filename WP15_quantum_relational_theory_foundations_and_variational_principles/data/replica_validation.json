@@ -1,0 +1,1021 @@
+{
+  "count": 169,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "mechanical action saddle",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical actual numerical first derivative",
+      "error": 5.551115123125782e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical positive Hessian",
+      "error": 1.0964562591198046e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical nonzero entropy gradient",
+      "error": 3.361316780470247e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical replica mixed derivative",
+      "error": 1.1621481554868751e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "replica saddle velocity",
+      "error": 1.9118928662464896e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "Hessian response identity",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual saddle at n=0.8",
+      "error": 4.4408920985006264e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual saddle at n=0.9",
+      "error": 4.9960036108132046e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual saddle at n=0.99",
+      "error": 5.495603971894525e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual saddle at n=1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual saddle at n=1.01",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual saddle at n=1.1",
+      "error": 1.587618925213974e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "actual saddle at n=1.2",
+      "error": 5.329070518200751e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical cyclic gluing 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical normalized moment 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical cyclic gluing 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical normalized moment 2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical cyclic gluing 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical normalized moment 3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical cyclic gluing 4",
+      "error": 1.7763568394002505e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical normalized moment 4",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical cyclic gluing 5",
+      "error": 3.552713678800501e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical normalized moment 5",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical cyclic gluing 6",
+      "error": 7.105427357601002e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "mechanical normalized moment 6",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "unnormalized replica entropy",
+      "error": 1.538991156735392e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "normalized replica entropy",
+      "error": 4.5290438066558636e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift leaves conditional state at 0.1",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.1,0.7",
+      "error": 7.979727989493313e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.1,1.0",
+      "error": 7.632783294297951e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.1,1.4",
+      "error": 6.245004513516506e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.1,2.0",
+      "error": 6.938893903907228e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift leaves conditional state at 0.25",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.25,0.7",
+      "error": 8.326672684688674e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.25,1.0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.25,1.4",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.25,2.0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift leaves conditional state at 0.4",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.4,0.7",
+      "error": 9.71445146547012e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.4,1.0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.4,1.4",
+      "error": 1.942890293094024e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift n-linear action 0.4,2.0",
+      "error": 1.6653345369377348e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "potential shift physical force",
+      "error": 2.1741775046990597e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "on-shell entropy boundary derivative",
+      "error": 1.3567813539339113e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "Schur complement boundary correction",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "noncommuting mechanical saddle",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "noncommuting entropy derivative",
+      "error": 4.056380231709511e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "noncommuting BKM action Hessian",
+      "error": 1.9315691712762373e-08,
+      "tolerance": 3e-07,
+      "passed": true
+    },
+    {
+      "name": "noncommuting mixed derivative",
+      "error": 1.2804927861098658e-08,
+      "tolerance": 3e-07,
+      "passed": true
+    },
+    {
+      "name": "noncommuting cyclic trace 1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "noncommuting cyclic trace 2",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "noncommuting cyclic trace 3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "noncommuting cyclic trace 4",
+      "error": 3.3306690738754696e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "charge-one embedding isometry",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "charge ring analytical spectrum",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.0,1",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.0,1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.0,2",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.0,2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.0,3",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.0,3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.0,4",
+      "error": 8.673617379884035e-19,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.0,4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.4,1",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.4,1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.4,2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.4,2",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.4,3",
+      "error": 2.0816681711721685e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.4,3",
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 0.4,4",
+      "error": 1.0408340855860843e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 0.4,4",
+      "error": 2.1316282072803006e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 1.2,1",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 1.2,1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 1.2,2",
+      "error": 3.969047313034935e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 1.2,2",
+      "error": 1.8207657603852567e-14,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 1.2,3",
+      "error": 1.3183898417423734e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 1.2,3",
+      "error": 2.3314683517128287e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring normalized thermal replica 1.2,4",
+      "error": 3.8163916471489756e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring thermal glued trace 1.2,4",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring path energy 0.2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.2,0.7",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.2,0.7",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.2,0.7",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.2,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.2,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.2,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.2,1.3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.2,1.3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.2,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.2,2.0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.2,2.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.2,2.0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.2,3.0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.2,3.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.2,3.0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring path energy 0.4",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.4,0.7",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.4,0.7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.4,0.7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.4,1.0",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.4,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.4,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.4,1.3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.4,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.4,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.4,2.0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.4,2.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.4,2.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.4,3.0",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.4,3.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.4,3.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring path energy 0.5",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.5,0.7",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.5,0.7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.5,0.7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.5,1.0",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.5,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.5,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.5,1.3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.5,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.5,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.5,2.0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.5,2.0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.5,2.0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.5,3.0",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.5,3.0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.5,3.0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring path energy 0.6",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.6,0.7",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.6,0.7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.6,0.7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.6,1.0",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.6,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.6,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.6,1.3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.6,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.6,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.6,2.0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.6,2.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.6,2.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.6,3.0",
+      "error": 3.469446951953614e-18,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.6,3.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.6,3.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring path energy 0.8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.8,0.7",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.8,0.7",
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.8,0.7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.8,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.8,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.8,1.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.8,1.3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.8,1.3",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.8,1.3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.8,2.0",
+      "error": 2.7755575615628914e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.8,2.0",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.8,2.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring full path moment 0.8,3.0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring geometry moment 0.8,3.0",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring matter moment 0.8,3.0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring joint entropy stationarity",
+      "error": 1.1102230246251564e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring nonzero geometry entropy derivative",
+      "error": 6.584288669841953e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring nonzero matter entropy derivative",
+      "error": 4.517941576409612e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring marginal compensation",
+      "error": 1.1102230246251565e-11,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "ring maximum state physical measure",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "zero gap trace divergence cap=10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "zero gap trace divergence cap=100",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "zero gap trace divergence cap=1000",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "strict positive gap geometric trace",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    }
+  ],
+  "provenance": "Deterministic exact matrix traces and finite differences; no old package executed."
+}

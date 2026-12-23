@@ -1,0 +1,187 @@
+{
+  "audited_utc": "2026-11-28T16:33:48.667155+00:00",
+  "errors": [],
+  "pending": [],
+  "warnings": [],
+  "complete": true,
+  "integrity_and_numerics_passed": true,
+  "preliminary_mode": false,
+  "checks": [
+    {
+      "name": "strict_json",
+      "files": 22,
+      "finite_numbers_and_unique_keys": true
+    },
+    {
+      "name": "python_AST_compile",
+      "files": [
+        {
+          "path": "code/audit_package.py",
+          "python_assert_source_sites": 0
+        },
+        {
+          "path": "code/build_manuscript.py",
+          "python_assert_source_sites": 1
+        },
+        {
+          "path": "code/dynamical_relational_equilibrium.py",
+          "python_assert_source_sites": 22
+        },
+        {
+          "path": "code/foundations_and_gravity_controls.py",
+          "python_assert_source_sites": 0
+        },
+        {
+          "path": "code/make_figures.py",
+          "python_assert_source_sites": 0
+        },
+        {
+          "path": "code/replica_variational_bridge.py",
+          "python_assert_source_sites": 0
+        },
+        {
+          "path": "code/run_all.py",
+          "python_assert_source_sites": 0
+        },
+        {
+          "path": "code/universal_modular_equilibrium.py",
+          "python_assert_source_sites": 15
+        }
+      ],
+      "execution": false
+    },
+    {
+      "name": "local_markdown_links",
+      "checked": 124,
+      "broken": [],
+      "scope": "File targets checked; anchors, remote URLs, code and TeX math excluded"
+    },
+    {
+      "name": "thirty_question_headings",
+      "found": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "name": "twenty_two_negative_controls",
+      "found": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "name": "prior_files_and_exact_request",
+      "files": 185,
+      "changed": [],
+      "added": [],
+      "removed": [],
+      "baseline_created_utc": "2026-11-28T16:29:00.142699+00:00",
+      "request_sha256": "8687a315d34f8f19cdc29e734df4fc46dc2ffcb4fd19f3094c0f1c37535ad550",
+      "original_attachment_available": true
+    },
+    {
+      "name": "schema_specific_scientific_checks",
+      "records": {
+        "data/replica_validation.json": {
+          "recorded_cases": 169,
+          "all_passed": true
+        },
+        "data/foundations_gravity_controls.json": {
+          "recorded_cases": 10,
+          "all_passed": true
+        },
+        "data/modular_universal_controls.json": {
+          "declared_control_count": 6,
+          "per_case_registry": false,
+          "pass_evidence": "successful unoptimized program run with Python assertions; see run manifest"
+        },
+        "data/equilibrium_information_controls.json": {
+          "declared_control_count": 9,
+          "per_case_registry": false,
+          "pass_evidence": "successful unoptimized program run with Python assertions; see run manifest"
+        }
+      }
+    },
+    {
+      "name": "actual_program_execution",
+      "runtime_assertions": [
+        {
+          "program": "universal_modular_equilibrium.py",
+          "successful_python_assert_executions": 15,
+          "distinct_assert_source_sites": 15
+        },
+        {
+          "program": "dynamical_relational_equilibrium.py",
+          "successful_python_assert_executions": 442,
+          "distinct_assert_source_sites": 22
+        },
+        {
+          "program": "replica_variational_bridge.py",
+          "successful_python_assert_executions": 0,
+          "distinct_assert_source_sites": 0
+        },
+        {
+          "program": "foundations_and_gravity_controls.py",
+          "successful_python_assert_executions": 0,
+          "distinct_assert_source_sites": 0
+        },
+        {
+          "program": "make_figures.py",
+          "successful_python_assert_executions": 0,
+          "distinct_assert_source_sites": 0
+        }
+      ],
+      "counting_note": "Runtime assert executions and named check cases are distinct evidence; no combined independent-test total is claimed."
+    }
+  ],
+  "inventory_file_count": 53
+}
