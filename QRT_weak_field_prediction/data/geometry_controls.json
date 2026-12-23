@@ -1,0 +1,165 @@
+{
+  "flat_and_uniform": [
+    {
+      "s": 0.0,
+      "max_abs_R": 1.998705618048928e-14,
+      "vertex_volume": 0.5119999999999998,
+      "psi_rods": 0.0,
+      "axis_face_area": 0.6400000000000001,
+      "elapsed_seconds": 0.03
+    },
+    {
+      "s": 0.12,
+      "max_abs_R": 1.7902440333627052e-14,
+      "vertex_volume": 0.46855252958881805,
+      "psi_rods": 0.028702045433122884,
+      "axis_face_area": 0.6032613818456027,
+      "elapsed_seconds": 0.028
+    }
+  ],
+  "two_attempt_service": {
+    "flat_R_times_a2": -0.05566009535257314,
+    "face_diagonal_over_axial": 1.2884234031275574,
+    "body_diagonal_over_axial": 1.5181665760102037
+  },
+  "prescribed_curvature": [
+    {
+      "direction": "axis",
+      "cells": 12,
+      "a": 1.0,
+      "relative_R_error": 0.022638543943878795
+    },
+    {
+      "direction": "face diagonal",
+      "cells": 12,
+      "a": 1.0,
+      "relative_R_error": 0.022638543983588014
+    },
+    {
+      "direction": "body diagonal",
+      "cells": 12,
+      "a": 1.0,
+      "relative_R_error": 0.02263854396807039
+    },
+    {
+      "direction": "reflected",
+      "cells": 12,
+      "a": 1.0,
+      "relative_R_error": 0.022638543878076015
+    },
+    {
+      "direction": "axis",
+      "cells": 24,
+      "a": 0.5,
+      "relative_R_error": 0.005698544136877169
+    },
+    {
+      "direction": "face diagonal",
+      "cells": 24,
+      "a": 0.5,
+      "relative_R_error": 0.005698543719493026
+    },
+    {
+      "direction": "body diagonal",
+      "cells": 24,
+      "a": 0.5,
+      "relative_R_error": 0.005698543620881353
+    },
+    {
+      "direction": "reflected",
+      "cells": 24,
+      "a": 0.5,
+      "relative_R_error": 0.005698543824814101
+    },
+    {
+      "direction": "axis",
+      "cells": 48,
+      "a": 0.25,
+      "relative_R_error": 0.0014270784798213997
+    },
+    {
+      "direction": "face diagonal",
+      "cells": 48,
+      "a": 0.25,
+      "relative_R_error": 0.0014270788892510303
+    },
+    {
+      "direction": "body diagonal",
+      "cells": 48,
+      "a": 0.25,
+      "relative_R_error": 0.0014270787521962298
+    },
+    {
+      "direction": "reflected",
+      "cells": 48,
+      "a": 0.25,
+      "relative_R_error": 0.0014270788411320622
+    }
+  ],
+  "propagation": {
+    "a": 1,
+    "c": 1,
+    "cells": 512,
+    "nominal_ka": 0.18,
+    "width_sites": 13.0,
+    "distance": 48.0,
+    "centroid_arrival": 48.82433708090543,
+    "wavepacket_speed": 0.9831162668007265,
+    "clock_reference_gap": 1,
+    "group_speeds": [
+      {
+        "ka": 0.05,
+        "direction_components": 1,
+        "group_speed_over_c": 0.9987502603940601
+      },
+      {
+        "ka": 0.05,
+        "direction_components": 2,
+        "group_speed_over_c": 0.9993750651089706
+      },
+      {
+        "ka": 0.05,
+        "direction_components": 3,
+        "group_speed_over_c": 0.9995833622662709
+      },
+      {
+        "ka": 0.24,
+        "direction_components": 1,
+        "group_speed_over_c": 0.9713379748588213
+      },
+      {
+        "ka": 0.24,
+        "direction_components": 2,
+        "group_speed_over_c": 0.9856345268288713
+      },
+      {
+        "ka": 0.24,
+        "direction_components": 3,
+        "group_speed_over_c": 0.9904153501633095
+      }
+    ]
+  },
+  "ramsey_clock_calibration": [
+    {
+      "prescribed_trap_center": 0.0,
+      "sin_X_mean": 0.0,
+      "centroid_frequency": 1.0000000000000002,
+      "dominant_frequency": 0.9809503156479018,
+      "summed_sideband_weight": 0.018462211502103587
+    },
+    {
+      "prescribed_trap_center": 0.13,
+      "sin_X_mean": 0.10095917178500853,
+      "centroid_frequency": 1.0252397929462513,
+      "dominant_frequency": 1.0060955828837987,
+      "summed_sideband_weight": 0.018844359279164724
+    },
+    {
+      "prescribed_trap_center": -0.27,
+      "sin_X_mean": -0.20773065176302255,
+      "centroid_frequency": 0.948067337059244,
+      "dominant_frequency": 0.9308790442803971,
+      "summed_sideband_weight": 0.016068716298020203
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hbar": 1.0, "c": 1.0, "nu": 0.25, "ramsey_gap": 1.0,
+  "M_density": 1.0, "K_density": 1.0, "gradient_stiffness": 0.25,
+  "reference": {"L": 24, "a": 1.0, "K_scale": 1.0, "M_scale": 1.0},
+  "entropy_prior": {"reference_block_side": 4, "eta_cut": 0.6986789730666582, "G_cut": 0.3578181248287667, "use": "provisional ordinary regional entropy per geometric area"},
+  "principal": {"L": 24, "a": 1.0, "widths": [2.4, 2.0, 1.8], "center_fraction": [0.4166666666666667, 0.5, 0.4583333333333333], "angle_deg": 0.0, "probability": 0.2, "energy": 1.5, "coupling": 0.18},
+  "prediction": {"poisson_symbol": "continuum Fourier k squared, zero mode removed", "density": "exact conditional excess energy with half each incident gradient bond, relative to uniform source of same total charge", "spatial": "R3 = 16 pi G_cut delta rho", "clock_if_negligible_stress": "Phi = Psi = -4 pi G_cut delta rho(k)/k^2", "lensing_if_common_metric": "Phi+Psi", "units": "fixed physical energy, length and time; entropy in nats"},
+  "acceptance": {"sign": "positive central curvature and negative central potential", "relative_L2_error_max": 0.1, "normalized_profile_cosine_min": 0.95, "low_modes": [[1,0,0],[0,1,0],[0,0,1],[1,1,0],[2,0,0],[3,0,0]], "coupling_relative_error_max_each": 0.1, "universality": "same sign and each coupling within 10 percent at equal total source energy", "linearity_tolerance": 0.01, "weak_field_max_abs_predicted_potential": 0.1},
+  "controls": {"probabilities": [0.025,0.05,0.1,0.2,0.4], "species_couplings": [0.18,-0.18,0], "same_energy_profile_widths": [1.8,2.8,2.4], "rotation_degrees": 45, "mass_scales": [0.5,2.0], "stiffness_scale": 2.0, "common_K_kappa_M_energy_rescale": 2.0, "source_factor": 0.5, "alternate_service": "two attempts paid per block", "secondary_meshes": [[48,1.0],[48,0.5],[96,0.5],[96,0.25]], "elastic_lattice_symbol": "K_a+4 kappa_a sum sin(k_i a/2)^2", "response_conditions": "adiabatic, pinned conserved source; no external bath"}
+}

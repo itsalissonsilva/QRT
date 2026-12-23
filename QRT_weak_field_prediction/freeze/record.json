@@ -1,0 +1,90 @@
+{
+  "created_utc": "2026-12-02T00:36:57.667961+00:00",
+  "inputs_sha256": {
+    "protocol.json": "7709c8e1c8bb0ea1afc0f516ced35e664d12eee920362cd1e3ade510ff1b6976",
+    "docs/specification.md": "afca93f7c12d75357412ad9a8acb67d2699f210579738b2e1131715840262b14",
+    "docs/feasibility.md": "b60d08becea7b021187e2c7c9bc6eed29e7dbda463e725a4f526da18bc95b9e4",
+    "code/source.py": "7ecabf2644ff7764c4e1f600be350b2b6c450b5c48d406b393bd0eb3355be596",
+    "code/freeze.py": "d78f8cd07af694a430a2d923bfaaef2ae56882da3085e9898b5fa47606632787",
+    "code/geometry.py": "699a23fddef7a3eae9f6e208771487526dad35ff670a4c6508aed0aa9b2bceb9",
+    "code/entropy.py": "197bd5a83d8183ea358cdd41feb8394edbc4261cebc6bf714a1eea9977c6c778",
+    "results/entropy.json": "c1c7b626a7913507786562c6689d31586d5f3d0e9f5563001539f588957f5d05"
+  },
+  "fields_sha256": "c1e1f0fbfa3c3add2445599f3e403f480e6dec0290c54730557bf97d74fe96eb",
+  "principal": {
+    "L": 24,
+    "a": 1.0,
+    "widths": [
+      2.4,
+      2.0,
+      1.8
+    ],
+    "center_fraction": [
+      0.4166666666666667,
+      0.5,
+      0.4583333333333333
+    ],
+    "angle_deg": 0.0,
+    "probability": 0.2,
+    "energy": 1.5,
+    "coupling": 0.18
+  },
+  "prior": {
+    "reference_block_side": 4,
+    "eta_cut": 0.6986789730666582,
+    "G_cut": 0.3578181248287667,
+    "use": "provisional ordinary regional entropy per geometric area"
+  },
+  "added_energy": 0.29861137434368396,
+  "peak_index": [
+    10,
+    12,
+    11
+  ],
+  "rho_peak": 0.0021724355750998756,
+  "R_at_peak": 0.03907321047991378,
+  "Phi_at_peak": -0.02888930955962299,
+  "peak_abs_Phi": 0.02888930955962299,
+  "acceptance": {
+    "sign": "positive central curvature and negative central potential",
+    "relative_L2_error_max": 0.1,
+    "normalized_profile_cosine_min": 0.95,
+    "low_modes": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ]
+    ],
+    "coupling_relative_error_max_each": 0.1,
+    "universality": "same sign and each coupling within 10 percent at equal total source energy",
+    "linearity_tolerance": 0.01,
+    "weak_field_max_abs_predicted_potential": 0.1
+  },
+  "scope": "Candidate external comparison. Static curvature is primary. Scalar potentials assume negligible stress and a common metric."
+}

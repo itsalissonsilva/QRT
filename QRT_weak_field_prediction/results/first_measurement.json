@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-02T00:37:58.696607+00:00",
+  "completed_utc": "2026-12-02T00:37:59.045417+00:00",
+  "freeze_utc": "2026-12-02T00:36:57.667961+00:00",
+  "frozen_record_sha256": "9d6bc917cc31d231255a3857b4ba3c39d7ebdbe3b93c6daf96ae7473d9d91366",
+  "variance": 0.32429037618982326,
+  "uniform_gap": 1.0,
+  "s_uniform": -2.2134200663652927e-06,
+  "fields_sha256": "d82165ca64fff41f715629cebee471182001073379edac2ebcbb65133aa20d7b"
+}

@@ -1,0 +1,211 @@
+{
+  "box_side_sites": 24,
+  "spacing": 1.0,
+  "principal_expected_added_energy": 0.29861137434368396,
+  "matched_quantity": "Total energy over the empty reference. Position and stress profiles are not matched.",
+  "description": "Post-freeze moving-source control. Results from the hopping Hamiltonian and commutation with the material sector.",
+  "center_position": [
+    12.0,
+    12.0,
+    12.0
+  ],
+  "momentum_index_sigma": 0.65,
+  "momentum_index_cut_radius": 1.5,
+  "exact_material_response": {
+    "rod_price_shift": 0,
+    "Ramsey_centroid_shift": 0,
+    "constant_clock_shift": 0,
+    "Regge_curvature_change": 0,
+    "reason": "Product of the unchanged controller vacuum and a separate band state."
+  },
+  "packets": [
+    {
+      "carrier_grid_index": [
+        2,
+        0,
+        0
+      ],
+      "momentum_modes_count": 19,
+      "positive_band_max_component_error": 2.776584933550355e-17,
+      "one_particle_energy": 0.5394378039255202,
+      "occupation_probability": 0.5535603403592994,
+      "conditional_mean_group_velocity": [
+        0.7792274054385194,
+        1.3877787807814457e-17,
+        0.0
+      ],
+      "snapshots": [
+        {
+          "t": 0.0,
+          "one_particle_norm": 1.0000000000000009,
+          "mixture_energy": 0.29861137434368423,
+          "mixture_energy_per_site_min": -2.0360354660682552e-07,
+          "mixture_energy_per_site_max": 0.0003355401033253514,
+          "relative_rms_energy_contrast": 2.2192523761908736,
+          "peak_energy_site": [
+            12,
+            11,
+            12
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            0.77922740543852,
+            -9.540979117872439e-18,
+            -1.0332446703786857e-16
+          ],
+          "site_continuity_max_abs_error": 2.574980159653073e-19
+        },
+        {
+          "t": 2.0,
+          "one_particle_norm": 1.0000000000000009,
+          "mixture_energy": 0.29861137434368423,
+          "mixture_energy_per_site_min": -2.222087799956112e-07,
+          "mixture_energy_per_site_max": 0.0003309602295034234,
+          "relative_rms_energy_contrast": 2.202514813366609,
+          "peak_energy_site": [
+            14,
+            11,
+            12
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            0.7792274054385199,
+            -2.862293735361732e-17,
+            -6.375108774214766e-17
+          ],
+          "site_continuity_max_abs_error": 2.303929616531697e-19
+        },
+        {
+          "t": 4.0,
+          "one_particle_norm": 1.000000000000001,
+          "mixture_energy": 0.29861137434368423,
+          "mixture_energy_per_site_min": -1.9055582909434496e-07,
+          "mixture_energy_per_site_max": 0.0003263029680650563,
+          "relative_rms_energy_contrast": 2.153130156021377,
+          "peak_energy_site": [
+            15,
+            11,
+            12
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            0.7792274054385199,
+            -8.673617379884035e-18,
+            -3.361026734705064e-17
+          ],
+          "site_continuity_max_abs_error": 2.236166980751353e-19
+        },
+        {
+          "t": 8.0,
+          "one_particle_norm": 1.0000000000000009,
+          "mixture_energy": 0.29861137434368423,
+          "mixture_energy_per_site_min": -3.7413920097614877e-07,
+          "mixture_energy_per_site_max": 0.0003001046016255758,
+          "relative_rms_energy_contrast": 1.9676924701363012,
+          "peak_energy_site": [
+            18,
+            11,
+            12
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            0.77922740543852,
+            -1.973247953923618e-17,
+            -7.914675859144182e-17
+          ],
+          "site_continuity_max_abs_error": 2.388632911257127e-19
+        }
+      ]
+    },
+    {
+      "carrier_grid_index": [
+        0,
+        1,
+        2
+      ],
+      "momentum_modes_count": 19,
+      "positive_band_max_component_error": 4.163336342344337e-17,
+      "one_particle_energy": 0.5954734516471063,
+      "occupation_probability": 0.5014688287407465,
+      "conditional_mean_group_velocity": [
+        -1.734723475976807e-18,
+        0.39867791808598985,
+        0.7039285641571958
+      ],
+      "snapshots": [
+        {
+          "t": 0.0,
+          "one_particle_norm": 1.0000000000000009,
+          "mixture_energy": 0.2986113743436841,
+          "mixture_energy_per_site_min": -4.590671528809054e-08,
+          "mixture_energy_per_site_max": 0.00033817628660005617,
+          "relative_rms_energy_contrast": 2.2343403055456936,
+          "peak_energy_site": [
+            12,
+            12,
+            12
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            -1.0137290312739466e-17,
+            0.3986779180859902,
+            0.7039285641571964
+          ],
+          "site_continuity_max_abs_error": 2.574980159653073e-19
+        },
+        {
+          "t": 2.0,
+          "one_particle_norm": 1.0000000000000009,
+          "mixture_energy": 0.29861137434368423,
+          "mixture_energy_per_site_min": -2.340954557965448e-07,
+          "mixture_energy_per_site_max": 0.0003345984893821752,
+          "relative_rms_energy_contrast": 2.223005821421734,
+          "peak_energy_site": [
+            12,
+            13,
+            13
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            -1.214306433183765e-17,
+            0.3986779180859902,
+            0.7039285641571964
+          ],
+          "site_continuity_max_abs_error": 2.303929616531697e-19
+        },
+        {
+          "t": 4.0,
+          "one_particle_norm": 1.0000000000000009,
+          "mixture_energy": 0.2986113743436841,
+          "mixture_energy_per_site_min": -3.285491144071733e-07,
+          "mixture_energy_per_site_max": 0.0003295062636683355,
+          "relative_rms_energy_contrast": 2.1893626372812878,
+          "peak_energy_site": [
+            12,
+            14,
+            15
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            -1.734723475976807e-17,
+            0.3986779180859902,
+            0.7039285641571964
+          ],
+          "site_continuity_max_abs_error": 2.710505431213761e-19
+        },
+        {
+          "t": 8.0,
+          "one_particle_norm": 1.0000000000000009,
+          "mixture_energy": 0.2986113743436841,
+          "mixture_energy_per_site_min": -2.4357676376612497e-07,
+          "mixture_energy_per_site_max": 0.0003105385017810244,
+          "relative_rms_energy_contrast": 2.060128327402707,
+          "peak_energy_site": [
+            12,
+            15,
+            18
+          ],
+          "real_space_conditional_number_current_times_spacing": [
+            6.938893903907228e-18,
+            0.3986779180859902,
+            0.7039285641571963
+          ],
+          "site_continuity_max_abs_error": 2.0667603913004928e-19
+        }
+      ]
+    }
+  ]
+}

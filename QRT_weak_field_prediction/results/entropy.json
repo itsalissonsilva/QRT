@@ -1,0 +1,146 @@
+{
+  "units": "hbar=c=a_ref=1, entropy in nats",
+  "reference_L": 24,
+  "gap_singlet": 1.0,
+  "reference_shape": "4x4x4 dual cells",
+  "reference_variance_X": 0.32429037618982315,
+  "reference": {
+    "sites": 64,
+    "cut_bonds": 96,
+    "area": 96.0,
+    "oscillator_entropy": 0.5310520806444212,
+    "bell_entropy": 66.54212933375474,
+    "total_entropy": 67.07318141439916,
+    "eta_cut": 0.6986789730666579,
+    "eta_oscillator_only": 0.005531792506712721,
+    "candidate_G_cut": 0.3578181248287668
+  },
+  "regions": {
+    "2x2x2": {
+      "sites": 8,
+      "cut_bonds": 24,
+      "area": 24.0,
+      "oscillator_entropy": 0.12415921136965206,
+      "bell_entropy": 16.635532333438686,
+      "total_entropy": 16.759691544808337,
+      "eta_cut": 0.6983204810336807,
+      "eta_oscillator_only": 0.005173300473735503,
+      "candidate_G_cut": 0.35800181548440396
+    },
+    "4x4x4": {
+      "sites": 64,
+      "cut_bonds": 96,
+      "area": 96.0,
+      "oscillator_entropy": 0.5310520806444212,
+      "bell_entropy": 66.54212933375474,
+      "total_entropy": 67.07318141439916,
+      "eta_cut": 0.6986789730666579,
+      "eta_oscillator_only": 0.005531792506712721,
+      "candidate_G_cut": 0.3578181248287668
+    },
+    "6x6x6": {
+      "sites": 216,
+      "cut_bonds": 216,
+      "area": 216.0,
+      "oscillator_entropy": 1.2258944332957413,
+      "bell_entropy": 149.7197910009482,
+      "total_entropy": 150.94568543424393,
+      "eta_cut": 0.6988226177511293,
+      "eta_oscillator_only": 0.005675437191183987,
+      "candidate_G_cut": 0.3577445744451164
+    },
+    "2x4x8": {
+      "sites": 64,
+      "cut_bonds": 112,
+      "area": 112.0,
+      "oscillator_entropy": 0.6185241624485969,
+      "bell_entropy": 77.63248422271387,
+      "total_entropy": 78.25100838516246,
+      "eta_cut": 0.6986697177246649,
+      "eta_oscillator_only": 0.005522537164719615,
+      "candidate_G_cut": 0.3578228648783676
+    },
+    "2x8x4": {
+      "sites": 64,
+      "cut_bonds": 112,
+      "area": 112.0,
+      "oscillator_entropy": 0.6185241624485908,
+      "bell_entropy": 77.63248422271387,
+      "total_entropy": 78.25100838516246,
+      "eta_cut": 0.6986697177246649,
+      "eta_oscillator_only": 0.00552253716471956,
+      "candidate_G_cut": 0.3578228648783676
+    },
+    "digitized_radius3": {
+      "sites": 123,
+      "cut_bonds": 174,
+      "area": 174.0,
+      "oscillator_entropy": 0.9184546270051646,
+      "bell_entropy": 120.60760941743048,
+      "total_entropy": 121.52606404443564,
+      "eta_cut": 0.698425655427791,
+      "eta_oscillator_only": 0.0052784748678457736,
+      "candidate_G_cut": 0.35794790477287536
+    }
+  },
+  "regulator_refinement_fixed_physical_side4_box24": [
+    {
+      "L": 24,
+      "spacing": 1.0,
+      "side_sites": 4,
+      "variance_X": 0.32429037618982315,
+      "sites": 64,
+      "cut_bonds": 96,
+      "area": 96.0,
+      "oscillator_entropy": 0.5310520806444212,
+      "bell_entropy": 66.54212933375474,
+      "total_entropy": 67.07318141439916,
+      "eta_cut": 0.6986789730666579,
+      "eta_oscillator_only": 0.005531792506712721,
+      "candidate_G_cut": 0.3578181248287668
+    },
+    {
+      "L": 48,
+      "spacing": 0.5,
+      "side_sites": 8,
+      "variance_X": 1.6069053272878737,
+      "sites": 512,
+      "cut_bonds": 384,
+      "area": 96.0,
+      "oscillator_entropy": 4.989139337868146,
+      "bell_entropy": 266.168517335019,
+      "total_entropy": 271.15765667288713,
+      "eta_cut": 2.8245589236759074,
+      "eta_oscillator_only": 0.05197020143612652,
+      "candidate_G_cut": 0.08850939447729689
+    },
+    {
+      "L": 96,
+      "spacing": 0.25,
+      "side_sites": 16,
+      "variance_X": 6.992057690682437,
+      "sites": 4096,
+      "cut_bonds": 1536,
+      "area": 96.0,
+      "oscillator_entropy": 29.259501561393765,
+      "bell_entropy": 1064.674069340076,
+      "total_entropy": 1093.9335709014697,
+      "eta_cut": 11.395141363556975,
+      "eta_oscillator_only": 0.30478647459785174,
+      "candidate_G_cut": 0.021939174953943957
+    }
+  ],
+  "uniform_coherent_displacement": {
+    "nu": 0.25,
+    "dA_dd": -40.81525149911763,
+    "dA_dd_finite_difference": -40.81525149786103,
+    "dS_dd": 0.0,
+    "dS_dA": 0.0
+  },
+  "checks": {
+    "dense_vs_parity_entropy_abs_error": 1.787459069646502e-14,
+    "purity_complement_entropy_abs_error": 9.775513731824503e-14,
+    "inertia4_entropy_difference": -1.5654144647214707e-14,
+    "zero_spring_oscillator_entropy": 0.0
+  }
+}

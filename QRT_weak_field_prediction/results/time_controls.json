@@ -1,0 +1,172 @@
+{
+  "settings": {
+    "L": 6,
+    "a": 1.0,
+    "energy": 1.5,
+    "coupling": 0.18
+  },
+  "interpretation": "Independent finite-volume controls, outside the principal measurement.",
+  "static_localized_particle": {
+    "sites": 216,
+    "undirected_bonds": 648,
+    "static_force_norm": 0.18,
+    "real_space_force_residual_max": 8.326672684688674e-17,
+    "direct_vs_fft_x_max_abs": 2.7755575615628914e-17,
+    "direct_vs_calibration_local_energy_max_abs": 2.710505431213761e-19,
+    "native_minimum_energy": 1.493056712037962,
+    "pinned_displacement": -0.07714764402264405,
+    "local_energy_sum": 1.4930567120379623,
+    "calibration_energy_sum": 1.4930567120379623,
+    "absolute_total_error_vs_completed_square": 0.0,
+    "total_excess_away_from_origin": 0.0022043072845668705
+  },
+  "localized_step": {
+    "time_end": 25.0,
+    "sample_count": 151,
+    "max_position_error": 3.050471333865268e-12,
+    "max_velocity_error": 5.229162589048819e-12,
+    "excitation_energy_above_displaced_ground": 0.006943287962037968,
+    "max_relative_excitation_energy_drift": 8.770595361085043e-11
+  },
+  "adiabatic_single_mode": [
+    {
+      "switch_length_periods": 1,
+      "switch_length": 5.619851784832581,
+      "mode_frequency": 1.118033988749895,
+      "max_mode_position_error": 4.4017567368825894e-13,
+      "max_mode_velocity_error": 4.996940361490232e-13,
+      "max_other_mode_position_abs": 6.661338147750939e-16,
+      "residual_amplitude_fraction_analytic": 0.3333333333333333,
+      "residual_amplitude_fraction_measured": 0.3333333333333079,
+      "residual_amplitude_max_abs_error_over_next_two_periods": 7.100431353990189e-13
+    },
+    {
+      "switch_length_periods": 2,
+      "switch_length": 11.239703569665162,
+      "mode_frequency": 1.118033988749895,
+      "max_mode_position_error": 2.6974811273561272e-12,
+      "max_mode_velocity_error": 3.023677474262726e-12,
+      "max_other_mode_position_abs": 5.551115123125783e-16,
+      "residual_amplitude_fraction_analytic": 0.06666666666666667,
+      "residual_amplitude_fraction_measured": 0.06666666666665941,
+      "residual_amplitude_max_abs_error_over_next_two_periods": 1.4128975767135898e-13
+    },
+    {
+      "switch_length_periods": 4,
+      "switch_length": 22.479407139330323,
+      "mode_frequency": 1.118033988749895,
+      "max_mode_position_error": 3.2685798512233077e-12,
+      "max_mode_velocity_error": 3.6596132689384365e-12,
+      "max_other_mode_position_abs": 5.828670879282072e-16,
+      "residual_amplitude_fraction_analytic": 0.015873015873015872,
+      "residual_amplitude_fraction_measured": 0.015873015872777445,
+      "residual_amplitude_max_abs_error_over_next_two_periods": 3.98060057138494e-13
+    }
+  ],
+  "dipole_on_off": [
+    {
+      "mode": [
+        0,
+        0,
+        0
+      ],
+      "mixing": 0.0,
+      "dipole_stiffness": 4.0,
+      "dipole_mass": 1.0,
+      "bare_x_stiffness": 1.0,
+      "relaxed_static_x_stiffness": 1.0,
+      "static_chi_xx": 1.0,
+      "normal_mode_frequencies": [
+        1.0,
+        2.0
+      ],
+      "X_oscillator_strengths": [
+        1.0,
+        0.0
+      ],
+      "complex_residues_at_positive_frequency": [
+        -0.5,
+        -0.0
+      ],
+      "max_complex_resolvent_difference": 2.2247786310271853e-16
+    },
+    {
+      "mode": [
+        0,
+        0,
+        0
+      ],
+      "mixing": 0.6,
+      "dipole_stiffness": 4.0,
+      "dipole_mass": 1.0,
+      "bare_x_stiffness": 1.0,
+      "relaxed_static_x_stiffness": 0.9099999999999999,
+      "static_chi_xx": 1.098901098901099,
+      "normal_mode_frequencies": [
+        0.940452315569295,
+        2.0286817005484994
+      ],
+      "X_oscillator_strengths": [
+        0.9642383454426299,
+        0.03576165455737034
+      ],
+      "complex_residues_at_positive_frequency": [
+        -0.5126460584335614,
+        -0.00881401319578655
+      ],
+      "max_complex_resolvent_difference": 5.551115123125783e-16
+    },
+    {
+      "mode": [
+        1,
+        0,
+        0
+      ],
+      "mixing": 0.0,
+      "dipole_stiffness": 4.0,
+      "dipole_mass": 1.0,
+      "bare_x_stiffness": 1.25,
+      "relaxed_static_x_stiffness": 1.25,
+      "static_chi_xx": 0.8,
+      "normal_mode_frequencies": [
+        1.118033988749895,
+        2.0
+      ],
+      "X_oscillator_strengths": [
+        1.0,
+        0.0
+      ],
+      "complex_residues_at_positive_frequency": [
+        -0.4472135954999579,
+        -0.0
+      ],
+      "max_complex_resolvent_difference": 0.0
+    },
+    {
+      "mode": [
+        1,
+        0,
+        0
+      ],
+      "mixing": 0.6,
+      "dipole_stiffness": 4.0,
+      "dipole_mass": 1.0,
+      "bare_x_stiffness": 1.25,
+      "relaxed_static_x_stiffness": 1.1600000000000001,
+      "static_chi_xx": 0.8620689655172413,
+      "normal_mode_frequencies": [
+        1.0605619647772826,
+        2.03106088507158
+      ],
+      "X_oscillator_strengths": [
+        0.9582696891848167,
+        0.04173031081518335
+      ],
+      "complex_residues_at_positive_frequency": [
+        -0.4517744936223754,
+        -0.010273032955807393
+      ],
+      "max_complex_resolvent_difference": 2.482534153247273e-16
+    }
+  ]
+}

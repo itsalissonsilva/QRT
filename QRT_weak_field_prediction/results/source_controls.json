@@ -1,0 +1,1571 @@
+{
+  "reference_G_cut": 0.3578181248287667,
+  "compared_at_energy": 0.29861137434368396,
+  "matched_by": "independent isolated-particle rest-energy offset; probability held fixed",
+  "control_specs": {
+    "principal": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -7.371449574008872e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021724355750998756,
+      "R_pred_at_peak": 0.03907321047991378,
+      "Phi_pred_at_peak": -0.02888930955962299,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 0.00012283959684750994,
+          "max_abs": 0.00012283959684750994,
+          "L2_norm": 0.0005975478599448565,
+          "predicted_peak_ratio": 0.003143831677477786,
+          "norm_ratio": 0.0022139712182566267,
+          "relative_L2_error": 0.9981778267778593,
+          "profile_cosine": 0.8233909654110585,
+          "L2_relative_to_principal_norm": 1.0
+        },
+        "Phi": {
+          "at_density_peak": -4.798000716424867e-05,
+          "max_abs": 4.798000716424867e-05,
+          "L2_norm": 0.0003543180990536007,
+          "predicted_peak_ratio": 0.0016608222174789428,
+          "norm_ratio": 0.0008017521623145086,
+          "relative_L2_error": 0.9993641514875431,
+          "profile_cosine": 0.793222387103325,
+          "L2_relative_to_principal_norm": 1.0
+        },
+        "Psi": {
+          "at_density_peak": -4.5423873844652185e-05,
+          "max_abs": 4.5423873844652185e-05,
+          "L2_norm": 0.00034460613045385097,
+          "predicted_peak_ratio": 0.0015723419679139253,
+          "norm_ratio": 0.0007797758877578932,
+          "relative_L2_error": 0.9993741199442273,
+          "profile_cosine": 0.8027796548929114,
+          "L2_relative_to_principal_norm": 1.0
+        }
+      },
+      "density_relative_L2_to_principal": 0.0,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 0.0001365715282353996,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 0.00013657232786733724,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 0.00013657266837469097,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.0002686700620768358,
+          "G_Phi": 0.0002702382396440533
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.0005119226317854123,
+          "G_Phi": 0.0005238156782751062
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0010416597440564264,
+          "G_Phi": 0.0010969542811701332
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false,
+      "matched_wavenumber": {
+        "samples": [
+          {
+            "mode": [
+              3,
+              0,
+              0
+            ],
+            "k_squared": 0.6168502750680849,
+            "lattice_k_squared": 0.585786437626905,
+            "phi_per_position_weight": -0.006672013110465347,
+            "phi_per_energy_density": -0.02234696911283757,
+            "R_per_energy_density": 0.05235952959148629
+          },
+          {
+            "mode": [
+              2,
+              2,
+              1
+            ],
+            "k_squared": 0.6168502750680848,
+            "lattice_k_squared": 0.6040467322841087,
+            "phi_per_position_weight": -0.006645538055324687,
+            "phi_per_energy_density": -0.022258402589982226,
+            "R_per_energy_density": 0.05377823063500183
+          }
+        ],
+        "second_over_first": {
+          "phi_per_position_weight": 0.9960319239932048,
+          "phi_per_energy_density": 0.9960367545859065,
+          "R_per_energy_density": 1.0270953741293012,
+          "continuum_isotropic_transfer": 1.0,
+          "linear_discrete_elastic_phi_per_weight": 0.9960338598370082
+        }
+      }
+    },
+    "negative_species": {
+      "coupling": -0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": 1.5130240357320777e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021724355750998756,
+      "R_pred_at_peak": 0.03907321047991378,
+      "Phi_pred_at_peak": -0.02888930955962299,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": -0.00012285102623331152,
+          "max_abs": 0.00012285102623331152,
+          "L2_norm": 0.000597598627964226,
+          "predicted_peak_ratio": -0.0031441241895509226,
+          "norm_ratio": 0.002214159318559927,
+          "relative_L2_error": 1.0018239435352028,
+          "profile_cosine": -0.8234076266266263,
+          "L2_relative_to_principal_norm": 1.0000849605910633
+        },
+        "Phi": {
+          "at_density_peak": 4.797995406432273e-05,
+          "max_abs": 4.797995406432273e-05,
+          "L2_norm": 0.0003543177069264225,
+          "predicted_peak_ratio": -0.0016608203794313485,
+          "norm_ratio": 0.0008017512750078373,
+          "relative_L2_error": 1.000636086159977,
+          "profile_cosine": -0.7932223871033276,
+          "L2_relative_to_principal_norm": 0.9999988932905791
+        },
+        "Psi": {
+          "at_density_peak": 4.541753312553576e-05,
+          "max_abs": 4.541753312553576e-05,
+          "L2_norm": 0.00034457955970483724,
+          "predicted_peak_ratio": -0.0015721224846790166,
+          "norm_ratio": 0.000779715763379452,
+          "relative_L2_error": 1.0006260563112068,
+          "profile_cosine": -0.8027903699296937,
+          "L2_relative_to_principal_norm": 0.999922895309556
+        }
+      },
+      "density_relative_L2_to_principal": 0.0,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": -0.00013662471824923853,
+          "G_Phi": -0.00013738091881540529
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": -0.00013662391853763215,
+          "G_Phi": -0.00013738091881540526
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": -0.00013662357803986562,
+          "G_Phi": -0.00013738091881540526
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": -0.00026872619097498306,
+          "G_Phi": -0.00027023794056884763
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": -0.0005119913095130022,
+          "G_Phi": -0.0005238150985633601
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": -0.0010417650710436406,
+          "G_Phi": -0.0010969530671604958
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "neutral_species": {
+      "coupling": 0,
+      "bare_source_energy": 1.4930568717184196,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -1.6867898129353928e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021728361747192235,
+      "R_pred_at_peak": 0.03908041562487843,
+      "Phi_pred_at_peak": -0.028891825447910323,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 0.0,
+          "max_abs": 0.0,
+          "L2_norm": 0.0,
+          "predicted_peak_ratio": 0.0,
+          "norm_ratio": 0.0,
+          "relative_L2_error": 1.0,
+          "profile_cosine": null,
+          "L2_relative_to_principal_norm": 0.0
+        },
+        "Phi": {
+          "at_density_peak": 0.0,
+          "max_abs": 0.0,
+          "L2_norm": 0.0,
+          "predicted_peak_ratio": -0.0,
+          "norm_ratio": 0.0,
+          "relative_L2_error": 1.0,
+          "profile_cosine": null,
+          "L2_relative_to_principal_norm": 0.0
+        },
+        "Psi": {
+          "at_density_peak": 0.0,
+          "max_abs": 0.0,
+          "L2_norm": 0.0,
+          "predicted_peak_ratio": -0.0,
+          "norm_ratio": 0.0,
+          "relative_L2_error": 1.0,
+          "profile_cosine": null,
+          "L2_relative_to_principal_norm": 0.0
+        }
+      },
+      "density_relative_L2_to_principal": 0.00012342445140991267,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": -0.0,
+          "G_Phi": -0.0
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": -0.0,
+          "G_Phi": -0.0
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": -0.0,
+          "G_Phi": -0.0
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.0,
+          "G_Phi": 0.0
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.0,
+          "G_Phi": 0.0
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": -0.0,
+          "G_Phi": -0.0
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "shape": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        1.8,
+        2.8,
+        2.4
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -7.371449574008872e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0015456480874179504,
+      "R_pred_at_peak": 0.027799872981172858,
+      "Phi_pred_at_peak": -0.024291285268819452,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 7.558422458554382e-05,
+          "max_abs": 7.558422458554382e-05,
+          "L2_norm": 0.0004367349421742781,
+          "predicted_peak_ratio": 0.002718869422055718,
+          "norm_ratio": 0.0019256029617779628,
+          "relative_L2_error": 0.9984342462970882,
+          "profile_cosine": 0.8134500803424118,
+          "L2_relative_to_principal_norm": 0.7308785981002113
+        },
+        "Phi": {
+          "at_density_peak": -3.487467549831997e-05,
+          "max_abs": 3.487467549831997e-05,
+          "L2_norm": 0.0003012649539838888,
+          "predicted_peak_ratio": 0.0014356867128428757,
+          "norm_ratio": 0.0007284126475356876,
+          "relative_L2_error": 0.9994058700664723,
+          "profile_cosine": 0.8157721215325273,
+          "L2_relative_to_principal_norm": 0.8502669064566014
+        },
+        "Psi": {
+          "at_density_peak": -3.330165037118693e-05,
+          "max_abs": 3.330165037118693e-05,
+          "L2_norm": 0.0002942152516062379,
+          "predicted_peak_ratio": 0.001370929944737559,
+          "norm_ratio": 0.0007113675438641936,
+          "relative_L2_error": 0.9994140285926323,
+          "profile_cosine": 0.8238395932856976,
+          "L2_relative_to_principal_norm": 0.8537725408969145
+        }
+      },
+      "density_relative_L2_to_principal": 0.3740642333777998,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 0.00013658219821795377,
+          "G_Phi": 0.0001373810708563306
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 0.0001365808745051434,
+          "G_Phi": 0.0001373810708563306
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 0.00013658148260421363,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.0002686802056617099,
+          "G_Phi": 0.0002702382396440533
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.0005119390888453793,
+          "G_Phi": 0.000523815678275106
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0010416906800265432,
+          "G_Phi": 0.0010969542811701326
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "rotation_45": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 45,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -7.371449574008872e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.002172433859296032,
+      "R_pred_at_peak": 0.039073179619636265,
+      "Phi_pred_at_peak": -0.028888800541141943,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 0.00012290685217410566,
+          "max_abs": 0.00012290685217410566,
+          "L2_norm": 0.0005979010093226365,
+          "predicted_peak_ratio": 0.003145555426268373,
+          "norm_ratio": 0.0022152811733192183,
+          "relative_L2_error": 0.9981771961265141,
+          "profile_cosine": 0.8231895453304385,
+          "L2_relative_to_principal_norm": 1.000590997644628
+        },
+        "Phi": {
+          "at_density_peak": -4.797576145157889e-05,
+          "max_abs": 4.797576145157889e-05,
+          "L2_norm": 0.00035430860946985366,
+          "predicted_peak_ratio": 0.0016607045136143425,
+          "norm_ratio": 0.0008019004051018806,
+          "relative_L2_error": 0.999363964837475,
+          "profile_cosine": 0.7933085084425491,
+          "L2_relative_to_principal_norm": 0.9999732173327516
+        },
+        "Psi": {
+          "at_density_peak": -4.5418224799531615e-05,
+          "max_abs": 4.5418224799531615e-05,
+          "L2_norm": 0.0003445942760582424,
+          "predicted_peak_ratio": 0.0015721741279929333,
+          "norm_ratio": 0.0007799141262199709,
+          "relative_L2_error": 0.9993739388703015,
+          "profile_cosine": 0.8028695280678477,
+          "L2_relative_to_principal_norm": 0.9999656001604122
+        }
+      },
+      "density_relative_L2_to_principal": 0.1306465032760944,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 0.00013657175312948585,
+          "G_Phi": 0.00013738107085633055
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 0.00013657175310706062,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 0.00013657248634769357,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.0002686690156686549,
+          "G_Phi": 0.00027023823964405336
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.0005119244604054361,
+          "G_Phi": 0.0005238156782751061
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0010416662473801597,
+          "G_Phi": 0.0010969542811701328
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false,
+      "matched_wavenumber": {
+        "samples": [
+          {
+            "mode": [
+              3,
+              0,
+              0
+            ],
+            "k_squared": 0.6168502750680849,
+            "lattice_k_squared": 0.585786437626905,
+            "phi_per_position_weight": -0.006672013110465345,
+            "phi_per_energy_density": -0.02234696911283756,
+            "R_per_energy_density": 0.05235985648419132
+          },
+          {
+            "mode": [
+              2,
+              2,
+              1
+            ],
+            "k_squared": 0.6168502750680848,
+            "lattice_k_squared": 0.6040467322841087,
+            "phi_per_position_weight": -0.006645538055324686,
+            "phi_per_energy_density": -0.022258402589982226,
+            "R_per_energy_density": 0.05377793865502319
+          }
+        ],
+        "second_over_first": {
+          "phi_per_position_weight": 0.9960319239932051,
+          "phi_per_energy_density": 0.9960367545859069,
+          "R_per_energy_density": 1.0270833853652754,
+          "continuum_isotropic_transfer": 1.0,
+          "linear_discrete_elastic_phi_per_weight": 0.9960338598370082
+        }
+      }
+    },
+    "rotation_90_diagnostic": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 90.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -7.371449574008872e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.002172435575099875,
+      "R_pred_at_peak": 0.03907321047991377,
+      "Phi_pred_at_peak": -0.02888930955962299,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 0.0001228395968468281,
+          "max_abs": 0.0001228395968468281,
+          "L2_norm": 0.0005975478599478864,
+          "predicted_peak_ratio": 0.0031438316774603362,
+          "norm_ratio": 0.0022139712182678525,
+          "relative_L2_error": 0.9981778267778505,
+          "profile_cosine": 0.8233909654108805,
+          "L2_relative_to_principal_norm": 1.0000000000050706
+        },
+        "Phi": {
+          "at_density_peak": -4.798000716424867e-05,
+          "max_abs": 4.798000716424867e-05,
+          "L2_norm": 0.00035431809905360067,
+          "predicted_peak_ratio": 0.0016608222174789428,
+          "norm_ratio": 0.0008017521623145085,
+          "relative_L2_error": 0.9993641514875431,
+          "profile_cosine": 0.7932223871033286,
+          "L2_relative_to_principal_norm": 0.9999999999999999
+        },
+        "Psi": {
+          "at_density_peak": -4.5423873844652185e-05,
+          "max_abs": 4.5423873844652185e-05,
+          "L2_norm": 0.000344606130453851,
+          "predicted_peak_ratio": 0.0015723419679139253,
+          "norm_ratio": 0.0007797758877578934,
+          "relative_L2_error": 0.9993741199442273,
+          "profile_cosine": 0.8027796548929123,
+          "L2_relative_to_principal_norm": 1.0000000000000002
+        }
+      },
+      "density_relative_L2_to_principal": 0.1836279493356056,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 0.0001365723279059274,
+          "G_Phi": 0.0001373810708563306
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 0.00013657152822885998,
+          "G_Phi": 0.00013738107085633057
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 0.00013657266838185277,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.00026867006204921244,
+          "G_Phi": 0.0002702382396440534
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.0005119265796164145,
+          "G_Phi": 0.0005238156782751062
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0010416723968558735,
+          "G_Phi": 0.0010969542811701323
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false,
+      "matched_wavenumber": {
+        "samples": [
+          {
+            "mode": [
+              3,
+              0,
+              0
+            ],
+            "k_squared": 0.6168502750680849,
+            "lattice_k_squared": 0.585786437626905,
+            "phi_per_position_weight": -0.006672013110465344,
+            "phi_per_energy_density": -0.022346969112837553,
+            "R_per_energy_density": 0.05236016559055494
+          },
+          {
+            "mode": [
+              2,
+              2,
+              1
+            ],
+            "k_squared": 0.6168502750680848,
+            "lattice_k_squared": 0.6040467322841087,
+            "phi_per_position_weight": -0.006645538055324686,
+            "phi_per_energy_density": -0.022258402589982223,
+            "R_per_energy_density": 0.053778230641554965
+          }
+        ],
+        "second_over_first": {
+          "phi_per_position_weight": 0.9960319239932052,
+          "phi_per_energy_density": 0.996036754585907,
+          "R_per_energy_density": 1.0270828985165743,
+          "continuum_isotropic_transfer": 1.0,
+          "linear_discrete_elastic_phi_per_weight": 0.9960338598370082
+        }
+      }
+    },
+    "half_g": {
+      "coupling": 0.09,
+      "bare_source_energy": 1.4947926537888152,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": 2.3536969443198786e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021727360248143873,
+      "R_pred_at_peak": 0.03907861433863728,
+      "Phi_pred_at_peak": -0.028891196475838495,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 6.144603426529535e-05,
+          "max_abs": 6.144603426529535e-05,
+          "L2_norm": 0.00029889414838484577,
+          "predicted_peak_ratio": 0.0015723698320731718,
+          "norm_ratio": 0.0011073499459385114,
+          "relative_L2_error": 0.9990883891386372,
+          "profile_cosine": 0.8234149100536597,
+          "L2_relative_to_principal_norm": 0.5002011862487946
+        },
+        "Phi": {
+          "at_density_peak": -2.3998937208864795e-05,
+          "max_abs": 2.3998937208864795e-05,
+          "L2_norm": 0.00017722067000153617,
+          "predicted_peak_ratio": 0.0008306660898912559,
+          "norm_ratio": 0.000401006151609646,
+          "relative_L2_error": 0.9996819417509923,
+          "profile_cosine": 0.7932249173053765,
+          "L2_relative_to_principal_norm": 0.5001739128622004
+        },
+        "Psi": {
+          "at_density_peak": -2.2719568267048906e-05,
+          "max_abs": 2.2719568267048906e-05,
+          "L2_norm": 0.00017235956692244814,
+          "predicted_peak_ratio": 0.0007863837790881773,
+          "norm_ratio": 0.00039000668840760526,
+          "relative_L2_error": 0.9996869355040306,
+          "profile_cosine": 0.8027850629096768,
+          "L2_relative_to_principal_norm": 0.5001639602158215
+        }
+      },
+      "density_relative_L2_to_principal": 9.256833855769284e-05,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 6.831380032265893e-05,
+          "G_Phi": 6.871203128299037e-05
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 6.831400038375807e-05,
+          "G_Phi": 6.871203128299037e-05
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 6.831408555118751e-05,
+          "G_Phi": 6.87120312829904e-05
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.00013438300556420382,
+          "G_Phi": 0.00013516028053405137
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.00025604385210539304,
+          "G_Phi": 0.00026198343700072275
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0005209736296485575,
+          "G_Phi": 0.0005486145148555746
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "twice_onsite_K": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.4978392833522678,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 2.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -4.7070932201679784e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 66.8172009426452,
+      "control_4_box_G_cut": 0.35918894628048265,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.002172652789190168,
+      "R_pred_at_peak": 0.03907711727096732,
+      "Phi_pred_at_peak": -0.028890677912328383,
+      "uniform_oscillator_gap": 1.4142135623730951,
+      "variance_X": 0.2705172036752219,
+      "fields": {
+        "R": {
+          "at_density_peak": 7.006690701272544e-05,
+          "max_abs": 7.006690701272544e-05,
+          "L2_norm": 0.00033284773036679037,
+          "predicted_peak_ratio": 0.0017930418594306662,
+          "norm_ratio": 0.0012331667338310224,
+          "relative_L2_error": 0.9990039058498473,
+          "profile_cosine": 0.8079673016932778,
+          "L2_relative_to_principal_norm": 0.5570227134568042
+        },
+        "Phi": {
+          "at_density_peak": -2.6403355764247852e-05,
+          "max_abs": 2.6403355764247852e-05,
+          "L2_norm": 0.00018918645717835652,
+          "predicted_peak_ratio": 0.0009139057188056107,
+          "norm_ratio": 0.0004280844641516874,
+          "relative_L2_error": 0.9996659401915701,
+          "profile_cosine": 0.7804432689899512,
+          "L2_relative_to_principal_norm": 0.5339452251625924
+        },
+        "Psi": {
+          "at_density_peak": -2.4944538450477616e-05,
+          "max_abs": 2.4944538450477616e-05,
+          "L2_norm": 0.00018377212706540465,
+          "predicted_peak_ratio": 0.0008634113234093808,
+          "norm_ratio": 0.00041583310832150644,
+          "relative_L2_error": 0.9996712747630964,
+          "profile_cosine": 0.7906000238341288,
+          "L2_relative_to_principal_norm": 0.5332816535311611
+        }
+      },
+      "density_relative_L2_to_principal": 6.706309229084362e-05,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 7.075527368080783e-05,
+          "G_Phi": 7.11687507554454e-05
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 7.075551288091765e-05,
+          "G_Phi": 7.116875075544538e-05
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 7.075561529812816e-05,
+          "G_Phi": 7.116875075544541e-05
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.00014033341559798897,
+          "G_Phi": 0.0001411461470509316
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.0002715010983580833,
+          "G_Phi": 0.00027780048438651655
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0005716003075316999,
+          "G_Phi": 0.0006019289826889432
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "half_mass": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 0.5,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -6.927361353634776e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439919,
+      "control_4_box_G_cut": 0.3578181248287667,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021724355750998756,
+      "R_pred_at_peak": 0.03907321047991378,
+      "Phi_pred_at_peak": -0.02888930955962299,
+      "uniform_oscillator_gap": 1.4142135623730951,
+      "variance_X": 0.45861584815472106,
+      "fields": {
+        "R": {
+          "at_density_peak": 0.00011486065516871584,
+          "max_abs": 0.00011486065516871584,
+          "L2_norm": 0.0005587344995787243,
+          "predicted_peak_ratio": 0.00293962676109663,
+          "norm_ratio": 0.0020701640548565783,
+          "relative_L2_error": 0.9982961357128073,
+          "profile_cosine": 0.8233915066036606,
+          "L2_relative_to_principal_norm": 0.9350456039291748
+        },
+        "Phi": {
+          "at_density_peak": -4.486336936868447e-05,
+          "max_abs": 4.486336936868447e-05,
+          "L2_norm": 0.0003313026548211173,
+          "predicted_peak_ratio": 0.0015529401724223811,
+          "norm_ratio": 0.0007496727392500068,
+          "relative_L2_error": 0.9994054470582335,
+          "profile_cosine": 0.7932223871033293,
+          "L2_relative_to_principal_norm": 0.9350429902001657
+        },
+        "Psi": {
+          "at_density_peak": -4.2473083770144804e-05,
+          "max_abs": 4.2473083770144804e-05,
+          "L2_norm": 0.00032222075125204084,
+          "predicted_peak_ratio": 0.001470200721913656,
+          "norm_ratio": 0.0007291221779213928,
+          "relative_L2_error": 0.9994147698582895,
+          "profile_cosine": 0.8027800029275587,
+          "L2_relative_to_principal_norm": 0.9350406820321847
+        }
+      },
+      "density_relative_L2_to_principal": 0.0,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 0.0001277018700596162,
+          "G_Phi": 0.00012845720729040428
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 0.00012770256914219173,
+          "G_Phi": 0.00012845720729040428
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 0.00012770286685767393,
+          "G_Phi": 0.00012845720729040425
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.0002512197718093689,
+          "G_Phi": 0.0002526843716632047
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.0004786717713044554,
+          "G_Phi": 0.0004897901781280834
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0009739998752254603,
+          "G_Phi": 0.001025699411178195
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "twice_mass": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 2.0,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": -3.0190539387584604e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439917,
+      "control_4_box_G_cut": 0.35781812482876674,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021724355750998756,
+      "R_pred_at_peak": 0.03907321047991378,
+      "Phi_pred_at_peak": -0.02888930955962299,
+      "uniform_oscillator_gap": 0.7071067811865476,
+      "variance_X": 0.22930792407736053,
+      "fields": {
+        "R": {
+          "at_density_peak": 0.00012881385489995923,
+          "max_abs": 0.00012881385489995923,
+          "L2_norm": 0.0006266095008100337,
+          "predicted_peak_ratio": 0.0032967307604830193,
+          "norm_ratio": 0.002321647340528658,
+          "relative_L2_error": 0.99808924703046,
+          "profile_cosine": 0.8233905601857616,
+          "L2_relative_to_principal_norm": 1.0486348338154188
+        },
+        "Phi": {
+          "at_density_peak": -5.0313612145950484e-05,
+          "max_abs": 5.0313612145950484e-05,
+          "L2_norm": 0.00037155107857834546,
+          "predicted_peak_ratio": 0.001741599675205498,
+          "norm_ratio": 0.0008407470051802567,
+          "relative_L2_error": 0.9993332317914423,
+          "profile_cosine": 0.7932223871033298,
+          "L2_relative_to_principal_norm": 1.048637028621385
+        },
+        "Psi": {
+          "at_density_peak": -4.763331653201419e-05,
+          "max_abs": 4.763331653201419e-05,
+          "L2_norm": 0.00036136741660816314,
+          "predicted_peak_ratio": 0.0016488215626512819,
+          "norm_ratio": 0.0008177033813104003,
+          "relative_L2_error": 0.9993436835185839,
+          "profile_cosine": 0.8027793942984678,
+          "L2_relative_to_principal_norm": 1.0486389668466933
+        }
+      },
+      "density_relative_L2_to_principal": 0.0,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 0.0001432126013192334,
+          "G_Phi": 0.00014406287793160643
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 0.0001432134805660007,
+          "G_Phi": 0.00014406287793160643
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 0.000143213855066558,
+          "G_Phi": 0.00014406287793160649
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.0002817359366074536,
+          "G_Phi": 0.0002833818246402138
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.00053681926160981,
+          "G_Phi": 0.0005492925164117024
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0010923202633005837,
+          "G_Phi": 0.0011503068779397548
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "twice_harmonic_H": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.49652843585921,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 2.0,
+      "oscillator_gradient_scale": 2.0,
+      "oscillator_M_scale": 0.5,
+      "service": "single",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -1.6867898129353928e-15,
+      "uniform_mixture_R": 2.3536969443198786e-15,
+      "empty_square_area_ratio": 1.0,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3578181248287668,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021726358749095498,
+      "R_pred_at_peak": 0.03907681305239611,
+      "Phi_pred_at_peak": -0.028890567503766663,
+      "uniform_oscillator_gap": 2.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 6.144603426529535e-05,
+          "max_abs": 6.144603426529535e-05,
+          "L2_norm": 0.00029889414838484577,
+          "predicted_peak_ratio": 0.0015724423120919684,
+          "norm_ratio": 0.00110737697293183,
+          "relative_L2_error": 0.9990883787175254,
+          "profile_cosine": 0.823404242603355,
+          "L2_relative_to_principal_norm": 0.5002011862487946
+        },
+        "Phi": {
+          "at_density_peak": -2.3998937208864795e-05,
+          "max_abs": 2.3998937208864795e-05,
+          "L2_norm": 0.00017722067000153617,
+          "predicted_peak_ratio": 0.0008306841741940822,
+          "norm_ratio": 0.000401009273097629,
+          "relative_L2_error": 0.999681940829749,
+          "profile_cosine": 0.7932210424824512,
+          "L2_relative_to_principal_norm": 0.5001739128622004
+        },
+        "Psi": {
+          "at_density_peak": -2.2719568267048906e-05,
+          "max_abs": 2.2719568267048906e-05,
+          "L2_norm": 0.00017235956692244814,
+          "predicted_peak_ratio": 0.0007864008993276715,
+          "norm_ratio": 0.00039000972427422797,
+          "relative_L2_error": 0.9996869345454666,
+          "profile_cosine": 0.8027812740287605,
+          "L2_relative_to_principal_norm": 0.5001639602158215
+        }
+      },
+      "density_relative_L2_to_principal": 6.171222570507268e-05,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 6.831411418764648e-05,
+          "G_Phi": 6.871234697763395e-05
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 6.831431424966481e-05,
+          "G_Phi": 6.871234697763395e-05
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 6.831439941748552e-05,
+          "G_Phi": 6.871234697763396e-05
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.00013438423915377025,
+          "G_Phi": 0.00013516152125873349
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.00025604846380630156,
+          "G_Phi": 0.0002619881556817007
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0005209940478147248,
+          "G_Phi": 0.0005486360163322111
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    },
+    "double_service": {
+      "coupling": 0.18,
+      "bare_source_energy": 1.5,
+      "total_dressed_source_energy": 0.29861137434368396,
+      "oscillator_K_scale": 1.0,
+      "oscillator_gradient_scale": 1.0,
+      "oscillator_M_scale": 1.0,
+      "service": "double",
+      "widths": [
+        2.4,
+        2.0,
+        1.8
+      ],
+      "angle_deg": 0.0,
+      "empty_R": -0.055660095352566996,
+      "uniform_mixture_R": -0.055659970257180044,
+      "empty_square_area_ratio": 0.9854470695423732,
+      "reference_4_box_entropy_nats": 67.07318141439916,
+      "control_4_box_G_cut": 0.3526108225416553,
+      "peak_index": [
+        10,
+        12,
+        11
+      ],
+      "peak_density": 0.0021724355750998756,
+      "R_pred_at_peak": 0.03907321047991378,
+      "Phi_pred_at_peak": -0.02888930955962299,
+      "uniform_oscillator_gap": 1.0,
+      "variance_X": 0.32429037618982326,
+      "fields": {
+        "R": {
+          "at_density_peak": 9.581014752234329e-05,
+          "max_abs": 9.581014752234329e-05,
+          "L2_norm": 0.0004812313327241573,
+          "predicted_peak_ratio": 0.0024520674484016626,
+          "norm_ratio": 0.0017830075068344885,
+          "relative_L2_error": 0.9984376066294874,
+          "profile_cosine": 0.8764754976549106,
+          "L2_relative_to_principal_norm": 0.8053435799578745
+        },
+        "Phi": {
+          "at_density_peak": -4.798000716424867e-05,
+          "max_abs": 4.798000716424867e-05,
+          "L2_norm": 0.0003543180990536007,
+          "predicted_peak_ratio": 0.0016608222174789428,
+          "norm_ratio": 0.0008017521623145086,
+          "relative_L2_error": 0.9993641514875431,
+          "profile_cosine": 0.793222387103325,
+          "L2_relative_to_principal_norm": 1.0
+        },
+        "Psi": {
+          "at_density_peak": -3.028258255599603e-05,
+          "max_abs": 3.028258255599603e-05,
+          "L2_norm": 0.00022973742028272037,
+          "predicted_peak_ratio": 0.0010482279783633301,
+          "norm_ratio": 0.0005198505917936858,
+          "relative_L2_error": 0.9995827225834121,
+          "profile_cosine": 0.8027796549113212,
+          "L2_relative_to_principal_norm": 0.6666666666090736
+        }
+      },
+      "density_relative_L2_to_principal": 0.0,
+      "fixed_modes": [
+        {
+          "mode": [
+            1,
+            0,
+            0
+          ],
+          "G_R": 0.00020866967113334042,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            0,
+            1,
+            0
+          ],
+          "G_R": 0.00020867012447748837,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            0,
+            0,
+            1
+          ],
+          "G_R": 0.00020867031778695118,
+          "G_Phi": 0.00013738107085633063
+        },
+        {
+          "mode": [
+            1,
+            1,
+            0
+          ],
+          "G_R": 0.0003167346235529626,
+          "G_Phi": 0.0002702382396440533
+        },
+        {
+          "mode": [
+            2,
+            0,
+            0
+          ],
+          "G_R": 0.00046552170927078484,
+          "G_Phi": 0.0005238156782751062
+        },
+        {
+          "mode": [
+            3,
+            0,
+            0
+          ],
+          "G_R": 0.0008280263507041679,
+          "G_Phi": 0.0010969542811701332
+        }
+      ],
+      "all_modes_within_frozen_G_tolerance": false
+    }
+  },
+  "cross_checks": {
+    "opposite_species_density_max_abs_difference": 0.0,
+    "opposite_species_even_residual_L2_relative_to_positive": {
+      "R": 9.133506471540984e-05,
+      "Phi": 1.1067094208967123e-06,
+      "Psi": 8.432494791799052e-05
+    },
+    "neutral_max_abs": {
+      "R": 0.0,
+      "Phi": 0.0,
+      "Psi": 0.0
+    },
+    "quarter_turn_covariance_relative_L2": {
+      "density": 7.667845255963936e-16,
+      "R": 9.950799723489572e-07,
+      "Phi": 6.037019197827486e-16,
+      "Psi": 0.0
+    }
+  }
+}
