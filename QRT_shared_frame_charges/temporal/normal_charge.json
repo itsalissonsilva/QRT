@@ -1,0 +1,90 @@
+{
+  "matched": [
+    {
+      "p": 0.4,
+      "lapse_momentum": 0.04000000000000001,
+      "matter_current_over_p": 1.4307266581188178,
+      "frame_current_over_p": 1.519059991593756,
+      "frame_to_matter": 1.0617401884375892
+    },
+    {
+      "p": 0.2,
+      "lapse_momentum": 0.010000000000000002,
+      "matter_current_over_p": 1.5288746414296706,
+      "frame_current_over_p": 1.5516061051272927,
+      "frame_to_matter": 1.014868101727664
+    },
+    {
+      "p": 0.1,
+      "lapse_momentum": 0.0025000000000000005,
+      "matter_current_over_p": 1.55405077567176,
+      "frame_current_over_p": 1.5597744509486455,
+      "frame_to_matter": 1.0036830683826345
+    },
+    {
+      "p": 0.05,
+      "lapse_momentum": 0.0006250000000000001,
+      "matter_current_over_p": 1.5603850096785852,
+      "frame_current_over_p": 1.5618184837054936,
+      "frame_to_matter": 1.0009186668790184
+    },
+    {
+      "p": 0.025,
+      "lapse_momentum": 0.00015625000000000003,
+      "matter_current_over_p": 1.5619710845933577,
+      "frame_current_over_p": 1.5623296128724162,
+      "frame_to_matter": 1.0002295357978102
+    },
+    {
+      "p": 0.0125,
+      "lapse_momentum": 3.906250000000001e-05,
+      "matter_current_over_p": 1.562367760658278,
+      "frame_current_over_p": 1.5624574027149252,
+      "frame_to_matter": 1.0000573757721483
+    }
+  ],
+  "slower_frame": [
+    {
+      "p": 0.4,
+      "lapse_momentum": 0.04000000000000001,
+      "matter_current_over_p": 1.4307266581188178,
+      "frame_current_over_p": 0.379764997898439,
+      "frame_to_matter": 0.2654350471093973
+    },
+    {
+      "p": 0.2,
+      "lapse_momentum": 0.010000000000000002,
+      "matter_current_over_p": 1.5288746414296706,
+      "frame_current_over_p": 0.3879015262818232,
+      "frame_to_matter": 0.253717025431916
+    },
+    {
+      "p": 0.1,
+      "lapse_momentum": 0.0025000000000000005,
+      "matter_current_over_p": 1.55405077567176,
+      "frame_current_over_p": 0.3899436127371614,
+      "frame_to_matter": 0.25092076709565864
+    },
+    {
+      "p": 0.05,
+      "lapse_momentum": 0.0006250000000000001,
+      "matter_current_over_p": 1.5603850096785852,
+      "frame_current_over_p": 0.3904546209263734,
+      "frame_to_matter": 0.2502296667197546
+    },
+    {
+      "p": 0.025,
+      "lapse_momentum": 0.00015625000000000003,
+      "matter_current_over_p": 1.5619710845933577,
+      "frame_current_over_p": 0.39058240321810406,
+      "frame_to_matter": 0.25005738394945254
+    },
+    {
+      "p": 0.0125,
+      "lapse_momentum": 3.906250000000001e-05,
+      "matter_current_over_p": 1.562367760658278,
+      "frame_current_over_p": 0.3906143506787313,
+      "frame_to_matter": 0.25001434394303707
+    }
+  ]
+}

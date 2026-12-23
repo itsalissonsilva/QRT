@@ -1,0 +1,85 @@
+{
+  "archives": 13,
+  "numeric_fields": 6801,
+  "tolerance": "3e-8 absolute + 2e-7 relative; solvers also check analytic identities and finite differences",
+  "results": [
+    {
+      "archive": "modular/charges.json",
+      "numeric_fields": 4172,
+      "largest_absolute_difference": 0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "modular/confirm.json",
+      "numeric_fields": 88,
+      "largest_absolute_difference": 0.0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "temporal/normal_charge.json",
+      "numeric_fields": 60,
+      "largest_absolute_difference": 0.0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "temporal/pulse.json",
+      "numeric_fields": 480,
+      "largest_absolute_difference": 0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "temporal/regions.json",
+      "numeric_fields": 108,
+      "largest_absolute_difference": 0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "infrared/frame_response.json",
+      "numeric_fields": 234,
+      "largest_absolute_difference": 0.0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "frames/station_d3_g0.25.json",
+      "numeric_fields": 311,
+      "largest_absolute_difference": 2.710505431213761e-20,
+      "status": "reproduced"
+    },
+    {
+      "archive": "frames/full_basis_check.json",
+      "numeric_fields": 29,
+      "largest_absolute_difference": 0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "frames/station_d3_g0.json",
+      "numeric_fields": 311,
+      "largest_absolute_difference": 7.703719777548943e-34,
+      "status": "reproduced"
+    },
+    {
+      "archive": "frames/station_d5_g0.25.json",
+      "numeric_fields": 311,
+      "largest_absolute_difference": 2.168404344971009e-19,
+      "status": "reproduced"
+    },
+    {
+      "archive": "frames/station_d7_g0.25.json",
+      "numeric_fields": 311,
+      "largest_absolute_difference": 3.2526065174565133e-19,
+      "status": "reproduced"
+    },
+    {
+      "archive": "frames/station_d9_g0.25.json",
+      "numeric_fields": 311,
+      "largest_absolute_difference": 0,
+      "status": "reproduced"
+    },
+    {
+      "archive": "frames/two_spin_d3.json",
+      "numeric_fields": 75,
+      "largest_absolute_difference": 0,
+      "status": "reproduced"
+    }
+  ]
+}

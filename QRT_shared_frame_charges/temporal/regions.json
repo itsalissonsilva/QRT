@@ -1,0 +1,140 @@
+[
+  {
+    "period": 8,
+    "pin_mass": 0.1,
+    "flavors": 64,
+    "price_cosine": 0.012503836481940464,
+    "energy_frame": 0.05310975544719401,
+    "energy_matter_one": 0.051067669936604415,
+    "regions": [
+      {
+        "radius": 1.85,
+        "sites": 9,
+        "modular_frame": 0.25699520658295694,
+        "modular_dirac_one": -2.734465869599171,
+        "modular_total": -174.748820447764,
+        "bare_lapse_frame": 0.4193792724519867,
+        "bare_lapse_dirac_one": 0.4032540177129116,
+        "bare_lapse_total": 26.22763640607833,
+        "entropy_difference_frame": 0.2569952067510428,
+        "entropy_difference_dirac_one": -2.7344658685457546
+      },
+      {
+        "radius": 2.35,
+        "sites": 15,
+        "modular_frame": 0.2614373060213719,
+        "modular_dirac_one": -2.7093650259861946,
+        "modular_total": -173.13792435709507,
+        "bare_lapse_frame": 1.4700858690700263,
+        "bare_lapse_dirac_one": 1.4135606407523031,
+        "bare_lapse_total": 91.93796687721743,
+        "entropy_difference_frame": 0.2614373061859965,
+        "entropy_difference_dirac_one": -2.7093650247245193
+      },
+      {
+        "radius": 2.95,
+        "sites": 27,
+        "modular_frame": 0.2331180742039038,
+        "modular_dirac_one": -2.6692144347491604,
+        "modular_total": -170.59660574974237,
+        "bare_lapse_frame": 2.831604806389926,
+        "bare_lapse_dirac_one": 2.7227287797888233,
+        "bare_lapse_total": 177.0862467128746,
+        "entropy_difference_frame": 0.2331180742098926,
+        "entropy_difference_dirac_one": -2.669214433659306
+      }
+    ]
+  },
+  {
+    "period": 8,
+    "pin_mass": 0.035,
+    "flavors": 64,
+    "price_cosine": 0.012509773728647713,
+    "energy_frame": 0.05300221577198628,
+    "energy_matter_one": 0.051067669936604415,
+    "regions": [
+      {
+        "radius": 1.85,
+        "sites": 9,
+        "modular_frame": 0.3128131482685879,
+        "modular_dirac_one": -2.734465869599171,
+        "modular_total": -174.69300250607836,
+        "bare_lapse_frame": 0.41853008927709834,
+        "bare_lapse_dirac_one": 0.4032540177129116,
+        "bare_lapse_total": 26.22678722290344,
+        "entropy_difference_frame": 0.31281314846420827,
+        "entropy_difference_dirac_one": -2.7344658685457546
+      },
+      {
+        "radius": 2.35,
+        "sites": 15,
+        "modular_frame": 0.3039907075445656,
+        "modular_dirac_one": -2.7093650259861946,
+        "modular_total": -173.0953709555719,
+        "bare_lapse_frame": 1.4671091549888593,
+        "bare_lapse_dirac_one": 1.4135606407523031,
+        "bare_lapse_total": 91.93499016313626,
+        "entropy_difference_frame": 0.3039907081214821,
+        "entropy_difference_dirac_one": -2.7093650247245193
+      },
+      {
+        "radius": 2.95,
+        "sites": 27,
+        "modular_frame": 0.2540926733255794,
+        "modular_dirac_one": -2.6692144347491604,
+        "modular_total": -170.5756311506207,
+        "bare_lapse_frame": 2.825871210770225,
+        "bare_lapse_dirac_one": 2.7227287797888233,
+        "bare_lapse_total": 177.08051311725492,
+        "entropy_difference_frame": 0.25409267402354274,
+        "entropy_difference_dirac_one": -2.669214433659306
+      }
+    ]
+  },
+  {
+    "period": 10,
+    "pin_mass": 0.035,
+    "flavors": 64,
+    "price_cosine": 0.008640017741385219,
+    "energy_frame": 0.02271175343793989,
+    "energy_matter_one": 0.02109010020489301,
+    "regions": [
+      {
+        "radius": 1.85,
+        "sites": 9,
+        "modular_frame": 0.2158606776824206,
+        "modular_dirac_one": -2.1984381605232435,
+        "modular_total": -140.48418159580515,
+        "bare_lapse_frame": 0.1899705842601749,
+        "bare_lapse_dirac_one": 0.1764063998394894,
+        "bare_lapse_total": 11.479980173987496,
+        "entropy_difference_frame": 0.21586067765144712,
+        "entropy_difference_dirac_one": -2.198438160192495
+      },
+      {
+        "radius": 2.35,
+        "sites": 15,
+        "modular_frame": 0.2282402353889467,
+        "modular_dirac_one": -2.3817272128301594,
+        "modular_total": -152.20230138574126,
+        "bare_lapse_frame": 0.70147326638618,
+        "bare_lapse_dirac_one": 0.6513870238844985,
+        "bare_lapse_total": 42.39024279499409,
+        "entropy_difference_frame": 0.22824023539480542,
+        "entropy_difference_dirac_one": -2.381727212394935
+      },
+      {
+        "radius": 2.95,
+        "sites": 27,
+        "modular_frame": 0.24503907366115774,
+        "modular_dirac_one": -3.0771296271377815,
+        "modular_total": -196.69125706315685,
+        "bare_lapse_frame": 1.3906994665131684,
+        "bare_lapse_dirac_one": 1.291401440395102,
+        "bare_lapse_total": 84.0403916517997,
+        "entropy_difference_frame": 0.24503907345763132,
+        "entropy_difference_dirac_one": -3.0771296265541537
+      }
+    ]
+  }
+]
