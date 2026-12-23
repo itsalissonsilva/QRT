@@ -1,0 +1,297 @@
+{
+  "all_passed": true,
+  "num_suites": 5,
+  "num_passed": 5,
+  "runtime_seconds": 2.9,
+  "suites": [
+    {
+      "name": "Suite MS1 (Theorem M-O1): Unentangled Modular No-Go vs Fixed-Site Entanglement Scrambling",
+      "unentangled_product_modular_g0": {
+        "g": 0.0,
+        "s_values": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "I_01": [
+          1.3862943611198906,
+          1.3862943611198886,
+          1.3862943611198848,
+          1.3862943611198848,
+          1.3862943611198895
+        ],
+        "I_02_leaked": [
+          2.220446049250313e-16,
+          2.220446049250313e-16,
+          2.220446049250313e-16,
+          2.220446049250313e-16,
+          2.220446049250313e-16
+        ],
+        "S_site0": [
+          0.6931471805599454,
+          0.6931471805599454,
+          0.6931471805599454,
+          0.6931471805599454,
+          0.6931471805599454
+        ],
+        "max_drift_I_01": 5.773159728050814e-15,
+        "max_leaked_I_02": 2.220446049250313e-16
+      },
+      "entangling_modular_g1": {
+        "g": 1.0,
+        "s_values": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "I_01": [
+          1.3862943611198901,
+          0.9917167217899425,
+          0.45913251625512674,
+          0.1367302627975182,
+          0.22356360585070734
+        ],
+        "I_02_leaked": [
+          -1.7763568394002505e-15,
+          0.13641612292445116,
+          0.16732181034120486,
+          0.10397149844986253,
+          0.2671548777329389
+        ],
+        "S_site0": [
+          0.6931471805599454,
+          0.6930602897006395,
+          0.6855767827327657,
+          0.6689797939573157,
+          0.6907534833398032
+        ],
+        "max_drift_I_01": 1.249564098322372,
+        "max_leaked_I_02": 0.2671548777329389
+      },
+      "passed": true
+    },
+    {
+      "name": "Suite MS2 (BCC Half-Space Modular Flow): Exact Null Eigen-Prices C_+/-(s) = e^{+/- 2pi s} C_+/-(0) & Bell Invariant",
+      "L": 128,
+      "clipped_eigenvalue_weight_gt_28": 0.009591034451559188,
+      "clipped_eigenvalue_weight_bell_gt_28": 0.006816777097095012,
+      "max_single_scaling_rel_error": 0.011285427602470569,
+      "max_single_product_invariant_error": 0.005532999604921152,
+      "max_bell_scaling_rel_error": 0.0010368072891481673,
+      "max_bell_product_invariant_error": 0.0008759048800559555,
+      "max_bell_mode_orthonormality_error": 5.894697833394848e-16,
+      "trajectory": [
+        {
+          "s": -0.1,
+          "C_plus_chord_ratio": 0.5395080711321107,
+          "exp_plus_2pi_s": 0.5334880910911033,
+          "C_minus_chord_ratio": 1.863790202986433,
+          "exp_minus_2pi_s": 1.8744560875853382,
+          "single_null_product_invariant": 1.0055298574081357,
+          "bell_sep_plus_ratio": 0.5340409513415999,
+          "bell_sep_minus_ratio": 1.8741557222637866,
+          "bell_null_product_invariant": 1.000875904880056
+        },
+        {
+          "s": -0.05,
+          "C_plus_chord_ratio": 0.7337973688164797,
+          "exp_plus_2pi_s": 0.7304026910486456,
+          "C_minus_chord_ratio": 1.3645683927287138,
+          "exp_minus_2pi_s": 1.369107770624847,
+          "single_null_product_invariant": 1.0013166961544628,
+          "bell_sep_plus_ratio": 0.7307055001374982,
+          "bell_sep_minus_ratio": 1.368841373344265,
+          "bell_null_product_invariant": 1.0002199203184212
+        },
+        {
+          "s": 0.0,
+          "C_plus_chord_ratio": 0.9999999999999991,
+          "exp_plus_2pi_s": 1.0,
+          "C_minus_chord_ratio": 0.9999999999999987,
+          "exp_minus_2pi_s": 1.0,
+          "single_null_product_invariant": 0.9999999999999978,
+          "bell_sep_plus_ratio": 1.0000000000000024,
+          "bell_sep_minus_ratio": 1.0000000000000016,
+          "bell_null_product_invariant": 1.000000000000004
+        },
+        {
+          "s": 0.05,
+          "C_plus_chord_ratio": 1.3645695992507656,
+          "exp_plus_2pi_s": 1.369107770624847,
+          "C_minus_chord_ratio": 0.7337978978828331,
+          "exp_minus_2pi_s": 0.7304026910486456,
+          "single_null_product_invariant": 1.0013183034450317,
+          "bell_sep_plus_ratio": 1.3688410951841796,
+          "bell_sep_minus_ratio": 0.7307055674121993,
+          "bell_null_product_invariant": 1.0002198091536922
+        },
+        {
+          "s": 0.1,
+          "C_plus_chord_ratio": 1.8637937430245486,
+          "exp_plus_2pi_s": 1.8744560875853382,
+          "C_minus_chord_ratio": 0.5395087323198922,
+          "exp_minus_2pi_s": 0.5334880910911033,
+          "single_null_product_invariant": 1.0055329996049212,
+          "bell_sep_plus_ratio": 1.8741543897603894,
+          "bell_sep_minus_ratio": 0.5340412154326203,
+          "bell_null_product_invariant": 1.000875688216019
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Suite MS3 (3+1D BCC Transverse-Momentum Boost): Exact Lorentzian Mass-Shell & Rindler Hyperbola",
+      "L": 128,
+      "ky": 0.09817477042468103,
+      "clipped_weight": 0.010767377817433782,
+      "E_initial": 0.3863228014184953,
+      "c_ir_times_ky": 0.39269908169872414,
+      "max_mass_shell_rel_err": 0.006085092648837085,
+      "max_energy_boost_rel_err": 0.008014470877768572,
+      "max_kx_boost_abs_err": 0.0013318859737303512,
+      "max_rindler_x_rel_err": 0.03594267067282232,
+      "trajectory": [
+        {
+          "s": -0.08,
+          "E_measured": 0.43266798252243455,
+          "E_boost_pred": 0.43616360301675494,
+          "kx_measured": 0.04928517000837121,
+          "kx_boost_pred": 0.05061705598210156,
+          "mass_shell_E2_minus_c2kx2": 0.14833713537596888,
+          "mass_shell_rel_err": 0.006085092648837085,
+          "x_measured": 8.707468815821674,
+          "x_rindler_cosh_pred": 9.032106858104255
+        },
+        {
+          "s": -0.04,
+          "E_measured": 0.397814338915068,
+          "E_boost_pred": 0.39858829127939227,
+          "kx_measured": 0.024034379748475068,
+          "kx_boost_pred": 0.02452972565224633,
+          "mass_shell_E2_minus_c2kx2": 0.14901382568813004,
+          "mass_shell_rel_err": 0.0015510116366049083,
+          "x_measured": 8.220382254020365,
+          "x_rindler_cosh_pred": 8.25399463486723
+        },
+        {
+          "s": 0.0,
+          "E_measured": 0.3863228014184947,
+          "E_boost_pred": 0.3863228014184953,
+          "kx_measured": 2.4304641821703202e-17,
+          "kx_boost_pred": -0.0,
+          "mass_shell_E2_minus_c2kx2": 0.14924530689583368,
+          "mass_shell_rel_err": 3.161538511860985e-15,
+          "x_measured": 8.019965677893861,
+          "x_rindler_cosh_pred": 8.0
+        },
+        {
+          "s": 0.04,
+          "E_measured": 0.39781572506957463,
+          "E_boost_pred": 0.39858829127939227,
+          "kx_measured": -0.024034595781434402,
+          "kx_boost_pred": -0.02452972565224633,
+          "mass_shell_E2_minus_c2kx2": 0.14901476240260028,
+          "mass_shell_rel_err": 0.0015447352953937659,
+          "x_measured": 8.220394109954267,
+          "x_rindler_cosh_pred": 8.25399463486723
+        },
+        {
+          "s": 0.08,
+          "E_measured": 0.4326712341506595,
+          "E_boost_pred": 0.43616360301675494,
+          "kx_measured": -0.049286056490338084,
+          "kx_boost_pred": -0.05061705598210156,
+          "mass_shell_E2_minus_c2kx2": 0.14833855103155408,
+          "mass_shell_rel_err": 0.006075607221022662,
+          "x_measured": 8.707491736746148,
+          "x_rindler_cosh_pred": 9.032106858104255
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Suite MS4 (Theorem M-2): Algebraic & Finsler Uniqueness of 3+1D Lorentzian Signature (-,+,+,+)",
+      "single_wedge_invariant_subspace_dim": 4,
+      "three_wedge_invariant_subspace_dim": 1,
+      "unique_invariant_vs_minkowski_eta_error": 1.0906210770260937e-15,
+      "minkowski_boost_invariance_error": 3.1620496424000976e-16,
+      "euclidean_I4_boost_violation_norm": 4.032794876547551,
+      "finsler_p_deformation_multi_wedge_test": [
+        {
+          "p": 1.0,
+          "single_wedge_Bx_rel_err": 2.0354795560799916e-16,
+          "orthogonal_wedge_By_rel_err": 0.0
+        },
+        {
+          "p": 1.5,
+          "single_wedge_Bx_rel_err": 2.1679074715267347e-16,
+          "orthogonal_wedge_By_rel_err": 0.04196271698475197
+        },
+        {
+          "p": 2.0,
+          "single_wedge_Bx_rel_err": 2.209426397858903e-16,
+          "orthogonal_wedge_By_rel_err": 0.06999908961097474
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "Suite MS5 (Honest Obstructions): UV Lattice Cutoff & Massive Fermion Breakdown of Modular Scaling",
+      "L": 96,
+      "s_test": 0.08,
+      "ir_massless_baseline": {
+        "x0": 8.0,
+        "sigma": 3.5,
+        "fermion_mass_mf": 0.0,
+        "C_plus_ratio": 1.6231720892093933,
+        "exp_plus_2pi_s": 1.6531041517617928,
+        "C_minus_ratio": 0.6185432816720351,
+        "exp_minus_2pi_s": 0.6049225627642709,
+        "scaling_rel_error_R": 0.018106579988018002,
+        "scaling_rel_error_L": 0.022516466976405306,
+        "null_product_deviation": 0.004002190778031434
+      },
+      "uv_near_cut_obstruction": {
+        "x0": 2.0,
+        "sigma": 0.9,
+        "fermion_mass_mf": 0.0,
+        "C_plus_ratio": 1.5304653256147256,
+        "exp_plus_2pi_s": 1.6531041517617928,
+        "C_minus_ratio": 0.7269280455413739,
+        "exp_minus_2pi_s": 0.6049225627642709,
+        "scaling_rel_error_R": 0.07418699300728579,
+        "scaling_rel_error_L": 0.20168777011653088,
+        "null_product_deviation": 0.1125381679179549
+      },
+      "massive_mf_0p35": {
+        "x0": 8.0,
+        "sigma": 3.5,
+        "fermion_mass_mf": 0.35,
+        "C_plus_ratio": 1.5777877094059602,
+        "exp_plus_2pi_s": 1.6531041517617928,
+        "C_minus_ratio": 0.6425208823876333,
+        "exp_minus_2pi_s": 0.6049225627642709,
+        "scaling_rel_error_R": 0.04556061532817772,
+        "scaling_rel_error_L": 0.062153938268647194,
+        "null_product_deviation": 0.013761551267880368
+      },
+      "massive_mf_1p20": {
+        "x0": 8.0,
+        "sigma": 3.5,
+        "fermion_mass_mf": 1.2,
+        "C_plus_ratio": 1.1186698502855132,
+        "exp_plus_2pi_s": 1.6531041517617928,
+        "C_minus_ratio": 0.8081346615528177,
+        "exp_minus_2pi_s": 0.6049225627642709,
+        "scaling_rel_error_R": 0.32329136727816404,
+        "scaling_rel_error_L": 0.3359307641955742,
+        "null_product_deviation": 0.09596411915017555
+      },
+      "passed": true
+    }
+  ]
+}
