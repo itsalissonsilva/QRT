@@ -1,0 +1,137 @@
+{
+  "spring": 0.25,
+  "gain_vertex": 0.25,
+  "vacuum_cancellation": [
+    {
+      "rms_gain_input": 0.0,
+      "fermion_sea": -21.421346306186976,
+      "boson_zero_point": 21.42134630618699,
+      "vacuum_sum": 1.4210854715202004e-14
+    },
+    {
+      "rms_gain_input": 0.4950329461152553,
+      "fermion_sea": -21.547533932147772,
+      "boson_zero_point": 21.54753393214778,
+      "vacuum_sum": 7.105427357601002e-15
+    },
+    {
+      "rms_gain_input": 1.0502656033414457,
+      "fermion_sea": -20.21333795181843,
+      "boson_zero_point": 20.213337951818442,
+      "vacuum_sum": 1.0658141036401503e-14
+    }
+  ],
+  "occupied": [
+    {
+      "period": 8,
+      "q": 0.7853981633974483,
+      "lowest_energy": 0.46981900399125476,
+      "lowest_multiplicity": 4,
+      "splitting_slopes": [
+        -0.036104421653657896,
+        -0.03610442165365778,
+        0.03610442165365781,
+        0.03610442165365788
+      ],
+      "excess_energy_per_proper_volume": -0.07220884330731585,
+      "spring_laplacian": 0.5857864376269049,
+      "mean_displacement_per_excess": 0.12326820607155566,
+      "finite_occupation_displacement_per_excess": 0.12326977530677267,
+      "density_in_minimization": 0.0001,
+      "scalar_curvature_per_excess": -0.06490251560827197,
+      "curvature_over_excitation_density": 0.8988167187784929,
+      "eta_required_by_force": 13.981015652932093
+    },
+    {
+      "period": 16,
+      "q": 0.39269908169872414,
+      "lowest_energy": 0.250164070696453,
+      "lowest_multiplicity": 4,
+      "splitting_slopes": [
+        -0.019815257362694412,
+        -0.01981525736269436,
+        0.019815257362694374,
+        0.01981525736269439
+      ],
+      "excess_energy_per_proper_volume": -0.03963051472538884,
+      "spring_laplacian": 0.15224093497742652,
+      "mean_displacement_per_excess": 0.26031444651377783,
+      "finite_occupation_displacement_per_excess": 0.26032122598451496,
+      "density_in_minimization": 0.0001,
+      "scalar_curvature_per_excess": -0.03861587861471466,
+      "curvature_over_excitation_density": 0.9743976045301233,
+      "eta_required_by_force": 12.8965532714122
+    },
+    {
+      "period": 32,
+      "q": 0.19634954084936207,
+      "lowest_energy": 0.12705706877508502,
+      "lowest_multiplicity": 4,
+      "splitting_slopes": [
+        -0.010135555897003212,
+        -0.010135555897003136,
+        0.010135555897003155,
+        0.01013555589700339
+      ],
+      "excess_energy_per_proper_volume": -0.020271111794006442,
+      "spring_laplacian": 0.03842943919353914,
+      "mean_displacement_per_excess": 0.5274891390404276,
+      "finite_occupation_displacement_per_excess": 0.5275105799180794,
+      "density_in_minimization": 0.0001,
+      "scalar_curvature_per_excess": -0.020140985018187365,
+      "curvature_over_excitation_density": 0.993580678892139,
+      "eta_required_by_force": 12.647559359116073
+    },
+    {
+      "period": 64,
+      "q": 0.09817477042468103,
+      "lowest_energy": 0.06377757596624649,
+      "lowest_multiplicity": 4,
+      "splitting_slopes": [
+        -0.0050965077782691,
+        -0.005096507778268967,
+        0.005096507778268969,
+        0.005096507778269029
+      ],
+      "excess_energy_per_proper_volume": -0.010193015556538202,
+      "spring_laplacian": 0.009630546655606143,
+      "mean_displacement_per_excess": 1.0584046701652843,
+      "finite_occupation_displacement_per_excess": 1.058491888269098,
+      "density_in_minimization": 0.0001,
+      "scalar_curvature_per_excess": -0.010176645637692895,
+      "curvature_over_excitation_density": 0.9983940062923963,
+      "eta_required_by_force": 12.586584590010952
+    }
+  ],
+  "flat_planar": [
+    {
+      "gap": 2,
+      "width": 2,
+      "eta": 0.0004896615897043989,
+      "eta_times_gap_squared": 0.0019586463588175955,
+      "quadrature_difference": -2.1636505629675507e-10
+    },
+    {
+      "gap": 4,
+      "width": 4,
+      "eta": 0.00013702981018912734,
+      "eta_times_gap_squared": 0.0021924769630260374,
+      "quadrature_difference": -7.142760372427261e-10
+    },
+    {
+      "gap": 8,
+      "width": 8,
+      "eta": 3.5190828014205154e-05,
+      "eta_times_gap_squared": 0.00225221299290913,
+      "quadrature_difference": -1.7873752969360538e-10
+    },
+    {
+      "gap": 16,
+      "width": 16,
+      "eta": 8.854292891048754e-06,
+      "eta_times_gap_squared": 0.002266698980108481,
+      "quadrature_difference": -4.469062406180593e-11
+    }
+  ],
+  "infrared_eta_required": 12.566370614359172
+}

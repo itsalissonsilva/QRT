@@ -1,0 +1,257 @@
+{
+  "rungs": 4,
+  "kappa": 0.18,
+  "ground_energy": -4.086026881106101e-16,
+  "first_gap": 0.9999999999999991,
+  "lower_leg_circuit_angle": 0.63,
+  "correlated_vacuum_neighbor_rung_mutual_information": 0.42469889297275487,
+  "flux_density_calibrated_on_two_spins": 0.7768361992120932,
+  "overlap_log_dimension_commutator_norm": 0.1509918151924778,
+  "valuation_defect_operator_norm": 1.3862943611198906,
+  "sources": {
+    "leg_exchange": {
+      "regions": {
+        "left": {
+          "sites": [
+            0,
+            1,
+            2
+          ],
+          "sector_probability_slopes": [
+            0.30487804878048763,
+            -0.3048780487804884
+          ],
+          "invariant_modular_slope": 0.2113253599268119,
+          "log_dimension_slope": -0.21132535992681353,
+          "flux_norm_slope": -0.3263616674753884,
+          "flux_comparator_defect": -0.042204197403289845,
+          "finite_differences": [
+            [
+              0.211325326947287,
+              -0.2113253586866204,
+              -0.3263616655602153
+            ],
+            [
+              0.21132535786505535,
+              -0.211325359854575,
+              -0.3263616673632175
+            ]
+          ],
+          "finite_relative_entropy_full": 0.0002740049113448581,
+          "finite_relative_entropy_invariant": 0.00027400491134454107
+        },
+        "right": {
+          "sites": [
+            1,
+            2,
+            3
+          ],
+          "sector_probability_slopes": [
+            0.3048780487804874,
+            -0.3048780487804885
+          ],
+          "invariant_modular_slope": 0.21132535992681206,
+          "log_dimension_slope": -0.21132535992681387,
+          "flux_norm_slope": -0.32636166747538886,
+          "flux_comparator_defect": -0.04220419740329007,
+          "finite_differences": [
+            [
+              0.211325326947287,
+              -0.21132535868634283,
+              -0.3263616655593826
+            ],
+            [
+              0.21132535786505535,
+              -0.21132535985235457,
+              -0.32636166736099703
+            ]
+          ],
+          "finite_relative_entropy_full": 0.00027400491134529307,
+          "finite_relative_entropy_invariant": 0.0002740049113441525
+        },
+        "meet": {
+          "sites": [
+            1,
+            2
+          ],
+          "sector_probability_slopes": [
+            0.22865853658536567,
+            -0.22865853658536633
+          ],
+          "invariant_modular_slope": 0.2512070782015493,
+          "log_dimension_slope": -0.25120707820155,
+          "flux_norm_slope": -0.3233720035914096,
+          "flux_comparator_defect": -7.216449660063518e-16,
+          "finite_differences": [
+            [
+              0.2512070676571887,
+              -0.2512070835267166,
+              -0.32337201044646546
+            ],
+            [
+              0.2512070775445574,
+              -0.251207078538207,
+              -0.3233720040241028
+            ]
+          ],
+          "finite_relative_entropy_full": 0.00013698185998398983,
+          "finite_relative_entropy_invariant": 0.0001369818599833844
+        },
+        "union": {
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "sector_probability_slopes": [
+            0.15243902439024382,
+            0.22865853658536553,
+            -0.3810975609756106
+          ],
+          "invariant_modular_slope": 0.36214578476876197,
+          "log_dimension_slope": -0.36214578476876486,
+          "flux_norm_slope": -0.6101225630180364,
+          "flux_comparator_defect": -0.11181950813971026,
+          "finite_differences": [
+            [
+              0.36214573476966994,
+              -0.3621457982483367,
+              -0.6101225760304918
+            ],
+            [
+              0.3621457816405105,
+              -0.36214578561732935,
+              -0.6101225638399654
+            ]
+          ],
+          "finite_relative_entropy_full": 0.0005479462369050374,
+          "finite_relative_entropy_invariant": 0.000547946236904304
+        }
+      },
+      "conditional_information_at_source_0p031": 0.00013691827419970437
+    },
+    "plaquette_exchange": {
+      "regions": {
+        "left": {
+          "sites": [
+            0,
+            1,
+            2
+          ],
+          "sector_probability_slopes": [
+            -1.9273327992271107e-17,
+            -1.1575120618469897e-16
+          ],
+          "invariant_modular_slope": -1.069511281290366e-16,
+          "log_dimension_slope": -1.7382449738452377e-16,
+          "flux_norm_slope": -2.408424385851565e-16,
+          "flux_comparator_defect": -2.9404625272850155e-16,
+          "finite_differences": [
+            [
+              -6.630807014573747e-10,
+              6.616929226765933e-10,
+              1.0222378499236129e-09
+            ],
+            [
+              -4.218847493575595e-11,
+              4.107825191113079e-11,
+              6.439293542825908e-11
+            ]
+          ],
+          "finite_relative_entropy_full": 1.2887520420672093e-09,
+          "finite_relative_entropy_invariant": 1.2887532632862783e-09
+        },
+        "right": {
+          "sites": [
+            1,
+            2,
+            3
+          ],
+          "sector_probability_slopes": [
+            -3.631323686234976e-17,
+            -7.283485743690188e-17
+          ],
+          "invariant_modular_slope": -1.0082611157516052e-16,
+          "log_dimension_slope": -1.2614096990589142e-16,
+          "flux_norm_slope": -1.7249228055469263e-16,
+          "flux_comparator_defect": -2.34824359194694e-16,
+          "finite_differences": [
+            [
+              -6.636358129696873e-10,
+              6.630807014573747e-10,
+              1.0239031844605506e-09
+            ],
+            [
+              -4.107825191113079e-11,
+              4.218847493575595e-11,
+              6.439293542825908e-11
+            ]
+          ],
+          "finite_relative_entropy_full": 1.2887525416447004e-09,
+          "finite_relative_entropy_invariant": 1.288752708198483e-09
+        },
+        "meet": {
+          "sites": [
+            1,
+            2
+          ],
+          "sector_probability_slopes": [
+            1.0800156743938163e-17,
+            -1.318047778064021e-16
+          ],
+          "invariant_modular_slope": -2.2945675245059777e-17,
+          "log_dimension_slope": -1.448023486032831e-16,
+          "flux_norm_slope": -1.8640010435938619e-16,
+          "flux_comparator_defect": -1.6774802384834288e-16,
+          "finite_differences": [
+            [
+              -9.212075546827236e-10,
+              9.209299989265674e-10,
+              1.1854406345435109e-09
+            ],
+            [
+              -5.773159728050814e-11,
+              5.773159728050814e-11,
+              7.438494264988549e-11
+            ]
+          ],
+          "finite_relative_entropy_full": 5.924860235810786e-10,
+          "finite_relative_entropy_invariant": 5.924866480628953e-10
+        },
+        "union": {
+          "sites": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "sector_probability_slopes": [
+            -0.04869434931506843,
+            0.07304152397260263,
+            -0.024347174657534304
+          ],
+          "invariant_modular_slope": -0.04105904986485734,
+          "log_dimension_slope": 0.041059049864857144,
+          "flux_norm_slope": 0.04365815922907339,
+          "flux_comparator_defect": -0.007143811384747595,
+          "finite_differences": [
+            [
+              -0.04105905062501414,
+              0.04105905155704637,
+              0.043658161734683176
+            ],
+            [
+              -0.041059049912250956,
+              0.041059049972203,
+              0.043658159388781925
+            ]
+          ],
+          "finite_relative_entropy_full": 1.931854544449154e-05,
+          "finite_relative_entropy_invariant": 1.9318545444876488e-05
+        }
+      },
+      "conditional_information_at_source_0p031": 1.9316560425419738e-05
+    }
+  }
+}

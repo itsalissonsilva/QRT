@@ -1,0 +1,141 @@
+{
+  "period": 8,
+  "radius": 1.83,
+  "stations": 9,
+  "flat": {
+    "fermion": 13.387845996064334,
+    "fermion_vacuum": 13.387845996064334,
+    "boson_vacuum": 2.0128755240208744,
+    "lowest_positive": 0.46981900399125537,
+    "third_minus_first": 8.326672684688674e-16
+  },
+  "proper_gap": 1.0,
+  "flat_slab_width": 1.0,
+  "calibration": 0.0011496086404085045,
+  "rows": [
+    {
+      "occupancy_per_station": 2e-05,
+      "plus": {
+        "fermion": 13.387905847775867,
+        "fermion_vacuum": 13.387846414948763,
+        "boson_vacuum": 2.0128757484854214,
+        "lowest_positive": 0.46981891498062306,
+        "third_minus_first": 1.7802109142373013e-07
+      },
+      "minus": {
+        "fermion": 13.388059918714779,
+        "fermion_vacuum": 13.387845577179565,
+        "boson_vacuum": 2.0128752995571486,
+        "lowest_positive": 0.4698189149806228,
+        "third_minus_first": 1.7802109186781934e-07
+      },
+      "slope": {
+        "fermion": -3.8517734727960824,
+        "fermion_vacuum": 0.020944229950359272,
+        "boson_vacuum": 0.011223206819455099
+      },
+      "fermion_reference_modular_slope": -3.85493389104809,
+      "fermion_excitation_reference_modular_slope": -3.8758781207482023,
+      "companion_reference_modular_slope": 0.01122320721435469,
+      "full_reference_modular_slope": -3.843710683833735,
+      "reference_modular_balance": -3.8434090137591572,
+      "full_matter_slope": -3.8405502659766273,
+      "area_slope": 0.26241110580947913,
+      "calibrated_eta": 0.0011496086404085045,
+      "finite_entropy_balance": -3.8402485959020494
+    },
+    {
+      "occupancy_per_station": 5e-06,
+      "plus": {
+        "fermion": 13.387860962022513,
+        "fermion_vacuum": 13.387846100785474,
+        "boson_vacuum": 2.012875580136915,
+        "lowest_positive": 0.46981898173861325,
+        "third_minus_first": 4.45052737996221e-08
+      },
+      "minus": {
+        "fermion": 13.387899503393559,
+        "fermion_vacuum": 13.387845891343169,
+        "boson_vacuum": 2.0128754679048524,
+        "lowest_positive": 0.46981898173861364,
+        "third_minus_first": 4.450527241184332e-08
+      },
+      "slope": {
+        "fermion": -3.854137104575272,
+        "fermion_vacuum": 0.020944230527675245,
+        "boson_vacuum": 0.011223206275445817
+      },
+      "fermion_reference_modular_slope": -3.8549274885744067,
+      "fermion_excitation_reference_modular_slope": -3.875871718376221,
+      "companion_reference_modular_slope": 0.011223207693785346,
+      "full_reference_modular_slope": -3.843704280880621,
+      "reference_modular_balance": -3.8434026108060433,
+      "full_matter_slope": -3.8429138982998263,
+      "area_slope": 0.26241110580947913,
+      "calibrated_eta": 0.0011496086404085045,
+      "finite_entropy_balance": -3.8426122282252484
+    },
+    {
+      "occupancy_per_station": 1.25e-06,
+      "plus": {
+        "fermion": 13.387849737743087,
+        "fermion_vacuum": 13.38784602224459,
+        "boson_vacuum": 2.012875538049876,
+        "lowest_positive": 0.46981899842809577,
+        "third_minus_first": 1.112631797806074e-08
+      },
+      "minus": {
+        "fermion": 13.38785937456404,
+        "fermion_vacuum": 13.387845969884044,
+        "boson_vacuum": 2.01287550999184,
+        "lowest_positive": 0.46981899842809605,
+        "third_minus_first": 1.1126318144594194e-08
+      },
+      "slope": {
+        "fermion": -3.854728381469385,
+        "fermion_vacuum": 0.020944218448448737,
+        "boson_vacuum": 0.011223214357869436
+      },
+      "fermion_reference_modular_slope": -3.8549260024096785,
+      "fermion_excitation_reference_modular_slope": -3.8758702162785674,
+      "companion_reference_modular_slope": 0.011223213420803258,
+      "full_reference_modular_slope": -3.843702788988875,
+      "reference_modular_balance": -3.843401118914297,
+      "full_matter_slope": -3.8435051671115157,
+      "area_slope": 0.26241110580947913,
+      "calibrated_eta": 0.0011496086404085045,
+      "finite_entropy_balance": -3.8432034970369378
+    },
+    {
+      "occupancy_per_station": 3.125e-07,
+      "plus": {
+        "fermion": 13.387846931495437,
+        "fermion_vacuum": 13.3878460026094,
+        "boson_vacuum": 2.012875527528101,
+        "lowest_positive": 0.4698190026004653,
+        "third_minus_first": 2.7815795222707607e-09
+      },
+      "minus": {
+        "fermion": 13.387849340793556,
+        "fermion_vacuum": 13.387845989519285,
+        "boson_vacuum": 2.012875520513607,
+        "lowest_positive": 0.469819002600465,
+        "third_minus_first": 2.7815808545383902e-09
+      },
+      "slope": {
+        "fermion": -3.8548769907720266,
+        "fermion_vacuum": 0.020944185052940156,
+        "boson_vacuum": 0.01122319019941642
+      },
+      "fermion_reference_modular_slope": -3.854926380751042,
+      "fermion_excitation_reference_modular_slope": -3.875870588565401,
+      "companion_reference_modular_slope": 0.011223223081272108,
+      "full_reference_modular_slope": -3.8437031576697698,
+      "reference_modular_balance": -3.843401487595192,
+      "full_matter_slope": -3.84365380057261,
+      "area_slope": 0.26241110580947913,
+      "calibrated_eta": 0.0011496086404085045,
+      "finite_entropy_balance": -3.8433521304980323
+    }
+  ]
+}

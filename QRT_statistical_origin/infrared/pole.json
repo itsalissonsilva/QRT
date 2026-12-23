@@ -1,0 +1,157 @@
+{
+  "flat_collar": 8,
+  "flat_calibration": 3.5167365477909916e-05,
+  "base_spring": 1.072219621216242,
+  "base_mass": 0.2,
+  "base_variance": 0.30621599938489263,
+  "projection_factor": 0.7655701663973706,
+  "IR_geometric_term": -9.787191918511227e-06,
+  "IR_hypothetical_stress_defect": 4.898081591634183,
+  "unscreened": [
+    {
+      "period": 256,
+      "radius": 40.74366543152521,
+      "source_density_peak": 3.628771418109626e-07,
+      "spring": 1.072219621216242,
+      "pinning": 0.0,
+      "link_amplitude": -0.00014046168235932278,
+      "measured_curvature_per_load": 0.7139870737798449,
+      "area_fixed_volume": -0.2782962589594664,
+      "area_from_lapse": -0.2782962589594668,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -9.786946249962618e-06,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898081591879851
+    },
+    {
+      "period": 512,
+      "radius": 81.48733086305042,
+      "source_density_peak": 2.2679821363185163e-08,
+      "spring": 1.072219621216242,
+      "pinning": 0.0,
+      "link_amplitude": -3.5114098526541705e-05,
+      "measured_curvature_per_load": 0.714000515649997,
+      "area_fixed_volume": -0.27830149830106565,
+      "area_from_lapse": -0.2783014983010657,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -9.787130503803501e-06,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898081591695598
+    },
+    {
+      "period": 1024,
+      "radius": 162.97466172610083,
+      "source_density_peak": 1.4174888351990727e-09,
+      "spring": 1.072219621216242,
+      "pinning": 0.0,
+      "link_amplitude": -8.778442005009294e-06,
+      "measured_curvature_per_load": 0.7140038759511764,
+      "area_fixed_volume": -0.278302808071623,
+      "area_from_lapse": -0.27830280807162255,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -9.787176564983384e-06,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898081591649536
+    },
+    {
+      "period": 2048,
+      "radius": 325.94932345220167,
+      "source_density_peak": 8.859305219994204e-11,
+      "spring": 1.072219621216242,
+      "pinning": 0.0,
+      "link_amplitude": -2.194605337124996e-06,
+      "measured_curvature_per_load": 0.7140047160162073,
+      "area_fixed_volume": -0.2783031355102614,
+      "area_from_lapse": -0.2783031355102611,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -9.787188080137652e-06,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898081591638021
+    }
+  ],
+  "held_calibration_screening_control": [
+    {
+      "period": 256,
+      "radius": 40.74366543152521,
+      "source_density_peak": 3.628771418109626e-07,
+      "spring": 1.072219621216242,
+      "pinning": 10.0,
+      "link_amplitude": -3.627834181650053e-08,
+      "measured_curvature_per_load": 0.00018440806546006033,
+      "area_fixed_volume": -7.187815665597275e-05,
+      "area_from_lapse": -7.187815665597273e-05,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -2.527765404999057e-09,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898091376298336
+    },
+    {
+      "period": 512,
+      "radius": 81.48733086305042,
+      "source_density_peak": 2.2679821363185163e-08,
+      "spring": 1.072219621216242,
+      "pinning": 10.0,
+      "link_amplitude": -2.2678356592344084e-09,
+      "measured_curvature_per_load": 4.6113552619865386e-05,
+      "area_fixed_volume": -1.7974035739190606e-05,
+      "area_from_lapse": -1.797403573919061e-05,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -6.320994839531308e-10,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898091378194001
+    },
+    {
+      "period": 1024,
+      "radius": 162.97466172610083,
+      "source_density_peak": 1.4174888351990727e-09,
+      "spring": 1.072219621216242,
+      "pinning": 10.0,
+      "link_amplitude": -1.4174659468305813e-10,
+      "measured_curvature_per_load": 1.1529109373717026e-05,
+      "area_fixed_volume": -4.4937900498032065e-06,
+      "area_from_lapse": -4.493790049803199e-06,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -1.5803475706242437e-10,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898091378668067
+    },
+    {
+      "period": 2048,
+      "radius": 325.94932345220167,
+      "source_density_peak": 8.859305219994204e-11,
+      "spring": 1.072219621216242,
+      "pinning": 10.0,
+      "link_amplitude": -8.859269456401173e-12,
+      "measured_curvature_per_load": 2.882322422771225e-06,
+      "area_fixed_volume": -1.1234650833742623e-06,
+      "area_from_lapse": -1.1234650833742617e-06,
+      "true_empty_matter_modular_slope": 0.0,
+      "true_empty_port_defect": -3.950930718869322e-11,
+      "hypothetical_conformal_source_modular_slope": 4.898091378826101,
+      "defect_if_load_were_conformal_energy": 4.898091378786591
+    }
+  ],
+  "same_sound_speed_and_information": [
+    {
+      "oscillator_scale": 0.5,
+      "flat_density": 3.5167365477909916e-05,
+      "rod_slope": 0.6201811926102657,
+      "curvature_per_load_IR": 1.1568174660090267,
+      "required_eta": 10.862881123080411
+    },
+    {
+      "oscillator_scale": 1.0,
+      "flat_density": 3.5167365477909916e-05,
+      "rod_slope": 0.7655701663973706,
+      "curvature_per_load_IR": 0.7140049960370691,
+      "required_eta": 17.59983569317596
+    },
+    {
+      "oscillator_scale": 2.0,
+      "flat_density": 3.5167365477909916e-05,
+      "rod_slope": 0.867221457371484,
+      "curvature_per_load_IR": 0.4044047694201752,
+      "required_eta": 31.07374483336707
+    }
+  ]
+}

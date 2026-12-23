@@ -1,0 +1,211 @@
+{
+  "temperature_scale": 0.5,
+  "dirac_flavors": 2,
+  "continuum_limit": 0.7576262635977966,
+  "zero_curvature_area_derivative": 0.0,
+  "thermal_band_integrals": [
+    {
+      "T": 0.05,
+      "bare_energy_density": 1.0040919499444572e-05,
+      "density_per_T4": 1.6065471199111312,
+      "center_beta_per_T4": 0.9260275588818146,
+      "neighbor_i_alpha_per_T4": -0.43389787972737237
+    },
+    {
+      "T": 0.025,
+      "bare_energy_density": 4.58018738827848e-07,
+      "density_per_T4": 1.1725279713992907,
+      "center_beta_per_T4": 0.294903912127446,
+      "neighbor_i_alpha_per_T4": -0.39046768420247635
+    },
+    {
+      "T": 0.0125,
+      "bare_energy_density": 2.823567457678091e-08,
+      "density_per_T4": 1.1565332306649458,
+      "center_beta_per_T4": 0.28950146397970566,
+      "neighbor_i_alpha_per_T4": -0.3854319444689446
+    },
+    {
+      "T": 0.00625,
+      "bare_energy_density": 1.7589031160239124e-09,
+      "density_per_T4": 1.152714746117431,
+      "center_beta_per_T4": 0.28826970898585497,
+      "neighbor_i_alpha_per_T4": -0.38421867938036985
+    }
+  ],
+  "band_T4_limits": [
+    1.1514538467937583,
+    0.28786346169843957,
+    -0.38381794893125276
+  ],
+  "balls": [
+    {
+      "radius": 2.5,
+      "stations": 15,
+      "period": 48,
+      "min_occupation": 0.0008265312097015814,
+      "max_occupation": 0.9991734687902983,
+      "log_floor_checks": [
+        0.5770522299869055,
+        0.5770522299869055,
+        0.5770522299869055
+      ],
+      "absolute_modular_derivative": 0.5770522299869055,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 3.5,
+      "stations": 59,
+      "period": 48,
+      "min_occupation": 4.625243416957214e-06,
+      "max_occupation": 0.9999953747565831,
+      "log_floor_checks": [
+        1.0384698821226845,
+        1.0384698821226845,
+        1.0384698821226845
+      ],
+      "absolute_modular_derivative": 1.0384698821226845,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 4.5,
+      "stations": 113,
+      "period": 48,
+      "min_occupation": 2.987540952330564e-07,
+      "max_occupation": 0.9999997012459048,
+      "log_floor_checks": [
+        0.8978964066948314,
+        0.8978964066948314,
+        0.8978964066948314
+      ],
+      "absolute_modular_derivative": 0.8978964066948314,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 5.5,
+      "stations": 169,
+      "period": 48,
+      "min_occupation": 8.237587790668847e-09,
+      "max_occupation": 0.9999999917624126,
+      "log_floor_checks": [
+        0.7036152730393667,
+        0.7036152730393667,
+        0.7036152730393667
+      ],
+      "absolute_modular_derivative": 0.7036152730393667,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 6.5,
+      "stations": 283,
+      "period": 48,
+      "min_occupation": 3.9117843268502535e-10,
+      "max_occupation": 0.9999999996088222,
+      "log_floor_checks": [
+        0.7201505859426873,
+        0.7201505859426873,
+        0.7201505859426873
+      ],
+      "absolute_modular_derivative": 0.7201505859426873,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 7.5,
+      "stations": 459,
+      "period": 48,
+      "min_occupation": 1.644662385086719e-11,
+      "max_occupation": 0.9999999999835543,
+      "log_floor_checks": [
+        0.7831045744870949,
+        0.7831045783774853,
+        0.7831045783774853
+      ],
+      "absolute_modular_derivative": 0.7831045783774853,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 2.5,
+      "stations": 15,
+      "period": 80,
+      "min_occupation": 0.0008265179769579348,
+      "max_occupation": 0.9991734820230427,
+      "log_floor_checks": [
+        0.5770533319196988,
+        0.5770533319196988,
+        0.5770533319196988
+      ],
+      "absolute_modular_derivative": 0.5770533319196988,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 3.5,
+      "stations": 59,
+      "period": 80,
+      "min_occupation": 4.6238461577394955e-06,
+      "max_occupation": 0.9999953761538427,
+      "log_floor_checks": [
+        1.0384892143549473,
+        1.0384892143549473,
+        1.0384892143549473
+      ],
+      "absolute_modular_derivative": 1.0384892143549473,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 4.5,
+      "stations": 113,
+      "period": 80,
+      "min_occupation": 2.985641316204917e-07,
+      "max_occupation": 0.9999997014358685,
+      "log_floor_checks": [
+        0.8979353018193045,
+        0.8979353018193045,
+        0.8979353018193045
+      ],
+      "absolute_modular_derivative": 0.8979353018193045,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 5.5,
+      "stations": 169,
+      "period": 80,
+      "min_occupation": 8.221745747319387e-09,
+      "max_occupation": 0.9999999917782555,
+      "log_floor_checks": [
+        0.7036735178208378,
+        0.7036735178208378,
+        0.7036735178208378
+      ],
+      "absolute_modular_derivative": 0.7036735178208378,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 6.5,
+      "stations": 283,
+      "period": 80,
+      "min_occupation": 3.9037124024947013e-10,
+      "max_occupation": 0.9999999996096288,
+      "log_floor_checks": [
+        0.7202678982308746,
+        0.7202678982308746,
+        0.7202678982308746
+      ],
+      "absolute_modular_derivative": 0.7202678982308746,
+      "continuum_limit": 0.7576262635977966
+    },
+    {
+      "radius": 7.5,
+      "stations": 459,
+      "period": 80,
+      "min_occupation": 1.6519657658975833e-11,
+      "max_occupation": 0.9999999999834808,
+      "log_floor_checks": [
+        0.7833460833647681,
+        0.7833460871691798,
+        0.7833460871691798
+      ],
+      "absolute_modular_derivative": 0.7833460871691798,
+      "continuum_limit": 0.7576262635977966
+    }
+  ]
+}
