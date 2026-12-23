@@ -1,0 +1,9 @@
+{
+  "executable": "C:\\Python314\\python.exe",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb 3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.2",
+  "scipy": "1.17.1",
+  "invocation": "python code/reproduce_statistical.py",
+  "selection": "PATH python, not bundled primary runtime",
+  "verification": "Executable and package versions queried through the same PATH command; numerical reproduction was not rerun for this metadata check"
+}

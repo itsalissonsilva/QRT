@@ -1,0 +1,21 @@
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+warning: main_foundations:130: Underfull \hbox (badness 1112) in paragraph at lines 127--130
+warning: main_realizations:172: Underfull \hbox (badness 6608) in paragraph at lines 165--172
+note: Running BibTeX on quantum_relational_theory.aux ...
+note: Rerunning TeX because bibtex was run ...
+warning: main_foundations:130: Underfull \hbox (badness 1242) in paragraph at lines 127--130
+warning: main_realizations:172: Underfull \hbox (badness 6608) in paragraph at lines 165--172
+note: Rerunning TeX because "quantum_relational_theory.toc" changed ...
+warning: main_foundations:130: Underfull \hbox (badness 1242) in paragraph at lines 127--130
+warning: main_realizations:172: Underfull \hbox (badness 6608) in paragraph at lines 165--172
+note: Running xdvipdfmx ...
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\quantum_relational_theory.bbl` (3.7705078125 KiB)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\quantum_relational_theory.out` (6.1318359375 KiB)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\quantum_relational_theory.aux` (6.3154296875 KiB)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\quantum_relational_theory.log` (15.7900390625 KiB)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\quantum_relational_theory.toc` (2.4521484375 KiB)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\quantum_relational_theory.blg` (219 B)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\quantum_relational_theory.pdf` (186.869140625 KiB)

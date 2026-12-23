@@ -1,0 +1,79 @@
+\begin{thebibliography}{10}
+
+\bibitem{Araki1971}
+Huzihiro Araki.
+\newblock On quasifree states of {CAR} and bogoliubov automorphisms.
+\newblock {\em Publications of the Research Institute for Mathematical
+  Sciences}, 6:385--442, 1971.
+\newblock Volume dated 1970/71.
+
+\bibitem{ArakiZsido2005}
+Huzihiro Araki and L{\'a}szl{\'o} Zsid{\'o}.
+\newblock Extension of the structure theorem of borchers and its application to
+  half-sided modular inclusions, 2005.
+\newblock Version 3; theorem statement and selected proof passages inspected.
+
+\bibitem{BaumgaertelJurkeLledo2002}
+Hellmut Baumg{\"a}rtel, Matthias Jurke, and Fernando Lled{\'o}.
+\newblock Twisted duality of the {CAR}-algebra, 2002.
+\newblock arXiv submission year; served PDF also carries a later typesetting
+  date.
+
+\bibitem{BischoffTanimoto2017}
+Marcel Bischoff and Yoh Tanimoto.
+\newblock Construction of wedge-local nets of observables through longo-witten
+  endomorphisms. ii, 2017.
+\newblock Inspected version 3; published version: Communications in
+  Mathematical Physics 317 (2013), 667--695.
+
+\bibitem{Borchers1995}
+Hans-J{\"u}rgen Borchers.
+\newblock On the use of modular groups in quantum field theory.
+\newblock {\em Annales de l'Institut Henri Poincar{\'e}, Physique
+  Th{\'e}orique}, 63(4):331--382, 1995.
+
+\bibitem{BrunettiGuidoLongo1994}
+Romeo Brunetti, Daniele Guido, and Roberto Longo.
+\newblock Group cohomology, modular theory and space-time symmetries, 1994.
+\newblock Inspected preprint; subsequently published in Reviews in Mathematical
+  Physics 7 (1995).
+
+\bibitem{BuchholzSchulzMirbach1990}
+Detlev Buchholz and Hanns Schulz-Mirbach.
+\newblock Haag duality in conformal quantum field theory.
+\newblock {\em Reviews in Mathematical Physics}, 2:105--125, 1990.
+
+\bibitem{CasiniHuertaMyers2011}
+Horacio Casini, Marina Huerta, and Robert~C. Myers.
+\newblock Towards a derivation of holographic entanglement entropy.
+\newblock {\em Journal of High Energy Physics}, 2011(5):036, 2011.
+
+\bibitem{Derezinski2005}
+Jan Derezi{\'n}ski.
+\newblock Introduction to representations of the canonical commutation and
+  anticommutation relations, 2005.
+
+\bibitem{GuidoLongoWiesbrock1997}
+Daniele Guido, Roberto Longo, and Hans-Werner Wiesbrock.
+\newblock Extensions of conformal nets and superselection structures, 1997.
+\newblock Version 2; citation refers to the inspected preprint.
+
+\bibitem{Jacobson2016}
+Ted Jacobson.
+\newblock Entanglement equilibrium and the einstein equation.
+\newblock {\em Physical Review Letters}, 116:201101, 2016.
+
+\bibitem{Morinelli2018}
+Vincenzo Morinelli.
+\newblock The bisognano-wichmann property on nets of standard subspaces, some
+  sufficient conditions, 2018.
+\newblock Version 2.
+
+\bibitem{Takesaki1972}
+Masamichi Takesaki.
+\newblock Conditional expectations in von neumann algebras.
+\newblock {\em Journal of Functional Analysis}, 9(3):306--321, 1972.
+\newblock Primary publisher abstract and metadata checked; original full proof
+  not inspected in this audit.
+
+\end{thebibliography}

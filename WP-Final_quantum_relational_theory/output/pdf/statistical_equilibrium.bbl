@@ -1,0 +1,38 @@
+\begin{thebibliography}{1}
+
+\bibitem{Alsmeyer2014Quasi}
+Gerold Alsmeyer.
+\newblock Quasi-stochastic matrices and markov renewal theory.
+\newblock {\em Journal of Applied Probability}, 51A:359--376, 2014.
+
+\bibitem{Campisi2009Fluctuation}
+Michele Campisi, Peter Talkner, and Peter H{\"a}nggi.
+\newblock Fluctuation theorem for arbitrary open quantum systems.
+\newblock {\em Physical Review Letters}, 102:210401, 2009.
+
+\bibitem{CasiniHuertaMyers2011}
+Horacio Casini, Marina Huerta, and Robert~C. Myers.
+\newblock Towards a derivation of holographic entanglement entropy.
+\newblock {\em Journal of High Energy Physics}, 2011(5):036, 2011.
+
+\bibitem{Jacobson2016}
+Ted Jacobson.
+\newblock Entanglement equilibrium and the einstein equation.
+\newblock {\em Physical Review Letters}, 116:201101, 2016.
+
+\bibitem{Jaynes1957Information}
+E.~T. Jaynes.
+\newblock Information theory and statistical mechanics.
+\newblock {\em Physical Review}, 106:620, 1957.
+
+\bibitem{EG2026}
+{OpenAI}.
+\newblock Euclidean geometry in the asymptotic spectrum of tensors, 2026.
+\newblock Preprint, November 24, 2026. Theorems 1.1, 4.3, 5.3; Section 2.2.
+
+\bibitem{VranaZuiddam2026}
+P{\'e}ter Vrana and Jeroen Zuiddam.
+\newblock The asymptotic spectrum of tensors is connected, 2026.
+\newblock Version 1, Theorem 1.9 / Theorem 6.8.
+
+\end{thebibliography}

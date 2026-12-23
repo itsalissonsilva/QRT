@@ -1,0 +1,2742 @@
+{
+  "scope": "Independent finite checks only; no archived scripts imported or run.",
+  "validation": {
+    "passed": true,
+    "count": 48,
+    "checks": [
+      {
+        "name": "d2_single Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_single manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_single homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_closed Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_closed manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_closed homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_nonmanifold Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_nonmanifold exact missing-link coefficient",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2_nonmanifold homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2 cube Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2 cube intrinsic volume",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d2 cube manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_single Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_single manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_single homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_closed Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_closed manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_closed homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_nonmanifold Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_nonmanifold exact missing-link coefficient",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3_nonmanifold homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3 cube Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3 cube intrinsic volume",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d3 cube manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_single Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_single manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_single homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_closed Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_closed manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_closed homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_nonmanifold Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_nonmanifold exact missing-link coefficient",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4_nonmanifold homogeneity",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4 cube Euler-link equality",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4 cube intrinsic volume",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "d4 cube manifold normalization",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "regional calibrated scale",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "nested restriction exponent",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "nontrivial scale holonomy",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "connected service four-point obstruction",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "robust four-point margin",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "raw cut mean direct-sum failure",
+        "kind": "numerical",
+        "passed": true
+      },
+      {
+        "name": "radial conformal k0 weighted identity",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "radial conformal k2 weighted identity",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "radial conformal k4 weighted identity",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "radial conformal k6 weighted identity",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "unweighted constant-curvature shortcut fails for varying R",
+        "kind": "exact_rational",
+        "passed": true
+      },
+      {
+        "name": "sphere V1 versus trace mean curvature",
+        "kind": "numerical",
+        "passed": true
+      }
+    ]
+  },
+  "complex_cases": {
+    "d2_single": {
+      "dimension": 2,
+      "top_count": 1,
+      "alternating": 1.0,
+      "euler_sum": 6.283185307179586,
+      "naive_sum": 6.283185307179586,
+      "hinges": [
+        {
+          "hinge": [
+            0
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 2.0943951023931957,
+          "naive_defect": 2.0943951023931957
+        },
+        {
+          "hinge": [
+            1
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 2.0943951023931957,
+          "naive_defect": 2.0943951023931957
+        },
+        {
+          "hinge": [
+            2
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 2.0943951023931953,
+          "naive_defect": 2.0943951023931953
+        }
+      ]
+    },
+    "d2_closed": {
+      "dimension": 2,
+      "top_count": 4,
+      "alternating": 2.0,
+      "euler_sum": 12.566370614359172,
+      "naive_sum": 12.566370614359172,
+      "hinges": [
+        {
+          "hinge": [
+            0
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 3.141592653589793,
+          "naive_defect": 3.141592653589793
+        },
+        {
+          "hinge": [
+            1
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 3.141592653589793,
+          "naive_defect": 3.141592653589793
+        },
+        {
+          "hinge": [
+            2
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 3.141592653589793,
+          "naive_defect": 3.141592653589793
+        },
+        {
+          "hinge": [
+            3
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 3.1415926535897927,
+          "naive_defect": 3.1415926535897927
+        }
+      ]
+    },
+    "d2_nonmanifold": {
+      "dimension": 2,
+      "top_count": 2,
+      "alternating": 1.0,
+      "euler_sum": 6.283185307179586,
+      "naive_sum": 9.42477796076938,
+      "hinges": [
+        {
+          "hinge": [
+            0
+          ],
+          "link_chi": 2,
+          "volume": 1.0,
+          "euler_defect": -2.0943951023931953,
+          "naive_defect": 1.0471975511965979
+        },
+        {
+          "hinge": [
+            1
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 2.0943951023931957,
+          "naive_defect": 2.0943951023931957
+        },
+        {
+          "hinge": [
+            2
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 2.0943951023931953,
+          "naive_defect": 2.0943951023931953
+        },
+        {
+          "hinge": [
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 2.0943951023931957,
+          "naive_defect": 2.0943951023931957
+        },
+        {
+          "hinge": [
+            4
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 2.0943951023931953,
+          "naive_defect": 2.0943951023931953
+        }
+      ]
+    },
+    "d2_cube": {
+      "dimension": 2,
+      "top_count": 2,
+      "alternating": 1.0,
+      "euler_sum": 6.283185307179586,
+      "naive_sum": 6.283185307179586,
+      "hinges": [
+        {
+          "hinge": [
+            0
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            1
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948963,
+          "naive_defect": 1.5707963267948963
+        },
+        {
+          "hinge": [
+            2
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948963,
+          "naive_defect": 1.5707963267948963
+        },
+        {
+          "hinge": [
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        }
+      ]
+    },
+    "d3_single": {
+      "dimension": 3,
+      "top_count": 1,
+      "alternating": 1.824520343908178,
+      "euler_sum": 11.46379941749411,
+      "naive_sum": 11.46379941749411,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            0,
+            2
+          ],
+          "link_chi": 1,
+          "volume": 0.9999999999999999,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            0,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            1,
+            2
+          ],
+          "link_chi": 1,
+          "volume": 0.9999999999999999,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            1,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        }
+      ]
+    },
+    "d3_closed": {
+      "dimension": 3,
+      "top_count": 5,
+      "alternating": 4.12260171954089,
+      "euler_sum": 25.90307055157262,
+      "naive_sum": 25.90307055157262,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            0,
+            2
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            0,
+            3
+          ],
+          "link_chi": 0,
+          "volume": 0.9999999999999999,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            0,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            1,
+            2
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            1,
+            3
+          ],
+          "link_chi": 0,
+          "volume": 0.9999999999999999,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            1,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            2,
+            3
+          ],
+          "link_chi": 0,
+          "volume": 0.9999999999999999,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            2,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        },
+        {
+          "hinge": [
+            3,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 1.0,
+          "euler_defect": 2.590307055157262,
+          "naive_defect": 2.590307055157262
+        }
+      ]
+    },
+    "d3_nonmanifold": {
+      "dimension": 3,
+      "top_count": 2,
+      "alternating": 2.649040687816356,
+      "euler_sum": 16.644413527808634,
+      "naive_sum": 19.786006181398427,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1
+          ],
+          "link_chi": 2,
+          "volume": 1.0,
+          "euler_defect": -2.4619188346815495,
+          "naive_defect": 0.6796738189082436
+        },
+        {
+          "hinge": [
+            0,
+            2
+          ],
+          "link_chi": 1,
+          "volume": 0.9999999999999999,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            0,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            0,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.9999999999999999,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            0,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            1,
+            2
+          ],
+          "link_chi": 1,
+          "volume": 0.9999999999999999,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            1,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            1,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.9999999999999999,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            1,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        },
+        {
+          "hinge": [
+            4,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.9106332362490184,
+          "naive_defect": 1.9106332362490184
+        }
+      ]
+    },
+    "d3_cube": {
+      "dimension": 3,
+      "top_count": 6,
+      "alternating": 2.9999999999999964,
+      "euler_sum": 18.849555921538755,
+      "naive_sum": 18.849555921538755,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            0,
+            2
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            0,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.4142135623730951,
+          "euler_defect": -1.7763568394002505e-15,
+          "naive_defect": -1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            0,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 1.4142135623730951,
+          "euler_defect": -1.7763568394002505e-15,
+          "naive_defect": -1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 1.4142135623730951,
+          "euler_defect": -1.7763568394002505e-15,
+          "naive_defect": -1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            7
+          ],
+          "link_chi": 0,
+          "volume": 1.7320508075688772,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            1,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            1,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            1,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 1.4142135623730951,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            2,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            2,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 1.4142135623730951,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            3,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            4,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            4,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            4,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 1.4142135623730951,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            5,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            6,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 1.0,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        }
+      ]
+    },
+    "d4_single": {
+      "dimension": 4,
+      "top_count": 1,
+      "alternating": 1.2566691621835218,
+      "euler_sum": 7.895885215817184,
+      "naive_sum": 7.895885215817184,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1,
+            2
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369754,
+          "naive_defect": 1.8234765819369754
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            3,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            3,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            2,
+            3,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        }
+      ]
+    },
+    "d4_closed": {
+      "dimension": 4,
+      "top_count": 6,
+      "alternating": 3.2098879541789387,
+      "euler_sum": 20.16832083138984,
+      "naive_sum": 20.16832083138984,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1,
+            2
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            3
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.3288370922211326,
+          "naive_defect": 2.3288370922211326
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221133,
+          "naive_defect": 2.328837092221133
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            3
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.3288370922211326,
+          "naive_defect": 2.3288370922211326
+        },
+        {
+          "hinge": [
+            0,
+            3,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            0,
+            3,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            3
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.3288370922211326,
+          "naive_defect": 2.3288370922211326
+        },
+        {
+          "hinge": [
+            1,
+            3,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            1,
+            3,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            1,
+            4,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            2,
+            3,
+            4
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            2,
+            3,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            2,
+            4,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        },
+        {
+          "hinge": [
+            3,
+            4,
+            5
+          ],
+          "link_chi": 0,
+          "volume": 0.4330127018922193,
+          "euler_defect": 2.328837092221132,
+          "naive_defect": 2.328837092221132
+        }
+      ]
+    },
+    "d4_nonmanifold": {
+      "dimension": 4,
+      "top_count": 2,
+      "alternating": 2.0803256224748248,
+      "euler_sum": 13.071071385283043,
+      "naive_sum": 14.431420908458705,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1,
+            2
+          ],
+          "link_chi": 2,
+          "volume": 0.4330127018922193,
+          "euler_defect": -2.636232143305636,
+          "naive_defect": 0.5053605102841572
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369754,
+          "naive_defect": 1.8234765819369754
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369754,
+          "naive_defect": 1.8234765819369754
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            3,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            0,
+            5,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            2,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            3,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            1,
+            5,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            2,
+            3,
+            4
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        },
+        {
+          "hinge": [
+            2,
+            5,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.4330127018922193,
+          "euler_defect": 1.8234765819369751,
+          "naive_defect": 1.8234765819369751
+        }
+      ]
+    },
+    "d4_cube": {
+      "dimension": 4,
+      "top_count": 24,
+      "alternating": 6.000000000000028,
+      "euler_sum": 37.6991118430775,
+      "naive_sum": 37.6991118430775,
+      "hinges": [
+        {
+          "hinge": [
+            0,
+            1,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            9
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            1,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844386,
+          "euler_defect": 4.440892098500626e-15,
+          "naive_defect": 4.440892098500626e-15
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            3
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            10
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            2,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844386,
+          "euler_defect": 4.440892098500626e-15,
+          "naive_defect": 4.440892098500626e-15
+        },
+        {
+          "hinge": [
+            0,
+            3,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            3,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            3,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 1.0000000000000002,
+          "euler_defect": -5.329070518200751e-15,
+          "naive_defect": -5.329070518200751e-15
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            5
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            6
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            12
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            4,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844386,
+          "euler_defect": 4.440892098500626e-15,
+          "naive_defect": 4.440892098500626e-15
+        },
+        {
+          "hinge": [
+            0,
+            5,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            5,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            5,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 1.0000000000000002,
+          "euler_defect": -5.329070518200751e-15,
+          "naive_defect": -5.329070518200751e-15
+        },
+        {
+          "hinge": [
+            0,
+            6,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            6,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            6,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 1.0000000000000002,
+          "euler_defect": -5.329070518200751e-15,
+          "naive_defect": -5.329070518200751e-15
+        },
+        {
+          "hinge": [
+            0,
+            7,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844384,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            8,
+            9
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            8,
+            10
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            8,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            8,
+            12
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.5707963267948972,
+          "naive_defect": 1.5707963267948972
+        },
+        {
+          "hinge": [
+            0,
+            8,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            8,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -2.220446049250313e-15,
+          "naive_defect": -2.220446049250313e-15
+        },
+        {
+          "hinge": [
+            0,
+            8,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844386,
+          "euler_defect": 4.440892098500626e-15,
+          "naive_defect": 4.440892098500626e-15
+        },
+        {
+          "hinge": [
+            0,
+            9,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            9,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            9,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 1.0000000000000002,
+          "euler_defect": -5.329070518200751e-15,
+          "naive_defect": -5.329070518200751e-15
+        },
+        {
+          "hinge": [
+            0,
+            10,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            10,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            10,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 1.0000000000000002,
+          "euler_defect": -5.329070518200751e-15,
+          "naive_defect": -5.329070518200751e-15
+        },
+        {
+          "hinge": [
+            0,
+            11,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844384,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            12,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            12,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            12,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 1.0000000000000002,
+          "euler_defect": -5.329070518200751e-15,
+          "naive_defect": -5.329070518200751e-15
+        },
+        {
+          "hinge": [
+            0,
+            13,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844384,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            0,
+            14,
+            15
+          ],
+          "link_chi": 0,
+          "volume": 0.8660254037844384,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            1,
+            3,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            1,
+            3,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            1,
+            3,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            1,
+            5,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            1,
+            5,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            1,
+            5,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            1,
+            7,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            1,
+            9,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            1,
+            9,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            1,
+            9,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            1,
+            11,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            1,
+            13,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            2,
+            3,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            2,
+            3,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            2,
+            3,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            2,
+            6,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            2,
+            6,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            2,
+            6,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            2,
+            7,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            2,
+            10,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            2,
+            10,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            2,
+            10,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            2,
+            11,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            2,
+            14,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            3,
+            7,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            3,
+            11,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            4,
+            5,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            4,
+            5,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            4,
+            5,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            4,
+            6,
+            7
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            4,
+            6,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            4,
+            6,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            4,
+            7,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            4,
+            12,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            4,
+            12,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            4,
+            12,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            4,
+            13,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            4,
+            14,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            5,
+            7,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            5,
+            13,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            6,
+            7,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            6,
+            14,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            8,
+            9,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            8,
+            9,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            8,
+            9,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            8,
+            10,
+            11
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            8,
+            10,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            8,
+            10,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            8,
+            11,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            8,
+            12,
+            13
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            8,
+            12,
+            14
+          ],
+          "link_chi": 1,
+          "volume": 0.5,
+          "euler_defect": 1.570796326794896,
+          "naive_defect": 1.570796326794896
+        },
+        {
+          "hinge": [
+            8,
+            12,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865477,
+          "euler_defect": 1.7763568394002505e-15,
+          "naive_defect": 1.7763568394002505e-15
+        },
+        {
+          "hinge": [
+            8,
+            13,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            8,
+            14,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.7071067811865476,
+          "euler_defect": -1.3322676295501878e-15,
+          "naive_defect": -1.3322676295501878e-15
+        },
+        {
+          "hinge": [
+            9,
+            11,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            9,
+            13,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            10,
+            11,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            10,
+            14,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            12,
+            13,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        },
+        {
+          "hinge": [
+            12,
+            14,
+            15
+          ],
+          "link_chi": 1,
+          "volume": 0.4999999999999999,
+          "euler_defect": 1.570796326794897,
+          "naive_defect": 1.570796326794897
+        }
+      ]
+    }
+  },
+  "exact_certificates": {
+    "four_point_margin": "59/50"
+  },
+  "radial_conformal": [
+    {
+      "power": 0,
+      "geometric": "0",
+      "weighted": "0"
+    },
+    {
+      "power": 2,
+      "geometric": "4/5",
+      "weighted": "4/5"
+    },
+    {
+      "power": 4,
+      "geometric": "8/7",
+      "weighted": "8/7"
+    },
+    {
+      "power": 6,
+      "geometric": "4/3",
+      "weighted": "4/3"
+    }
+  ],
+  "no_claims": [
+    "No spectral point oracle",
+    "No continuum or derivative-limit proof",
+    "No physical curved bulk realization"
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "scope": "Selected decisive reproductions, not rerun of all historical diagnostics",
+  "WP17": [
+    {
+      "version": 2,
+      "dimension": 1024,
+      "global_area_residual": 6.513866257867146e-13,
+      "global_compensation_residual": 1.3227631419436302e-11,
+      "regions": [
+        {
+          "region": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "domains": {
+            "global": {
+              "area": 6.032477653388569,
+              "compensation": 19.16296150155741,
+              "rank": 3,
+              "tangent_dimension": 1048573
+            },
+            "charges": {
+              "area": 5.849529649294578,
+              "compensation": 5.849529649294579,
+              "rank": 5,
+              "tangent_dimension": 1048571
+            },
+            "common": {
+              "area": 5.3736831420841546e-12,
+              "compensation": 3.921253123093706e-11,
+              "rank": 13,
+              "tangent_dimension": 1048563
+            }
+          },
+          "growth_path": {
+            "dS_G": 1.0000000000000004,
+            "dS_M": -0.9999999999999996,
+            "dA": 1.732050807568878,
+            "compensation": 0.0,
+            "positive_radius": 0.02773316592424971
+          }
+        },
+        {
+          "region": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "domains": {
+            "global": {
+              "area": 12.119324591628155,
+              "compensation": 19.96382902271669,
+              "rank": 3,
+              "tangent_dimension": 1048573
+            },
+            "charges": {
+              "area": 11.954138779949236,
+              "compensation": 11.954138779949238,
+              "rank": 5,
+              "tangent_dimension": 1048571
+            },
+            "common": {
+              "area": 4.264687286661202e-12,
+              "compensation": 5.434758563014068e-11,
+              "rank": 13,
+              "tangent_dimension": 1048563
+            }
+          },
+          "growth_path": {
+            "dS_G": 0.9999999999999997,
+            "dS_M": -0.9999999999999998,
+            "dA": 1.7320508075688767,
+            "compensation": 0.0,
+            "positive_radius": 0.02773316592424971
+          }
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "dimension": 192,
+      "global_area_residual": 2.9348681243650083e-13,
+      "global_compensation_residual": 1.1816925783757264e-12,
+      "regions": [
+        {
+          "region": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "domains": {
+            "global": {
+              "area": 2.0683577639482604,
+              "compensation": 8.576691122668414,
+              "rank": 3,
+              "tangent_dimension": 36861
+            },
+            "charges": {
+              "area": 2.038968007329627,
+              "compensation": 2.8844533761885818,
+              "rank": 5,
+              "tangent_dimension": 36859
+            },
+            "common": {
+              "area": 1.9138228124723977e-12,
+              "compensation": 0.8650952805292672,
+              "rank": 13,
+              "tangent_dimension": 36851
+            }
+          },
+          "growth_path": {
+            "dS_G": 1.0000000000000004,
+            "dS_M": -1.3132616875182228,
+            "dA": 1.7320508075688776,
+            "compensation": -0.3132616875182226,
+            "positive_radius": 0.013360451094381083
+          }
+        },
+        {
+          "region": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "domains": {
+            "global": {
+              "area": 4.9902861322016365,
+              "compensation": 8.275627787391606,
+              "rank": 3,
+              "tangent_dimension": 36861
+            },
+            "charges": {
+              "area": 4.875859649889738,
+              "compensation": 4.990825595238691,
+              "rank": 5,
+              "tangent_dimension": 36859
+            },
+            "common": {
+              "area": 4.799997629588551e-13,
+              "compensation": 0.8650952805292639,
+              "rank": 13,
+              "tangent_dimension": 36851
+            }
+          },
+          "growth_path": {
+            "dS_G": 1.0,
+            "dS_M": -1.3132616875182228,
+            "dA": 1.7320508075688772,
+            "compensation": -0.3132616875182226,
+            "positive_radius": 0.013360451094381083
+          }
+        }
+      ]
+    }
+  ],
+  "WP16_exact_area_obstruction": {
+    "method": "Fraction arithmetic; positive exponential Taylor remainder and integer square-root bounds",
+    "taylor_degree": 40,
+    "beta_times_gaps": [
+      "12/25",
+      "22/25",
+      "34/25"
+    ],
+    "exp_bounds": [
+      [
+        "808037201096446691/500000000000000000",
+        "1616074402192893383/1000000000000000000"
+      ],
+      [
+        "48217994128344197/20000000000000000",
+        "2410899706417209851/1000000000000000000"
+      ],
+      [
+        "389619330179521457/100000000000000000",
+        "3896193301795214571/1000000000000000000"
+      ]
+    ],
+    "service_r_bounds": [
+      [
+        "2616074402192893382/2116074402192893383",
+        "872024800730964461/705358134064297794"
+      ],
+      [
+        "3410899706417209850/2910899706417209851",
+        "1136966568805736617/970299902139069950"
+      ],
+      [
+        "4896193301795214570/4396193301795214571",
+        "4896193301795214571/4396193301795214570"
+      ]
+    ],
+    "area_bounds": [
+      "119185390748917/50000000000000",
+      "47674156299567/20000000000000"
+    ],
+    "ratio_enclosures": [
+      [
+        "73750747627/5000000000",
+        "29500299051/2000000000"
+      ],
+      [
+        "34377408603/2000000000",
+        "21485880377/1250000000"
+      ]
+    ],
+    "broad_certified_intervals": [
+      [
+        "737/50",
+        "369/25"
+      ],
+      [
+        "859/50",
+        "86/5"
+      ]
+    ],
+    "strict_separation": true,
+    "scope": "Exact analytic path slopes at t=0; excludes every scalar eta on the common domain."
+  },
+  "replica_control": {
+    "dimension": 3,
+    "weight": 2,
+    "Z1": 6,
+    "scalar_Z2": 36,
+    "multiplicity_Z2": 12,
+    "scalar_entropy": 0,
+    "multiplicity_entropy": 1.0986122886681098
+  },
+  "checks": [
+    {
+      "name": "fixture hash common_model.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "fixture hash connected_geometry.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "fixture hash wp16_exact.py",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 global area quotient",
+      "error": 6.513866257867146e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 global compensation quotient",
+      "error": 1.3227631419436302e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 charge area identity",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) global exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) charges exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) omitted seams leave defect",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) common exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) common area",
+      "error": 5.3736831420841546e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) common compensation",
+      "error": 3.921253123093706e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) path budget16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) exact path compensation",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(0, 1, 2, 3) positive area response",
+      "error": 8.881784197001252e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) global exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) charges exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) omitted seams leave defect",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) common exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) common area",
+      "error": 4.264687286661202e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) common compensation",
+      "error": 5.434758563014068e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) path budget16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) exact path compensation",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v2 R(1, 2, 3, 4) positive area response",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 global area quotient",
+      "error": 2.9348681243650083e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 global compensation quotient",
+      "error": 1.1816925783757264e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 charge area identity",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) global exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) charges exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) omitted seams leave defect",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) common exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) common area",
+      "error": 1.9138228124723977e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) path budget16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) exact path compensation",
+      "error": 2.7755575615628914e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(0, 1, 2, 3) positive area response",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) global exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) charges exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) omitted seams leave defect",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) common exact rank",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) common area",
+      "error": 4.799997629588551e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget0",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget2",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget3",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget5",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget6",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget7",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget8",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget9",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget10",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget11",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget12",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget13",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget14",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget15",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) path budget16",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) exact path compensation",
+      "error": 2.7755575615628914e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "v1 R(1, 2, 3, 4) positive area response",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "WP16 rational path ratio enclosure 1",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "WP16 rational path ratio enclosure 2",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "WP16 rational path ratios strictly separated",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "same ordinary Z1",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    },
+    {
+      "name": "different replica Z2",
+      "error": 0.0,
+      "tolerance": 0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

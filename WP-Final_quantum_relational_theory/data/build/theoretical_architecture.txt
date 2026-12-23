@@ -1,0 +1,9 @@
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+note: Rerunning TeX because "theoretical_architecture.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\theoretical_architecture.log` (11.1943359375 KiB)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\theoretical_architecture.aux` (652 B)
+note: Not writing `theoretical_architecture.out`: it would be empty.
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\theoretical_architecture.pdf` (31.4658203125 KiB)

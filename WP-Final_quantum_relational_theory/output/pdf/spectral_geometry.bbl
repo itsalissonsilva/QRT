@@ -1,0 +1,54 @@
+\begin{thebibliography}{1}
+
+\bibitem{CheegerMullerSchrader1984}
+Jeff Cheeger, Werner M{\"u}ller, and Robert Schrader.
+\newblock On the curvature of piecewise flat spaces.
+\newblock {\em Communications in Mathematical Physics}, 92:405--454, 1984.
+
+\bibitem{JacobsonVisser2019}
+Ted Jacobson and Manus~R. Visser.
+\newblock Gravitational thermodynamics of causal diamonds in {(A)dS}.
+\newblock {\em SciPost Physics}, 7:079, 2019.
+
+\bibitem{MiaoTam2008}
+Pengzi Miao and Luen-Fai Tam.
+\newblock On the volume functional of compact manifolds with boundary with
+  constant scalar curvature, 2008.
+\newblock Theorems 2.1 and 3.1; their stated fixed-boundary and eigenvalue
+  hypotheses.
+
+\bibitem{EG2026}
+{OpenAI}.
+\newblock Euclidean geometry in the asymptotic spectrum of tensors, 2026.
+\newblock Preprint, November 24, 2026. Theorems 1.1, 4.3, 5.3; Section 2.2.
+
+\bibitem{Regge1961}
+Tullio Regge.
+\newblock General relativity without coordinates.
+\newblock {\em Il Nuovo Cimento}, 19:558--571, 1961.
+\newblock Publisher metadata verified; full original not freshly inspected in
+  this consolidation.
+
+\bibitem{RivinSchlenker2000}
+Igor Rivin and Jean-Marc Schlenker.
+\newblock On the schl{\"a}fli differential formula, 2000.
+\newblock Version 2; introduction Eq. (1), Euclidean specialization K=0.
+
+\bibitem{Tropp2018Convex}
+Joel~A. Tropp.
+\newblock Lectures on convex geometry, 2018.
+\newblock ACM 204, Fall 2018. Caltech CMS Lecture Notes 2019-02. Definition
+  8.3.3 and Steiner formula proof.
+
+\bibitem{VranaZuiddam2026}
+P{\'e}ter Vrana and Jeroen Zuiddam.
+\newblock The asymptotic spectrum of tensors is connected, 2026.
+\newblock Version 1, Theorem 1.9 / Theorem 6.8.
+
+\bibitem{WigdersonZuiddam2025}
+Avi Wigderson and Jeroen Zuiddam.
+\newblock Asymptotic spectra: Theory, applications and extensions, 2025.
+\newblock Author-hosted final manuscript; URL version labelled 2025. Extension
+  theorem 4.16, pp. 55 and 58.
+
+\end{thebibliography}

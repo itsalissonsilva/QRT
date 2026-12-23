@@ -1,0 +1,29 @@
+[
+  {
+    "source": "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium\\code\\common_model.py",
+    "fixture": "code\\fixtures\\wp17\\common_model.py",
+    "mode": "byte-identical copy",
+    "sha256": "e9c7177f3265881529d1465cd8fb1b407f711020d4137a629b93e4f1a90de5b2",
+    "bytes": 7693
+  },
+  {
+    "source": "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium\\code\\connected_geometry.py",
+    "fixture": "code\\fixtures\\wp17\\connected_geometry.py",
+    "mode": "byte-identical copy",
+    "sha256": "db6406d809539f00c1bae5e6e58813c18b53dcddcee45d25e743854c373fc0ae",
+    "bytes": 16452
+  },
+  {
+    "source": "WP16_quantum_geometric_entropy_and_spectral_area\\code\\general_sector_equilibrium.py",
+    "fixture": "code\\fixtures\\wp16_exact.py",
+    "mode": "exact function extraction plus declared imports",
+    "source_sha256": "63d14835576e40906d2f7c2bc82dfced5adf2b9ffd64a26280a90cba315d010e",
+    "source_lines": [
+      27,
+      110
+    ],
+    "function_sha256": "90890f88da48b5f35ebaa632b359e0eab753c01d1671d7da17ae716bc5ea604a",
+    "sha256": "74817ba2f3361b5880ff0832b71a40436f6856016876fd744649f9d4bed5e3fc",
+    "newline_convention": "host-native CRLF in extracted wrapper; original function source hash retained separately"
+  }
+]

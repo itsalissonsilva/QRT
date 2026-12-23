@@ -1,0 +1,220 @@
+\section{Physical meaning and logical status}
+The starting point is a system of physical preparations, transformations, observable access and comparisons. No claim is made that an abstract tensor alone determines a spacetime. The resource, algebraic and statistical descriptions retain separate definitions until their physical compatibility has been verified.
+
+We use the following status vocabulary throughout: \status{D} a proved mathematical implication; \status{L} an imported theorem with its hypotheses retained; \status{P} an independently supplied physical premise; \status{C} a conditional physical conclusion; \status{R} a specified physical model, without a claim of laboratory realization; \status{N} executable evidence; \status{O} an exact obstruction; and \status{H} an unresolved physical hypothesis. A theorem can be \status{D} as mathematics and \status{C} in its physical application.
+
+The framework draws on three established mechanisms. Strassen theory supplies order-preserving semiring evaluations and extension criteria; the established Euclidean asymptotic-spectrum theorem supplies geometric existence and rigidity in the relevant spectral spaces \cite{WigdersonZuiddam2025,EG2026}. Tomita--Takesaki theory and modular inclusion theorems supply state-dependent automorphisms and, with additional algebraic configuration hypotheses, spacetime-related symmetry \cite{ArakiZsido2005,GuidoLongoWiesbrock1997}. Entanglement equilibrium supplies the conditional small-ball route from entropy stationarity to Einstein response \cite{Jacobson2016}. None of these theorems by itself selects the required physical resource theory, vacuum, regional net, trace or gravitational coefficient.
+
+The contribution considered here is their explicit common-model organization, the finite resource/statistical constructions, the corrected compatibility criteria, and exact obstructions. Classical curvature identities and modular reconstruction results are attributed to their established sources. Historical priority for the synthesis or elementary new proofs has not been exhaustively established.
+
+\subsection{A sufficient working datum}
+\status{D/P}
+A sufficient mathematical working object has three blocks:
+\begin{align}
+\mathfrak O_{\rm op}&=(\mathcal C_{\rm proc},\mathscr R,
+ \mathcal A_{(-)},\iota,\omega,\mathscr I),\\
+\mathfrak O_{\rm res}&=(\mathcal S,\oplus,\otimes,\preceq,
+ \{\mathfrak F_U\},\{c_U\}),\\
+\mathfrak O_{\rm stat}&=(\tau_{\rm phys},W,\{Q_a,C_j\},
+ \{\Phi_U\},\text{comparison data}).
+\end{align}
+Here \(\mathcal C_{\rm proc}\) records admitted physical processes;
+\(\mathscr R\) records regions or access windows;
+\(\mathcal A_U\) are actual accessible algebras; \(\iota\) are their justified comparisons;
+\(\omega\) is the reference state; and \(\mathscr I\) records interventions and readouts.
+The resource block has a genuine ordered semiring and either selected spectral points or explicitly specified fibers \(\mathfrak F_U\), with positive length calibrations \(c_U\).
+The statistical block supplies a physical trace or measure, an unnormalized weight, independently selected charges and budgets, and actual regional reductions.
+This is sufficient for the results below; it is not asserted to be a uniquely minimal axiom system.
+
+A normalized state does not determine \(W\): replacing \(W(q)\) by \(e^{f(q)}W(q)\) preserves \(W/\tau_{\rm phys}(W)\) and changes \(\log Z(q)\) by \(f(q)\).
+Consequently forces extracted from a partition function require a physical normalization of the weight.
+Nor does a regional CPTP reduction automatically identify its output with the actual accessible subalgebra.
+
+The five physical postulates used when applying the framework are:
+\begin{enumerate}
+\item actual access, preparations, process composition and statistical support are specified;
+\item the resource preorder and geometric calibration describe independently meaningful physical services;
+\item operational algebras, modular configurations and any reconstruction completeness refer to those same accessible regions;
+\item the geometric observables, volume and continuum first variations use common physical comparisons;
+\item generalized entropy equilibrium and any identification of its coefficient with a Newton coupling are separately justified.
+\end{enumerate}
+No postulate is inferred by fitting the desired final equation.
+
+\subsection{Conventions}
+Resource prices use \(\log_2\); entropy and statistical potentials use natural logarithms.
+The geometric scale \(c_U\) is distinct from a thermodynamic potential \(\lambda_a\).
+The physical trace is \(\tau_{\rm phys}\); it becomes ordinary matrix trace only after actual support and multiplicities have been fixed.
+We distinguish physical charges \(Q_a\) from the signed curvature measure \(Q_{\curv}\).
+For a faithful density, \(K=-\log\sigma\) is dimensionless. For a standard algebra/vector pair,
+\(S=J\Delta^{1/2}\), and modular automorphisms are \(\operatorname{Ad}\Delta^{it}\).
+In Hilbert--Schmidt standard form,
+\(\Delta=L_\sigma R_{\sigma^{-1}}\) and
+\(-\log\Delta=L_K-R_K\); these are not interchangeable operators.
+Spacetime signature is \((-+++)\), the spatial boundary normal points outward, and \(H=\operatorname{div}_{\partial U}\nu\).
+
+\section{Genuine resource geometry}
+\subsection{The spectral fiber and metric reconstruction}
+\status{D/L}
+Fix a field and a finite party set \(V\) with \(|V|\ge2\).
+Finite tensors modulo mutual local-linear restriction form a commutative semiring
+\(\mathcal S_V\) under simultaneous direct sum and grouped tensor product.
+A genuine spectral point satisfies
+\begin{gather*}
+F(0)=0,\qquad F(1)=1,\qquad F(X\oplus Y)=F(X)+F(Y),\\
+F(X\otimes Y)=F(X)F(Y),\qquad X\preceq Y\Rightarrow F(X)\le F(Y).
+\end{gather*}
+Every nonzero tensor satisfies \(1\preceq X\preceq r\) for a finite diagonal tensor \(r\): a nonzero coefficient gives the first restriction and a rank decomposition the second.
+Thus the standard Strassen-preorder conditions needed below hold.
+
+Let \(D_S(q)\), for nonempty \(S\subseteq V\) and integers \(q\ge1\), share one \(q\)-valued label among parties \(S\), with trivial factors elsewhere.
+For \(p(\{i\})=0\), \(p(V)=1\), define
+\[
+\Delta_p=\{F:F(D_S(q))=q^{p(S)}\text{ for all }S,q\}.
+\]
+Let \(A_V\) be the subsemiring generated by the \(D_S(2)\).
+
+\begin{theorem}[Genuine spectral geometry]\label{thm:I}
+\status{D/L/C}
+The fiber \(\Delta_p\) is nonempty if and only if every inherited polynomial order relation is respected:
+\[
+P(D(2))\preceq Q(D(2))\ \Longrightarrow\
+P(2^p)\le Q(2^p),\qquad P,Q\in\mathbb N[z_S].
+\]
+All points in the fiber agree on the generated semiring.
+Suppose a genuine point and an independent calibration \(c>0\) give
+\(\ell_{ij}=c\log_2F(D_{\{i,j\}}(2))\), with positive definite
+\[
+G_{ij}=\frac{\ell_{0i}^2+\ell_{0j}^2-\ell_{ij}^2}{2}.
+\]
+Then the distances determine a nondegenerate Euclidean simplex up to isometry, with
+\(m\)-volume \(\sqrt{\det G}/m!\). Its face metrics, angles and intrinsic volumes are determined nonlinearly.
+For the full geometric shared-label interpretation, the additional all-subset prescription
+\(p(S)=V_1(\operatorname{conv}x_S)/V_1(\operatorname{conv}x_V)\)
+must hold.
+\end{theorem}
+
+\begin{proof}
+Necessity follows from the spectral axioms. Conversely the polynomial condition makes evaluation at \(2^p\) independent of presentation, since equal semiring elements satisfy both inequalities. It gives an order-preserving semiring homomorphism on \(A_V\), which contains the integer tensors. The extension theorem \cite[Theorem 4.16]{WigdersonZuiddam2025} extends it to \(\mathcal S_V\).
+For \(a(q)=F(D_S(q))\), multiplicativity and monotonicity in \(q\) imply \(a(q)=q^{\log_2a(2)}\): compare \(q^n\) with its adjacent powers of two and take \(n\)th roots. This supplies every \(q\).
+For the geometric clause, a Cholesky realization of \(G\) gives vectors with the prescribed distances. Any full-rank realization differs by an orthogonal transformation and translation. The Gram determinant gives the parallelotope volume; face restriction and barycentric normals give all remaining observables.
+\end{proof}
+
+The substantial Euclidean existence theorem is imported from \cite[Theorem 1.1]{EG2026}. It does not provide a unique spectral point or an evaluation oracle for arbitrary tensors.
+The pointwise spectrum and each fiber are compact: \(0\le F(X)\le\operatorname{rank}X\), and the defining equations and inequalities are closed in the product of compact intervals. This gives attainment of continuous finite-probe optimization, not a physical selection rule.
+
+\status{O}
+A raw cut-rank average can fail additivity. With two equal-weight cuts having ranks \((2,1)\) and \((1,2)\), its direct-sum value is \(3\), whereas the sum of separate values is \(2\sqrt2\).
+This failure does not prove an empty generator fiber.
+Over \(\mathbb C\), for a probability distribution on pairwise noncrossing bipartitions, the genuine upper functional of \cite[Theorem 1.9]{VranaZuiddam2026} instead gives
+\[
+F^\mu\!\left(\bigotimes_eD_{S_e}(q_e)\right)
+=\prod_e q_e^{\sum_b\mu_b1_{\{b\text{ splits }S_e\}}},
+\]
+and genuine additivity on direct sums.
+The flat Schmidt spectra saturate its entropy and rank bounds. Arbitrary crossing cut formulas are not covered.
+
+Ordinary restriction also forgets nonzero filtering amplitudes.
+All two-qubit states
+\(\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle\), \(0<p<1\), have the same bipartite tensor class, while their von Neumann entropies vary.
+Probability-sensitive services and physical state counting must therefore remain separate.
+
+\subsection{Regional normalization and an atlas}
+Padding from \(U\) to \(V\) preserves products and restrictions but not direct sums:
+padding \(1\oplus_U1\) gives \(D_U(2)\), while the \(V\)-party sum of the two padded units gives \(D_V(2)\).
+Thus naive pullback is not a semiring restriction theorem.
+
+\begin{theorem}[Regional spectral compatibility]\label{thm:II}
+\status{D/L/C}
+For a genuine \(F_V\) and
+\(e_{UV}=\log_2F_V(D_U(2))>0\), put
+\[
+F_U(T)=F_V(\iota T)^{1/e_{UV}},\qquad c_U=c_Ve_{UV}.
+\]
+Then \(F_U\) is genuine and calibrated prices agree.
+Nested restrictions compose, with \(e_{WV}=e_{WU}e_{UV}\).
+If local simplex metrics agree on shared faces and their isometric identifications satisfy the cocycle conditions, they define a consistent piecewise-flat local geometry.
+Full spectral descent additionally requires agreement on every overlap tensor, not only on wires.
+\end{theorem}
+\begin{proof}
+Write \(G(T)=F_V(\iota T)\), \(e=e_{UV}\).
+The tensor power of \(A\oplus_U B\) splits into \(n+1\) type blocks with values
+ \({\binom nj}^{e}G(A)^jG(B)^{n-j}\).
+Each block is a restriction of the tensor; the tensor is a restriction of the ambient direct sum of the blocks.
+Thus \(G(A\oplus_U B)^n\) lies between their maximum and \(n+1\) times their maximum.
+Taking \(1/(ne)\) powers and comparing with the binomial expansion proves additivity of \(G^{1/e}\).
+Products and order are immediate. The nested exponent is \(e_{WV}/e_{UV}\), proving composition.
+Face-metric agreement permits the isometric quotient construction simplex by simplex; cocycle consistency makes it independent of overlapping identifications.
+Full overlap equality is exactly the additional tensorwise condition stated.
+\end{proof}
+
+If \(e_{UV}=0\), \(G(T)=1\) for every nonzero \(T\), and this normalization is unavailable.
+Matching wires, all shared labels, full spectral restrictions, and actual physical processes are four distinct compatibility levels.
+A flat local atlas need not admit one global spectral point.
+The price-preserving CAT(0) extension theorem in \cite{EG2026} implies the genuine four-point inequality
+\[
+d(A,C)^2+d(B,D)^2\le d(A,B)^2+d(B,C)^2+d(C,D)^2+d(D,A)^2.
+\]
+To see the final metric step, apply the CAT(0) midpoint inequality to \(B,D\) and the midpoint of \(AC\), then use the triangle inequality for \(BD\).
+A violation rules out every genuine global point for those wire prices. It is not itself a local curvature scalar.
+
+\section{Intrinsic curvature and its spectral representation}
+Use Steiner normalization
+\[
+\operatorname{Vol}_d(P+tB)=\sum_{j=0}^d\kappa_{d-j}V_j(P)t^{d-j},
+\qquad \kappa_2=\pi.
+\]
+Let \(K\) be a finite pure \(d\)-complex, \(d\ge2\), with nondegenerate Euclidean simplex metrics agreeing on shared faces.
+For a codimension-two hinge \(h\), let \(v_h\) be its \((d-2)\)-volume, \(\theta_{h\sigma}\) the interior dihedral, and \(\chi_h\) the Euler characteristic of its graph link.
+
+\begin{theorem}[Spectral curvature]\label{thm:III}
+\status{D/L/C}
+Define
+\[
+\mathcal V_{d-2}(K)=
+\sum_{k=d-2}^d(-1)^{d-k}\sum_{\sigma^k\in K}V_{d-2}(\sigma^k).
+\]
+Then
+\[
+2\pi\mathcal V_{d-2}(K)
+=\sum_hv_h\left(2\pi-\pi\chi_h-\sum_{\sigma\supset h}\theta_{h\sigma}\right).
+\]
+For circle links in the interior and interval links at the boundary this is
+\[
+\sum_{h\ {\rm int}}v_h\epsilon_h+
+\sum_{h\subset\partial K}v_h\psi_h,\qquad
+\epsilon_h=2\pi-\sum\theta,\quad\psi_h=\pi-\sum\theta.
+\]
+In \(d=3\), calibrated all-subset \(V_1\) spectral prices give this alternating valuation directly.
+In higher dimensions the required intrinsic volumes are nonlinear reconstructions of the metric.
+\end{theorem}
+\begin{proof}
+The outward normal wedge at a codimension-two face has angle \(\pi-\theta\).
+Its contribution to the parallel-body coefficient gives
+\(V_{d-2}(\sigma^d)=\sum_hv_h(\pi-\theta_{h\sigma})/(2\pi)\).
+For a facet, \(V_{d-2}\) is half its boundary \((d-2)\)-volume; for a hinge it is \(v_h\).
+If \(t_h\) top simplices and \(f_h\) facets meet \(h\), its link has \(t_h\) edges and \(f_h\) vertices.
+Summing the three contributions gives
+\(v_h(2\pi-\pi(f_h-t_h)-\sum\theta)\).
+Circle and interval Euler characteristics are zero and one, respectively.
+\end{proof}
+
+These are a spectral representation and normalization of established intrinsic-volume and Regge geometry \cite{Tropp2018Convex,Regge1961}.
+A disconnected link cannot be assigned an ordinary manifold deficit.
+Two simplices sharing only a hinge have two interval components and \(\chi_h=2\); replacing this by one interval produces an error \(\pi v_h\).
+A linear combination of length-degree prices cannot equal an area-degree observable on all dilations. Nonlinear reconstruction avoids this obstruction without creating a new spectral homomorphism.
+
+The bulk measure is
+\(Q_{\curv}=\sum_{h\ {\rm int}}\epsilon_h\mathcal H^{d-2}|_h\).
+Under the controlled smooth triangulation hypotheses of the classical convergence theorem \cite{CheegerMullerSchrader1984},
+\(Q_{\curv}\rightharpoonup \tfrac12R\,dV\).
+Arbitrary meshes or physical edge data are not covered. With a fixed admissible weight,
+\[
+\mathcal S_{\spec}[w]=\frac1{2\pi}\int w\,dQ_{\curv}
+\longrightarrow\frac1{4\pi}\int wR\,dV.
+\]
+Boundary bending is separate. For a differentiable family, the Euclidean Schlaefli identity eliminates angle variations, yielding
+\(d(2\pi\mathcal V)=\sum_{\rm int}\epsilon_h\,dv_h+\sum_\partial\psi_h\,dv_h\).
+A choice of action and boundary variation is additional physical data.
+Weak measure convergence does not imply convergence of first variations: \(a\sin(t/a^2)\to0\) uniformly, while its derivative at zero is \(1/a\).
+This differentiability gap is retained in the gravitational hypothesis set.
+

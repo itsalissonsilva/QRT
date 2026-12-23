@@ -1,0 +1,40 @@
+{
+  "audited_utc": "2026-11-28T20:26:59.643038+00:00",
+  "baseline_captured_utc": "2026-11-28T19:44:57.087381+00:00",
+  "baseline_files": 968,
+  "baseline_total_bytes": 43488371,
+  "unchanged_files": 968,
+  "missing": [],
+  "changed": [],
+  "independently_added_outside_final": [],
+  "selected_reproduction": [
+    {
+      "dataset": "spectral_geometry_reproduction",
+      "passed": 48
+    },
+    {
+      "dataset": "statistical_reproduction",
+      "passed": 112
+    },
+    {
+      "dataset": "gravity_normalization_reproduction",
+      "passed": 24
+    }
+  ],
+  "total_selected_checks": 184,
+  "pdf_pages": {
+    "executive_summary.pdf": 2,
+    "quantum_relational_theory.pdf": 19,
+    "spectral_geometry.pdf": 13,
+    "statistical_equilibrium.pdf": 12,
+    "theoretical_architecture.pdf": 1,
+    "operational_modular.pdf": 7
+  },
+  "build_log_defects": [],
+  "preserved": true,
+  "final_source_manifest_exclusions": [
+    "tmp/**",
+    "**/__pycache__/**",
+    "data/final_artifact_manifest.json"
+  ]
+}

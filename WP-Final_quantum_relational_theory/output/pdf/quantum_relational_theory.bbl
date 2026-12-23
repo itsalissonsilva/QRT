@@ -1,0 +1,104 @@
+\begin{thebibliography}{10}
+
+\bibitem{Alsmeyer2014Quasi}
+Gerold Alsmeyer.
+\newblock Quasi-stochastic matrices and markov renewal theory.
+\newblock {\em Journal of Applied Probability}, 51A:359--376, 2014.
+
+\bibitem{ArakiZsido2005}
+Huzihiro Araki and L{\'a}szl{\'o} Zsid{\'o}.
+\newblock Extension of the structure theorem of borchers and its application to
+  half-sided modular inclusions, 2005.
+\newblock Version 3; theorem statement and selected proof passages inspected.
+
+\bibitem{BischoffTanimoto2017}
+Marcel Bischoff and Yoh Tanimoto.
+\newblock Construction of wedge-local nets of observables through longo-witten
+  endomorphisms. ii, 2017.
+\newblock Inspected version 3; published version: Communications in
+  Mathematical Physics 317 (2013), 667--695.
+
+\bibitem{Borchers1995}
+Hans-J{\"u}rgen Borchers.
+\newblock On the use of modular groups in quantum field theory.
+\newblock {\em Annales de l'Institut Henri Poincar{\'e}, Physique
+  Th{\'e}orique}, 63(4):331--382, 1995.
+
+\bibitem{BrunettiGuidoLongo1994}
+Romeo Brunetti, Daniele Guido, and Roberto Longo.
+\newblock Group cohomology, modular theory and space-time symmetries, 1994.
+\newblock Inspected preprint; subsequently published in Reviews in Mathematical
+  Physics 7 (1995).
+
+\bibitem{CasiniHuertaMyers2011}
+Horacio Casini, Marina Huerta, and Robert~C. Myers.
+\newblock Towards a derivation of holographic entanglement entropy.
+\newblock {\em Journal of High Energy Physics}, 2011(5):036, 2011.
+
+\bibitem{CheegerMullerSchrader1984}
+Jeff Cheeger, Werner M{\"u}ller, and Robert Schrader.
+\newblock On the curvature of piecewise flat spaces.
+\newblock {\em Communications in Mathematical Physics}, 92:405--454, 1984.
+
+\bibitem{GuidoLongoWiesbrock1997}
+Daniele Guido, Roberto Longo, and Hans-Werner Wiesbrock.
+\newblock Extensions of conformal nets and superselection structures, 1997.
+\newblock Version 2; citation refers to the inspected preprint.
+
+\bibitem{Jacobson2016}
+Ted Jacobson.
+\newblock Entanglement equilibrium and the einstein equation.
+\newblock {\em Physical Review Letters}, 116:201101, 2016.
+
+\bibitem{JacobsonVisser2019}
+Ted Jacobson and Manus~R. Visser.
+\newblock Gravitational thermodynamics of causal diamonds in {(A)dS}.
+\newblock {\em SciPost Physics}, 7:079, 2019.
+
+\bibitem{Jaynes1957Information}
+E.~T. Jaynes.
+\newblock Information theory and statistical mechanics.
+\newblock {\em Physical Review}, 106:620, 1957.
+
+\bibitem{MiaoTam2008}
+Pengzi Miao and Luen-Fai Tam.
+\newblock On the volume functional of compact manifolds with boundary with
+  constant scalar curvature, 2008.
+\newblock Theorems 2.1 and 3.1; their stated fixed-boundary and eigenvalue
+  hypotheses.
+
+\bibitem{EG2026}
+{OpenAI}.
+\newblock Euclidean geometry in the asymptotic spectrum of tensors, 2026.
+\newblock Preprint, November 24, 2026. Theorems 1.1, 4.3, 5.3; Section 2.2.
+
+\bibitem{Regge1961}
+Tullio Regge.
+\newblock General relativity without coordinates.
+\newblock {\em Il Nuovo Cimento}, 19:558--571, 1961.
+\newblock Publisher metadata verified; full original not freshly inspected in
+  this consolidation.
+
+\bibitem{Tropp2018Convex}
+Joel~A. Tropp.
+\newblock Lectures on convex geometry, 2018.
+\newblock ACM 204, Fall 2018. Caltech CMS Lecture Notes 2019-02. Definition
+  8.3.3 and Steiner formula proof.
+
+\bibitem{Vassilevich2003}
+D.~V. Vassilevich.
+\newblock Heat kernel expansion: user's manual.
+\newblock {\em Physics Reports}, 388:279--360, 2003.
+
+\bibitem{VranaZuiddam2026}
+P{\'e}ter Vrana and Jeroen Zuiddam.
+\newblock The asymptotic spectrum of tensors is connected, 2026.
+\newblock Version 1, Theorem 1.9 / Theorem 6.8.
+
+\bibitem{WigdersonZuiddam2025}
+Avi Wigderson and Jeroen Zuiddam.
+\newblock Asymptotic spectra: Theory, applications and extensions, 2025.
+\newblock Author-hosted final manuscript; URL version labelled 2025. Extension
+  theorem 4.16, pp. 55 and 58.
+
+\end{thebibliography}

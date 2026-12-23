@@ -1,0 +1,290 @@
+\section{Operational localization and modular symmetry}
+\subsection{Influence and accessible algebras}
+\begin{theorem}[Operational causal localization]\label{thm:IV}
+\status{D/C}
+Let \(T:\mathcal B\to\mathcal A\) be normal UCP.
+Suppose the admitted normal states and output readouts separate
+\(u^*T(b)u-T(b)\), and every unitary \(u\) of the physical control algebra \(\mathcal N\) is an admitted intervention.
+Then no influence from \(\mathcal N\) to the output is equivalent to
+\(T(\mathcal B)\subset\mathcal N'\cap\mathcal A\).
+For actual retained unitary histories, joins of pulled-back access windows form isotone observable algebras.
+A time-graded graph of elementary links equals physical reachability if witnessed path prefixes extend with compatible backgrounds and nonzero carriers, and every admitted relay factors through those links.
+\end{theorem}
+\begin{proof}
+Separation turns equality of all intervention statistics into
+\(u^*T(b)u=T(b)\). Since unitaries linearly span a unital von Neumann algebra, this is precisely commutation with \(\mathcal N\); the converse is immediate.
+Unitary conjugation is a homomorphism, so pulling each output algebra to the common retained-history representation and taking joins gives isotony.
+A strict time grade makes graph closure antisymmetric.
+Compatible extension constructs every finite graph path inductively as a physical protocol; the factorization premise proves the converse.
+\end{proof}
+
+Restricted controls give a fixed-point space, not automatically a commutant.
+General channel ranges need not be algebras: a qubit trine channel can have range
+\(\operatorname{span}\{1,X,Z\}\), which excludes \(XZ=-iY\).
+Likewise pairwise relay feasibility is weaker than one consistent history: a fixed control disabling one of three successive bit channels permits every pair under some control and never the full chain.
+Gauge-neutral interventions imply ordinary commutation with the neutral accessible algebra; graded locality of charged fields is separate input.
+
+In a supplied \(1+1\)-dimensional chiral product net, finite-width commutator links bound each negative null increment by the sum of neighboring window radii.
+The sum of these errors must vanish for a causal limiting path.
+Vanishing maximum radius alone fails for an increasing number of links.
+The reverse reachability construction requires actual carriers, preparation, readout, swaps and compatible composition.
+These operational statements specify what a causal limit means; they do not select a spacetime dimension from arbitrary finite processes.
+
+\subsection{The modular reconstruction boundary}
+\begin{theorem}[Conditional modular reconstruction]\label{thm:V}
+\status{L/D/C}
+Let \(N\subset M\) share a cyclic separating vector \(\Omega\) and satisfy
+\[
+\Delta_M^{it}N\Delta_M^{-it}\subset N\quad(t\le0).
+\]
+The Araki--Zsido theorem gives the nonnegative self-adjoint closure
+\[
+P=\frac1{2\pi}\overline{\log\Delta_N-\log\Delta_M},
+\qquad U(a)=e^{iaP},
+\]
+from the common logarithm domain, with
+\[
+\Delta_M^{it}U(a)\Delta_M^{-it}=U(e^{-2\pi t}a),\quad
+N=U(1)MU(-1),\quad J_NJ_M=U(2).
+\]
+If \(\Omega\) is also cyclic for \(N'\cap M\), the standard-inclusion theorem supplies the canonical strongly additive Mobius net.
+
+More concretely, let a physically generated local isotone net on a supplied real line have positive continuous covariant translations \(T\), invariant \(\Omega\), and interval cyclicity.
+Its half-line inclusion is standard and yields the completion
+\[
+\widehat{\mathcal A}(a,b)
+=T(a)MT(-a)\cap T(b)M'T(-b),\quad M=\mathcal A(0,\infty).
+\]
+The actual interval algebra is contained in this completion.
+Equality requires independently established accessibility completeness.
+\end{theorem}
+\begin{proof}
+The unbounded-domain and affine-group assertions are the imported theorem
+\cite[Theorem 2.1]{ArakiZsido2005}.
+The relative-standardness completion is imported from
+\cite[Corollaries 1.7--1.9]{GuidoLongoWiesbrock1997}.
+For the operational clause, interval cyclicity implies half-line cyclicity; locality with a cyclic complementary interval gives separation.
+Borchers' positive-compression theorem \cite{Borchers1995} gives
+\(\Delta_M^{it}T(a)\Delta_M^{-it}=T(e^{-2\pi t}a)\).
+Thus \(N=T(1)MT(-1)\) is half-sided for the displayed sign.
+The cyclic algebra \(\mathcal A(0,1)\subset M\cap N'\) proves relative standardness.
+The canonical translations equal \(T\) by the modular product identity.
+Isotony and locality give the stated inclusion; the reverse containment is exactly the additional physical completeness condition.
+\end{proof}
+
+Common standardness alone does not imply relative standardness.
+Tensor a nontrivial standard factor \(R\) onto both anchors: the translations become \(U(a)\otimes1\), while the relative commutant is \((N'\cap M)\otimes1\), whose vacuum orbit is not dense in the spectator factor.
+In finite dimension, cyclicity for \(N\) and separation for \(M\) give
+\(\dim N\ge\dim\mathcal H\ge\dim M\), so \(N=M\).
+An exact dilation relation for bounded \(P\) similarly forces \(P=0\).
+Finite cutoffs cannot themselves be strict examples of this standard modular inclusion.
+
+For dimension greater than two, the verified reconstruction result used here is the theorem of Brunetti--Guido--Longo \cite[Theorem 2.3]{BrunettiGuidoLongo1994}.
+Its input includes a local isotone precosheaf on supplied Minkowski space, a separable representation, local cyclic vacuum, additive wedge generation and geometric modular covariance.
+It gives the canonical positive-energy representation of the universal covering Poincare group.
+The input spacetime, wedge incidence and geometric modular action are not derived by that theorem.
+
+A further localization issue arises for gauge-invariant access.
+Let a compact gauge group preserve the field net and reference, contain central parity in the fermionic application, and work on the invariant Hilbert space with faithful restriction \(\pi_0\).
+For a standard invariant algebra \(M\), averaging its Tomita core gives
+\(\pi_0(M^G)'=\pi_0((M')^G)\).
+Assuming the required complementary field duality and common standardness of the containing complementary field algebra, ordinary neutral diamond localization is equivalent to
+\[
+\mathcal F(W_l)^G\vee\mathcal F(W_r)^G
+=(\mathcal F(W_l)\vee\mathcal F(W_r))^G.
+\]
+This equality is not formal.
+For abelian charge and charged isometries, one opposite-endpoint transporter per occurring charge suffices: factor a neutral charged product into a left neutral operator, that transporter and a right neutral operator.
+A split pair with nontrivial matching charges can fail it, since a gauge rotation of only the left component fixes the separate neutral join and changes the transporter.
+The specific free conformal realization uses single-flavor current strong additivity through conformal infinity and actual transporters \cite{BischoffTanimoto2017}; it does not identify the full multiflavor diagonal-neutral net with a product of current nets.
+
+Bounded quasifree modular phases can converge without the regional algebras or their intersections converging.
+For \(0\le C_n\le1\) converging strongly with no limiting endpoint atoms, assign approximant endpoint values uniformly bounded on compact times. A continuous interior cutoff then proves compact-time strong convergence of
+\(\exp[-it\log((1-C_n)/C_n)]\).
+The tails vanish only after taking the strong limit and then removing the cutoff.
+Separate physical CAR or CCR representation comparisons are still needed.
+Even identical \(\Delta=1\) can occur with different modular conjugations for rotated finite standard maximal abelian algebras.
+Likewise intersections of nearby rotated diagonal algebras can be scalar while the limiting intersection is diagonal.
+Localization must be proved in the constructed limit.
+
+\subsection{Compatibility with resource geometry}
+\begin{theorem}[Spectral--modular metric compatibility]\label{thm:VI}
+\status{D/C}
+Suppose a modular spatial section is independently identified with Euclidean space.
+Suppose a compatible genuine resource atlas supplies a finite distance inducing its usual topology and equal to its intrinsic length metric.
+Assume the same actual physical Euclidean symmetry preserves the resource preparations, transformations, spectral selection and calibrations.
+Then
+\[
+d_{\spec}(x,y)=c_*|x-y|_{\rm mod},\qquad
+h_{\spec}=c_*^2h_{\rm mod},\qquad c_*>0.
+\]
+An independent physical calibration must determine \(c_*\).
+\end{theorem}
+\begin{proof}
+Invariance gives \(d(x,y)=f(|x-y|)\), with continuous positive \(f\) away from zero, \(f(0)=0\), and subadditivity.
+Writing \(r=nh+s\), \(0\le s<h\), gives
+\(f(r)\le nf(h)+f(s)\).
+Therefore
+\[
+\lim_{h\downarrow0}\frac{f(h)}h
+=\sup_{r>0}\frac{f(r)}r=:c_*,
+\]
+possibly infinite. Fine curve partitions give \(L_d\ge c_*L_E\); when \(c_*<\infty\), \(f(r)\le c_*r\) gives the reverse inequality.
+If \(c_*=\infty\), every nonconstant curve has infinite length, contradicting the finite length-metric premise.
+Straight segments then give \(d=c_*d_E\).
+\end{proof}
+
+The covariance assumption is substantive.
+If \(e^{itH}\) preserves every bipartite product vector, differentiating at \(a\otimes b\) gives
+\[
+[(1-aa^*)\otimes(1-bb^*)]H(a\otimes b)=0.
+\]
+Off-diagonal blocks must be scalar; testing two-by-two superpositions makes the remaining diagonal entries a row plus a column.
+Thus \(H=H_A\otimes1+1\otimes H_B\).
+For \(H=\log\rho\), this implies \(\rho=\rho_A\otimes\rho_B\).
+A correlated faithful state's modular unitary therefore need not preserve a fixed-party ordinary resource semiring.
+For example, \(\rho=e^{\beta ZZ}/(4\cosh\beta)\) sends \(|++\rangle\) to a coefficient matrix of determinant \(i\sin(2\beta t)/2\), changing genuine flattening rank generically.
+Moving-region resources may avoid this particular obstruction, but require their own physical construction.
+
+Several independent half-sided pairs also do not create a Lorentz cone.
+Tensoring \(d\ge3\) nontrivial pairs gives independent positive spectra and an orthant cone.
+A Lorentzian cone requires cross-relations, or strong independent clock, spatial-metric and sphere-transitive symmetry assumptions.
+Metric compatibility is conditional rigidity, not automatic relativity.
+
+\section{Physical statistical mechanics}
+\subsection{The complete entropy-tangent criterion}
+Let the physical support \(P\mathcal H\) be finite dimensional and \(\sigma\) faithful on it.
+Specified trace-preserving reductions \(\Phi_G,\Phi_M\) have faithful outputs on their accessible supports.
+Write \(K_r=-\log\Phi_r(\sigma)\), and let
+\[
+\cC=\operatorname{span}_{\mathbb R}\{P,PC_aP\},\qquad
+\cT=\cC^\perp
+\]
+in the real Hilbert space of supported Hermitian matrices.
+These are the full affine budget tangent and its annihilator, with Hilbert--Schmidt pairing.
+
+\begin{theorem}[Quantum relational statistical equilibrium]\label{thm:VII}
+\status{D/C}
+With \(B=\Phi_G^*(K_G)+\Phi_M^*(K_M)\),
+\[
+d(S_G+S_M)|_{\cT}=0\quad\Longleftrightarrow\quad PBP\in\cC.
+\]
+A nonzero residual \(R=\Pi_{\cT}PBP\) supplies the physical witness
+\(X=R/\|R\|_{\rm HS}\), with entropy derivative \(\|R\|_{\rm HS}\).
+A sufficient common-potential mechanism, for literal physical tensor-factor reductions and the product joint reference \(\sigma=\sigma_G\otimes\sigma_M\), is
+\[
+\sigma_r=Z_r^{-1}e^{-\sum_a\lambda_aQ_{r,a}},\qquad r=G,M.
+\]
+On every fixed-total-charge tangent,
+\[
+dS_G+dS_M=0,\qquad
+dS_G=\sum_a\lambda_a\,d\langle Q_{G,a}\rangle .
+\]
+\end{theorem}
+\begin{proof}
+The trace derivative of \(-\rho\log\rho\) at a faithful state and traceless tangent \(X\) is \(\Tr(-\log\sigma)X\).
+Pulling this through the reductions gives \(\Tr BX\).
+The annihilator identity \((\cC^\perp)^\perp=\cC\) proves necessity and sufficiency.
+Faithfulness makes every such \(X\) a two-sided physical tangent for
+\(|t|\|X\|_{\rm op}<\lambda_{\min}(\sigma)\).
+The common-potential formula follows by taking the two logarithms:
+\(K_G+K_M=\sum_a\lambda_a(Q_{G,a}+Q_{M,a})+\log(Z_GZ_M)I\).
+\end{proof}
+
+Dependent or noncommuting expectation budgets are allowed; their span determines the tangent.
+A restricted preparation manifold instead requires its actual tangent annihilator.
+The physical trace and constraints are supplied, as in maximum-entropy statistical mechanics \cite{Jaynes1957Information}.
+At fixed charge expectations,
+\(S(\sigma)-S(\rho)=D(\rho\Vert\sigma)\ge0\) proves maximum entropy for the selected exponential reference.
+Dynamical stationarity requires \([H,\sigma]=0\); equilibration is a stronger assertion.
+
+For a literal product-block charge sector
+\[
+\mathcal H_Q=\bigoplus_q\mathcal H_{G,q}\otimes\mathcal H_{M,Q-q},
+\qquad D=\sum_qg_qm_q,\qquad \sigma=P_Q/D,
+\]
+partial traces give
+\[
+B|_q=\log\frac{D^2}{g_qm_q}\,I_q.
+\]
+Thus normalization-only marginal compensation holds exactly when \(g_qm_q\) is constant.
+Additional budgets permit exactly the logarithmic branch weights in their span.
+An entangled gauge-singlet embedding is not automatically this product-block construction.
+
+For a correlated state,
+\[
+B=K_\sigma+\mathcal L_\sigma,\quad
+\mathcal L_\sigma=
+\log\sigma-P(\log\sigma_G\otimes I+I\otimes\log\sigma_M)P.
+\]
+Its expectation is mutual information. Joint Gibbs stationarity does not imply marginal-sum stationarity unless the correlation covector lies in the budget span.
+A small mutual-information value does not bound its tangent residual.
+
+\subsection{Charge, area, counting and regional comparisons}
+\begin{theorem}[Physical charge-selected spectral-area entropy]\label{thm:VIII}
+\status{D/C}
+Suppose the same physical tangent satisfies
+\(dS_G=\lambda\,d\langle Q_G\rangle\),
+where \(Q_G\) was selected independently of area.
+For a fixed area observable \(\widehat A\),
+\[
+d\langle Q_G\rangle=\kappa\,dA\text{ on }\cT
+\quad\Longleftrightarrow\quad
+P(Q_G-\kappa\widehat A)P\in\cC.
+\]
+Then \(dS_G=\eta\,dA\), \(\eta=\lambda\kappa\).
+For nonlinear geometric observables or moving regional comparisons, the same statement holds for their full differential covectors.
+\end{theorem}
+\begin{proof}
+The difference of the two charge/area derivatives is paired with \(Q_G-\kappa\widehat A\).
+Apply the same finite-dimensional annihilator identity and substitute into the assumed potential law.
+For moving data, the hypothesis concerns the complete derivatives, so substitution remains valid.
+\end{proof}
+
+For example, if \(\rho_R(s)=\Phi_s(\rho(s))\) with fixed output trace and support,
+\[
+dS_R=\Tr K_R\,[\Phi_0(\dot\rho)+\dot\Phi_0(\sigma)].
+\]
+Changes of trace, support and physical extension factors require further terms.
+An extended block state has entropy
+\(H(p)+\sum_zp_zS(\rho_z)+\sum_zp_zS(\tau_z)\);
+the last term is absent from the ordinary block-algebra prescription.
+The convention must be selected physically.
+At a diagonal reference two prescriptions can share a first derivative and still disagree on coherent states.
+
+Counts alone do not prove a full tangent entropy law.
+If a sector of dimension \(d_z\) is conditionally uniform, its modular Hamiltonian is
+\(\log d_z-\log p_z\).
+Choosing \(p_z\propto d_z\) makes it scalar even when
+\(\log d_z=\eta A_z+c\).
+Counts, populations and charge potentials are independent data.
+
+A rigorous but narrower asymptotic law exists for actual smooth shells.
+For positive area increments on a finite irreducible physical path graph with nonzero nonnegative endpoint vectors, let
+\(M_{ij}(s)=\sum_{e:i\to j}d_e e^{-sa_e}\) and assume \(\rho(M(0))>1\).
+Its Perron root gives a unique \(\eta>0\) with \(\rho(M(\eta))=1\).
+The nonarithmetic Markov renewal theorem \cite{Alsmeyer2014Quasi} requires exclusion of
+\(a_e\in\gamma_j-\gamma_i+h\mathbb Z\) for any common \(h>0\) and state phases \(\gamma_i\).
+For nonzero nonnegative compactly supported \(\psi\), with both \(\psi\) and \(\psi\log\psi\) (extended by zero at zeros) of class \(C^1\), the actual state
+\(\rho_x=\psi(\widehat A-x)/\Tr\psi(\widehat A-x)\)
+has \(S'(\rho_x)\to\eta\) and \(\bar A'(x)\to1\).
+Indeed renewal gives \(e^{-\eta x}\Tr h(\widehat A-x)\to C_h\); differentiating and integrating \(h'\) by parts gives the corresponding derivative limit.
+This is a theorem about that physical family.
+It is neither an arbitrary-direction modular area identity nor a continuous theorem for arithmetic lattice spectra.
+
+Global compensation also need not transfer regionally.
+For a justified reservoir extension \(\mathcal E_R\sigma_R=\sigma\), the relevant defect is
+\(\mathcal E_R^*K_\sigma-K_{\sigma_R}\).
+It must annihilate the local physical tangent and preserve the independently specified parent budgets.
+In compatible conditional product blocks the defect is the actual exterior entropy in each block; boundary capacities and population changes cannot be discarded.
+
+Finally, an ordinary action saddle does not imply replica entropy stationarity.
+For a physical replica family \(\Gamma_n=-\hbar\log Z_n\),
+\[
+S_{\rm rep}=\hbar^{-1}(\partial_n\Gamma_n|_1-\Gamma_1).
+\]
+At \(d\Gamma_1=0\), entropy stationarity requires the additional mixed derivative
+\(\partial_n d\Gamma_n|_1=0\).
+The scalar weight \(dw\) and operator \(wI_d\) share \(Z_1=dw\) but have entropies zero and \(\log d\).
+Thus even a matching ordinary partition function does not identify the physical replica trace.
+

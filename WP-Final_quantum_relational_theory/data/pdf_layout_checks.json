@@ -1,0 +1,416 @@
+[
+  {
+    "document": "executive_summary.pdf",
+    "pages": 2,
+    "page_details": [
+      {
+        "page": 1,
+        "text_characters": 3281,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\executive_summary\\page-1.png"
+      },
+      {
+        "page": 2,
+        "text_characters": 3690,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\executive_summary\\page-2.png"
+      }
+    ]
+  },
+  {
+    "document": "quantum_relational_theory.pdf",
+    "pages": 19,
+    "page_details": [
+      {
+        "page": 1,
+        "text_characters": 2606,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-01.png"
+      },
+      {
+        "page": 2,
+        "text_characters": 3078,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-02.png"
+      },
+      {
+        "page": 3,
+        "text_characters": 2758,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-03.png"
+      },
+      {
+        "page": 4,
+        "text_characters": 3301,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-04.png"
+      },
+      {
+        "page": 5,
+        "text_characters": 2666,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-05.png"
+      },
+      {
+        "page": 6,
+        "text_characters": 2790,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-06.png"
+      },
+      {
+        "page": 7,
+        "text_characters": 3055,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-07.png"
+      },
+      {
+        "page": 8,
+        "text_characters": 3687,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-08.png"
+      },
+      {
+        "page": 9,
+        "text_characters": 2542,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-09.png"
+      },
+      {
+        "page": 10,
+        "text_characters": 2398,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-10.png"
+      },
+      {
+        "page": 11,
+        "text_characters": 3069,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-11.png"
+      },
+      {
+        "page": 12,
+        "text_characters": 2652,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-12.png"
+      },
+      {
+        "page": 13,
+        "text_characters": 1953,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-13.png"
+      },
+      {
+        "page": 14,
+        "text_characters": 2493,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-14.png"
+      },
+      {
+        "page": 15,
+        "text_characters": 2884,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-15.png"
+      },
+      {
+        "page": 16,
+        "text_characters": 3355,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-16.png"
+      },
+      {
+        "page": 17,
+        "text_characters": 3182,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-17.png"
+      },
+      {
+        "page": 18,
+        "text_characters": 3078,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-18.png"
+      },
+      {
+        "page": 19,
+        "text_characters": 1639,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\quantum_relational_theory\\page-19.png"
+      }
+    ]
+  },
+  {
+    "document": "spectral_geometry.pdf",
+    "pages": 13,
+    "page_details": [
+      {
+        "page": 1,
+        "text_characters": 3132,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-01.png"
+      },
+      {
+        "page": 2,
+        "text_characters": 4425,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-02.png"
+      },
+      {
+        "page": 3,
+        "text_characters": 3499,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-03.png"
+      },
+      {
+        "page": 4,
+        "text_characters": 3707,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-04.png"
+      },
+      {
+        "page": 5,
+        "text_characters": 3090,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-05.png"
+      },
+      {
+        "page": 6,
+        "text_characters": 3921,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-06.png"
+      },
+      {
+        "page": 7,
+        "text_characters": 4125,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-07.png"
+      },
+      {
+        "page": 8,
+        "text_characters": 2835,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-08.png"
+      },
+      {
+        "page": 9,
+        "text_characters": 3775,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-09.png"
+      },
+      {
+        "page": 10,
+        "text_characters": 2530,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-10.png"
+      },
+      {
+        "page": 11,
+        "text_characters": 3269,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-11.png"
+      },
+      {
+        "page": 12,
+        "text_characters": 3479,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-12.png"
+      },
+      {
+        "page": 13,
+        "text_characters": 1908,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\spectral_geometry\\page-13.png"
+      }
+    ]
+  },
+  {
+    "document": "statistical_equilibrium.pdf",
+    "pages": 12,
+    "page_details": [
+      {
+        "page": 1,
+        "text_characters": 3137,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-01.png"
+      },
+      {
+        "page": 2,
+        "text_characters": 3354,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-02.png"
+      },
+      {
+        "page": 3,
+        "text_characters": 2846,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-03.png"
+      },
+      {
+        "page": 4,
+        "text_characters": 2748,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-04.png"
+      },
+      {
+        "page": 5,
+        "text_characters": 2933,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-05.png"
+      },
+      {
+        "page": 6,
+        "text_characters": 3206,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-06.png"
+      },
+      {
+        "page": 7,
+        "text_characters": 3017,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-07.png"
+      },
+      {
+        "page": 8,
+        "text_characters": 3292,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-08.png"
+      },
+      {
+        "page": 9,
+        "text_characters": 3322,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-09.png"
+      },
+      {
+        "page": 10,
+        "text_characters": 3193,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-10.png"
+      },
+      {
+        "page": 11,
+        "text_characters": 3868,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-11.png"
+      },
+      {
+        "page": 12,
+        "text_characters": 2452,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\statistical_equilibrium\\page-12.png"
+      }
+    ]
+  },
+  {
+    "document": "theoretical_architecture.pdf",
+    "pages": 1,
+    "page_details": [
+      {
+        "page": 1,
+        "text_characters": 2290,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\theoretical_architecture\\page-1.png"
+      }
+    ]
+  },
+  {
+    "document": "operational_modular.pdf",
+    "pages": 7,
+    "page_details": [
+      {
+        "page": 1,
+        "text_characters": 2529,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\operational_modular\\page-1.png"
+      },
+      {
+        "page": 2,
+        "text_characters": 2839,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\operational_modular\\page-2.png"
+      },
+      {
+        "page": 3,
+        "text_characters": 3159,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\operational_modular\\page-3.png"
+      },
+      {
+        "page": 4,
+        "text_characters": 3420,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\operational_modular\\page-4.png"
+      },
+      {
+        "page": 5,
+        "text_characters": 3399,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\operational_modular\\page-5.png"
+      },
+      {
+        "page": 6,
+        "text_characters": 3373,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\operational_modular\\page-6.png"
+      },
+      {
+        "page": 7,
+        "text_characters": 3152,
+        "out_of_page_text": [],
+        "unresolved_markers": false,
+        "image": "tmp\\rendered\\operational_modular\\page-7.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,213 @@
+\section{Weighted geometry and gravitational equilibrium}
+\subsection{The universal response problem}
+Let \(U\) be a smooth connected bounded domain in an \(n\)-dimensional Riemannian manifold, \(n\ge2\).
+For \(\gamma=\delta h\), scalar-curvature linearization and its formal adjoint are
+\[
+DR_h[\gamma]=\nabla^i\nabla^j\gamma_{ij}-\Delta\Tr_h\gamma-\Ric:\gamma,
+\qquad DR_h^*w=\Hess w-h\Delta w-w\Ric.
+\]
+
+\begin{theorem}[Weighted spectral geometric response]\label{thm:IX}
+\status{D/C}
+For a fixed smooth \(w\) and constant \(\chi\), the universal identity
+\[
+\delta A-\chi\delta V=-\frac12\int_Uw\,DR_h[\gamma]\,dV
+\]
+holds for all independent smooth metric variations and normal boundary displacements if and only if
+\[
+DR_h^*w=\chi h,\qquad w|_{\partial U}=0,\qquad
+\partial_\nu w=-1,\qquad H=\chi.
+\]
+In a bounded connected Euclidean domain these conditions force
+\[
+U=B_\ell(x_0),\qquad
+w_B=\frac{\ell^2-|x-x_0|^2}{2\ell},\qquad \chi=\frac{n-1}{\ell}.
+\]
+At a flat three-dimensional reference with the calibrated bulk curvature measure,
+\[
+\delta A-\frac2\ell\delta V
+=-2\pi\,\delta\mathcal S_{\spec}[w_B],\qquad
+\mathcal S_{\spec}[w_B]=\frac1{2\pi}\int w_B\,dQ_{\curv}.
+\]
+The last assertion requires the physical differentiable curvature/geometry identification.
+\end{theorem}
+\begin{proof}
+Two integrations by parts give
+\begin{align}
+\int_Uw\,DR_h[\gamma]\,dV
+={}&\int_U\langle DR_h^*w,\gamma\rangle\,dV \notag\\
+&+\int_{\partial U}\big\{
+w[(\operatorname{div}\gamma)(\nu)-\partial_\nu\Tr\gamma]
+-\gamma(\nu,\nabla w)+(\partial_\nu w)\Tr\gamma\big\}\,dA .
+\label{eq:green}
+\end{align}
+For independent normal velocity \(f\),
+\[
+\delta A=\tfrac12\int_{\partial U}\Tr_T\gamma+\int_{\partial U}Hf,
+\qquad
+\delta V=\tfrac12\int_U\Tr\gamma+\int_{\partial U}f.
+\]
+The boundary conditions reduce the boundary integrand in \eqref{eq:green} to \(-\Tr_T\gamma\), proving sufficiency.
+Conversely, compactly supported metric variations force the interior equation.
+Free normal derivatives of the tangential metric trace force \(w=0\); free tangential trace values then force \(\partial_\nu w=-1\).
+Free \(f\) forces \(H=\chi\).
+
+In Euclidean space the trace and tensor equations imply
+\(\Delta w=-n\chi/(n-1)\) and \(\Hess w=-\chi I/(n-1)\).
+The divergence theorem gives \(\chi=(n-1)A/(nV)>0\).
+Integrating the Hessian gives a concave quadratic whose zero set is one sphere.
+Each compact smooth boundary component is open and closed in that sphere, hence is the entire sphere; boundedness and connectedness select its interior.
+The derivative condition fixes the displayed weight and radius.
+
+At the flat reference, \(R=0\), so weight and volume variations in
+\(\mathcal S_{\spec}=(4\pi)^{-1}\int w_BR^{(3)}dV\) vanish.
+Its derivative is \((4\pi)^{-1}\int w_BDR_h[\gamma]dV\), proving the final identity.
+\end{proof}
+
+The adjoint problem belongs to the established critical-metric variational setting \cite{MiaoTam2008}; the full boundary-variation proof above fixes the convention used here.
+Flatness is essential to the rigidity conclusion.
+For \(n\ge3\), take
+\[
+U=[0,\pi/k]\times S^{n-1}(r_0),\qquad
+k^2=(n-2)/r_0^2,\quad w=\sin(kt)/k,\quad\chi=0.
+\]
+The product metric has \(DR^*w=0\), two totally geodesic boundary components, and outward derivative \(-1\) at both ends.
+It satisfies the universal response while not being a ball.
+For \(n=1\), \(DR^*\) is identically zero and the flat proof degenerates.
+
+At nonzero reference curvature, \(\delta\int wR\,dV\) contains volume and weight terms.
+A constant-curvature subtraction \(\int w(R-R_0)dV\) removes them at that reference, but still requires the appropriate adjoint lapse and boundary data.
+The flat formula is not transferred without these changes.
+
+The weight also has a signed layer-cake representation:
+\[
+\int_{B_\ell}w_B\,dQ_{\curv}
+=\frac1\ell\int_0^\ell s\,Q_{\curv}(B_s)\,ds.
+\]
+It follows from \(w_B(r)=\ell^{-1}\int_r^\ell s\,ds\) and Fubini on the two Jordan parts of a finite-total-variation measure.
+An algebraic nest by itself provides no calibrated radius; monotone relabelings preserve inclusion and change this weight.
+
+\subsection{The central common-model theorem}
+\begin{theorem}[Spectral--modular gravitational equilibrium]\label{thm:X}
+\status{D implication; C physical application}
+Let \(X\) be one physical tangent at one reference state and region.
+Assume on \(X\):
+\begin{enumerate}
+\item the common calibrated geometry and comparisons obey Theorem IX;
+\item \(\delta V=0\);
+\item the actual geometric entropy satisfies \(\delta S_G=\eta\,\delta A\), with fixed \(\eta\);
+\item the matter entropy obeys \(\delta S_M=\delta\langle K_B\rangle\), with the reference dimensionless modular Hamiltonian.
+\end{enumerate}
+Then generalized entropy stationarity is equivalent to
+\[
+\boxed{\delta\langle K_B\rangle
+=2\pi\eta\,\delta\mathcal S_{\spec}[w_B].}
+\label{eq:central}
+\]
+\end{theorem}
+\begin{proof}
+Stationarity gives
+\(\delta\langle K_B\rangle=-\eta\delta A\).
+Fixed-volume Theorem IX gives
+\(\delta A=-2\pi\delta\mathcal S_{\spec}\).
+Combining proves the equation; reversing these substitutions proves the converse.
+\end{proof}
+
+Theorem VIII can supply premise 3 through an independently selected physical charge.
+The equation does not select that charge, state or tangent.
+For type III algebras, absolute entropy and a reduced density matrix need not exist; premise 4 must be a justified relative-entropy or regulated differentiability statement.
+The matrix proof cannot be silently applied there.
+
+The exact defect accounting is useful.
+On one common tangent put \(\eta=\lambda\kappa\), \(K'=\delta\langle K_B\rangle\), \(S'=\delta\mathcal S_{\spec}\), and
+\begin{align*}
+e_{\rm stat}&=\delta S_G+\delta S_M,&
+e_{\rm pot}&=\delta S_G-\lambda\delta Q_G,\\
+e_Q&=\delta Q_G-\kappa\delta A,&
+e_{\rm mod}&=\delta S_M-K',\\
+e_{\rm curv}&=\delta A-\frac2\ell\delta V+2\pi S'.
+\end{align*}
+Direct expansion yields
+\[
+e_{\rm stat}-e_{\rm pot}-\lambda e_Q-e_{\rm mod}-\eta e_{\rm curv}
+=K'-2\pi\eta S'+\frac{2\eta}{\ell}\delta V.
+\]
+At fixed volume the central residual is bounded in a declared dual norm by the sum of these five norms, weighted by \(1,1,|\lambda|,1,|\eta|\).
+Defects from different models cannot be added without defining and controlling their comparison maps.
+
+\subsection{The conditional Einstein implication}
+The ball modular Hamiltonian of a conformal vacuum in a supplied relativistic QFT is local
+\cite[Section 2.1]{CasiniHuertaMyers2011}.
+We retain its physical hypotheses and restore \(\hbar\).
+Jacobson's entanglement-equilibrium mechanism is the established gravitational input \cite{Jacobson2016}; causal-diamond thermodynamics gives related supplied-geometric first laws \cite{JacobsonVisser2019}.
+
+\begin{theorem}[Conditional Einstein implication]\label{thm:XI}
+\status{D implication; C physical application}
+Assume Theorem X for all sufficiently small balls centered at each point and for an open set of unit timelike normals in one smooth four-dimensional spacetime.
+Use one common perturbation \(\delta g,\delta\langle T_{ab}\rangle\).
+Assume:
+\begin{align}
+\delta\langle K_B\rangle
+&=\frac{2\pi}{\hbar}\int_{B_\ell}w_B\,\delta\langle T_{ab}\rangle u^au^b\,dV+o(\ell^4),\\
+\eta&=\frac1{4\hbar G},\qquad G>0,\\
+\delta R^{(3)}&=2\,\delta G_{ab}u^au^b
+\end{align}
+with controlled reference, normal and extrinsic-curvature terms.
+Assume the combined geometric/statistical/modular errors are \(o(\ell^4)\), the continuum limit exists with cutoff/\(\ell\to0\), and the tensor perturbations are continuous.
+Then
+\[
+\delta G_{ab}=8\pi G\,\delta\langle T_{ab}\rangle .
+\]
+\end{theorem}
+\begin{proof}
+Insert the local modular formula and
+\(\delta\mathcal S_{\spec}=(4\pi)^{-1}\int w_B\delta R^{(3)}dV\)
+into \eqref{eq:central}. The coefficient is
+\(4\pi/(\hbar\eta)=16\pi G\).
+The Gauss relation then gives
+\[
+\int_{B_\ell}w_B\,[\delta G_{uu}-8\pi G\,\delta\langle T_{uu}\rangle]\,dV=o(\ell^4).
+\]
+The positive kernel has
+\[
+M_\ell=\int_{B_\ell}w_B\,d^3x=\frac{4\pi\ell^4}{15},\qquad
+M_\ell^{-1}\int_{B_\ell}w_Bx_ix_j\,d^3x=\frac{\ell^2}{7}\delta_{ij}.
+\]
+Divide by \(M_\ell\) and shrink the ball.
+Positivity and continuity make this a normalized approximate identity, so \(E_{ab}u^au^b=0\), with \(E_{ab}=\delta G_{ab}-8\pi G\delta T_{ab}\).
+Homogeneity extends the equality from an open set of unit timelike vectors to an open cone.
+The quadratic polynomial \(E_{ab}v^av^b\) then vanishes identically, proving every tensor component zero.
+\end{proof}
+
+For a \(C^4\) scalar, the same moments give the local average
+\(F(0)+\ell^2\Delta F(0)/14+O(\ell^4)\).
+A fixed-radius kernel can have Fourier blind spots, and one normal gives only one contraction.
+Different perturbations chosen for different normals cannot be polarized into one tensor equation.
+
+The exact Gauss identity is
+\(R^{(3)}+K^2-K_{ij}K^{ij}=2G_{ab}u^au^b\).
+At a flat time-symmetric reference the quadratic extrinsic terms have zero first derivative.
+A nonzero background stress produces additional normal-variation terms
+\(2T^{(0)}_{ab}u^a\delta u^b\).
+Nonconformal modular remainders, boundary/reference terms and cutoff errors must be included in the stated \(o(\ell^4)\) control.
+The cosmological integration freedom belongs to a trace-free or reference-subtracted formulation supplemented by conservation; it is not added to the already complete flat-reference tensor equation.
+This is first-order response, not nonlinear dynamics.
+
+\subsection{Normalization is a physical comparison}
+An induced-action calculation is a useful consistency test only when the covariant operator, regulator and physical replica prescription are supplied together.
+For a scalar curvature coupling \(\xi_R\), the audited proper-time convention is
+\[
+J_\epsilon=\int_\epsilon^\infty s^{-2}e^{-m^2s}\,ds,\qquad
+G_{\rm ind}^{-1}=\frac{\hbar(1-6\xi_R)}{12\pi}J_\epsilon,\qquad
+\eta_{\rm ind}=\frac{1-6\xi_R}{48\pi}J_\epsilon.
+\]
+The Euclidean action coefficient is
+\(c_R=-1/(16\pi G_{\rm ind})=-\hbar(1-6\xi_R)J_\epsilon/(192\pi^2)\).
+These use the standard heat-kernel setting \cite{Vassilevich2003}.
+Ordinary minimal scalar entanglement contributes \(J_\epsilon/(48\pi)\); the nonminimal contact term is \(-\xi_RJ_\epsilon/(8\pi)\).
+At \(\xi_R=1/6\) the generalized sum vanishes while the ordinary term does not.
+Thus
+\(G_{\rm action}\), \(G_{\rm entropy}\), \(G_{\rm equilibrium}\) and \(G_{\rm response}\)
+remain different physical definitions until a common model proves their equality.
+No coefficient from a separate boundary counting model is substituted for them.
+

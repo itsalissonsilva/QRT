@@ -1,0 +1,128 @@
+{
+  "scope": "Exact symbolic verification of already stated conditional identities; no microscopic gravity simulation.",
+  "sympy_version": "1.14.0",
+  "checks": [
+    {
+      "name": "three-dimensional lapse mass",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "normalized Cartesian second moment",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "second Taylor coefficient",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "boundary Dirichlet",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "outward normal derivative",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "five residual identity without volume suppression",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "fixed volume composition",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "Einstein coupling",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "Gauss and weighted Einstein sign",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "constant curvature area response",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 00",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 01",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 02",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 10",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 11",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 12",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 20",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 21",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "flat adjoint component 22",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "covariant induced Einstein action coefficient",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "common contact entropy normalization",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "ordinary plus nonminimal contact",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "replica cone derivative sign",
+      "passed": true,
+      "exact_residual": "0"
+    },
+    {
+      "name": "conformal generalized leading coefficient",
+      "passed": true,
+      "exact_residual": "0"
+    }
+  ],
+  "passed": true,
+  "distinct_checks": 24
+}

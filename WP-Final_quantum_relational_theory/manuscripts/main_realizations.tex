@@ -1,0 +1,172 @@
+\section{Realizations, obstructions and the common-model boundary}
+\subsection{A connected finite boundary realization}
+\status{R/D/N}
+A concrete boundary apparatus illustrates the strongest presently combined finite result.
+Its geometry Hilbert space has the vacuum and binary flavor strings of lengths \(1\le N\le5\) with no adjacent \(11\).
+The multiplicities are
+\[
+(g_0,g_1,g_2,g_3,g_4,g_5)=(1,2,3,5,8,13),\qquad \dim\mathcal H_G=32.
+\]
+The strings are ordered physical prefix records, and the two flavors are readable internal states.
+The arm service uses initially unentangled probe ancillas, free operations at each individual bus or hub and classical communication; every probe transfer is charged.
+Matter and assembly fields are not free probe channels.
+Each occupied slot is one triangular shared-resource bus; neighboring triangles share an actual edge.
+The identical faces have side length \(2\), and their genuine equal-weight singleton-cut upper functional has pair exponent \(2/3\).
+Calibration \(c=3\) gives the physical side lengths.
+Normalized edge restriction is bipartite rank with scale \(2\).
+The reconstructed face area is \(a=\sqrt3\), so the independently measured assembly number gives the recorded area observable
+\(\widehat A=aN_G\).
+This is the expectation of an actual branch record, not the nonlinear area of a pooled unrecorded mixture.
+
+Take five matter qubits,
+\(N_M=\sum_i b_i^\dagger b_i\), with ordinary physical tensor-product trace.
+Let \(T_{i,c}\) append the allowed flavor \(c\) at slot \(i\), and \(T_i=\sum_cT_{i,c}\), so
+\([N_G,T_i]=T_i\).
+A Hamiltonian can include charge exchange and matter hopping:
+\[
+H=Q+0.23\sum_i(T_i\otimes b_i+T_i^*\otimes b_i^\dagger)
++0.17\sum_{i=1}^4(b_i^\dagger b_{i+1}+b_{i+1}^\dagger b_i),
+\qquad Q=N_G+N_M .
+\]
+Every term preserves \(Q\).
+The independently selected common-potential state
+\[
+\sigma=Z^{-1}e^{-Q}
+\]
+is faithful on the \(32\times32=1024\)-dimensional physical space and commutes with \(H\).
+Its marginal modular Hamiltonians are \(N_G+\log Z_G\) and \(N_M+\log Z_M\).
+Theorem VII gives global compensation on the entire fixed-\(Q,H\) tangent, and Theorem VIII gives
+\(\eta_{\rm charge}=1/\sqrt3\).
+This is Gibbs equilibrium for the bare charge Hamiltonian and a stationary generalized ensemble for \(H\); it is not the true interacting Gibbs state \(e^{-H}/Z_H\).
+
+Regional completion is explicit rather than assumed.
+For regions of slots \(1,2,3,4\) and \(2,3,4,5\), put \(z=e^{-1}\).
+The geometric completion weights at their respective boundary slots are
+\[
+\begin{array}{c|ccc}
+&\text{vacant}&0&1\\ \hline
+R_1\text{ at slot }4&1&1+2z&1+z\\
+R_2\text{ at slot }2&1+2z&2z&z
+\end{array}
+\]
+and their geometric modular Hamiltonians have form
+\(K_{G,R}=N_{G,R}-\log W_R+\mathrm{const}\).
+Matter regional modular Hamiltonians are \(N_{M,R}+\mathrm{const}\).
+
+Before testing residuals, specify the common preparation budgets:
+normalization, \(Q,H\), both regional total charges, and the endpoint occupation/flavor projectors at slots \(1,2,4,5\).
+Their real span has rank \(13\), leaving tangent dimension \(1024^2-13=1{,}048{,}563\).
+The endpoint budgets annihilate every displayed \(\log W_R\) correction; regional charge budgets then prove compensation simultaneously in both regions on the whole common tangent.
+Two independent positive parent-state paths also give nonzero area response; their macroscopic area response has rank one.
+These preparation constraints are not claimed invariant under the interaction.
+
+The actual regional geometric algebras are
+\(M_{11}\oplus M_5\oplus M_3\) and
+\(\mathbb C\oplus M_{11}\oplus M_7\), determined by exterior compatibility sets.
+Literal slot-extension entropy and physical block-algebra entropy have the same first derivative at the diagonal reference, but different finite coherent-state entropies.
+The common tangent proof states which derivative is used and does not identify the prescriptions globally.
+
+The independent Final reproduction reconstructs the finite physical support and checks capacity and exact rank certificates together with numerical tangent and positivity identities.
+It does not replace the preceding analytic modular-gradient argument.
+With only the broader charge budgets, the nonconstant completion terms yield fixed-area entropy witnesses.
+A one-particle matter-capacity control also retains global compensation while failing regional compensation.
+At the true interacting Gibbs state, the retained full computation finds a nonzero marginal-sum quotient residual; joint thermodynamic equilibrium is insufficient.
+
+\subsection{What this model does not supply}
+The geometry is a connected two-dimensional strip with boundary, not an enclosing three-dimensional ball.
+There is no physical bulk volume, Lorentzian vacuum modular generator or independently determined Newton response.
+Every nonempty branch is connected; the empty branch remains in the ensemble.
+Discarding it after the entropy calculation would change the physical measure.
+
+Local resource geometry does not extend to the apparatus's global service metric.
+In the two-face network, all vertex-pair costs are \(2\) except one distant pair with cost \(4\).
+In the appropriate cyclic order the genuine four-point test would demand
+\(4^2+2^2\le4\cdot2^2\), or \(20\le16\).
+Routing and nested-cut lower bounds establish those operational costs.
+The intrinsic rhombus instead has long diagonal \(2\sqrt3\); it is a different global metric.
+This apparatus therefore supports the local-atlas formulation and refutes universal global spectral gluing.
+
+Its uncapped counts satisfy \(g_N\sim c\varphi^N\), with
+\(\varphi=(1+\sqrt5)/2\).
+The counting coefficient
+\[
+\eta_{\rm count}=\frac{\log\varphi}{\sqrt3}
+\]
+differs from \(\eta_{\rm charge}=1/\sqrt3\).
+For the formal uncapped family with \(z=e^{-\lambda}\), the positive trace has
+\(Z_G=(1+z)/(1-z-z^2)\), requiring
+\(\lambda>\log\varphi\).
+At primitive criticality the trace diverges.
+Approaching the critical value matches the coefficients asymptotically but produces diverging susceptibility, so no uniform full-response conclusion follows.
+Polynomially suppressed counts have different critical convergence thresholds; primitive divergence is not a theorem for every counting model.
+
+\subsection{Other realized branches and exact exclusions}
+The specified free fermion continuum benchmark realizes qualified operational and modular localization under its supplied conformal reference, physical access and scaling comparisons.
+Its corrected neutral-generation mechanism is established in that phase.
+It does not supply a three-dimensional gravitational resource geometry.
+Finite coherent relative-modular probes can reconstruct labelled operators with faithful states, actual controls and success probabilities; scalar Renyi/Petz moments alone need not do so.
+These successes cannot be combined with the boundary strip by identifying similarly named variables.
+
+A variable-service genuine spectral hub supplies a sharp entropy--area obstruction.
+On two independently admissible fixed-perimeter (sum-of-arm-cost), charge-compensated directions, its exact rational certificates bound
+\(dS_G/dA\) in disjoint intervals \((14.74,14.76)\) and \((17.18,17.20)\).
+Thus no scalar entropy--area coefficient works on that common domain.
+This excludes a universal inference from genuine geometry plus compensation, not the charge-selected theorem with its additional hypothesis.
+
+The exact ordinary-action/replica counterexample is also finite.
+At \(\beta=\hbar=1\), take
+\[
+H(q)=q^2I+(m+q)\sigma_z,\qquad
+m=\tfrac12\log3-\tfrac14,\qquad
+\Gamma_n(q)=nq^2-\log[2\cosh(n(m+q))].
+\]
+At \(q_*=1/4\),
+\(\Gamma_1'=0\), \(\Gamma_1''=5/4>0\), while
+\(S'(q_*)=-3\log3/8\ne0\).
+Since \(\Gamma_1''\ge1\), this is the unique stable global action minimum.
+The failure comes from the independent mixed replica derivative.
+
+\section{Minimal theory, strong conjecture and scientific closure}
+Minimal QRT is the explicit working datum, the physical postulates, Theorems I--XI with their actual hypotheses, the specified partial realizations and the exact obstructions.
+It is already a coherent conditional framework.
+Strong QRT is the unresolved physical existence and selection claim that one microscopic family realizes all the required compatibility conditions and a gravitational continuum phase.
+
+Six questions remain:
+\begin{enumerate}
+\item a physical three-dimensional continuum spectral atlas with compatible region maps and volume;
+\item dynamical selection of the standard modular configurations and accessible localization;
+\item independently realized common spectral--modular covariance and physical scale;
+\item stable regional charge--area thermodynamics on a physically justified full tangent;
+\item convergence of weighted curvature \emph{and its first variations} with controlled two-scale errors;
+\item one equilibrium phase matching the action, entropy, equilibrium and response definitions of \(G\).
+\end{enumerate}
+These are existential, model-sensitive hypotheses.
+Already refuted universal variants are not retained as conjectures.
+The priority is common-model compatibility before continuum differentiation, and continuum differentiation before interpreting a Newton coefficient.
+No nonlinear or nonequilibrium extension is claimed.
+
+The associated mathematical companions give the full spectral and statistical derivations and the operational/modular technical details.
+The supplementary audit distinguishes newly reproduced calculations from retained historical evidence and records every restricted imported-theorem use.
+The current independent selection comprises 48 spectral, 112 statistical and 24 gravitational-normalization checks, all passing.
+Exact proofs, numerical evidence and physical premises remain separately labelled.
+
+The scientifically responsible publication claim is a framework connecting genuine local resource geometry, conditional modular localization and physical entropy compensation to a precise weighted gravitational equilibrium theorem.
+Its strongest continuum conclusion is conditional linearized Einstein response.
+A complete microscopic theory of quantum gravity has not been established.
+
+\appendix
+\section{Verification and reproducibility scope}
+The final consolidation preserved an immutable hash baseline of 968 prior artifacts.
+Its independent scripts execute only within the final directory.
+The spectral selection tests normal-cone/link constants, regional normalization, the global service obstruction and weighted-response formulas.
+The statistical selection reconstructs the finite physical support and reproduces actual completion weights, exact budget ranks, common tangents, positive paths and two entropy/replica obstructions.
+The gravitational selection checks kernel moments, all flat adjoint components, the five-residual identity and action/entropy/coupling signs symbolically.
+
+The scripts are \texttt{reproduce\_spectral\_geometry.py},
+\texttt{reproduce\_statistical.py} and
+\texttt{reproduce\_gravity\_normalization.py}.
+Their JSON outputs name the checks; source/fixture hashes and build records specify the implementations.
+Historical model runs are indexed separately and are not represented as rerun.
+The editable source, consolidated bibliography, build script and rendered-page audit accompany this manuscript.
+The mathematical presentation is prepared for review; the six strong physical conjectures remain open.
+

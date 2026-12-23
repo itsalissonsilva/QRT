@@ -1,0 +1,3893 @@
+{
+  "captured_utc": "2026-11-28T19:44:57.087381+00:00",
+  "workspace": "C:\\Users\\Lenovo\\Downloads\\qc-oai",
+  "excluded_directory_names": [
+    ".agents",
+    ".aws",
+    ".codex",
+    ".git",
+    ".pytest_cache",
+    ".venv",
+    "WP-Final_quantum_relational_theory",
+    "__pycache__",
+    "node_modules",
+    "venv"
+  ],
+  "files": {
+    "emergent_spacetime_research_proposal.md": {
+      "size_bytes": 31671,
+      "sha256": "4084b16241704c683ed1f7ea462ad22852c765fc1c36c675207e04bba6d22143"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/README.md": {
+      "size_bytes": 6653,
+      "sha256": "d6bdfc53dd4841e3a671088f3473a9347e9230bb106d01309717d2d79c414dc0"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WP17_integration_report.md": {
+      "size_bytes": 1485,
+      "sha256": "9f69dd36c21a562ff898802c08f0fafa54cca11df79e7e2af1541131d116163d"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2A_algebra_first_foundations.md": {
+      "size_bytes": 7571,
+      "sha256": "8096110be901e6c513216e9d3bbe9088f96484f251b307c07d9be5a8390c99ba"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2B_modular_symmetry_group_reconstruction.md": {
+      "size_bytes": 11989,
+      "sha256": "42f0b8ff235764afea01a5bbf01fa88f50ad05d00105790eac825c13d48ae9db"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2C_genuine_resource_modular_compatibility.md": {
+      "size_bytes": 7088,
+      "sha256": "85e874dc835dae72880c0c76a643456c335c0b2ab7385ab1c502f2ceba3e3a54"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2D_translation_cones_and_lorentzian_symmetry.md": {
+      "size_bytes": 13529,
+      "sha256": "9b77560367629e4ce3271a304dc09023ec9e7c69b003a5db2a9e902e57cdfb34"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2E_spacetime_and_homogeneous_space_reconstruction.md": {
+      "size_bytes": 11388,
+      "sha256": "d91e2b33fdac9e2267905b73b3c7f5eb22b3742fe72d1d2bacecea9143721edc"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2F_compatible_spectral_atlases.md": {
+      "size_bytes": 5388,
+      "sha256": "7940f1d1bc0acdad42c3d0d6e5830ec8fd5d53c67ac1a65def22dc6b60799587"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2G_physical_selection_of_modular_configurations.md": {
+      "size_bytes": 8975,
+      "sha256": "dcfbeacb664262c2df3a78d37e0cc2a21a0da3bb1231bfe8fb2ccd0ebb43cce0"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2H_general_physical_causal_diamonds.md": {
+      "size_bytes": 8217,
+      "sha256": "698c8f7baa8787a719e606bbbaa484b45a81f6c5e637ab850e6bfc39841aedc7"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2I_substrate_independent_realizations.md": {
+      "size_bytes": 5036,
+      "sha256": "d3447341ee420aae661d4deea99465012e64c6a693b288e735400ca3a53f3e02"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2J_interface_with_WP17.md": {
+      "size_bytes": 3691,
+      "sha256": "f7a4830ee0ee32b63061fe0665c4cde979017d6f40da853988193faaea581729"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2_REQUEST.md": {
+      "size_bytes": 67561,
+      "sha256": "3fbc0c743f8322e6231a2c160d24ce6b871edf34ad98b7f484728461f864514d"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2_WPM_technical_audit.md": {
+      "size_bytes": 25875,
+      "sha256": "f8959229e7f87abe9545e149a5edf058e66fd9375cf861e457a5e6e09bba30c4"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2_final_integrity_audit.md": {
+      "size_bytes": 3214,
+      "sha256": "fe6a113cc354284fc729327b55cd18160ce90dc10b0d372ce0dbd4672aa34601"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2_final_synthesis.md": {
+      "size_bytes": 19465,
+      "sha256": "7c59b8abb6686ccfa3eee31a17d758ebc177152d28a9d0682a98389e9747ec8c"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2_prior_package_preservation_manifest.md": {
+      "size_bytes": 2011,
+      "sha256": "e67ea8400941f6bb7a3e9a61efcbf9520c37c9fa9446d25c157cdc6ef472e882"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2_proofs.md": {
+      "size_bytes": 1558,
+      "sha256": "47e33cbe011150301fabae3afa7b355ebe9fdd3606a691232e5d7645f431fa73"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/WPM2_research_log.md": {
+      "size_bytes": 9832,
+      "sha256": "8ff2bffb62645feb1f371f0d7545374159860f734cce84aabe7d6ddebfa3ca21"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/code/audit_integrity.py": {
+      "size_bytes": 12688,
+      "sha256": "392a054174377fee53a0f197e5fb203dea72eab6adab09125572cd664197066f"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/code/run_checks.py": {
+      "size_bytes": 7383,
+      "sha256": "9df36f17d7b7753dcde7e64c439ed3fe96b8bc0840aac55b4dffb6ad49db9f0b"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/data/artifact_manifest.json": {
+      "size_bytes": 8924,
+      "sha256": "7a030a26e51b578d6bd1532ef1f4efa0db2e38943ea250ba9246eb5932ef6824"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/data/check_results.json": {
+      "size_bytes": 6871,
+      "sha256": "df13cd874e268bd660f6408e2237d4bb7a2fd3a041b4854f93e7e2d7d8a378d4"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/data/final_integrity.json": {
+      "size_bytes": 10709,
+      "sha256": "968c25faff8bf223f27a140304a1876c418253bff84d8f7ed78d1d7f02fd1e41"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/data/prior_package_manifest.json": {
+      "size_bytes": 180347,
+      "sha256": "363e7d681e02c6a31554326fc32ae407c4001527a35754c073d228fc08b3c915"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/audit_reading_log.md": {
+      "size_bytes": 9781,
+      "sha256": "3af4b591b94dae223268b0270106b892d67daef920bcef739efa04a70fcfe91f"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/audit_source_checks.md": {
+      "size_bytes": 11754,
+      "sha256": "6e8c6bfa08f8fc99e5e748e1529700fc46630fe9461b83e83e2a7d2583ee0a78"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/baseline_completion_log.md": {
+      "size_bytes": 16777,
+      "sha256": "81ff6bbc50a72ef6af6799401717560350026bb6b052e5cf1e06eb5addec207b"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/cone_reading_log.md": {
+      "size_bytes": 3096,
+      "sha256": "84296bd187f218cf15f7aa3a6c21497efe26d1c0562befab2e258107ec34218b"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/cone_sources.md": {
+      "size_bytes": 5892,
+      "sha256": "6d32091596c22de6e25a5f02421d0d2afe0c6357f24b0f07c145c675cf402055"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/genuine_resource_symmetry_ledger.md": {
+      "size_bytes": 3075,
+      "sha256": "af266b3140451e24108b00839891fa758763f101a7d5d93572d6d7be9cbc9b95"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/geometry_input_dependency_ledger.md": {
+      "size_bytes": 3541,
+      "sha256": "fae386d5ea530b4f0b870a401e6fbdf5e54a82e5f4b3622d7da195154ce3d512"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/modular_configuration_ledger.md": {
+      "size_bytes": 5615,
+      "sha256": "37117d479ca81b8b41d492214d2e6a677328b533a6e83f43dff9780a0ce4a1b9"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/modular_reading_log.md": {
+      "size_bytes": 4977,
+      "sha256": "13bf0aa3e38a50ab8c6ca6b2bf821db5f898eb62ae8226b33e9f1fa4b31925d5"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/modular_sources.md": {
+      "size_bytes": 10572,
+      "sha256": "559fc1f52b972f1e9192143ea9e890039200d3bce151b95ee1f05ce19cccd428"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/negative_control_ledger.md": {
+      "size_bytes": 7857,
+      "sha256": "f1e8805b92d6198a37e85e5e737442baa99a3d448cb7ca7209665f152957cd9b"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/physical_assumption_and_emergence_ledger.md": {
+      "size_bytes": 3470,
+      "sha256": "512e7cebbaef92eeac4c0b8095eeea74c3900ab49a7ec2fdaad51495aca8bb49"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/primary_source_verification_ledger.md": {
+      "size_bytes": 5851,
+      "sha256": "7cc0b4d0a3b8e8d2102db795153fa92116e9d22fe725d88a4cf3b100d05c57a2"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/resource_reading_log.md": {
+      "size_bytes": 2468,
+      "sha256": "2a4ac6e5442bf6306f0f6fb115b22eb1e9e09d6f08676f9a5451a6211b500efc"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/spectral_atlas_consistency_ledger.md": {
+      "size_bytes": 2386,
+      "sha256": "ead68e0785a943477a321d431bcd8a998a42debc28434507001eab3b65159327"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/theorem_dependency_graph.md": {
+      "size_bytes": 3077,
+      "sha256": "3ad5e9b339ac36709d39cbaa49c229325b63e7f6157803083023b6e762d40b41"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/ledgers/translation_cone_classification.md": {
+      "size_bytes": 6793,
+      "sha256": "8dbb60a6e41665c9e0935c8ea22eb079466590da115e0bcf6e28220142e9360b"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/paper/Asymptotic_Resource_Constraints_on_Modular_Symmetry.md": {
+      "size_bytes": 13845,
+      "sha256": "50e4c98313fd5db51ee86f35583731396612a6d623011e151ee7cafaba943b84"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/proofs/atlas_proofs.md": {
+      "size_bytes": 10118,
+      "sha256": "60e579539957f22157fc231f0bca7c7f68b28bcdda4d897c3979503882408b15"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/proofs/audit_proofs.md": {
+      "size_bytes": 28346,
+      "sha256": "766a3773d30a1fc2336ee21fdf29481e6ec0c9e8ef9f4701aeed74e716a49bd1"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/proofs/cone_and_space_proofs.md": {
+      "size_bytes": 19523,
+      "sha256": "8c537e97c3505f54110cbced69c824d3e7fa2e872105860f699c4b0462a42a7f"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/proofs/modular_proofs.md": {
+      "size_bytes": 18810,
+      "sha256": "69d3b0fe0ce75e779e476d4ed54c6e984bef22bfc3415bd9f4775b1faa8f66f6"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/proofs/resource_proofs.md": {
+      "size_bytes": 12978,
+      "sha256": "fa42d9ff60dabcf411bd7cfe284d5179522ebd711d04f6b2e07813077667c4ad"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/sources/wiesbrock_192.ps": {
+      "size_bytes": 166016,
+      "sha256": "c33d35f8dbdf77fd0dae9172fe0f11249feb6a6ec5823221ded7624133ca9a6f"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/sources/wiesbrock_192_rawtext.txt": {
+      "size_bytes": 16972,
+      "sha256": "4b8b89d57cf65ca56e376f891eb85110003b30f4c255b20bfec4e66a4c205bae"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/sources/wiesbrock_193.ps": {
+      "size_bytes": 247051,
+      "sha256": "fbec9ebc76c7969480409eb68fb6785e7c69980c6755b77689df22d42ca5bba4"
+    },
+    "WP-M2_algebraic_emergence_and_spectral_modular_symmetry/sources/wiesbrock_193_rawtext.txt": {
+      "size_bytes": 41085,
+      "sha256": "b7d89ff711402b52be2d4350f64f04e4787d180e05799d66ef144a52866e8959"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/README.md": {
+      "size_bytes": 4718,
+      "sha256": "3134ebe1f5bf00b54571eed320ec31fc39455da53665c3dbf7d573b9451a04b1"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_A_abstract_quantum_relational_structures.md": {
+      "size_bytes": 8330,
+      "sha256": "0a75610f3d9edc74ddca23c073cf7482e95f982377b5ef26c6895788dff38d6a"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_B_general_operational_causality.md": {
+      "size_bytes": 9848,
+      "sha256": "01974cd34770836d8aa1eadcd95fd2fdb977b00ee4c255a464ed3019ba80c3ff"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_C_model_independent_localization.md": {
+      "size_bytes": 7533,
+      "sha256": "59a70777bcd0093796744624921f8bfaa2678bfe9739ef3c766f1029e73ba5d2"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_D_general_modular_reconstruction.md": {
+      "size_bytes": 20165,
+      "sha256": "d4ae5bed200ca03c6ba40a671eb30b2f733eb088d6ee8f996abc53b6aec938c0"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_E_operational_modular_equivalence.md": {
+      "size_bytes": 11816,
+      "sha256": "d790c9b4d42b753e4604dec95ac097e79a2e35d9357601514397c99340bb780d"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_F_spectral_modular_metric_compatibility.md": {
+      "size_bytes": 9376,
+      "sha256": "d842d828fd09aa0d53341b797a06d7b10f86f5788ec5ff740eed059c4aaf47db"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_G_general_causal_diamond_emergence.md": {
+      "size_bytes": 8136,
+      "sha256": "29419103f98178c13027ff2e613b7a478211b0114415c8f1eb9065664e70d7e2"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_H_universality_and_realizations.md": {
+      "size_bytes": 6483,
+      "sha256": "1e54e6764e2b954ab8f34c5117b8a67be1a7549f741b85d685cff7ec8d4914a7"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_I_interface_with_gravitational_equilibrium.md": {
+      "size_bytes": 4650,
+      "sha256": "7a465937921a10fe3de7271aaa1362b111115c54810b93bde0f3e9c7b5980577"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_REQUEST.md": {
+      "size_bytes": 44780,
+      "sha256": "6d760243c902dec7d4705bc62941045b8602d0aff097a983574de41530040bd7"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_final_synthesis.md": {
+      "size_bytes": 20034,
+      "sha256": "f57c828890d10df4074efe9ecae8899c4d0e561ef177af6b33b034cab6660dcb"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/WPM_proofs.md": {
+      "size_bytes": 54342,
+      "sha256": "e3a8f7c2583b61628d10428f65841a94c5bfb7b9568cba8a3c45a4be0f26fff3"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/code/wpm_checks.py": {
+      "size_bytes": 13748,
+      "sha256": "897e6811505ee9b64f112f39df7b689fcc60eaf89ba5d6dd5577b2cc7a77b90b"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/data/wpm_checks.json": {
+      "size_bytes": 2426,
+      "sha256": "5a422eba7856e91e6c59d23ea5a99326ca6ae31b4e4789ea848aeb5f5ac309a7"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/ledgers/WP15_interface_summary.md": {
+      "size_bytes": 2311,
+      "sha256": "a5ddfea12f4b9985f3827937feb533ec1d9dcaacc4996e76a48968edd4bbd1e8"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/ledgers/general_vs_model_specific.md": {
+      "size_bytes": 3419,
+      "sha256": "f0fa4df4364b79e6d2b6f91896a0bf0074022e4140b0762776605695d6baa6cf"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/ledgers/literature_verification_ledger.md": {
+      "size_bytes": 16567,
+      "sha256": "4d5eecdad0ed12101422bf0277105db6a9321fca03c413c984a82cc0eb930fc8"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/ledgers/minimal_assumption_ledger.md": {
+      "size_bytes": 5753,
+      "sha256": "1f826f2ad122685b4cda3bdbdaca52fd3257469d52b34dcdfcdd0502ed71ecd1"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/ledgers/negative_control_ledger.md": {
+      "size_bytes": 7050,
+      "sha256": "b885faf8b4b49eb64c38ea0865c3534b4780a994317771b349c3814ac7d71844"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/ledgers/theorem_dependency_graph.md": {
+      "size_bytes": 3871,
+      "sha256": "b44167ddd24f3fa114dde203334442383b721e88929d2c7516cdfae1b5815e38"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/logs/research_log.md": {
+      "size_bytes": 2935,
+      "sha256": "2e9a0a27c7eff3d25edfe728295cd4c67fafa337100a9d2ca246e804630ae5f1"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/paper/WPM_relativistic_localization.pdf": {
+      "size_bytes": 88489,
+      "sha256": "210bf492e4c796a25b8ada5e91281dcb5067997b05a9c6b6265e4ba8daa2127c"
+    },
+    "WP-M_general_operational_spectral_modular_reconstruction/paper/WPM_relativistic_localization.tex": {
+      "size_bytes": 19572,
+      "sha256": "ba0f3db7ae43b80ed31f0a1399ecebe8dd1536b15cbfa53b356e4a52f03f5903"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/BASELINE_AUDIT.md": {
+      "size_bytes": 3816,
+      "sha256": "e75caabeaea46e79ec7c3e8369fac52d75b5518128c1177e363401970e3591bf"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/LITERATURE_VERIFICATION.md": {
+      "size_bytes": 8648,
+      "sha256": "537da959891e7a8504e9a235d53a6f6651452e503f3ed5e8fc1746a4d691ca62"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/PUBLICATION_DECISION.md": {
+      "size_bytes": 1074,
+      "sha256": "7a10e152c58fc34b1da9990feb1bea212fe0b6cb8775928284fd19d555d3c674"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/README.md": {
+      "size_bytes": 2337,
+      "sha256": "d607751b6e90ec24ac3c8b701cdec34cbde1f079b94723a6210b71345770d937"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/REPRODUCING.md": {
+      "size_bytes": 3373,
+      "sha256": "0aae7b85a8229ade75a80824cbf83a98ab2d978f208be01f86ba80a5cc6cf8ae"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/REQUEST.md": {
+      "size_bytes": 56332,
+      "sha256": "05663cf7a3a4b014c1a8c4b406fc32b4d5c8581e6bb7799d29ac5d0367d42451"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/RESEARCH_LOG.md": {
+      "size_bytes": 6089,
+      "sha256": "022171f031cac7c539ca76066bdea233741bbba715de4bc75486d05a5624e438"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/THEOREM_DEPENDENCY_LEDGER.md": {
+      "size_bytes": 4770,
+      "sha256": "b6b449652cfad58d1a8cf0f9f82b7c72d3244e3e869dbf4e7b15eca9e995d94d"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2A_strassen_obstructions_and_surviving_directions.md": {
+      "size_bytes": 10739,
+      "sha256": "1e3f53ca31dde69e59b8ce85b9f22e2f5bab6f11d20065aa2fe6aa18a1d9518a"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2B_multipartite_quantum_functionals.md": {
+      "size_bytes": 13671,
+      "sha256": "4e8b57467cc61bc4ac2291e664e74662a501d280eb3099a1cd8650a4a2943176"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2C_compatible_spectral_extensions.md": {
+      "size_bytes": 15087,
+      "sha256": "fa7fac7a45923d67e64c749fec821448968fba29cb733cccfe97955693525e2f"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2D_geometry_of_the_asymptotic_spectrum.md": {
+      "size_bytes": 6023,
+      "sha256": "c85474613a4c64da2a10dec48da48b9eed10c60518d69bbacbf16030987c9e26"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2E_local_spectral_geometry_and_curvature.md": {
+      "size_bytes": 8408,
+      "sha256": "76e2aedfabe58fd2d2322fb9bea20bce4262da2aaa2850f8298188ce0be807dd"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2F_graded_spectral_geometry_and_V2.md": {
+      "size_bytes": 7022,
+      "sha256": "cbe87148bcf8774e2ac23ee3d0d9e03f88d0a7198308af69d16648911e4841ee"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2G_spectral_equilibrium_and_gravity.md": {
+      "size_bytes": 7351,
+      "sha256": "43fa8b8cee337d71aa5dae139b1ba450a3c7213b53414096d9c48c31e028cd2b"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2H_holography_hydrodynamics_and_modular_geometry.md": {
+      "size_bytes": 8774,
+      "sha256": "1a6070bd15fc59582fd19b2fc98217559093a1a45b5db31d9368ad5916b22dc2"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/WPS2_final_synthesis.md": {
+      "size_bytes": 12140,
+      "sha256": "c679441a2c44367c72dd1e3682715b1907d600f2ce61006d3d0d668c0dd8ec96"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/requirements.txt": {
+      "size_bytes": 75,
+      "sha256": "d75ed381b277a650c024f6db8ec3b1151fecec3df3c190e7d12e9fcb8c17af82"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/AME4_qutrit_perfect_tensor.npz": {
+      "size_bytes": 241,
+      "sha256": "39943ae978c4fe31501abd67a19f23a5a9ea0e8af74459052434b2867a5f1b0f"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/Bell_pair_product.npz": {
+      "size_bytes": 227,
+      "sha256": "3562e3f5a8a365832501222bff45a35a12959fb53bfe5a7dcd9bb7e6e9d4e4ab"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/Choi_CNOT.npz": {
+      "size_bytes": 228,
+      "sha256": "850bc171533f7e87d60a77f43620ea2b1d461849dcc2dc5d959a035b22d991ac"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/Choi_Haar3.npz": {
+      "size_bytes": 1250,
+      "sha256": "fc3b453141047a828b25b4bae0fb27377ecf89b863c8f9e5a7b2d850355f77cc"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/Choi_Toffoli.npz": {
+      "size_bytes": 241,
+      "sha256": "ccb5a51fd22bbfdec3623513c296882f1e37580544987dcd57ea9a4de9ed3611"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/GHZ3.npz": {
+      "size_bytes": 226,
+      "sha256": "cf67bcbc9612e6965851280f5c30a161dc1c00826e7e8dc6545669f814294bf4"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/GHZ3_entropy_matched.npz": {
+      "size_bytes": 233,
+      "sha256": "c1b95d34046f3df80611370c3e5be359b1c5472913b7edfb65bbba9c449bc498"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/README.md": {
+      "size_bytes": 966,
+      "sha256": "c422131a640ec5dd22de5c6b56c2a3b9781882d585546ababc77506582cc72a0"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/W3.npz": {
+      "size_bytes": 229,
+      "sha256": "59ad6fddfc3a2e2a71093869f06a352df972ea4d24ab21f1168c28a7feefc3e1"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/cluster4_path.npz": {
+      "size_bytes": 232,
+      "sha256": "311d049287a1e133060da72096982a65380d2a3e1fb84a9c249ab9e6939f3299"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/direct_sum_counterexample.npz": {
+      "size_bytes": 637,
+      "sha256": "f8ed2afdbe399d36d34c8056b824a14156be210e2084062cb006e781a0147255"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/graph5_cycle.npz": {
+      "size_bytes": 247,
+      "sha256": "f97c882490b48a5d05f60557eebf5df703f3fb6229544ae03c708fa73e273e1d"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/hypergraph_phase_CCZ.npz": {
+      "size_bytes": 228,
+      "sha256": "0e4f51fe72c2b4deee884f16865459089ca329705ecf5f16781a628d16ea9ebd"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/hypergraph_shared_labels.npz": {
+      "size_bytes": 235,
+      "sha256": "8251ec6e4cef31f93431c68913edd00454e71c9e393588ada3d634758edeb156"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/benchmarks/random4.npz": {
+      "size_bytes": 483,
+      "sha256": "348dc32ee169fbe868cb902c5072f87d1c08ed4f495d7ad65118f5176e495889"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/code/audit_package.py": {
+      "size_bytes": 8587,
+      "sha256": "19f8f6ad2e03a289bbe26fa5971e0f2624d60a0aa0f5035e3239e08a62308a8b"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/code/run_experiments.py": {
+      "size_bytes": 19989,
+      "sha256": "0727880dfe222664a917923a8342b7ec29e6ca4e71922905f0c615632fc9a5d2"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/figures/README.md": {
+      "size_bytes": 1201,
+      "sha256": "f8394821f22f08a4a3803dbb6ff26bcb6a94bab7d9e7517767ca5776408da238"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/figures/extension_and_defect.png": {
+      "size_bytes": 104998,
+      "sha256": "04217076bd1507f0457f801cf4c805dbaaf550f5c60f2eda6584946940250d10"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/figures/extension_and_defect.svg": {
+      "size_bytes": 48462,
+      "sha256": "7502bf496287aa9272244913aadbea2daaeda9d4d0346bae75115491671f20a5"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/figures/local_curvature.png": {
+      "size_bytes": 37540,
+      "sha256": "55bb347fd1c9c95825e30d9f6bb3cafcf4d17b6fdafd72d5ee577b5daa304265"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/figures/local_curvature.svg": {
+      "size_bytes": 28333,
+      "sha256": "ac2bfdec5f8b8881a04ad942f9380b3ad6238c3905b5b1930f7ec4b4746823fb"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/figures/multipartite_separation.png": {
+      "size_bytes": 87160,
+      "sha256": "c029bac12cdd9133bd20b4aac40742b6c2965c1bc9aa0dc0e54f75ee32b65155"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/figures/multipartite_separation.svg": {
+      "size_bytes": 54100,
+      "sha256": "41d85451db7d271b4eb6c9ec5f965898b647da75cab972edde4f7dca2bafbf8d"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/averaging_defect.json": {
+      "size_bytes": 337,
+      "sha256": "299b1ea44cf9e5350eee770a032354af2fa6ea5bf60c9fbaed847ae621f54b95"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/local_curvature.json": {
+      "size_bytes": 1051,
+      "sha256": "ab98af593fc6d5baa24d7aff50c72448a7252dd57daff0fde11eb86d63661103"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/multipartite.json": {
+      "size_bytes": 39705,
+      "sha256": "3dc1fdb0e3f57a2a65b0472d0b0b3fe07d7c90d9bd9b0b5ead472a77f3fcd75e"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/package_audit.json": {
+      "size_bytes": 9281,
+      "sha256": "4f49b05899df7ee8e03cd7ca261940edde0b2fdfea4e2dafa185eeb3c6390b03"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/process_witness.json": {
+      "size_bytes": 2409,
+      "sha256": "7a2709a3d6edda18dd14d0f3401051c2dcbdf48d03d036d099d1c21f9d014ade"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/spectral_feasibility.json": {
+      "size_bytes": 29706,
+      "sha256": "6201ba0e9e11c4a2240b091b041a969e2e197f5c7d70bc2ae829936c223cc7e3"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/symbolic.json": {
+      "size_bytes": 399,
+      "sha256": "b55be51417f0cdd1d9b3fbf9289f9083877610195a55ebeebd37f4110c2802ba"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/results/validation.json": {
+      "size_bytes": 11329,
+      "sha256": "e5e97214dba24035997dbbfa93b0d8bab7f7cd55ce52f32659a8996033f69b25"
+    },
+    "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium/sources/BASELINE_MANIFEST.json": {
+      "size_bytes": 18325,
+      "sha256": "1cf754eb1cd483591cb588861413b7a544760d8f8b0607cd68dc6851668ab6c1"
+    },
+    "WP10_emergent_geometry_and_gravity/README.md": {
+      "size_bytes": 3130,
+      "sha256": "6b1aef5f391f0c4e55a316139585076c1a9de2eebe52a1ae97080ce50a468ecc"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10A_operational_metric_tomography.md": {
+      "size_bytes": 8569,
+      "sha256": "6116f03b26d08a2206514549b6f9cedae1237bc4f557ed0820ad86a1aa54c0ec"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10B_local_spectral_regge_geometry.md": {
+      "size_bytes": 6110,
+      "sha256": "3aa390b3c165f12dd8a5549d13e744c9e16ceaa24bac795e7dc94aed1f3790fd"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10C_spectral_modular_unification.md": {
+      "size_bytes": 9465,
+      "sha256": "549ecb9ab39276fbd72a6b5da2927aea459dbe39268f20d853a3450e75aedff6"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10D_lorentzian_spacetime_and_higher_valuations.md": {
+      "size_bytes": 4162,
+      "sha256": "1bfc9be58c0e471c30381eafe7be815a5b1ef4c3ff1551f705235a6dc81d8ab9"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10E_microscopic_dynamical_geometry.md": {
+      "size_bytes": 6508,
+      "sha256": "e50c11068a28ad0cea6221c4a24ff90f20552526c7cfc7c625f5100c03aa15aa"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10F_gravitational_effective_action.md": {
+      "size_bytes": 5846,
+      "sha256": "b34eda31940fa086fd92c66734970d17b0c8356defe3b8bb305bb0f361a0d4eb"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10G_modular_thermodynamics_and_gravity.md": {
+      "size_bytes": 4856,
+      "sha256": "def33834c731f93accde60b38d2d01aa92e15d87419590e2aa5f47ff8551f4c6"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10H_gravitational_predictions_and_tests.md": {
+      "size_bytes": 4931,
+      "sha256": "2b8d52a32eb314e11afe10e81b8feb5894d7786729aced86f07f831b655a667f"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10_0_WP9_audit_and_corrections.md": {
+      "size_bytes": 6447,
+      "sha256": "0acbf22ed4c021017b78b51ea3ea7015b25506544fdf509f8686ddaa1880ed98"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10_final_synthesis.md": {
+      "size_bytes": 15074,
+      "sha256": "9ca9b305759c50875fb24b36d0fe338b7c231a024896974655a74ffdb13e854a"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10_research_log.md": {
+      "size_bytes": 5520,
+      "sha256": "b326b82a82c1014cc7d2398d0b83ac15c0576d12c6dc2c23598f3e948b20372a"
+    },
+    "WP10_emergent_geometry_and_gravity/WP10_theorem_dependency_ledger.md": {
+      "size_bytes": 5339,
+      "sha256": "8f5aaa2c5f7c1c42c8c748279fbac2dc357c718f78f6efd12d27dc8f8cda912f"
+    },
+    "WP10_emergent_geometry_and_gravity/code/dynamics.py": {
+      "size_bytes": 9981,
+      "sha256": "e4ce6e770c23d3980a60a36a4f0852638f53b4a26c97d38c7ec93d9f4948e541"
+    },
+    "WP10_emergent_geometry_and_gravity/code/induced_action.py": {
+      "size_bytes": 11183,
+      "sha256": "d81fde1d45db5df670f1bb904921e4e328bf95ad93d7b19406756963d5c4f3c3"
+    },
+    "WP10_emergent_geometry_and_gravity/code/modular.py": {
+      "size_bytes": 12561,
+      "sha256": "6a4d1acd3ca8775fc289fcfaff03add9091ffad87bb92e21e5c76ebff60a51a3"
+    },
+    "WP10_emergent_geometry_and_gravity/code/modular_reversed.py": {
+      "size_bytes": 1689,
+      "sha256": "4aee5917867bf1df421002eebd4fb0d75602036fa6229b74d99c034debd337fa"
+    },
+    "WP10_emergent_geometry_and_gravity/code/modular_smooth.py": {
+      "size_bytes": 1341,
+      "sha256": "a0238361bcba310af494168e90387d35b041a7516dbebab8e200798251250644"
+    },
+    "WP10_emergent_geometry_and_gravity/code/plot_results.py": {
+      "size_bytes": 6500,
+      "sha256": "1cd779f89a00ae6618768804bd4cde9d6eecc5e339e5d9e897fd8e13d1c34ea1"
+    },
+    "WP10_emergent_geometry_and_gravity/code/regge3d.py": {
+      "size_bytes": 6734,
+      "sha256": "d290b01f1666c1ed1d1d7f5b6c964a3ef8b8131efd94aab289c9b6fd0e1af9b9"
+    },
+    "WP10_emergent_geometry_and_gravity/code/replica.py": {
+      "size_bytes": 3155,
+      "sha256": "fea8dbbe750bf4ca30a9f1317680e94a6be64164dbf217b94cd325cceb3b84ab"
+    },
+    "WP10_emergent_geometry_and_gravity/code/s3_walls.py": {
+      "size_bytes": 3916,
+      "sha256": "ac5443733c77d6735965d079978344a2b62368426e60bd72aefd8d5d1f835c4f"
+    },
+    "WP10_emergent_geometry_and_gravity/code/tomography2d.py": {
+      "size_bytes": 18701,
+      "sha256": "5b6d436612a0cb1d739439da9201c0c3b18e94d83e13046b3fa2524f9411cca8"
+    },
+    "WP10_emergent_geometry_and_gravity/code/figures/wp10_summary.pdf": {
+      "size_bytes": 42400,
+      "sha256": "15b3ba282695e6cda723b3c01a9a9e7a8491df1a0c78247d587e6474eb4b4353"
+    },
+    "WP10_emergent_geometry_and_gravity/code/figures/wp10_summary.png": {
+      "size_bytes": 177404,
+      "sha256": "f6865811988f304db2961eddb46d559705a4deaa8fe4235362b3311ea6ae494c"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/dynamics.json": {
+      "size_bytes": 16394,
+      "sha256": "fe30f4749a366788df21e5bac1af42c2495d887ef9a647be79b7f4c4c9307f38"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/dynamics.log": {
+      "size_bytes": 1701,
+      "sha256": "740e0809b4cbe0731489b6b5b8bd4ddaf1c8d5b445a44053f5bf5355b9fe73f4"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/induced_action.json": {
+      "size_bytes": 7733,
+      "sha256": "ccada76d09fe944aa36216c37176b89e360ed96156fa459e095c27ddcb715cd4"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/induced_action.log": {
+      "size_bytes": 2180,
+      "sha256": "bbb6825d094c17e124d0447ce842f5b04e46cdc4e16c9a33af3c3fe02caca30a"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/modular.json": {
+      "size_bytes": 43047,
+      "sha256": "23f4c7f2124b30649aadc92e5af97694e3f426391ef5f1a84593bdb2884a72b8"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/modular.log": {
+      "size_bytes": 1304,
+      "sha256": "b4cb3793e348825fe9388cf47ab377dab5e7014dba8fcc45663efd6e5fe93c2d"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/modular_reversed.log": {
+      "size_bytes": 1115,
+      "sha256": "f577e8de2ef263f2ec089d1072a830915ab724e997a7e759d994a7100e531f9b"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/modular_smooth.log": {
+      "size_bytes": 519,
+      "sha256": "0b06c516adb43977eb95a30d25f563dbcf1e3b2fa01edd45344947345cfbb0b0"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/regge2d.json": {
+      "size_bytes": 1786,
+      "sha256": "18f3b58bf06db0a4c27f0c64e25f9374ccaaf52085be82ff6e432eacb6b9fdc2"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/regge3d.json": {
+      "size_bytes": 1970,
+      "sha256": "df5a902ba3d1a98bc79fa1c348cdde230a4f67801abb2de16dac0698b4dbcbef"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/replica.json": {
+      "size_bytes": 523,
+      "sha256": "137b68fa30b9e46223b1c899f8522fbe4632f6cce826a98f6d787fdb85c89e81"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/s3_walls.json": {
+      "size_bytes": 822,
+      "sha256": "40e14d6441b01e5fdfc9c56e621a0859d6afc16a1b57e34d80bfc8fc6492b00b"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomo_cache_anisotropic.npz": {
+      "size_bytes": 3921912,
+      "sha256": "40506efd456b9b6a38cf36e986a61c180539b959c024e53bd6bef0213f108042"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomo_cache_bump.npz": {
+      "size_bytes": 3554696,
+      "sha256": "602e2f987d0b2bc72a91a4a561b9d99cd6894377ebf1cd2947ced874664332e1"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomo_cache_cone.npz": {
+      "size_bytes": 4116916,
+      "sha256": "a1487d2c7a4766f043d24065a433a4bbdbea02fe304915d56d9cd594fbfdda49"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomo_cache_flat.npz": {
+      "size_bytes": 3350376,
+      "sha256": "1eddbfb971398cce4f4dce2256626837063e081acb9d27bae36338d42f49480f"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomo_cache_hyperbolic.npz": {
+      "size_bytes": 2985522,
+      "sha256": "d471dc910d52176f9d0517526e6a4c67ff767efbf9464b7c212db819387b1bf0"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomo_cache_sphere.npz": {
+      "size_bytes": 4989010,
+      "sha256": "6114ee1022f6e6d90c23bf30076e9486540143180b6ac4842d0249f1bb0b6a50"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomography2d.json": {
+      "size_bytes": 9707,
+      "sha256": "baa14e7eecf7a6fe11821504b1ff833db9187d3112c58225996fbd00b77cea6e"
+    },
+    "WP10_emergent_geometry_and_gravity/code/results/tomography2d.log": {
+      "size_bytes": 5281,
+      "sha256": "898236a8506ad6981aec72be5ed6518f91b2e288246ec8271be3bc5cdf8df8c5"
+    },
+    "WP10_emergent_geometry_and_gravity/code/tests/test_wp10.py": {
+      "size_bytes": 5801,
+      "sha256": "dd9957393d02b3c3a9c1280599214af90a0450742bb860ca3de7a48b2e47ac1d"
+    },
+    "WP10_emergent_geometry_and_gravity/paper/From_Quantum_Information_Flow_to_Intrinsic_Curvature.pdf": {
+      "size_bytes": 153499,
+      "sha256": "441cb9485c4f9e7b56f4d647dacdf2f7a81fbc163b6bb02a30f031adc93dbc93"
+    },
+    "WP10_emergent_geometry_and_gravity/paper/main.tex": {
+      "size_bytes": 27590,
+      "sha256": "cfbe91b25f24c2bc51c471aa363d5ac7b771b5f49c0af8514a41685f32b7c399"
+    },
+    "WP10_emergent_geometry_and_gravity/paper/references.bib": {
+      "size_bytes": 6103,
+      "sha256": "8fb4ee70cb367fe80ce36e0f0e091493f21f7645eb78c3ba42d2bd7a51e379fc"
+    },
+    "WP10_emergent_geometry_and_gravity/paper/figures/wp10_summary.pdf": {
+      "size_bytes": 42400,
+      "sha256": "65acbe64f1e48409f14165e48de6133ef16feecfb998ada4aef4c2843b0e885b"
+    },
+    "WP11_constrained_quantum_relational_gravity/LITERATURE_AUDIT.md": {
+      "size_bytes": 3129,
+      "sha256": "c2c9d2374f7e3bcf4a21009eca8156874c3b80498014543b2d2cf8b86b3783c6"
+    },
+    "WP11_constrained_quantum_relational_gravity/README.md": {
+      "size_bytes": 1691,
+      "sha256": "a389034e3a0aa74c58c0ad39193aed0bc6da18ca9442b737bf448a44d5723ab3"
+    },
+    "WP11_constrained_quantum_relational_gravity/RESEARCH_LOG.md": {
+      "size_bytes": 6549,
+      "sha256": "c1b4ac87710ef8efc6713b19a0de9910c2484d7442c4c9ecb2a37d527acc3586"
+    },
+    "WP11_constrained_quantum_relational_gravity/SUPPLEMENTARY_REQUEST.md": {
+      "size_bytes": 6117,
+      "sha256": "042ae5d047dc7da81f543b25d7d16a326b92f55f2e169e7434da53a518755977"
+    },
+    "WP11_constrained_quantum_relational_gravity/SUPPLEMENT_MANIFEST.json": {
+      "size_bytes": 5542,
+      "sha256": "00cd74ac44b81546d5821e84a658b8788bbaed935454227ad5b6a5ef670a5657"
+    },
+    "WP11_constrained_quantum_relational_gravity/VALIDATION_SUPPLEMENT.md": {
+      "size_bytes": 3588,
+      "sha256": "f2740dd7f26d027745c6cb4c0638700d46caf508900a26d0206f438e47f34cc8"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11A_protected_algebras_and_physical_constraints.md": {
+      "size_bytes": 4630,
+      "sha256": "f3f099a311147fa1c234f1e9fad2fb46efcc96d40e883b199a849f2e978d23f3"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11B_operational_gauge_equivalence.md": {
+      "size_bytes": 6901,
+      "sha256": "b802da2e328f5d879f40119e8f001de7f744ec018d9cf055364199d7fd582290"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11C_hypersurface_deformation_algebra.md": {
+      "size_bytes": 6884,
+      "sha256": "a1c22c4f3d1963f0a7eec4ae69f2b8dc8bf50522a75c8f429ec962e530e67e98"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11D_constrained_microscopic_model.md": {
+      "size_bytes": 4179,
+      "sha256": "c2da62337a28079b4e29b697b3a8f00912e5c212b1487356fbc9da5d74569e65"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11E_spectral_modular_geometry.md": {
+      "size_bytes": 6438,
+      "sha256": "a93cd98c6f3ac71412dc5d637d203bcd051bf245bf472ef74e2c8517f2d96d50"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11F_covariant_induced_gravity.md": {
+      "size_bytes": 5926,
+      "sha256": "18dcea399a07aa2aa970160cd36ddaabd814d52ac600f6414ffabd45a6164664"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11G_einstein_dynamics_and_response.md": {
+      "size_bytes": 5204,
+      "sha256": "c07cf87ed821604cc4d1e15920bf57e898bf5dfeb43cc8046c8df96e2fb24a2c"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11H_modular_gravitational_thermodynamics.md": {
+      "size_bytes": 5410,
+      "sha256": "5ac75ec89765ec733929e76041a4b43c386afc93d0943094096ac8019d815963"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11_0_WP10_corrections.md": {
+      "size_bytes": 6059,
+      "sha256": "c273c81cbdac1258601a2464da6f0a3bb5cfcea97a66d3a3fc3ccabf5c0eb247"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11_SIGN_AUDIT.md": {
+      "size_bytes": 24443,
+      "sha256": "202d16ed15fc7af388cb2c0b3749d05a352178b2765fc8426f92e93994a4e026"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11_final_synthesis.md": {
+      "size_bytes": 18411,
+      "sha256": "a7bcfe8283ab25e72e265fab155355cb32d2b3bf2526d2b2ab028f8df5254f18"
+    },
+    "WP11_constrained_quantum_relational_gravity/WP11_theorem_dependency_ledger.md": {
+      "size_bytes": 6109,
+      "sha256": "6a70da9bb26f3f544c7a7cc75e232f9bd6975bce2856e95453d994790f5374a6"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/WP11C_hypersurface_deformation_algebra.md": {
+      "size_bytes": 6103,
+      "sha256": "2d532dbea4812b69ce3db2cb5f0a717d3760b5734a086b9af11bd3adef0a6a09"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/WP11D_constrained_microscopic_model.md": {
+      "size_bytes": 3557,
+      "sha256": "638e2459b1101140bc3e31f210f2a5f719b2c5205a7bd78724da4f484d7f4cb5"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/WP11F_covariant_induced_gravity.md": {
+      "size_bytes": 7921,
+      "sha256": "80f3a6ccfba487b15a5a185f0d8d63312c753f8a8fb7a85e18c2676975f96728"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/WP11G_einstein_dynamics_and_response.md": {
+      "size_bytes": 5242,
+      "sha256": "a4879bc6223f04c74ac16fe9ed70a9aaaee5a44e850206c2460495deb5d0fd92"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/WP11H_modular_gravitational_thermodynamics.md": {
+      "size_bytes": 5079,
+      "sha256": "4a96f6ff9598af395a499182351992ea9b9443dab30482acc70614256b100511"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/constraint_dynamics.json": {
+      "size_bytes": 3995,
+      "sha256": "99d1eb7ea274d32e0ffab588b1e19acbdffbb38eeb175f09c31d683b86f09dea"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/constraint_dynamics.py": {
+      "size_bytes": 6125,
+      "sha256": "2843c0963268171dcf5d85755d84f9ffc44f00e305f1eaa198caf254c68d70d9"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/thermo_consistency.json": {
+      "size_bytes": 1980,
+      "sha256": "7100ba5b086727333b920ed812b1c67ad027b377ee1512754920ad22666052b0"
+    },
+    "WP11_constrained_quantum_relational_gravity/archive/pre_sign_audit/thermo_consistency.py": {
+      "size_bytes": 3788,
+      "sha256": "004f2445b512ed567ab4a892f7d50be21399d47ac3156c0ffa5c2a6e5bfa4220"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/audit_supplement_artifacts.py": {
+      "size_bytes": 1344,
+      "sha256": "8d75248d461e3a91903ff0512efad555e152d883e2c4b03c5519f61b1184840e"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/common_measure_audit.py": {
+      "size_bytes": 12793,
+      "sha256": "f736b51ceb9ec3311b1f7afe94dcb1987e8cbf634b25566b6ca0b2130dce4d6d"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/constraint_dynamics.py": {
+      "size_bytes": 6619,
+      "sha256": "0fc59199e4665f98997faa4152606fd6c839c3a825f8c535add1b66d4f19f06f"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/covariant_regulator.py": {
+      "size_bytes": 7074,
+      "sha256": "372dfe8d75031e149b41a1a387867a3c6bbe78be1db6ec23a7de0289901e625b"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/pft_constraints.py": {
+      "size_bytes": 14239,
+      "sha256": "4ca7dc0378ef693115825bd6c2e71a067f68b95382be772e4e305a2f6bb17c44"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/plot_wp11.py": {
+      "size_bytes": 6472,
+      "sha256": "72e508c77c4b47259f1994cc1d41fcb52e5e052422a6f39e0fe74887b8488938"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/protected_algebras.py": {
+      "size_bytes": 9244,
+      "sha256": "efe5a53fc0ed3ad4a369f618e1d8af81fe5b28e041f3e227a754f07e426c9a5e"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/refine_conformal.py": {
+      "size_bytes": 799,
+      "sha256": "003d534cb0875df65a431a94b358de24f6182539c00a386279d6f9542608a6c6"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/thermo_consistency.py": {
+      "size_bytes": 3205,
+      "sha256": "f35beef555501c6b661162bc61d483d58b60e6bf2a4d93449f879caa7685481f"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/wp10_corrections.py": {
+      "size_bytes": 7990,
+      "sha256": "dc193a0265c1324c8fbd42dc3ee42931674ae25809eca7e3a7dbe66bcd34d70c"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/figures/wp11_summary.pdf": {
+      "size_bytes": 34895,
+      "sha256": "368087030de87ef49c67a4b161af45a52e486a144b2145d7cbab91b45f8ebc96"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/figures/wp11_summary.png": {
+      "size_bytes": 165298,
+      "sha256": "f6b57ef8bbfa4318da7a97216fb7ec53824cdce4305ba3b9642ddff914ed36f2"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/common_measure_audit.json": {
+      "size_bytes": 18244,
+      "sha256": "e4a5b20118154e2d05852dc9b489819854475209153f1d5a39d9acfc90959fd2"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/constraint_dynamics.json": {
+      "size_bytes": 4045,
+      "sha256": "25f4b276f6d2174fe12ed2663bf04fd75854ef3d7338f68c7f15fa9efd6ff936"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/covariant_regulator.json": {
+      "size_bytes": 14821,
+      "sha256": "22716dffe95da2a5db50832506532e09e8730dda64441f0ea2ed2d3910b47c1e"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/covariant_regulator_refined.json": {
+      "size_bytes": 4133,
+      "sha256": "d1f9401a0e2c1d80f41b594bc42f1dbaea35f0198da94af57043b64a93d43bbb"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/pft_constraints.json": {
+      "size_bytes": 22642,
+      "sha256": "0a5ec5b9ec5c438884c889dba0608497c5ffa79e6957dd109b2f783f80b78435"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/protected_algebras.json": {
+      "size_bytes": 1810,
+      "sha256": "1bff1c2f90e30a7427c2b2059fab7649d6792bf9ded0f239edea634b63b68480"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/same_operator_comparison.json": {
+      "size_bytes": 15936,
+      "sha256": "2c3a4d552c9286ba2b5c20c0cd549c4fdc6d0d64093617c65fe9ce78304d4277"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/thermo_consistency.json": {
+      "size_bytes": 2075,
+      "sha256": "0441a2cc6c82b358e0893752e4fcb42f17f67984dfa79db1dccb7466933ef2c9"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/results/wp10_corrections.json": {
+      "size_bytes": 2837,
+      "sha256": "c505ca2cba53951fea0b86cab8fa360077172a096ac729543b77d3fc4d214e60"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/tests/test_common_measure_audit.py": {
+      "size_bytes": 3807,
+      "sha256": "c3c7df1b7a79dbf2816f3c85b71f8e9947ad60a98601ac3396ec703f1cab8ea1"
+    },
+    "WP11_constrained_quantum_relational_gravity/code/tests/test_wp11.py": {
+      "size_bytes": 6338,
+      "sha256": "8eee19803e1ad02a458258bffb66b30e37a2d14e09fd55cd00148f2449fbdee2"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/README.md": {
+      "size_bytes": 3857,
+      "sha256": "00958173d0dfe18a8b1fc1b6f4926af796897827371890967c6b1fca68a1a2fb"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12A_kahler_geometry_and_strassen.md": {
+      "size_bytes": 18573,
+      "sha256": "7ade1eb6b129f68935eeaa18a8bca53c6358b778350720ddaff1ba63acf22d00"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12B_protected_collective_phase_space.md": {
+      "size_bytes": 13348,
+      "sha256": "87f59ae927e07ceca329684cab34ba03c4834b0470d4deeaf0ea4a16eca1e56b"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12C_quantum_relational_spin_networks.md": {
+      "size_bytes": 21565,
+      "sha256": "56b8c4b285abd61cd551b7cc2bf11defc4d95defd60d7a15b0716b2f022e8aea"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12D_spectral_reconstruction_of_spin_geometry.md": {
+      "size_bytes": 21703,
+      "sha256": "72d0e613f768a9d7b76557258ac157ba4d7232dd5d6b77d9943026133838044d"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12E_spectral_regge_curvature.md": {
+      "size_bytes": 11060,
+      "sha256": "d6d3b1ffb64e1226be2845285d06809d486c0d706143abc0369d3dc2ac2fc3a3"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12F_spectral_jacobson_entanglement_equilibrium.md": {
+      "size_bytes": 15948,
+      "sha256": "e6c6170057b958cc5bf6715f266b88b93ad390e2fa7f37d91ea01c760bac83c9"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12G_modular_geometry_and_holography.md": {
+      "size_bytes": 21058,
+      "sha256": "f5f80a9f059be5a43122acf95bd60deb68ce45965141703795ad6531f7ca126e"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12H_canonical_gravity_and_collective_limits.md": {
+      "size_bytes": 13521,
+      "sha256": "88d93201e6dd705dabf941b598663a464cd556f252a0a4ad3b6a4714aad04920"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12I_induced_gravity_consistency.md": {
+      "size_bytes": 20565,
+      "sha256": "7a678124669beee07ebb41d365dfc08d267f4efcb343c133d6289c65190aab39"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12_REQUEST.md": {
+      "size_bytes": 46142,
+      "sha256": "e66ab915fc14e35250d7d0c8f0412e3125be44280df8c1a3b30b9d25d2a82c9e"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12_final_synthesis.md": {
+      "size_bytes": 20743,
+      "sha256": "569b6eaef99b1e7e7c9cd2b201360331f2bbeeb5bef58a54e022f1faf72f6549"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12_literature_verification_ledger.md": {
+      "size_bytes": 2870,
+      "sha256": "34160ceeff84be4a2c0e6cd7089fd5b1e79f574f0f74d444eb50d5270e3010c0"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12_negative_results_and_obstruction_certificates.md": {
+      "size_bytes": 3301,
+      "sha256": "8c96b20182568ae5f1c3bcf994924043e7a85ccec9e51405dd173b6247f7f668"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12_research_log.md": {
+      "size_bytes": 4849,
+      "sha256": "8b6a8b3977051113bb95bc36fa660aa903ea874a43e8eef3ed651ff39fc0fddc"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/WP12_theorem_dependency_ledger.md": {
+      "size_bytes": 7052,
+      "sha256": "5652a0f5c0393874a6731f4a83e83d36a5c5b48c81ce7fb3ecf9a18c49bc396b"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/manuscript_spectral_regge_entanglement.md": {
+      "size_bytes": 13905,
+      "sha256": "a0b348617e04705170b5d7e7ff23bb68d00ba68cfeaaab937bf58a34302c23d0"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/requirements.txt": {
+      "size_bytes": 74,
+      "sha256": "2cbe096d99d43ac299c8b1d8a85f2bc426ed011ff0f369adb597e01aeb8f9a8e"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/audit_package.py": {
+      "size_bytes": 9409,
+      "sha256": "78d8844286648972a22cb5e44ed7048bbee7792ee4c342eb91a92bdd95b602e2"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/bridge_identities.py": {
+      "size_bytes": 1770,
+      "sha256": "6875b00c24359ecc34374da15d7300d669104e44014431083596aaa43c0623d9"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/coherent_intertwiners.py": {
+      "size_bytes": 11571,
+      "sha256": "31f2b42c72cf1b872649cd4ef5e3b7259b379d40cd51d1ab49ea03bf87bc4374"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/modular_matter.py": {
+      "size_bytes": 13557,
+      "sha256": "976aca6fdbcfca41fd64c69346996a33ee20ea190288b903d2c1c4bd1c893f95"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/regge_ball.py": {
+      "size_bytes": 10573,
+      "sha256": "448cc268fb2bffc5d7a5e3239d5251813858aa9e3fb2e109de8a7fb97b6d9483"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/regge_controls.py": {
+      "size_bytes": 5157,
+      "sha256": "f11e635aba843f4ce54c32b5571edcf9f8e4751b9e221d16b44c8d74c0048c14"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/run_all.py": {
+      "size_bytes": 1379,
+      "sha256": "2ba03ec07238c88df6f04a69828ebd218f430aee66e74c1456f4b375d84e0b2b"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/spectral_foundations.py": {
+      "size_bytes": 16705,
+      "sha256": "920092ee45635120a6c8377714cbef7b64ec2b9ea9ffe971a70c7a456ed91b06"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/code/spin_geometry.py": {
+      "size_bytes": 9181,
+      "sha256": "18db6d9a3f3611026b4a4db16823d11a7b771fb86606045aa83ec3d3c646d7bd"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/baseline_implementation_inventory.json": {
+      "size_bytes": 36512,
+      "sha256": "2b3e7d0e357334e466f4a14d6aa53d60810700ee7ceedfa1bb09c9b722a8eb63"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/bridge_identities.json": {
+      "size_bytes": 528,
+      "sha256": "f7707c4d9116daff95dc8bbd81fb2d96f13cce781c5404633e0bc0b22b65f495"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/coherent_exchange_dynamics.csv": {
+      "size_bytes": 27825,
+      "sha256": "8233da2f5c9f514b11686d15a2750445b73deff90887af8793d87e240c7380c7"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/coherent_glued_network.json": {
+      "size_bytes": 4052,
+      "sha256": "6db3057c7a4dedf898db4ad1aadfeb70d0d62930a0167097b4f92782594f524e"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/coherent_intertwiners.json": {
+      "size_bytes": 8080,
+      "sha256": "407f9788220bc18601e7c702fa1a2988cd2d571d0f55a8f676b348aad8500304"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/file_manifest.json": {
+      "size_bytes": 5890,
+      "sha256": "d515280d788c0bb0f526f449e118d643c557719d6b221d33ba5d460b35e217af"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/modular_berry_control.json": {
+      "size_bytes": 788,
+      "sha256": "17bb127ea0b7366ab5a6584e69a6d6c1a20605f6d55a9d2c61889fc7d5e7a302"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/modular_chain_calibration.json": {
+      "size_bytes": 4347,
+      "sha256": "c2472cd09fda6bbaebb7b80d28657680d4b36036411b86aad1bfafad4dab2fa5"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/modular_finite_matter.json": {
+      "size_bytes": 4160,
+      "sha256": "bb7b7df21c1e535a48b9688f09e4ba931c8aeee28bc83ff8ae1cd843343364ec"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/modular_induced_calibration.json": {
+      "size_bytes": 15238,
+      "sha256": "407b978ab1852b787042a1caf790876544e09a46f183b00a761f005346adb3b5"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/package_validation.json": {
+      "size_bytes": 4110,
+      "sha256": "aeee1bef12437ffb835e7820feff226371044e3d9e51c1ab1fb50259b14d7174"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/regge_balls.csv": {
+      "size_bytes": 9753,
+      "sha256": "a76499186e5d58d6c8380b485adb5f85a5ae56dedcc86c963b47c4c6efc53428"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/regge_balls.json": {
+      "size_bytes": 21565,
+      "sha256": "76f484859a51cdb722e33349bfa8d3987e114efddeb04208a4e2d5f6c9cc0738"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/regge_continuum.json": {
+      "size_bytes": 5728,
+      "sha256": "fb76d73c767fdca3bc21f0cf45fe5d8c8102cbc83d91b3067ca2739991de89f9"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/regge_controls.json": {
+      "size_bytes": 2488,
+      "sha256": "7d1faf31cac1f77f1fb98a4058d739a50809fffd90056915d03d225c326b7314"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/regge_linear_response.csv": {
+      "size_bytes": 7242,
+      "sha256": "964d38ac22a4cd032addc164018e17e9984ce42285e5478f57a69ea806c6c4b5"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/regge_linear_response.json": {
+      "size_bytes": 16685,
+      "sha256": "98d521b427ab21dfd72a26ee77ea0bf9cd223c86cd947a8e6b9879c53cc37bf9"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/regge_summary.json": {
+      "size_bytes": 5382,
+      "sha256": "c892c75c0928f0a0b860f8a6d5e3f4a26371e108995b4922e41a95649116458d"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/run_manifest.json": {
+      "size_bytes": 733,
+      "sha256": "a0e4f047d441922511709a84640d28a1e80921efc298d0dcc060e17f844bc16f"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/spectral_results.json": {
+      "size_bytes": 69269,
+      "sha256": "baa0c773f864130e60cea87c80fd5cfefd2df5343458476621d92ff20ebf6e06"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/spectral_validation.json": {
+      "size_bytes": 6719,
+      "sha256": "8edf763a8bd918a1aad40c4aee5a5ec22664e755945e0b4802382ff8df79f8b8"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/spin_exact.json": {
+      "size_bytes": 5853,
+      "sha256": "f9efc0a7e5e758e342353191c182ac1bedb8be365f5d6483029f363fdc6c0f13"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/data/spin_shape_dynamics.csv": {
+      "size_bytes": 18733,
+      "sha256": "a864b0f3e5f0c358852fb17e51213fd95570d0e49ec6a8fe0f908cfa984a6703"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/figures/regge_bridge_convergence.pdf": {
+      "size_bytes": 22000,
+      "sha256": "39b0195341722aeb40d427798d259b1fa6799a25b2e26cfac3bca127eddc6971"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/figures/regge_bridge_convergence.png": {
+      "size_bytes": 134884,
+      "sha256": "bf3e3bbd3188025f9e39f17b0c8c94d773f2b9a14f4b236ee8723a6395b07cd8"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/baseline_review_index.md": {
+      "size_bytes": 1906,
+      "sha256": "15db128ab161a7d90acb6994189f48e7ffb4e413c5d96d8ebb65428c5a3954e6"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/modular_baseline.md": {
+      "size_bytes": 14356,
+      "sha256": "a1d6fa1e4746af2afc9b0b992cff46f21504aca8a21247efab33a5f14ba73687"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/modular_sources.md": {
+      "size_bytes": 8840,
+      "sha256": "629f00bf3a6a4ebbbfd06924f6eee38ecff28acda6136c543243a22f05c0b0ba"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/regge_baseline.md": {
+      "size_bytes": 3340,
+      "sha256": "2bc450f1de14083d3301cad513338371cbdebce327e8346f535a035e578dbfbb"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/regge_sources.md": {
+      "size_bytes": 3080,
+      "sha256": "ad158c0ed93eda2d803dcc458cd1f1871580d4be1c31bfb574625182c6a9baa1"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/spectral_baseline.md": {
+      "size_bytes": 11587,
+      "sha256": "ba5825c7c931731ee12afce2a6e2505bd916ec281d98cfb8c7e9e5b04f24fabe"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/spectral_sources.md": {
+      "size_bytes": 10613,
+      "sha256": "7a94f609515aa7f4323c8b7f4fc7741f3803d79684876ab3c5ebf27b578d186c"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/spin_baseline.md": {
+      "size_bytes": 12475,
+      "sha256": "232b7bb97643f477f11b6ea32b523c4e1f0840e034ea1be05eadb37e9d53512e"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/ledgers/spin_sources.md": {
+      "size_bytes": 4701,
+      "sha256": "cf3e5b90e175049f54a25ac7e419e7d737b98369dc9e3b4d77320870091dfa1b"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/logs/bridge_identities.py.log": {
+      "size_bytes": 528,
+      "sha256": "f7707c4d9116daff95dc8bbd81fb2d96f13cce781c5404633e0bc0b22b65f495"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/logs/coherent_intertwiners.py.log": {
+      "size_bytes": 875,
+      "sha256": "4cc782f86668309fa9cb3189143f63ebf154228870c3e0341302225f445de0fe"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/logs/modular_matter.py.log": {
+      "size_bytes": 251,
+      "sha256": "5fb6e86276e53624252c84bb7dc32defd8de9646f1b327312ee30173de0e5bbd"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/logs/regge_ball.py.log": {
+      "size_bytes": 298,
+      "sha256": "a21160f9fb0e5e24712d1c4db4ed7f0b403664278b3629d6e6b4a0bfc3ea6611"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/logs/regge_controls.py.log": {
+      "size_bytes": 5382,
+      "sha256": "c892c75c0928f0a0b860f8a6d5e3f4a26371e108995b4922e41a95649116458d"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/logs/spectral_foundations.py.log": {
+      "size_bytes": 147,
+      "sha256": "9a0cce575ba186562edfb56f8e85af4ece1130b9de46634416febe97e48367fe"
+    },
+    "WP12_spectral_symplectic_regge_entanglement_equilibrium/logs/spin_geometry.py.log": {
+      "size_bytes": 294,
+      "sha256": "9c12164b5e80a9bfe71eb0db6190c5500d02349e98ecc77d33d5eab383149365"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/README.md": {
+      "size_bytes": 5835,
+      "sha256": "7a6e59ff1a7d8f402317110fc647f144f6378f7c0790dc2b43c93145b10ca2f9"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13A_minimal_spectral_modular_foundations.md": {
+      "size_bytes": 7862,
+      "sha256": "fe1bbd8b4a4785f875fbf334c0084f13016a2ae289b6d8a139e0c461f1d01a17"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13B_physical_spectral_realization.md": {
+      "size_bytes": 14124,
+      "sha256": "a408d13703132f8606669437802d8e9b65ae3de33f9976f75db80dcac994671a"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13C_operational_modular_reconstruction.md": {
+      "size_bytes": 21684,
+      "sha256": "6dd03a8177c26274ba5fbf8b810b9939d45961aac1326cecdb7896a6e0f29d19"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13D_emergent_relativistic_modular_geometry.md": {
+      "size_bytes": 24533,
+      "sha256": "a0decef2fc42cded908c5742287b4b040160d1003527ed334b52ec4f10c4b49b"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13E_modularly_weighted_spectral_curvature.md": {
+      "size_bytes": 13277,
+      "sha256": "9e277b2f6b730adaa3cd13ee02bc3e5150a5e80835372f2388613e055c19a989"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13F_microscopic_entanglement_equilibrium.md": {
+      "size_bytes": 34968,
+      "sha256": "20930d26adf2c1f3059d4f87440464cb80c7f632ecb543beadfbe829bf44519d"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13G_spectral_modular_einstein_equilibrium.md": {
+      "size_bytes": 8320,
+      "sha256": "67eb662b785a190697a598e1e61fd130437bd9ffcfe291f3ecb2cb84d53bb5b2"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13H_common_physical_model_and_tests.md": {
+      "size_bytes": 15685,
+      "sha256": "d85702fea6f0efd11bedf044dcee51259a985283bf78108f68322112a9ded251"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13I_induced_gravity_and_consistency.md": {
+      "size_bytes": 4735,
+      "sha256": "4f3e88ad959b4a0dea60ab70680796f1b2e2373487538455576f841bd55c7c08"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13_REQUEST.md": {
+      "size_bytes": 59370,
+      "sha256": "a528243337f3cff26da1521b54ddf8132a7516d23c4d5a91590022eb71ad8258"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13_final_synthesis.md": {
+      "size_bytes": 15957,
+      "sha256": "6cf10803e9a6037ed2eccef4e43f0ab10a10b8273004fe97c3e12a7371112ad4"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13_literature_verification_ledger.md": {
+      "size_bytes": 4662,
+      "sha256": "72d69efc70722e4a586b167c24fe3316661efd334624cccc5b92a96fd886702e"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13_negative_controls.md": {
+      "size_bytes": 4009,
+      "sha256": "de85b1d668d3e5dba14c43fb68fb84eaff0dfa4dbb9265fd70dbb658823e1cb7"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13_research_log.md": {
+      "size_bytes": 6659,
+      "sha256": "b18c1702c52f95cd38b62c420a809b1e7cbdb35a5c8e7f1e15eb1072aa3a7bd2"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/WP13_theorem_dependency_ledger.md": {
+      "size_bytes": 6659,
+      "sha256": "13f2f22b08deb88f9a6135c458de246d9039bdf661f203835ff91a9e3da84e6b"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/manuscript_operational_modular_reconstruction.md": {
+      "size_bytes": 12842,
+      "sha256": "670fe109824682e7f8e29501f382f8bb209891e1e1ceb740f973527811df700d"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/requirements.txt": {
+      "size_bytes": 79,
+      "sha256": "f73c7498bbce2682100b92e5c3b59e423c5e5dace6661a4064980c72f9a6c911"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/audit_package.py": {
+      "size_bytes": 7721,
+      "sha256": "2e61a72f2bd122cfbcbcbf0f238bca025c05f6ab6db8e11bc73a388e61b686c9"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/curvature_compatibility.py": {
+      "size_bytes": 4276,
+      "sha256": "19fca21d47fe318d9a3243fee0e17885ee3673314457a09dd853c56f16ada509"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/equilibrium_domains.py": {
+      "size_bytes": 15826,
+      "sha256": "acd79d6d96b49aaab9c3a2cfbcb6e6fe25cf44ebfd7f7c26b1c235615de6faa9"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/make_figures.py": {
+      "size_bytes": 3370,
+      "sha256": "ee0114a079e99b1e6b7be4e00cf41cb5d3adef06b023cf11e49da4237964187e"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/modular_continuum.py": {
+      "size_bytes": 8664,
+      "sha256": "05cf7d3eca7eb4c0fd475d76471bd77c41367c258c08dcaba8c4f74b847ed39c"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/modular_weight_experiment.py": {
+      "size_bytes": 12776,
+      "sha256": "d4e2bafa00c885bfc678ebfc5e141297afba3b65bd0097d87b63b8315f7082ae"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/operational_energy_calibration.py": {
+      "size_bytes": 2691,
+      "sha256": "527af6f0880af7bb3648131cd44dbe604ca581747b6d8cec51c1d1768b79ae9f"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/run_all.py": {
+      "size_bytes": 1564,
+      "sha256": "e96a262fe94a0b07cc96907723a31131ee51573cb63fc86ac00c9dc204599059"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/code/spectral_modular_tomography.py": {
+      "size_bytes": 23290,
+      "sha256": "7a6182710eab74e979750f087edda0860838160eb07769d5134e29e75a9965ee"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/curvature_compatibility.json": {
+      "size_bytes": 5045,
+      "sha256": "5526062af9d9c08f18bad53e6a05332176e456e593d498aa879042d4f06974eb"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/equilibrium_code_ensemble.json": {
+      "size_bytes": 2744,
+      "sha256": "c8009fa7f76f3672be622cc9566eaf8ad621970a368cb610c870fa1945ff5661"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/equilibrium_gaussian_domains.json": {
+      "size_bytes": 6906,
+      "sha256": "9f53f64b8780d44696e57e77d8b79cb0249e2998da833d41444aa29a220a56d1"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/equilibrium_overlap_control.json": {
+      "size_bytes": 1156,
+      "sha256": "000886c59683bb7d649ae69af841e9d7d7741a31b17db2cb137245386ba9ccab"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/file_manifest.json": {
+      "size_bytes": 5969,
+      "sha256": "9f3a4a5749ada8cc28ab093178eba3cf68d4b39fd773de22439deabca551573a"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/modular_continuum.json": {
+      "size_bytes": 21617,
+      "sha256": "4eee48940f46139f190decd4d9e9af18ab35a014fade05fdd11d94bef1517e1f"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/modular_finite_obstruction.json": {
+      "size_bytes": 601,
+      "sha256": "be6439ded39eba7cff21874b6104d404de2fa512d86238e14d80a256de701e7a"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/operational_energy_calibration.json": {
+      "size_bytes": 4339,
+      "sha256": "f11682ee9e44a1bfcacc50250478853f0edc63e3c7cd5bc54016020ef68dd20e"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/package_validation.json": {
+      "size_bytes": 6347,
+      "sha256": "ba03b0b588725386ab3b53e262aa8245975e6a7dcbe1ef2ae0715c19b87f55e5"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/run_manifest.json": {
+      "size_bytes": 888,
+      "sha256": "81747eade8c5c05113944978825ac979b6aefb7402f53f5535d294bd3beea512"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/spectral_modular_results.json": {
+      "size_bytes": 66020,
+      "sha256": "098559861518441086fa08518f027ab9d562c7b4ae21157b6606f285eabcd3d2"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/spectral_validation.json": {
+      "size_bytes": 15888,
+      "sha256": "4731d18ff13f3fe88218a50f191ed5ca67218e1c2c1ed979458742e51383d6b3"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/weight_reconstruction.csv": {
+      "size_bytes": 1989,
+      "sha256": "6fa59f3f336438c8e08e1b599d0de913d16618a0fc3174fd081865e033bda9cd"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/data/weight_reconstruction.json": {
+      "size_bytes": 407672,
+      "sha256": "38482eaac77b3775654830e0f4b9dfed8d49290f713f4b3e18f21dae6d4a659b"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/figures/spectral_modular_diagnostics.pdf": {
+      "size_bytes": 27454,
+      "sha256": "538d5af9980f80f689922c24be2fbd0bc0854ee2865edff0031c461c0395d6d9"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/figures/spectral_modular_diagnostics.png": {
+      "size_bytes": 202463,
+      "sha256": "73b1f91f36e9daa06d14fd9a7ea5b6dcada50ee7dd5c89e11ad5959d952eb18c"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/equilibrium_baseline.md": {
+      "size_bytes": 8855,
+      "sha256": "e03f489bf9a3b21bd64423819d6a6a0899ac54a9e225c5056645e8f7796fefee"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/equilibrium_sources.md": {
+      "size_bytes": 5503,
+      "sha256": "b1ee2882dac87a12ac65247f16011cb1e7a1a8592895143c6d87490b5d31a0e9"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/modular_baseline.md": {
+      "size_bytes": 6315,
+      "sha256": "c7db862c68943d382826f9421a0a96cd7f9607fdf41339b0d5efe8116d06c896"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/modular_sources.md": {
+      "size_bytes": 9106,
+      "sha256": "881c9651947f64020a972b8b41d49f58943de21e69fb955bc40ce7828acca41e"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/root_baseline.md": {
+      "size_bytes": 2312,
+      "sha256": "ee39ce718c8d27b03ce827338df6c6cbee092a92d41ded57738083bdc8a892ad"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/root_sources.md": {
+      "size_bytes": 4289,
+      "sha256": "16472d1b66b5a137343acea3b771f4c31f9e8343608ceefa13a1193ec93d309d"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/spectral_baseline.md": {
+      "size_bytes": 9876,
+      "sha256": "a41d51745137869d9df755fcde3821b779369af3a19d03cbfcd16f5c6c13c247"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/ledgers/spectral_sources.md": {
+      "size_bytes": 7989,
+      "sha256": "096b0da5b8b9443de70b55b99f58dee32181803b75c2931b78acadd7f963cf40"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/logs/curvature_compatibility.log": {
+      "size_bytes": 117,
+      "sha256": "d35fcec667ebf4ee7af51162929344824b72e2b0c94e8602804c685208194571"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/logs/equilibrium_domains.log": {
+      "size_bytes": 184,
+      "sha256": "2857b7beb68617c5bb31d637904b4258f28910547014a4432c7cd0b2e9d8c204"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/logs/make_figures.log": {
+      "size_bytes": 32,
+      "sha256": "2ca0af017b9893e054226f6e36d5bcf23b8e47f789b50d3c0bd0fa2272fab9bd"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/logs/modular_continuum.log": {
+      "size_bytes": 206,
+      "sha256": "e4b4060bf3466fd07837bd8b75d946fb3efb38b7366a55051df19dc51ccde221"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/logs/modular_weight_experiment.log": {
+      "size_bytes": 1125,
+      "sha256": "0d115ad40f414e3cc9382e6386f1025aba742f051df79db4dbe9a252f9207345"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/logs/operational_energy_calibration.log": {
+      "size_bytes": 85,
+      "sha256": "4e1078b33d132193a52fcd372da49681c025ccdd3afba3dc76a4408be69a31fd"
+    },
+    "WP13_spectral_modular_gravitational_equilibrium/logs/spectral_modular_tomography.log": {
+      "size_bytes": 201,
+      "sha256": "6be9bd0dc7623f371dd1db55a846440e58592841c171f10d6acc748bda59bf51"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/README.md": {
+      "size_bytes": 3638,
+      "sha256": "769f86060ac679d3c26b242f98b08c40ffec5badde5d5e968a251c4188cec85d"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14A_operational_causal_intervals.md": {
+      "size_bytes": 19767,
+      "sha256": "a81b80cbec2eea242135fe699b81d8f0b3933365c63e119388956238a7eef5a7"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14B_spectral_geometry_of_operational_regions.md": {
+      "size_bytes": 17973,
+      "sha256": "22d48e97df20e8fe30d98d082d90fd7bd87a3b14910e585336c7353b5da3eb3b"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14C_operational_modular_localization.md": {
+      "size_bytes": 26674,
+      "sha256": "6a7fb4040104a9656270d5f653de1c154e48edc404d155b86be66845e3277526"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14D_spectral_modular_geometric_rigidity.md": {
+      "size_bytes": 10789,
+      "sha256": "b2dc1155d1216bfd8eff40b3a4837a441648b620dff781e54d1b0962509d42fd"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14E_emergent_causal_diamond_generators.md": {
+      "size_bytes": 18623,
+      "sha256": "96dada1b723fb9a72bd23f1ee0b5eac6826689d2c78edbf8aa944527e0f81d98"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14F_modularly_weighted_spectral_curvature.md": {
+      "size_bytes": 5096,
+      "sha256": "673b11d1021c6bc57fd3cd94a8412cd3fd8decfc486b22a2e07f7d1553ae9bbd"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14G_microscopic_gravitational_equilibrium.md": {
+      "size_bytes": 31756,
+      "sha256": "8d6bc403bd1031b37450beaa7febff6b8146f8654b0d8a80e652dde4cbd329c5"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14H_common_model_and_scaling_experiments.md": {
+      "size_bytes": 9906,
+      "sha256": "6f91a86d34cc686f3f0116ef42de6bc240c8c424acf19264931ebb49609c72e8"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14I_gravitational_implications_and_consistency.md": {
+      "size_bytes": 6728,
+      "sha256": "be101f699b1fdd2dfc63ba9c21efc520be4f8fc3beccf82a62a4279b3af752e5"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14_REQUEST.md": {
+      "size_bytes": 70090,
+      "sha256": "185acc55721871e34451e906553b8918ab04a3e810f8bf1a5f98633eab853e74"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/WP14_final_synthesis.md": {
+      "size_bytes": 15834,
+      "sha256": "bb4f76d7d59966feb110b7c5a4eb9359e49a523a8aaaaf05f6614fde67ac65cf"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/manuscript_operational_intervals_and_modular_limits.md": {
+      "size_bytes": 16265,
+      "sha256": "d39d120dd39f7a5442709dd11fbe4b38224ea3772f3915d7645b7a2368066694"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/requirements.txt": {
+      "size_bytes": 79,
+      "sha256": "f73c7498bbce2682100b92e5c3b59e423c5e5dace6661a4064980c72f9a6c911"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/audit_package.py": {
+      "size_bytes": 6656,
+      "sha256": "8c4f578dc280acf22c15babd30816091ec0c440fe8590bdc3ddfd06f6a8d1425"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/geometric_rigidity.py": {
+      "size_bytes": 4018,
+      "sha256": "4fe7f241114bfd281eb5d9b36c6fbe8862ecf607241e8852bb9dde388174d516"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/make_figures.py": {
+      "size_bytes": 2523,
+      "sha256": "417eb353f34b5a5e23d1955e9a3a3784adb16d8fe8ce0b57c45c6af2ea8a58f0"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/microscopic_modular_scaling.py": {
+      "size_bytes": 11162,
+      "sha256": "6f05e9a0e26a589221f7647ed65f3e8bb1cb6df5a90019003694b678fe01e51d"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/modular_compatibility_constraints.py": {
+      "size_bytes": 15530,
+      "sha256": "3ed81516efeba5b88b77565632289b81b31f5fa10d69a7ff3c9d0e173f6294f4"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/nested_curvature.py": {
+      "size_bytes": 3293,
+      "sha256": "ba4ad0b10d482b3624c220ed9ba37405708208d7bf28ebd58d2f860ab0495880"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/operational_intervals.py": {
+      "size_bytes": 16127,
+      "sha256": "dcbb825de9d609c6a04446096892517ec05745ce48d9aade17e24d68717f15f7"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/code/run_all.py": {
+      "size_bytes": 1751,
+      "sha256": "976a13cfe6168116022ef9b581831c0dbc024b41a119f90983e06db3a2e6fe7e"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/equilibrium_compatibility_kernel.json": {
+      "size_bytes": 9629,
+      "sha256": "00851826dd1c7e14fca2b04a5e5ce6f2f087635ee9dca17c2bdaba502073c943"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/equilibrium_modular_controls.json": {
+      "size_bytes": 2175,
+      "sha256": "29d5188847714c56cbd77383d3b6ee812de44e293be0626b53df045c523d937c"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/file_manifest.json": {
+      "size_bytes": 5768,
+      "sha256": "3ff09351b4dcf95e3f2825ab7a3bc59b4ef52a2622602562853eb7f53dfa759f"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/geometric_rigidity.json": {
+      "size_bytes": 4967,
+      "sha256": "f4b8444a35695846501e642c9b4d90cec1a18e73a0c0d8db7d52dc4f1d01c45d"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/modular_disconnected_control.json": {
+      "size_bytes": 813,
+      "sha256": "d0c97f72a1867b461278490d8807241c38470b6d9b69fe22b43b5efad0683b6d"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/modular_microscopic_scaling.json": {
+      "size_bytes": 52971,
+      "sha256": "1e71df8e1816010e48cce35da55802899fe6eb9185b5dcfdba8d677c805fc20d"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/modular_thermal_control.json": {
+      "size_bytes": 729,
+      "sha256": "64ba42cefbaaac04516db52aad8f6588b7caa093359558d08acb2a63b170f65a"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/nested_curvature.json": {
+      "size_bytes": 3458,
+      "sha256": "7f8a08cf7bd7a872935aa516efc1695496023f1d5e288e3d63a9b152ce89320f"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/operational_intervals.json": {
+      "size_bytes": 142246,
+      "sha256": "e43782aba912884da488855394e7706f249d1aca9ebb2db9bcc972d7fcdbd8dc"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/operational_validation.json": {
+      "size_bytes": 46112,
+      "sha256": "d162d5ce66245b9baeb97f8a28b5c0ca79719a35bfa276ebdbb13ba7b795803d"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/package_validation.json": {
+      "size_bytes": 3823,
+      "sha256": "4a2a17c25ddcb0b9f1274ba521ff69b987beadb657292de8e6643d672987132a"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/prior_package_preservation.json": {
+      "size_bytes": 379,
+      "sha256": "69f7e4a1e5e230e57a916bc83125fa7ba37b85befa788369e7ea0724c1dc30f7"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/run_manifest.json": {
+      "size_bytes": 1067,
+      "sha256": "b84cd2ff5d8af8eeab619844fa1752344f6c11fdf038eaa6430f751bb1378087"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/data/spectral_sections.json": {
+      "size_bytes": 35078,
+      "sha256": "31ee26f4f80d6458e6348e97fb5b52f0eb2aad644294eb7e56e3b690a6013b8f"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/figures/WP14_diagnostics.pdf": {
+      "size_bytes": 25797,
+      "sha256": "82d051a3410840161efb5f12a45def72cc84297c583d252cf8a5c187ddf45d97"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/figures/WP14_diagnostics.png": {
+      "size_bytes": 213618,
+      "sha256": "7dd9783610b51219cc70c9d336622ef0c79e69101dc0b6a956a90d9a4da44709"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/equilibrium_baseline.md": {
+      "size_bytes": 9277,
+      "sha256": "ae550cf1457a5fa9641ca8e77ecd2a5aa3647d7a984e1f53cca40b2d0af2d102"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/equilibrium_sources.md": {
+      "size_bytes": 3843,
+      "sha256": "7357f49935e7d4bb0fafadc262a6d6831f82c8727e7a37c19847372dc2f2e4f8"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/geometric_sources.md": {
+      "size_bytes": 2519,
+      "sha256": "7fa04072e0d0d4234c9a9307f3663b55ae0b42d08f6244f89ab2fc404c95df40"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/literature_verification.md": {
+      "size_bytes": 2615,
+      "sha256": "9eb78c794c9ed87f56b333dd0e047506f95ac80dee55640664549b720a4c1991"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/modular_baseline.md": {
+      "size_bytes": 8576,
+      "sha256": "11e0e7a9ea487df09d56a9d79e042338fdf379abfc68fa84a311349c2578ab05"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/modular_sources.md": {
+      "size_bytes": 8621,
+      "sha256": "1056f53c54b0dced3a5138bc9cbe47d748b79ce930df30a0a3422143e556b8af"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/negative_controls.md": {
+      "size_bytes": 8744,
+      "sha256": "764745c434d6f503dbeda22763469b282a41e67bb02c3eeca4b66c0a966e8b99"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/spectral_baseline.md": {
+      "size_bytes": 8794,
+      "sha256": "47f9b79e640dac744549938629a33302a660df6925e53e8984614a5852c9c600"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/spectral_sources.md": {
+      "size_bytes": 6540,
+      "sha256": "d7d297b1a74a45d34696f20db49b55aa9c84deedbae566b0523b868016c5ec5c"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/ledgers/theorem_dependencies.md": {
+      "size_bytes": 4244,
+      "sha256": "cfd2445497de49bb4f342e0a5d6eeebe4e1846d2416cf51e625283ae94ea071e"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/logs/geometric_rigidity.py.log": {
+      "size_bytes": 71,
+      "sha256": "55c8bed119ea6e24cd680d6a5a7eb974054aa570e92e211daa3e02fc3221a214"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/logs/make_figures.py.log": {
+      "size_bytes": 48,
+      "sha256": "0b5d24736b00d4a6fbbe2a1cda328784da0d01f45998a1641ca1ce0e3da1d0bf"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/logs/microscopic_modular_scaling.py.log": {
+      "size_bytes": 236,
+      "sha256": "57490296cb36e429ddb9dfe11a352c60b9bc8494a42e853e1f9f4606d1e87d59"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/logs/modular_compatibility_constraints.py.log": {
+      "size_bytes": 150,
+      "sha256": "41308d48f3a8efc854712891a2e129b219a568abd7d2885cb544c00197345759"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/logs/nested_curvature.py.log": {
+      "size_bytes": 94,
+      "sha256": "6b8fb0a30f0632bb7d1a240eb51686c9213fa56d97fb0d7e830d3eda6d770415"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/logs/operational_intervals.py.log": {
+      "size_bytes": 149,
+      "sha256": "b8cb469b55ce42ae4973de913b5043eb371b02a6539cb132347f7cd5041189e3"
+    },
+    "WP14_emergent_causal_diamonds_and_gravitational_equilibrium/logs/research_log.md": {
+      "size_bytes": 4723,
+      "sha256": "1f31c85a8b2a9044309e6cd28725886141a5afcebfc5cff76a8da3ce68e1e861"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/Quantum_Relational_Theory_Foundations_and_Gravitational_Equilibrium.md": {
+      "size_bytes": 186134,
+      "sha256": "379e50944a3484fb3098eead02d33e6bd3a6b648755b5049272fc363bb2a1f91"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/README.md": {
+      "size_bytes": 6350,
+      "sha256": "56dffae8e5081039119a69f75b934b3039cf52c012999a1266457306b46ed8d3"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15A_model_independent_qrt_foundations.md": {
+      "size_bytes": 15911,
+      "sha256": "242a4d0d6816491dd6e331fe3512295a446382efcf57065720905ea0501b735b"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15B_universal_spectral_modular_geometry.md": {
+      "size_bytes": 22803,
+      "sha256": "b458f2aec066c55e409e7c35a06b87a1a8be7c8e21c1fde4b832835863ead2f1"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15C_fundamental_quantum_equilibrium.md": {
+      "size_bytes": 23684,
+      "sha256": "ad7e6f14b9d2ea91e017d8ff09df5049d22d5ab0b3eaaf6d38be3e014065384b"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15D_relational_geometry_statistical_mechanics.md": {
+      "size_bytes": 18705,
+      "sha256": "55f32d7b1c1f9026626404abd568177647ac7ed99edfb33b177705f906595c90"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15E_relational_partition_functions_and_effective_actions.md": {
+      "size_bytes": 23731,
+      "sha256": "c1e3552d24ef24269031acd0384325a0a833d04ff3b3345e1a60d6502393f12a"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15F_physical_constraints_and_modular_charges.md": {
+      "size_bytes": 20804,
+      "sha256": "95ade39dc3be88bbf63802794468bd8144d01eb9ea8b3ffb65be87c97a430b7f"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15G_spectral_modular_gravitational_equilibrium.md": {
+      "size_bytes": 15358,
+      "sha256": "270debb77384b4364e7f170d261aeb6a7c57af1a1ce4d5a2fd7f156c009e760a"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15H_substrate_independent_realizations.md": {
+      "size_bytes": 17619,
+      "sha256": "799e98db17e50ec94234f108756c228532f549cd5674f992eb496ba3d1f67f15"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15I_unified_quantum_relational_theory.md": {
+      "size_bytes": 16085,
+      "sha256": "27922cd87f137a6b9b4bf5f2b8639b17d465d195c0d463b020e8c8009493cb56"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15_REQUEST.md": {
+      "size_bytes": 66192,
+      "sha256": "8687a315d34f8f19cdc29e734df4fc46dc2ffcb4fd19f3094c0f1c37535ad550"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/WP15_final_synthesis.md": {
+      "size_bytes": 18208,
+      "sha256": "86aea3d3f2961ef65a60b2bc0cdd165d69c2b88f0af21518a8d84da623193b63"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/requirements.txt": {
+      "size_bytes": 151,
+      "sha256": "75a573a212f5ce0c693c0277724a21b5ba5dd14c9f2fab2a944ef1572038398a"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/testbed_realization_dictionary.md": {
+      "size_bytes": 8264,
+      "sha256": "c009b3fdd7395dad4bcafd6407c3c8502a1e9e3b743acb1602886eac42f2dac1"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/audit_package.py": {
+      "size_bytes": 20098,
+      "sha256": "5ff9cd10e0513aed1479e2e2f45ed6b2f0caa6a71617ef8e8bb033fcda0a93f1"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/build_manuscript.py": {
+      "size_bytes": 11816,
+      "sha256": "7c84f2705a7b3f3349bb73d66bddcd99c2b75b6546d02b75a6ec7ccdce65f966"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/dynamical_relational_equilibrium.py": {
+      "size_bytes": 16272,
+      "sha256": "e6d9c45818a8940322d724d00fca2493a494da0412a09c334572a90749536e98"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/foundations_and_gravity_controls.py": {
+      "size_bytes": 3802,
+      "sha256": "e30f21cdfc89b28ff6424b4602e605e5c26a9ca389da884f39c14f275f78602b"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/make_figures.py": {
+      "size_bytes": 10704,
+      "sha256": "7a0adfc82f1c82a8bc6d5d26f0e037a5be7a14da54db5538c25052f6a5169b96"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/replica_variational_bridge.py": {
+      "size_bytes": 12086,
+      "sha256": "67be866ea4f4a80165161ab59d5982c924cfd490d9d8ec20b77eb7649a8df364"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/run_all.py": {
+      "size_bytes": 9273,
+      "sha256": "279155250af88a4ff21f1dd8b514688699f163940e178b60c61d7bb87079f1f9"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/code/universal_modular_equilibrium.py": {
+      "size_bytes": 8565,
+      "sha256": "7709194243baf049dff8f197d8a0e977dbd2b26fcb59c8f376cdd97224815f30"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/equilibrium_information_controls.json": {
+      "size_bytes": 2114,
+      "sha256": "0c36f1b1a8c49f8e3d534cee1a74753dc346c7681fa4f62341eb8fd87828060d"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/execution_dynamical_relational_equilibrium.json": {
+      "size_bytes": 1266,
+      "sha256": "117c09d8411c9dac911976f6cd0672c905f4fd01a9423ec65194d188bb75fad2"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/execution_foundations_and_gravity_controls.json": {
+      "size_bytes": 711,
+      "sha256": "1f08d6cf643ae8db1c78d62c2fd8d51e0b5fa6240a01deb00c5285960b2745c5"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/execution_make_figures.json": {
+      "size_bytes": 690,
+      "sha256": "21a5c6b3dbf84d25e984b5a26a5ce869638283a153c78d0ae401b3ca10fbdaeb"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/execution_replica_variational_bridge.json": {
+      "size_bytes": 704,
+      "sha256": "9aa305d54904a3a415bdcf5c70b9f639e9937f0865077369ecfd81840ac14275"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/execution_universal_modular_equilibrium.json": {
+      "size_bytes": 1078,
+      "sha256": "345802fed4ff75da03ff234b5e98e8e6ddc711ad146575c99b5af16da956c3a5"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/foundations_gravity_controls.json": {
+      "size_bytes": 1968,
+      "sha256": "c399d077423c3d95a2cf1a93333c890996361798beebbfa2d48030f591723dbd"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/modular_universal_controls.json": {
+      "size_bytes": 3867,
+      "sha256": "8764d933cbf814a7839779de4f567f035586e538cbff55408ccbada7fbb5e131"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/package_audit.json": {
+      "size_bytes": 4760,
+      "sha256": "c6694eaaee48d65c29a86a3797f091f338d6a0eb740303075b3f2ec4c02868b7"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/package_file_manifest.json": {
+      "size_bytes": 9778,
+      "sha256": "da479ac7330bf3f70be91836a24b44e5914447747b54facad0465a9beafc90ea"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/package_validation.json": {
+      "size_bytes": 4760,
+      "sha256": "c6694eaaee48d65c29a86a3797f091f338d6a0eb740303075b3f2ec4c02868b7"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/prior_package_manifest.json": {
+      "size_bytes": 43618,
+      "sha256": "02ffb22bac4b511b5cabed03baceebdee3726d07772c58e7a88273dbcb8f49d1"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/relational_exchange_trajectories.json": {
+      "size_bytes": 29243,
+      "sha256": "06fcd955592b73e0b73fabd25ef325270f6a273dd440823fd33891b4db08dbf8"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/relational_figure_arrays.csv": {
+      "size_bytes": 108911,
+      "sha256": "66d566b514f7a35c6e0c44c5d8d8e81997f8f665cc8ae356682aea9739ddb843"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/relational_figure_validation.json": {
+      "size_bytes": 2019,
+      "sha256": "2fba7ac3283a8e23deb4a5c5ec3c1355329cca5293284b963a88c43da0285c2b"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/relational_joint_equilibrium.json": {
+      "size_bytes": 10671,
+      "sha256": "d614b2945dd5bd52435b931fb762d9db1fc859b217c59b36e0673aa0f5a8c19f"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/relational_local_transfer.json": {
+      "size_bytes": 2726,
+      "sha256": "a23c4dbd9d6b1520691c33523898ca232a350f983d565edf8b6f3affef52cd19"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/replica_charge_ring.json": {
+      "size_bytes": 2193,
+      "sha256": "00053afc44c1cd885f2616c6624981e0465f5d4a2d5311af9890f2668c43013d"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/replica_fock_trace.json": {
+      "size_bytes": 1042,
+      "sha256": "d535d032e33a12003cac08a037bd090b80a0284743dab2da0b479f369e488168"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/replica_mechanical.json": {
+      "size_bytes": 1709,
+      "sha256": "ffe92a3cdbcdacbbf7ce1dd44889dc0299b8f25389cf6704016b384db884408c"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/replica_noncommuting.json": {
+      "size_bytes": 213,
+      "sha256": "2d6d0fa4921056589f625a75cbff371855bad00f047bbe8999f5fd996eecefa2"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/replica_validation.json": {
+      "size_bytes": 24699,
+      "sha256": "230a87c2df89f2735f407a15d81e8f6043b89bf4cba380f86b7144299e184229"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/data/run_manifest.json": {
+      "size_bytes": 6812,
+      "sha256": "5f67d77e083c600bfaa575684d0c7d082d39bb332cfc8001b2518294824d5a4b"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/figures/WP15_variational_diagnostics.pdf": {
+      "size_bytes": 45481,
+      "sha256": "1edee88ff4033af9e3dddcbe79302bd3c18da3e79560aaf05b7e1a1dd4a60c6c"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/figures/WP15_variational_diagnostics.png": {
+      "size_bytes": 418672,
+      "sha256": "f3bbb1721f5612a97e3ffd7b080f673a20d264717fc40b932afca661ab8452f9"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/action_realization_baseline.md": {
+      "size_bytes": 6786,
+      "sha256": "6ee4814abde622184df56132bf1497ecddcfca159c51d1ef1fa2a0d8e93c003e"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/action_realization_sources.md": {
+      "size_bytes": 4750,
+      "sha256": "5131b037e60302d97310899064e09b3ecf84fc774cea468965ebbbcf24bfcf9b"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/foundational_axioms.md": {
+      "size_bytes": 3514,
+      "sha256": "9abdceb0139f7115ed471d48b9900b80da422c93289dc887b9ac29205e2286f4"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/foundational_baseline.md": {
+      "size_bytes": 4177,
+      "sha256": "211987c206943027c0311a9ecc1ed274df425718cde932127811eb695b4817d6"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/historical_development.md": {
+      "size_bytes": 7192,
+      "sha256": "70820c5cfbdb40c1759be032557f4fbad662a9995436cf1bef565353f5da5941"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/literature_verification.md": {
+      "size_bytes": 3666,
+      "sha256": "34d7e6dc5711799e59899fa5163da750646b90d31deaa7a4b7e6985237e7ad51"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/modular_equilibrium_baseline.md": {
+      "size_bytes": 9051,
+      "sha256": "93b74f79d72477419b96fc710d146523c5b9a1efcbf30083fc1542b57075257d"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/modular_equilibrium_sources.md": {
+      "size_bytes": 10319,
+      "sha256": "4222753140e4c1228b9f5b3fbae7aa425b5dbd74c29439dbdf0a1b200748388a"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/negative_results.md": {
+      "size_bytes": 5926,
+      "sha256": "773810d8bfa6774b70b4537a207db5f893750b3cd77f35ef99c57aa8d6c639a0"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/physical_postulates_and_conjectures.md": {
+      "size_bytes": 3435,
+      "sha256": "e36d3ada1602fd41c0771e4154e84c2bd4edc272e5854e8c4cf469e1aa512164"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/statistical_baseline.md": {
+      "size_bytes": 9298,
+      "sha256": "ae9a6862e9641682c02e9fdfbd5bd9670c01734ab789371197fb999b9102d763"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/statistical_sources.md": {
+      "size_bytes": 4837,
+      "sha256": "c288c56c0d63383b5df86ce05d8dfd40a6fe547e4600fc2687d46ee84e9eeeba"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/theorem_dependencies.md": {
+      "size_bytes": 5399,
+      "sha256": "07aa364085d81595137822740ea421aaae5ee63289ee5cee81e0a39390ca3da4"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/ledgers/variational_principle_comparison.md": {
+      "size_bytes": 4658,
+      "sha256": "78930805de8e61944016ec1f355e4bec86e558a3504b4a731ac3e23110e013d5"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/logs/dynamical_relational_equilibrium.log": {
+      "size_bytes": 650,
+      "sha256": "6afb9f63d4a41aa13bc9f44ea70c071c2faedb39c2e4b7024b5c42c8e5f676cb"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/logs/foundations_and_gravity_controls.log": {
+      "size_bytes": 42,
+      "sha256": "bf49dcb343882c3571170097462f47242b7761808af721be1f7e7da32d4b24e4"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/logs/make_figures.log": {
+      "size_bytes": 307,
+      "sha256": "2ccbe07c0893ef35c9bb424dc2d86a46c91ccec3b56126fb70ec6e1ec8c042b3"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/logs/package_audit.log": {
+      "size_bytes": 1624,
+      "sha256": "2aa77f87557a4efa185e60db2ee476a00edbb5b410c53a4362e9ca8b9f686f4d"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/logs/replica_variational_bridge.log": {
+      "size_bytes": 89,
+      "sha256": "13ad76214cf74e74ca6e987fe8a600c358d761696ebc931ff9aa01d14f75eba6"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/logs/research_log.md": {
+      "size_bytes": 5114,
+      "sha256": "4c67bfcd1e1eadc1fb7b1e5e2d48a0ef2f0bd020fa028f7496c83dadabfaa6d3"
+    },
+    "WP15_quantum_relational_theory_foundations_and_variational_principles/logs/universal_modular_equilibrium.log": {
+      "size_bytes": 364,
+      "sha256": "1c00c90e49eefe5630e2b72014b85aea024e1ff9ab2c0acd737ba390b593ba5b"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/README.md": {
+      "size_bytes": 6596,
+      "sha256": "4be60d5710d65ef49fbb14bafdc9e2667f035e2b4c178747b5c15035ce946e67"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16A_physical_geometric_entropy.md": {
+      "size_bytes": 18972,
+      "sha256": "95d95ef4996b43a4bcb754ee40da72569458854bb39f66c003f9150c9cfede82"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16B_genuine_spectral_area.md": {
+      "size_bytes": 16711,
+      "sha256": "c8180162c597042e5f9206fcaf0656398611bb75769b236989d925e72569a0bb"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16C_asymptotic_resource_state_counting.md": {
+      "size_bytes": 16325,
+      "sha256": "06e1f2a15b819449ac38f77d2c5f8d77adc226e4ab4a8e0d8747d3cbf0de106f"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16D_boundary_statistical_area_laws.md": {
+      "size_bytes": 21487,
+      "sha256": "c052d506777d6ea5cb095e51f342d5195dc2e174d3bd0ae4c9225bd5b07b22bb"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16E_general_relational_statistical_equilibrium.md": {
+      "size_bytes": 18612,
+      "sha256": "18948adc9791b4f9825a9d978341655d5cc5fbc0ebcccb99ee4ee8c07d9f2b08"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16F_spectral_area_modular_charges.md": {
+      "size_bytes": 18232,
+      "sha256": "1eb1a766c95054276faf95d4b333532e68e4def2102bd05f87e81ab2203278c4"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16G_local_and_asymptotic_equilibrium.md": {
+      "size_bytes": 14653,
+      "sha256": "95a8012994308e14ea2ecb0a1d410144d76d3f6ee6f2209a3555dd6c6a9d569a"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16H_common_measure_and_gravitational_normalization.md": {
+      "size_bytes": 16946,
+      "sha256": "0cce73b6afd1455b48771f690f394218c07f2b2ea458e9bb95f333fcc705ec0b"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16I_substrate_independent_realizations.md": {
+      "size_bytes": 13922,
+      "sha256": "524bca5cdd80ad0f46cf86eed28b21d08d49cf4c0cb796150e3bc5da13b931be"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16J_spectral_modular_gravitational_integration.md": {
+      "size_bytes": 10921,
+      "sha256": "f40e6a13a150708df36917f05742e1318a2339355253a89ae77b54f94a620d4a"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16_REQUEST.md": {
+      "size_bytes": 63873,
+      "sha256": "1d5f0ae4a3458a9a5c5caee0a86804862b52ba4a899c365d65db29e1e1e627c2"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP16_final_synthesis.md": {
+      "size_bytes": 20302,
+      "sha256": "1af2a9c0c640bf509673f332758c0cc5f9bfb4724557389f285a41f8648afd25"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/WP_M_interface_report.md": {
+      "size_bytes": 5185,
+      "sha256": "1083263cda9f1ef7c4d25ca006c6152212c7f620b7b5092a9e753f34eaa58a38"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/focused_manuscript.md": {
+      "size_bytes": 33736,
+      "sha256": "f98ae8271c0d00b9e8d29741974adf64e86892176c472c5778b2b3c1815a40ab"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/mathematical_proofs.md": {
+      "size_bytes": 1441,
+      "sha256": "34513be0db987f21efb8ae5c80e3108e4110847ff0dffeca04f417a6e098c34f"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/requirements.txt": {
+      "size_bytes": 46,
+      "sha256": "06a930d964408a26c0053d5051aec33aa19cdf7ed2551f587186aeddb5cf71fe"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/research_log.md": {
+      "size_bytes": 6541,
+      "sha256": "1783841e774c92c019661269ae2aeef64abbadbf5d39bec851d8832d332ec5d6"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/code/audit_package.py": {
+      "size_bytes": 12382,
+      "sha256": "a1ba8d0c67300298d0e2b5701ad65c2b33812cf37c92a22836899fc7afd7c41b"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/code/boundary_counting.py": {
+      "size_bytes": 9589,
+      "sha256": "e64d486b031b9071d34ca971aaa819fc45213045435d2ba8dfa7d8d7d2be8fcc"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/code/entropy_fiber_obstruction.py": {
+      "size_bytes": 5341,
+      "sha256": "b916c3852d1bc6d9ac1f7dd282072a595e0568e698bfe432b7394b139a32d46c"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/code/general_sector_equilibrium.py": {
+      "size_bytes": 21146,
+      "sha256": "63d14835576e40906d2f7c2bc82dfced5adf2b9ffd64a26280a90cba315d010e"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/code/make_figures.py": {
+      "size_bytes": 3759,
+      "sha256": "42c349e5098b71eb9a38fe623e0fd02f7c11480e3644957e4de5c5a4f62d1eaa"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/code/run_all.py": {
+      "size_bytes": 4889,
+      "sha256": "31e9283896464ae54f517574c0a62102797a73df296db53a3045b34d76415e64"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/code/spectral_area_resources.py": {
+      "size_bytes": 12005,
+      "sha256": "9466cca1ff5e4adecf77cc6f06ac3be87a686979e88777f3350aa4229d21f04b"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/counting_replica.json": {
+      "size_bytes": 1339,
+      "sha256": "3e2181a5a92a0e11c14d5d9a653513187a4e2a0b0768eced4faf5dc7733066d8"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/counting_statistics.json": {
+      "size_bytes": 9164,
+      "sha256": "f5e81e86f49093c695211589d0014b8ba74a52a54e8ad49f068d6040d9641767"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/counting_validation.json": {
+      "size_bytes": 2093,
+      "sha256": "fb85f7b0e696cc04ccf0033b7df63816757872f012ec03d4da175470f7ad5319"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/entropy_controls.json": {
+      "size_bytes": 2938,
+      "sha256": "8a523f7783955a9d66e80a67c500b03e85e2bceffac8a5c11aa650c2d44d6ac6"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/equilibrium_asymptotic_controls.json": {
+      "size_bytes": 1536,
+      "sha256": "edbbaf2f57ebaa3252deb1be9c1567e4ec541d662303e5ad649d81cc638388e3"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/equilibrium_general_sectors.json": {
+      "size_bytes": 2379,
+      "sha256": "3479c38124cfb919a157ec41d016a42fd0571d42fbc755f05a696371ca75736a"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/equilibrium_thermal_spectral_hub.json": {
+      "size_bytes": 16021,
+      "sha256": "758414fd882e96d28ffa2368987953788fb46a3feabe89773c2f61cd9f70cb3d"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/equilibrium_validation.json": {
+      "size_bytes": 10978,
+      "sha256": "32cee6fd08eeb35486ece73f4638dde7fbc812d57503f8c6178f7faad09c9624"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/figure_manifest.json": {
+      "size_bytes": 759,
+      "sha256": "616c5cd2f71bcc71f5912511bf8ef9d8a7b499fd5e5633b505a4916a33fa0695"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/package_audit.json": {
+      "size_bytes": 15152,
+      "sha256": "982b79a9b03fb4403a5c6c32a805e157e547b49eb8a6f615d3e5dd2cde9446b4"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/package_file_manifest.json": {
+      "size_bytes": 10685,
+      "sha256": "8814331735e0cd109708adf9ef8f9cc50ff10983c8102ee0e4efc92cb11ed968"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/prior_package_manifest.json": {
+      "size_bytes": 60502,
+      "sha256": "d1081bfbc5915248cde1e19e37667de2ae786c0519608be4fabac88b9d3bb484"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/request_provenance.json": {
+      "size_bytes": 460,
+      "sha256": "1cbcbbf8b36e6f8d52c5614e24c2b8da596413a38ec2dc6123addff382a03f4f"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/run_manifest.json": {
+      "size_bytes": 6401,
+      "sha256": "8847af416601d1bbe14ebdee1b4a6c28e4cb539414c12e344c59c0e5874749a0"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/spectral_counting.json": {
+      "size_bytes": 4607,
+      "sha256": "d57374ffd0419eb5d3410573e3041c6ab36ce2752b2824104bd63432e79ce6bf"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/spectral_geometry.json": {
+      "size_bytes": 19876,
+      "sha256": "b554e72cb6da7b3c1219dd0c3106f0dc27ad30a9b7591770ddd52934ba72f9cb"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/spectral_instrument.json": {
+      "size_bytes": 2265,
+      "sha256": "12ceaa705107b26e60072deacabf089f85f405e562dad988ce01bf945aeda311"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/spectral_reliability.json": {
+      "size_bytes": 2504,
+      "sha256": "6f032aa25ff2dd7f4324b17e66c5ef3d3b941e08ae308646ee13130c01f03810"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/spectral_stability.json": {
+      "size_bytes": 1138,
+      "sha256": "eb6de90f9f22161dfa87771b30bfbaaaa666d4ca9fc1133f39b5130cc02de8ef"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/data/spectral_validation.json": {
+      "size_bytes": 25607,
+      "sha256": "1c0a1c28e91407e71d085a1db1a71d17df666befb021955354c65653db0f13b8"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/figures/wp16_results.pdf": {
+      "size_bytes": 20165,
+      "sha256": "0838ea366b0abc26b9d89ec639ad4a152200123f088c9f313b8d3bd449cc37f0"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/figures/wp16_results.png": {
+      "size_bytes": 211188,
+      "sha256": "6f38b2913eeeec3ac3e52e6d535ac1cb98e378f45af0a76820ebe0dec5b1a9cc"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/common_model_compatibility.md": {
+      "size_bytes": 4251,
+      "sha256": "00d0f2db937d2be1b73e624199b2297ba49cbc99ababffcf4d461db393febf71"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/counting_baseline.md": {
+      "size_bytes": 6795,
+      "sha256": "b883acf1227fa5d6a06db3f364989967e02968d42455254700f315301aeb84cc"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/counting_sources.md": {
+      "size_bytes": 6859,
+      "sha256": "ebb8d6b3e5c4a9ab2686e7a5c20204ca1f0d55283efa01dd9ab50506f12e060b"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/entropy_definitions.md": {
+      "size_bytes": 2191,
+      "sha256": "d7f7e80abd30c9977a87c98a0dc4cfbf99edd72c9c792b898dc16b2c8dc36f44"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/entropy_sources.md": {
+      "size_bytes": 1718,
+      "sha256": "d6973601da3d93514339830b1281a5c7e16d0f24971d9900039d066d2a0e8974"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/equilibrium_baseline.md": {
+      "size_bytes": 7020,
+      "sha256": "9a572a4502d7d90897d36db9b9a1d2c59b90a95a612e4cc16a1076ef68469c97"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/equilibrium_sources.md": {
+      "size_bytes": 4846,
+      "sha256": "57942a7f2a9bfa1ec817f1584faed7abeeb03f8e12d63b9cf9bd35d12ce75834"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/equilibrium_theorems.md": {
+      "size_bytes": 7710,
+      "sha256": "e45a076cc6c9a37abd4a589f9c9829e3b1c9509976808872ce47019e4e1bd96e"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/negative_controls.md": {
+      "size_bytes": 5642,
+      "sha256": "cf1308a8915b8112a5c0981fc9abf123e72ee4012bbaa76cfcac4ebe0592f378"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/primary_source_verification.md": {
+      "size_bytes": 6503,
+      "sha256": "55683eb54e6210be6d71d1f156069ff3003fc6c6915bfe76cf7de920adebcfdd"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/spectral_area_reconstruction.md": {
+      "size_bytes": 6126,
+      "sha256": "b9702b4859f2584053a806be5dda6a73ebdf99454fce39ca84e2cc3f737832e0"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/spectral_baseline.md": {
+      "size_bytes": 8895,
+      "sha256": "99b22103c3060eb4bd171ed7161f32cd4906cf2a082d7c56986c70ce701e0fb6"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/spectral_sources.md": {
+      "size_bytes": 4105,
+      "sha256": "c15bf1a0e5ed774a53ef84d0d4ce6119b1fc63eca54c0e533eb8d9b68a8d8711"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/state_counting_measures.md": {
+      "size_bytes": 5869,
+      "sha256": "01a1472916258e84821fbf41e7460971d6890b89bccb947115f5372a11b66602"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/ledgers/theorem_dependencies.md": {
+      "size_bytes": 4317,
+      "sha256": "abef9de54451ba734707d80e77b39d8707195018ebd99d73c611e0e38cf28654"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/logs/boundary_counting.log": {
+      "size_bytes": 503,
+      "sha256": "5dca8278325782ee88ae0fdcfec596aa18a429ab7118de07f39b5ee7abb6c460"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/logs/entropy_fiber_obstruction.log": {
+      "size_bytes": 51,
+      "sha256": "260b6a753b2948542c3a67c7b78dd8f2f6c2806afb5f7f0105379497737f2812"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/logs/general_sector_equilibrium.log": {
+      "size_bytes": 685,
+      "sha256": "20d77e2a3842b0475792498581ecde1833232369656b7582b69536f98fd80e66"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/logs/make_figures.log": {
+      "size_bytes": 90,
+      "sha256": "edec6ca45e6f4a37ae34db8514bf31256e4041617ec2fa8014b8f40b78deb963"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/logs/package_audit.log": {
+      "size_bytes": 1018,
+      "sha256": "9db8ee19d61864e52c07f9b853e052a1092d921fe0f6c08a9367943a12f42bf2"
+    },
+    "WP16_quantum_geometric_entropy_and_spectral_area/logs/spectral_area_resources.log": {
+      "size_bytes": 210,
+      "sha256": "7d7a42c60982fead12206697bf5a6e00c10535734206d6e8474b5ea3987466c1"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/FINAL_AUDIT.md": {
+      "size_bytes": 3007,
+      "sha256": "42a1fd48677a9a547e7c1a0fa8cc9e56206f37046de45afb90ce280676032f57"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/MODEL_SPEC_v1.md": {
+      "size_bytes": 10067,
+      "sha256": "26d3d263b1c94f5a8afdd4a1996c4409c608ea9426f4219b654cfaf7dacadf68"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/MODEL_SPEC_v2.md": {
+      "size_bytes": 4430,
+      "sha256": "fc15aaa8ee8c4489eade438ee317a1885a8078d342545a5d373b0e86ad7dab15"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/REPRODUCE.md": {
+      "size_bytes": 5055,
+      "sha256": "fde417244c4fb21f5279fe70726712263258a50a147642ea0d59fa506b7939c7"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17A_physical_relational_boundaries.md": {
+      "size_bytes": 15794,
+      "sha256": "d072912873d22926c5a68b2971fdab547b9b8197e2d320f89268eb6d3e3afa45"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17B_physical_geometric_charges.md": {
+      "size_bytes": 16995,
+      "sha256": "83d926713b84be4e8f16d2fa99e135b38f81bed6c8e9ebba5a7bbf9a6d2341d3"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17C_modular_generators_and_boundary_gluing.md": {
+      "size_bytes": 22493,
+      "sha256": "637942b58ca557d550a132a8f6c86c81993237fbe1b6e7efd4e35c75f8423c54"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17D_connected_spectral_geometry.md": {
+      "size_bytes": 30530,
+      "sha256": "f36e23ac153ef034d5ddb42496246dae55d11c82324c2fb2e2210e96cb029c67"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17E_connected_boundary_statistical_mechanics.md": {
+      "size_bytes": 14808,
+      "sha256": "948de5acfac57776b59bfd7206b18322c86fd78e567e13b62f88aac30753a1c9"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17F_reference_selection_and_modular_populations.md": {
+      "size_bytes": 12855,
+      "sha256": "c0904cd35dbea313571d16bb7e0b4a2597b71db8b8eed922cb9b3e9073749c03"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17G_local_matter_compensation.md": {
+      "size_bytes": 16129,
+      "sha256": "9b8ebcc551ab3b23f47d8a74525a6783db1e1c2c84cd455ccbb318427fd65138"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17H_common_connected_boundary_realization.md": {
+      "size_bytes": 17036,
+      "sha256": "4672fc8c49b645adcb75494dbbedf2e60ce6ebf5180ba3237a1146058876bf0f"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17I_common_measure_and_gravitational_normalization.md": {
+      "size_bytes": 15528,
+      "sha256": "f9be25b4dcde50830d5c7053db2a528efe474bd795278cc615e4450fa48683e1"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17J_spectral_modular_gravitational_integration.md": {
+      "size_bytes": 12230,
+      "sha256": "be1606d5cfd0a17b85665f8ef8965fab5ae0b0d855af3130012ce396d3e966c9"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17_REQUEST.md": {
+      "size_bytes": 63736,
+      "sha256": "7b8bb025025a09896540216bb893ced119e03dcfa76e141c711696141f4852ad"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP17_final_synthesis.md": {
+      "size_bytes": 20328,
+      "sha256": "d99c74928f0c6fca55a5246aa9b30171b9f1a3d699f5abad0fbb803058d81334"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/WP_M_INTERFACE.md": {
+      "size_bytes": 5752,
+      "sha256": "4773ea7a990aa94e7a652240b264b0d5fcd208cf52eec44fcd76c8e8d58a62cb"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/focused_manuscript.md": {
+      "size_bytes": 39914,
+      "sha256": "ab8115b5c57ad84710406423ff2d910904bdec2eba1afae4531523947738566d"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/audit_package.py": {
+      "size_bytes": 13265,
+      "sha256": "be18b18d2c33b9b2dd32641b1346179e25511224c630162da06522909885fe0e"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/common_model.py": {
+      "size_bytes": 7693,
+      "sha256": "e9c7177f3265881529d1465cd8fb1b407f711020d4137a629b93e4f1a90de5b2"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/connected_counting.py": {
+      "size_bytes": 7117,
+      "sha256": "15bc72d741d2d3be37cef2cbcdd2fa090352d77a6bc337344f92d2be4860b7d0"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/connected_equilibrium.py": {
+      "size_bytes": 20063,
+      "sha256": "853ac1c3e9bbc47fe507a69ab360bf6fa88c78e21928a53c0bf06971f79d4d42"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/connected_geometry.py": {
+      "size_bytes": 16452,
+      "sha256": "db6406d809539f00c1bae5e6e58813c18b53dcddcee45d25e743854c373fc0ae"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/make_figures.py": {
+      "size_bytes": 5830,
+      "sha256": "c71fefa587cdc28dfef56933ff04195291aafafa99e29c710ed0b593e8f90b60"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/preservation.py": {
+      "size_bytes": 3946,
+      "sha256": "eb695a20928eda8009784f2f4ba6cbcd86d9caaa650e883d079d4342baa892b1"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/code/run_all.py": {
+      "size_bytes": 5119,
+      "sha256": "9e07fd4a8c6d0a9854185e36b7f16802ea56b3ffd7e1855ad4b7c81acfecd99c"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/connected_geometry.json": {
+      "size_bytes": 68702,
+      "sha256": "90da4cce54f41a6c8736dde0322de270f3a66ff67e7ba30ea19c3e80132cfabb"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/counting_connected.json": {
+      "size_bytes": 7713,
+      "sha256": "bc45fe3aaa4070280398c2e22e27a73a5c0775c9390d42685295fcc45c4660c5"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/counting_validation.json": {
+      "size_bytes": 5030,
+      "sha256": "c498a40dcf07570f3c2a74bfaa1b77c1daf90484cff92eae1399bea072a5ff4f"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/equilibrium_connected.json": {
+      "size_bytes": 22556,
+      "sha256": "5c4878c0bf969b1cab297a3d03b551d0e159c547c6fa92e4b548043c2f8da9d2"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/equilibrium_validation.json": {
+      "size_bytes": 34650,
+      "sha256": "27f7e31cc59c3c85d2456f79dee7aee7b10aade21e96f0bd56b61cad3e6a1b73"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/figure_provenance.json": {
+      "size_bytes": 718,
+      "sha256": "853359d5ba0f1780af6f354f35a95195402059e35c123bf7eff2b3c5fdc84ddd"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/package_audit.json": {
+      "size_bytes": 4084,
+      "sha256": "1239aed81e7d77dc0708d1376c722ffeed82a6b740cf950ddbe6c5b25e209797"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/package_manifest.json": {
+      "size_bytes": 9381,
+      "sha256": "6cddb27e1318bdfa1045e294453dcbfb30e09950e12c562b3c23b1033407ec0c"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/preservation_audit.json": {
+      "size_bytes": 310,
+      "sha256": "b377a98438de57c2d8fdb2b1f9d12042b16f388d3401b05b8c6b34a72420a5d4"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/prior_research_manifest.json": {
+      "size_bytes": 162922,
+      "sha256": "926945c41535a00086d932c7ee146e2d35da1082e264c01e25bdcd6a7078b631"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/data/request_provenance.json": {
+      "size_bytes": 320,
+      "sha256": "73eb342c76d8f2de3bacd20d4cfae96979b042b0bfe506e19bb638270883e902"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/figures/connected_spectral_modular.pdf": {
+      "size_bytes": 36414,
+      "sha256": "e29f29f27781cede8e9a4120d50bf4f0e6d48017ec033fc2afe00b9c45bc6436"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/figures/connected_spectral_modular.png": {
+      "size_bytes": 260208,
+      "sha256": "4f2dfa23882800b118c1218cbfe976a91c986594c52f53a99e248bb1eeb6b703"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/baseline_review.md": {
+      "size_bytes": 4854,
+      "sha256": "b4a9c53098a0b9c8e7566185206f420dce76c2d1d92bee0f5dd03a0dd06578e8"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/boundary_charge_baseline.md": {
+      "size_bytes": 12447,
+      "sha256": "277c8380851923e82123f8c38f3e056fb4d176b8ced6b255341f43e5cd18a0fe"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/boundary_charge_sources.md": {
+      "size_bytes": 7196,
+      "sha256": "739a387de7286ab42c9b69ae5189636cf460542195fc984c125fad53d1ffd6b1"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/boundary_charges_and_symmetries.md": {
+      "size_bytes": 5045,
+      "sha256": "df3d191be5bba8e03317f1984fbaf404c37d038fddcceba557ac0b99f6e6a092"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/common_model_audit.md": {
+      "size_bytes": 5736,
+      "sha256": "4b10a26adf618c0529d0742a0eff6f0ce21c3099daaf44479af59eed514cc259"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/connected_geometric_gluing.md": {
+      "size_bytes": 5206,
+      "sha256": "73f64a6559724065b63b90e5954aad545eef98f1ee5f2a7bc4b4042a2509a8eb"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/connected_state_counting.md": {
+      "size_bytes": 3161,
+      "sha256": "1e152443c97a876e401b84b91ba1bbc6b5d18f1c9c8275d1cc2e7db28e619860"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/model_versions.md": {
+      "size_bytes": 2046,
+      "sha256": "b571d3505549a3633cd2f341893bfce84f4bd5210cbe27f01fec2802684c4e99"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/negative_controls.md": {
+      "size_bytes": 7889,
+      "sha256": "ccfb028a3d46e9d178740711a9b9233b47d920263f6b9aa6c3647ac4b4a386be"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/physical_boundary_definitions.md": {
+      "size_bytes": 2178,
+      "sha256": "98f0ea902ea6bc723d2420110d63b85598a8ca4b9736b7d89f470947d00e64c8"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/primary_source_verification.md": {
+      "size_bytes": 5184,
+      "sha256": "ccd83ffc58ed91802acba6e8f287b519029b2be6a25128058bc19fb56dbb6f46"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/reference_state_selection.md": {
+      "size_bytes": 2761,
+      "sha256": "7c479842bab990390c6f709e945bc1e74331206b2cef48ff29ca60ba9eabaca3"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/research_log.md": {
+      "size_bytes": 4302,
+      "sha256": "b17fc716f344b833008d474e15181415431652a1655e2f073031c5a0e7afbefd"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/spectral_baseline.md": {
+      "size_bytes": 11278,
+      "sha256": "da0805fc17db9613b5bbbd615717bb681cd3d99f75e68141ab7f7127cf641fcc"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/spectral_compatibility.md": {
+      "size_bytes": 4473,
+      "sha256": "d8cef6d7b9418551f763425da2fd72c47daee172fe40c1a2914916925bd291ea"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/spectral_sources.md": {
+      "size_bytes": 5047,
+      "sha256": "0e8d17446ccf62c660691ca0e4bfccbc8891ac756468e56b4b1efbbf1ed79258"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/statistical_baseline.md": {
+      "size_bytes": 5294,
+      "sha256": "cba038e71aa546723b2f61b67ec11c7b5394338e94879282e81dd2aa43754f0d"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/statistical_sources.md": {
+      "size_bytes": 3004,
+      "sha256": "640b181d598c66d62f8af25aa974e7d48647355559334f83553f17961561b3be"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/tangent_certificates.md": {
+      "size_bytes": 3374,
+      "sha256": "5efe156831c1f53a1992f6a4b60dc17ee92604c4f61fb62b0bb16de8e8ff3d47"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/ledgers/theorem_dependency_graph.md": {
+      "size_bytes": 3894,
+      "sha256": "3cf1e9be5c3028f99211a01fcc3e70c024480b8c5e7b25d21dbb3a5c77794127"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/logs/connected_counting.log": {
+      "size_bytes": 253,
+      "sha256": "161796f25ebd6cf6691c7c7e4d765c814021f4bda0dfc57695c732b0918b181a"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/logs/connected_equilibrium.log": {
+      "size_bytes": 531,
+      "sha256": "73eeb549b277c51e85127dfa51d4650e6aadf260c2dd9bdc7167fd3177a3abae"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/logs/connected_geometry.log": {
+      "size_bytes": 176,
+      "sha256": "080d2fb5c1d90a9c56d7ba3c88387d33c6e3109daf268bca972376e03a13f1c7"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/logs/make_figures.log": {
+      "size_bytes": 147,
+      "sha256": "cc72f44a443560c9b36253505099ec1e69e3e979e764c13e71b1388843c3f142"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/logs/preservation.log": {
+      "size_bytes": 310,
+      "sha256": "b377a98438de57c2d8fdb2b1f9d12042b16f388d3401b05b8c6b34a72420a5d4"
+    },
+    "WP17_physical_boundary_charges_and_connected_spectral_modular_equilibrium/logs/run_manifest.json": {
+      "size_bytes": 3478,
+      "sha256": "5122e2783159d135fc7635519e9600be3b84cc3b73a93b23493afc1ae20947fa"
+    },
+    "WP8_spectral_relational_theory/README.md": {
+      "size_bytes": 711,
+      "sha256": "4ca0797e6b67c54e63a5b657b6353d92d14141939eb418d4b58469a9c32667c9"
+    },
+    "WP8_spectral_relational_theory/WP8_final_scientific_synthesis.md": {
+      "size_bytes": 6846,
+      "sha256": "5fa7a5cc1f81c00e55217146f412ddf36ff59f7b8f6388d1ea2383a8202d5643"
+    },
+    "WP8_spectral_relational_theory/WP8_interface_selection_and_geometry.md": {
+      "size_bytes": 6844,
+      "sha256": "d12aa0404695c8e3260261cd9d3c23a9754c133d011760dc2db73c141965c5d0"
+    },
+    "WP8_spectral_relational_theory/WP8_mathematical_unification.md": {
+      "size_bytes": 7681,
+      "sha256": "f64d4d510e7ad4b007b269989519a6e147bf2ffedd986821302241f1777f2160"
+    },
+    "WP8_spectral_relational_theory/WP8_novelty_and_consistency_audit.md": {
+      "size_bytes": 8005,
+      "sha256": "a3b99a88ae37d0c8c784f7fcb3aea1b91ab7b36da53590fe0f4c0b1e3b28a05d"
+    },
+    "WP8_spectral_relational_theory/WP8_relational_resource_spectrum.md": {
+      "size_bytes": 4889,
+      "sha256": "079affd0e4b7bc7475fc0d1cf403b8b87e01e79df8469cad0f4d137262918d9e"
+    },
+    "WP8_spectral_relational_theory/code/README.md": {
+      "size_bytes": 1299,
+      "sha256": "557e269fe034305a32be6936c41a8ce62f84588aa3c54df53d08b09e3f4f61c5"
+    },
+    "WP8_spectral_relational_theory/code/control_algebra.py": {
+      "size_bytes": 9580,
+      "sha256": "a9f60521546feca0396cf24c910b725cb9d857c70663c8300abefe86a92c701d"
+    },
+    "WP8_spectral_relational_theory/code/crofton.py": {
+      "size_bytes": 4152,
+      "sha256": "c0c73d9b47b4cf2480c6f4642258749991ea08bdf9c69565e15eb56bc0c0e83e"
+    },
+    "WP8_spectral_relational_theory/code/plot_results.py": {
+      "size_bytes": 4440,
+      "sha256": "1faa3651e84d36518bfaee742fdcb06999a26f5311118719e773095199205f50"
+    },
+    "WP8_spectral_relational_theory/code/propagation_geometry.py": {
+      "size_bytes": 10698,
+      "sha256": "05aabd3549a4b360382cc6769d2870d781893c84f9b3b7f0ab280de62e696c28"
+    },
+    "WP8_spectral_relational_theory/code/spectral_core.py": {
+      "size_bytes": 7890,
+      "sha256": "cf8278c47b8eedd0407a5fccf7911d1c19d2a9733e629e59e9220ee96eeb4e25"
+    },
+    "WP8_spectral_relational_theory/code/spectral_influence.py": {
+      "size_bytes": 10455,
+      "sha256": "1a2d2e8b1cb946e1bc06ed11a28feeb99c7f73bae56c81d6ad1a2ed1ae1908ef"
+    },
+    "WP8_spectral_relational_theory/code/figures/wp8_summary.pdf": {
+      "size_bytes": 40824,
+      "sha256": "33df3bbb2a493d4e952749c420e29a980091b53b6c4b18678fde9d77401dabed"
+    },
+    "WP8_spectral_relational_theory/code/figures/wp8_summary.png": {
+      "size_bytes": 173123,
+      "sha256": "5a75b06c6cac8887d736a316be67968be6654e02bd657f189f58efd5be3c7931"
+    },
+    "WP8_spectral_relational_theory/code/results/control_algebra.json": {
+      "size_bytes": 1101,
+      "sha256": "dcc5ea5155b0fc074829d512f161f6874fc181ee2a5847aeed786eb8ac52ebaf"
+    },
+    "WP8_spectral_relational_theory/code/results/crofton.json": {
+      "size_bytes": 1097,
+      "sha256": "e9a087ecec9a80fe85ed020e17e4715f888f6a31039eb7f5e3b409a4dfd7326f"
+    },
+    "WP8_spectral_relational_theory/code/results/propagation_geometry.json": {
+      "size_bytes": 4118,
+      "sha256": "eee7b02707a6f66fbdd31cbf8cbc2563eb0c919efd0b49c810b2e5b4314fed32"
+    },
+    "WP8_spectral_relational_theory/code/results/propagation_geometry.log": {
+      "size_bytes": 4363,
+      "sha256": "d11dd2fc20f9a83c57ee5e3956ff27e8c359734cab152fd83db7a37cfdf01e92"
+    },
+    "WP8_spectral_relational_theory/code/results/spectral_influence.json": {
+      "size_bytes": 14559,
+      "sha256": "fff67ab2c82141d95a9842f8157698b04e33ee61685e3862c125f4ed51b7b1d8"
+    },
+    "WP8_spectral_relational_theory/code/tests/test_wp8.py": {
+      "size_bytes": 6331,
+      "sha256": "f46fc043ca0ac9696575769f034edc1196ec27287ce1df742e1497c4961ce4d8"
+    },
+    "WP8_spectral_relational_theory/paper/Makefile": {
+      "size_bytes": 230,
+      "sha256": "12d58a4415ed0eb007a11fba0fad2ff471228f8171297ca1032e83eb99828356"
+    },
+    "WP8_spectral_relational_theory/paper/Spectral_Foundations_of_Quantum_Relational_Theory.pdf": {
+      "size_bytes": 210121,
+      "sha256": "ac4d15592afac342dba80c0e1777ff113dee0dde0fbd1ff71e349f7fa2e9b300"
+    },
+    "WP8_spectral_relational_theory/paper/appendix.tex": {
+      "size_bytes": 6904,
+      "sha256": "035181fc13843f05aac7397710629f1866c458c73b1e70461d5c25a7b0b00cc2"
+    },
+    "WP8_spectral_relational_theory/paper/build.ps1": {
+      "size_bytes": 174,
+      "sha256": "2aecb61f6938bd19d461b4d64abcb13294c5fb634e703e8727cf3df9df210d9f"
+    },
+    "WP8_spectral_relational_theory/paper/main.pdf": {
+      "size_bytes": 210123,
+      "sha256": "f125d44a836e53462d0755a382c19c966910300ca9201f2653b3d09429dcfddf"
+    },
+    "WP8_spectral_relational_theory/paper/main.tex": {
+      "size_bytes": 46544,
+      "sha256": "f3c4a782d8ba0cc016c58d5037c713c49bad68e44e46fa2c56e3e389485b2b08"
+    },
+    "WP8_spectral_relational_theory/paper/references.bib": {
+      "size_bytes": 8521,
+      "sha256": "34c42f09335723f0f865f16e9648d0352c33180e02afc7520f409f9338d29be4"
+    },
+    "WP8_spectral_relational_theory/paper/figures/wp8_summary.pdf": {
+      "size_bytes": 40824,
+      "sha256": "33df3bbb2a493d4e952749c420e29a980091b53b6c4b18678fde9d77401dabed"
+    },
+    "WP8_spectral_relational_theory/paper/submission/cover_letter_and_novelty.md": {
+      "size_bytes": 3740,
+      "sha256": "7d7831dde61c243c173829885083d2e21642403e0c1769be973699573d862980"
+    },
+    "WP9_spectral_relational_curvature/README.md": {
+      "size_bytes": 1071,
+      "sha256": "8a1bb77e51ff24ce259dfac9272194e33d7a31e97f46ee38c3ea3d92d57740f0"
+    },
+    "WP9_spectral_relational_curvature/WP9A_exact_spectral_correspondence.md": {
+      "size_bytes": 5547,
+      "sha256": "7656792080fccf8e4da27c5aa1292e1f4652630c683801675b939d4d24a3fae3"
+    },
+    "WP9_spectral_relational_curvature/WP9B_multipartite_information_structure.md": {
+      "size_bytes": 4149,
+      "sha256": "b8fe87f519e96bdc6534052c26108a9047d5a77442ac2bde5ad53026812fa7cc"
+    },
+    "WP9_spectral_relational_curvature/WP9C_operational_cuts_and_spectral_geometry.md": {
+      "size_bytes": 4705,
+      "sha256": "23abaac89591cef07688d8ab3e6a1572a0f3bbfef2bc12ddd6636bf66eea46b0"
+    },
+    "WP9_spectral_relational_curvature/WP9D_spectral_regge_curvature.md": {
+      "size_bytes": 6668,
+      "sha256": "73f92d7206f06517c3b60d09bd6e2ef94b2746f8ed846fb8cc0c606e51d0f2b3"
+    },
+    "WP9_spectral_relational_curvature/WP9E_higher_intrinsic_volumes_and_gravity.md": {
+      "size_bytes": 3611,
+      "sha256": "70448ac70c09d5cb70abd89101229803e932ad2b5c3fafa6a52913f1b865532c"
+    },
+    "WP9_spectral_relational_curvature/WP9F_consistency_and_novelty_audit.md": {
+      "size_bytes": 5673,
+      "sha256": "48cc76958234d45ee2848cff1583ccccb8b11a3b94ba642a1fb722814a16dac1"
+    },
+    "WP9_spectral_relational_curvature/WP9G_final_scientific_synthesis.md": {
+      "size_bytes": 5990,
+      "sha256": "45cbd4fdf3f3844519cd29c214bc5058bfeecd887c5f89cf16902cc6638eb700"
+    },
+    "WP9_spectral_relational_curvature/code/common9.py": {
+      "size_bytes": 3425,
+      "sha256": "08512d66cc6043a7baf4b85bc207f6fde6015d36d06a8a26893770d07425ac18"
+    },
+    "WP9_spectral_relational_curvature/code/cuts_geometry.py": {
+      "size_bytes": 9641,
+      "sha256": "c20376af7929f2eebcfd8e5083885e3d3033803ce869d55db2751be3c928444a"
+    },
+    "WP9_spectral_relational_curvature/code/lattice_walls.py": {
+      "size_bytes": 6560,
+      "sha256": "00a818442543aacfb054cb7b0cdff3752dad281742d89471efe76a3b7d34e3f2"
+    },
+    "WP9_spectral_relational_curvature/code/multipartite.py": {
+      "size_bytes": 7476,
+      "sha256": "b2a57318cfe2e6da4731fd2a9b8623b942ec77d7cbb033ef2e142eb15116f473"
+    },
+    "WP9_spectral_relational_curvature/code/petz_jv.py": {
+      "size_bytes": 5878,
+      "sha256": "1f008d604d0fbe67556a54af415c68ed5b5b9909800a00b9ca837d6029e3cb84"
+    },
+    "WP9_spectral_relational_curvature/code/plot_results.py": {
+      "size_bytes": 5026,
+      "sha256": "9eaef5b7883d0efeb99512bf0e76a371318458f099ff04966b2028b89bc9ad33"
+    },
+    "WP9_spectral_relational_curvature/code/regge_sections.py": {
+      "size_bytes": 9704,
+      "sha256": "6fb57845d02220149b91f2532b15eb0c186918e5bc3c9db925e1a99d9354c4db"
+    },
+    "WP9_spectral_relational_curvature/code/figures/wp9_summary.pdf": {
+      "size_bytes": 40594,
+      "sha256": "48bdd9c539eca12ce2fc6543b74aee8bb3208aac9f44806decb9fcabb39e2cb9"
+    },
+    "WP9_spectral_relational_curvature/code/figures/wp9_summary.png": {
+      "size_bytes": 171016,
+      "sha256": "732c717ab543472ebe807d3fe74d98e3d7430f321b5c9b9ecbbb26292edd055a"
+    },
+    "WP9_spectral_relational_curvature/code/results/cuts_geometry.json": {
+      "size_bytes": 7548,
+      "sha256": "6dde44d8027081f77d76d3981a791b0d2b64b7b22a2615d5464ebb41c1a40029"
+    },
+    "WP9_spectral_relational_curvature/code/results/lattice_tables.npz": {
+      "size_bytes": 37368,
+      "sha256": "8064b16c941b30a53f009c87bcdba84ad135cd45fe2adcc93c2152ba5f6bc0dd"
+    },
+    "WP9_spectral_relational_curvature/code/results/lattice_walls.json": {
+      "size_bytes": 1126,
+      "sha256": "37fc2b7e7a2b4f5add620988e9a2771ef190b58194de7d76c474bee10c31825a"
+    },
+    "WP9_spectral_relational_curvature/code/results/lattice_walls.log": {
+      "size_bytes": 100,
+      "sha256": "8d9bf90e664265619a8ef2307a181f86d176441c917b74473f058865e402d1e0"
+    },
+    "WP9_spectral_relational_curvature/code/results/multipartite.json": {
+      "size_bytes": 1586,
+      "sha256": "e7ee2af1d357a8621f867abf5b128e2987fdaff67101e9ac329dfc910793292a"
+    },
+    "WP9_spectral_relational_curvature/code/results/petz_jv.json": {
+      "size_bytes": 19356,
+      "sha256": "f07fd1d4dd0cb23cab7417a79225add0b0a934359e387f6eff29f17792c523b5"
+    },
+    "WP9_spectral_relational_curvature/code/results/regge_sections.json": {
+      "size_bytes": 2465,
+      "sha256": "fdebf68afde71941ff3a6a29ecb0654597167d005bec76ba003c2e16ca8f65a3"
+    },
+    "WP9_spectral_relational_curvature/code/tests/test_wp9.py": {
+      "size_bytes": 5039,
+      "sha256": "06d448b86dcd066ff1ff34f01e31075a375f512f5e85616f4c3e032231989b16"
+    },
+    "WP9_spectral_relational_curvature/paper/Quantum_Information_Flow_Asymptotic_Spectra_and_Cut_Geometry.pdf": {
+      "size_bytes": 180803,
+      "sha256": "b82748a5cb6e256bd246ec7a394ea695e4337d8f230977a4a59c3ccdb9599e74"
+    },
+    "WP9_spectral_relational_curvature/paper/appendix.tex": {
+      "size_bytes": 3954,
+      "sha256": "c466ea47ea2b576ac8b84cdee826d1b5682267d79839b3fd3cc1527dc9d52ff3"
+    },
+    "WP9_spectral_relational_curvature/paper/main.pdf": {
+      "size_bytes": 180802,
+      "sha256": "55eb30a568568b4b6aebe2b63ad3f5d7042bdef7c645f52a7665055aca1cacec"
+    },
+    "WP9_spectral_relational_curvature/paper/main.tex": {
+      "size_bytes": 34188,
+      "sha256": "13b6de380ec7f1be71f16e355600a2b3714d4471c5dac1c8038a4a24c8eff015"
+    },
+    "WP9_spectral_relational_curvature/paper/references.bib": {
+      "size_bytes": 4432,
+      "sha256": "fb51bc9b5cd962184e36e0c505be347d2d6e26941a68e5830f68c7284c369c94"
+    },
+    "WP9_spectral_relational_curvature/paper/figures/wp9_summary.pdf": {
+      "size_bytes": 40594,
+      "sha256": "48bdd9c539eca12ce2fc6543b74aee8bb3208aac9f44806decb9fcabb39e2cb9"
+    },
+    "experiment1/README.md": {
+      "size_bytes": 2855,
+      "sha256": "ca677edc27f759fcf82ac9784c1c9b2472093b69331acba812e38518c8c532e0"
+    },
+    "experiment1/results/continuum_limit.json": {
+      "size_bytes": 2033,
+      "sha256": "91ecc933825cecb40e0bbebdb37f58381b39570c50d4597007ae21bc3ce892f0"
+    },
+    "experiment1/results/control_costs.json": {
+      "size_bytes": 10366,
+      "sha256": "e79ec48c3e94ada03476a8dcfcbc27370ab9b045f5faf9c203ed42e39dbeb960"
+    },
+    "experiment1/results/control_log.txt": {
+      "size_bytes": 855,
+      "sha256": "f6428f9f636b12e29702dd634c78318ba3eeed27ce82df4dd7666885ce8d4622"
+    },
+    "experiment1/results/control_log_serial_partial.txt": {
+      "size_bytes": 199,
+      "sha256": "91bfc432a261f2919c8859428dd7071dd4e1f23c03e869fd6e302a2c3096afe7"
+    },
+    "experiment1/results/fig_geometry_benchmarks.png": {
+      "size_bytes": 121115,
+      "sha256": "7857be70fddb22a5f1cc62199e55ec5e9209cb47d78aca026df732b2736971f3"
+    },
+    "experiment1/results/fig_network_geometry_largeN.png": {
+      "size_bytes": 109836,
+      "sha256": "b1f761c6876cba8fc72da9e364d8df2f56812264b79cefedd790d574b2fbe79f"
+    },
+    "experiment1/results/fig_theoremA_time_blindness.png": {
+      "size_bytes": 92309,
+      "sha256": "28bb47bf1b3dc33f52a30096cd2304cdbe2582b92bdf8d011d574a6f16c3c0ac"
+    },
+    "experiment1/results/fig_xxz_ensembles.png": {
+      "size_bytes": 95213,
+      "sha256": "eaef2fc879de7a05bd9da6ab41db908dc5a5a8112cfc01f7ae3bced3be78fda9"
+    },
+    "experiment1/results/geometry_benchmarks.json": {
+      "size_bytes": 6500,
+      "sha256": "5c9ddbf45bf17e7504f7631678e27ab57a4ddfc9b1454828e208a31c40118d05"
+    },
+    "experiment1/results/network_geometry_largeN.json": {
+      "size_bytes": 4007,
+      "sha256": "93f9f3d9b8897e701f3e1214368e49c3cfa0ac263052f15cf0d020d32b314184"
+    },
+    "experiment1/results/theoremA_demo.json": {
+      "size_bytes": 3512,
+      "sha256": "0e791cf3b249a23a604b31255bfb4e3895d8e9681d22a5bebc50a8bef29b514d"
+    },
+    "experiment1/results/xxz_ensembles.json": {
+      "size_bytes": 22411,
+      "sha256": "558639593b3563dfb9bfca5e7960ef40d86556c7526e82bab5885ca9dd65e99e"
+    },
+    "experiment1/results/xxz_ensembles_raw.npz": {
+      "size_bytes": 1199895,
+      "sha256": "38d4424b0caa6e323644e9c17e9fff96990c28527a1582de457beabb319eb94f"
+    },
+    "experiment1/results/xxz_summary.json": {
+      "size_bytes": 6705,
+      "sha256": "bab706166fe77f63fa6644a2cdf80a2aee4891de3a02ae26405d468d012f2e3a"
+    },
+    "experiment1/scripts/analyse_xxz_results.py": {
+      "size_bytes": 3471,
+      "sha256": "fe517aefbd8ee49e8c9e9578ab833582068d661c41f4763e51692293951db9a7"
+    },
+    "experiment1/scripts/run_continuum_limit.py": {
+      "size_bytes": 3756,
+      "sha256": "860ee7f8ae78f3d71bb5df906a6b54d1755cf8a77f44e8ead9ce87792fa6233b"
+    },
+    "experiment1/scripts/run_control.py": {
+      "size_bytes": 4667,
+      "sha256": "f8dc9aa305350b1ac8eb43dcfda3b750146d9793c51838452e893bd089424521"
+    },
+    "experiment1/scripts/run_geometry_benchmarks.py": {
+      "size_bytes": 6130,
+      "sha256": "bce603c36315aeed35f328213acc46c305008a1d252453ab5e8951eba40ce67e"
+    },
+    "experiment1/scripts/run_network_geometry_largeN.py": {
+      "size_bytes": 3989,
+      "sha256": "dbbef58f554564d11146562dc390a86296ddc5cc5520a2706a8eca703d4eccfb"
+    },
+    "experiment1/scripts/run_theoremA_demo.py": {
+      "size_bytes": 2909,
+      "sha256": "85521fc94deecb70f686bd290688667f199ec9ae1c3a9b8898650eaf11010e92"
+    },
+    "experiment1/scripts/run_xxz_ensembles.py": {
+      "size_bytes": 6579,
+      "sha256": "7f0e2c37ea84bfb9d4749f6accd78953dc4757a648d5f0f571e436ad071d3883"
+    },
+    "experiment1/scripts/test_core.py": {
+      "size_bytes": 4781,
+      "sha256": "36979dc285aed416911cfd00b28e07b4350b18ebe5cf84f4e4d80f1c17ffd8b9"
+    },
+    "experiment1/sgeom/__init__.py": {
+      "size_bytes": 775,
+      "sha256": "8b9dab1b09e5e84a0a3266332714b42a95a96fe59a7e44ba7f3131d6bedee958"
+    },
+    "experiment1/sgeom/behrend.py": {
+      "size_bytes": 3129,
+      "sha256": "8c9bf3a9116b4ef0b8b1524ce3fcae7155bd44eec7b2db26f3e30f6b9c65e71b"
+    },
+    "experiment1/sgeom/control.py": {
+      "size_bytes": 3972,
+      "sha256": "251228e33280622584497ac45e971ee7e78a2e1871b61640d9cb6467caeb7dca"
+    },
+    "experiment1/sgeom/hamiltonians.py": {
+      "size_bytes": 4576,
+      "sha256": "380cdd22aaffe186885d96c8eb3860e5a64762a97dfc5022786333a009d99f05"
+    },
+    "experiment1/sgeom/meanwidth.py": {
+      "size_bytes": 3990,
+      "sha256": "0d1b07cb12dd3bcf67e25f37a49a766a5b9957f91f9d2d84bcecac4d009ca387"
+    },
+    "experiment1/sgeom/metrics.py": {
+      "size_bytes": 4960,
+      "sha256": "30a65f4d6b320b354af359d0a6cab4e6b289ae081effff70de772ea3b1ea3394"
+    },
+    "experiment1/sgeom/network_price.py": {
+      "size_bytes": 8136,
+      "sha256": "4a26879acc8549b0498e8de6c9c136f55609c38264ae1d26d54e6bfdd550718e"
+    },
+    "experiment1/sgeom/quantum.py": {
+      "size_bytes": 3826,
+      "sha256": "a00ef8d93b41f4b36a4cac77c1ac30952b14281dda5c4acd702ad3417ae2c856"
+    },
+    "experiment2/README.md": {
+      "size_bytes": 1848,
+      "sha256": "b16565db49b9f10b96956bee91d1a67eac633c0ccc770c82f66bc261f579c1d4"
+    },
+    "experiment2/bw_entanglement_spectrum.py": {
+      "size_bytes": 2522,
+      "sha256": "38721b64460aad836528362b735404f7a2263dcb35de0d7ee7ff1ea31db2d3f9"
+    },
+    "experiment2/entanglement_algebraic.py": {
+      "size_bytes": 4738,
+      "sha256": "779098696d6770245d8d64635868a0abc357085825fd1b1760905d8f0da8cf30"
+    },
+    "experiment2/history_interior_test.py": {
+      "size_bytes": 3698,
+      "sha256": "454fac829fe1a9c6e2b0760fde136977f491f60cd0623c68efd7ef3b066c65ea"
+    },
+    "experiment2/modular_velocities.py": {
+      "size_bytes": 6351,
+      "sha256": "58300c99b7c3498fff54c3161ddfab9fee38fc606bb3a772296c0aef3e3c4dc7"
+    },
+    "experiment2/multipartite_resources.py": {
+      "size_bytes": 9638,
+      "sha256": "10727fe17b0712baea632cb5c68266e888aefa527091a32047d514558cd78d0b"
+    },
+    "experiment2/quantum_graphity.py": {
+      "size_bytes": 4191,
+      "sha256": "ed13e1f784ee2350938f31b529860ce65a5e5dcdbeae024600e4e77e3eb42bba"
+    },
+    "experiment2/quotient_geometry.py": {
+      "size_bytes": 7105,
+      "sha256": "c9beff25feb29aaaee91efe5168e2d9af210230ed1e40dc0be8cc8b10c76fc99"
+    },
+    "experiment2/relational_rewriting.py": {
+      "size_bytes": 7912,
+      "sha256": "8e772d77f9bfde50c86963c9335907aa28de1841bff8fb8e1eb58ca0a0694e95"
+    },
+    "experiment2/rewriting_history_geometry.py": {
+      "size_bytes": 2237,
+      "sha256": "b5cad18ddc63e21d16e0ebda31fed017e464c491695af0f7e0f17c6910c7afed"
+    },
+    "experiment2/results/bw_entanglement_spectrum.json": {
+      "size_bytes": 3194,
+      "sha256": "e6f1fd802cde11564d0996ff7d1ba909897c904db42545c82d2381d0499acd07"
+    },
+    "experiment2/results/entanglement_algebraic.json": {
+      "size_bytes": 2137,
+      "sha256": "4e592f3db906199092caf70f0b6c3edecbdb3d7c3c9bf1f6c32e9bf25ae5ceaa"
+    },
+    "experiment2/results/history_interior_test.json": {
+      "size_bytes": 10507,
+      "sha256": "dda19a0f04942d5682ab4f83d2d7cba224050555c607b23ac43180d3b6c456bb"
+    },
+    "experiment2/results/modular_velocities.json": {
+      "size_bytes": 3880,
+      "sha256": "a4f4b643bb3830e4fd566356ac8b31e9c02b126fdd09b70d749c0c55aee09433"
+    },
+    "experiment2/results/multipartite_resources.json": {
+      "size_bytes": 4175,
+      "sha256": "57371bd6829b9b012f32cfef5cdd610cfd62fbad9ade2029e5e8ce762bfda037"
+    },
+    "experiment2/results/quantum_graphity.json": {
+      "size_bytes": 2201,
+      "sha256": "9c818c13466780479a98f91248c39ec336af86023b84fd05382e7efe8167b91b"
+    },
+    "experiment2/results/quotient_geometry.json": {
+      "size_bytes": 2041,
+      "sha256": "e75afebc1e3efdbeecb4063892ddbac0bdbbffb8b8ae935ab70089df3d703175"
+    },
+    "experiment2/results/relational_rewriting.json": {
+      "size_bytes": 8233,
+      "sha256": "bf0841a48d43a856dd1fb84a0a2035da066a831553327cc538a6108bceb3b5a1"
+    },
+    "experiment2/results/rewriting_history_geometry.json": {
+      "size_bytes": 897,
+      "sha256": "9876eb83c555a29f640bb31dcf499ed4a93ac62cfee956ad4c6fa09c919e7137"
+    },
+    "experiment3/README.md": {
+      "size_bytes": 1854,
+      "sha256": "34e85dc1535e399ec1baf546a366dc6d021c717ce7f5a0669768eca70a468d5a"
+    },
+    "experiment3/A/causal_spacetime.py": {
+      "size_bytes": 7823,
+      "sha256": "f77028e8fb192ff1fcb718735c8b6c941f39f6812e8ad8100ea9872050c4835a"
+    },
+    "experiment3/A/confluence.py": {
+      "size_bytes": 8478,
+      "sha256": "ce7ab4fa8416fe875dcae4ecce19b7e675332eff924b43f2061ef88f06713f59"
+    },
+    "experiment3/A/results/causal_spacetime.json": {
+      "size_bytes": 11466,
+      "sha256": "e44648eb76a70626a8b02b2b2072aee872f7b4d7100a5477e94076ce080daa6e"
+    },
+    "experiment3/A/results/confluence.json": {
+      "size_bytes": 1769,
+      "sha256": "4130479575ac8d28085438e0ddcf1e52dd39b78cbeafcce747d03454ba44b4f1"
+    },
+    "experiment3/B/curvature_calibration.py": {
+      "size_bytes": 6781,
+      "sha256": "ee233240b61777f1f5eaed6f4304550b080e9fe5bd5fd8fc2dfbdff02105e308"
+    },
+    "experiment3/B/geometry_actions.py": {
+      "size_bytes": 6899,
+      "sha256": "a7ad52d87ef8da25688988e864510cabd77b8f3ff9db8f6c06d8deee49da05d9"
+    },
+    "experiment3/B/matter_response.py": {
+      "size_bytes": 8016,
+      "sha256": "7c09177b65d8c8f1a457ed5567460c7b3a1462f177ae6da1f5297f58e08b5eea"
+    },
+    "experiment3/B/results/curvature_calibration.json": {
+      "size_bytes": 3494,
+      "sha256": "7e18728a1bda5a9e4503e11664c79440699a61e528f87d156ed4ea3db9b4252f"
+    },
+    "experiment3/B/results/geometry_actions.json": {
+      "size_bytes": 3319,
+      "sha256": "d66c5b45bfa0d4868dc42510284fecb0378baa3b099fc158cc7a7afb38527a88"
+    },
+    "experiment3/B/results/matter_response.json": {
+      "size_bytes": 4737,
+      "sha256": "34ff974b1a38cf6768ce19789e492d8e0d91b9b0451f592f3eb84e35c49974c4"
+    },
+    "experiment3/C/history_entanglement.py": {
+      "size_bytes": 9415,
+      "sha256": "73b6cc90d4850f4ea27ac170564151fcc98719b739506834f108222fc1cb288e"
+    },
+    "experiment3/C/modular_first_law.py": {
+      "size_bytes": 5466,
+      "sha256": "857b1755c572f14e6f9a91d39274715c157eeb8bdcdac79cd6ee769f87e26412"
+    },
+    "experiment3/C/scalar_probe.py": {
+      "size_bytes": 5682,
+      "sha256": "29765dd597416606d116467f67ac7613724dd1aa1ffed7d3db7b0fdcff780786"
+    },
+    "experiment3/C/results/history_entanglement.json": {
+      "size_bytes": 3865,
+      "sha256": "8a8b46ae643d6cc7f90c2745cd7af8e62060ade3ef3afa1640e907761df68e2c"
+    },
+    "experiment3/C/results/modular_first_law.json": {
+      "size_bytes": 4018,
+      "sha256": "e1ba3d39a5be103887e52d6e578f694c84dede0441c106ae42540e3ee732303f"
+    },
+    "experiment3/C/results/scalar_probe.json": {
+      "size_bytes": 1313,
+      "sha256": "198b50b6652e9678976f78024afc32fbd1df9234f5af309cf5950cfeb32ce8bc"
+    },
+    "experiment3/D/audit_wp2_claims.py": {
+      "size_bytes": 5419,
+      "sha256": "e98054f79fee204d28ab043b554cdfb4aa0c0fc5b05b936e3dc0bb321b46bff9"
+    },
+    "experiment3/D/results/audit_wp2_claims.json": {
+      "size_bytes": 1054,
+      "sha256": "33a94014fe6cf3e425193e8aa9c8dd4cf0f1f8c8bffdd2ed10086fd9666da601"
+    },
+    "experiment3/common/causal.py": {
+      "size_bytes": 8180,
+      "sha256": "dc9d1c7f32356c8c8a5e70c71655aa331ed346c3c78ae12e22f37eeb1a48eb3c"
+    },
+    "experiment3/common/rewriting.py": {
+      "size_bytes": 7429,
+      "sha256": "23efc84382ea1ea0702155eedab3cf7aaceaeec1db881a45c95c87f5eebe1e36"
+    },
+    "experiment4/ARTIFACT_MANIFEST.json": {
+      "size_bytes": 10951,
+      "sha256": "367142bedb7f8e1a0b9691101bef81d4147c2a5a6ae050b0cba2269c1d37f72c"
+    },
+    "experiment4/LITERATURE_VERIFICATION.md": {
+      "size_bytes": 8375,
+      "sha256": "14023fc651431d55e7957ae501d607316f23435946c77a8675fd2f8ecc58e4f1"
+    },
+    "experiment4/ORIGINAL_WP4_BRIEF_RECOVERED_PARTIAL.md": {
+      "size_bytes": 20312,
+      "sha256": "7f6728c3ed9ad72ac6893e1adca9bec41e17218d8e4e6ae56ed699052e673fde"
+    },
+    "experiment4/README.md": {
+      "size_bytes": 5076,
+      "sha256": "2036a7e05a4abe4b89ec6c2a5dbbd615e6d76241c4f9c79bd45ec02e2aaf00cf"
+    },
+    "experiment4/RESEARCH_LOG.md": {
+      "size_bytes": 6662,
+      "sha256": "0f5718efd6c220bf8329eac318e6a1dddbe08c2372f84013ca8d9066816bf02e"
+    },
+    "experiment4/VALIDATION.txt": {
+      "size_bytes": 861,
+      "sha256": "db2dbfdf46c2875370fa2615984d6ecd81e1d0b18f0ac9bbc472229fe3ae6e4f"
+    },
+    "experiment4/geometry.py": {
+      "size_bytes": 5321,
+      "sha256": "ee5c32cf17aa2c498184fd5d44227e21b3e6bf1d0b949486cc0d475541a327cd"
+    },
+    "experiment4/A/foundational_checks.py": {
+      "size_bytes": 2683,
+      "sha256": "26b7a08966e726a0d25bf0c275d6b428592c0d2823a1b718669236a947a0f277"
+    },
+    "experiment4/A/signalling_vs_decomposition.py": {
+      "size_bytes": 3788,
+      "sha256": "acea703741fa6dd4e455abe0f805b72bcfae8085a9546651f7f63b8075cb864b"
+    },
+    "experiment4/A/tps_binary_encoding.py": {
+      "size_bytes": 2016,
+      "sha256": "e8ed343f10ff93bf39361684e5c2694c5eb73a9aac09598140af297881c073d1"
+    },
+    "experiment4/A/tps_from_spectrum.py": {
+      "size_bytes": 5205,
+      "sha256": "73b46e59869a8ed57c8ddff45171ef953f2e93cfb10562c6b6706ffcbe4152e5"
+    },
+    "experiment4/A/results/foundational_checks.json": {
+      "size_bytes": 1712,
+      "sha256": "023a4ba4b56c13148fbb1703157623ab8fdc01e407f7c336a914669a2276fb27"
+    },
+    "experiment4/A/results/signalling_vs_decomposition.json": {
+      "size_bytes": 1649,
+      "sha256": "127f43c3c5095013c39e3289a85b6ba472930467cd2d82edb65bc8339690f2ad"
+    },
+    "experiment4/A/results/tps_binary_encoding.json": {
+      "size_bytes": 837,
+      "sha256": "6b81f714a62e1aa677556af3dfde6a22748760c0277b8fcbd06e2a269bfc4005"
+    },
+    "experiment4/A/results/tps_from_spectrum.json": {
+      "size_bytes": 1702,
+      "sha256": "70fd7e81d59ef1f073ede7f31375c0c239babd650c42685c6db48f2970d05073"
+    },
+    "experiment4/B/coarse_order.py": {
+      "size_bytes": 2727,
+      "sha256": "82657a27437cf0ea8b25b9e20b93d3cc6feaaa3040f144db5ecb8235eb44aa06"
+    },
+    "experiment4/B/coarse_order_continuation.py": {
+      "size_bytes": 4473,
+      "sha256": "683485c4bb35ef661748c63a7b8c7a197d763ca3b6e9edd0f60b8f4189be91a5"
+    },
+    "experiment4/B/modular_inclusion.py": {
+      "size_bytes": 4900,
+      "sha256": "79baf55315617f98d77df6bc6da83c07fb2bd1b3734b9ffa25f567e5aadfce35"
+    },
+    "experiment4/B/multiple_modular.py": {
+      "size_bytes": 2250,
+      "sha256": "b5b3c03245c304b28d6e636ec3b97fb2d9b4747dc96bd6ef71b436c928f4e404"
+    },
+    "experiment4/B/results/coarse_order.json": {
+      "size_bytes": 2589,
+      "sha256": "8ddddb12b0992b1e8496152c9cba77dda80782146a48168508b80a7aa2321622"
+    },
+    "experiment4/B/results/coarse_order_continuation.json": {
+      "size_bytes": 5751,
+      "sha256": "acc62bf8487cc8c2cc20e718a4970509797b41210684031143828a9aa92bdf12"
+    },
+    "experiment4/B/results/modular_inclusion.json": {
+      "size_bytes": 11901,
+      "sha256": "b659170967eb5803bea301c9cddf83fdb14e6c448c66f0c3d0899ed7cc76ab21"
+    },
+    "experiment4/B/results/modular_lie_algebra.json": {
+      "size_bytes": 3014,
+      "sha256": "9f9e9da6e5dfa66f97c71f552ccdbe249971e3e130304c90405f5ad2aad2d2c2"
+    },
+    "experiment4/B/results/modular_lie_algebra_scaled.json": {
+      "size_bytes": 1214,
+      "sha256": "b7da4af01c8478a27704242044160a79ef541cdc5eabbea035848197166a6fff"
+    },
+    "experiment4/B/results/multiple_modular.json": {
+      "size_bytes": 1346,
+      "sha256": "26038232441452ca09293e5d754fbcc3202adb503620f4f98700c7292d3ec201"
+    },
+    "experiment4/C/curvature_valuation.py": {
+      "size_bytes": 2614,
+      "sha256": "9f3b897c3137c31e4718f47f4968433c19d687e656c61f4c22201e66e55f8bd2"
+    },
+    "experiment4/C/valuation_hierarchy.py": {
+      "size_bytes": 1915,
+      "sha256": "e1ed43d85f0413a16cdeab82001c0102127ae38dcbef5cbf1ccd6302ce6d19c6"
+    },
+    "experiment4/C/results/curvature_valuation.json": {
+      "size_bytes": 3257,
+      "sha256": "5061a485955abf55b4b5a8fdfedbefc7d91b5248b2e98d151a88ad98668d6678"
+    },
+    "experiment4/C/results/valuation_hierarchy.json": {
+      "size_bytes": 1066,
+      "sha256": "8c87a12b6bff8e2ab6bd8674cdc24b463dcc54bc151135c46e5a33f18a673723"
+    },
+    "experiment4/D/clock_audit.py": {
+      "size_bytes": 2618,
+      "sha256": "1b1ea72f784fdd55fab98831d3a8603342b323e398f05cd3012b91721333ec28"
+    },
+    "experiment4/D/relational_clocks.py": {
+      "size_bytes": 5305,
+      "sha256": "d62a712a866f70ebd932e9d8d81986564b15e6d73ed572f46adbb55b4b90f59d"
+    },
+    "experiment4/D/results/clock_audit.json": {
+      "size_bytes": 1834,
+      "sha256": "8263decbc82e0987ad164a5ca76e7d2e1cdc139546b67339e2e1592fe525cbc9"
+    },
+    "experiment4/D/results/relational_clocks.json": {
+      "size_bytes": 9070,
+      "sha256": "fcc5933368c0c17445ac5cb426676f8464f7a554ad91c96a44d91fc7c8d88e04"
+    },
+    "experiment4/E/replica_bridge.py": {
+      "size_bytes": 2296,
+      "sha256": "ff7f38497db999ec44031c5553b8022bdc44bac021bef2b8a4075fb5b0410fbc"
+    },
+    "experiment4/E/results/replica_bridge.json": {
+      "size_bytes": 3130,
+      "sha256": "593d5cd7a0cb10d77679bcd8be06bd251d09c9e61f2a2e8d8124ecb63b30bac4"
+    },
+    "experiment4/tests/test_wp4.py": {
+      "size_bytes": 6433,
+      "sha256": "c539dc4216f29fabcac366632f00fdfaa9a5c747833d63410a82957b0ee8f330"
+    },
+    "experiment5/ARTIFACT_MANIFEST.json": {
+      "size_bytes": 6583,
+      "sha256": "093913559949ce0db5b2350e257c50ccc9f0609630198c6d21dc96a9c4fe5525"
+    },
+    "experiment5/INTERIM_RESULTS.md": {
+      "size_bytes": 3059,
+      "sha256": "942105e32a742095a167589d53bfd361d85f2f27df5a8e2894e28e757352f3fe"
+    },
+    "experiment5/LITERATURE_VERIFICATION.md": {
+      "size_bytes": 9998,
+      "sha256": "725dcf8314dca4df7e665b6c61b15c1a90432b0d17159a5c30d027262eae7360"
+    },
+    "experiment5/README.md": {
+      "size_bytes": 5886,
+      "sha256": "6d2b3e9273040000447f1f5f4fb40e997d7bab7d3c0a1a2906b91d71c729cfff"
+    },
+    "experiment5/RESEARCH_LOG.md": {
+      "size_bytes": 5811,
+      "sha256": "a3f40a38d0f0a71ba7ed1b47b8bb74baf70a47db3ca8622a14f39560c838c896"
+    },
+    "experiment5/SYMBOLIC_IDENTITIES.md": {
+      "size_bytes": 4840,
+      "sha256": "b25fda2277135c09d07537116467d9d005c96f190da41fea0a2bdf6e09bf002a"
+    },
+    "experiment5/VALIDATION.md": {
+      "size_bytes": 5058,
+      "sha256": "89189d34bc29cfe635029d2c69c415b1d6de3f7185ad1d3fe0810c85ca12281b"
+    },
+    "experiment5/WP5_REQUEST.md": {
+      "size_bytes": 42588,
+      "sha256": "03c2c6f530bb8fabc266e7ec315f8faf63ad367cbed68bb39b94ff8749c146f3"
+    },
+    "experiment5/algebra_selection.py": {
+      "size_bytes": 6353,
+      "sha256": "1af3e43c09a8e3deed72886c5bf2e5373f58a88bdd11b626628e11fcba9e1a62"
+    },
+    "experiment5/audit_artifacts.py": {
+      "size_bytes": 3428,
+      "sha256": "4e8798440b11a769feabd3175962ca0bb499d2e7cbea1064ae9b1f40f1a24d14"
+    },
+    "experiment5/common.py": {
+      "size_bytes": 4390,
+      "sha256": "10c832c373d5d5b518c404bd01f6ed0e12fdf22c2a2debbafc4637445a72df46"
+    },
+    "experiment5/gaussian_replica.py": {
+      "size_bytes": 3794,
+      "sha256": "8b4b0c1f610703057b406245de038bf3871770448d6e747e2f010c60bfc9947d"
+    },
+    "experiment5/graded_invariants.py": {
+      "size_bytes": 1471,
+      "sha256": "80476d807780cd380f5c2451a66d39dc267806970247954895e07f387f8f19c3"
+    },
+    "experiment5/induced_gravity.py": {
+      "size_bytes": 2935,
+      "sha256": "c1f56368adf21104e416fb65e3f932d9b55573e974627c1095800b10016a1971"
+    },
+    "experiment5/integrated_model.py": {
+      "size_bytes": 4536,
+      "sha256": "9ea8c365b1f2e75322df2e9e0adcb179e84134cb7ba7e58301c1a3b964f3239e"
+    },
+    "experiment5/modular_selection.py": {
+      "size_bytes": 2736,
+      "sha256": "96c27f35c4bee83fa522f9dd66bd1e4de5af60fa61097ee6740fa29c3a844d7d"
+    },
+    "experiment5/plot_results.py": {
+      "size_bytes": 3287,
+      "sha256": "0c979d81e8bec3db14149ba570ebdcfc30d6dbe2df492c792f91fd80cb682c59"
+    },
+    "experiment5/records_recovery.py": {
+      "size_bytes": 3583,
+      "sha256": "5aaa3732e7d05c284a423ed6c3e334e51f406d128ad754f1c65cf65514811b2f"
+    },
+    "experiment5/requirements.txt": {
+      "size_bytes": 60,
+      "sha256": "15820a5f8df64e8b3adb16d7c738e78c36580b2169e393685907cd1e78fd37aa"
+    },
+    "experiment5/figures/wp5_controls.png": {
+      "size_bytes": 270022,
+      "sha256": "2789fc00588c31de71c1f33fd9caac7d5fdb470c61f2e0f774a2a4caaef0fd52"
+    },
+    "experiment5/figures/wp5_controls.svg": {
+      "size_bytes": 96740,
+      "sha256": "f314c1bec83ba481e0bd97ac3b687a84090140f6ca5ed386117c397515d89ccd"
+    },
+    "experiment5/results/algebra_selection.json": {
+      "size_bytes": 6992,
+      "sha256": "7256177a04f20194344cbb4c053c7b22c813da14fa6feb76675e9d98275ef602"
+    },
+    "experiment5/results/gaussian_replica.json": {
+      "size_bytes": 10348,
+      "sha256": "687081ae866cc3ab7e7e84cad51ee09432fcbdc2f52a9b97a97efa19b47dad96"
+    },
+    "experiment5/results/graded_invariants.json": {
+      "size_bytes": 1377,
+      "sha256": "ab348e7ab9cc3ca4009a89bf023b1ec1bc30d9a2c156b88a748dd494bf5ba06c"
+    },
+    "experiment5/results/induced_gravity.json": {
+      "size_bytes": 20815,
+      "sha256": "99d4ed85ec7573e3aeca82f091a1a35693a3edbcc6d3721c11d82b1af680fc26"
+    },
+    "experiment5/results/integrated_model.json": {
+      "size_bytes": 4474,
+      "sha256": "192dbb6a61b3b74b2b216f7fccaa53fc3396db7b89c8656c4e7d0ce8dc893bd6"
+    },
+    "experiment5/results/modular_selection.json": {
+      "size_bytes": 4911,
+      "sha256": "15b8f7b4f91c6ee19ab57dc19015c8ca2e9176e36d3587347f7d76861f4d1775"
+    },
+    "experiment5/results/records_recovery.json": {
+      "size_bytes": 3412,
+      "sha256": "dac9873f36f0b76d3a1efba872deecd00c4b2937baec2d844e7d4e6957999c03"
+    },
+    "experiment5/tests/test_wp5.py": {
+      "size_bytes": 9084,
+      "sha256": "250b78de0044dfb39c2a800da438fe36321882e0a0647f680ffe3c4f8df0830b"
+    },
+    "experiment6/ARTIFACT_MANIFEST.json": {
+      "size_bytes": 6122,
+      "sha256": "ebc4006080108ab557ecfd15170b6664788117f4ddb237db5850908da868ed7a"
+    },
+    "experiment6/INTERIM_RESULTS.md": {
+      "size_bytes": 3162,
+      "sha256": "7c2923c1d197d3033b6e066a7730e6b2051830da62428a5ccc4328a352e915de"
+    },
+    "experiment6/LITERATURE_VERIFICATION.md": {
+      "size_bytes": 9276,
+      "sha256": "909011e692e8dd0d2dbc32b3c2124e960f39205330857beef29c6dfc067f8f57"
+    },
+    "experiment6/README.md": {
+      "size_bytes": 6560,
+      "sha256": "2f964d59c2354f45f02f91482db85736b3402ba9bf0519b355e4850572c73bfe"
+    },
+    "experiment6/RESEARCH_LOG.md": {
+      "size_bytes": 5685,
+      "sha256": "200b5dbdde17b71b72bdba40b7fcf5c5f925d9531a4b7b847f9d41b9bdefa4eb"
+    },
+    "experiment6/SYMBOLIC_IDENTITIES.md": {
+      "size_bytes": 3023,
+      "sha256": "e78938338736b94117b28c6738656d6986c99790f0f157e588a7b96a52e165df"
+    },
+    "experiment6/VALIDATION.md": {
+      "size_bytes": 4187,
+      "sha256": "39564d81953ccc43c849d5d63710478800318fd355efcbe1e0a190612b73a3e8"
+    },
+    "experiment6/WP6_REQUEST.md": {
+      "size_bytes": 37847,
+      "sha256": "c4dfaef7ca0d37d3be61d4eebc48bb63548750f884bc101f7113e8a0c4581abe"
+    },
+    "experiment6/audit_artifacts.py": {
+      "size_bytes": 3980,
+      "sha256": "d43c75fc3bf5b52dfa22ce641290c041a94707df99f367ae72a523fd424c2741"
+    },
+    "experiment6/common6.py": {
+      "size_bytes": 1373,
+      "sha256": "1ef2febc65581ca04dd84fd65e1d44458f57c095a5b6ed00599d7da9d1156184"
+    },
+    "experiment6/dirac_continuum.py": {
+      "size_bytes": 3901,
+      "sha256": "d608868b9e4c3f20a5a59dc353e6086ea2255b52dd11ca8cdf4c4960aff5e154"
+    },
+    "experiment6/hybrid_process.py": {
+      "size_bytes": 1687,
+      "sha256": "1f42633043a4d78339c4d6c1d45cda761ef55a603171e8b5207982ca1b6185a3"
+    },
+    "experiment6/information_flow.py": {
+      "size_bytes": 3805,
+      "sha256": "90d4895b61667c5eb9140cb554dc2d9980aba0c8b65195dd5d57699346fe6c72"
+    },
+    "experiment6/plot_results.py": {
+      "size_bytes": 3140,
+      "sha256": "9ca94e2b126effffd320deb5c9b14b1eaba2016646c56813d69e6c0038959813"
+    },
+    "experiment6/preparation_recovery.py": {
+      "size_bytes": 3105,
+      "sha256": "ed7a858bfffc42ed99a70c84a9a3526d4d30a9bef0e4fa9845e314fbccf42fb8"
+    },
+    "experiment6/quantitative_obstruction.py": {
+      "size_bytes": 2216,
+      "sha256": "60a6dd9dea0fb73d1a8d557b4bcee49485209d4a49304a9ec078b4d0995b90d1"
+    },
+    "experiment6/requirements.txt": {
+      "size_bytes": 60,
+      "sha256": "15820a5f8df64e8b3adb16d7c738e78c36580b2169e393685907cd1e78fd37aa"
+    },
+    "experiment6/figures/wp6_controls.png": {
+      "size_bytes": 266002,
+      "sha256": "1bd847a8e8088d5aaa583346846760a127388f5c080652e51e708117f608f6a7"
+    },
+    "experiment6/figures/wp6_controls.svg": {
+      "size_bytes": 140623,
+      "sha256": "73f29ba2a1e6d466ead45c6746cc65f68cdf67901d3c58dd1fe8869c03e06df8"
+    },
+    "experiment6/results/dirac_continuum.json": {
+      "size_bytes": 3109,
+      "sha256": "09e2f2cf3eb3e672e2dcfceca5719cd5aeb73646cb63bbb2b5c3f2f8c588b4cb"
+    },
+    "experiment6/results/hybrid_process.json": {
+      "size_bytes": 1017,
+      "sha256": "2b8ddc3cbb80da671caa1855d48d5bb4fe50e28af461a47e8b525bf7a20e68d9"
+    },
+    "experiment6/results/information_flow.json": {
+      "size_bytes": 3222,
+      "sha256": "bc1ffb52a7d73e2644ba54ea8ee600bc80f9abf904f2509ff0162da3d2359ba7"
+    },
+    "experiment6/results/preparation_recovery.json": {
+      "size_bytes": 2554,
+      "sha256": "0dffd4728710c51ca0789b0cbe87d9471db5e44cf1e428a5f351c204767bd900"
+    },
+    "experiment6/results/quantitative_obstruction.json": {
+      "size_bytes": 4536,
+      "sha256": "e0a841e96b7e0771f9b857a87c37f01d6880aaa92e6e5c9e67c42a9840c90949"
+    },
+    "experiment6/tests/test_wp6.py": {
+      "size_bytes": 11226,
+      "sha256": "83cebed09c3a8f70670d23ea78248912af26ca5fa80bb50a5a1a6c90a80932f8"
+    },
+    "experiment7/LITERATURE_VERIFICATION.md": {
+      "size_bytes": 2736,
+      "sha256": "058674e63b53fe1ab863d1d73f3d6806e5a993d79f2d408894fba4742504535e"
+    },
+    "experiment7/README.md": {
+      "size_bytes": 3744,
+      "sha256": "e36ba1914632479ffb33573722099e82f306fd3142e749814dcc9bb84d634fe3"
+    },
+    "experiment7/RESULT_LEDGER.md": {
+      "size_bytes": 9383,
+      "sha256": "bc6dbd91996e19c5b68d4f8a1e3573a941ff9bf33ea7df56259ca5d02c41d369"
+    },
+    "experiment7/VALIDATION.md": {
+      "size_bytes": 2546,
+      "sha256": "a40a8675f74652acf9a8b6f0a3880860533a3511792a16a35515750aa46568ba"
+    },
+    "experiment7/common7.py": {
+      "size_bytes": 2147,
+      "sha256": "bfc17479733e141746fcadd7309acdc0e55641ed1a43c5c43d2323956e3d37b1"
+    },
+    "experiment7/dirac.py": {
+      "size_bytes": 4526,
+      "sha256": "7c5b0caa78e8e84189e6e401768641bd306d747102d3eb79079c326a86d74b62"
+    },
+    "experiment7/influence.py": {
+      "size_bytes": 4175,
+      "sha256": "142d0e9049e152b6c96a3a8eb39b9d6e73120923f7f4d96c5310df6372532d68"
+    },
+    "experiment7/interface_selection.py": {
+      "size_bytes": 9594,
+      "sha256": "765457129df7b1492b90c2e8d235dd95a13207c4a1c6cf67e7f1150f6fa5902a"
+    },
+    "experiment7/make_supplement_tables.py": {
+      "size_bytes": 5038,
+      "sha256": "e816c62e260f25fb3b9068ff6fe1c1563838759de2280fdcc77602c13ab23c52"
+    },
+    "experiment7/obstruction.py": {
+      "size_bytes": 4612,
+      "sha256": "2d855d9715f61dac5b9e7a7c0b0d692fe6953043b0a72723ac84bc0f1c409db5"
+    },
+    "experiment7/output_windows.py": {
+      "size_bytes": 7524,
+      "sha256": "9d530ab3db496bb446861e93c50a2fe535029b9fa27a1a61688f08216aa0c92c"
+    },
+    "experiment7/plot_results.py": {
+      "size_bytes": 4129,
+      "sha256": "da4093ac556997c3fe5ed5e928b694ee3465c5662bbafd2170b075d09e2eac4d"
+    },
+    "experiment7/requirements.txt": {
+      "size_bytes": 60,
+      "sha256": "15820a5f8df64e8b3adb16d7c738e78c36580b2169e393685907cd1e78fd37aa"
+    },
+    "experiment7/universality.py": {
+      "size_bytes": 6430,
+      "sha256": "ab11589bfdd308f2318b00057dd8e4f19f3cdf4e2c2cd2ecd8489311ce2b65eb"
+    },
+    "experiment7/figures/wp7_summary.pdf": {
+      "size_bytes": 33824,
+      "sha256": "b0c57f6064efdca2feb09ab1ca8e587289b0c180282b644d19e035f27a1810cb"
+    },
+    "experiment7/figures/wp7_summary.png": {
+      "size_bytes": 185472,
+      "sha256": "23933442ca048fb5d7431569ddedf8d252270f49dcca712b47842bcfbc9b2b5e"
+    },
+    "experiment7/results/dirac.json": {
+      "size_bytes": 2485,
+      "sha256": "3d9590fdbfdfc9e99edbb4267d133c8f1f9b8c605e45b9f5d27ea7506622a89a"
+    },
+    "experiment7/results/influence.json": {
+      "size_bytes": 749,
+      "sha256": "49444ecfd06e8f6a6012cf8653a8201db340f2288819ba523fcdc0a5894b4d9c"
+    },
+    "experiment7/results/interface_selection.json": {
+      "size_bytes": 14816,
+      "sha256": "36c68ec3b66b7ad0b18b8b43f63542cfc1b01bf3e6e72703ab60b7c44f3a4cec"
+    },
+    "experiment7/results/interface_selection.log": {
+      "size_bytes": 79,
+      "sha256": "eb591d91bd6a4769269f8b43c486eb14a6646c206004018efe690a3d6fa9db93"
+    },
+    "experiment7/results/obstruction.json": {
+      "size_bytes": 3299,
+      "sha256": "cf120e3d74cc486b487429b4127abc4d7a585e2c71680072469cc748596b2dd1"
+    },
+    "experiment7/results/output_windows.json": {
+      "size_bytes": 2298,
+      "sha256": "1997be6d179805d44fe592a1c44fd7e52ddc5d9d8deef5c3cfe1de8b33c42ec8"
+    },
+    "experiment7/results/universality.json": {
+      "size_bytes": 6210,
+      "sha256": "dc0242ceb13ca467987d78f35c4c5b04872549b57d8b946e7b54d8a6a2f0cf58"
+    },
+    "experiment7/tests/test_wp7.py": {
+      "size_bytes": 8067,
+      "sha256": "3714955b2d87600b5c936a32fb3780158499485c33e3cf87ac8e5a2c8fc58bb7"
+    },
+    "paper/ARCHIVED_WP7.md": {
+      "size_bytes": 524,
+      "sha256": "ce5a14afcaac3fd3d69316916f3b09b9b073df6711b940f65e8bba5a261be42d"
+    },
+    "paper/Makefile": {
+      "size_bytes": 900,
+      "sha256": "295e0c9cf5509c497ce50f3db5ee5baff8c48dbd0ceae063ba600e82fb0338d0"
+    },
+    "paper/Quantum_Relational_Theory_Foundations.pdf": {
+      "size_bytes": 330103,
+      "sha256": "5cdc184015b48d42ffbe02186dae567bc9c7067bface255edf7bdc03cb11d708"
+    },
+    "paper/Quantum_Relational_Theory_Foundations_Supplement.pdf": {
+      "size_bytes": 44446,
+      "sha256": "ef92c2694da0ef960b16202eba8de898fe119cb0a77a8e847eb978b6a94c6ec7"
+    },
+    "paper/README.md": {
+      "size_bytes": 878,
+      "sha256": "1d651a4b278260536a4f017930839e827caf163de538d1f7169f64882b71740c"
+    },
+    "paper/build.ps1": {
+      "size_bytes": 283,
+      "sha256": "bfaf23aaeacb891b1da7971c34cd9da4de499c4ee4e3d63b3029d818bd56da36"
+    },
+    "paper/latexmkrc": {
+      "size_bytes": 56,
+      "sha256": "5141c384da91e355ac753aaf69cbeb97bd5b0d0510ccf0c5f4625646a1a28870"
+    },
+    "paper/main.blg": {
+      "size_bytes": 191,
+      "sha256": "bff24ce1d93d3d2a84552c7b1b93a926a77c7fd50d2a6f2701534af4b966f56a"
+    },
+    "paper/main.log": {
+      "size_bytes": 18721,
+      "sha256": "96c3bb7dfd9343d53380a28acebe0170aa09fad09d9a598e2d06ea484c55f14a"
+    },
+    "paper/main.pdf": {
+      "size_bytes": 330103,
+      "sha256": "5cdc184015b48d42ffbe02186dae567bc9c7067bface255edf7bdc03cb11d708"
+    },
+    "paper/main.tex": {
+      "size_bytes": 3693,
+      "sha256": "af2b97a11a5ec482e266e4a2f05fd6bd5c476a7593a311003d0b70ef9a3cc1f6"
+    },
+    "paper/preamble.tex": {
+      "size_bytes": 1758,
+      "sha256": "405f6fd8e99b75c82f2fe366db1867c9c698a2126f73cd0da1080381aff1f5bc"
+    },
+    "paper/references.bib": {
+      "size_bytes": 18901,
+      "sha256": "cad87068b5f304e738e91008b7e9d4d6f5ecdd710125d5a30dac35eebfa33c8b"
+    },
+    "paper/supplement.pdf": {
+      "size_bytes": 44446,
+      "sha256": "ef92c2694da0ef960b16202eba8de898fe119cb0a77a8e847eb978b6a94c6ec7"
+    },
+    "paper/supplement.tex": {
+      "size_bytes": 2008,
+      "sha256": "701b5902d9ea60686276ed2a964b7f542af6425745a9fcd7e4a17a199c8a18be"
+    },
+    "paper/supplement_tables.tex": {
+      "size_bytes": 4287,
+      "sha256": "38b28a9eb2a00442f7bf2877ff303c30cb2cee0dba93ea94bd75f78eb4eede45"
+    },
+    "paper/appendices/A_proofs.tex": {
+      "size_bytes": 2497,
+      "sha256": "8c52e4e568bf957ce57cf85e24077cce8e88382b6c59394b2500380d20b7f18c"
+    },
+    "paper/appendices/B_one_loop.tex": {
+      "size_bytes": 4173,
+      "sha256": "d6e1b27b3168d1c9f0363866bbb7ebe0355e56e57e7d32b2dea0641ca513ac48"
+    },
+    "paper/appendices/C_numerics.tex": {
+      "size_bytes": 2714,
+      "sha256": "0c116d79044a9325109d2bdb258aebd780e64b4521a79296291f4e0b64ed5ef0"
+    },
+    "paper/appendices/D_gravity_identities.tex": {
+      "size_bytes": 2358,
+      "sha256": "ebe910b905e66f6015e3756a92b06b244e56e9935ff35bdb2ad5a6f0bc468baf"
+    },
+    "paper/figures/wp7_summary.pdf": {
+      "size_bytes": 33824,
+      "sha256": "b0c57f6064efdca2feb09ab1ca8e587289b0c180282b644d19e035f27a1810cb"
+    },
+    "paper/sections/01_introduction.tex": {
+      "size_bytes": 5071,
+      "sha256": "2e660e78f14cd2630142dc9fa6ad2b6d994c0bd012a835493e74e3b6ce72eab1"
+    },
+    "paper/sections/02_foundations.tex": {
+      "size_bytes": 13855,
+      "sha256": "bb02c438e8c6d26f76faa89be60b028c8a97546df242be8c969f1bf19793ee08"
+    },
+    "paper/sections/03_information_flow.tex": {
+      "size_bytes": 16557,
+      "sha256": "26cc2d2b3cf9fb140ce9ffcc4a69325b32a7398fbde49cd1321500d5a4dd4474"
+    },
+    "paper/sections/04_interface_selection.tex": {
+      "size_bytes": 10843,
+      "sha256": "2d6e6b03a683793f96165cb65027834255b893e4a4fa65019cf0b7fc4c8631b1"
+    },
+    "paper/sections/05_consistency.tex": {
+      "size_bytes": 11821,
+      "sha256": "143f899abb94a1fd3ae00b535e55d6c3b3aed2b4d122b9724325fdfe6d68ce0f"
+    },
+    "paper/sections/06_causal_continuum.tex": {
+      "size_bytes": 11340,
+      "sha256": "bf276b184659334bfb598b75dbc56cd1d88daf8a94a158a7f9d4e7a843c9bde7"
+    },
+    "paper/sections/07_gravity.tex": {
+      "size_bytes": 2788,
+      "sha256": "a717d6e6c27cbcac98947de572d7e37e78b45ac0795ecd184c1afa800b86af3f"
+    },
+    "paper/sections/08_literature.tex": {
+      "size_bytes": 6061,
+      "sha256": "4b39d6b1ba0813c764495431024e05b1cc03087d8a4e8bd685dd867a415bea2b"
+    },
+    "paper/sections/09_conclusions.tex": {
+      "size_bytes": 1746,
+      "sha256": "3c1f41f5d161908c302f6d9a22db0dae4c66a7762340b704c23fc0da229a1bb4"
+    },
+    "paper/submission/cover_letter_draft.md": {
+      "size_bytes": 2643,
+      "sha256": "5b20a8667644818c19a327bca4f337acc14f53695092568a070de920c9d2ffbb"
+    },
+    "paper/submission/submission_materials.md": {
+      "size_bytes": 6368,
+      "sha256": "87ca2fd330add098d82298bd953ad4c17a85aecf8212b60961f164ed05e458e6"
+    },
+    "reports/WP1_Experiment1_report.md": {
+      "size_bytes": 42564,
+      "sha256": "df45ae9357cb31adf1e13dfae1a419c6dd580fe877cd34b9437b613a570d63d7"
+    },
+    "reports/WP2_comparative_report.md": {
+      "size_bytes": 45702,
+      "sha256": "ba46d00f7a8e983a5208c504984540696416d72f01dccbef2c927249d93fd7b6"
+    },
+    "reports/WP3A_quantum_relational_dynamics.md": {
+      "size_bytes": 15858,
+      "sha256": "ed174deef3dd20ca18e2ebbfdab3589bea982769ff6a4bd4ed0ad94679b29c3f"
+    },
+    "reports/WP3B_spectral_actions_discrete_gravity.md": {
+      "size_bytes": 21532,
+      "sha256": "964a01bac1f6aa63641219fc6a6fb968e69bb0f3da63df1f09b3b8f75fcb358c"
+    },
+    "reports/WP3C_quantum_thermodynamic_consistency.md": {
+      "size_bytes": 12110,
+      "sha256": "4c4c542e8d4a7db8cabf70a00770312dc3883aac25ceed9d95d3c4d7ed4ca511"
+    },
+    "reports/WP3D_synthesis.md": {
+      "size_bytes": 16024,
+      "sha256": "34ec9cf77fdeee64e5ce0df60766b484ef4883a892d41eeb940bf668ff36f263"
+    },
+    "reports/WP4A_quantum_relational_foundations.md": {
+      "size_bytes": 18399,
+      "sha256": "9e45d1e599faa50576ba68df104d9c048c1408b4225b1f4b30e844996d5992eb"
+    },
+    "reports/WP4B_emergent_locality_time_spacetime.md": {
+      "size_bytes": 21418,
+      "sha256": "800a1d34574ddf40114698dcafba384e308edf4022fae1b0346368d867bbb8a2"
+    },
+    "reports/WP4C_spectral_invariants_geometric_gravity.md": {
+      "size_bytes": 19293,
+      "sha256": "da66f864bd93ecc1b4b77b17d4daf2490ea178bf70a3628a14f3ca6f0f59b0a6"
+    },
+    "reports/WP4D_modular_thermodynamic_gravity.md": {
+      "size_bytes": 16432,
+      "sha256": "d2fabcf6eafdb052c1aafd3164570703d4d1bdd5dc9a7e69b095852dd2ffb711"
+    },
+    "reports/WP4E_unification_and_synthesis.md": {
+      "size_bytes": 26832,
+      "sha256": "62bf20574470396c5906f6abf63c51739ed04f7bc662686a6dc7185dd46abf8d"
+    },
+    "reports/WP4_interim_results.md": {
+      "size_bytes": 6406,
+      "sha256": "9b595bc0f20e1905a52fe4fb57c387dfc8be2b3f293adb9d169d57808d5c7bc1"
+    },
+    "reports/WP5A_generalized_einselection_pointer_algebras.md": {
+      "size_bytes": 14412,
+      "sha256": "1994b50ccfe45bbd7f6c872e470ee5c143b98f756e26b128a13fe391abf418fd"
+    },
+    "reports/WP5B_quantum_darwinism_relational_structure.md": {
+      "size_bytes": 13496,
+      "sha256": "506b19f73065f315bbde33cd0a10f4e9f8a7b7bfce4b8bbd3ab84880634131fa"
+    },
+    "reports/WP5C_dynamical_algebras_modular_spacetime.md": {
+      "size_bytes": 14530,
+      "sha256": "a0d59c650e0b1be856ed74e1ffdd9a649ed84bc8e616e9897e8db5ecdf60be31"
+    },
+    "reports/WP5D_quantum_relational_induced_gravity.md": {
+      "size_bytes": 12445,
+      "sha256": "e0ca8f275dea5d8685c8ef9d34070dc1d6cf5c35e06fa08ff97fab4a25ae4daa"
+    },
+    "reports/WP5E_microscopic_replica_gravitational_thermodynamics.md": {
+      "size_bytes": 15092,
+      "sha256": "dccc040b857d48176cbb5e267d8f3641f8b699715502ba70e494cc17f7a148bd"
+    },
+    "reports/WP5F_graded_spectral_invariants.md": {
+      "size_bytes": 8981,
+      "sha256": "baecbd716633c50d150e7e0f40d899ca8cb7a1b9f08cdc2ff67bc2202f262551"
+    },
+    "reports/WP5G_integrated_foundational_synthesis.md": {
+      "size_bytes": 22817,
+      "sha256": "7b4b94759f0b0f3da955f3d90e738f6abd52722c04388f6649218f8efabb2d34"
+    },
+    "reports/WP6A_quantitative_equilibrium_obstruction.md": {
+      "size_bytes": 12880,
+      "sha256": "f90886fadc4113f07b5cb90b544c711ac409a472da347caafc295cac013f61d0"
+    },
+    "reports/WP6B_quantum_information_flow_dynamical_locality.md": {
+      "size_bytes": 12685,
+      "sha256": "049f6e5c1c1cc9d4f3f87c1482b77d0497b6558e6af8093a0839979f5e528712"
+    },
+    "reports/WP6C_vacuum_correlations_recoverability_locality.md": {
+      "size_bytes": 12306,
+      "sha256": "42a5640a4332f5c51f19ea720f81bb65b6b399e3f553534d1e6a6ed691ec5bc6"
+    },
+    "reports/WP6D_modular_and_alternative_spacetime_reconstruction.md": {
+      "size_bytes": 15388,
+      "sha256": "f3f56bc462aa06f2aa1686569df38395ba80d4966d330be398fd30a1693b57c5"
+    },
+    "reports/WP6E_classical_quantum_selection_relational_time.md": {
+      "size_bytes": 9785,
+      "sha256": "9d54a2de0206ee41d8d9c289bccf117c57033488cb18f00956315e69a42f0828"
+    },
+    "reports/WP6F_gravitational_transfer.md": {
+      "size_bytes": 4989,
+      "sha256": "b752c47bf8b8de5d0d996c090ed3b778552820162285a512850e559fe1f46ad6"
+    },
+    "reports/WP6G_foundational_synthesis.md": {
+      "size_bytes": 16309,
+      "sha256": "9c76fb5c86b9ae5b275a38c971f4d35ebe50a7bc19df5dae6d7935fff18145b3"
+    },
+    "reports/WP7A_foundations_and_axioms.md": {
+      "size_bytes": 7069,
+      "sha256": "56959f3f3e058e72da65268ca4c52d99eab6c4b6e5699f74f62d57a7aa13199c"
+    },
+    "reports/WP7B_information_flow_locality.md": {
+      "size_bytes": 8079,
+      "sha256": "543528a787e689650dbdc692e25113305e961739e80785c263b0f0c6a57a2656"
+    },
+    "reports/WP7C_consistency_and_obstructions.md": {
+      "size_bytes": 5952,
+      "sha256": "4d8fed456f2742c86f0830045b570d9d0f02ac7734c6e924208d96c777aa444c"
+    },
+    "reports/WP7D_relativistic_continuum.md": {
+      "size_bytes": 5670,
+      "sha256": "1babda9ea1ac974f78a51cf3c73e92fda49e225584be93e2c56f60bd0d0b3b47"
+    },
+    "reports/WP7E_gravitational_extension.md": {
+      "size_bytes": 2802,
+      "sha256": "7bd4705cc157bf954c85efd3abc9cb7ade9b4ce4a735b0c57f455f0bed0a52de"
+    },
+    "reports/WP7F_novelty_and_referee_audit.md": {
+      "size_bytes": 9534,
+      "sha256": "45e6dbbcfb382a79c5a5c89b0dd057e24a1b0a6587be6b956b55445cb5e741d1"
+    },
+    "reports/WP7G_final_synthesis_and_open_problems.md": {
+      "size_bytes": 10939,
+      "sha256": "f04de569f6b24144b32f11a69ec7dc8c3a1d9205be25baff81019f10a48b5dd7"
+    },
+    "spectral_reconnection/ARTIFACT_MANIFEST.json": {
+      "size_bytes": 3804,
+      "sha256": "4605e3f33123d7e52b3f50f7100dea9da62c092bc4961841666ab594b425201a"
+    },
+    "spectral_reconnection/LITERATURE_VERIFICATION.md": {
+      "size_bytes": 10071,
+      "sha256": "51c26de3fbf1263b83829ce6917e42c84cd33ee276f3cc28a9a6ce5564fabe8d"
+    },
+    "spectral_reconnection/README.md": {
+      "size_bytes": 1904,
+      "sha256": "4794baa5ce9e1e0173c892ddcac42df71e4190be9214e704bb570465f488fe72"
+    },
+    "spectral_reconnection/RESEARCH_LOG.md": {
+      "size_bytes": 6675,
+      "sha256": "c6ce778fa193a766a417dc2036c990d90c7ec5ed87d4064702268cd559e8a1ff"
+    },
+    "spectral_reconnection/VALIDATION.md": {
+      "size_bytes": 4879,
+      "sha256": "98ba7208cc28d2b9561cfe7fc110df1dde748debe3fef9a82a127fd3c855bbd8"
+    },
+    "spectral_reconnection/WPS1_quantum_relational_resource_theory.md": {
+      "size_bytes": 13137,
+      "sha256": "4aa5b3671bc759a4335cdb5161e8ff4d15c1e14b231646cd5e83cc74b8c5ab51"
+    },
+    "spectral_reconnection/WPS2_intrinsic_asymptotic_spectrum.md": {
+      "size_bytes": 12525,
+      "sha256": "32216830d435376c8e3d41693b7e15f410714854c754179cdb0ac881d7e793a5"
+    },
+    "spectral_reconnection/WPS3_tensor_spectrum_correspondence.md": {
+      "size_bytes": 10032,
+      "sha256": "1d6dfd1dfacfd555566ca4ab925f4f6a4282650f67d3bfa24616abece3887e48"
+    },
+    "spectral_reconnection/WPS4_spectral_operational_locality.md": {
+      "size_bytes": 12583,
+      "sha256": "d9a21b2682272bff49acb7e4bf0d587dac3edfa121c0f91cdcaa1eda8a33116e"
+    },
+    "spectral_reconnection/WPS5_geometric_and_gravitational_extension.md": {
+      "size_bytes": 11834,
+      "sha256": "d0eb3ff3880fffba840de8c6d85828b39dd739333a048ebb137e9668356157a8"
+    },
+    "spectral_reconnection/WPS6_synthesis_and_publication_recommendation.md": {
+      "size_bytes": 12300,
+      "sha256": "725a041fa62a0986e527fb1e68635841388d8d220dfcc77afbf7397c385ed2f4"
+    },
+    "spectral_reconnection/WPS_REQUEST.md": {
+      "size_bytes": 38871,
+      "sha256": "7a029b8c042d98336d2c313e804b23af08a7f3511b33a24ace8ab3df395bc25f"
+    },
+    "spectral_reconnection/technical_note.log": {
+      "size_bytes": 16983,
+      "sha256": "4c72e8864ab5da7c83ddd9d44f4ea61b588588dca6e44e6044cb21289ff5ccd8"
+    },
+    "spectral_reconnection/technical_note.pdf": {
+      "size_bytes": 79708,
+      "sha256": "12aa9ac283108ce3e1431d8ea9dc916d7dcb99b1b93fe714b9b127f006153c63"
+    },
+    "spectral_reconnection/technical_note.tex": {
+      "size_bytes": 18466,
+      "sha256": "6c04d0dc385b40030d8b0242751cc5de95c8fc274b812138f07ddb584c55893e"
+    },
+    "spectral_reconnection/experiments/README.md": {
+      "size_bytes": 3435,
+      "sha256": "40ae479f182f64aac030debe23a56dcdcb62809f9a4c78c9dcd2997e1bbcba10"
+    },
+    "spectral_reconnection/experiments/audit_artifacts.py": {
+      "size_bytes": 1809,
+      "sha256": "5bd1c02dbd9d524f94c753dd9e1d1485f206089f994470f3a32f2236fab4bddc"
+    },
+    "spectral_reconnection/experiments/core.py": {
+      "size_bytes": 5086,
+      "sha256": "daa482f7c1b44428382a122f573d9406ef28e3485955bb83036f5167ef9c1a94"
+    },
+    "spectral_reconnection/experiments/plot_results.py": {
+      "size_bytes": 2655,
+      "sha256": "1b22673d4e3cb4c7ef1ba35693dc8223b9441a4112d288cc5673797499f61760"
+    },
+    "spectral_reconnection/experiments/provenance.py": {
+      "size_bytes": 1250,
+      "sha256": "47a3822b112a7d2ce46e9c67546cd7bd7448ba5b9ae7fdfabdd58305c2641419"
+    },
+    "spectral_reconnection/experiments/run_all.py": {
+      "size_bytes": 10160,
+      "sha256": "169c807a3c60cd1c68e6233b18e6cff89c4050d9daa882d8e4870130cfc1304c"
+    },
+    "spectral_reconnection/experiments/figures/wps_summary.pdf": {
+      "size_bytes": 26961,
+      "sha256": "cbcb58081ef024b88b3353d320c60259c0bc355a486feb69c0b8e6f1d82fbe82"
+    },
+    "spectral_reconnection/experiments/figures/wps_summary.png": {
+      "size_bytes": 189790,
+      "sha256": "87f5c28e6fdf334ba22c7598f486f34cba26058e461a4efae5b132197b476157"
+    },
+    "spectral_reconnection/experiments/results/environment.json": {
+      "size_bytes": 236,
+      "sha256": "9ad7fb92fc081de3b683a8a58e51ac0c3f8d4b37c07a44aad4f4704ef381fc6d"
+    },
+    "spectral_reconnection/experiments/results/experiment_1.json": {
+      "size_bytes": 12288,
+      "sha256": "2a93a42b1bca658527a6965e7b33e5d5e3a153aca8e5346bdb4b12ef2f6861a1"
+    },
+    "spectral_reconnection/experiments/results/experiment_2.json": {
+      "size_bytes": 722,
+      "sha256": "789db21c954b57575c047b182307d268430f9d108bbc6379b2234f5bea2b75b3"
+    },
+    "spectral_reconnection/experiments/results/experiment_3.json": {
+      "size_bytes": 5017,
+      "sha256": "f0c685b581d47f5ea3a63180e8e4c914360ff18935ab2114fc5687ad87aefe9d"
+    },
+    "spectral_reconnection/experiments/results/experiment_4.json": {
+      "size_bytes": 15434,
+      "sha256": "ba69c8cf53e1a2a76b9bbced7d69f10158755fb2c0f45fd8bd428ab9916a0b36"
+    },
+    "spectral_reconnection/experiments/results/experiment_5.json": {
+      "size_bytes": 5029,
+      "sha256": "3d8de612cf7afac3789ebbbddcb71a8ff5149f930976718e3345aaa49fa7c550"
+    },
+    "spectral_reconnection/experiments/tests/test_wps.py": {
+      "size_bytes": 5747,
+      "sha256": "b5925fb48d1df4aaf74b1da118e0aefa0eb1686091662e68eaf2794c6378ee58"
+    },
+    "spectral_reconnection/rendered/technical_note-1.png": {
+      "size_bytes": 275934,
+      "sha256": "ff7aef5fe1e60f06e7c0e2f185e30478385a993aa85b05589209e995ea03c910"
+    },
+    "spectral_reconnection/rendered/technical_note-2.png": {
+      "size_bytes": 250234,
+      "sha256": "72e6a31cd62061a06bf0fca61c5deac700857863d51fb772baefe2c74942db0c"
+    },
+    "spectral_reconnection/rendered/technical_note-3.png": {
+      "size_bytes": 304185,
+      "sha256": "69f92bd43528234fa40512a6947dad8d3677e000f7096090e458e25c7509e7e3"
+    },
+    "spectral_reconnection/rendered/technical_note-4.png": {
+      "size_bytes": 278663,
+      "sha256": "9021198701c31844b8db7ace4ac4132eefd6945a316839dcfd76a49a83a8b348"
+    },
+    "spectral_reconnection/rendered/technical_note-5.png": {
+      "size_bytes": 307321,
+      "sha256": "b4a79d383929381c2771ad67b47bd7f0fe179a14531e3798bceec87efdc12ea2"
+    },
+    "spectral_reconnection/rendered/technical_note-6.png": {
+      "size_bytes": 99386,
+      "sha256": "eca33affe66863a456d6d3c3fea3a4cafa0eb9a3284af3686ff67ed51a89b814"
+    },
+    "spectral_reconnection/sources/CONTEXT_MANIFEST.json": {
+      "size_bytes": 15405,
+      "sha256": "e2eb9e463b9f079e985c11462027c43603a0011e81513c64ce42bc50066c7504"
+    },
+    "spectral_reconnection/sources/SOURCE_MANIFEST.json": {
+      "size_bytes": 511,
+      "sha256": "c2b07a10e6e49b1032376418ad0fe69be50103d3275f7836608740617c474378"
+    },
+    "spectral_reconnection/sources/fetch_sources.py": {
+      "size_bytes": 1283,
+      "sha256": "2ab602e2e4cad951524c2cd9fde5d3cab72f842015f3c5c23da8d798e8c19ee5"
+    },
+    "spectral_reconnection/sources/jensen_vrana_locc.pdf": {
+      "size_bytes": 441836,
+      "sha256": "4e49a3a25d1bff3a38c5fa4feb7d7d3ec993ecb2ebe1d46f687ea56a8b4c5889"
+    },
+    "spectral_reconnection/sources/jensen_vrana_locc.txt": {
+      "size_bytes": 50594,
+      "sha256": "a934fb35fed3374dec3c3645a98d0b7fcd6a28d7f5db6ae7fd35242fc5c2718f"
+    },
+    "spectral_reconnection/sources/openai_euclidean_spectrum.pdf": {
+      "size_bytes": 861799,
+      "sha256": "7800f8d812fefb03a080baf10662fa905cb932aaa3da94c8897eb8477fc385e5"
+    },
+    "spectral_reconnection/sources/openai_euclidean_spectrum.txt": {
+      "size_bytes": 265254,
+      "sha256": "81864e3f26855c231fd7f0bd1bcf745c6a9df29f87d482aa0c606dd436788cb6"
+    },
+    "spectral_reconnection/sources/visual_check/page_21.png": {
+      "size_bytes": 165271,
+      "sha256": "1aef84b3cb174cd1e677a489ea78b53b9dd16d5898792dfd961be355de819b5f"
+    },
+    "spectral_reconnection/sources/visual_check/page_24.png": {
+      "size_bytes": 143296,
+      "sha256": "fe9a778b4164c5678d5e92856dde13e00b588f7bb8b64c940f4dec38caf7f811"
+    },
+    "spectral_reconnection/sources/visual_check/page_7.png": {
+      "size_bytes": 127694,
+      "sha256": "d85e1e5f8e661b19573d399105a2ed2045eca9e67aef9039a41ade7b8b56fac7"
+    }
+  },
+  "symlinks": [],
+  "file_count": 968,
+  "total_bytes": 43488371
+}

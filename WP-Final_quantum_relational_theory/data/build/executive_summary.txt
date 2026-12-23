@@ -1,0 +1,9 @@
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+note: Rerunning TeX because "executive_summary.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\executive_summary.log` (11.537109375 KiB)
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\executive_summary.pdf` (43.7802734375 KiB)
+note: Not writing `executive_summary.out`: it would be empty.
+note: Writing `C:\Users\Lenovo\Downloads\qc-oai\WP-Final_quantum_relational_theory\output\pdf\executive_summary.aux` (652 B)
