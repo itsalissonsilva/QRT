@@ -1,0 +1,5 @@
+level=0 tets=20 quality=0.9256 positive residual=-0.7948
+level=1 tets=160 quality=0.2948 positive residual=-0.4898
+level=2 tets=1280 quality=0.287 positive residual=-0.2961
+level=3 tets=10240 quality=0.2621 positive residual=-0.1569
+level=4 tets=81920 quality=0.2507 positive residual=-0.0808

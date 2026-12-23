@@ -1,0 +1,15 @@
+# Primary-source verification — Regge and equilibrium
+
+Access date: 28 November 2026. “Verified” describes the inspected claim, not a complete independent proof audit of every source. Abstract-only access is explicitly marked. No priority claim follows from a search failing to find a paper.
+
+| Source | Access and inspected part | Supported use | Limitation |
+|---|---|---|---|
+| [Jacobson, gr-qc/9504004](https://arxiv.org/pdf/gr-qc/9504004) | Primary PDF, argument through Raychaudhuri, Eqs. 1–6 and discussion | Local-null-horizon Clausius route, universal area density and all-null-directions condition | Assumes equilibrium and semiclassical stress |
+| [Jacobson, 1505.04753v3](https://arxiv.org/html/1505.04753v3) | Primary full HTML; sections II–V, appendices A/C | Fixed-volume small-ball setup, CFT modular normalization, nonconformal conjecture | Microscopic maximal-entanglement hypothesis is an input |
+| [Cheeger–Müller–Schrader, CMP 92 (1984)](https://www.cs.jhu.edu/~misha/Fall09/Cheeger84.pdf) | Primary paper mirrored by university; introduction, fatness hypotheses, Theorem 5.1 and boundary discussion | Curvature-measure convergence for controlled approximation | Does not prove our infinite refinement sequence is uniformly fat, or operational errors converge |
+| [Jacobson–Visser, 1812.01596](https://arxiv.org/abs/1812.01596), [published PDF](https://pure.uva.nl/ws/files/58720193/SciPostPhys_7_6_079.pdf) | Primary metadata/abstract and published section 3.2; Eq. 3.45 independently located by spectral branch | Prior art on area/volume/conformal-energy first laws and maximally symmetric diamonds | Rules out novelty claims for the underlying weighted geometric identity |
+| [Euclidean geometry in the asymptotic spectrum of tensors](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) | Author preprint theorem passages; broader verification in spectral_sources.md and WP-S2 | Existence of placed compatible prices and V1 shared-label law | Recent preprint, not a microscopic selection law or an evaluation oracle |
+| [Casini–Galante–Myers, 1601.00528](https://arxiv.org/abs/1601.00528) | Primary abstract and bibliographic metadata | Relevant low-dimension operators challenge the nonconformal entropy assumption | Detailed holographic computation not rederived in WP12 |
+| [Speranza, 1602.01380](https://arxiv.org/abs/1602.01380) | Primary abstract/metadata | Small-ball relevant-operator contributions can scale differently from stress terms | Detailed perturbative calculation not rederived |
+
+The derivations in WP12E/F are provided explicitly so their factors and domains are reviewable without relying on a secondary summary. The weighted spectral measure formulation is a synthesis of the inherited local price dictionary, Regge curvature measures and an existing geometric area–volume identity. Originality remains provisional; the focused manuscript is a research draft, not a claim that gravitational equilibrium has been derived.

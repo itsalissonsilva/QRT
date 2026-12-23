@@ -1,0 +1,5 @@
+{"j": 0.5, "q12_error": 0.5191603499539752, "q13_error": 0.0047517229925134186, "berry_over_j": 1.6150713028184267, "tdvp_schrodinger_relative_residual": 7.843905104057756e-16}
+{"j": 1.0, "q12_error": 0.3113367701047633, "q13_error": 0.03713770331756952, "berry_over_j": 1.4948124898126092, "tdvp_schrodinger_relative_residual": 0.41555700488220026}
+{"j": 2.0, "q12_error": 0.16457816554324217, "q13_error": 0.004967049374960661, "berry_over_j": 1.2635590166661284, "tdvp_schrodinger_relative_residual": 0.4102544191783813}
+{"j": 4.0, "q12_error": 0.0809822205965543, "q13_error": 0.014061295722988656, "berry_over_j": 1.109317309537114, "tdvp_schrodinger_relative_residual": 0.30324654088282377}
+{"j": 8.0, "q12_error": 0.0403333059634155, "q13_error": 0.009128962246856193, "berry_over_j": 1.050065894447981, "tdvp_schrodinger_relative_residual": 0.21951698440542666}

@@ -1,0 +1,105 @@
+{
+  "step_sensitivity": [
+    {
+      "epsilon": 0.0001,
+      "dA": -5.284315972122755,
+      "dQ": 21.319769253821587,
+      "dQweighted": 5.361205436621429
+    },
+    {
+      "epsilon": 0.0002,
+      "dA": -5.284316052871496,
+      "dQ": 21.319769493051897,
+      "dQweighted": 5.361205511441902
+    },
+    {
+      "epsilon": 0.0004,
+      "dA": -5.284316375908649,
+      "dQ": 21.319770449852097,
+      "dQweighted": 5.3612058108058545
+    }
+  ],
+  "crofton_local_valuation": [
+    {
+      "tetrahedron": 0,
+      "V1_dihedral": 0.5535774152507253,
+      "V1_directional": 0.5535771081382334,
+      "relative_error": -5.547778567768923e-07
+    },
+    {
+      "tetrahedron": 182,
+      "V1_dihedral": 0.5499881816341305,
+      "V1_directional": 0.5499882187399656,
+      "relative_error": 6.746660439314693e-08
+    },
+    {
+      "tetrahedron": 365,
+      "V1_dihedral": 0.5660320184129655,
+      "V1_directional": 0.5660318863614928,
+      "relative_error": -2.3329329145680613e-07
+    },
+    {
+      "tetrahedron": 548,
+      "V1_dihedral": 0.5895642248031221,
+      "V1_directional": 0.5895641218250169,
+      "relative_error": -1.746681715442254e-07
+    },
+    {
+      "tetrahedron": 730,
+      "V1_dihedral": 0.4679428823534433,
+      "V1_directional": 0.46794285999484897,
+      "relative_error": -4.778060560911864e-08
+    },
+    {
+      "tetrahedron": 913,
+      "V1_dihedral": 0.5582786621754106,
+      "V1_directional": 0.5582784521297725,
+      "relative_error": -3.7623798353034345e-07
+    },
+    {
+      "tetrahedron": 1096,
+      "V1_dihedral": 0.5535774152507251,
+      "V1_directional": 0.5535774763309987,
+      "relative_error": 1.1033736553191421e-07
+    },
+    {
+      "tetrahedron": 1279,
+      "V1_dihedral": 0.660246914625434,
+      "V1_directional": 0.6602470457669698,
+      "relative_error": 1.9862498854283486e-07
+    }
+  ],
+  "flat_torus_four_point": {
+    "distance_matrix": [
+      [
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      [
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      [
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ]
+    ],
+    "lhs": 0.5,
+    "rhs": 0.25,
+    "violation": 0.25,
+    "local_sectional_curvature": 0
+  },
+  "scope": "Geometry-supplied V1 quadrature; not independent quantum spectral evaluation"
+}

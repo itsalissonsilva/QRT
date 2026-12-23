@@ -1,0 +1,208 @@
+{
+  "units": {
+    "hbar": 1,
+    "kappa": 1
+  },
+  "family": {
+    "d": 1.17,
+    "phi": 0.91
+  },
+  "spin_interpretation": "classical coadjoint radius j; quantum area Casimir sqrt(j(j+1)); no Planck-area normalization",
+  "benchmarks": [
+    {
+      "j": 0.5,
+      "invariant_dimension": 2,
+      "full_projective_real_dimension": 2,
+      "coherent_shape_real_dimension": 2,
+      "shape_berry_rank": 2,
+      "orthogonality_error": 6.280663389246117e-16,
+      "projection_probability": 0.23582357326095316,
+      "q12_over_j2": -0.8347103499539753,
+      "q12_classical": -0.31555000000000005,
+      "q12_error": 0.5191603499539752,
+      "q13_over_j2": 0.06623333336251647,
+      "q13_classical": 0.06148161037000305,
+      "q13_error": 0.0047517229925134186,
+      "q12_std_over_j2": 1.9931581301009873,
+      "q13_std_over_j2": 1.6920834727715601,
+      "triple_over_j3": -2.5765003208813515,
+      "triple_classical": -0.6075995121782318,
+      "triple_std_over_j3": 2.315522855965433,
+      "volume_over_j_3half": 0.877382675301662,
+      "volume_classical": 0.3674535532790299,
+      "volume_std_over_j_3half": 0.0,
+      "berry_d_phi": 0.8075356514092134,
+      "berry_over_j": 1.6150713028184267,
+      "berry_fd_difference": 3.4880376365009624e-10,
+      "tdvp_initial_velocity": [
+        -0.676167286421982,
+        -1.0655951490695543
+      ],
+      "classical_initial_velocity": [
+        -0.36352107566219,
+        -0.5091711155843316
+      ],
+      "tdvp_schrodinger_relative_residual": 7.843905104057756e-16,
+      "exchange_trajectory_max_q12_error": 0.8339659308790032,
+      "exchange_trajectory_max_q13_error": 0.4544739814567199,
+      "exchange_energy_drift": 3.885780586188048e-16
+    },
+    {
+      "j": 1.0,
+      "invariant_dimension": 3,
+      "full_projective_real_dimension": 4,
+      "coherent_shape_real_dimension": 2,
+      "shape_berry_rank": 2,
+      "orthogonality_error": 7.772562916915032e-16,
+      "projection_probability": 0.1062559166566691,
+      "q12_over_j2": -0.6268867701047633,
+      "q12_classical": -0.31555000000000005,
+      "q12_error": 0.3113367701047633,
+      "q13_over_j2": 0.09861931368757257,
+      "q13_classical": 0.06148161037000305,
+      "q13_error": 0.03713770331756952,
+      "q12_std_over_j2": 1.0928308526444808,
+      "q13_std_over_j2": 1.0688268770737637,
+      "triple_over_j3": -1.3485017360159337,
+      "triple_classical": -0.6075995121782318,
+      "triple_std_over_j3": 0.787592528798035,
+      "volume_over_j_3half": 0.5043379807167438,
+      "volume_classical": 0.3674535532790299,
+      "volume_std_over_j_3half": 0.24194238358001394,
+      "berry_d_phi": 1.4948124898126092,
+      "berry_over_j": 1.4948124898126092,
+      "berry_fd_difference": 2.3624109335429466e-09,
+      "tdvp_initial_velocity": [
+        -0.455226662095576,
+        -0.7020229797347985
+      ],
+      "classical_initial_velocity": [
+        -0.36352107566219,
+        -0.5091711155843316
+      ],
+      "tdvp_schrodinger_relative_residual": 0.41555700488220026,
+      "exchange_trajectory_max_q12_error": 0.44398362129598645,
+      "exchange_trajectory_max_q13_error": 0.22663320501919737,
+      "exchange_energy_drift": 4.440892098500626e-16
+    },
+    {
+      "j": 2.0,
+      "invariant_dimension": 5,
+      "full_projective_real_dimension": 8,
+      "coherent_shape_real_dimension": 2,
+      "shape_berry_rank": 2,
+      "orthogonality_error": 3.994952099746086e-16,
+      "projection_probability": 0.042099795822193954,
+      "q12_over_j2": -0.4801281655432422,
+      "q12_classical": -0.31555000000000005,
+      "q12_error": 0.16457816554324217,
+      "q13_over_j2": 0.05651456099504239,
+      "q13_classical": 0.06148161037000305,
+      "q13_error": 0.004967049374960661,
+      "q12_std_over_j2": 0.6120852885551277,
+      "q13_std_over_j2": 0.6445904761851439,
+      "triple_over_j3": -0.9006633548875491,
+      "triple_classical": -0.6075995121782318,
+      "triple_std_over_j3": 0.39764293757462105,
+      "volume_over_j_3half": 0.4360283551960869,
+      "volume_classical": 0.3674535532790299,
+      "volume_std_over_j_3half": 0.1211150972799859,
+      "berry_d_phi": 2.5271180333322567,
+      "berry_over_j": 1.2635590166661284,
+      "berry_fd_difference": 1.522217907279355e-08,
+      "tdvp_initial_velocity": [
+        -0.40188246444269615,
+        -0.554810138684629
+      ],
+      "classical_initial_velocity": [
+        -0.36352107566219,
+        -0.5091711155843316
+      ],
+      "tdvp_schrodinger_relative_residual": 0.4102544191783813,
+      "exchange_trajectory_max_q12_error": 0.2188176639075482,
+      "exchange_trajectory_max_q13_error": 0.07251794828821462,
+      "exchange_energy_drift": 5.551115123125783e-16
+    },
+    {
+      "j": 4.0,
+      "invariant_dimension": 9,
+      "full_projective_real_dimension": 16,
+      "coherent_shape_real_dimension": 2,
+      "shape_berry_rank": 2,
+      "orthogonality_error": 5.244324725312217e-16,
+      "projection_probability": 0.015832418663364805,
+      "q12_over_j2": -0.39653222059655435,
+      "q12_classical": -0.31555000000000005,
+      "q12_error": 0.0809822205965543,
+      "q13_over_j2": 0.04742031464701439,
+      "q13_classical": 0.06148161037000305,
+      "q13_error": 0.014061295722988656,
+      "q12_std_over_j2": 0.3800600003562654,
+      "q13_std_over_j2": 0.3983759464583939,
+      "triple_over_j3": -0.735418331861888,
+      "triple_classical": -0.6075995121782318,
+      "triple_std_over_j3": 0.24128018609151072,
+      "volume_over_j_3half": 0.3979385878782391,
+      "volume_classical": 0.3674535532790299,
+      "volume_std_over_j_3half": 0.07669032299033177,
+      "berry_d_phi": 4.437269238148456,
+      "berry_over_j": 1.109317309537114,
+      "berry_fd_difference": 1.0677270623205004e-07,
+      "tdvp_initial_velocity": [
+        -0.38487726170686565,
+        -0.5366410574831951
+      ],
+      "classical_initial_velocity": [
+        -0.36352107566219,
+        -0.5091711155843316
+      ],
+      "tdvp_schrodinger_relative_residual": 0.30324654088282377,
+      "exchange_trajectory_max_q12_error": 0.10448893895238898,
+      "exchange_trajectory_max_q13_error": 0.01951973049951311,
+      "exchange_energy_drift": 1.1102230246251565e-15
+    },
+    {
+      "j": 8.0,
+      "invariant_dimension": 17,
+      "full_projective_real_dimension": 32,
+      "coherent_shape_real_dimension": 2,
+      "shape_berry_rank": 2,
+      "orthogonality_error": 2.9505475899987424e-15,
+      "projection_probability": 0.005792223724054754,
+      "q12_over_j2": -0.35588330596341555,
+      "q12_classical": -0.31555000000000005,
+      "q12_error": 0.0403333059634155,
+      "q13_over_j2": 0.052352648123146855,
+      "q13_classical": 0.06148161037000305,
+      "q13_error": 0.009128962246856193,
+      "q12_std_over_j2": 0.2524310957972294,
+      "q13_std_over_j2": 0.26466895231619375,
+      "triple_over_j3": -0.6677984471205,
+      "triple_classical": -0.6075995121782318,
+      "triple_std_over_j3": 0.15752997349765313,
+      "volume_over_j_3half": 0.3820030650741626,
+      "volume_classical": 0.3674535532790299,
+      "volume_std_over_j_3half": 0.05009904830385324,
+      "berry_d_phi": 8.400527155583848,
+      "berry_over_j": 1.050065894447981,
+      "berry_fd_difference": 8.095368535521175e-07,
+      "tdvp_initial_velocity": [
+        -0.3746358091333632,
+        -0.5243791322015556
+      ],
+      "classical_initial_velocity": [
+        -0.36352107566219,
+        -0.5091711155843316
+      ],
+      "tdvp_schrodinger_relative_residual": 0.21951698440542666,
+      "exchange_trajectory_max_q12_error": 0.05139390166783697,
+      "exchange_trajectory_max_q13_error": 0.009128962246856193,
+      "exchange_energy_drift": 8.881784197001252e-16
+    }
+  ],
+  "claims": {
+    "finite_computations": true,
+    "uniform_semiclassical_convergence_proved": false,
+    "exact_invariance_of_coherent_family_under_exchange": false
+  }
+}

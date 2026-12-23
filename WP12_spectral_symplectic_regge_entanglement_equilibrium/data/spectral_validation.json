@@ -1,0 +1,275 @@
+{
+  "seed": 12012026,
+  "hbar": 1,
+  "python": "3.14.3",
+  "numpy": "2.4.2",
+  "checks": {
+    "expectation_commutator_bracket": {
+      "residual": 1.3322676295501878e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "CP5_symplectic_rank": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "complexified_filter_gradient": {
+      "residual": 3.397973241600868e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    "GHZ_omega_0.1": {
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_p_0.1": {
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_phi_0.1": {
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_omega_0.25": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_p_0.25": {
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_phi_0.25": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_omega_0.5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_p_0.5": {
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_phi_0.5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_omega_0.7": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_p_0.7": {
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_phi_0.7": {
+      "residual": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_omega_0.9": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_p_0.9": {
+      "residual": 8.881784197001252e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_metric_phi_0.9": {
+      "residual": 2.7755575615628914e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GHZ_W_complete_bipartite_spectra": {
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_rank_maximal2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_commutator_maximal2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_rank_nonmaximal2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_commutator_nonmaximal2": {
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_rank_maximal3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_commutator_maximal3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_rank_nonmaximal3": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_commutator_nonmaximal3": {
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_rank_maximal4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_commutator_maximal4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_rank_nonmaximal4": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "Choi_commutator_nonmaximal4": {
+      "residual": 8.326672684688674e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "coherent_control_q_phase": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "moment_map_pairing": {
+      "residual": 6.938893903907228e-18,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "nested_purity_bracket": {
+      "residual": 5.204170427930421e-18,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_nonzero_invariant": {
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_equal_quadratic_invariant": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_rank_polystable_limit": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_rank_semistable_input": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_SL_degenerating_curve_0.5": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_SL_degenerating_curve_0.2": {
+      "residual": 2.168404344971009e-19,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_SL_degenerating_curve_0.1": {
+      "residual": 1.3552527156068805e-20,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "GIT_SL_degenerating_curve_0.05": {
+      "residual": 8.470329472543003e-22,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "singlet_all_singletons_maximally_mixed": {
+      "residual": 3.925231146709438e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "pair_probability_spectrum_recovers_Q": {
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "conjugate_singlets_all_cut_spectra_equal": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "conjugate_singlets_opposite_oriented_volume": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "direct_sum_rank_1": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "direct_sum_rank_2": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "crossing_empty_fiber_certificate": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "triangle_price_equilateral": {
+      "residual": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "equal_area_equilateral": {
+      "residual": 2.220446049250313e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "triangle_price_right_isosceles": {
+      "residual": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    "equal_area_right_isosceles": {
+      "residual": 4.440892098500626e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    }
+  },
+  "count": 53,
+  "all_passed": true
+}

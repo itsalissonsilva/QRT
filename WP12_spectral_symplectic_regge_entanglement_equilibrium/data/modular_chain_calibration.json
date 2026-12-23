@@ -1,0 +1,121 @@
+{
+  "scope": "Supplied infinite half-filled 1D hopping chain, not a spin-derived 3D CFT.",
+  "rows": [
+    {
+      "interval_sites": 8,
+      "decimal_precision": 90,
+      "correlation_min_eigenvalue": "0.0000161454715839309660719946975962181984483071714431351048737302341130558386145205164776810369",
+      "physical_velocity": 2.0,
+      "fitted_parameters": 0,
+      "low_mode_count": 2,
+      "low_exact_energies": [
+        -1.0573204685280004,
+        1.0573204685280004
+      ],
+      "low_predicted_energies": [
+        -1.0609465849387314,
+        1.0609465849387303
+      ],
+      "low_mode_max_relative_error": 0.003429533919625366,
+      "full_matrix_relative_error": 0.0403409912470688,
+      "relative_commutator_norm": 6.0495633241645165e-18,
+      "beyond_nearest_neighbor_weight": 0.013766640341123966
+    },
+    {
+      "interval_sites": 16,
+      "decimal_precision": 90,
+      "correlation_min_eigenvalue": "0.0000000000181064119175872551643737233802312887962609846463718422043738251324738881512554420807830378",
+      "physical_velocity": 2.0,
+      "fitted_parameters": 0,
+      "low_mode_count": 4,
+      "low_exact_energies": [
+        -2.9580354272946128,
+        -0.9183410358602904,
+        0.9183410358602904,
+        2.9580354272946128
+      ],
+      "low_predicted_energies": [
+        -2.958370156845783,
+        -0.9191590154951574,
+        0.9191590154951575,
+        2.9583701568457803
+      ],
+      "low_mode_max_relative_error": 0.0008907144545717812,
+      "full_matrix_relative_error": 0.05107740155046866,
+      "relative_commutator_norm": 3.825828693293451e-17,
+      "beyond_nearest_neighbor_weight": 0.01867527622396105
+    },
+    {
+      "interval_sites": 24,
+      "decimal_precision": 90,
+      "correlation_min_eigenvalue": "0.0000000000000000169348941986249475286439845474117303239036335994338102210774599274001545303330668307209048",
+      "physical_velocity": 2.0,
+      "fitted_parameters": 0,
+      "low_mode_count": 4,
+      "low_exact_energies": [
+        -2.7113028805009898,
+        -0.8529189487383114,
+        0.8529189487383114,
+        2.7113028805009898
+      ],
+      "low_predicted_energies": [
+        -2.7116040918491064,
+        -0.8532614313807738,
+        0.853261431380774,
+        2.711604091849106
+      ],
+      "low_mode_max_relative_error": 0.000401541838142108,
+      "full_matrix_relative_error": 0.053878605460694166,
+      "relative_commutator_norm": 3.4262205780250653e-17,
+      "beyond_nearest_neighbor_weight": 0.020230931795087486
+    },
+    {
+      "interval_sites": 32,
+      "decimal_precision": 90,
+      "correlation_min_eigenvalue": "0.0000000000000000000000148051572265717203915198139649241615258021430352893392764271660519555267431240744472666525",
+      "physical_velocity": 2.0,
+      "fitted_parameters": 0,
+      "low_mode_count": 4,
+      "low_exact_energies": [
+        -2.5621401705725257,
+        -0.8119588704640711,
+        0.8119588704640711,
+        2.5621401705725257
+      ],
+      "low_predicted_energies": [
+        -2.5623498539695357,
+        -0.8121437309534795,
+        0.8121437309534779,
+        2.5623498539695335
+      ],
+      "low_mode_max_relative_error": 0.00022767223332716347,
+      "full_matrix_relative_error": 0.05504614434802617,
+      "relative_commutator_norm": 4.7474900710417843e-17,
+      "beyond_nearest_neighbor_weight": 0.020937089656354154
+    },
+    {
+      "interval_sites": 48,
+      "decimal_precision": 90,
+      "correlation_min_eigenvalue": "1.03075650723227367299121823504715197560746847839861655478812489758697287437571783401620735e-35",
+      "physical_velocity": 2.0,
+      "fitted_parameters": 0,
+      "low_mode_count": 4,
+      "low_exact_energies": [
+        -2.3800145636174355,
+        -0.7605743644951454,
+        0.7605743644951454,
+        2.3800145636174355
+      ],
+      "low_predicted_energies": [
+        -2.3801246200013177,
+        -0.7606520303348011,
+        0.7606520303347981,
+        2.380124620001316
+      ],
+      "low_mode_max_relative_error": 0.00010211472182248932,
+      "full_matrix_relative_error": 0.05600941138255901,
+      "relative_commutator_norm": 3.719971612860905e-17,
+      "beyond_nearest_neighbor_weight": 0.021558463432733935
+    }
+  ]
+}

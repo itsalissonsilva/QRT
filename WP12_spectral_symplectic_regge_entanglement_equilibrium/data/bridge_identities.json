@@ -1,0 +1,10 @@
+{
+  "linearized_scalar_curvature": "50*b*x**2/3 + 50*b*y**2/3 + 50*b*z**2/3 + 6",
+  "dA_fixed_volume": "-20*pi*L**6*b/21 - 4*pi*L**4/5",
+  "dQ_unweighted": "20*pi*L**5*b/3 + 4*pi*L**3",
+  "dQ_weighted": "-50*pi*L**6*b/21 + L**4*(50*pi*L**2*b - 18*pi)/15 + 2*pi*L**4",
+  "unweighted_correction": "8*pi*L**6*b/21",
+  "weighted_identity_exact": true,
+  "scalar_curvature_adjoint": "Matrix([[2/L, 0, 0], [0, 2/L, 0], [0, 0, 2/L]])",
+  "scope": "exact first variation about flat ball; no gravitational equations assumed"
+}

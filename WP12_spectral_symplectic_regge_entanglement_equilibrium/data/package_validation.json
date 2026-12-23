@@ -1,0 +1,184 @@
+{
+  "scope": "Recorded-output integration audit; source computations have separate assertions",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "passed": true,
+  "check_count": 42,
+  "checks": {
+    "requested_and_supporting_reports": {
+      "passed": true,
+      "detail": []
+    },
+    "strict_json_no_nan": {
+      "passed": true,
+      "detail": 19
+    },
+    "all_source_syntax": {
+      "passed": true,
+      "detail": null
+    },
+    "spectral_assertions": {
+      "passed": true,
+      "detail": 53
+    },
+    "same_quantum_model_Q12": {
+      "passed": true,
+      "detail": null
+    },
+    "same_quantum_model_Q13": {
+      "passed": true,
+      "detail": null
+    },
+    "same_positive_volume": {
+      "passed": true,
+      "detail": null
+    },
+    "volume_normalization": {
+      "passed": true,
+      "detail": null
+    },
+    "protected_vs_physical_algebra": {
+      "passed": true,
+      "detail": null
+    },
+    "nontrivial_exchange": {
+      "passed": true,
+      "detail": null
+    },
+    "nonstationary_at_fixed_volume": {
+      "passed": true,
+      "detail": null
+    },
+    "entropy_slope_independent_difference": {
+      "passed": true,
+      "detail": null
+    },
+    "centre_entropy_convention": {
+      "passed": true,
+      "detail": null
+    },
+    "relative_entropy_identity": {
+      "passed": true,
+      "detail": null
+    },
+    "coherent_berry_ranks": {
+      "passed": true,
+      "detail": null
+    },
+    "coherent_geometric_trend": {
+      "passed": true,
+      "detail": null
+    },
+    "coherent_berry_trend": {
+      "passed": true,
+      "detail": null
+    },
+    "coherent_ansatz_error_retained": {
+      "passed": true,
+      "detail": null
+    },
+    "gluing_shape_rank": {
+      "passed": true,
+      "detail": null
+    },
+    "gluing_isometry": {
+      "passed": true,
+      "detail": null
+    },
+    "gluing_flat_spectrum": {
+      "passed": true,
+      "detail": null
+    },
+    "area_matching_insufficient": {
+      "passed": true,
+      "detail": null
+    },
+    "full_curvature_refinement": {
+      "passed": true,
+      "detail": null
+    },
+    "regge_boundary_identity": {
+      "passed": true,
+      "detail": null
+    },
+    "fixed_volume": {
+      "passed": true,
+      "detail": null
+    },
+    "positive_tetrahedra": {
+      "passed": true,
+      "detail": null
+    },
+    "zero_curvature_control": {
+      "passed": true,
+      "detail": null
+    },
+    "curvature_signs": {
+      "passed": true,
+      "detail": null
+    },
+    "integrated_curvature_convergence_evidence": {
+      "passed": true,
+      "detail": null
+    },
+    "weighted_bridge_accuracy": {
+      "passed": true,
+      "detail": null
+    },
+    "unweighted_error_not_hidden": {
+      "passed": true,
+      "detail": null
+    },
+    "independent_smooth_area_response": {
+      "passed": true,
+      "detail": null
+    },
+    "linear_weighted_accuracy": {
+      "passed": true,
+      "detail": null
+    },
+    "symbolic_weighted_identity": {
+      "passed": true,
+      "detail": null
+    },
+    "independent_V1_directional_quadrature": {
+      "passed": true,
+      "detail": null
+    },
+    "topology_without_curvature": {
+      "passed": true,
+      "detail": null
+    },
+    "no_fit_chain_calibration": {
+      "passed": true,
+      "detail": null
+    },
+    "common_measure_replica": {
+      "passed": true,
+      "detail": null
+    },
+    "hbar_action_entropy": {
+      "passed": true,
+      "detail": null
+    },
+    "local_artifact_links": {
+      "passed": true,
+      "detail": []
+    },
+    "figures_present": {
+      "passed": true,
+      "detail": null
+    },
+    "baseline_source_inventory": {
+      "passed": true,
+      "detail": 126
+    }
+  }
+}

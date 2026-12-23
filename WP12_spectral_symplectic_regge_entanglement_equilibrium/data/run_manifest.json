@@ -1,0 +1,37 @@
+[
+  {
+    "script": "spectral_foundations.py",
+    "exit_code": 0,
+    "seconds": 2.05447809999896
+  },
+  {
+    "script": "spin_geometry.py",
+    "exit_code": 0,
+    "seconds": 1.9588684999980615
+  },
+  {
+    "script": "coherent_intertwiners.py",
+    "exit_code": 0,
+    "seconds": 11.323435800004518
+  },
+  {
+    "script": "bridge_identities.py",
+    "exit_code": 0,
+    "seconds": 3.0301775000043563
+  },
+  {
+    "script": "regge_ball.py",
+    "exit_code": 0,
+    "seconds": 143.5294814000008
+  },
+  {
+    "script": "regge_controls.py",
+    "exit_code": 0,
+    "seconds": 7.678090699999302
+  },
+  {
+    "script": "modular_matter.py",
+    "exit_code": 0,
+    "seconds": 11.692550799998571
+  }
+]

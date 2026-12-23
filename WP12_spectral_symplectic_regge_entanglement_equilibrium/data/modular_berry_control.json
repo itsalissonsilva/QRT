@@ -1,0 +1,31 @@
+{
+  "scope": "Fixed spin geometry; rotating matter state eigenbasis; eigenvalues (0.75,0.25).",
+  "entropy": 0.5623351446188083,
+  "theta": 0.8,
+  "rows": [
+    {
+      "segments": 32,
+      "holonomy": -0.9492015237401925,
+      "target": -0.9528239737980191,
+      "error": 0.003622450057826576
+    },
+    {
+      "segments": 128,
+      "holonomy": -0.9525977926274837,
+      "target": -0.9528239737980191,
+      "error": 0.0002261811705354111
+    },
+    {
+      "segments": 512,
+      "holonomy": -0.9528098383430025,
+      "target": -0.9528239737980191,
+      "error": 1.413545501660618e-05
+    },
+    {
+      "segments": 2048,
+      "holonomy": -0.9528230903354716,
+      "target": -0.9528239737980191,
+      "error": 8.834625474518631e-07
+    }
+  ]
+}

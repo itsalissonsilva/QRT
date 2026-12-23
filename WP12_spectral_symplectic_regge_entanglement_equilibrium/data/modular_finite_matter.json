@@ -1,0 +1,135 @@
+{
+  "scope": "Finite constrained tetrahedron + two matter qubits; no spatial CFT ball is derived.",
+  "beta": 0.9,
+  "physical_dimension": 8,
+  "regional_algebra": "M2 direct-sum M2; centre C direct-sum C",
+  "purification_reference_dimension": 8,
+  "purification_marginal_error": 4.669626094781331e-16,
+  "reference_min_eigenvalue": 0.1069163929001791,
+  "Q12": [
+    [
+      -0.7499999999999997,
+      2.6450914131434178e-18
+    ],
+    [
+      1.0734506226909526e-18,
+      0.24999999999999997
+    ]
+  ],
+  "Q13": [
+    [
+      3.0814879110195774e-33,
+      -0.4330127018922192
+    ],
+    [
+      -0.43301270189221924,
+      -0.5
+    ]
+  ],
+  "triple_eigenvalues": [
+    -0.4330127018922191,
+    0.4330127018922191
+  ],
+  "volume_eigenvalues": [
+    0.3102016197006997,
+    0.3102016197006997
+  ],
+  "face_area_each": 0.8660254037844386,
+  "total_face_area": 3.4641016151377544,
+  "centre_weights": [
+    0.6605436114931389,
+    0.3394563885068611
+  ],
+  "algebraic_entropy": 1.2708681149618775,
+  "extended_entropy": 1.6437990748424107,
+  "edge_entropy": 0.3729309598805337,
+  "extended_algebraic_identity_error": 4.440892098500626e-16,
+  "entropy_derivative": -0.026978935221483518,
+  "finite_difference_derivative": -0.0269789352191907,
+  "matter_only_entropy_derivative": -0.026251873448230746,
+  "BKM_tangent_norm_squared": 0.013316688008208632,
+  "quench": [
+    {
+      "t": 0.04,
+      "delta_entropy": -0.000856323664673253,
+      "delta_modular": -0.00084801036315044,
+      "relative_entropy": 8.31330152300299e-06,
+      "first_law_slope": -0.021408091616831326,
+      "two_relative_over_t2": 0.010391626903753738,
+      "exact_identity_error": 1.8995222061946038e-16,
+      "volume_change": -1.5124620306172787e-17
+    },
+    {
+      "t": 0.02,
+      "delta_entropy": -0.00048426528562783844,
+      "delta_modular": -0.0004819055630177956,
+      "relative_entropy": 2.3597226101821224e-06,
+      "first_law_slope": -0.024213264281391922,
+      "two_relative_over_t2": 0.011798613050910612,
+      "exact_identity_error": 1.3929287411007518e-16,
+      "volume_change": 2.168404344971009e-18
+    },
+    {
+      "t": 0.01,
+      "delta_entropy": -0.00025601310966738566,
+      "delta_modular": -0.0002553859090462002,
+      "relative_entropy": 6.272006213776371e-07,
+      "first_law_slope": -0.025601310966738566,
+      "two_relative_over_t2": 0.012544012427552742,
+      "exact_identity_error": 1.9216805880947763e-16,
+      "volume_change": -4.296151108473811e-18
+    },
+    {
+      "t": 0.005,
+      "delta_entropy": -0.00013145729760877245,
+      "delta_modular": -0.00013129571044983419,
+      "relative_entropy": 1.615871589005041e-07,
+      "first_law_slope": -0.02629145952175449,
+      "two_relative_over_t2": 0.012926972712040326,
+      "exact_identity_error": 3.776072878859671e-17,
+      "volume_change": -2.3683041205230237e-17
+    },
+    {
+      "t": 0.0025,
+      "delta_entropy": -6.658883911248026e-05,
+      "delta_modular": -6.654783601857927e-05,
+      "relative_entropy": 4.100309408722376e-08,
+      "first_law_slope": -0.026635535644992103,
+      "two_relative_over_t2": 0.013120990107911602,
+      "exact_identity_error": 1.8623882817869752e-16,
+      "volume_change": 2.15485181781494e-18
+    }
+  ],
+  "supplied_reset_equilibration": [
+    {
+      "t": 0.0,
+      "distance_to_target": 0.6963881688901699,
+      "relative_entropy": 0.5199879327912748
+    },
+    {
+      "t": 0.5,
+      "distance_to_target": 0.42238077549302755,
+      "relative_entropy": 0.18484404954204
+    },
+    {
+      "t": 1.0,
+      "distance_to_target": 0.25618689040971965,
+      "relative_entropy": 0.06862423192174116
+    },
+    {
+      "t": 2.0,
+      "distance_to_target": 0.0942458900793772,
+      "relative_entropy": 0.009545270752390436
+    },
+    {
+      "t": 4.0,
+      "distance_to_target": 0.012754794227779176,
+      "relative_entropy": 0.00017860633785850288
+    },
+    {
+      "t": 8.0,
+      "distance_to_target": 0.00023361220517612133,
+      "relative_entropy": 6.01436526388797e-08
+    }
+  ]
+}

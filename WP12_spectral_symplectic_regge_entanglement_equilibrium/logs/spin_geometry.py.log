@@ -1,0 +1,11 @@
+{
+  "singlet_dimension": 2,
+  "protected_algebra_dimension": 14,
+  "full_commutator_error": 0.0,
+  "shape_dynamics": {
+    "Q12_range": 0.47537132435636054,
+    "Q13_range": 0.67910189193766,
+    "energy_drift": 2.886579864025407e-15,
+    "volume_range": 9.992007221626409e-16
+  }
+}

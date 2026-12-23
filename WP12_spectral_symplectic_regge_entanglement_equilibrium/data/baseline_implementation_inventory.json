@@ -1,0 +1,758 @@
+[
+  {
+    "path": "experiment1\\scripts\\analyse_xxz_results.py",
+    "sha256": "fe517aefbd8ee49e8c9e9578ab833582068d661c41f4763e51692293951db9a7",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\scripts\\run_continuum_limit.py",
+    "sha256": "860ee7f8ae78f3d71bb5df906a6b54d1755cf8a77f44e8ead9ce87792fa6233b",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\scripts\\run_control.py",
+    "sha256": "f8dc9aa305350b1ac8eb43dcfda3b750146d9793c51838452e893bd089424521",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\scripts\\run_geometry_benchmarks.py",
+    "sha256": "bce603c36315aeed35f328213acc46c305008a1d252453ab5e8951eba40ce67e",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\scripts\\run_network_geometry_largeN.py",
+    "sha256": "dbbef58f554564d11146562dc390a86296ddc5cc5520a2706a8eca703d4eccfb",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\scripts\\run_theoremA_demo.py",
+    "sha256": "85521fc94deecb70f686bd290688667f199ec9ae1c3a9b8898650eaf11010e92",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\scripts\\run_xxz_ensembles.py",
+    "sha256": "7f0e2c37ea84bfb9d4749f6accd78953dc4757a648d5f0f571e436ad071d3883",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\scripts\\test_core.py",
+    "sha256": "36979dc285aed416911cfd00b28e07b4350b18ebe5cf84f4e4d80f1c17ffd8b9",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\__init__.py",
+    "sha256": "8b9dab1b09e5e84a0a3266332714b42a95a96fe59a7e44ba7f3131d6bedee958",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\behrend.py",
+    "sha256": "8c9bf3a9116b4ef0b8b1524ce3fcae7155bd44eec7b2db26f3e30f6b9c65e71b",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\control.py",
+    "sha256": "251228e33280622584497ac45e971ee7e78a2e1871b61640d9cb6467caeb7dca",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\hamiltonians.py",
+    "sha256": "380cdd22aaffe186885d96c8eb3860e5a64762a97dfc5022786333a009d99f05",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\meanwidth.py",
+    "sha256": "0d1b07cb12dd3bcf67e25f37a49a766a5b9957f91f9d2d84bcecac4d009ca387",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\metrics.py",
+    "sha256": "30a65f4d6b320b354af359d0a6cab4e6b289ae081effff70de772ea3b1ea3394",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\network_price.py",
+    "sha256": "4a26879acc8549b0498e8de6c9c136f55609c38264ae1d26d54e6bfdd550718e",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment1\\sgeom\\quantum.py",
+    "sha256": "a00ef8d93b41f4b36a4cac77c1ac30952b14281dda5c4acd702ad3417ae2c856",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "spectral_reconnection\\experiments\\audit_artifacts.py",
+    "sha256": "5bd1c02dbd9d524f94c753dd9e1d1485f206089f994470f3a32f2236fab4bddc",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "spectral_reconnection\\experiments\\core.py",
+    "sha256": "daa482f7c1b44428382a122f573d9406ef28e3485955bb83036f5167ef9c1a94",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "spectral_reconnection\\experiments\\plot_results.py",
+    "sha256": "1b22673d4e3cb4c7ef1ba35693dc8223b9441a4112d288cc5673797499f61760",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "spectral_reconnection\\experiments\\provenance.py",
+    "sha256": "47a3822b112a7d2ce46e9c67546cd7bd7448ba5b9ae7fdfabdd58305c2641419",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "spectral_reconnection\\experiments\\run_all.py",
+    "sha256": "169c807a3c60cd1c68e6233b18e6cff89c4050d9daa882d8e4870130cfc1304c",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "spectral_reconnection\\experiments\\tests\\test_wps.py",
+    "sha256": "b5925fb48d1df4aaf74b1da118e0aefa0eb1686091662e68eaf2794c6378ee58",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "spectral_reconnection\\sources\\fetch_sources.py",
+    "sha256": "2ab602e2e4cad951524c2cd9fde5d3cab72f842015f3c5c23da8d798e8c19ee5",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium\\code\\audit_package.py",
+    "sha256": "19f8f6ad2e03a289bbe26fa5971e0f2624d60a0aa0f5035e3239e08a62308a8b",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP-S2_full_asymptotic_spectrum_and_spectral_equilibrium\\code\\run_experiments.py",
+    "sha256": "0727880dfe222664a917923a8342b7ec29e6ca4e71922905f0c615632fc9a5d2",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP8_spectral_relational_theory\\code\\control_algebra.py",
+    "sha256": "a9f60521546feca0396cf24c910b725cb9d857c70663c8300abefe86a92c701d",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP8_spectral_relational_theory\\code\\crofton.py",
+    "sha256": "c0c73d9b47b4cf2480c6f4642258749991ea08bdf9c69565e15eb56bc0c0e83e",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP8_spectral_relational_theory\\code\\plot_results.py",
+    "sha256": "1faa3651e84d36518bfaee742fdcb06999a26f5311118719e773095199205f50",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP8_spectral_relational_theory\\code\\propagation_geometry.py",
+    "sha256": "05aabd3549a4b360382cc6769d2870d781893c84f9b3b7f0ab280de62e696c28",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP8_spectral_relational_theory\\code\\spectral_core.py",
+    "sha256": "cf8278c47b8eedd0407a5fccf7911d1c19d2a9733e629e59e9220ee96eeb4e25",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP8_spectral_relational_theory\\code\\spectral_influence.py",
+    "sha256": "1a2d2e8b1cb946e1bc06ed11a28feeb99c7f73bae56c81d6ad1a2ed1ae1908ef",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP8_spectral_relational_theory\\code\\tests\\test_wp8.py",
+    "sha256": "f46fc043ca0ac9696575769f034edc1196ec27287ce1df742e1497c4961ce4d8",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\common9.py",
+    "sha256": "08512d66cc6043a7baf4b85bc207f6fde6015d36d06a8a26893770d07425ac18",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\cuts_geometry.py",
+    "sha256": "c20376af7929f2eebcfd8e5083885e3d3033803ce869d55db2751be3c928444a",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\lattice_walls.py",
+    "sha256": "00a818442543aacfb054cb7b0cdff3752dad281742d89471efe76a3b7d34e3f2",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\multipartite.py",
+    "sha256": "b2a57318cfe2e6da4731fd2a9b8623b942ec77d7cbb033ef2e142eb15116f473",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\petz_jv.py",
+    "sha256": "1f008d604d0fbe67556a54af415c68ed5b5b9909800a00b9ca837d6029e3cb84",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\plot_results.py",
+    "sha256": "9eaef5b7883d0efeb99512bf0e76a371318458f099ff04966b2028b89bc9ad33",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\regge_sections.py",
+    "sha256": "6fb57845d02220149b91f2532b15eb0c186918e5bc3c9db925e1a99d9354c4db",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP9_spectral_relational_curvature\\code\\tests\\test_wp9.py",
+    "sha256": "06d448b86dcd066ff1ff34f01e31075a375f512f5e85616f4c3e032231989b16",
+    "review_ledger": "ledgers/spectral_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\bw_entanglement_spectrum.py",
+    "sha256": "38721b64460aad836528362b735404f7a2263dcb35de0d7ee7ff1ea31db2d3f9",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\entanglement_algebraic.py",
+    "sha256": "779098696d6770245d8d64635868a0abc357085825fd1b1760905d8f0da8cf30",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\history_interior_test.py",
+    "sha256": "454fac829fe1a9c6e2b0760fde136977f491f60cd0623c68efd7ef3b066c65ea",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\modular_velocities.py",
+    "sha256": "58300c99b7c3498fff54c3161ddfab9fee38fc606bb3a772296c0aef3e3c4dc7",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\multipartite_resources.py",
+    "sha256": "10727fe17b0712baea632cb5c68266e888aefa527091a32047d514558cd78d0b",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\quantum_graphity.py",
+    "sha256": "ed13e1f784ee2350938f31b529860ce65a5e5dcdbeae024600e4e77e3eb42bba",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\quotient_geometry.py",
+    "sha256": "c9beff25feb29aaaee91efe5168e2d9af210230ed1e40dc0be8cc8b10c76fc99",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\relational_rewriting.py",
+    "sha256": "8e772d77f9bfde50c86963c9335907aa28de1841bff8fb8e1eb58ca0a0694e95",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment2\\rewriting_history_geometry.py",
+    "sha256": "b5cad18ddc63e21d16e0ebda31fed017e464c491695af0f7e0f17c6910c7afed",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\A\\causal_spacetime.py",
+    "sha256": "f77028e8fb192ff1fcb718735c8b6c941f39f6812e8ad8100ea9872050c4835a",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\A\\confluence.py",
+    "sha256": "ce7ab4fa8416fe875dcae4ecce19b7e675332eff924b43f2061ef88f06713f59",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\B\\curvature_calibration.py",
+    "sha256": "ee233240b61777f1f5eaed6f4304550b080e9fe5bd5fd8fc2dfbdff02105e308",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\B\\geometry_actions.py",
+    "sha256": "a7ad52d87ef8da25688988e864510cabd77b8f3ff9db8f6c06d8deee49da05d9",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\B\\matter_response.py",
+    "sha256": "7c09177b65d8c8f1a457ed5567460c7b3a1462f177ae6da1f5297f58e08b5eea",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\C\\history_entanglement.py",
+    "sha256": "73b6cc90d4850f4ea27ac170564151fcc98719b739506834f108222fc1cb288e",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\C\\modular_first_law.py",
+    "sha256": "857b1755c572f14e6f9a91d39274715c157eeb8bdcdac79cd6ee769f87e26412",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\C\\scalar_probe.py",
+    "sha256": "29765dd597416606d116467f67ac7613724dd1aa1ffed7d3db7b0fdcff780786",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\common\\causal.py",
+    "sha256": "dc9d1c7f32356c8c8a5e70c71655aa331ed346c3c78ae12e22f37eeb1a48eb3c",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\common\\rewriting.py",
+    "sha256": "23efc84382ea1ea0702155eedab3cf7aaceaeec1db881a45c95c87f5eebe1e36",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment3\\D\\audit_wp2_claims.py",
+    "sha256": "e98054f79fee204d28ab043b554cdfb4aa0c0fc5b05b936e3dc0bb321b46bff9",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\audit_supplement_artifacts.py",
+    "sha256": "8d75248d461e3a91903ff0512efad555e152d883e2c4b03c5519f61b1184840e",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\common_measure_audit.py",
+    "sha256": "f736b51ceb9ec3311b1f7afe94dcb1987e8cbf634b25566b6ca0b2130dce4d6d",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\constraint_dynamics.py",
+    "sha256": "0fc59199e4665f98997faa4152606fd6c839c3a825f8c535add1b66d4f19f06f",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\covariant_regulator.py",
+    "sha256": "372dfe8d75031e149b41a1a387867a3c6bbe78be1db6ec23a7de0289901e625b",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\pft_constraints.py",
+    "sha256": "4ca7dc0378ef693115825bd6c2e71a067f68b95382be772e4e305a2f6bb17c44",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\protected_algebras.py",
+    "sha256": "efe5a53fc0ed3ad4a369f618e1d8af81fe5b28e041f3e227a754f07e426c9a5e",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\refine_conformal.py",
+    "sha256": "003d534cb0875df65a431a94b358de24f6182539c00a386279d6f9542608a6c6",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\tests\\test_common_measure_audit.py",
+    "sha256": "c3c7df1b7a79dbf2816f3c85b71f8e9947ad60a98601ac3396ec703f1cab8ea1",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\thermo_consistency.py",
+    "sha256": "f35beef555501c6b661162bc61d483d58b60e6bf2a4d93449f879caa7685481f",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP11_constrained_quantum_relational_gravity\\code\\wp10_corrections.py",
+    "sha256": "dc193a0265c1324c8fbd42dc3ee42931674ae25809eca7e3a7dbe66bcd34d70c",
+    "review_ledger": "ledgers/spin_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\A\\foundational_checks.py",
+    "sha256": "26b7a08966e726a0d25bf0c275d6b428592c0d2823a1b718669236a947a0f277",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\A\\signalling_vs_decomposition.py",
+    "sha256": "acea703741fa6dd4e455abe0f805b72bcfae8085a9546651f7f63b8075cb864b",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\A\\tps_binary_encoding.py",
+    "sha256": "e8ed343f10ff93bf39361684e5c2694c5eb73a9aac09598140af297881c073d1",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\A\\tps_from_spectrum.py",
+    "sha256": "73b46e59869a8ed57c8ddff45171ef953f2e93cfb10562c6b6706ffcbe4152e5",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\B\\coarse_order.py",
+    "sha256": "82657a27437cf0ea8b25b9e20b93d3cc6feaaa3040f144db5ecb8235eb44aa06",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\B\\coarse_order_continuation.py",
+    "sha256": "683485c4bb35ef661748c63a7b8c7a197d763ca3b6e9edd0f60b8f4189be91a5",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\B\\modular_inclusion.py",
+    "sha256": "79baf55315617f98d77df6bc6da83c07fb2bd1b3734b9ffa25f567e5aadfce35",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\B\\multiple_modular.py",
+    "sha256": "b5b3c03245c304b28d6e636ec3b97fb2d9b4747dc96bd6ef71b436c928f4e404",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\C\\curvature_valuation.py",
+    "sha256": "9f3b897c3137c31e4718f47f4968433c19d687e656c61f4c22201e66e55f8bd2",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\C\\valuation_hierarchy.py",
+    "sha256": "e1ed43d85f0413a16cdeab82001c0102127ae38dcbef5cbf1ccd6302ce6d19c6",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\D\\clock_audit.py",
+    "sha256": "1b1ea72f784fdd55fab98831d3a8603342b323e398f05cd3012b91721333ec28",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\D\\relational_clocks.py",
+    "sha256": "d62a712a866f70ebd932e9d8d81986564b15e6d73ed572f46adbb55b4b90f59d",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\E\\replica_bridge.py",
+    "sha256": "ff7f38497db999ec44031c5553b8022bdc44bac021bef2b8a4075fb5b0410fbc",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\geometry.py",
+    "sha256": "ee5c32cf17aa2c498184fd5d44227e21b3e6bf1d0b949486cc0d475541a327cd",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment4\\tests\\test_wp4.py",
+    "sha256": "c539dc4216f29fabcac366632f00fdfaa9a5c747833d63410a82957b0ee8f330",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\algebra_selection.py",
+    "sha256": "1af3e43c09a8e3deed72886c5bf2e5373f58a88bdd11b626628e11fcba9e1a62",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\audit_artifacts.py",
+    "sha256": "4e8798440b11a769feabd3175962ca0bb499d2e7cbea1064ae9b1f40f1a24d14",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\common.py",
+    "sha256": "10c832c373d5d5b518c404bd01f6ed0e12fdf22c2a2debbafc4637445a72df46",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\gaussian_replica.py",
+    "sha256": "8b4b0c1f610703057b406245de038bf3871770448d6e747e2f010c60bfc9947d",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\graded_invariants.py",
+    "sha256": "80476d807780cd380f5c2451a66d39dc267806970247954895e07f387f8f19c3",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\induced_gravity.py",
+    "sha256": "c1f56368adf21104e416fb65e3f932d9b55573e974627c1095800b10016a1971",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\integrated_model.py",
+    "sha256": "9ea8c365b1f2e75322df2e9e0adcb179e84134cb7ba7e58301c1a3b964f3239e",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\modular_selection.py",
+    "sha256": "96c27f35c4bee83fa522f9dd66bd1e4de5af60fa61097ee6740fa29c3a844d7d",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\plot_results.py",
+    "sha256": "0c979d81e8bec3db14149ba570ebdcfc30d6dbe2df492c792f91fd80cb682c59",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\records_recovery.py",
+    "sha256": "5aaa3732e7d05c284a423ed6c3e334e51f406d128ad754f1c65cf65514811b2f",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment5\\tests\\test_wp5.py",
+    "sha256": "250b78de0044dfb39c2a800da438fe36321882e0a0647f680ffe3c4f8df0830b",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\audit_artifacts.py",
+    "sha256": "d43c75fc3bf5b52dfa22ce641290c041a94707df99f367ae72a523fd424c2741",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\common6.py",
+    "sha256": "1ef2febc65581ca04dd84fd65e1d44458f57c095a5b6ed00599d7da9d1156184",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\dirac_continuum.py",
+    "sha256": "d608868b9e4c3f20a5a59dc353e6086ea2255b52dd11ca8cdf4c4960aff5e154",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\hybrid_process.py",
+    "sha256": "1f42633043a4d78339c4d6c1d45cda761ef55a603171e8b5207982ca1b6185a3",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\information_flow.py",
+    "sha256": "90d4895b61667c5eb9140cb554dc2d9980aba0c8b65195dd5d57699346fe6c72",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\plot_results.py",
+    "sha256": "9ca94e2b126effffd320deb5c9b14b1eaba2016646c56813d69e6c0038959813",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\preparation_recovery.py",
+    "sha256": "ed7a858bfffc42ed99a70c84a9a3526d4d30a9bef0e4fa9845e314fbccf42fb8",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\quantitative_obstruction.py",
+    "sha256": "60a6dd9dea0fb73d1a8d557b4bcee49485209d4a49304a9ec078b4d0995b90d1",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment6\\tests\\test_wp6.py",
+    "sha256": "83cebed09c3a8f70670d23ea78248912af26ca5fa80bb50a5a1a6c90a80932f8",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\common7.py",
+    "sha256": "bfc17479733e141746fcadd7309acdc0e55641ed1a43c5c43d2323956e3d37b1",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\dirac.py",
+    "sha256": "7c5b0caa78e8e84189e6e401768641bd306d747102d3eb79079c326a86d74b62",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\influence.py",
+    "sha256": "142d0e9049e152b6c96a3a8eb39b9d6e73120923f7f4d96c5310df6372532d68",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\interface_selection.py",
+    "sha256": "765457129df7b1492b90c2e8d235dd95a13207c4a1c6cf67e7f1150f6fa5902a",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\make_supplement_tables.py",
+    "sha256": "e816c62e260f25fb3b9068ff6fe1c1563838759de2280fdcc77602c13ab23c52",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\obstruction.py",
+    "sha256": "2d855d9715f61dac5b9e7a7c0b0d692fe6953043b0a72723ac84bc0f1c409db5",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\output_windows.py",
+    "sha256": "9d530ab3db496bb446861e93c50a2fe535029b9fa27a1a61688f08216aa0c92c",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\plot_results.py",
+    "sha256": "da4093ac556997c3fe5ed5e928b694ee3465c5662bbafd2170b075d09e2eac4d",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\tests\\test_wp7.py",
+    "sha256": "3714955b2d87600b5c936a32fb3780158499485c33e3cf87ac8e5a2c8fc58bb7",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "experiment7\\universality.py",
+    "sha256": "ab11589bfdd308f2318b00057dd8e4f19f3cdf4e2c2cd2ecd8489311ce2b65eb",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\dynamics.py",
+    "sha256": "e4ce6e770c23d3980a60a36a4f0852638f53b4a26c97d38c7ec93d9f4948e541",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\induced_action.py",
+    "sha256": "d81fde1d45db5df670f1bb904921e4e328bf95ad93d7b19406756963d5c4f3c3",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\modular.py",
+    "sha256": "6a4d1acd3ca8775fc289fcfaff03add9091ffad87bb92e21e5c76ebff60a51a3",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\modular_reversed.py",
+    "sha256": "4aee5917867bf1df421002eebd4fb0d75602036fa6229b74d99c034debd337fa",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\modular_smooth.py",
+    "sha256": "a0238361bcba310af494168e90387d35b041a7516dbebab8e200798251250644",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\plot_results.py",
+    "sha256": "1cd779f89a00ae6618768804bd4cde9d6eecc5e339e5d9e897fd8e13d1c34ea1",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\regge3d.py",
+    "sha256": "d290b01f1666c1ed1d1d7f5b6c964a3ef8b8131efd94aab289c9b6fd0e1af9b9",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\replica.py",
+    "sha256": "fea8dbbe750bf4ca30a9f1317680e94a6be64164dbf217b94cd325cceb3b84ab",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\s3_walls.py",
+    "sha256": "ac5443733c77d6735965d079978344a2b62368426e60bd72aefd8d5d1f835c4f",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\tests\\test_wp10.py",
+    "sha256": "dd9957393d02b3c3a9c1280599214af90a0450742bb860ca3de7a48b2e47ac1d",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  },
+  {
+    "path": "WP10_emergent_geometry_and_gravity\\code\\tomography2d.py",
+    "sha256": "5b6d436612a0cb1d739439da9201c0c3b18e94d83e13046b3fa2524f9411cca8",
+    "review_ledger": "ledgers/modular_baseline.md",
+    "review_status": "text reviewed; historical experiment not necessarily rerun"
+  }
+]
