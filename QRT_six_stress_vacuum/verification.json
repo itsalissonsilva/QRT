@@ -1,0 +1,26 @@
+{
+  "records": 4,
+  "numeric_entries": 6571,
+  "results": [
+    {
+      "path": "abjm_shear.json",
+      "numeric_entries": 2502,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "native/brane.json",
+      "numeric_entries": 1290,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "resonance/string_shear.json",
+      "numeric_entries": 2681,
+      "max_abs_difference": 0.0
+    },
+    {
+      "path": "benchmark/finite_n.json",
+      "numeric_entries": 98,
+      "max_abs_difference": 0.0
+    }
+  ]
+}
