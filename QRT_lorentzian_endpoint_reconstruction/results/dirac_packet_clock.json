@@ -1,0 +1,733 @@
+{
+  "carrier_primitive_momentum": [
+    0.19634954084936207,
+    -0.2945243112740431,
+    0.14726215563702155
+  ],
+  "calibrated_speed": 2.309401076653595,
+  "gram_from_gaussian_rod_prices": [
+    [
+      1.0,
+      -0.3333333333333333,
+      -0.3333333333333333
+    ],
+    [
+      -0.3333333333333333,
+      1.0,
+      -0.3333333333333333
+    ],
+    [
+      -0.3333333333333333,
+      -0.3333333333333333,
+      1.0
+    ]
+  ],
+  "runs": [
+    {
+      "spacing": 0.25,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.27876356736558044,
+        -0.16881130236747033,
+        0.1253553238431075
+      ],
+      "final_centroid": [
+        13.872311749003607,
+        -14.365615798250856,
+        11.444106373773849
+      ],
+      "primitive_velocity": [
+        0.8844422072730742,
+        -0.8873002809927116,
+        0.7074219406206713
+      ],
+      "speed_over_c": 0.69747456015766,
+      "predicted_ratio": 0.7166095435680988,
+      "measured_ratio": 0.7173302872771095,
+      "global_fringe_ratio": 0.7173984605553128,
+      "fractional_error": 0.0010057690627758298,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999508594734223,
+      "fringe_visibility_final": 0.9998305311071873,
+      "fraction_retained": 0.9847325991777044,
+      "largest_boundary_marginal": 9.262094779467971e-12,
+      "bandlimited_detector_rate": 0.7165229342892152,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.6912970953174061,
+      "circular_centroid_velocity": [
+        0.884212904405241,
+        -0.8870165953258161,
+        0.7072375616373531
+      ]
+    },
+    {
+      "spacing": 0.0625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2809683333016052,
+        -0.17034849014967718,
+        0.12741222678796804
+      ],
+      "final_centroid": [
+        13.686994654927062,
+        -14.219398539848406,
+        11.293827917175038
+      ],
+      "primitive_velocity": [
+        0.8729976867642917,
+        -0.8780656281061705,
+        0.6979009806491919
+      ],
+      "speed_over_c": 0.6892360956580985,
+      "predicted_ratio": 0.724536820625412,
+      "measured_ratio": 0.7139109900725492,
+      "global_fringe_ratio": 0.7139836221361228,
+      "fractional_error": -0.014665687443863429,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999499389803304,
+      "fringe_visibility_final": 0.9998235904510553,
+      "fraction_retained": 0.9847610538537422,
+      "largest_boundary_marginal": 8.147106566423913e-12,
+      "bandlimited_detector_rate": 0.7130719909871399,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.6917781708189369,
+      "circular_centroid_velocity": [
+        0.8727725900556838,
+        -0.8777891772138862,
+        0.6977198432715538
+      ]
+    },
+    {
+      "spacing": 0.015625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2814712381611661,
+        -0.17069552426290147,
+        0.12789538112010723
+      ],
+      "final_centroid": [
+        13.638287277786063,
+        -14.173390462761073,
+        11.25541817735191
+      ],
+      "primitive_velocity": [
+        0.8699849072467017,
+        -0.8751684336561357,
+        0.6954701747644877
+      ],
+      "speed_over_c": 0.6869039918429816,
+      "predicted_ratio": 0.726748172333565,
+      "measured_ratio": 0.7130910946186448,
+      "global_fringe_ratio": 0.7131647908823294,
+      "fractional_error": -0.01879203585895206,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999497063551491,
+      "fringe_visibility_final": 0.9998218738965715,
+      "fraction_retained": 0.9847699559479126,
+      "largest_boundary_marginal": 7.85146350989644e-12,
+      "bandlimited_detector_rate": 0.7122440733380441,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.6919124920177873,
+      "circular_centroid_velocity": [
+        0.8697603965191395,
+        -0.8748932081094317,
+        0.6952894734127166
+      ]
+    },
+    {
+      "spacing": 0.00390625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2815939111316688,
+        -0.17077992792464725,
+        0.128014194076414
+      ],
+      "final_centroid": [
+        13.625961352687476,
+        -14.16129652617483,
+        11.245762873317062
+      ],
+      "primitive_velocity": [
+        0.8692222039886965,
+        -0.8744072873906364,
+        0.6948592924525405
+      ],
+      "speed_over_c": 0.6863038962388024,
+      "predicted_ratio": 0.7273148987938025,
+      "measured_ratio": 0.7128883338450699,
+      "global_fringe_ratio": 0.7129622929224217,
+      "fractional_error": -0.01983537663350221,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999496480366947,
+      "fringe_visibility_final": 0.9998214460548257,
+      "fraction_retained": 0.9847722916303479,
+      "largest_boundary_marginal": 7.776857682411767e-12,
+      "bandlimited_detector_rate": 0.7120392999300528,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.691946941525075,
+      "circular_centroid_velocity": [
+        0.8689978103007562,
+        -0.8741323320339108,
+        0.6946786762806101
+      ]
+    },
+    {
+      "spacing": 0.0009765625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2816243880039458,
+        -0.17080088126173076,
+        0.12804377331365768
+      ],
+      "final_centroid": [
+        13.622870547558179,
+        -14.158236037210386,
+        11.243345737341672
+      ],
+      "primitive_velocity": [
+        0.8690309334726328,
+        -0.874214697246791,
+        0.6947063727517508
+      ],
+      "speed_over_c": 0.6861528050760247,
+      "predicted_ratio": 0.72745744073884,
+      "measured_ratio": 0.7128377824382286,
+      "global_fringe_ratio": 0.7129118070143098,
+      "fractional_error": -0.020096925925677467,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999496334468574,
+      "fringe_visibility_final": 0.9998213391775924,
+      "fraction_retained": 0.9847728822280541,
+      "largest_boundary_marginal": 7.758168404861168e-12,
+      "bandlimited_detector_rate": 0.711988244918971,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.6919556080529736,
+      "circular_centroid_velocity": [
+        0.8688065671977098,
+        -0.873939807184894,
+        0.6945257763786487
+      ]
+    }
+  ],
+  "holds": {
+    "finer_spatial_readout": {
+      "spacing": 0.0009765625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 128,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2816243880039455,
+        -0.17080088126173126,
+        0.1280437733136578
+      ],
+      "final_centroid": [
+        13.622870547567269,
+        -14.158236037203984,
+        11.243345737344505
+      ],
+      "primitive_velocity": [
+        0.8690309334732009,
+        -0.8742146972463908,
+        0.6947063727519279
+      ],
+      "speed_over_c": 0.68615280507605,
+      "predicted_ratio": 0.727457440738816,
+      "measured_ratio": 0.7128377916204729,
+      "global_fringe_ratio": 0.7129118070143098,
+      "fractional_error": -0.02009691330326513,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999496334370468,
+      "fringe_visibility_final": 0.9998213395094883,
+      "fraction_retained": 0.9847735254768262,
+      "largest_boundary_marginal": 1.3118989605385502e-11,
+      "bandlimited_detector_rate": 0.7119882449189711,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.6919556080529736,
+      "circular_centroid_velocity": [
+        0.8688065671977095,
+        -0.873939807184894,
+        0.6945257763786485
+      ]
+    },
+    "larger_box": {
+      "spacing": 0.0009765625,
+      "box": 384.0,
+      "spatial_readout_nodes_per_side": 96,
+      "occupied_modes_per_side": 35,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2816243880039441,
+        -0.1708008812617321,
+        0.12804377331365369
+      ],
+      "final_centroid": [
+        13.622870547587684,
+        -14.158236037218318,
+        11.24334573735124
+      ],
+      "primitive_velocity": [
+        0.8690309334744768,
+        -0.8742146972472866,
+        0.6947063727523491
+      ],
+      "speed_over_c": 0.6861528050767957,
+      "predicted_ratio": 0.7274574407381128,
+      "measured_ratio": 0.7128377824382545,
+      "global_fringe_ratio": 0.71291180701431,
+      "fractional_error": -0.02009692592466239,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999496334468573,
+      "fringe_visibility_final": 0.9998213391775739,
+      "fraction_retained": 0.9847728822325906,
+      "largest_boundary_marginal": 9.85949817537813e-18,
+      "bandlimited_detector_rate": 0.711998955265865,
+      "bandlimited_detector_degree": 9,
+      "bandlimited_detector_fraction": 0.6936952284592987,
+      "circular_centroid_velocity": [
+        0.8689312404029667,
+        -0.8740925452126689,
+        0.694626130593491
+      ]
+    },
+    "narrow_packet": {
+      "spacing": 0.0009765625,
+      "box": 512.0,
+      "spatial_readout_nodes_per_side": 128,
+      "occupied_modes_per_side": 27,
+      "envelope_momentum_std": 0.02,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2848028473067567,
+        -0.17247461144904402,
+        0.12978215281725208
+      ],
+      "final_centroid": [
+        13.764342515786847,
+        -14.250105347227748,
+        11.366249944506986
+      ],
+      "primitive_velocity": [
+        0.8780715851933503,
+        -0.879851920986169,
+        0.7022792369806083
+      ],
+      "speed_over_c": 0.6920387562871388,
+      "predicted_ratio": 0.721860346463601,
+      "measured_ratio": 0.7170264322162341,
+      "global_fringe_ratio": 0.7170498976292465,
+      "fractional_error": -0.006696467358330849,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999495098481251,
+      "fringe_visibility_final": 0.99990714742159,
+      "fraction_retained": 0.9863337184828987,
+      "largest_boundary_marginal": 7.065816207705793e-18,
+      "bandlimited_detector_rate": 0.7166704235717881,
+      "bandlimited_detector_degree": 5,
+      "bandlimited_detector_fraction": 0.7230993088571418,
+      "circular_centroid_velocity": [
+        0.8779816696748981,
+        -0.879760274119979,
+        0.7022048281756244
+      ]
+    },
+    "narrower_packet": {
+      "spacing": 0.0009765625,
+      "box": 512.0,
+      "spatial_readout_nodes_per_side": 128,
+      "occupied_modes_per_side": 21,
+      "envelope_momentum_std": 0.015,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2854919864735897,
+        -0.17283902768299794,
+        0.130157297000914
+      ],
+      "final_centroid": [
+        13.795240881607477,
+        -14.269773837627167,
+        11.393123436009187
+      ],
+      "primitive_velocity": [
+        0.8800458042550666,
+        -0.8810584256215105,
+        0.7039353836880171
+      ],
+      "speed_over_c": 0.6933153123004059,
+      "predicted_ratio": 0.720634357861038,
+      "measured_ratio": 0.717931775566045,
+      "global_fringe_ratio": 0.717944946565342,
+      "fractional_error": -0.0037502823248876105,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999494869766602,
+      "fringe_visibility_final": 0.9999256187081244,
+      "fraction_retained": 0.9864788645329083,
+      "largest_boundary_marginal": 2.6426397362654392e-11,
+      "bandlimited_detector_rate": 0.7177105251339172,
+      "bandlimited_detector_degree": 3,
+      "bandlimited_detector_fraction": 0.7096970687188473,
+      "circular_centroid_velocity": [
+        0.8799519394093198,
+        -0.8809639251442536,
+        0.7038575287505792
+      ]
+    },
+    "half_narrower_width": {
+      "spacing": 0.0009765625,
+      "box": 1024.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 21,
+      "envelope_momentum_std": 0.0075,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2861616231195283,
+        -0.17319370591779992,
+        0.13052116015096127
+      ],
+      "final_centroid": [
+        13.825347946622282,
+        -14.28879754872527,
+        11.419319427523627
+      ],
+      "primitive_velocity": [
+        0.8819693481088631,
+        -0.8822252401754669,
+        0.7055498917107916
+      ],
+      "speed_over_c": 0.6945559820473675,
+      "predicted_ratio": 0.7194386615982054,
+      "measured_ratio": 0.7188107198632717,
+      "global_fringe_ratio": 0.7188140121372282,
+      "fractional_error": -0.000872821782386124,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999494661597186,
+      "fringe_visibility_final": 0.9999434909545306,
+      "fraction_retained": 0.9865631756279708,
+      "largest_boundary_marginal": 3.313949640873618e-12,
+      "bandlimited_detector_rate": 0.7187542020973814,
+      "bandlimited_detector_degree": 3,
+      "bandlimited_detector_fraction": 0.7108015501980232,
+      "circular_centroid_velocity": [
+        0.8819452366013216,
+        -0.8822011100882212,
+        0.705529860254306
+      ]
+    },
+    "quarter_narrower_width": {
+      "spacing": 0.0009765625,
+      "box": 2048.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 21,
+      "envelope_momentum_std": 0.00375,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.28632982461744305,
+        -0.17328288729599084,
+        0.13061244993799992
+      ],
+      "final_centroid": [
+        13.832923572787665,
+        -14.293562175960883,
+        11.425912617662544
+      ],
+      "primitive_velocity": [
+        0.8824533373378193,
+        -0.8825174555415558,
+        0.705956260482784
+      ],
+      "speed_over_c": 0.6948676609023617,
+      "predicted_ratio": 0.7191376320511118,
+      "measured_ratio": 0.7190313869788723,
+      "global_fringe_ratio": 0.7190322102414827,
+      "fractional_error": -0.00014773955290936502,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999494611520112,
+      "fringe_visibility_final": 0.9999479669016528,
+      "fraction_retained": 0.9865748985113129,
+      "largest_boundary_marginal": 1.821443515612638e-12,
+      "bandlimited_detector_rate": 0.7190172020224945,
+      "bandlimited_detector_degree": 3,
+      "bandlimited_detector_fraction": 0.7109336686676861,
+      "circular_centroid_velocity": [
+        0.8824472815867732,
+        -0.882511398821494,
+        0.7059512278303499
+      ]
+    },
+    "long_flight": {
+      "spacing": 0.0009765625,
+      "box": 4096.0,
+      "spatial_readout_nodes_per_side": 128,
+      "occupied_modes_per_side": 39,
+      "envelope_momentum_std": 0.00375,
+      "mass_split": 0.004,
+      "elapsed_time": 320.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.28626117025662845,
+        -0.1732728496281446,
+        0.13054472529764727
+      ],
+      "final_centroid": [
+        282.082977030503,
+        -282.5630189516732,
+        226.02388527417835
+      ],
+      "primitive_velocity": [
+        0.8824038693773739,
+        -0.8824679565688909,
+        0.7059166892152522
+      ],
+      "speed_over_c": 0.6948286985662707,
+      "predicted_ratio": 0.7191752774176142,
+      "measured_ratio": 0.7190667295084402,
+      "global_fringe_ratio": 0.7190675546817319,
+      "fractional_error": -0.00015093387187026241,
+      "rest_rate": 0.0040000000000000036,
+      "fringe_visibility_initial": 0.9999992104400146,
+      "fringe_visibility_final": 0.9999898358977709,
+      "fraction_retained": 0.9865007125057871,
+      "largest_boundary_marginal": 6.128634135511037e-17,
+      "bandlimited_detector_rate": 0.7190530424714806,
+      "bandlimited_detector_degree": 12,
+      "bandlimited_detector_fraction": 0.712472732602417,
+      "circular_centroid_velocity": [
+        0.8824023858516601,
+        -0.8824664603434824,
+        0.7059154576722373
+      ]
+    },
+    "smaller_mass_split": {
+      "spacing": 0.0009765625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.016,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.28157456676958864,
+        -0.1707937501244276,
+        0.127994449806359
+      ],
+      "final_centroid": [
+        13.622367173431345,
+        -14.157647828548185,
+        11.242856645760403
+      ],
+      "primitive_velocity": [
+        0.8689963587625583,
+        -0.8741783799014848,
+        0.6946788872471278
+      ],
+      "speed_over_c": 0.6861249496073041,
+      "predicted_ratio": 0.7274837135815306,
+      "measured_ratio": 0.7128643389787259,
+      "global_fringe_ratio": 0.7129383796432935,
+      "fractional_error": -0.02009581016024531,
+      "rest_rate": 0.016000000000000014,
+      "fringe_visibility_initial": 0.9999874096596806,
+      "fringe_visibility_final": 0.9999553311388301,
+      "fraction_retained": 0.9847786350067266,
+      "largest_boundary_marginal": 7.710569632532756e-12,
+      "bandlimited_detector_rate": 0.7120147468279848,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.6919722598334951,
+      "circular_centroid_velocity": [
+        0.86877285530122,
+        -0.873904597200422,
+        0.6944990294404724
+      ]
+    },
+    "smaller_detector": {
+      "spacing": 0.0009765625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": false,
+      "detector_radius_scale": 0.7,
+      "initial_centroid": [
+        -0.2816243880039458,
+        -0.17080088126173076,
+        0.12804377331365768
+      ],
+      "final_centroid": [
+        13.622870547558179,
+        -14.158236037210386,
+        11.243345737341672
+      ],
+      "primitive_velocity": [
+        0.8690309334726328,
+        -0.874214697246791,
+        0.6947063727517508
+      ],
+      "speed_over_c": 0.6861528050760247,
+      "predicted_ratio": 0.72745744073884,
+      "measured_ratio": 0.7124333680788825,
+      "global_fringe_ratio": 0.7129118070143098,
+      "fractional_error": -0.020652854474480842,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.999950126354953,
+      "fringe_visibility_final": 0.9998532600993044,
+      "fraction_retained": 0.863095079288547,
+      "largest_boundary_marginal": 7.758168404861168e-12,
+      "bandlimited_detector_rate": 0.7114235333420601,
+      "bandlimited_detector_degree": 8,
+      "bandlimited_detector_fraction": 0.5160751892943094,
+      "circular_centroid_velocity": [
+        0.8688065671977098,
+        -0.873939807184894,
+        0.6945257763786487
+      ]
+    },
+    "shorter_duration": {
+      "spacing": 0.0009765625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 8.0,
+      "reverse": false,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.2816243880039458,
+        -0.17080088126173076,
+        0.12804377331365768
+      ],
+      "final_centroid": [
+        6.670623079791834,
+        -7.164518459240049,
+        5.6856947553324595
+      ],
+      "primitive_velocity": [
+        0.8690309334744726,
+        -0.8742146972472897,
+        0.6947063727523503
+      ],
+      "speed_over_c": 0.6861528050767959,
+      "predicted_ratio": 0.7274574407381126,
+      "measured_ratio": 0.7128399032173112,
+      "global_fringe_ratio": 0.7129118947681826,
+      "fractional_error": -0.020094010593897815,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999496334468574,
+      "fringe_visibility_final": 0.9999175829717423,
+      "fraction_retained": 0.9859365048059259,
+      "largest_boundary_marginal": 2.712250922917067e-14,
+      "bandlimited_detector_rate": 0.7118064481028655,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.708407603934482,
+      "circular_centroid_velocity": [
+        0.8687142584043893,
+        -0.8738840150869839,
+        0.6944461274317928
+      ]
+    },
+    "reverse_momentum": {
+      "spacing": 0.0009765625,
+      "box": 256.0,
+      "spatial_readout_nodes_per_side": 64,
+      "occupied_modes_per_side": 23,
+      "envelope_momentum_std": 0.035,
+      "mass_split": 0.032,
+      "elapsed_time": 16.0,
+      "reverse": true,
+      "detector_radius_scale": 1.0,
+      "initial_centroid": [
+        -0.00010902251759015158,
+        -0.07132102394875256,
+        -0.08228518377427363
+      ],
+      "final_centroid": [
+        -13.904603958104708,
+        13.916114131962898,
+        -11.197587147810731
+      ],
+      "primitive_velocity": [
+        -0.8690309334741949,
+        0.8742146972444782,
+        -0.6947063727522786
+      ],
+      "speed_over_c": 0.6861528050756398,
+      "predicted_ratio": 0.7274574407392029,
+      "measured_ratio": 0.7128374012789862,
+      "global_fringe_ratio": 0.712911815825126,
+      "fractional_error": -0.020097449887048535,
+      "rest_rate": 0.03200000000000003,
+      "fringe_visibility_initial": 0.9999501150000685,
+      "fringe_visibility_final": 0.9998208768871484,
+      "fraction_retained": 0.9848528483842891,
+      "largest_boundary_marginal": 6.634923192691145e-12,
+      "bandlimited_detector_rate": 0.7119715238935205,
+      "bandlimited_detector_degree": 4,
+      "bandlimited_detector_fraction": 0.6926584151933068,
+      "circular_centroid_velocity": [
+        -0.8688053054561109,
+        0.873930810934146,
+        -0.6945226469214208
+      ]
+    }
+  }
+}

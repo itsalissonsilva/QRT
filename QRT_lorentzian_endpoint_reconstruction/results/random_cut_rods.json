@@ -1,0 +1,1292 @@
+{
+  "uniform_port_walks": [
+    {
+      "steps": 1,
+      "reference_raw_width": 0.375,
+      "pairs": [
+        {
+          "ports": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            1,
+            1,
+            1
+          ],
+          "priced_length": 1.0,
+          "dirac_length": 1.0,
+          "fractional_difference": 0.0
+        },
+        {
+          "ports": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "priced_length": 1.3333333333333333,
+          "dirac_length": 1.1547005383792517,
+          "fractional_difference": 0.15470053837925124
+        },
+        {
+          "ports": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "priced_length": 1.3333333333333333,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.18350341907227408
+        },
+        {
+          "ports": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            3,
+            3,
+            3
+          ],
+          "priced_length": 3.0,
+          "dirac_length": 3.0000000000000004,
+          "fractional_difference": -1.1102230246251565e-16
+        },
+        {
+          "ports": [
+            0,
+            -1,
+            1,
+            0
+          ],
+          "displacement": [
+            -2,
+            2,
+            0
+          ],
+          "priced_length": 1.3333333333333333,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.18350341907227408
+        },
+        {
+          "ports": [
+            2,
+            -1,
+            0,
+            3
+          ],
+          "displacement": [
+            -2,
+            0,
+            6
+          ],
+          "priced_length": 4.0,
+          "dirac_length": 3.651483716701108,
+          "fractional_difference": 0.09544511501033215
+        },
+        {
+          "ports": [
+            1,
+            2,
+            -3,
+            2
+          ],
+          "displacement": [
+            4,
+            -6,
+            4
+          ],
+          "priced_length": 4.666666666666667,
+          "dirac_length": 4.760952285695233,
+          "fractional_difference": -0.01980394118039308
+        },
+        {
+          "ports": [
+            0,
+            3,
+            1,
+            -1
+          ],
+          "displacement": [
+            3,
+            -1,
+            -5
+          ],
+          "priced_length": 3.3333333333333335,
+          "dirac_length": 3.4156502553198664,
+          "fractional_difference": -0.024099927051466907
+        },
+        {
+          "ports": [
+            2,
+            1,
+            -2,
+            4
+          ],
+          "displacement": [
+            1,
+            -5,
+            7
+          ],
+          "priced_length": 4.666666666666667,
+          "dirac_length": 5.000000000000001,
+          "fractional_difference": -0.06666666666666676
+        },
+        {
+          "ports": [
+            4,
+            -1,
+            3,
+            2
+          ],
+          "displacement": [
+            -2,
+            6,
+            4
+          ],
+          "priced_length": 4.0,
+          "dirac_length": 4.320493798938574,
+          "fractional_difference": -0.07417990022744858
+        }
+      ],
+      "quadrilateral_diagonal_minus_side_squares": 0.8888888888888893,
+      "largest_fractional_difference": 0.18350341907227408
+    },
+    {
+      "steps": 4,
+      "reference_raw_width": 0.3383789062500001,
+      "pairs": [
+        {
+          "ports": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            1,
+            1,
+            1
+          ],
+          "priced_length": 1.0,
+          "dirac_length": 1.0,
+          "fractional_difference": 0.0
+        },
+        {
+          "ports": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "priced_length": 1.108225108225108,
+          "dirac_length": 1.1547005383792517,
+          "fractional_difference": -0.04024890316529772
+        },
+        {
+          "ports": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "priced_length": 1.616161616161616,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.010307174633059635
+        },
+        {
+          "ports": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            3,
+            3,
+            3
+          ],
+          "priced_length": 2.999999999999999,
+          "dirac_length": 3.0000000000000004,
+          "fractional_difference": -4.440892098500626e-16
+        },
+        {
+          "ports": [
+            0,
+            -1,
+            1,
+            0
+          ],
+          "displacement": [
+            -2,
+            2,
+            0
+          ],
+          "priced_length": 1.616161616161616,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.010307174633059635
+        },
+        {
+          "ports": [
+            2,
+            -1,
+            0,
+            3
+          ],
+          "displacement": [
+            -2,
+            0,
+            6
+          ],
+          "priced_length": 3.740259740259739,
+          "dirac_length": 3.651483716701108,
+          "fractional_difference": 0.024312315334336088
+        },
+        {
+          "ports": [
+            1,
+            2,
+            -3,
+            2
+          ],
+          "displacement": [
+            4,
+            -6,
+            4
+          ],
+          "priced_length": 4.868686868686867,
+          "dirac_length": 4.760952285695233,
+          "fractional_difference": 0.022628788638637154
+        },
+        {
+          "ports": [
+            0,
+            3,
+            1,
+            -1
+          ],
+          "displacement": [
+            3,
+            -1,
+            -5
+          ],
+          "priced_length": 3.5209235209235197,
+          "dirac_length": 3.4156502553198664,
+          "fractional_difference": 0.030820856274640596
+        },
+        {
+          "ports": [
+            2,
+            1,
+            -2,
+            4
+          ],
+          "displacement": [
+            1,
+            -5,
+            7
+          ],
+          "priced_length": 5.134199134199133,
+          "dirac_length": 5.000000000000001,
+          "fractional_difference": 0.02683982683982644
+        },
+        {
+          "ports": [
+            4,
+            -1,
+            3,
+            2
+          ],
+          "displacement": [
+            -2,
+            6,
+            4
+          ],
+          "priced_length": 4.432900432900431,
+          "dirac_length": 4.320493798938574,
+          "fractional_difference": 0.026017080267415782
+        }
+      ],
+      "quadrilateral_diagonal_minus_side_squares": 0.31971747989063815,
+      "largest_fractional_difference": 0.04024890316529772
+    },
+    {
+      "steps": 16,
+      "reference_raw_width": 0.34369950814045874,
+      "pairs": [
+        {
+          "ports": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            1,
+            1,
+            1
+          ],
+          "priced_length": 1.0,
+          "dirac_length": 1.0,
+          "fractional_difference": 0.0
+        },
+        {
+          "ports": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "priced_length": 1.1427459777109759,
+          "dirac_length": 1.1547005383792517,
+          "fractional_difference": -0.010352953229809114
+        },
+        {
+          "ports": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "priced_length": 1.6287475632257888,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.0025998875738337812
+        },
+        {
+          "ports": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            3,
+            3,
+            3
+          ],
+          "priced_length": 3.000000000000003,
+          "dirac_length": 3.0000000000000004,
+          "fractional_difference": 8.881784197001252e-16
+        },
+        {
+          "ports": [
+            0,
+            -1,
+            1,
+            0
+          ],
+          "displacement": [
+            -2,
+            2,
+            0
+          ],
+          "priced_length": 1.6287475632257888,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.0025998875738337812
+        },
+        {
+          "ports": [
+            2,
+            -1,
+            0,
+            3
+          ],
+          "displacement": [
+            -2,
+            0,
+            6
+          ],
+          "priced_length": 3.6788576193294467,
+          "dirac_length": 3.651483716701108,
+          "fractional_difference": 0.007496651978245561
+        },
+        {
+          "ports": [
+            1,
+            2,
+            -3,
+            2
+          ],
+          "displacement": [
+            4,
+            -6,
+            4
+          ],
+          "priced_length": 4.789792809576315,
+          "dirac_length": 4.760952285695233,
+          "fractional_difference": 0.006057721680541972
+        },
+        {
+          "ports": [
+            0,
+            3,
+            1,
+            -1
+          ],
+          "displacement": [
+            3,
+            -1,
+            -5
+          ],
+          "priced_length": 3.4418897652946256,
+          "dirac_length": 3.4156502553198664,
+          "fractional_difference": 0.0076821419095503
+        },
+        {
+          "ports": [
+            2,
+            1,
+            -2,
+            4
+          ],
+          "displacement": [
+            1,
+            -5,
+            7
+          ],
+          "priced_length": 5.0388883711526615,
+          "dirac_length": 5.000000000000001,
+          "fractional_difference": 0.007777674230532217
+        },
+        {
+          "ports": [
+            4,
+            -1,
+            3,
+            2
+          ],
+          "displacement": [
+            -2,
+            6,
+            4
+          ],
+          "priced_length": 4.348053317296084,
+          "dirac_length": 4.320493798938574,
+          "fractional_difference": 0.006378789008858243
+        }
+      ],
+      "quadrilateral_diagonal_minus_side_squares": 0.08262601142288517,
+      "largest_fractional_difference": 0.010352953229809114
+    },
+    {
+      "steps": 64,
+      "reference_raw_width": 0.345044582080658,
+      "pairs": [
+        {
+          "ports": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            1,
+            1,
+            1
+          ],
+          "priced_length": 1.0,
+          "dirac_length": 1.0,
+          "fractional_difference": 0.0
+        },
+        {
+          "ports": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "priced_length": 1.1516975939618388,
+          "dirac_length": 1.1547005383792517,
+          "fractional_difference": -0.002600626151632257
+        },
+        {
+          "ports": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "priced_length": 1.6319303840814532,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.0006508158140672293
+        },
+        {
+          "ports": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            3,
+            3,
+            3
+          ],
+          "priced_length": 2.9999999999999973,
+          "dirac_length": 3.0000000000000004,
+          "fractional_difference": -9.992007221626409e-16
+        },
+        {
+          "ports": [
+            0,
+            -1,
+            1,
+            0
+          ],
+          "displacement": [
+            -2,
+            2,
+            0
+          ],
+          "priced_length": 1.6319303840814532,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.0006508158140672293
+        },
+        {
+          "ports": [
+            2,
+            -1,
+            0,
+            3
+          ],
+          "displacement": [
+            -2,
+            0,
+            6
+          ],
+          "priced_length": 3.6582585311717852,
+          "dirac_length": 3.651483716701108,
+          "fractional_difference": 0.0018553593542511848
+        },
+        {
+          "ports": [
+            1,
+            2,
+            -3,
+            2
+          ],
+          "displacement": [
+            4,
+            -6,
+            4
+          ],
+          "priced_length": 4.7681282221227725,
+          "dirac_length": 4.760952285695233,
+          "fractional_difference": 0.001507248129560157
+        },
+        {
+          "ports": [
+            0,
+            3,
+            1,
+            -1
+          ],
+          "displacement": [
+            3,
+            -1,
+            -5
+          ],
+          "priced_length": 3.4221696853958172,
+          "dirac_length": 3.4156502553198664,
+          "fractional_difference": 0.001908693686010876
+        },
+        {
+          "ports": [
+            2,
+            1,
+            -2,
+            4
+          ],
+          "displacement": [
+            1,
+            -5,
+            7
+          ],
+          "priced_length": 5.009683029281539,
+          "dirac_length": 5.000000000000001,
+          "fractional_difference": 0.001936605856307505
+        },
+        {
+          "ports": [
+            4,
+            -1,
+            3,
+            2
+          ],
+          "displacement": [
+            -2,
+            6,
+            4
+          ],
+          "priced_length": 4.327339577814296,
+          "dirac_length": 4.320493798938574,
+          "fractional_difference": 0.0015844899204355833
+        }
+      ],
+      "quadrilateral_diagonal_minus_side_squares": 0.02079174714854304,
+      "largest_fractional_difference": 0.002600626151632257
+    },
+    {
+      "steps": 256,
+      "reference_raw_width": 0.3453817022625586,
+      "pairs": [
+        {
+          "ports": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            1,
+            1,
+            1
+          ],
+          "priced_length": 1.0,
+          "dirac_length": 1.0,
+          "fractional_difference": 0.0
+        },
+        {
+          "ports": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "priced_length": 1.1539490276359619,
+          "dirac_length": 1.1547005383792517,
+          "fractional_difference": -0.0006508273949059618
+        },
+        {
+          "ports": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "priced_length": 1.6327273971937204,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.00016274695322660016
+        },
+        {
+          "ports": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            3,
+            3,
+            3
+          ],
+          "priced_length": 3.000000000000012,
+          "dirac_length": 3.0000000000000004,
+          "fractional_difference": 3.774758283725532e-15
+        },
+        {
+          "ports": [
+            0,
+            -1,
+            1,
+            0
+          ],
+          "displacement": [
+            -2,
+            2,
+            0
+          ],
+          "priced_length": 1.6327273971937204,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -0.00016274695322660016
+        },
+        {
+          "ports": [
+            2,
+            -1,
+            0,
+            3
+          ],
+          "displacement": [
+            -2,
+            0,
+            6
+          ],
+          "priced_length": 3.6531730371342634,
+          "dirac_length": 3.651483716701108,
+          "fractional_difference": 0.0004626394540467871
+        },
+        {
+          "ports": [
+            1,
+            2,
+            -3,
+            2
+          ],
+          "displacement": [
+            4,
+            -6,
+            4
+          ],
+          "priced_length": 4.762744111112752,
+          "dirac_length": 4.760952285695233,
+          "fractional_difference": 0.00037635861693097183
+        },
+        {
+          "ports": [
+            0,
+            3,
+            1,
+            -1
+          ],
+          "displacement": [
+            3,
+            -1,
+            -5
+          ],
+          "priced_length": 3.4172775941497617,
+          "dirac_length": 3.4156502553198664,
+          "fractional_difference": 0.0004764360248419308
+        },
+        {
+          "ports": [
+            2,
+            1,
+            -2,
+            4
+          ],
+          "displacement": [
+            1,
+            -5,
+            7
+          ],
+          "priced_length": 5.0024176892601915,
+          "dirac_length": 5.000000000000001,
+          "fractional_difference": 0.00048353785203802957
+        },
+        {
+          "ports": [
+            4,
+            -1,
+            3,
+            2
+          ],
+          "displacement": [
+            -2,
+            6,
+            4
+          ],
+          "priced_length": 4.322202497775842,
+          "dirac_length": 4.320493798938574,
+          "fractional_difference": 0.0003954869320001997
+        }
+      ],
+      "quadrilateral_diagonal_minus_side_squares": 0.005205776142072516,
+      "largest_fractional_difference": 0.0006508273949059618
+    },
+    {
+      "steps": 1024,
+      "reference_raw_width": 0.34546603423089456,
+      "pairs": [
+        {
+          "ports": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            1,
+            1,
+            1
+          ],
+          "priced_length": 1.0,
+          "dirac_length": 1.0,
+          "fractional_difference": 0.0
+        },
+        {
+          "ports": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "displacement": [
+            2,
+            0,
+            0
+          ],
+          "priced_length": 1.154512614172561,
+          "dirac_length": 1.1547005383792517,
+          "fractional_difference": -0.00016274713698016807
+        },
+        {
+          "ports": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "displacement": [
+            2,
+            2,
+            0
+          ],
+          "priced_length": 1.6329267165480053,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -4.068927476186257e-05
+        },
+        {
+          "ports": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "displacement": [
+            3,
+            3,
+            3
+          ],
+          "priced_length": 2.9999999999913705,
+          "dirac_length": 3.0000000000000004,
+          "fractional_difference": -2.876698879106243e-12
+        },
+        {
+          "ports": [
+            0,
+            -1,
+            1,
+            0
+          ],
+          "displacement": [
+            -2,
+            2,
+            0
+          ],
+          "priced_length": 1.6329267165480053,
+          "dirac_length": 1.6329931618554523,
+          "fractional_difference": -4.068927476186257e-05
+        },
+        {
+          "ports": [
+            2,
+            -1,
+            0,
+            3
+          ],
+          "displacement": [
+            -2,
+            0,
+            6
+          ],
+          "priced_length": 3.6519057730157134,
+          "dirac_length": 3.651483716701108,
+          "fractional_difference": 0.00011558488202334516
+        },
+        {
+          "ports": [
+            1,
+            2,
+            -3,
+            2
+          ],
+          "displacement": [
+            4,
+            -6,
+            4
+          ],
+          "priced_length": 4.7614001070941,
+          "dirac_length": 4.760952285695233,
+          "fractional_difference": 9.406130790523548e-05
+        },
+        {
+          "ports": [
+            0,
+            3,
+            1,
+            -1
+          ],
+          "displacement": [
+            3,
+            -1,
+            -5
+          ],
+          "priced_length": 3.416056932750589,
+          "dirac_length": 3.4156502553198664,
+          "fractional_difference": 0.00011906296029251529
+        },
+        {
+          "ports": [
+            2,
+            1,
+            -2,
+            4
+          ],
+          "displacement": [
+            1,
+            -5,
+            7
+          ],
+          "priced_length": 5.000604230578596,
+          "dirac_length": 5.000000000000001,
+          "fractional_difference": 0.00012084611571916426
+        },
+        {
+          "ports": [
+            4,
+            -1,
+            3,
+            2
+          ],
+          "displacement": [
+            -2,
+            6,
+            4
+          ],
+          "priced_length": 4.320920802176791,
+          "dirac_length": 4.320493798938574,
+          "fractional_difference": 9.883204515226396e-05
+        }
+      ],
+      "quadrilateral_diagonal_minus_side_squares": 0.001301924200369342,
+      "largest_fractional_difference": 0.00016274713698016807
+    }
+  ],
+  "biased_port_control": {
+    "steps": 1024,
+    "reference_raw_width": 0.46352858578332,
+    "pairs": [
+      {
+        "ports": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "displacement": [
+          1,
+          1,
+          1
+        ],
+        "priced_length": 1.0,
+        "dirac_length": 1.0,
+        "fractional_difference": 0.0
+      },
+      {
+        "ports": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "displacement": [
+          2,
+          0,
+          0
+        ],
+        "priced_length": 0.8604537163845611,
+        "dirac_length": 1.1547005383792517,
+        "fractional_difference": -0.2548252228302397
+      },
+      {
+        "ports": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "displacement": [
+          2,
+          2,
+          0
+        ],
+        "priced_length": 1.4400907119326314,
+        "dirac_length": 1.6329931618554523,
+        "fractional_difference": -0.1181281431109239
+      },
+      {
+        "ports": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "displacement": [
+          3,
+          3,
+          3
+        ],
+        "priced_length": 2.9999999999934395,
+        "dirac_length": 3.0000000000000004,
+        "fractional_difference": -2.187028336209096e-12
+      },
+      {
+        "ports": [
+          0,
+          -1,
+          1,
+          0
+        ],
+        "displacement": [
+          -2,
+          2,
+          0
+        ],
+        "priced_length": 0.9425413423840803,
+        "dirac_length": 1.6329931618554523,
+        "fractional_difference": -0.42281366242027707
+      },
+      {
+        "ports": [
+          2,
+          -1,
+          0,
+          3
+        ],
+        "displacement": [
+          -2,
+          0,
+          6
+        ],
+        "priced_length": 2.3727273575700947,
+        "dirac_length": 3.651483716701108,
+        "fractional_difference": -0.3502018517246166
+      },
+      {
+        "ports": [
+          1,
+          2,
+          -3,
+          2
+        ],
+        "displacement": [
+          4,
+          -6,
+          4
+        ],
+        "priced_length": 2.8019836006443763,
+        "dirac_length": 4.760952285695233,
+        "fractional_difference": -0.4114657252366881
+      },
+      {
+        "ports": [
+          0,
+          3,
+          1,
+          -1
+        ],
+        "displacement": [
+          3,
+          -1,
+          -5
+        ],
+        "priced_length": 2.134409817607726,
+        "dirac_length": 3.4156502553198664,
+        "fractional_difference": -0.37510879098836647
+      },
+      {
+        "ports": [
+          2,
+          1,
+          -2,
+          4
+        ],
+        "displacement": [
+          1,
+          -5,
+          7
+        ],
+        "priced_length": 3.000011813680446,
+        "dirac_length": 5.000000000000001,
+        "fractional_difference": -0.3999976372639109
+      },
+      {
+        "ports": [
+          4,
+          -1,
+          3,
+          2
+        ],
+        "displacement": [
+          -2,
+          6,
+          4
+        ],
+        "priced_length": 3.311163557925022,
+        "dirac_length": 4.320493798938574,
+        "fractional_difference": -0.23361455610965498
+      }
+    ],
+    "quadrilateral_diagonal_minus_side_squares": 0.0007085246190827732,
+    "largest_fractional_difference": 0.42281366242027707
+  },
+  "shared_labels": {
+    "random_seed": 81241,
+    "chart": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ]
+    ],
+    "attempted": 1000000,
+    "accepted": 66566,
+    "accepted_rows": [
+      {
+        "subset": [
+          0,
+          1
+        ],
+        "actual_bills": 18812,
+        "measured": 0.28260673617161913,
+        "conditional_width": 0.28610839963719925,
+        "binomial_standard_error": 0.0017451938407979264
+      },
+      {
+        "subset": [
+          0,
+          2
+        ],
+        "actual_bills": 21728,
+        "measured": 0.3264128834540156,
+        "conditional_width": 0.32726486038084085,
+        "binomial_standard_error": 0.0018174158095709215
+      },
+      {
+        "subset": [
+          0,
+          3
+        ],
+        "actual_bills": 30954,
+        "measured": 0.4650121683742451,
+        "conditional_width": 0.4661006996990819,
+        "binomial_standard_error": 0.0019332048698950885
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2
+        ],
+        "actual_bills": 29733,
+        "measured": 0.44666947090106063,
+        "conditional_width": 0.44975030379150116,
+        "binomial_standard_error": 0.0019269001961656038
+      },
+      {
+        "subset": [
+          0,
+          2,
+          3
+        ],
+        "actual_bills": 37170,
+        "measured": 0.5583931736922754,
+        "conditional_width": 0.5599418735877547,
+        "binomial_standard_error": 0.001924694072931193
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "actual_bills": 66566,
+        "measured": 1.0,
+        "conditional_width": 1.0,
+        "binomial_standard_error": 0.0
+      }
+    ],
+    "steps": 16
+  },
+  "physical_routing": {
+    "seed": 69243,
+    "routed_five_party_cases": 128,
+    "native_hops": 3090,
+    "metered_hops": 91,
+    "rank_lower_bound_attained_in_every_case": true
+  }
+}

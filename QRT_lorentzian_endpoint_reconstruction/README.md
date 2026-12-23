@@ -1,0 +1,46 @@
+# A flat Lorentzian structure from priced quantum services, matter and modular flow
+
+**A model-specific solution exists in three space dimensions and one time dimension.** On a homogeneous tetrahedral quantum lattice, a specified communication service supplies genuine spectral prices for shared labels on every finite chart. Its spatial metric agrees with the infrared Wilson–Dirac matter metric after one clock calibration. The half-filled field vacuum has a scaling limit in which regional modular flow acts by the Lorentz boosts of that same metric. A separately prepared moving quantum clock tests its timelike part. The construction specifies the vacuum, the laboratory operations and the communication charge. The choice of those ingredients remains a physical hypothesis. [Common-metric derivation](docs/common_metric.md)
+
+![Numerical tests of signed intervals, moving clocks, resource prices and wedge modular flow](results/lorentzian_reconstruction.png)
+
+## How the spatial price is obtained
+
+On the four-port graph, one use of every forward port is a closed path. Label a station by its four signed port counts modulo that relation. Four identical auxiliary oscillators supply independent, identically distributed quadrature readings. From them the laboratories construct a random scalar height by adding the measured port increments along graph edges. An independently drawn threshold divides the laboratories into two sets. When tasked with sharing one coherent bit among specified sites, charge all qubit transmissions that cross that fixed interface. The cut is drawn before the task, and all admitted tasks are completed.
+
+If the target straddles the interface, its Schmidt rank requires one charged qubit. There is an explicit native-edge relay that uses exactly one. When all targets lie on one side, the optimal charged cost is zero and the within-side relays still take time. The expected charge is the mean width of the target set divided by the mean width of the full calibration chart. The isotropic direction distribution follows from the statistics of the four ancillary registers and the port-loop relation. No spatial distance or group velocity is given to the meter. The Euclidean spectral-flat theorem supplies a genuine tensor spectral point agreeing with every such shared-label price. Measurement of that point on arbitrary multipartite tensors remains open. [Proof, trial specification and finite-meter control](docs/random_cut_rods.md) · [Spectral-flat theorem](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex)
+
+The resulting rod Gram in three independent primitive coordinates has diagonal entries one and off-diagonal entries $-1/3$. The independently specified spinor hoppings give $D=c^2h^{-1}$ for the infrared dispersion $E_m^2=m^2+p^TDp$. In the synchronized laboratory frame the common interval is therefore
+
+$$
+ds^2=-c^2dt^2+h_{ij}\,dy^i dy^j .
+$$
+
+Changing one physical input can separate the structures. Charging every nearest-link transfer yields a persistent factor of $\sqrt3$ between calibrated axial and diagonal routing comparisons. Biasing the random port choices also breaks the agreement. For unequal spatially homogeneous hoppings, an explicit *different* meter with gains fixed by local hopping tomography recovers the anisotropic spatial tensor. This extension uses a specified electronics rule and no band or clock fit. [Routing and spinor controls](docs/three_dimensions.md) · [Anisotropic extension](docs/anisotropic_rods.md)
+
+## What was measured
+
+| Test | Result |
+|---|---|
+| Direct three-dimensional meter bills | Two million sets of four quadrature readings gave 238,210 compulsory chart-split trials. Across the tested pair prices the largest relative discrepancy from the analytic length was 1.58%, within the reported sampling bounds. An independent route check inspected 3,090 native hops in 128 five-party tasks and attained the cut-rank minimum in every case. [Sampled bills](results/gaussian_cut_meter.json) · [Routing checks](results/random_cut_rods.json) |
+| Infrared vacuum boost in 3+1 | From the compressed lattice covariance, evolve a spinor at nonzero transverse momentum through modular time 0.07. Against the independent continuum boost, its absolute spinor error falls from 0.12059 to 0.00735 over five spatial refinements at fixed occupation cutoff. The continuum motion has norm 0.62711. One axial orientation was simulated; every fixed orientation is covered by the scaling argument. [Derivation, cutoffs and apertures](docs/dirac_wedge.md) |
+| Three-dimensional moving clock | The obliquely travelling packet crossed 513.48 rod units at $0.69483c$. Its local clock ran at 0.719067 of its rest rate, against 0.719175 predicted from its motion and the rods. The detector retained 98.65% of the packet. Broader momentum distributions produced larger discrepancies. Six additional momentum-resolved preparations test the limiting rate at oblique angles. [Localized packet](docs/dirac_packet_clock.md) · [Band-resolved clock](docs/dirac_clock.md) |
+| One-dimensional end-to-end boost | In a separate chiral walk, positively charged Bell transmissions price two affine wire addresses. Twenty-one pairs cover eleven spacelike, six timelike and four null intervals. Across five modular times all retain their signs. At the finest spacing the largest non-null error is 1.27% using registered stations, or 0.342% using interpolated centres. [Event data and convergence](docs/event_intervals.md) |
+| One-dimensional proper clock | A clock built from two nearby mass parameters travels at $0.88227c$ and ticks at 0.47056 of its rest rate, compared with the proper-time prediction 0.47074 in the narrow-band check. A co-moving counter driven by a fixed laboratory phase still counts laboratory ticks. [Localized test and control](docs/moving_clock.md) |
+
+## What is proved, and what remains conditional
+
+* **Shared-label pricing.** For the ideal Gaussian meter, the minimum cost per fixed cut and its ensemble average are derived. The genuine shared-label completion is exact in expectation on each finite chart. A discrete random-walk version approaches the same prices but violates a four-point bound by 0.001302 even at 1,024 draws. The finite approximation and the ideal instrument have different mathematical status.
+* **Lorentzian symmetry.** The continuum identification follows from the independently obtained spatial Gram, common affine clock and direction-dependent propagation. The lattice cut covariances converge on fixed smears to those of the free Dirac wedge. Applying the continuum Bisognano–Wichmann theorem to that identified field gives its Lorentz boosts. No exact microscopic boost is assumed in the three-dimensional Hamiltonian. [Vacuum proof](docs/dirac_wedge.md) · [Original wedge theorem](https://doi.org/10.1063/1.522898)
+* **Physical domain.** The three-dimensional result concerns the chosen communication service, a specified vacuum and the infrared matter and clock probes. The finite-cut minimum allows local routing with no imposed deadline. A unitary boost of the entire referee apparatus, or transmission by every optimized service at every boosted null deadline, has not been established. The one-dimensional walk separately supports an actual deadline-respecting null carrier. The result supplies flat spacetime kinematics. It does not supply Einstein dynamics, gravitational equilibrium or a universal rule selecting the meter.
+* **Why extra inputs are necessary.** Two otherwise identical free flavours may have the same equal-time vacuum and exactly the same modular data but different physical velocities when one flavour's Hamiltonian is multiplied by a positive constant. No common null cone describes both on one clock. A spatial spectrum and a state without physical time and operation data cannot determine a universal spacetime. [Identifiability and counterexamples](docs/metric_theorem.md)
+
+## Reproduction
+
+From this directory run the following read-only check of the archived results. The numerical experiments use Python, NumPy, SciPy and threadpoolctl. The figure also uses Matplotlib. The source audit for the tetrahedral model expects the adjacent QRT workspace directories.
+
+~~~powershell
+python -B code/verify_reconstruction.py
+~~~
+
+To rerun each calculation, execute the corresponding script in [code](code). The 1+1 studies are [the endpoint service](code/endpoint_service.py), [the half-line generator](code/halfline_boost.py), [the event-pair readout](code/event_intervals.py), and [the localized clock](code/moving_clock.py). The 3+1 studies are [native hopping and its controls](code/tetrahedral_3d.py), [the Gaussian meter](code/gaussian_cut_meter.py), [the discrete alternative](code/random_cut_rods.py), [anisotropic hopping](code/conductance_rods.py), [the wedge phase](code/dirac_wedge.py), [band clocks](code/dirac_clock.py), and [the localized packet](code/dirac_packet_clock.py). The [metric controls](code/metric_identifiability.py) and [figure](code/plot_reconstruction.py) can be reproduced separately. These are theoretical derivations and numerical experiments.

@@ -1,0 +1,246 @@
+{
+  "seed": 671324,
+  "prepared_quadrature_sets": 2000000,
+  "radial_window_accepted": 1878316,
+  "compulsory_chart_split_trials": 238210,
+  "threshold_bound": 30,
+  "chart_ports": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      -1,
+      1,
+      0
+    ],
+    [
+      2,
+      -1,
+      0,
+      3
+    ],
+    [
+      1,
+      2,
+      -3,
+      2
+    ],
+    [
+      0,
+      3,
+      1,
+      -1
+    ],
+    [
+      2,
+      1,
+      -2,
+      4
+    ],
+    [
+      4,
+      -1,
+      3,
+      2
+    ]
+  ],
+  "records": [
+    {
+      "subset": [
+        0,
+        1
+      ],
+      "bills": 20788,
+      "chart_split_probability": 0.08726753704714328,
+      "calibrated_bond_units": 1.0,
+      "normalized_conditional_width": 0.08622615740661135,
+      "ratio_standard_error_upper_bound": 0.01325242607211141,
+      "external_Dirac_bond_units": 1.0,
+      "absolute_difference": 0.0
+    },
+    {
+      "subset": [
+        0,
+        2
+      ],
+      "bills": 24029,
+      "chart_split_probability": 0.10087317912766047,
+      "calibrated_bond_units": 1.1559072541851068,
+      "normalized_conditional_width": 0.09948474773970963,
+      "ratio_standard_error_upper_bound": 0.014730039910382381,
+      "external_Dirac_bond_units": 1.1547005383792517,
+      "absolute_difference": 0.0012067158058550742
+    },
+    {
+      "subset": [
+        0,
+        3
+      ],
+      "bills": 33681,
+      "chart_split_probability": 0.1413920490323664,
+      "calibrated_bond_units": 1.6202135847604386,
+      "normalized_conditional_width": 0.14077345599876218,
+      "ratio_standard_error_upper_bound": 0.018916331110047493,
+      "external_Dirac_bond_units": 1.6329931618554523,
+      "absolute_difference": -0.01277957709501365
+    },
+    {
+      "subset": [
+        0,
+        4
+      ],
+      "bills": 61833,
+      "chart_split_probability": 0.25957348557995047,
+      "calibrated_bond_units": 2.9744564171637484,
+      "normalized_conditional_width": 0.25867847221983403,
+      "ratio_standard_error_upper_bound": 0.030002297968855892,
+      "external_Dirac_bond_units": 3.0000000000000004,
+      "absolute_difference": -0.02554358283625202
+    },
+    {
+      "subset": [
+        0,
+        5
+      ],
+      "bills": 33410,
+      "chart_split_probability": 0.1402543973804626,
+      "calibrated_bond_units": 1.607177217625553,
+      "normalized_conditional_width": 0.14060533191193894,
+      "ratio_standard_error_upper_bound": 0.01880236851511581,
+      "external_Dirac_bond_units": 1.6329931618554523,
+      "absolute_difference": -0.0258159442298993
+    },
+    {
+      "subset": [
+        0,
+        6
+      ],
+      "bills": 74995,
+      "chart_split_probability": 0.3148272532639268,
+      "calibrated_bond_units": 3.6076101597075234,
+      "normalized_conditional_width": 0.31454630479374,
+      "ratio_standard_error_upper_bound": 0.034809236469896844,
+      "external_Dirac_bond_units": 3.651483716701108,
+      "absolute_difference": -0.04387355699358464
+    },
+    {
+      "subset": [
+        0,
+        7
+      ],
+      "bills": 97579,
+      "chart_split_probability": 0.40963435624029215,
+      "calibrated_bond_units": 4.694006157398499,
+      "normalized_conditional_width": 0.4098250375494307,
+      "ratio_standard_error_upper_bound": 0.04264933745906801,
+      "external_Dirac_bond_units": 4.760952285695233,
+      "absolute_difference": -0.06694612829673474
+    },
+    {
+      "subset": [
+        0,
+        8
+      ],
+      "bills": 70223,
+      "chart_split_probability": 0.2947945090466395,
+      "calibrated_bond_units": 3.3780546469116794,
+      "normalized_conditional_width": 0.29425319820299944,
+      "ratio_standard_error_upper_bound": 0.033088664194586476,
+      "external_Dirac_bond_units": 3.4156502553198664,
+      "absolute_difference": -0.03759560840818699
+    },
+    {
+      "subset": [
+        0,
+        9
+      ],
+      "bills": 102919,
+      "chart_split_probability": 0.43205155115234456,
+      "calibrated_bond_units": 4.95088512603425,
+      "normalized_conditional_width": 0.4304613750320969,
+      "ratio_standard_error_upper_bound": 0.044435882398806886,
+      "external_Dirac_bond_units": 5.000000000000001,
+      "absolute_difference": -0.04911487396575076
+    },
+    {
+      "subset": [
+        0,
+        10
+      ],
+      "bills": 88886,
+      "chart_split_probability": 0.37314134587129005,
+      "calibrated_bond_units": 4.275832210890899,
+      "normalized_conditional_width": 0.3724345141296587,
+      "ratio_standard_error_upper_bound": 0.03968761821449454,
+      "external_Dirac_bond_units": 4.320493798938574,
+      "absolute_difference": -0.04466158804767506
+    },
+    {
+      "subset": [
+        0,
+        1,
+        2
+      ],
+      "bills": 32703,
+      "chart_split_probability": 0.1372864279417321,
+      "calibrated_bond_units": 1.5731672118529922,
+      "normalized_conditional_width": 0.13594218094839322,
+      "ratio_standard_error_upper_bound": 0.018504197709839288
+    },
+    {
+      "subset": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "bills": 67460,
+      "chart_split_probability": 0.2831954997691113,
+      "calibrated_bond_units": 3.245141427746777,
+      "normalized_conditional_width": 0.28225135120864864,
+      "ratio_standard_error_upper_bound": 0.032081175244696475
+    },
+    {
+      "subset": [
+        0,
+        2,
+        4,
+        5,
+        7
+      ],
+      "bills": 155469,
+      "chart_split_probability": 0.6526552201838713,
+      "calibrated_bond_units": 7.478785837983451,
+      "normalized_conditional_width": 0.6532534975313695,
+      "ratio_standard_error_upper_bound": 0.0607346839748691
+    }
+  ]
+}

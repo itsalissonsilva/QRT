@@ -1,0 +1,1640 @@
+[
+  {
+    "hoppings": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "pulse_gains": [
+      0.9999999997797516,
+      0.9999999997797514,
+      0.9999999997797514,
+      0.9999999997797518
+    ],
+    "max_pulse_gain_error": 2.202485971380952e-10,
+    "radial_accepted": 1352170,
+    "chart_admitted": 336855,
+    "threshold_bound": 12.369316880577307,
+    "common_width_constant": 1.5142476516359102,
+    "worst_loop_error": 2.275957200481571e-15,
+    "tasks": [
+      {
+        "subset": [
+          0,
+          1
+        ],
+        "expected_V1": 0.4330127018922193,
+        "raw_billed": 0.6516493172491662,
+        "predicted_abs_bill": 0.6556884669688136,
+        "raw_standard_error": 0.0034070816405170306,
+        "observed_log_spectral_price": 0.10573688975968888,
+        "target_log_spectral_price": 0.10629877261682981,
+        "conditional_width_over_chart": 0.1063405477628238
+      },
+      {
+        "subset": [
+          0,
+          2
+        ],
+        "expected_V1": 0.5,
+        "raw_billed": 0.7517806192117886,
+        "predicted_abs_bill": 0.7571238258179551,
+        "raw_standard_error": 0.0036518804579623696,
+        "observed_log_spectral_price": 0.12198423654094492,
+        "target_log_spectral_price": 0.12274324996970704,
+        "conditional_width_over_chart": 0.12266022432228264
+      },
+      {
+        "subset": [
+          0,
+          3
+        ],
+        "expected_V1": 0.7071067811865474,
+        "raw_billed": 1.0655668351739551,
+        "predicted_abs_bill": 1.0707347828675569,
+        "raw_standard_error": 0.004319186552778782,
+        "observed_log_spectral_price": 0.1728993186979561,
+        "target_log_spectral_price": 0.17358516879691063,
+        "conditional_width_over_chart": 0.17364588522650484
+      },
+      {
+        "subset": [
+          0,
+          4
+        ],
+        "expected_V1": 0.7071067811865474,
+        "raw_billed": 1.073177765489404,
+        "predicted_abs_bill": 1.0707347828675569,
+        "raw_standard_error": 0.00433388739929084,
+        "observed_log_spectral_price": 0.1741342714224221,
+        "target_log_spectral_price": 0.17358516879691063,
+        "conditional_width_over_chart": 0.1734907280293248
+      },
+      {
+        "subset": [
+          0,
+          5
+        ],
+        "expected_V1": 1.5811388300841895,
+        "raw_billed": 2.395485430270792,
+        "predicted_abs_bill": 2.3942357603653344,
+        "raw_standard_error": 0.006291486993659269,
+        "observed_log_spectral_price": 0.388692464116608,
+        "target_log_spectral_price": 0.3881482373156676,
+        "conditional_width_over_chart": 0.38819296569704426
+      },
+      {
+        "subset": [
+          0,
+          6
+        ],
+        "expected_V1": 2.0615528128088303,
+        "raw_billed": 3.119841086639173,
+        "predicted_abs_bill": 3.1217015055191766,
+        "raw_standard_error": 0.007062627592660087,
+        "observed_log_spectral_price": 0.5062267147585756,
+        "target_log_spectral_price": 0.5060833844566938,
+        "conditional_width_over_chart": 0.5061529384476078
+      },
+      {
+        "subset": [
+          0,
+          7
+        ],
+        "expected_V1": 1.8708286933869707,
+        "raw_billed": 2.8309550537523087,
+        "predicted_abs_bill": 2.832897955574299,
+        "raw_standard_error": 0.006772500106695313,
+        "observed_log_spectral_price": 0.45935194668329105,
+        "target_log_spectral_price": 0.4592631879257947,
+        "conditional_width_over_chart": 0.4591850942139493
+      },
+      {
+        "subset": [
+          1,
+          2
+        ],
+        "expected_V1": 0.4330127018922193,
+        "raw_billed": 0.649728289164738,
+        "predicted_abs_bill": 0.6556884669688136,
+        "raw_standard_error": 0.003402191645463524,
+        "observed_log_spectral_price": 0.10542518294221549,
+        "target_log_spectral_price": 0.10629877261682981,
+        "conditional_width_over_chart": 0.10628054086177469
+      },
+      {
+        "subset": [
+          1,
+          3
+        ],
+        "expected_V1": 0.4330127018922193,
+        "raw_billed": 0.6565159217297175,
+        "predicted_abs_bill": 0.6556884669688136,
+        "raw_standard_error": 0.0034194347585341394,
+        "observed_log_spectral_price": 0.10652654703062149,
+        "target_log_spectral_price": 0.10629877261682981,
+        "conditional_width_over_chart": 0.10631025900576589
+      },
+      {
+        "subset": [
+          1,
+          4
+        ],
+        "expected_V1": 0.8291561975888497,
+        "raw_billed": 1.2580721447392234,
+        "predicted_abs_bill": 1.2555478250382766,
+        "raw_standard_error": 0.004674028598891123,
+        "observed_log_spectral_price": 0.20413531044514702,
+        "target_log_spectral_price": 0.20354665284915996,
+        "conditional_width_over_chart": 0.2034241474670656
+      },
+      {
+        "subset": [
+          1,
+          5
+        ],
+        "expected_V1": 1.479019945774904,
+        "raw_billed": 2.241144545316163,
+        "predicted_abs_bill": 2.2396024796123197,
+        "raw_standard_error": 0.006106414940284659,
+        "observed_log_spectral_price": 0.36364904780988855,
+        "target_log_spectral_price": 0.36307942982886315,
+        "conditional_width_over_chart": 0.3631169894014771
+      },
+      {
+        "subset": [
+          1,
+          6
+        ],
+        "expected_V1": 2.046338192968112,
+        "raw_billed": 3.0899462305443572,
+        "predicted_abs_bill": 3.098662803154836,
+        "raw_standard_error": 0.007033566517234296,
+        "observed_log_spectral_price": 0.5013759629514183,
+        "target_log_spectral_price": 0.5023484006840871,
+        "conditional_width_over_chart": 0.502419859260299
+      },
+      {
+        "subset": [
+          1,
+          7
+        ],
+        "expected_V1": 1.6393596310754996,
+        "raw_billed": 2.4833038569875083,
+        "predicted_abs_bill": 2.4823964715427875,
+        "raw_standard_error": 0.006393170718501034,
+        "observed_log_spectral_price": 0.40294191862967743,
+        "target_log_spectral_price": 0.4024406579746935,
+        "conditional_width_over_chart": 0.40228916882634314
+      },
+      {
+        "subset": [
+          2,
+          3
+        ],
+        "expected_V1": 0.5,
+        "raw_billed": 0.7554397203249852,
+        "predicted_abs_bill": 0.7571238258179551,
+        "raw_standard_error": 0.0036604777423029917,
+        "observed_log_spectral_price": 0.1225779638123228,
+        "target_log_spectral_price": 0.12274324996970704,
+        "conditional_width_over_chart": 0.12279041936852385
+      },
+      {
+        "subset": [
+          2,
+          4
+        ],
+        "expected_V1": 1.1180339887498947,
+        "raw_billed": 1.6930477895704585,
+        "predicted_abs_bill": 1.6929803419136578,
+        "raw_standard_error": 0.005371713456940406,
+        "observed_log_spectral_price": 0.274714639830194,
+        "target_log_spectral_price": 0.27446225071151387,
+        "conditional_width_over_chart": 0.27424126588028236
+      },
+      {
+        "subset": [
+          2,
+          5
+        ],
+        "expected_V1": 1.8027756377319946,
+        "raw_billed": 2.7261035113536627,
+        "predicted_abs_bill": 2.729848775862103,
+        "raw_standard_error": 0.006661783367154055,
+        "observed_log_spectral_price": 0.4423386917219575,
+        "target_log_spectral_price": 0.4425570814828724,
+        "conditional_width_over_chart": 0.4426344474081081
+      },
+      {
+        "subset": [
+          2,
+          6
+        ],
+        "expected_V1": 1.8708286933869707,
+        "raw_billed": 2.8269849290444906,
+        "predicted_abs_bill": 2.832897955574299,
+        "raw_standard_error": 0.00676836277181947,
+        "observed_log_spectral_price": 0.458707752593846,
+        "target_log_spectral_price": 0.4592631879257947,
+        "conditional_width_over_chart": 0.4594440858022385
+      },
+      {
+        "subset": [
+          2,
+          7
+        ],
+        "expected_V1": 2.0615528128088303,
+        "raw_billed": 3.117041874287578,
+        "predicted_abs_bill": 3.1217015055191766,
+        "raw_standard_error": 0.007059915500344644,
+        "observed_log_spectral_price": 0.5057725133959715,
+        "target_log_spectral_price": 0.5060833844566938,
+        "conditional_width_over_chart": 0.5059063012717675
+      },
+      {
+        "subset": [
+          3,
+          4
+        ],
+        "expected_V1": 1.0,
+        "raw_billed": 1.5149410428856183,
+        "predicted_abs_bill": 1.5142476516359102,
+        "raw_standard_error": 0.0051009122910850675,
+        "observed_log_spectral_price": 0.2458149648958751,
+        "target_log_spectral_price": 0.24548649993941407,
+        "conditional_width_over_chart": 0.2453204486445653
+      },
+      {
+        "subset": [
+          3,
+          5
+        ],
+        "expected_V1": 1.8708286933869704,
+        "raw_billed": 2.8353093840770125,
+        "predicted_abs_bill": 2.8328979555742984,
+        "raw_standard_error": 0.006777032946752214,
+        "observed_log_spectral_price": 0.46005848213623074,
+        "target_log_spectral_price": 0.4592631879257946,
+        "conditional_width_over_chart": 0.4593117575639503
+      },
+      {
+        "subset": [
+          3,
+          6
+        ],
+        "expected_V1": 2.2912878474779195,
+        "raw_billed": 3.462259768812102,
+        "predicted_abs_bill": 3.469577242265339,
+        "raw_standard_error": 0.007380962254322599,
+        "observed_log_spectral_price": 0.5617877128141189,
+        "target_log_spectral_price": 0.5624802340310685,
+        "conditional_width_over_chart": 0.56269372623096
+      },
+      {
+        "subset": [
+          3,
+          7
+        ],
+        "expected_V1": 1.7320508075688772,
+        "raw_billed": 2.6281310790478263,
+        "predicted_abs_bill": 2.622753867875254,
+        "raw_standard_error": 0.006555520368280882,
+        "observed_log_spectral_price": 0.42644164403081447,
+        "target_log_spectral_price": 0.42519509046731924,
+        "conditional_width_over_chart": 0.42512216344709874
+      },
+      {
+        "subset": [
+          4,
+          5
+        ],
+        "expected_V1": 1.5811388300841895,
+        "raw_billed": 2.3960708864489035,
+        "predicted_abs_bill": 2.3942357603653344,
+        "raw_standard_error": 0.006292173327454774,
+        "observed_log_spectral_price": 0.3887874604800285,
+        "target_log_spectral_price": 0.3881482373156676,
+        "conditional_width_over_chart": 0.38820981895216
+      },
+      {
+        "subset": [
+          4,
+          6
+        ],
+        "expected_V1": 2.692582403567252,
+        "raw_billed": 4.076476481673268,
+        "predicted_abs_bill": 4.0772365814378855,
+        "raw_standard_error": 0.007892501152355302,
+        "observed_log_spectral_price": 0.6614507725876119,
+        "target_log_spectral_price": 0.6609926300501796,
+        "conditional_width_over_chart": 0.6609427320857322
+      },
+      {
+        "subset": [
+          4,
+          7
+        ],
+        "expected_V1": 1.414213562373095,
+        "raw_billed": 2.1369333456123267,
+        "predicted_abs_bill": 2.1414695657351137,
+        "raw_standard_error": 0.005976547795026389,
+        "observed_log_spectral_price": 0.34673969512104613,
+        "target_log_spectral_price": 0.3471703375938213,
+        "conditional_width_over_chart": 0.34718579793413223
+      },
+      {
+        "subset": [
+          5,
+          6
+        ],
+        "expected_V1": 2.1794494717703365,
+        "raw_billed": 3.297106240067978,
+        "predicted_abs_bill": 3.3002262444873574,
+        "raw_standard_error": 0.00723067236741962,
+        "observed_log_spectral_price": 0.5349898324204777,
+        "target_log_spectral_price": 0.5350254226197048,
+        "conditional_width_over_chart": 0.5347253955596142
+      },
+      {
+        "subset": [
+          5,
+          7
+        ],
+        "expected_V1": 1.5811388300841895,
+        "raw_billed": 2.3918812156742937,
+        "predicted_abs_bill": 2.3942357603653344,
+        "raw_standard_error": 0.006287259212749524,
+        "observed_log_spectral_price": 0.3881076427543008,
+        "target_log_spectral_price": 0.3881482373156676,
+        "conditional_width_over_chart": 0.3883745878157241
+      },
+      {
+        "subset": [
+          6,
+          7
+        ],
+        "expected_V1": 3.3541019662496843,
+        "raw_billed": 5.072282554124132,
+        "predicted_abs_bill": 5.078941025740973,
+        "raw_standard_error": 0.008589106075075879,
+        "observed_log_spectral_price": 0.8230306808567485,
+        "target_log_spectral_price": 0.8233867521345417,
+        "conditional_width_over_chart": 0.8230742545818112
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2
+        ],
+        "expected_V1": 0.6830127018922192,
+        "raw_billed": 1.0265791128128463,
+        "predicted_abs_bill": 1.034250379877791,
+        "raw_standard_error": 0.0042429230686004986,
+        "observed_log_spectral_price": 0.16657315462142464,
+        "target_log_spectral_price": 0.1676703976016833,
+        "conditional_width_over_chart": 0.1676406564734406
+      },
+      {
+        "subset": [
+          1,
+          2,
+          4
+        ],
+        "expected_V1": 1.190101444115482,
+        "raw_billed": 1.80042411173721,
+        "predicted_abs_bill": 1.8021083169603742,
+        "raw_standard_error": 0.005526517136630738,
+        "observed_log_spectral_price": 0.29213756660877827,
+        "target_log_spectral_price": 0.2921538380887519,
+        "conditional_width_over_chart": 0.2919729771045612
+      },
+      {
+        "subset": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "expected_V1": 1.2572992814997135,
+        "raw_billed": 1.9033363305458617,
+        "predicted_abs_bill": 1.9038624844144585,
+        "raw_standard_error": 0.005669509103112225,
+        "observed_log_spectral_price": 0.30883614611628146,
+        "target_log_spectral_price": 0.3086499999917048,
+        "conditional_width_over_chart": 0.30856575870296504
+      },
+      {
+        "subset": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "expected_V1": 2.6118085078689797,
+        "raw_billed": 3.9573178539220235,
+        "predicted_abs_bill": 3.9549248995632933,
+        "raw_standard_error": 0.007798684324090016,
+        "observed_log_spectral_price": 0.6421160439951908,
+        "target_log_spectral_price": 0.6411637291087394,
+        "conditional_width_over_chart": 0.6412691850723136
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "expected_V1": 1.3833538025543735,
+        "raw_billed": 2.092511858098121,
+        "predicted_abs_bill": 2.094740246899567,
+        "raw_standard_error": 0.0059199117986550075,
+        "observed_log_spectral_price": 0.33953184604651854,
+        "target_log_spectral_price": 0.3395946831669524,
+        "conditional_width_over_chart": 0.33947186764140846
+      },
+      {
+        "subset": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "expected_V1": 3.9796509005694647,
+        "raw_billed": 6.022148612098814,
+        "predicted_abs_bill": 6.026177030518047,
+        "raw_standard_error": 0.009130030602283765,
+        "observed_log_spectral_price": 0.9771563432337356,
+        "target_log_spectral_price": 0.976950570561535,
+        "conditional_width_over_chart": 0.9769892957896744
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "expected_V1": 4.073543760030794,
+        "raw_billed": 6.162932527429049,
+        "predicted_abs_bill": 6.168354072462745,
+        "raw_standard_error": 0.009201331280246097,
+        "observed_log_spectral_price": 1.0,
+        "target_log_spectral_price": 1.0,
+        "conditional_width_over_chart": 1.0
+      }
+    ],
+    "max_absolute_chart_normalized_error": 0.001246553563495234,
+    "max_relative_unadapted_error": 0.0,
+    "max_relative_rate_gain_error": 0.0,
+    "band_comparison": [
+      {
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "price_implied_phase": 3.999999999119006,
+        "Fourier_phase": 3.999999458333365
+      },
+      {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "price_implied_phase": 3.999999999119006,
+        "Fourier_phase": 3.999999458333365
+      },
+      {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "price_implied_phase": 3.999999999119006,
+        "Fourier_phase": 3.999999458333365
+      },
+      {
+        "direction": [
+          0.2672612419124244,
+          0.5345224838248488,
+          0.8017837257372732
+        ],
+        "price_implied_phase": 3.999999999119006,
+        "Fourier_phase": 3.9999987916668287
+      },
+      {
+        "direction": [
+          -0.5345224838248488,
+          0.2672612419124244,
+          0.8017837257372732
+        ],
+        "price_implied_phase": 3.999999999119006,
+        "Fourier_phase": 3.9999987916668287
+      }
+    ]
+  },
+  {
+    "hoppings": [
+      1.17,
+      0.81,
+      1.09,
+      0.94
+    ],
+    "pulse_gains": [
+      1.1699999997331392,
+      0.8099999998126117,
+      1.0899999997515162,
+      0.9399999997851247
+    ],
+    "max_pulse_gain_error": 2.668607557154701e-10,
+    "radial_accepted": 1352229,
+    "chart_admitted": 355705,
+    "threshold_bound": 12.21413616120375,
+    "common_width_constant": 1.5142476516359102,
+    "worst_loop_error": 1.8318679906315083e-15,
+    "tasks": [
+      {
+        "subset": [
+          0,
+          1
+        ],
+        "expected_V1": 0.3905598182464328,
+        "raw_billed": 0.5914362194297705,
+        "predicted_abs_bill": 0.5914042876030088,
+        "raw_standard_error": 0.003228889189340303,
+        "observed_log_spectral_price": 0.09203975204171996,
+        "target_log_spectral_price": 0.09196250114118035,
+        "conditional_width_over_chart": 0.09213263426522797
+      },
+      {
+        "subset": [
+          0,
+          2
+        ],
+        "expected_V1": 0.513330805324211,
+        "raw_billed": 0.7741114095966614,
+        "predicted_abs_bill": 0.7773099664745572,
+        "raw_standard_error": 0.0036798522777156954,
+        "observed_log_spectral_price": 0.12046780337639336,
+        "target_log_spectral_price": 0.12087056211359745,
+        "conditional_width_over_chart": 0.12084121552539076
+      },
+      {
+        "subset": [
+          0,
+          3
+        ],
+        "expected_V1": 0.6767904142552265,
+        "raw_billed": 1.0220922576406597,
+        "predicted_abs_bill": 1.0248282954356716,
+        "raw_standard_error": 0.004206154269782437,
+        "observed_log_spectral_price": 0.1590587706104778,
+        "target_log_spectral_price": 0.15935929999848275,
+        "conditional_width_over_chart": 0.15954006662756373
+      },
+      {
+        "subset": [
+          0,
+          4
+        ],
+        "expected_V1": 0.7558369912785184,
+        "raw_billed": 1.1511499671493888,
+        "predicted_abs_bill": 1.1445243890630485,
+        "raw_standard_error": 0.004451490743527923,
+        "observed_log_spectral_price": 0.17914282902967346,
+        "target_log_spectral_price": 0.17797186736997855,
+        "conditional_width_over_chart": 0.17787141640113865
+      },
+      {
+        "subset": [
+          0,
+          5
+        ],
+        "expected_V1": 1.7363397001122967,
+        "raw_billed": 2.625811337137848,
+        "predicted_abs_bill": 2.629248313337246,
+        "raw_standard_error": 0.006506679208762649,
+        "observed_log_spectral_price": 0.4086307473889881,
+        "target_log_spectral_price": 0.4088442645482316,
+        "conditional_width_over_chart": 0.4087373268163703
+      },
+      {
+        "subset": [
+          0,
+          6
+        ],
+        "expected_V1": 2.0077162375447224,
+        "raw_billed": 3.039829336370918,
+        "predicted_abs_bill": 3.040179597853381,
+        "raw_standard_error": 0.006934083439948916,
+        "observed_log_spectral_price": 0.47306054174104945,
+        "target_log_spectral_price": 0.47274347785023124,
+        "conditional_width_over_chart": 0.47300155279522343
+      },
+      {
+        "subset": [
+          0,
+          7
+        ],
+        "expected_V1": 2.0356893595654793,
+        "raw_billed": 3.085046504190116,
+        "predicted_abs_bill": 3.082537832182237,
+        "raw_standard_error": 0.006978077112456425,
+        "observed_log_spectral_price": 0.4800972716155241,
+        "target_log_spectral_price": 0.4793301212927296,
+        "conditional_width_over_chart": 0.47942141523407544
+      },
+      {
+        "subset": [
+          1,
+          2
+        ],
+        "expected_V1": 0.49712972877651757,
+        "raw_billed": 0.7476459078566994,
+        "predicted_abs_bill": 0.7527775243582387,
+        "raw_standard_error": 0.003618423961731907,
+        "observed_log_spectral_price": 0.11634922196764172,
+        "target_log_spectral_price": 0.11705580327026571,
+        "conditional_width_over_chart": 0.11698402589942514
+      },
+      {
+        "subset": [
+          1,
+          3
+        ],
+        "expected_V1": 0.4552392165927825,
+        "raw_billed": 0.683460291691454,
+        "predicted_abs_bill": 0.6893449146581924,
+        "raw_standard_error": 0.0034643031520173503,
+        "observed_log_spectral_price": 0.1063606078070311,
+        "target_log_spectral_price": 0.10719212530206615,
+        "conditional_width_over_chart": 0.1071723298450381
+      },
+      {
+        "subset": [
+          1,
+          4
+        ],
+        "expected_V1": 0.8113581681731958,
+        "raw_billed": 1.2334369025934342,
+        "predicted_abs_bill": 1.2285972007918757,
+        "raw_standard_error": 0.004599694561497034,
+        "observed_log_spectral_price": 0.19194838419476815,
+        "target_log_spectral_price": 0.19104506654459202,
+        "conditional_width_over_chart": 0.191120151100666
+      },
+      {
+        "subset": [
+          1,
+          5
+        ],
+        "expected_V1": 1.6479972277761556,
+        "raw_billed": 2.490232094435859,
+        "predicted_abs_bill": 2.495475932062534,
+        "raw_standard_error": 0.00635614366032946,
+        "observed_log_spectral_price": 0.38753180303903517,
+        "target_log_spectral_price": 0.388042855049672,
+        "conditional_width_over_chart": 0.38785259951258894
+      },
+      {
+        "subset": [
+          1,
+          6
+        ],
+        "expected_V1": 2.0335499869223126,
+        "raw_billed": 3.0817586398101344,
+        "predicted_abs_bill": 3.0792982921813477,
+        "raw_standard_error": 0.0069748948749193095,
+        "observed_log_spectral_price": 0.47958561167259384,
+        "target_log_spectral_price": 0.4788263775639918,
+        "conditional_width_over_chart": 0.4789700299210256
+      },
+      {
+        "subset": [
+          1,
+          7
+        ],
+        "expected_V1": 1.8299079090148695,
+        "raw_billed": 2.7680205041665036,
+        "predicted_abs_bill": 2.7709337539357453,
+        "raw_standard_error": 0.00665872806708326,
+        "observed_log_spectral_price": 0.4307614455799047,
+        "target_log_spectral_price": 0.4308761431900628,
+        "conditional_width_over_chart": 0.4307609411769375
+      },
+      {
+        "subset": [
+          2,
+          3
+        ],
+        "expected_V1": 0.5011575554768771,
+        "raw_billed": 0.7577082180745552,
+        "predicted_abs_bill": 0.7588766514804546,
+        "raw_standard_error": 0.003641918140903829,
+        "observed_log_spectral_price": 0.11791512629847767,
+        "target_log_spectral_price": 0.11800420861106956,
+        "conditional_width_over_chart": 0.1180674076198306
+      },
+      {
+        "subset": [
+          2,
+          4
+        ],
+        "expected_V1": 1.190981633253835,
+        "raw_billed": 1.805308522443424,
+        "predicted_abs_bill": 1.8034411412961204,
+        "raw_standard_error": 0.005495729437668124,
+        "observed_log_spectral_price": 0.2809434784442164,
+        "target_log_spectral_price": 0.2804324579496882,
+        "conditional_width_over_chart": 0.2802920704957728
+      },
+      {
+        "subset": [
+          2,
+          5
+        ],
+        "expected_V1": 2.050156246743898,
+        "raw_billed": 3.0957410960195064,
+        "predicted_abs_bill": 3.1044442821186395,
+        "raw_standard_error": 0.006988410192320794,
+        "observed_log_spectral_price": 0.48176157208923126,
+        "target_log_spectral_price": 0.48273654219549444,
+        "conditional_width_over_chart": 0.4824535204561202
+      },
+      {
+        "subset": [
+          2,
+          6
+        ],
+        "expected_V1": 1.8263877448237074,
+        "raw_billed": 2.7668823972657406,
+        "predicted_abs_bill": 2.765603353575905,
+        "raw_standard_error": 0.006657533914296083,
+        "observed_log_spectral_price": 0.43058433252273653,
+        "target_log_spectral_price": 0.4300472737356976,
+        "conditional_width_over_chart": 0.43029113987918544
+      },
+      {
+        "subset": [
+          2,
+          7
+        ],
+        "expected_V1": 2.317236035545372,
+        "raw_billed": 3.501539434302623,
+        "predicted_abs_bill": 3.508869225110686,
+        "raw_standard_error": 0.007361309938598832,
+        "observed_log_spectral_price": 0.544912216583967,
+        "target_log_spectral_price": 0.5456240289131992,
+        "conditional_width_over_chart": 0.5454320886050346
+      },
+      {
+        "subset": [
+          3,
+          4
+        ],
+        "expected_V1": 1.0266616106484219,
+        "raw_billed": 1.5541482011528502,
+        "predicted_abs_bill": 1.554619932949114,
+        "raw_standard_error": 0.005127354308459182,
+        "observed_log_spectral_price": 0.24185771917740825,
+        "target_log_spectral_price": 0.24174112422719485,
+        "conditional_width_over_chart": 0.24168243105078152
+      },
+      {
+        "subset": [
+          3,
+          5
+        ],
+        "expected_V1": 2.066772929060367,
+        "raw_billed": 3.118485168845863,
+        "predicted_abs_bill": 3.1296060542943325,
+        "raw_standard_error": 0.007010294689074326,
+        "observed_log_spectral_price": 0.4853010219142267,
+        "target_log_spectral_price": 0.4866491609419696,
+        "conditional_width_over_chart": 0.4864202503887228
+      },
+      {
+        "subset": [
+          3,
+          6
+        ],
+        "expected_V1": 2.2592233199755474,
+        "raw_billed": 3.4192344336696765,
+        "predicted_abs_bill": 3.421023606794057,
+        "raw_standard_error": 0.007288571165133439,
+        "observed_log_spectral_price": 0.5321038501005046,
+        "target_log_spectral_price": 0.5319641638360737,
+        "conditional_width_over_chart": 0.5321852231712239
+      },
+      {
+        "subset": [
+          3,
+          7
+        ],
+        "expected_V1": 1.9885189151060705,
+        "raw_billed": 3.002741503557169,
+        "predicted_abs_bill": 3.011110097432955,
+        "raw_standard_error": 0.006897626051421007,
+        "observed_log_spectral_price": 0.46728890513206167,
+        "target_log_spectral_price": 0.4682232130810629,
+        "conditional_width_over_chart": 0.46793610359770055
+      },
+      {
+        "subset": [
+          4,
+          5
+        ],
+        "expected_V1": 1.5922567319655583,
+        "raw_billed": 2.411594327149815,
+        "predicted_abs_bill": 2.4110710171803156,
+        "raw_standard_error": 0.006266180479447921,
+        "observed_log_spectral_price": 0.3752941341842257,
+        "target_log_spectral_price": 0.3749180143207734,
+        "conditional_width_over_chart": 0.37509474347639465
+      },
+      {
+        "subset": [
+          4,
+          6
+        ],
+        "expected_V1": 2.671107621490597,
+        "raw_billed": 4.0550206918513965,
+        "predicted_abs_bill": 4.044718443108918,
+        "raw_standard_error": 0.007816306646447835,
+        "observed_log_spectral_price": 0.6310453887350473,
+        "target_log_spectral_price": 0.6289477980414031,
+        "conditional_width_over_chart": 0.629046846444735
+      },
+      {
+        "subset": [
+          4,
+          7
+        ],
+        "expected_V1": 1.464023718427264,
+        "raw_billed": 2.2130037055611447,
+        "predicted_abs_bill": 2.2168944775677577,
+        "raw_standard_error": 0.0060296448436627185,
+        "observed_log_spectral_price": 0.34438931136756584,
+        "target_log_spectral_price": 0.34472384660838584,
+        "conditional_width_over_chart": 0.34498133944309395
+      },
+      {
+        "subset": [
+          5,
+          6
+        ],
+        "expected_V1": 2.4228835335103254,
+        "raw_billed": 3.666257826701922,
+        "predicted_abs_bill": 3.6688457008053263,
+        "raw_standard_error": 0.007502761198154769,
+        "observed_log_spectral_price": 0.5705458174610983,
+        "target_log_spectral_price": 0.5705001367416667,
+        "conditional_width_over_chart": 0.5700977452069775
+      },
+      {
+        "subset": [
+          5,
+          7
+        ],
+        "expected_V1": 1.5660266048701241,
+        "raw_billed": 2.367822374442697,
+        "predicted_abs_bill": 2.371352108823943,
+        "raw_standard_error": 0.00621522163608717,
+        "observed_log_spectral_price": 0.36848230977917096,
+        "target_log_spectral_price": 0.3687417822040707,
+        "conditional_width_over_chart": 0.3688876601233983
+      },
+      {
+        "subset": [
+          6,
+          7
+        ],
+        "expected_V1": 3.5259744056195554,
+        "raw_billed": 5.337233604477525,
+        "predicted_abs_bill": 5.339198463437736,
+        "raw_standard_error": 0.008680560380240756,
+        "observed_log_spectral_price": 0.8305843325227366,
+        "target_log_spectral_price": 0.8302375465976977,
+        "conditional_width_over_chart": 0.8301245427374137
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2
+        ],
+        "expected_V1": 0.700510176173581,
+        "raw_billed": 1.0565967684415658,
+        "predicted_abs_bill": 1.060745889217903,
+        "raw_standard_error": 0.004273408806276404,
+        "observed_log_spectral_price": 0.16442838869287751,
+        "target_log_spectral_price": 0.16494443326252184,
+        "conditional_width_over_chart": 0.16497893784502193
+      },
+      {
+        "subset": [
+          1,
+          2,
+          4
+        ],
+        "expected_V1": 1.2497347651017745,
+        "raw_billed": 1.8931956664467788,
+        "predicted_abs_bill": 1.8924079332231178,
+        "raw_standard_error": 0.005616970563452645,
+        "observed_log_spectral_price": 0.29462054230331314,
+        "target_log_spectral_price": 0.29426666388227307,
+        "conditional_width_over_chart": 0.29419812374793197
+      },
+      {
+        "subset": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "expected_V1": 1.2717958093401587,
+        "raw_billed": 1.926670461480328,
+        "predicted_abs_bill": 1.9258138176537272,
+        "raw_standard_error": 0.005662201425780216,
+        "observed_log_spectral_price": 0.2998299152387512,
+        "target_log_spectral_price": 0.29946123001828023,
+        "conditional_width_over_chart": 0.2994849342481787
+      },
+      {
+        "subset": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "expected_V1": 2.828388347831241,
+        "raw_billed": 4.271351328940846,
+        "predicted_abs_bill": 4.2828804136178285,
+        "raw_standard_error": 0.007979388698729736,
+        "observed_log_spectral_price": 0.6647109261888362,
+        "target_log_spectral_price": 0.665981635880965,
+        "conditional_width_over_chart": 0.6658051025405719
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "expected_V1": 1.4249950268146516,
+        "raw_billed": 2.1578687490352992,
+        "predicted_abs_bill": 2.157795372946937,
+        "raw_standard_error": 0.005961443517368411,
+        "observed_log_spectral_price": 0.3358091677091972,
+        "target_log_spectral_price": 0.3355340223374749,
+        "conditional_width_over_chart": 0.3354957220124277
+      },
+      {
+        "subset": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "expected_V1": 4.182982892140202,
+        "raw_billed": 6.329066670709014,
+        "predicted_abs_bill": 6.334072021256488,
+        "raw_standard_error": 0.009203954643900922,
+        "observed_log_spectral_price": 0.9849341448672355,
+        "target_log_spectral_price": 0.9849389287385931,
+        "conditional_width_over_chart": 0.9848943755749838
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "expected_V1": 4.246946455347571,
+        "raw_billed": 6.425878018029461,
+        "predicted_abs_bill": 6.430928696633512,
+        "raw_standard_error": 0.009249244300703216,
+        "observed_log_spectral_price": 1.0,
+        "target_log_spectral_price": 1.0,
+        "conditional_width_over_chart": 1.0
+      }
+    ],
+    "max_absolute_chart_normalized_error": 0.0020975906936442357,
+    "max_relative_unadapted_error": 0.12897443699876143,
+    "max_relative_rate_gain_error": 0.13884977899793816,
+    "band_comparison": [
+      {
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "price_implied_phase": 4.047752461861543,
+        "Fourier_phase": 4.047751912305579
+      },
+      {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "price_implied_phase": 4.015806269308893,
+        "Fourier_phase": 4.01580572605799
+      },
+      {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "price_implied_phase": 4.0426105417817,
+        "Fourier_phase": 4.042609993239533
+      },
+      {
+        "direction": [
+          0.2672612419124244,
+          0.5345224838248488,
+          0.8017837257372732
+        ],
+        "price_implied_phase": 4.272516821693191,
+        "Fourier_phase": 4.27251545449939
+      },
+      {
+        "direction": [
+          -0.5345224838248488,
+          0.2672612419124244,
+          0.8017837257372732
+        ],
+        "price_implied_phase": 3.4989141164602557,
+        "Fourier_phase": 3.498913126579579
+      }
+    ]
+  },
+  {
+    "hoppings": [
+      0.66,
+      1.42,
+      0.85,
+      1.36
+    ],
+    "pulse_gains": [
+      0.659999999772704,
+      1.4199999995306403,
+      0.8499999997190976,
+      1.3599999995510286
+    ],
+    "max_pulse_gain_error": 4.693596622473706e-10,
+    "radial_accepted": 1351715,
+    "chart_admitted": 300643,
+    "threshold_bound": 13.081780220133135,
+    "common_width_constant": 1.5142476516359102,
+    "worst_loop_error": 1.887379141862766e-15,
+    "tasks": [
+      {
+        "subset": [
+          0,
+          1
+        ],
+        "expected_V1": 0.558157914853502,
+        "raw_billed": 0.8447269614779007,
+        "predicted_abs_bill": 0.8451893118089117,
+        "raw_standard_error": 0.0039777497544345045,
+        "observed_log_spectral_price": 0.14516220234630442,
+        "target_log_spectral_price": 0.14550775471914257,
+        "conditional_width_over_chart": 0.14536973755964433
+      },
+      {
+        "subset": [
+          0,
+          2
+        ],
+        "expected_V1": 0.5369712312974084,
+        "raw_billed": 0.8126350018488654,
+        "predicted_abs_bill": 0.8131074259881439,
+        "raw_standard_error": 0.0039039307430172375,
+        "observed_log_spectral_price": 0.1396473558339958,
+        "target_log_spectral_price": 0.1399845386683565,
+        "conditional_width_over_chart": 0.13976294609415923
+      },
+      {
+        "subset": [
+          0,
+          3
+        ],
+        "expected_V1": 0.7651475163131856,
+        "raw_billed": 1.1589300861209226,
+        "predicted_abs_bill": 1.1586228297322905,
+        "raw_standard_error": 0.004630162907228641,
+        "observed_log_spectral_price": 0.1991564746227253,
+        "target_log_spectral_price": 0.19946845536873178,
+        "conditional_width_over_chart": 0.19917849074819
+      },
+      {
+        "subset": [
+          0,
+          4
+        ],
+        "expected_V1": 0.6592785375655318,
+        "raw_billed": 1.0023414531903463,
+        "predicted_abs_bill": 0.9983109772825638,
+        "raw_standard_error": 0.004319476523816879,
+        "observed_log_spectral_price": 0.17224748289499506,
+        "target_log_spectral_price": 0.1718691739072784,
+        "conditional_width_over_chart": 0.17187470058299112
+      },
+      {
+        "subset": [
+          0,
+          5
+        ],
+        "expected_V1": 1.3853047719915652,
+        "raw_billed": 2.1042879873523543,
+        "predicted_abs_bill": 2.0976944977882477,
+        "raw_standard_error": 0.006119997806653324,
+        "observed_log_spectral_price": 0.36161161244399503,
+        "target_log_spectral_price": 0.3611389924070369,
+        "conditional_width_over_chart": 0.36083564773111554
+      },
+      {
+        "subset": [
+          0,
+          6
+        ],
+        "expected_V1": 2.1802967024657454,
+        "raw_billed": 3.2998392964033947,
+        "predicted_abs_bill": 3.3015091615782737,
+        "raw_standard_error": 0.007470975044932155,
+        "observed_log_spectral_price": 0.56706126535459,
+        "target_log_spectral_price": 0.5683876719379832,
+        "conditional_width_over_chart": 0.5685184294692913
+      },
+      {
+        "subset": [
+          0,
+          7
+        ],
+        "expected_V1": 1.709712948871216,
+        "raw_billed": 2.60453931220906,
+        "predicted_abs_bill": 2.588928817799746,
+        "raw_standard_error": 0.006737542422355404,
+        "observed_log_spectral_price": 0.44757735919346203,
+        "target_log_spectral_price": 0.44570987131803097,
+        "conditional_width_over_chart": 0.4457776793954201
+      },
+      {
+        "subset": [
+          1,
+          2
+        ],
+        "expected_V1": 0.3405531338719655,
+        "raw_billed": 0.5166844211926832,
+        "predicted_abs_bill": 0.5156817832228735,
+        "raw_standard_error": 0.0031310308961881627,
+        "observed_log_spectral_price": 0.08878969408900257,
+        "target_log_spectral_price": 0.08877975310138411,
+        "conditional_width_over_chart": 0.08876517822739524
+      },
+      {
+        "subset": [
+          1,
+          3
+        ],
+        "expected_V1": 0.3527071644360809,
+        "raw_billed": 0.535053100135961,
+        "predicted_abs_bill": 0.5340859954624964,
+        "raw_standard_error": 0.0031850593703076327,
+        "observed_log_spectral_price": 0.09194626184544459,
+        "target_log_spectral_price": 0.0919482214704772,
+        "conditional_width_over_chart": 0.09172356763465948
+      },
+      {
+        "subset": [
+          1,
+          4
+        ],
+        "expected_V1": 0.9702595841052765,
+        "raw_billed": 1.4700169227661914,
+        "predicted_abs_bill": 1.4692132967086498,
+        "raw_standard_error": 0.005182153921570526,
+        "observed_log_spectral_price": 0.2526152280279268,
+        "target_log_spectral_price": 0.25293969649242193,
+        "conditional_width_over_chart": 0.25275105554047933
+      },
+      {
+        "subset": [
+          1,
+          5
+        ],
+        "expected_V1": 1.1374507926875181,
+        "raw_billed": 1.725300912842999,
+        "predicted_abs_bill": 1.722382191678479,
+        "raw_standard_error": 0.0055850233831627495,
+        "observed_log_spectral_price": 0.29648453481371595,
+        "target_log_spectral_price": 0.29652524230693755,
+        "conditional_width_over_chart": 0.29602130746698846
+      },
+      {
+        "subset": [
+          1,
+          6
+        ],
+        "expected_V1": 2.0040821997889777,
+        "raw_billed": 3.034006381116802,
+        "predicted_abs_bill": 3.0346767647157886,
+        "raw_standard_error": 0.007205254214674502,
+        "observed_log_spectral_price": 0.5213791772966608,
+        "target_log_spectral_price": 0.522449818239041,
+        "conditional_width_over_chart": 0.522714789553313
+      },
+      {
+        "subset": [
+          1,
+          7
+        ],
+        "expected_V1": 1.380346196796994,
+        "raw_billed": 2.1034169751790697,
+        "predicted_abs_bill": 2.0901859869444084,
+        "raw_standard_error": 0.006118841829606825,
+        "observed_log_spectral_price": 0.36146193325638715,
+        "target_log_spectral_price": 0.35984632751065637,
+        "conditional_width_over_chart": 0.35996847816481387
+      },
+      {
+        "subset": [
+          2,
+          3
+        ],
+        "expected_V1": 0.4708623500199785,
+        "raw_billed": 0.7151784175713064,
+        "predicted_abs_bill": 0.7130022077615185,
+        "raw_standard_error": 0.003669397166066187,
+        "observed_log_spectral_price": 0.12289991784275703,
+        "target_log_spectral_price": 0.12275042870469513,
+        "conditional_width_over_chart": 0.12274398197167857
+      },
+      {
+        "subset": [
+          2,
+          4
+        ],
+        "expected_V1": 1.106463390268682,
+        "raw_billed": 1.677433954964468,
+        "predicted_abs_bill": 1.6754595903354594,
+        "raw_standard_error": 0.005512393254519809,
+        "observed_log_spectral_price": 0.2882588319036199,
+        "target_log_spectral_price": 0.28844704932507,
+        "conditional_width_over_chart": 0.2882124529591334
+      },
+      {
+        "subset": [
+          2,
+          5
+        ],
+        "expected_V1": 1.3553244972783265,
+        "raw_billed": 2.0550080541704943,
+        "predicted_abs_bill": 2.0522969372083266,
+        "raw_standard_error": 0.006054102427887227,
+        "observed_log_spectral_price": 0.35314309662955734,
+        "target_log_spectral_price": 0.35332335037581813,
+        "conditional_width_over_chart": 0.3527922613595348
+      },
+      {
+        "subset": [
+          2,
+          6
+        ],
+        "expected_V1": 1.8663950402928353,
+        "raw_billed": 2.825118306136977,
+        "predicted_abs_bill": 2.826184306788336,
+        "raw_standard_error": 0.006984119868690139,
+        "observed_log_spectral_price": 0.48548278190411887,
+        "target_log_spectral_price": 0.48655576585926147,
+        "conditional_width_over_chart": 0.48669707433499926
+      },
+      {
+        "subset": [
+          2,
+          7
+        ],
+        "expected_V1": 1.711863349614641,
+        "raw_billed": 2.605197410295542,
+        "predicted_abs_bill": 2.5921850570755534,
+        "raw_standard_error": 0.00673829945197911,
+        "observed_log_spectral_price": 0.4476904501352102,
+        "target_log_spectral_price": 0.44627046532842723,
+        "conditional_width_over_chart": 0.4463853684013495
+      },
+      {
+        "subset": [
+          3,
+          4
+        ],
+        "expected_V1": 1.0739424625948166,
+        "raw_billed": 1.6236054026554527,
+        "predicted_abs_bill": 1.6262148519762873,
+        "raw_standard_error": 0.005429183976178214,
+        "observed_log_spectral_price": 0.2790086581094521,
+        "target_log_spectral_price": 0.27996907733671295,
+        "conditional_width_over_chart": 0.27952589218831847
+      },
+      {
+        "subset": [
+          3,
+          5
+        ],
+        "expected_V1": 1.4261030891570852,
+        "raw_billed": 2.159355312530042,
+        "predicted_abs_bill": 2.1594732537468335,
+        "raw_standard_error": 0.006192459185474028,
+        "observed_log_spectral_price": 0.371074663304983,
+        "target_log_spectral_price": 0.3717748203136113,
+        "conditional_width_over_chart": 0.3710540719226765
+      },
+      {
+        "subset": [
+          3,
+          6
+        ],
+        "expected_V1": 2.200661206336317,
+        "raw_billed": 3.330827973946269,
+        "predicted_abs_bill": 3.3323460637410176,
+        "raw_standard_error": 0.007500884516480145,
+        "observed_log_spectral_price": 0.5723865182292619,
+        "target_log_spectral_price": 0.5736965516570032,
+        "conditional_width_over_chart": 0.5738632098354048
+      },
+      {
+        "subset": [
+          3,
+          7
+        ],
+        "expected_V1": 1.3622125354878618,
+        "raw_billed": 2.0714605063325453,
+        "predicted_abs_bill": 2.0627271328914936,
+        "raw_standard_error": 0.0060762144083196705,
+        "observed_log_spectral_price": 0.355970370173262,
+        "target_log_spectral_price": 0.3551190124055364,
+        "conditional_width_over_chart": 0.35506071290958097
+      },
+      {
+        "subset": [
+          4,
+          5
+        ],
+        "expected_V1": 1.6198683071532416,
+        "raw_billed": 2.4583641137057577,
+        "predicted_abs_bill": 2.4528817800662335,
+        "raw_standard_error": 0.00656602172680082,
+        "observed_log_spectral_price": 0.4224578653086884,
+        "target_log_spectral_price": 0.4222880192900802,
+        "conditional_width_over_chart": 0.4220545891187966
+      },
+      {
+        "subset": [
+          4,
+          6
+        ],
+        "expected_V1": 2.7945142598735555,
+        "raw_billed": 4.235557996250472,
+        "predicted_abs_bill": 4.231586655476595,
+        "raw_standard_error": 0.008289193643017877,
+        "observed_log_spectral_price": 0.7278599534996657,
+        "target_log_spectral_price": 0.7285097723491977,
+        "conditional_width_over_chart": 0.7286946902052369
+      },
+      {
+        "subset": [
+          4,
+          7
+        ],
+        "expected_V1": 1.505583324251697,
+        "raw_billed": 2.296491340257252,
+        "predicted_abs_bill": 2.2798260130903194,
+        "raw_standard_error": 0.006367799561293529,
+        "observed_log_spectral_price": 0.3946408198428036,
+        "target_log_spectral_price": 0.392494746064735,
+        "conditional_width_over_chart": 0.39241338995726405
+      },
+      {
+        "subset": [
+          5,
+          6
+        ],
+        "expected_V1": 1.851144894613967,
+        "raw_billed": 2.80223971971869,
+        "predicted_abs_bill": 2.8030918095070043,
+        "raw_standard_error": 0.0069591912466624075,
+        "observed_log_spectral_price": 0.4815512085762848,
+        "target_log_spectral_price": 0.48258016254374747,
+        "conditional_width_over_chart": 0.4826320450433344
+      },
+      {
+        "subset": [
+          5,
+          7
+        ],
+        "expected_V1": 1.4512712701220614,
+        "raw_billed": 2.2018994182384977,
+        "predicted_abs_bill": 2.1975841126689963,
+        "raw_standard_error": 0.006247620363619017,
+        "observed_log_spectral_price": 0.3783856600685863,
+        "target_log_spectral_price": 0.3783359841081621,
+        "conditional_width_over_chart": 0.3782876633072944
+      },
+      {
+        "subset": [
+          6,
+          7
+        ],
+        "expected_V1": 3.0363512380036672,
+        "raw_billed": 4.608467341372905,
+        "predicted_abs_bill": 4.597787731688842,
+        "raw_standard_error": 0.008572562141629533,
+        "observed_log_spectral_price": 0.7919426030208586,
+        "target_log_spectral_price": 0.7915549335111798,
+        "conditional_width_over_chart": 0.7920663066881408
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2
+        ],
+        "expected_V1": 0.717841140011438,
+        "raw_billed": 1.0870231922597247,
+        "predicted_abs_bill": 1.0869892605099645,
+        "raw_standard_error": 0.004490664618162758,
+        "observed_log_spectral_price": 0.1867996261346514,
+        "target_log_spectral_price": 0.1871360232444416,
+        "conditional_width_over_chart": 0.18694893094059956
+      },
+      {
+        "subset": [
+          1,
+          2,
+          4
+        ],
+        "expected_V1": 1.2086380541229618,
+        "raw_billed": 1.8320676494616712,
+        "predicted_abs_bill": 1.8301773351334911,
+        "raw_standard_error": 0.0057426528538103,
+        "observed_log_spectral_price": 0.31483187701027465,
+        "target_log_spectral_price": 0.31508324945943794,
+        "conditional_width_over_chart": 0.3148643433635041
+      },
+      {
+        "subset": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "expected_V1": 1.309521245693867,
+        "raw_billed": 1.9837399025697056,
+        "predicted_abs_bill": 1.9829394710592698,
+        "raw_standard_error": 0.005956982641699744,
+        "observed_log_spectral_price": 0.3408960128790625,
+        "target_log_spectral_price": 0.341382772056437,
+        "conditional_width_over_chart": 0.3410048034772889
+      },
+      {
+        "subset": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "expected_V1": 2.1494920834446183,
+        "raw_billed": 3.263082582690766,
+        "predicted_abs_bill": 3.2548633395659934,
+        "raw_standard_error": 0.007435218544600343,
+        "observed_log_spectral_price": 0.5607448036375369,
+        "target_log_spectral_price": 0.560357129273513,
+        "conditional_width_over_chart": 0.5599422881317246
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "expected_V1": 1.401170762548662,
+        "raw_billed": 2.123121206121384,
+        "predicted_abs_bill": 2.121719536730209,
+        "raw_standard_error": 0.006144917076402097,
+        "observed_log_spectral_price": 0.3648480091004946,
+        "target_log_spectral_price": 0.3652751420537981,
+        "conditional_width_over_chart": 0.36492985944102674
+      },
+      {
+        "subset": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "expected_V1": 3.633166146437277,
+        "raw_billed": 5.5095778242014575,
+        "predicted_abs_bill": 5.501513305245736,
+        "raw_standard_error": 0.009175262497811133,
+        "observed_log_spectral_price": 0.9467940381116474,
+        "target_log_spectral_price": 0.9471402884763211,
+        "conditional_width_over_chart": 0.9471767144770845
+      },
+      {
+        "subset": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "expected_V1": 3.835932428005999,
+        "raw_billed": 5.819193618065178,
+        "predicted_abs_bill": 5.808551670942119,
+        "raw_standard_error": 0.009358600877802615,
+        "observed_log_spectral_price": 1.0,
+        "target_log_spectral_price": 1.0,
+        "conditional_width_over_chart": 1.0
+      }
+    ],
+    "max_absolute_chart_normalized_error": 0.00214607377806858,
+    "max_relative_unadapted_error": 0.33014318073067384,
+    "max_relative_rate_gain_error": 0.2592046136292079,
+    "band_comparison": [
+      {
+        "direction": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "price_implied_phase": 4.481015508417889,
+        "Fourier_phase": 4.481014891415814
+      },
+      {
+        "direction": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "price_implied_phase": 4.299244118181094,
+        "Fourier_phase": 4.299243536843456
+      },
+      {
+        "direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "price_implied_phase": 4.475924484026735,
+        "Fourier_phase": 4.475923868017673
+      },
+      {
+        "direction": [
+          0.2672612419124244,
+          0.5345224838248488,
+          0.8017837257372732
+        ],
+        "price_implied_phase": 3.699803082319771,
+        "Fourier_phase": 3.6998021513176487
+      },
+      {
+        "direction": [
+          -0.5345224838248488,
+          0.2672612419124244,
+          0.8017837257372732
+        ],
+        "price_implied_phase": 5.428812022948116,
+        "Fourier_phase": 5.428810313012109
+      }
+    ]
+  }
+]

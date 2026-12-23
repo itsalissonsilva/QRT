@@ -1,0 +1,507 @@
+{
+  "source_sha256": "2e6ee6bb0e6845215c0a270146cea54eaf65c29b213cb923fe319cd0dc3f4469",
+  "r_W": 0.5,
+  "group_and_routing": {
+    "native_herald_probability": [
+      0.06043542383905706,
+      0.060435423839057034,
+      0.060435423839057006,
+      0.06043542383905706
+    ],
+    "pulse_time": 0.25,
+    "calibration": 0.02616930616655154,
+    "band_norm_k": 0.001,
+    "measurements": [
+      {
+        "direction": [
+          2,
+          2,
+          2
+        ],
+        "shortest_hops": 2,
+        "matter_group_speed": 3.999995708202046,
+        "phase_speed": 3.9999985694446685,
+        "route_vs_infrared_time_ratio": 1.0,
+        "expected_elementary_attempts": 33.09317405179639
+      },
+      {
+        "direction": [
+          2,
+          0,
+          0
+        ],
+        "shortest_hops": 2,
+        "matter_group_speed": 3.9999983749306605,
+        "phase_speed": 3.999999458333365,
+        "route_vs_infrared_time_ratio": 1.7320508075688772,
+        "expected_elementary_attempts": 33.09317405179639
+      },
+      {
+        "direction": [
+          0,
+          2,
+          0
+        ],
+        "shortest_hops": 2,
+        "matter_group_speed": 3.9999983749306605,
+        "phase_speed": 3.999999458333365,
+        "route_vs_infrared_time_ratio": 1.7320508075688772,
+        "expected_elementary_attempts": 33.09317405179639
+      },
+      {
+        "direction": [
+          0,
+          0,
+          2
+        ],
+        "shortest_hops": 2,
+        "matter_group_speed": 3.9999983749306605,
+        "phase_speed": 3.999999458333365,
+        "route_vs_infrared_time_ratio": 1.7320508075688772,
+        "expected_elementary_attempts": 33.09317405179639
+      },
+      {
+        "direction": [
+          2,
+          2,
+          0
+        ],
+        "shortest_hops": 2,
+        "matter_group_speed": 3.999996374885654,
+        "phase_speed": 3.9999987916667976,
+        "route_vs_infrared_time_ratio": 1.224744871391589,
+        "expected_elementary_attempts": 33.09317405179639
+      },
+      {
+        "direction": [
+          4,
+          2,
+          0
+        ],
+        "shortest_hops": 4,
+        "matter_group_speed": 3.999997094915858,
+        "phase_speed": 3.999999031666775,
+        "route_vs_infrared_time_ratio": 1.5491933384829666,
+        "expected_elementary_attempts": 66.18634810359278
+      },
+      {
+        "direction": [
+          2,
+          4,
+          6
+        ],
+        "shortest_hops": 6,
+        "matter_group_speed": 3.999996374902579,
+        "phase_speed": 3.9999987916668287,
+        "route_vs_infrared_time_ratio": 1.388730149658827,
+        "expected_elementary_attempts": 99.27952215538916
+      }
+    ]
+  },
+  "shear": {
+    "shear": [
+      1.0,
+      -1.0,
+      0.5,
+      -0.5
+    ],
+    "matter_link_time_log_slopes": [
+      -0.6666666666821364,
+      0.6666666666821364,
+      -0.33333333335772153,
+      0.33333333335772153
+    ],
+    "assumed_inverse_hopping_or_controlled_swap_log_slopes": [
+      -1.0000000000343332,
+      1.0000000000343332,
+      -0.5000000000074423,
+      0.5000000000074423
+    ],
+    "native_Bell_attempt_price_log_slopes": [
+      -2.038935548265286,
+      2.0389355481986726,
+      -1.019467774088234,
+      1.019467774088234
+    ]
+  },
+  "positive_moment_test": [
+    {
+      "hoppings": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "centered_metric": [
+        [
+          16.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          16.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          16.0
+        ]
+      ],
+      "uncentered_relative_error": 0.0,
+      "tomography": [
+        {
+          "pulse_t": 0.02,
+          "relative_matrix_error": 0.0016623191241673663,
+          "max_absolute_link_amplitude_error": 0.0008315052625845754
+        },
+        {
+          "pulse_t": 0.01,
+          "relative_matrix_error": 0.0004157939633677721,
+          "max_absolute_link_amplitude_error": 0.00020791859675539648
+        },
+        {
+          "pulse_t": 0.005,
+          "relative_matrix_error": 0.00010396188200811897,
+          "max_absolute_link_amplitude_error": 5.198229208358551e-05
+        },
+        {
+          "pulse_t": 0.0025,
+          "relative_matrix_error": 2.5991307525082462e-05,
+          "max_absolute_link_amplitude_error": 1.299573820723321e-05
+        }
+      ],
+      "directional_holdouts": [
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "band_phase": 3.999999458333365,
+          "pulse_phase": 3.9999480170471715,
+          "group_vector_relative_error": 1.2589475987041265e-05
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "band_phase": 3.999999458333365,
+          "pulse_phase": 3.9999480170471715,
+          "group_vector_relative_error": 1.2589475987041265e-05
+        },
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "band_phase": 3.999999458333365,
+          "pulse_phase": 3.9999480170471715,
+          "group_vector_relative_error": 1.2589475986930242e-05
+        },
+        {
+          "direction": [
+            0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "band_phase": 3.9999987916668287,
+          "pulse_phase": 3.999948017047172,
+          "group_vector_relative_error": 1.2092368170236154e-05
+        },
+        {
+          "direction": [
+            -0.8017837257372732,
+            0.2672612419124244,
+            0.5345224838248488
+          ],
+          "band_phase": 3.9999987916668287,
+          "pulse_phase": 3.9999480170471715,
+          "group_vector_relative_error": 1.2092348302522477e-05
+        },
+        {
+          "direction": [
+            0.2672612419124244,
+            -0.8017837257372732,
+            0.5345224838248488
+          ],
+          "band_phase": 3.9999987916668287,
+          "pulse_phase": 3.9999480170471715,
+          "group_vector_relative_error": 1.2092357404065489e-05
+        }
+      ]
+    },
+    {
+      "hoppings": [
+        1.17,
+        0.81,
+        1.09,
+        0.94
+      ],
+      "centered_metric": [
+        [
+          16.3843,
+          1.6586999999999976,
+          4.0797
+        ],
+        [
+          1.6586999999999976,
+          16.1267,
+          -0.293900000000001
+        ],
+        [
+          4.0797,
+          -0.293900000000001,
+          16.3427
+        ]
+      ],
+      "uncentered_relative_error": 0.010616570827629247,
+      "tomography": [
+        {
+          "pulse_t": 0.02,
+          "relative_matrix_error": 0.0016862048715559777,
+          "max_absolute_link_amplitude_error": 0.0009799983199136886
+        },
+        {
+          "pulse_t": 0.01,
+          "relative_matrix_error": 0.0004217723552951119,
+          "max_absolute_link_amplitude_error": 0.000245050809044578
+        },
+        {
+          "pulse_t": 0.005,
+          "relative_matrix_error": 0.00010545691494028337,
+          "max_absolute_link_amplitude_error": 6.126590448962688e-05
+        },
+        {
+          "pulse_t": 0.0025,
+          "relative_matrix_error": 2.6365092945965607e-05,
+          "max_absolute_link_amplitude_error": 1.5316676267973506e-05
+        }
+      ],
+      "directional_holdouts": [
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "band_phase": 4.047751912305579,
+          "pulse_phase": 4.047699036791483,
+          "group_vector_relative_error": 1.272596472297485e-05
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "band_phase": 4.01580572605799,
+          "pulse_phase": 4.015753205471698,
+          "group_vector_relative_error": 1.27957490850544e-05
+        },
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "band_phase": 4.042609993239533,
+          "pulse_phase": 4.042557174751527,
+          "group_vector_relative_error": 1.2736467432932308e-05
+        },
+        {
+          "direction": [
+            0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "band_phase": 4.27251545449939,
+          "pulse_phase": 4.272460570597902,
+          "group_vector_relative_error": 1.2165655948054921e-05
+        },
+        {
+          "direction": [
+            -0.8017837257372732,
+            0.2672612419124244,
+            0.5345224838248488
+          ],
+          "band_phase": 3.4730791552868947,
+          "pulse_phase": 3.473033693752272,
+          "group_vector_relative_error": 1.2540590297442085e-05
+        },
+        {
+          "direction": [
+            0.2672612419124244,
+            -0.8017837257372732,
+            0.5345224838248488
+          ],
+          "band_phase": 4.112599544988779,
+          "pulse_phase": 4.11254665559504,
+          "group_vector_relative_error": 1.2204909780717313e-05
+        }
+      ]
+    },
+    {
+      "hoppings": [
+        0.66,
+        1.42,
+        0.85,
+        1.36
+      ],
+      "centered_metric": [
+        [
+          20.0795,
+          -1.9798999999999989,
+          -10.8641
+        ],
+        [
+          -1.9798999999999989,
+          18.4835,
+          -0.7978999999999998
+        ],
+        [
+          -10.8641,
+          -0.7978999999999998,
+          20.0339
+        ]
+      ],
+      "uncentered_relative_error": 0.045368931725113616,
+      "tomography": [
+        {
+          "pulse_t": 0.02,
+          "relative_matrix_error": 0.0020037247084560643,
+          "max_absolute_link_amplitude_error": 0.0014152617106695242
+        },
+        {
+          "pulse_t": 0.01,
+          "relative_matrix_error": 0.0005012466756642414,
+          "max_absolute_link_amplitude_error": 0.00035390552693859156
+        },
+        {
+          "pulse_t": 0.005,
+          "relative_matrix_error": 0.00012533139626721924,
+          "max_absolute_link_amplitude_error": 8.848201382449794e-05
+        },
+        {
+          "pulse_t": 0.0025,
+          "relative_matrix_error": 3.133408216226205e-05,
+          "max_absolute_link_amplitude_error": 2.212085547581566e-05
+        }
+      ],
+      "directional_holdouts": [
+        {
+          "direction": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "band_phase": 4.481014891415814,
+          "pulse_phase": 4.480945055294352,
+          "group_vector_relative_error": 1.510114885368719e-05
+        },
+        {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "band_phase": 4.299243536843456,
+          "pulse_phase": 4.299176178444102,
+          "group_vector_relative_error": 1.537485593926986e-05
+        },
+        {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "band_phase": 4.475923868017673,
+          "pulse_phase": 4.475854100533171,
+          "group_vector_relative_error": 1.5106677970655869e-05
+        },
+        {
+          "direction": [
+            0.2672612419124244,
+            0.5345224838248488,
+            0.8017837257372732
+          ],
+          "band_phase": 3.6998021513176487,
+          "pulse_phase": 3.69974386675106,
+          "group_vector_relative_error": 1.502193401173273e-05
+        },
+        {
+          "direction": [
+            -0.8017837257372732,
+            0.2672612419124244,
+            0.5345224838248488
+          ],
+          "band_phase": 5.466726219943416,
+          "pulse_phase": 5.466642715254388,
+          "group_vector_relative_error": 1.4644788045473189e-05
+        },
+        {
+          "direction": [
+            0.2672612419124244,
+            -0.8017837257372732,
+            0.5345224838248488
+          ],
+          "band_phase": 4.1795785095337825,
+          "pulse_phase": 4.179513733860031,
+          "group_vector_relative_error": 1.4994142849319639e-05
+        }
+      ]
+    }
+  ],
+  "frame_controls": {
+    "clifford_trace_gram": [
+      [
+        3.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        3.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -1.0,
+        3.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        -1.0,
+        -1.0,
+        3.0
+      ]
+    ],
+    "nonorthogonal_lab_basis": [
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "changed_basis_residual": 9.483150488903745e-15,
+    "single_spin_rotation_degrees": 30,
+    "relative_error_with_mismatched_spinors": 0.2755269425404511
+  }
+}
