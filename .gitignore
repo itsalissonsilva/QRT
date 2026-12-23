@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+tectonic-cache/
+*.aux
+*.blg
+*.out
+*.toc
+/paper/main.log
+/WP-Final_quantum_relational_theory/output/pdf/*.log
+/WP-Final_quantum_relational_theory/tmp/pdfs/toolchain_probe.*
+/tmp/pdfs/qrt_revision_build/*.log
